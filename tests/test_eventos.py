@@ -42,3 +42,15 @@ def test_crises_bancarias_laeven_valencia():
     lv = crises_bancarias(RAIZ / "dados" / "fontes_eventos" / "crises_bancarias_laeven_valencia_2018.csv")
     assert 2008 in lv["USA"] or 2007 in lv["USA"]
     assert lv["UKR"] == {2008, 2014}
+
+
+def test_adesao_ao_euro_nao_e_crise_cambial():
+    s = {2006: 0.47, 2007: 0.44, 2008: 0.68, 2009: 0.72}        # libra cipriota → euro
+    assert crises_cambiais({"CYP": s}) == {}
+
+
+def test_auc():
+    from pipeline.backtest import auc
+    assert auc([1, 2], [3, 4]) == 1.0           # crises sempre com score mais baixo
+    assert auc([3, 4], [1, 2]) == 0.0
+    assert auc([1, 3], [1, 3]) == 0.5

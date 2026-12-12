@@ -4,6 +4,7 @@
     python -m pipeline eventos                # constrói dados/eventos_auto.yaml e resultados/crises.csv
     python -m pipeline correr --ano 2025      # monta os ficheiros de todos os países e corre o motor
     python -m pipeline correr --ano 2025 --paises BRA MEX PRT
+    python -m pipeline backtest --de 2005 --ate 2021   # o score antecipa as crises seguintes?
 """
 from __future__ import annotations
 
@@ -161,6 +162,26 @@ def correr(ano: int, config: str, apenas: list[str] | None, forcar: bool):
     print(f"{len(linhas)} países · resultados em {pasta_res}")
 
 
+def backtest(de: int, ate: int, config: str, horizonte: int):
+    from . import backtest as bt
+    cfg = carregar_config(config)
+    cfg["monte_carlo"]["ativo"] = False                 # só o score central interessa aqui (e é muito mais rápido)
+    fontes, paises, brutos = _carregar()
+    isos = {p["iso3"] for p in paises}
+    finais = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in fontes["indicadores"].items()}
+    crises = bt.ler_crises(RAIZ / "resultados" / "crises.csv")
+    anos = list(range(de, ate + 1))
+    linhas = bt.painel(paises, anos, finais, fontes, carregar_eventos(), cfg, montar_pais, crises, horizonte)
+    pasta = RAIZ / "resultados" / "backtest" / f"v{cfg['versao']}"
+    pasta.mkdir(parents=True, exist_ok=True)
+    with open(pasta / "painel.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(linhas[0]))
+        w.writeheader()
+        w.writerows(linhas)
+    (pasta / "backtest.md").write_text(bt.relatorio(linhas, anos, cfg, horizonte), encoding="utf-8")
+    print(f"{len(linhas)} observações · resultados em {pasta}")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="pipeline")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -173,10 +194,17 @@ def main(argv=None):
     c.add_argument("--forcar", action="store_true")
     e = sub.add_parser("eventos", help="construir a base de eventos (defaults, conflitos, crises)")
     e.add_argument("--forcar", action="store_true")
+    t = sub.add_parser("backtest", help="o score antecipa as crises dos anos seguintes?")
+    t.add_argument("--de", type=int, default=2005)
+    t.add_argument("--ate", type=int, default=2021)
+    t.add_argument("--horizonte", type=int, default=3)
+    t.add_argument("--config", default=str(RAIZ / "config" / "v6.7.yaml"))
     a = ap.parse_args(argv)
     if a.cmd == "baixar":
         _carregar(a.forcar)
         print("Séries em cache/")
+    elif a.cmd == "backtest":
+        backtest(a.de, a.ate, a.config, a.horizonte)
     elif a.cmd == "eventos":
         gerar_eventos(a.forcar)
     else:

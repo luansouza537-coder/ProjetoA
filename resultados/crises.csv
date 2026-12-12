@@ -73,7 +73,6 @@ ZWE,Zimbabwe,2007,default
 AUT,Austria,2008,bancaria
 BEL,Belgium,2008,bancaria
 CHE,Switzerland,2008,bancaria
-CYP,Cyprus,2008,cambial
 DEU,Germany,2008,bancaria
 DNK,Denmark,2008,bancaria
 ECU,Ecuador,2008,default
@@ -91,7 +90,6 @@ KAZ,Kazakhstan,2008,bancaria
 KNA,St. Kitts and Nevis,2008,default
 LUX,Luxembourg,2008,bancaria
 LVA,Latvia,2008,bancaria
-MLT,Malta,2008,cambial
 MNG,Mongolia,2008,bancaria
 NIC,Nicaragua,2008,default
 NLD,Netherlands,2008,bancaria
@@ -141,7 +139,6 @@ ARG,Argentina,2014,default
 GHA,Ghana,2014,cambial
 GNB,Guinea-Bissau,2014,bancaria
 KNA,St. Kitts and Nevis,2014,default
-LVA,Latvia,2014,cambial
 MDA,Moldova,2014,bancaria
 TCD,Chad,2014,default
 UKR,Ukraine,2014,bancaria

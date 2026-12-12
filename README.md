@@ -40,6 +40,7 @@ Descarrega ~45 indicadores das APIs públicas do Banco Mundial (WDI e WGI) e do 
 python -m pipeline baixar                       # descarrega as séries para cache/ (cerca de 15 min da primeira vez)
 python -m pipeline eventos                      # base de eventos: defaults, conflitos, crises
 python -m pipeline correr --ano 2025            # todos os países
+python -m pipeline backtest                     # 2005–2021: o score antecipa as crises?
 python -m pipeline correr --ano 2025 --paises BRA PRT MEX
 ```
 
@@ -62,3 +63,12 @@ Limites atuais:
 | Crise cambial | Banco Mundial PA.NUS.FCRF (calculada) | Depreciação face ao USD ≥ 30% e ≥ 10 p.p. acima da do ano anterior. |
 
 Num default, conta como novo episódio em `crises.csv` a entrada em default, um novo incumprimento de obrigações em moeda estrangeira ou uma subida ≥ 2 p.p. do PIB do incumprimento privado, com pelo menos 3 anos entre episódios. O primeiro ano da série (2000) não conta.
+
+## Backtest
+
+`python -m pipeline backtest [--de 2005 --ate 2021 --horizonte 3 --config ...]` calcula o score de cada país em cada ano
+só com dados até esse ano e verifica se começa uma crise nova nos 3 anos seguintes. Resultados em
+`resultados/backtest/v<versão>/` e conclusões em `docs/backtest_conclusoes.md`.
+
+Resumo (v6.7): AUC 0,75 para default e 0,69 para crise cambial; taxa de default ou crise cambial em 3 anos de
+2,9% nos Fortes contra 40% nos Críticos. Não antecipa crises bancárias (vaga de 2007–08 nos países ricos).

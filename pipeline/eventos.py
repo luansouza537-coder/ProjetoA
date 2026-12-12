@@ -167,10 +167,16 @@ def crises_bancarias(csv_path: pathlib.Path) -> dict:
     return out
 
 
+# Ano de entrada no euro: a série PA.NUS.FCRF muda de unidade (moeda nacional → euro) e cria
+# um falso salto de «depreciação» (Chipre e Malta 2008, Letónia 2014).
+ADESAO_EURO = {"SVN": 2007, "CYP": 2008, "MLT": 2008, "SVK": 2009, "EST": 2011, "LVA": 2014, "LTU": 2015, "HRV": 2023}
+
+
 def crises_cambiais(cambio: dict) -> dict:
     out = {}
     for iso, s in cambio.items():
-        dep = {t: (s[t] / s[t - 1] - 1) * 100 for t in s if t - 1 in s and s[t - 1]}
+        dep = {t: (s[t] / s[t - 1] - 1) * 100 for t in s
+               if t - 1 in s and s[t - 1] and t != ADESAO_EURO.get(iso)}
         for t, d in dep.items():
             if d >= 30 and (t - 1 not in dep or d - dep[t - 1] >= 10):
                 out.setdefault(iso, set()).add(t)
