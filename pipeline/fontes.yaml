@@ -1,0 +1,89 @@
+# Mapa de fontes do pipeline de dados automático.
+# Cada entrada liga um indicador do método (id da configuração) a uma série de uma API pública.
+#
+#   fonte: wb  -> API do Banco Mundial (WDI; source 3 = WGI)
+#   fonte: imf -> API DataMapper do FMI (WEO e Fiscal Monitor)
+#   tipo: observado (por defeito) | metodo | substituicao — o tipo do método (Passo 2)
+#   escala: multiplicador aplicado ao valor (ex.: Gini 0–100 -> 0–1)
+#   derivado: cálculo feito pelo pipeline a partir de várias séries (ver pipeline/montar.py)
+#
+# Indicadores que não estão aqui ficam por preencher (ficheiros anuais ou dados manuais).
+
+anos: [2000, 2026]
+projecao_desde: 2026        # valores do FMI deste ano em diante entram como Projeção
+
+indicadores:
+  # A — Atividade
+  crescimento_pib:      {fonte: imf, codigo: NGDP_RPCH, nome_fonte: "FMI WEO"}
+  pib_pc_ppp:           {fonte: wb, codigo: NY.GDP.PCAP.PP.CD}
+  fbkf:                 {fonte: wb, codigo: NE.GDI.FTOT.ZS}
+  producao_industrial:  {fonte: wb, codigo: NV.IND.TOTL.KD.ZG, tipo: substituicao, nota: "Crescimento do VA da indústria (inclui construção) em vez da produção industrial"}
+  emprego_agricultura:  {fonte: wb, codigo: SL.AGR.EMPL.ZS}
+  va_manufatura:        {fonte: wb, codigo: NV.IND.MANF.ZS}
+  # B — Preços, moeda e financeiro
+  inflacao_ipc:         {fonte: imf, codigo: PCPIPCH, nome_fonte: "FMI WEO"}
+  reer_desvio:          {derivado: reer_desvio, series: {reer: {fonte: wb, codigo: PX.REX.REER}}, tipo: metodo, nota: "|REER / média dos 10 anos anteriores − 1|"}
+  juros_reais:          {fonte: wb, codigo: FR.INR.RINR, tipo: substituicao, nota: "Taxa de empréstimo real (deflator do PIB) em vez da taxa de política"}
+  credito_privado:      {fonte: wb, codigo: FS.AST.PRVT.GD.ZS}
+  npl:                  {fonte: wb, codigo: FB.AST.NPER.ZS}
+  # C — Fiscal
+  saldo_fiscal:         {fonte: imf, codigo: GGXONLB_G01_GDP_PT, nome_fonte: "FMI Fiscal Monitor"}
+  receita:              {fonte: imf, codigo: GGR_G01_GDP_PT, nome_fonte: "FMI Fiscal Monitor"}
+  juros_receita:        {derivado: juros_receita, series: {primario: {fonte: imf, codigo: GGXONLB_G01_GDP_PT}, global: {fonte: imf, codigo: GGXCNL_G01_GDP_PT}, receita: {fonte: imf, codigo: GGR_G01_GDP_PT}}, tipo: metodo, nota: "(saldo primário − saldo global) / receita"}
+  divida_publica:       {fonte: imf, codigo: GGXWDG_NGDP, nome_fonte: "FMI WEO"}
+  # D — Setor externo
+  balanca_comercial:    {fonte: wb, codigo: NE.RSB.GNFS.ZS}
+  conta_corrente:       {fonte: imf, codigo: BCA_NGDPD, nome_fonte: "FMI WEO"}
+  reservas_meses:       {fonte: wb, codigo: FI.RES.TOTL.MO}
+  divida_externa:       {fonte: wb, codigo: DT.DOD.DECT.GN.ZS, tipo: substituicao, nota: "Em % do RNB, não do PIB"}
+  servico_divida:       {fonte: wb, codigo: DT.TDS.DECT.EX.ZS}
+  ied_liquido:          {derivado: ied_liquido, series: {ied: {fonte: wb, codigo: BN.KLT.DINV.CD}, pib: {fonte: wb, codigo: NY.GDP.MKTP.CD}}, nota: "IED líquido (BoP) em % do PIB; positivo = entrada líquida"}
+  remessas:             {fonte: wb, codigo: BX.TRF.PWKR.DT.GD.ZS}
+  dep_energia:          {fonte: wb, codigo: EG.IMP.CONS.ZS}
+  # E — Trabalho e social
+  desemprego:           {fonte: wb, codigo: SL.UEM.TOTL.ZS}
+  neet:                 {fonte: wb, codigo: SL.UEM.NEET.ZS}
+  gini:                 {fonte: wb, codigo: SI.POV.GINI, escala: 0.01}
+  pobreza_monetaria:    {fonte: wb, codigo: SI.POV.DDAY}
+  mortalidade_infantil: {fonte: wb, codigo: SP.DYN.IMRT.IN}
+  oop_saude:            {fonte: wb, codigo: SH.XPD.OOPC.CH.ZS}
+  matricula_superior:   {fonte: wb, codigo: SE.TER.ENRR}
+  lays:                 {fonte: wb, codigo: HD.HCI.LAYS}
+  suicidio:             {fonte: wb, codigo: SH.STA.SUIC.P5}
+  casamento_infantil:   {fonte: wb, codigo: SP.M18.2024.FE.ZS}
+  # F1 — Capacidade estatal
+  wgi_ge:               {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_GE.EST, source: 3}}, tipo: metodo}
+  agua:                 {fonte: wb, codigo: SH.H2O.BASW.ZS}
+  saneamento:           {fonte: wb, codigo: SH.STA.BASS.ZS}
+  eletricidade:         {fonte: wb, codigo: EG.ELC.ACCS.ZS}
+  movel:                {fonte: wb, codigo: IT.CEL.SETS.P2}
+  internet:             {fonte: wb, codigo: IT.NET.USER.ZS}
+  produtividade:        {derivado: crescimento, series: {nivel: {fonte: wb, codigo: SL.GDP.PCAP.EM.KD}}, tipo: metodo, nota: "Variação anual do PIB por trabalhador (PPP constante)"}
+  # F2 — Qualidade institucional
+  wgi_va:               {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_VA.EST, source: 3}}, tipo: metodo}
+  wgi_pv:               {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_PV.EST, source: 3}}, tipo: metodo}
+  wgi_rq:               {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_RQ.EST, source: 3}}, tipo: metodo}
+  wgi_cc:               {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_CC.EST, source: 3}}, tipo: metodo}
+  estado_direito:       {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_RL.EST, source: 3}}, tipo: metodo}
+  # G — Demografia
+  tfr:                  {fonte: wb, codigo: SP.DYN.TFRT.IN}
+  dependencia_idosos:   {fonte: wb, codigo: SP.POP.65UP.TO.ZS}
+  saldo_migratorio:     {derivado: migracao, series: {netm: {fonte: wb, codigo: SM.POP.NETM}, pop: {fonte: wb, codigo: SP.POP.TOTL}}, tipo: metodo, nota: "Migração líquida / população"}
+
+# Perfis de aplicabilidade (provisórios). Os restantes países são P4.
+perfis:
+  P1: [USA, GBR, JPN, CHN, CAN, AUS, NZL, CHE, SWE, NOR, KOR,
+       AUT, BEL, HRV, CYP, EST, FIN, FRA, DEU, GRC, IRL, ITA, LVA, LTU, LUX, MLT, NLD, PRT, SVK, SVN, ESP]
+  P2: [AUT, BEL, HRV, CYP, EST, FIN, FRA, DEU, GRC, IRL, ITA, LVA, LTU, LUX, MLT, NLD, PRT, SVK, SVN, ESP,
+       ECU, SLV, PAN, MNE, XKX, TLS, FSM, MHL, PLW]
+  P3: [IRL, LUX, MLT, CYP, SGP, HKG]
+
+# Rendimento (Banco Mundial) -> grupo do método
+rendimento:
+  HIC: alto
+  UMC: medio_alto
+  LMC: medio_baixo
+  LIC: baixo
+
+# Tipo de empréstimo do Banco Mundial: IDA e blend = sem acesso a mercado (têm DSA de baixo rendimento)
+sem_acesso_mercado: [IDX, IDB]

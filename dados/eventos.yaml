@@ -1,0 +1,13 @@
+# Eventos de veto e dados de julgamento, declarados pelo analista, por país (ISO3) e ano de referência.
+# O pipeline junta-os aos dados automáticos. Sem conflito e default declarados, a classificação final
+# fica «Indeterminada — eventos de veto por declarar» (regra da v6.7).
+#
+# Exemplo:
+# BRA:
+#   2025:
+#     conflito: nenhum            # nenhum | baixa_intensidade | guerra | controlo_territorial
+#     default: nenhum             # nenhum | default | atrasados | reestruturacao | em_distress
+#     deflacao_persistente_com_recessao: false
+#     divida_predominante_fx: false
+#     racionamento_divisas: false
+#     teste_funcionalidade: {}    # só com conflito ativo

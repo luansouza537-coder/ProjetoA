@@ -4,3 +4,5 @@ __pycache__/
 relatorios/*
 !relatorios/.gitkeep
 *.zip
+cache/
+dados/auto/
