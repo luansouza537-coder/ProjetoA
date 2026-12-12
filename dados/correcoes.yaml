@@ -1,0 +1,111 @@
+# Correções manuais aos dados das fontes, revistas pelo analista (revisão de dados de dezembro de 2026).
+# Aplicam-se a todas as versões do método e a todos os anos (backtest e histórico incluídos).
+# Cada correção aparece na página do país como nota do indicador.
+#
+#   pais: ISO3      (ou lista de ISO3)
+#   indicador: id   (ou indicadores: [id, ...])
+#   ano: AAAA       (ou anos: [de, até], inclusive)
+#   acao: anular    -> apaga os valores (erro da fonte); usa-se o último valor anterior, se ainda estiver na janela
+#         valor     -> substitui por `valor` (obrigatório indicar `fonte`)
+#         aviso     -> mantém o valor oficial, mas assinala-o como duvidoso
+#   motivo: texto curto mostrado no site
+#
+# Antes de acrescentar uma correção: confirmar o problema noutra fonte e preferir `anular` a inventar um valor.
+# Ver docs/revisao_dados_2025.md.
+
+correcoes:
+  # --- erros das fontes ---
+  - pais: KWT
+    indicadores: [credito_privado, credit_gap]
+    anos: [2020, 2026]
+    acao: anular
+    motivo: "quebra de série no Banco Mundial (92% do PIB em 2019 → 6% em 2020), incompatível com os dados do banco central do Kuwait"
+  - pais: BLR
+    indicador: neet
+    ano: 2024
+    acao: anular
+    motivo: "65,7% em 2024 contra 5–8% em todos os anos anteriores: erro da série do Banco Mundial/OIT"
+  - pais: PHL
+    indicador: neet
+    ano: 2023
+    acao: anular
+    motivo: "3% em 2023 entre 13% (2022) e 16% (2024): quebra do inquérito"
+  - pais: FJI
+    indicador: movel
+    anos: [2023, 2024]
+    acao: anular
+    motivo: "361 e 574 assinaturas por 100 habitantes (≈110 nos anos anteriores): erro da fonte"
+
+  # --- projeções da ONU impossíveis ---
+  - pais: UKR
+    indicador: saldo_migratorio
+    anos: [2024, 2025]
+    acao: anular
+    motivo: "projeção da ONU (WPP 2024) de regresso maciço de refugiados (+3 a +4% da população por ano) que não aconteceu"
+  - pais: CUB
+    indicador: saldo_migratorio
+    anos: [2022, 2025]
+    acao: anular
+    motivo: "série modelada da ONU (−0,2% por ano) que ignora o êxodo de 2022–2024, estimado em mais de 1 milhão de pessoas"
+
+  # --- dados oficiais duvidosos, sem alternativa fiável: ficam com aviso ---
+  - pais: VEN
+    indicadores: [homicidios, subnutricao]
+    anos: [2019, 2025]
+    acao: aviso
+    motivo: "números oficiais com quedas muito rápidas que fontes independentes não confirmam"
+  - pais: NER
+    indicador: inflacao_ipc
+    ano: 2025
+    acao: aviso
+    motivo: "deflação de 4,7% (FMI WEO) a seguir a 9% em 2024; a confirmar com o instituto de estatística do Níger"
+  - pais: IND
+    indicador: gini
+    anos: [2015, 2025]
+    acao: aviso
+    motivo: "Gini calculado sobre o consumo e não sobre o rendimento: subestima a desigualdade face aos outros países"
+  - pais: SLV
+    indicador: servico_divida
+    anos: [2023, 2025]
+    acao: aviso
+    motivo: "inclui recompras antecipadas de obrigações (gestão de passivos), não só pagamentos devidos"
+  - pais: KAZ
+    indicador: servico_divida
+    anos: [2015, 2025]
+    acao: aviso
+    motivo: "inclui dívida entre empresas do mesmo grupo (petrolíferas), que não pesa sobre o Estado"
+  - pais: BHR
+    indicador: combustiveis_exportacoes
+    anos: [2021, 2024]
+    acao: anular
+    motivo: "≈0% desde 2021 contra 45–53% antes, num país exportador de petróleo: falha de registo da fonte"
+  - pais: LAO
+    indicador: combustiveis_exportacoes
+    ano: 2023
+    acao: anular
+    motivo: "1,8% em 2023 contra ~25% nos anos anteriores: quebra de série da fonte"
+  - pais: NER
+    indicador: combustiveis_exportacoes
+    ano: 2024
+    acao: aviso
+    motivo: "88% em 2024 contra 18–33% antes; coincide com o início da exportação de crude pelo oleoduto do Benim, mas o salto está por confirmar"
+  - pais: [GNQ, TCD]
+    indicador: capital_bancario
+    ano: 2023
+    acao: aviso
+    motivo: "capital bancário negativo em 2023: possível, se houver bancos insolventes, mas por confirmar"
+  - pais: [ETH, GHA, LBN]
+    indicador: servico_divida
+    anos: [2023, 2025]
+    acao: aviso
+    motivo: "o serviço da dívida é baixo porque o país deixou de pagar parte da dívida, não porque a dívida pese pouco"
+  - pais: HTI
+    indicadores: [divida_externa, credito_privado]
+    ano: 2025
+    acao: aviso
+    motivo: "queda brusca em 2025, em plena crise de segurança; causa por confirmar"
+  - pais: AND
+    indicador: matricula_superior
+    ano: 2024
+    acao: aviso
+    motivo: "salto de 16% para 68% de um ano para o outro: provável mudança de método da fonte"

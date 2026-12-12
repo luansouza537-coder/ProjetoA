@@ -3,7 +3,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Crítico (2+ vetos) · Score: 27,4/100 · Fit share: 66% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.1 · Classificação: Crítico (2+ vetos) · Score: 27,4/100 · Fit share: 61% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 18,7 · máximo 51,3 (informativos)
@@ -108,7 +108,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,31 | 2025 | Observado | 0,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 42,90 | 2024 | Observado | 0,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 57,37 | 2023 | Observado | 0,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
-| Saúde e alimentação › Esperança de vida à nascença (anos) | 66,52 | 2024 | Observado | 10,1 | 15% × 30% | Banco Mundial WDI (SP.DYN.LE00.IN) |
+| Saúde e alimentação › Esperança de vida à nascença (anos) | 66,52 | 2024 | Projeção | 10,1 | 15% × 30% | Banco Mundial WDI (SP.DYN.LE00.IN) |
 | Saúde e alimentação › Subnutrição (% da população) | 10,90 | 2021 | Excluído | — | 15% × 20% | Fora da janela de idade (4 anos > 3) |
 | Educação (Matrícula + LAYS) › Matrícula no ensino superior (%) | 15,86 | 2015 | Excluído | — | 10% × 40% | Fora da janela de idade (10 anos > 3) |
 | Educação (Matrícula + LAYS) › LAYS (anos; provisório) | 4,30 | 2020 | Observado | 0,0 | 10% × 20% | Banco Mundial WDI (HD.HCI.LAYS) |
@@ -153,9 +153,9 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Taxa de fecundidade total | 4,26 | 2024 | Observado | 0,0 | 35% | Banco Mundial WDI (SP.DYN.TFRT.IN) |
-| População com 65+ anos (% do total) | 3,39 | 2025 | Observado | 100,0 | 35% | Banco Mundial WDI (SP.POP.65UP.TO.ZS) |
-| Saldo migratório (% pop./ano) | 0,56 | 2025 | Derivado (método) | 100,0 | 15% | Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL); Migração líquida / população |
+| Taxa de fecundidade total | 4,26 | 2024 | Projeção | 0,0 | 35% | Banco Mundial WDI (SP.DYN.TFRT.IN) |
+| População com 65+ anos (% do total) | 3,39 | 2025 | Projeção | 100,0 | 35% | Banco Mundial WDI (SP.POP.65UP.TO.ZS) |
+| Saldo migratório (% pop./ano) | 0,56 | 2025 | Projeção | 100,0 | 15% | Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL); Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024) |
 | Emigração de qualificados (%) | — | — | Excluído | — | 15% | Sem dados |
 
 ### H. Liberdades e direitos

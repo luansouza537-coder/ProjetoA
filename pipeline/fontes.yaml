@@ -12,6 +12,9 @@
 
 anos: [2000, 2026]
 projecao_desde: 2026        # valores do FMI deste ano em diante entram como Projeção
+# Por indicador, `projecao_desde: ANO` marca como Projeção os valores desse ano em diante (revisão de 2026):
+# o Banco Mundial preenche a demografia recente com as projeções da ONU (World Population Prospects 2024,
+# estimativas só até 2023) sem as distinguir dos dados medidos.
 
 indicadores:
   # A — Atividade
@@ -80,7 +83,7 @@ indicadores:
   protecao_social:      {fonte: owid, codigo: share-covered-by-one-social-protection-benefit, coluna: _1_3_1__si_cov_benfts__both_sexes, nome_fonte: "OIT (ODS 1.3.1) via Our World in Data", tipo: substituicao, nota: "População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB"}
   idh_d:                {fonte: owid, codigo: inequality-adjusted-human-development-index, coluna: ihdi, nome_fonte: "PNUD via Our World in Data"}
   ituc:                 {fonte: owid, codigo: level-of-national-compliance-with-labor-rights, coluna: _8_8_2__sl_lbr_ntlcpl, nome_fonte: "OIT (ODS 8.8.2) via Our World in Data", tipo: substituicao, nota: "Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"}
-  esperanca_vida:       {fonte: wb, codigo: SP.DYN.LE00.IN}
+  esperanca_vida:       {fonte: wb, codigo: SP.DYN.LE00.IN, projecao_desde: 2024}
   homicidios:           {fonte: wb, codigo: VC.IHR.PSRC.P5}
   # v7.1
   anos_escolaridade:    {fonte: owid, codigo: expected-years-of-schooling, coluna: eys__sex_total, nome_fonte: "PNUD via Our World in Data"}
@@ -96,16 +99,26 @@ indicadores:
   mulheres_poder:       {fonte: owid, codigo: women-political-empowerment-index, coluna: wom_emp_vdem__estimate_best, escala: 100, nome_fonte: "V-Dem via Our World in Data", nota: "Empoderamento político das mulheres (V-Dem, 0–1) × 100"}
   regime:               {fonte: owid, codigo: political-regime, coluna: regime_row_owid, mapa: {"Closed autocracy": 0, "Electoral autocracy": 1, "Electoral democracy": 2, "Liberal democracy": 3}, nome_fonte: "Regimes of the World (V-Dem) via Our World in Data", nota: "0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal"}
   # G — Demografia
-  tfr:                  {fonte: wb, codigo: SP.DYN.TFRT.IN}
-  dependencia_idosos:   {fonte: wb, codigo: SP.POP.65UP.TO.ZS}
-  saldo_migratorio:     {derivado: migracao, series: {netm: {fonte: wb, codigo: SM.POP.NETM}, pop: {fonte: wb, codigo: SP.POP.TOTL}}, tipo: metodo, nota: "Migração líquida / população"}
+  tfr:                  {fonte: wb, codigo: SP.DYN.TFRT.IN, projecao_desde: 2024}
+  dependencia_idosos:   {fonte: wb, codigo: SP.POP.65UP.TO.ZS, projecao_desde: 2024}
+  saldo_migratorio:     {derivado: migracao, series: {netm: {fonte: wb, codigo: SM.POP.NETM}, pop: {fonte: wb, codigo: SP.POP.TOTL}}, tipo: metodo, nota: "Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)", projecao_desde: 2024}
 
 # Perfis de aplicabilidade (provisórios). Os restantes países são P4.
 perfis:
-  P1: [USA, GBR, JPN, CHN, CAN, AUS, NZL, CHE, SWE, NOR, KOR,
+  P1: [USA, GBR, JPN, CHN, CAN, AUS, NZL, CHE, SWE, NOR, KOR, CZE,
        AUT, BEL, HRV, CYP, EST, FIN, FRA, DEU, GRC, IRL, ITA, LVA, LTU, LUX, MLT, NLD, PRT, SVK, SVN, ESP]
   P2: [AUT, BEL, HRV, CYP, EST, FIN, FRA, DEU, GRC, IRL, ITA, LVA, LTU, LUX, MLT, NLD, PRT, SVK, SVN, ESP,
-       ECU, SLV, PAN, MNE, XKX, TLS, FSM, MHL, PLW]
+       ECU, SLV, PAN, MNE, XKX, TLS, FSM, MHL, PLW,
+       # revisão de 2026: uniões monetárias e economias que usam a moeda de outro país (estavam no P4 por omissão)
+       BEN, BFA, CIV, GNB, MLI, NER, SEN, TGO,          # UEMOA (franco CFA da África Ocidental)
+       CMR, CAF, TCD, COG, GNQ, GAB,                    # CEMAC (franco CFA da África Central)
+       ATG, DMA, GRD, KNA, LCA, VCT,                    # ECCU (dólar das Caraíbas Orientais)
+       AND, MCO, SMR, MAF,                              # euro
+       LIE,                                             # franco suíço
+       KIR, TUV, NRU,                                   # dólar australiano
+       TCA, VGB, PRI, GUM, ASM, VIR, MNP,               # dólar americano
+       CUW, SXM,                                        # união monetária de Curaçau e São Martinho
+       IMN, CHI, FRO, GRL]                              # libra / coroa dinamarquesa (sem política monetária)
   P3: [IRL, LUX, MLT, CYP, SGP, HKG]
 
 # Rendimento (Banco Mundial) -> grupo do método

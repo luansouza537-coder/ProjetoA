@@ -1,10 +1,10 @@
 # Cobertura dos dados — 2025
 
-**217 países e territórios** na base do Banco Mundial (inclui os 193 Estados-membros da ONU). **187 classificados**, **30 sem dados suficientes**.
+**217 países e territórios** na base do Banco Mundial (inclui os 193 Estados-membros da ONU). **188 classificados**, **29 sem dados suficientes**.
 
 Fora da base: Taiwan, Vaticano, Ilhas Cook, Niuê, Sara Ocidental — o Banco Mundial não os cobre; só com dados manuais.
 
-Dados usados (fit share) nos classificados: mínimo 52%, mediana 82%, máximo 88%. 11% do peso do método (v7.1) ainda não tem fonte automática.
+Dados usados (fit share) nos classificados: mínimo 41%, mediana 77%, máximo 83%. 11% do peso do método (v7.1) ainda não tem fonte automática.
 
 ## Países sem classificação
 
@@ -27,7 +27,6 @@ Dados usados (fit share) nos classificados: mínimo 52%, mediana 82%, máximo 88
 | Ilhas Virgens dos EUA | 23 | só 3 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E, F1 |
 | Ilhas do Canal | 12 | só 2 blocos com ≥ 50% dos dados (mínimo 5); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | Kosovo | 43 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | B, C, D, E, F1 |
-| Listenstaine | 30 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E |
 | Mónaco | 26 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
 | Nauru | 33 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
 | Nova Caledónia | 28 | só 3 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E, F1 |
@@ -45,9 +44,12 @@ Dados usados (fit share) nos classificados: mínimo 52%, mediana 82%, máximo 88
 
 | País | Indicadores | Fit share |
 |---|---|---|
-| Tuvalu | 40 | 52% |
-| Porto Rico | 36 | 54% |
-| Aruba | 36 | 55% |
+| Listenstaine | 30 | 41% |
+| Aruba | 36 | 50% |
+| Tuvalu | 40 | 50% |
+| Micronésia | 46 | 52% |
+| Porto Rico | 36 | 53% |
+| São Cristóvão e Neves | 45 | 55% |
 
 ## Cobertura por indicador (72 automáticos)
 
@@ -83,8 +85,8 @@ Países com dado próprio (de 217), quantos têm o último dado com 5 ou mais an
 | fbkf | 180 | 83% | 10 |  |
 | cpi | 181 | 83% | 2 |  |
 | suicidio | 185 | 85% | 0 |  |
-| credito_privado | 186 | 86% | 20 |  |
-| credit_gap | 186 | 86% | 21 |  |
+| credito_privado | 186 | 86% | 21 |  |
+| credit_gap | 186 | 86% | 22 |  |
 | participacao_feminina | 186 | 86% | 0 | 31 |
 | ituc | 186 | 86% | 0 |  |
 | emprego_agricultura | 187 | 86% | 0 |  |
@@ -98,7 +100,7 @@ Países com dado próprio (de 217), quantos têm o último dado com 5 ou mais an
 | conta_corrente | 193 | 89% | 2 |  |
 | remessas | 193 | 89% | 17 |  |
 | oop_saude | 193 | 89% | 0 |  |
-| combustiveis_exportacoes | 193 | 89% | 23 |  |
+| combustiveis_exportacoes | 193 | 89% | 24 |  |
 | spar | 193 | 89% | 0 |  |
 | crescimento_pib | 194 | 89% | 2 |  |
 | inflacao_ipc | 194 | 89% | 2 |  |

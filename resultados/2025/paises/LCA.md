@@ -1,21 +1,21 @@
 # St. Lucia — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
+Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Moderado · Score: 56,2/100 · Fit share: 71% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.1 · Classificação: Moderado · Score: 57,5/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 42,7 · máximo 66,1 (informativos)
+- Limites extremos: mínimo 43,5 · máximo 66,9 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 43,3 | ×0,95 — deteriorando (-6,7 pontos) | 41,2 | 75% | `████████░░░░░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 78,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,6 | 64% | `████████████████░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 70,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 70,0 | 73% | `██████████████░░░░░░` |
 | C Fiscal | 13,0% | 63,2 | ×1,05 — melhorando (+41,4 pontos) | 66,4 | 75% | `█████████████░░░░░░░` |
-| D Setor Externo | 16,0% | 49,2 | ×1,05 — melhorando (+20,6 pontos) | 51,7 | 70% | `██████████░░░░░░░░░░` |
+| D Setor Externo | 16,0% | 61,5 | ×1,05 — melhorando (+32,3 pontos) | 64,6 | 65% | `█████████████░░░░░░░` |
 | E Trabalho e Social | 16,0% | 49,6 | ×1,00 — estável (+2,8 pontos) | 49,6 | 72% | `██████████░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 57,7 | ×0,95 — deteriorando (-16,1 pontos) | 54,8 | 70% | `███████████░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 73,4 | ×1,00 — estável (+4,2 pontos) | 73,4 | 100% | `███████████████░░░░░` |
@@ -29,9 +29,9 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
 | Dívida pública/PIB acima do limiar e crescente | macro | 76,8 | 70,0 | Não | ⚠ | Limiar: threshold fixo (emergente); variação 5 anos -17.1 p.p. |
-| Reservas < 2 meses de importações | macro | 3,0 | 2,0 | Não |  |  |
+| Reservas < 2 meses de importações | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Inflação > 25% ou deflação persistente com recessão | macro | 0,7 | 25,0 | Não |  |  |
-| EMP > 2 dp | macro | — | 2,0 | Não verificável |  | Sem dado válido |
+| EMP > 2 dp | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Serviço da dívida/exportações > 40% | macro | 5,3 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
@@ -57,10 +57,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação IPC (%) | 0,70 | 2025 | Observado | 100,0 | 20% | FMI WEO (PCPIPCH) |
 | Inflação núcleo e expectativas › Inflação núcleo (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Inflação núcleo e expectativas › Expectativas de inflação a 12 meses (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
-| REER — desvio absoluto vs média de 10 anos (%) | 1,67 | 2025 | Derivado (método) | 100,0 | 10% | Banco Mundial WDI (PX.REX.REER); |REER / média dos 10 anos anteriores − 1| |
-| Taxa de juros real ex-post (p.p.) | 3,60 | 2025 | Derivado (substituição) | 100,0 | 10% | Banco Mundial WDI (FR.INR.RINR); Taxa de empréstimo real (deflator do PIB) em vez da taxa de política |
+| REER — desvio absoluto vs média de 10 anos (%) | — | — | Não aplicável | — | 10% | Não aplicável pelo perfil |
+| Taxa de juros real ex-post (p.p.) | — | — | Não aplicável | — | 10% | Não aplicável pelo perfil |
 | NPLs (% crédito) | 8,51 | 2025 | Observado | 0,0 | 15% | Banco Mundial WDI (FB.AST.NPER.ZS) |
-| EMP (dp) | — | — | Excluído | — | 20% | Sem dados |
+| EMP (dp) | — | — | Não aplicável | — | 20% | Não aplicável pelo perfil |
 | Endividamento privado › Crédito ao setor privado (% PIB) | 51,74 | 2025 | Observado | 100,0 | 15% × 60% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
 | Endividamento privado › Dívida das famílias (% PIB) | — | — | Excluído | — | 15% × 40% | Sem dados |
 
@@ -82,7 +82,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 |---|---|---|---|---|---|---|
 | Balança comercial (% PIB) | — | — | Excluído | — | 4% | Sem dados |
 | Conta corrente (% PIB) | -5,20 | 2025 | Observado | 0,0 | 10% | FMI WEO (BCA_NGDPD) |
-| Reservas brutas (meses de importações) | 2,99 | 2025 | Observado | 0,0 | 13% | Banco Mundial WDI (FI.RES.TOTL.MO) |
+| Reservas brutas (meses de importações) | — | — | Não aplicável | — | 13% | Não aplicável pelo perfil |
 | Dívida externa (% PIB; líquida em P1/P3) | 52,18 | 2025 | Derivado (substituição) | 0,0 | 10% | Banco Mundial WDI (DT.DOD.DECT.GN.ZS); Em % do RNB, não do PIB |
 | Serviço da dívida externa (% exportações) | 5,31 | 2025 | Observado | 100,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
 | Basic Balance (CC + IED líquido, % PIB) | 1,40 | 2025 | Derivado (método) | 100,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
@@ -106,7 +106,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,60 | 2025 | Observado | 50,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 15,80 | 2024 | Observado | 96,8 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 37,14 | 2023 | Observado | 14,3 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
-| Saúde e alimentação › Esperança de vida à nascença (anos) | 72,85 | 2024 | Observado | 52,3 | 15% × 30% | Banco Mundial WDI (SP.DYN.LE00.IN) |
+| Saúde e alimentação › Esperança de vida à nascença (anos) | 72,85 | 2024 | Projeção | 52,3 | 15% × 30% | Banco Mundial WDI (SP.DYN.LE00.IN) |
 | Saúde e alimentação › Subnutrição (% da população) | — | — | Excluído | — | 15% × 20% | Sem dados |
 | Educação (Matrícula + LAYS) › Matrícula no ensino superior (%) | 15,04 | 2023 | Observado | 0,0 | 10% × 40% | Banco Mundial WDI (SE.TER.ENRR) |
 | Educação (Matrícula + LAYS) › LAYS (anos; provisório) | 8,48 | 2020 | Observado | 62,0 | 10% × 20% | Banco Mundial WDI (HD.HCI.LAYS) |
@@ -151,9 +151,9 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Taxa de fecundidade total | 1,39 | 2024 | Observado | 0,0 | 35% | Banco Mundial WDI (SP.DYN.TFRT.IN) |
-| População com 65+ anos (% do total) | 9,96 | 2025 | Observado | 57,7 | 35% | Banco Mundial WDI (SP.POP.65UP.TO.ZS) |
-| Saldo migratório (% pop./ano) | -0,01 | 2025 | Derivado (método) | 100,0 | 15% | Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL); Migração líquida / população |
+| Taxa de fecundidade total | 1,39 | 2024 | Projeção | 0,0 | 35% | Banco Mundial WDI (SP.DYN.TFRT.IN) |
+| População com 65+ anos (% do total) | 9,96 | 2025 | Projeção | 57,7 | 35% | Banco Mundial WDI (SP.POP.65UP.TO.ZS) |
+| Saldo migratório (% pop./ano) | -0,01 | 2025 | Projeção | 100,0 | 15% | Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL); Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024) |
 | Emigração de qualificados (%) | — | — | Excluído | — | 15% | Sem dados |
 
 ### H. Liberdades e direitos

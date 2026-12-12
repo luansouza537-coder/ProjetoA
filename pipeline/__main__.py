@@ -5,6 +5,7 @@
     python -m pipeline correr --ano 2025      # monta os ficheiros de todos os países e corre o motor
     python -m pipeline correr --ano 2025 --paises BRA MEX PRT
     python -m pipeline backtest --de 2005 --ate 2021   # o score antecipa as crises seguintes?
+    python -m pipeline validar --ano 2025     # procura dados impossíveis, quebras de série e fontes contraditórias
     python -m pipeline site                   # gera o site estático em site/ (publicado pela Vercel)
 """
 from __future__ import annotations
@@ -21,7 +22,7 @@ from motor.motor import classificar
 from motor.relatorio import gerar_markdown, n
 
 from .baixar import baixar_paises, baixar_serie, chave, series_necessarias
-from .montar import montar_ano, series_do_indicador
+from .montar import calcular_finais, montar_ano
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CACHE = RAIZ / "cache"
@@ -99,6 +100,12 @@ def _ranking_md(linhas, ano, cfg):
     return "\n".join(out) + "\n"
 
 
+def carregar_correcoes(raiz: pathlib.Path = RAIZ) -> list[dict]:
+    """Correções manuais aos dados das fontes (dados/correcoes.yaml), revistas pelo analista."""
+    f = raiz / "dados" / "correcoes.yaml"
+    return (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("correcoes") or [] if f.exists() else []
+
+
 def carregar_eventos() -> dict:
     """Eventos automáticos (dados/eventos_auto.yaml) com as declarações manuais (dados/eventos.yaml) por cima."""
     def ler(f):
@@ -140,7 +147,7 @@ def correr(ano: int, config: str, apenas: list[str] | None, forcar: bool):
     if apenas:
         paises = [p for p in paises if p["iso3"] in apenas]
     isos = {p["iso3"] for p in baixar_paises(CACHE)}
-    finais = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in fontes["indicadores"].items()}
+    finais = calcular_finais(fontes, brutos, isos, carregar_correcoes())
     eventos = carregar_eventos()
 
     pasta_dados = RAIZ / "dados" / "auto" / str(ano)
@@ -163,13 +170,26 @@ def correr(ano: int, config: str, apenas: list[str] | None, forcar: bool):
     print(f"{len(linhas)} países · resultados em {pasta_res}")
 
 
+def validar(ano: int) -> int:
+    from .validar import validar as _validar
+    fontes, paises, brutos = _carregar()
+    isos = {p["iso3"] for p in paises}
+    finais = calcular_finais(fontes, brutos, isos, carregar_correcoes())
+    md, novas = _validar(RAIZ, finais, isos, ano, carregar_eventos(), {p["iso3"]: p["nome"] for p in paises})
+    destino = RAIZ / "resultados" / str(ano) / "validacao.md"
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    destino.write_text(md, encoding="utf-8")
+    print(f"Validação em {destino}: {novas} anomalia(s) por rever")
+    return 1 if novas else 0
+
+
 def backtest(de: int, ate: int, config: str, horizonte: int):
     from . import backtest as bt
     cfg = carregar_config(config)
     cfg["monte_carlo"]["ativo"] = False                 # só o score central interessa aqui (e é muito mais rápido)
     fontes, paises, brutos = _carregar()
     isos = {p["iso3"] for p in paises}
-    finais = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in fontes["indicadores"].items()}
+    finais = calcular_finais(fontes, brutos, isos, carregar_correcoes())
     crises = bt.ler_crises(RAIZ / "resultados" / "crises.csv")
     anos = list(range(de, ate + 1))
     linhas = bt.painel(paises, anos, finais, fontes, carregar_eventos(), cfg, montar_ano, crises, horizonte)
@@ -203,6 +223,8 @@ def main(argv=None):
     k = sub.add_parser("cobertura", help="relatório de cobertura dos dados (depois de `correr`)")
     k.add_argument("--ano", type=int, required=True)
     k.add_argument("--config", default=str(RAIZ / "config" / CONFIG_PADRAO))
+    v = sub.add_parser("validar", help="validação automática dos dados (falha se houver anomalias por rever)")
+    v.add_argument("--ano", type=int, required=True)
     w = sub.add_parser("site", help="gerar o site estático (pasta site/)")
     w.add_argument("--ano", type=int, help="ano dos resultados (por omissão o mais recente)")
     w.add_argument("--sem-historico", action="store_true", help="não recalcular resultados/historico.csv")
@@ -225,6 +247,8 @@ def main(argv=None):
         print(f"Site em {gerar(RAIZ, ano)}")
     elif a.cmd == "backtest":
         backtest(a.de, a.ate, a.config, a.horizonte)
+    elif a.cmd == "validar":
+        return validar(a.ano)
     elif a.cmd == "eventos":
         gerar_eventos(a.forcar)
     else:

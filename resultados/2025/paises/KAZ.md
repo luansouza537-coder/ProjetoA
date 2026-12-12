@@ -3,10 +3,10 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Intermédio (1 veto macro) · Score: 60,9/100 · Fit share: 86% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.1 · Classificação: Intermédio (1 veto macro) · Score: 61,0/100 · Fit share: 81% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 53,8 · máximo 66,2 (informativos)
+- Limites extremos: mínimo 53,9 · máximo 66,3 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 63,5 | ×1,05 — melhorando (+6,0 pontos) | 66,7 | 70% | `█████████████░░░░░░░` |
 | C Fiscal | 13,0% | 73,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,8 | 94% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 50,5 | ×1,00 — estável (+4,5 pontos) | 50,5 | 100% | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 86,5 | ×1,00 — estável (+0,2 pontos) | 86,5 | 80% | `█████████████████░░░` |
+| E Trabalho e Social | 16,0% | 87,2 | ×1,00 — estável (+0,2 pontos) | 87,2 | 80% | `█████████████████░░░` |
 | F1 Capacidade Estatal | 7,0% | 78,4 | ×1,05 — melhorando (+46,4 pontos) | 82,3 | 70% | `████████████████░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 24,1 | ×1,05 — melhorando (+5,9 pontos) | 25,3 | 100% | `█████░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 68,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 68,3 | 85% | `██████████████░░░░░░` |
@@ -84,11 +84,11 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Conta corrente (% PIB) | -4,10 | 2025 | Observado | 30,0 | 10% | FMI WEO (BCA_NGDPD) |
 | Reservas brutas (meses de importações) | 7,39 | 2025 | Observado | 100,0 | 13% | Banco Mundial WDI (FI.RES.TOTL.MO) |
 | Dívida externa (% PIB; líquida em P1/P3) | 64,45 | 2025 | Derivado (substituição) | 0,0 | 10% | Banco Mundial WDI (DT.DOD.DECT.GN.ZS); Em % do RNB, não do PIB |
-| Serviço da dívida externa (% exportações) | 64,22 | 2025 | Observado | 0,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
+| Serviço da dívida externa (% exportações) | 64,22 | 2025 | Observado | 0,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS); Aviso: inclui dívida entre empresas do mesmo grupo (petrolíferas), que não pesa sobre o Estado |
 | Basic Balance (CC + IED líquido, % PIB) | -4,55 | 2025 | Derivado (método) | 0,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
 | Remessas (% PIB) | 0,08 | 2025 | Observado | 100,0 | 5% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |
-| Dependência de importação de cereais (%) | 19,42 | 2024 | Derivado (método) | 100,0 | 8% | Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production); FAO: importações / (produção + importações − exportações) de cereais, em % |
+| Dependência de importação de cereais (%) | 11,98 | 2024 | Derivado (método) | 100,0 | 8% | Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production); FAO: importações / (produção + importações − exportações) de cereais, em % |
 | Dependência de importação de energia líquida (%; exportador ≤ 0) | -112,41 | 2024 | Observado | 100,0 | 8% | Banco Mundial WDI (EG.IMP.CONS.ZS) |
 | Combustíveis (% das exportações de bens) | 54,51 | 2025 | Observado | 13,7 | 8% | Banco Mundial WDI (TX.VAL.FUEL.ZS.UN) |
 | Dívida externa de curto prazo (% das reservas) | 42,78 | 2024 | Observado | 81,7 | 6% | Banco Mundial WDI (DT.DOD.DSTC.IR.ZS) |
@@ -99,14 +99,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 4,77 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
 | Desemprego + Informalidade + NEET › Informalidade (%) | 24,79 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
-| Desemprego + Informalidade + NEET › NEET (%) | 23,33 | 2025 | Triangulado | 11,1 | 20% × 20% | Imputação prudente: percentil 25 de 11 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016) |
+| Desemprego + Informalidade + NEET › NEET (%) | 21,03 | 2025 | Triangulado | 26,5 | 20% × 20% | Imputação prudente: percentil 25 de 11 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,29 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,00 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,78 | 2025 | Observado | 100,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 7,40 | 2024 | Observado | 100,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 27,64 | 2023 | Observado | 61,8 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
-| Saúde e alimentação › Esperança de vida à nascença (anos) | 74,53 | 2024 | Observado | 63,5 | 15% × 30% | Banco Mundial WDI (SP.DYN.LE00.IN) |
+| Saúde e alimentação › Esperança de vida à nascença (anos) | 74,53 | 2024 | Projeção | 63,5 | 15% × 30% | Banco Mundial WDI (SP.DYN.LE00.IN) |
 | Saúde e alimentação › Subnutrição (% da população) | 2,50 | 2024 | Observado | 100,0 | 15% × 20% | FAO via Banco Mundial (SN.ITK.DEFC.ZS); A FAO publica «< 2,5%» como 2,5 |
 | Educação (Matrícula + LAYS) › Matrícula no ensino superior (%) | 52,86 | 2025 | Observado | 100,0 | 10% × 40% | Banco Mundial WDI (SE.TER.ENRR) |
 | Educação (Matrícula + LAYS) › LAYS (anos; provisório) | 9,13 | 2020 | Observado | 78,2 | 10% × 20% | Banco Mundial WDI (HD.HCI.LAYS) |
@@ -151,9 +151,9 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Taxa de fecundidade total | 2,98 | 2024 | Observado | 51,6 | 35% | Banco Mundial WDI (SP.DYN.TFRT.IN) |
-| População com 65+ anos (% do total) | 9,00 | 2025 | Observado | 71,4 | 35% | Banco Mundial WDI (SP.POP.65UP.TO.ZS) |
-| Saldo migratório (% pop./ano) | -0,04 | 2025 | Derivado (método) | 100,0 | 15% | Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL); Migração líquida / população |
+| Taxa de fecundidade total | 2,98 | 2024 | Projeção | 51,6 | 35% | Banco Mundial WDI (SP.DYN.TFRT.IN) |
+| População com 65+ anos (% do total) | 9,00 | 2025 | Projeção | 71,4 | 35% | Banco Mundial WDI (SP.POP.65UP.TO.ZS) |
+| Saldo migratório (% pop./ano) | -0,04 | 2025 | Projeção | 100,0 | 15% | Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL); Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024) |
 | Emigração de qualificados (%) | — | — | Excluído | — | 15% | Sem dados |
 
 ### H. Liberdades e direitos

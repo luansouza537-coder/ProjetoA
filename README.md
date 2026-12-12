@@ -19,7 +19,10 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `dados/eventos_auto.yaml` | Base de eventos gerada (`python -m pipeline eventos`) |
 | `resultados/crises.csv` | Inícios de crise 2000+ (default, bancária, cambial), alvo do backtest |
 | `resultados/` | Resultados do pipeline: ranking, resumo CSV e relatório de cada país |
-| `tests/` | 81 testes (motor, pipeline, correções da auditoria, países âncora sintéticos) |
+| `dados/correcoes.yaml` | Correções manuais aos dados das fontes (anular, substituir ou assinalar), com o motivo |
+| `dados/validacao_revista.yaml` | Anomalias da validação automática já revistas à mão |
+| `pipeline/validacao.yaml` | Regras da validação automática (limites, quebras de série, cruzamento de fontes) |
+| `tests/` | 88 testes (motor, pipeline, correções da auditoria e da revisão de dados, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
 
 ## Instalação
@@ -57,6 +60,7 @@ python -m pipeline eventos                      # base de eventos: defaults, con
 python -m pipeline correr --ano 2025            # todos os países
 python -m pipeline backtest                     # 2005–2021: o score antecipa as crises?
 python -m pipeline cobertura --ano 2025         # que países e indicadores têm dados
+python -m pipeline validar --ano 2025           # dados impossíveis, quebras de série, fontes contraditórias
 python -m pipeline site                         # gera o site estático em site/
 python -m pipeline correr --ano 2025 --paises BRA PRT MEX
 ```
@@ -67,7 +71,8 @@ Limites atuais:
 - Cerca de 11% do peso do método ainda não é automático (SIGI, GRI, PEFA, DSA, emigração de qualificados, salários, entre outros): conta como Excluído e baixa o fit share.
 - Todas as versões partilham `pipeline/fontes.yaml`; cada configuração lista em `ignorar_dados` os dados que ainda não usava, para os resultados antigos se manterem reprodutíveis. Na v6.9, democracia, liberdades, desigualdade, pobreza e emprego em falta são imputados de forma prudente (pior quartil dos países parecidos, tipo Triangulado).
 - Controlo territorial e capacidade do Estado (funcional / não funcional) não são automáticos: declare-os em `dados/eventos.yaml`.
-- Perfis (P1–P3), acesso a mercado e dívida em moeda estrangeira são atribuídos automaticamente e devem ser revistos.
+- Perfis (P1–P3) e acesso a mercado vêm de listas em `pipeline/fontes.yaml` (revistas em dezembro de 2026; um teste garante que as uniões monetárias estão no P2). A dívida predominantemente em moeda estrangeira ainda não é detetada automaticamente: declare-a em `dados/eventos.yaml`.
+- Antes de publicar, `python -m pipeline validar` tem de passar (a atualização mensal para se não passar). Erros comprovados das fontes vão para `dados/correcoes.yaml`; valores estranhos mas reais vão para `dados/validacao_revista.yaml`. Ver `docs/revisao_dados_2025.md`.
 
 ## Base de eventos
 

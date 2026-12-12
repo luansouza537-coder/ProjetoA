@@ -1,21 +1,21 @@
 # Togo — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Frágil (1 veto macro) · Score: 38,4/100 · Fit share: 73% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.1 · Classificação: Frágil (1 veto macro) · Score: 38,5/100 · Fit share: 72% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 29,0 · máximo 54,7 (informativos)
+- Limites extremos: mínimo 30,1 · máximo 53,4 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 54,6 | ×1,00 — estável (+0,7 pontos) | 54,6 | 95% | `███████████░░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 71,1 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 71,1 | 39% ⚠ Parcial | `██████████████░░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 63,6 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 63,6 | 48% ⚠ Parcial | `█████████████░░░░░░░` |
 | C Fiscal | 13,0% | 35,0 | ×1,05 — melhorando (+16,7 pontos) | 36,8 | 85% | `███████░░░░░░░░░░░░░` |
-| D Setor Externo | 16,0% | 46,7 | ×0,95 — deteriorando (-36,4 pontos) | 44,4 | 57% | `█████████░░░░░░░░░░░` |
+| D Setor Externo | 16,0% | 46,7 | ×0,95 — deteriorando (-36,4 pontos) | 44,4 | 66% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 40,5 | ×1,05 — melhorando (+11,0 pontos) | 42,6 | 71% | `█████████░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 28,0 | ×1,05 — melhorando (+9,4 pontos) | 29,4 | 60% | `██████░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 4,4 | ×1,00 — estável (+1,7 pontos) | 4,4 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -29,9 +29,9 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
 | Dívida pública/PIB acima do limiar e crescente | macro | 64,9 | 55,0 | **Sim** |  | Limiar: threshold fixo (fronteira); variação 5 anos +3.5 p.p. |
-| Reservas < 2 meses de importações | macro | — | 2,0 | Não verificável |  | Sem dado válido |
+| Reservas < 2 meses de importações | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Inflação > 25% ou deflação persistente com recessão | macro | 0,4 | 25,0 | Não |  |  |
-| EMP > 2 dp | macro | — | 2,0 | Não verificável |  | Sem dado válido |
+| EMP > 2 dp | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Serviço da dívida/exportações > 40% | macro | 22,2 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | baixa_intensidade | guerra (≥1.000 mortes/ano) ou controlo territorial | Não | ⚠ | Conflito de baixa intensidade (UCDP 25–999): alerta qualitativo |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
@@ -57,10 +57,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação IPC (%) | 0,40 | 2025 | Observado | 100,0 | 20% | FMI WEO (PCPIPCH) |
 | Inflação núcleo e expectativas › Inflação núcleo (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Inflação núcleo e expectativas › Expectativas de inflação a 12 meses (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
-| REER — desvio absoluto vs média de 10 anos (%) | 10,54 | 2025 | Derivado (método) | 97,3 | 10% | Banco Mundial WDI (PX.REX.REER); |REER / média dos 10 anos anteriores − 1| |
-| Taxa de juros real ex-post (p.p.) | 3,78 | 2016 | Excluído | — | 10% | Fora da janela de idade (9 anos > 2) |
+| REER — desvio absoluto vs média de 10 anos (%) | — | — | Não aplicável | — | 10% | Não aplicável pelo perfil |
+| Taxa de juros real ex-post (p.p.) | — | — | Não aplicável | — | 10% | Não aplicável pelo perfil |
 | NPLs (% crédito) | — | — | Excluído | — | 15% | Sem dados |
-| EMP (dp) | — | — | Excluído | — | 20% | Sem dados |
+| EMP (dp) | — | — | Não aplicável | — | 20% | Não aplicável pelo perfil |
 | Endividamento privado › Crédito ao setor privado (% PIB) | 23,00 | 2025 | Observado | 15,0 | 15% × 60% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
 | Endividamento privado › Dívida das famílias (% PIB) | — | — | Excluído | — | 15% × 40% | Sem dados |
 
@@ -82,7 +82,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 |---|---|---|---|---|---|---|
 | Balança comercial (% PIB) | -10,77 | 2023 | Observado | 0,0 | 4% | Banco Mundial WDI (NE.RSB.GNFS.ZS) |
 | Conta corrente (% PIB) | -2,80 | 2025 | Observado | 73,3 | 10% | FMI WEO (BCA_NGDPD) |
-| Reservas brutas (meses de importações) | — | — | Excluído | — | 13% | Derivado sem entradas: reservas_brutas, importacoes_bs |
+| Reservas brutas (meses de importações) | — | — | Não aplicável | — | 13% | Não aplicável pelo perfil |
 | Dívida externa (% PIB; líquida em P1/P3) | 47,44 | 2025 | Derivado (substituição) | 12,8 | 10% | Banco Mundial WDI (DT.DOD.DECT.GN.ZS); Em % do RNB, não do PIB |
 | Serviço da dívida externa (% exportações) | 22,18 | 2025 | Observado | 28,2 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
 | Basic Balance (CC + IED líquido, % PIB) | -2,09 | 2020 | Excluído | — | 8% | Fora da janela de idade (5 anos > 2) |
@@ -106,7 +106,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,38 | 2025 | Observado | 0,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 34,80 | 2024 | Observado | 20,8 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 64,34 | 2023 | Observado | 0,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
-| Saúde e alimentação › Esperança de vida à nascença (anos) | 62,94 | 2024 | Observado | 0,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.LE00.IN) |
+| Saúde e alimentação › Esperança de vida à nascença (anos) | 62,94 | 2024 | Projeção | 0,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.LE00.IN) |
 | Saúde e alimentação › Subnutrição (% da população) | 10,20 | 2024 | Observado | 30,0 | 15% × 20% | FAO via Banco Mundial (SN.ITK.DEFC.ZS); A FAO publica «< 2,5%» como 2,5 |
 | Educação (Matrícula + LAYS) › Matrícula no ensino superior (%) | 14,90 | 2020 | Excluído | — | 10% × 40% | Fora da janela de idade (5 anos > 3) |
 | Educação (Matrícula + LAYS) › LAYS (anos; provisório) | 5,97 | 2020 | Observado | 0,0 | 10% × 20% | Banco Mundial WDI (HD.HCI.LAYS) |
@@ -151,9 +151,9 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Taxa de fecundidade total | 4,12 | 2024 | Observado | 0,0 | 35% | Banco Mundial WDI (SP.DYN.TFRT.IN) |
-| População com 65+ anos (% do total) | 3,48 | 2025 | Observado | 100,0 | 35% | Banco Mundial WDI (SP.POP.65UP.TO.ZS) |
-| Saldo migratório (% pop./ano) | -0,17 | 2025 | Derivado (método) | 100,0 | 15% | Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL); Migração líquida / população |
+| Taxa de fecundidade total | 4,12 | 2024 | Projeção | 0,0 | 35% | Banco Mundial WDI (SP.DYN.TFRT.IN) |
+| População com 65+ anos (% do total) | 3,48 | 2025 | Projeção | 100,0 | 35% | Banco Mundial WDI (SP.POP.65UP.TO.ZS) |
+| Saldo migratório (% pop./ano) | -0,17 | 2025 | Projeção | 100,0 | 15% | Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL); Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024) |
 | Emigração de qualificados (%) | — | — | Excluído | — | 15% | Sem dados |
 
 ### H. Liberdades e direitos

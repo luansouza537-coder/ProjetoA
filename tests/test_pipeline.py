@@ -195,3 +195,92 @@ def test_owid_chave_distingue_colunas_e_media_de_colunas(monkeypatch):
     monkeypatch.setattr(baixar.urllib.request, "urlopen", lambda pedido, timeout=0: R(texto.encode()))
     d = baixar._baixar_owid({"fonte": "owid", "codigo": "x", "colunas": ["cap_"], "minimo_colunas": 2}, (2000, 2026))
     assert d == {"DNK": {2024: 90.0}}                                   # Chade só tem 1 coluna: fica de fora
+
+
+# ---------------------------------------------------------------- revisão de dados de 2026
+
+def test_dep_cereais_de_grande_exportador_nao_explode():
+    s = {"producao": {2024: 55.65}, "importacoes": {2024: 0.36}, "exportacoes": {2024: 54.41}}   # Ucrânia 2024 (Mt)
+    assert DERIVADOS["dep_cereais"](s)[2024] < 1
+
+
+def test_correcoes_anular_valor_e_aviso():
+    from pipeline.montar import CHAVE_CORRECOES, aplicar_correcoes
+    finais = {"neet": {"BLR": {2022: 5.2, 2024: 65.7}}, "gini": {"IND": {2023: 0.23}}, "movel": {"FJI": {2024: 574.0}}}
+    aplicar_correcoes(finais, [
+        {"pais": "BLR", "indicador": "neet", "ano": 2024, "acao": "anular", "motivo": "erro"},
+        {"pais": ["IND"], "indicador": "gini", "anos": [2015, 2025], "acao": "aviso", "motivo": "consumo"},
+        {"pais": "FJI", "indicador": "movel", "ano": 2024, "acao": "valor", "valor": 110, "motivo": "erro", "fonte": "UIT"},
+    ])
+    assert finais["neet"]["BLR"] == {2022: 5.2}
+    assert finais["gini"]["IND"] == {2023: 0.23} and finais["movel"]["FJI"][2024] == 110
+    assert set(finais[CHAVE_CORRECOES]) == {("BLR", "neet"), ("IND", "gini"), ("FJI", "movel")}
+    with pytest.raises(ValueError):
+        aplicar_correcoes(finais, [{"pais": "BLR", "indicador": "neet", "ano": 2024, "acao": "apagar", "motivo": "x"}])
+
+
+def test_correcao_aparece_na_entrada_e_projecao_da_onu():
+    from pipeline.montar import aplicar_correcoes
+    fontes = {"projecao_desde": 2026, "perfis": {}, "rendimento": {"HIC": "alto"}, "sem_acesso_mercado": [],
+              "indicadores": {"neet": {"fonte": "wb", "codigo": "SL.UEM.NEET.ZS"},
+                              "tfr": {"fonte": "wb", "codigo": "SP.DYN.TFRT.IN", "projecao_desde": 2024}}}
+    finais = aplicar_correcoes({"neet": {"BLR": {2022: 5.2, 2024: 65.7}}, "tfr": {"BLR": {2023: 1.4, 2025: 1.3}}},
+                               [{"pais": "BLR", "indicador": "neet", "ano": 2024, "acao": "anular", "motivo": "erro"}])
+    meta = {"iso3": "BLR", "nome": "Belarus", "regiao": "ECS", "rendimento": "HIC", "emprego": "IBRD"}
+    meta["emprestimo"] = "IBRD"
+    e = montar_pais(meta, 2025, finais, fontes, {})
+    assert e["dados"]["neet"]["valor"] == 5.2 and "anulados" in e["dados"]["neet"]["correcao"]
+    assert e["dados"]["tfr"]["tipo"] == "projecao"
+
+
+def test_coligacao_que_combate_no_estrangeiro_nao_tem_conflito_no_pais(tmp_path):
+    import csv as _csv
+    import io as _io
+    import zipfile as _zip
+    from pipeline.eventos import ler_conflitos
+    campos = ["year", "intensity_level", "type_of_conflict", "location", "side_a", "side_b"]
+    linhas = [
+        {"year": "2025", "intensity_level": "1", "type_of_conflict": "2",
+         "location": "United Kingdom, United States of America, Yemen (North Yemen)",
+         "side_a": "Government of United Kingdom, Government of United States of America",
+         "side_b": "Government of Yemen (North Yemen)"},
+        {"year": "2025", "intensity_level": "2", "type_of_conflict": "2", "location": "Iran, Israel",
+         "side_a": "Government of Iran", "side_b": "Government of Israel"},
+    ]
+    buf = _io.StringIO()
+    w = _csv.DictWriter(buf, fieldnames=campos)
+    w.writeheader()
+    w.writerows(linhas)
+    z = tmp_path / "ucdp.zip"
+    with _zip.ZipFile(z, "w") as zf:
+        zf.writestr("ucdp.csv", buf.getvalue())
+    nomes = {"united kingdom": "GBR", "iran": "IRN", "israel": "ISR"}
+    dentro, _, fora = ler_conflitos(z, nomes)
+    assert dentro["YEM"][2025] == "baixa_intensidade" and "USA" not in dentro and "GBR" not in dentro
+    assert fora["USA"][2025] == fora["GBR"][2025] == "baixa_intensidade"
+    assert dentro["IRN"][2025] == dentro["ISR"][2025] == "guerra"
+
+
+def test_unioes_monetarias_estao_no_perfil_p2():
+    p2 = set(FONTES["perfis"]["P2"])
+    uemoa, cemac, eccu = {"BEN", "BFA", "CIV", "GNB", "MLI", "NER", "SEN", "TGO"}, \
+        {"CMR", "CAF", "TCD", "COG", "GNQ", "GAB"}, {"ATG", "DMA", "GRD", "KNA", "LCA", "VCT"}
+    euro = {"AUT", "BEL", "HRV", "CYP", "EST", "FIN", "FRA", "DEU", "GRC", "IRL", "ITA", "LVA", "LTU", "LUX", "MLT",
+            "NLD", "PRT", "SVK", "SVN", "ESP", "AND", "MCO", "SMR", "MNE", "XKX"}
+    dolar = {"ECU", "SLV", "PAN", "TLS", "FSM", "MHL", "PLW", "PRI"}
+    assert uemoa | cemac | eccu | euro | dolar <= p2
+
+
+def test_validacao_apanha_limite_e_quebra():
+    from pipeline.validar import anomalias
+    finais = {"neet": {"BLR": {2020: 6.8, 2021: 5.5, 2022: 5.2, 2024: 65.7}}, "movel": {"FJI": {2024: 574.0}}}
+    regras = {"limites": {"movel": [0, 250]}, "quebras": {"racio": 2.5, "minimo": 3, "indicadores": ["neet"]}}
+    achadas = {(a["pais"], a["indicador"], a["verificacao"]) for a in anomalias(finais, {"BLR", "FJI"}, 2025, regras)}
+    assert achadas == {("BLR", "neet", "quebra"), ("FJI", "movel", "limite")}
+
+
+def test_dados_do_repositorio_passam_a_validacao_das_correcoes():
+    from pipeline.__main__ import carregar_correcoes
+    corr = carregar_correcoes()
+    assert corr and all(c["acao"] in {"anular", "valor", "aviso"} and c.get("motivo") for c in corr)
+    assert all(ind in FONTES["indicadores"] for c in corr for ind in (c.get("indicadores") or [c["indicador"]]))

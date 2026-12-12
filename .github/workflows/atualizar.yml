@@ -24,6 +24,16 @@ jobs:
         run: python -m pipeline baixar --forcar
       - name: Base de eventos
         run: python -m pipeline eventos --forcar
+      - name: Validar os dados
+        # Para a atualização se aparecer um dado impossível, uma quebra de série ou fontes contraditórias que
+        # ainda não foram revistas (corrigir em dados/correcoes.yaml ou explicar em dados/validacao_revista.yaml).
+        run: python -m pipeline validar --ano $(( $(date +%Y) - 1 ))
+      - name: Relatório da validação
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: validacao
+          path: resultados/*/validacao.md
       - name: Ranking do ano anterior
         run: |
           python -m pipeline correr --ano $(( $(date +%Y) - 1 ))

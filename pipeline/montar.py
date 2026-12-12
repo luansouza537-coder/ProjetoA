@@ -118,12 +118,19 @@ def _emp(s):
 
 
 def _dep_cereais(s):
-    """Rácio de dependência de importação de cereais (FAO): importações / (produção + importações − exportações)."""
+    """Rácio de dependência de importação de cereais (FAO): importações / (produção + importações − exportações).
+
+    Exportadores líquidos (exportações > importações): importações / (produção + importações). Nos grandes
+    exportadores as exportações de um ano civil incluem stocks da colheita anterior e o consumo aparente fica
+    perto de zero, o que inflacionava o rácio (Ucrânia 2024: 22% em vez de ~1%; revisão de 2026)."""
     p, m, x = s["producao"], s["importacoes"], s["exportacoes"]
     out = {}
     for t in m:
-        if t in p and t in x and p[t] + m[t] - x[t] > 0:
-            out[t] = max(0.0, min(100.0, m[t] / (p[t] + m[t] - x[t]) * 100))
+        if t not in p or t not in x:
+            continue
+        den = p[t] + m[t] if x[t] > m[t] else p[t] + m[t] - x[t]
+        if den > 0:
+            out[t] = max(0.0, min(100.0, m[t] / den * 100))
     return out
 
 
@@ -176,6 +183,51 @@ def series_do_indicador(spec: dict, brutos: dict, paises: set[str]) -> dict:
     return out
 
 
+# ---------------------------------------------------------------- correções manuais aos dados (revisão de 2026)
+
+CHAVE_CORRECOES = "__correcoes__"
+ACOES = {"anular", "valor", "aviso"}
+
+
+def aplicar_correcoes(finais: dict, correcoes: list[dict]) -> dict:
+    """Aplica dados/correcoes.yaml às séries finais (em todas as versões e anos, backtest incluído).
+
+    - anular: apaga os valores do intervalo de anos (erro da fonte); o país usa o último valor anterior,
+      se ainda estiver dentro da janela de idade, ou fica sem o indicador.
+    - valor: substitui o valor (com a fonte da correção).
+    - aviso: mantém o valor e mostra o aviso no site (dado oficial duvidoso, sem alternativa fiável).
+    Guarda as correções em finais[CHAVE_CORRECOES] para o site as mostrar."""
+    registo = finais.setdefault(CHAVE_CORRECOES, {})
+    for c in correcoes or []:
+        acao = c.get("acao")
+        if acao not in ACOES:
+            raise ValueError(f"correção com ação desconhecida {acao!r}: {c}")
+        de, ate = (int(c["ano"]), int(c["ano"])) if "ano" in c else (int(c["anos"][0]), int(c["anos"][1]))
+        paises = c["pais"] if isinstance(c["pais"], list) else [c["pais"]]
+        for pais, ind in [(p, i) for p in paises for i in (c.get("indicadores") or [c["indicador"]])]:
+            if ind not in finais:
+                raise ValueError(f"correção para indicador desconhecido {ind!r}")
+            serie = finais[ind].setdefault(pais, {})
+            if acao == "anular":
+                for a in [a for a in serie if de <= a <= ate]:
+                    del serie[a]
+                texto = f"Valores de {de}{'' if de == ate else f'–{ate}'} anulados na revisão de dados: {c['motivo']}"
+            elif acao == "valor":
+                serie[de] = float(c["valor"])
+                texto = f"Valor corrigido manualmente: {c['motivo']}" + (f" (fonte: {c['fonte']})" if c.get("fonte") else "")
+            else:
+                texto = f"Aviso: {c['motivo']}"
+            registo.setdefault((pais, ind), []).append(
+                {"acao": acao, "de": de, "ate": ate, "motivo": c["motivo"], "texto": texto})
+    return finais
+
+
+def calcular_finais(fontes: dict, brutos: dict, isos: set[str], correcoes: list[dict] | None = None) -> dict:
+    """Séries finais de todos os indicadores, com as correções manuais aplicadas."""
+    finais = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in fontes["indicadores"].items()}
+    return aplicar_correcoes(finais, correcoes or [])
+
+
 def _descricao_fonte(spec: dict) -> tuple[str, str]:
     series = list(spec["series"].values()) if "series" in spec else [spec]
     partes, urls = [], []
@@ -206,12 +258,20 @@ def montar_pais(pais_meta: dict, ano_ref: int, finais: dict, fontes: dict, event
         fontes_usadas = list(spec["series"].values()) if "series" in spec else [spec]
         if any(s["fonte"] == "imf" for s in fontes_usadas) and ano >= fontes["projecao_desde"]:
             tipo = "projecao"
+        if spec.get("projecao_desde") and ano >= spec["projecao_desde"]:     # demografia: projeções da ONU
+            tipo = "projecao"
         fonte, url = _descricao_fonte(spec)
         e = {"valor": round(serie[ano], 4), "tipo": tipo, "ano": ano, "fonte": fonte, "url": url, "acesso": hoje}
         if ano - 5 in serie:
             e["valor_5a"] = round(serie[ano - 5], 4)
         if spec.get("nota"):
             e["nota"] = spec["nota"]
+        for c in (finais.get(CHAVE_CORRECOES) or {}).get((iso, ind), []):
+            if c["acao"] == "anular" and ano >= c["de"]:
+                continue                    # a anulação é antiga em relação ao dado usado: não se aplica a este ano
+            if c["acao"] == "anular" or c["de"] <= ano <= c["ate"]:
+                e["correcao"] = c["texto"]
+                e["nota"] = "; ".join(x for x in (e.get("nota"), c["texto"]) if x)
         dados[ind] = e
 
     ev = (eventos.get(iso) or {}).get(ano_ref) or (eventos.get(iso) or {}).get(str(ano_ref)) or {}

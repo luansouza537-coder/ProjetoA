@@ -1072,7 +1072,8 @@ AUS:
     crise_bancaria: false
     default: nenhum
   2003:
-    conflito: guerra
+    conflito: nenhum
+    conflito_externo: guerra
     crise_bancaria: false
     default: nenhum
   2004:
@@ -7048,7 +7049,8 @@ GBR:
     crise_bancaria: false
     default: nenhum
   2001:
-    conflito: guerra
+    conflito: nenhum
+    conflito_externo: guerra
     crise_bancaria: false
     default: nenhum
   2002:
@@ -7056,7 +7058,8 @@ GBR:
     crise_bancaria: false
     default: nenhum
   2003:
-    conflito: guerra
+    conflito: nenhum
+    conflito_externo: guerra
     crise_bancaria: false
     default: nenhum
   2004:
@@ -7134,10 +7137,12 @@ GBR:
     conflito: nenhum
     default: nenhum
   2024:
-    conflito: baixa_intensidade
+    conflito: nenhum
+    conflito_externo: baixa_intensidade
     default: nenhum
   2025:
-    conflito: baixa_intensidade
+    conflito: nenhum
+    conflito_externo: baixa_intensidade
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
 GEO:
@@ -21131,6 +21136,7 @@ USA:
     default: nenhum
   2001:
     conflito: guerra
+    conflito_externo: guerra
     crise_bancaria: false
     default: nenhum
   2002:
@@ -21138,7 +21144,8 @@ USA:
     crise_bancaria: false
     default: nenhum
   2003:
-    conflito: guerra
+    conflito: baixa_intensidade
+    conflito_externo: guerra
     crise_bancaria: false
     default: nenhum
   2004:
@@ -21216,10 +21223,12 @@ USA:
     conflito: nenhum
     default: nenhum
   2024:
-    conflito: baixa_intensidade
+    conflito: nenhum
+    conflito_externo: baixa_intensidade
     default: nenhum
   2025:
-    conflito: baixa_intensidade
+    conflito: nenhum
+    conflito_externo: baixa_intensidade
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
 UZB:

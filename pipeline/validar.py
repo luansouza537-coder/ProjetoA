@@ -1,0 +1,125 @@
+"""Validação automática dos dados antes de publicar (revisão de dados de 2026).
+
+    python -m pipeline validar --ano 2025
+
+Procura, nos valores que cada país usa na avaliação do ano:
+- valores fora dos limites plausíveis (pipeline/validacao.yaml, `limites`);
+- quebras de série (valor muito diferente da mediana dos 5 anos anteriores);
+- contradições entre fontes que medem o mesmo (diferença em percentis);
+- eventos por confirmar (defaults herdados da última edição BoC–BoE) — só aviso, não faz falhar.
+
+Anomalias já revistas ficam em dados/validacao_revista.yaml (valor real, com explicação) ou foram tratadas em
+dados/correcoes.yaml. Qualquer anomalia nova faz o comando sair com código 1 (a atualização automática para).
+"""
+from __future__ import annotations
+
+import math
+import pathlib
+import statistics
+
+import yaml
+
+
+def _ler(f: pathlib.Path) -> dict:
+    return (yaml.safe_load(f.read_text(encoding="utf-8")) or {}) if f.exists() else {}
+
+
+def _percentis(valores: dict) -> dict:
+    ordem = sorted(valores, key=lambda k: valores[k])
+    n = len(ordem)
+    return {k: (i / (n - 1) * 100 if n > 1 else 50.0) for i, k in enumerate(ordem)}
+
+
+IDADE_MAX = 5      # valores mais antigos do que isto já não entram na avaliação: não se verificam
+
+
+def _usado(serie: dict, ano: int):
+    anos = [a for a, v in serie.items() if ano - IDADE_MAX <= a <= ano and v is not None and math.isfinite(v)]
+    return (max(anos), serie[max(anos)]) if anos else (None, None)
+
+
+def anomalias(finais: dict, isos: set[str], ano: int, regras: dict) -> list[dict]:
+    out = []
+    for ind, (lo, hi) in (regras.get("limites") or {}).items():
+        for iso in sorted(isos):
+            t, v = _usado(finais.get(ind, {}).get(iso, {}), ano)
+            if v is not None and not (lo <= v <= hi):
+                out.append({"pais": iso, "indicador": ind, "ano": t, "verificacao": "limite",
+                            "detalhe": f"{v:.4g} fora de [{lo}, {hi}]"})
+    q = regras.get("quebras") or {}
+    for ind in q.get("indicadores") or []:
+        for iso in sorted(isos):
+            s = finais.get(ind, {}).get(iso, {})
+            t, v = _usado(s, ano)
+            if v is None:
+                continue
+            ant = [s[a] for a in range(t - 6, t) if a in s]
+            if len(ant) < 3:
+                continue
+            m = statistics.median(ant)
+            if m > 0 and v > 0 and (v / m > q["racio"] or v / m < 1 / q["racio"]) and abs(v - m) > q["minimo"]:
+                out.append({"pais": iso, "indicador": ind, "ano": t, "verificacao": "quebra",
+                            "detalhe": f"mediana dos anos anteriores {m:.4g} → {v:.4g}"})
+    for c in regras.get("cruzamentos") or []:
+        va, vb = {}, {}
+        for iso in isos:
+            ta, a = _usado(finais.get(c["a"], {}).get(iso, {}), ano)
+            tb, b = _usado(finais.get(c["b"], {}).get(iso, {}), ano)
+            if a is not None and b is not None and ano - ta <= 3 and ano - tb <= 3:
+                va[iso], vb[iso] = a, b
+        pa, pb = _percentis(va), _percentis(vb)
+        for iso in sorted(pa):
+            if abs(pa[iso] - pb[iso]) > c["max_percentis"]:
+                out.append({"pais": iso, "indicador": f"{c['a']}~{c['b']}", "ano": ano, "verificacao": "cruzamento",
+                            "detalhe": f"{c['nome']}: percentil {pa[iso]:.0f} vs {pb[iso]:.0f}"})
+    return out
+
+
+def eventos_por_confirmar(eventos: dict, ano: int) -> list[dict]:
+    out = []
+    for iso, anos in sorted(eventos.items()):
+        ev = (anos or {}).get(ano) or {}
+        if ev.get("default") not in (None, "nenhum") and "última edição" in str(ev.get("nota_default", "")):
+            out.append({"pais": iso, "indicador": "default", "ano": ano, "verificacao": "evento",
+                        "detalhe": ev["nota_default"]})
+    return out
+
+
+def _chave(a: dict) -> tuple:
+    return (a["pais"], a["indicador"], int(a["ano"]), a["verificacao"])
+
+
+def validar(raiz: pathlib.Path, finais: dict, isos: set[str], ano: int, eventos: dict, nomes: dict) -> tuple[str, int]:
+    """(relatório em Markdown, número de anomalias por rever)."""
+    regras = _ler(raiz / "pipeline" / "validacao.yaml")
+    revistas = {_chave(r): r for r in (_ler(raiz / "dados" / "validacao_revista.yaml").get("revistas") or [])}
+    todas = anomalias(finais, isos, ano, regras)
+    novas = [a for a in todas if _chave(a) not in revistas]
+    vistas = [a for a in todas if _chave(a) in revistas]
+    obsoletas = sorted(set(revistas) - {_chave(a) for a in todas})
+    confirmar = eventos_por_confirmar(eventos, ano)
+
+    def tabela(lista, com_nota=False):
+        if not lista:
+            return ["Nenhuma.", ""]
+        linhas = ["| País | Indicador | Ano | Verificação | Detalhe |" + (" Revisão |" if com_nota else ""),
+                  "|---|---|---|---|---|" + ("---|" if com_nota else "")]
+        for a in lista:
+            nota = f" {revistas[_chave(a)].get('nota', '')} |" if com_nota else ""
+            linhas.append(f"| {nomes.get(a['pais'], a['pais'])} ({a['pais']}) | {a['indicador']} | {a['ano']} | "
+                          f"{a['verificacao']} | {a['detalhe']} |{nota}")
+        return linhas + [""]
+
+    md = [f"# Validação dos dados — ano de referência {ano}", "",
+          "Gerado por `python -m pipeline validar`. Regras em `pipeline/validacao.yaml`; correções em "
+          "`dados/correcoes.yaml`; anomalias revistas em `dados/validacao_revista.yaml`.", "",
+          f"**Por rever: {len(novas)}** · já revistas: {len(vistas)} · eventos por confirmar: {len(confirmar)}", "",
+          "## Anomalias por rever", ""] + tabela(novas)
+    md += ["## Eventos por confirmar", "",
+           "Defaults herdados da última edição da base BoC–BoE. Confirmar e declarar em `dados/eventos.yaml`.", ""]
+    md += tabela(confirmar)
+    md += ["## Anomalias já revistas", ""] + tabela(vistas, com_nota=True)
+    if obsoletas:
+        md += ["## Revisões que já não se aplicam", "",
+               "Podem sair de `dados/validacao_revista.yaml`: " + ", ".join(f"{p} {i} {a} ({v})" for p, i, a, v in obsoletas), ""]
+    return "\n".join(md), len(novas)

@@ -1,0 +1,354 @@
+# Anomalias da validação automática já revistas à mão (revisão de dados de dezembro de 2026).
+# Cada entrada diz porque é que o valor é real ou plausível. Erros comprovados vão para dados/correcoes.yaml.
+# Uma anomalia que não esteja aqui faz falhar `python -m pipeline validar`.
+revistas:
+- pais: GNQ
+  indicador: capital_bancario
+  ano: 2023
+  verificacao: limite
+  nota: aviso em correcoes.yaml
+- pais: TCD
+  indicador: capital_bancario
+  ano: 2023
+  verificacao: limite
+  nota: aviso em correcoes.yaml
+- pais: NRU
+  indicador: receita
+  ano: 2025
+  verificacao: limite
+  nota: 'real: receitas do centro de processamento de requerentes de asilo pago pela Austrália'
+- pais: NRU
+  indicador: neet
+  ano: 2024
+  verificacao: limite
+  nota: 'plausível: microestado com pouco emprego jovem'
+- pais: SOM
+  indicador: neet
+  ano: 2022
+  verificacao: limite
+  nota: 'plausível: conflito e pouca escolarização'
+- pais: GRC
+  indicador: matricula_superior
+  ano: 2023
+  verificacao: limite
+  nota: 'real: taxa bruta (inclui inscritos fora da idade e inativos)'
+- pais: HKG
+  indicador: movel
+  ano: 2024
+  verificacao: limite
+  nota: 'real: muitos cartões por pessoa e visitantes'
+- pais: BDI
+  indicador: participacao_feminina
+  ano: 2025
+  verificacao: limite
+  nota: 'real: rácio mulheres/homens, pode passar de 100'
+- pais: MDA
+  indicador: participacao_feminina
+  ano: 2025
+  verificacao: limite
+  nota: 'real: rácio mulheres/homens, pode passar de 100'
+- pais: MAC
+  indicador: tfr
+  ano: 2024
+  verificacao: limite
+  nota: 'real: das fecundidades mais baixas do mundo'
+- pais: HTI
+  indicador: credito_privado
+  ano: 2025
+  verificacao: quebra
+  nota: aviso em correcoes.yaml
+- pais: STP
+  indicador: credito_privado
+  ano: 2023
+  verificacao: quebra
+  nota: 'plausível: revisão em alta do PIB'
+- pais: TLS
+  indicador: credito_privado
+  ano: 2025
+  verificacao: quebra
+  nota: 'plausível: crédito cresce a partir de base baixa'
+- pais: HKG
+  indicador: divida_publica
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: emissão de obrigações desde 2023'
+- pais: KWT
+  indicador: divida_publica
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: nova lei da dívida de 2025'
+- pais: TKM
+  indicador: divida_publica
+  ano: 2025
+  verificacao: quebra
+  nota: 'plausível: revisão do FMI; dados opacos'
+- pais: TUV
+  indicador: divida_publica
+  ano: 2025
+  verificacao: quebra
+  nota: 'plausível: amortizações e PIB maior'
+- pais: BOL
+  indicador: reservas_meses
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: crise cambial da Bolívia'
+- pais: HRV
+  indicador: reservas_meses
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: adesão ao euro em 2023 (reservas passam para o BCE; perfil P2)'
+- pais: HTI
+  indicador: divida_externa
+  ano: 2025
+  verificacao: quebra
+  nota: aviso em correcoes.yaml
+- pais: NGA
+  indicador: divida_externa
+  ano: 2025
+  verificacao: quebra
+  nota: 'plausível: desvalorização do naira reduziu o RNB em dólares'
+- pais: SOM
+  indicador: divida_externa
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: perdão da dívida (HIPC) em dez. 2023'
+- pais: TKM
+  indicador: divida_externa
+  ano: 2025
+  verificacao: quebra
+  nota: 'plausível: amortizações'
+- pais: LBN
+  indicador: va_manufatura
+  ano: 2021
+  verificacao: quebra
+  nota: 'real: crise libanesa'
+- pais: LBN
+  indicador: fbkf
+  ano: 2024
+  verificacao: quebra
+  nota: 'real: colapso do investimento'
+- pais: ETH
+  indicador: remessas
+  ano: 2024
+  verificacao: quebra
+  nota: 'real: flutuação do birr em 2024 reduziu o PIB em dólares'
+- pais: PSE
+  indicador: remessas
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: guerra e fim do trabalho em Israel'
+- pais: BTN
+  indicador: npl
+  ano: 2024
+  verificacao: quebra
+  nota: 'real: limpeza ou deterioração do crédito malparado'
+- pais: CYP
+  indicador: npl
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: limpeza ou deterioração do crédito malparado'
+- pais: DJI
+  indicador: npl
+  ano: 2024
+  verificacao: quebra
+  nota: 'real: limpeza ou deterioração do crédito malparado'
+- pais: FJI
+  indicador: npl
+  ano: 2021
+  verificacao: quebra
+  nota: 'real: limpeza ou deterioração do crédito malparado'
+- pais: GRC
+  indicador: npl
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: limpeza ou deterioração do crédito malparado'
+- pais: IND
+  indicador: npl
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: limpeza ou deterioração do crédito malparado'
+- pais: KHM
+  indicador: npl
+  ano: 2024
+  verificacao: quebra
+  nota: 'real: limpeza ou deterioração do crédito malparado'
+- pais: MAC
+  indicador: npl
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: limpeza ou deterioração do crédito malparado'
+- pais: NPL
+  indicador: npl
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: limpeza ou deterioração do crédito malparado'
+- pais: SMR
+  indicador: npl
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: limpeza ou deterioração do crédito malparado'
+- pais: TZA
+  indicador: npl
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: limpeza ou deterioração do crédito malparado'
+- pais: UKR
+  indicador: npl
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: limpeza ou deterioração do crédito malparado'
+- pais: AND
+  indicador: matricula_superior
+  ano: 2024
+  verificacao: quebra
+  nota: aviso em correcoes.yaml
+- pais: PAK
+  indicador: internet
+  ano: 2024
+  verificacao: quebra
+  nota: 'plausível: nova série baseada em inquérito'
+- pais: ECU
+  indicador: homicidios
+  ano: 2023
+  verificacao: quebra
+  nota: 'real: onda de violência de 2023'
+- pais: HTI
+  indicador: homicidios
+  ano: 2023
+  verificacao: quebra
+  nota: 'real: violência dos gangues'
+- pais: SLV
+  indicador: homicidios
+  ano: 2022
+  verificacao: quebra
+  nota: 'real: queda após o regime de exceção'
+- pais: VEN
+  indicador: homicidios
+  ano: 2022
+  verificacao: quebra
+  nota: aviso em correcoes.yaml
+- pais: VEN
+  indicador: subnutricao
+  ano: 2024
+  verificacao: quebra
+  nota: aviso em correcoes.yaml
+- pais: GUY
+  indicador: pib_pc_ppp
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: produção de petróleo desde 2020'
+- pais: ETH
+  indicador: servico_divida
+  ano: 2025
+  verificacao: quebra
+  nota: aviso em correcoes.yaml
+- pais: FJI
+  indicador: servico_divida
+  ano: 2025
+  verificacao: quebra
+  nota: 'plausível: amortizações concentradas'
+- pais: GHA
+  indicador: servico_divida
+  ano: 2025
+  verificacao: quebra
+  nota: aviso em correcoes.yaml
+- pais: LBN
+  indicador: servico_divida
+  ano: 2025
+  verificacao: quebra
+  nota: aviso em correcoes.yaml
+- pais: THA
+  indicador: servico_divida
+  ano: 2025
+  verificacao: quebra
+  nota: 'plausível: exportações maiores e reembolsos antecipados'
+- pais: VUT
+  indicador: servico_divida
+  ano: 2025
+  verificacao: quebra
+  nota: 'plausível: amortizações concentradas'
+- pais: GHA
+  indicador: combustiveis_exportacoes
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: exportações de ouro dispararam em 2025'
+- pais: ISR
+  indicador: combustiveis_exportacoes
+  ano: 2022
+  verificacao: quebra
+  nota: 'real: exportação de gás desde 2020'
+- pais: LBN
+  indicador: combustiveis_exportacoes
+  ano: 2024
+  verificacao: quebra
+  nota: 'plausível: reexportação de combustíveis'
+- pais: NER
+  indicador: combustiveis_exportacoes
+  ano: 2024
+  verificacao: quebra
+  nota: aviso em correcoes.yaml
+- pais: TKM
+  indicador: dep_cereais
+  ano: 2024
+  verificacao: quebra
+  nota: 'plausível: boa colheita'
+- pais: ZMB
+  indicador: dep_cereais
+  ano: 2024
+  verificacao: quebra
+  nota: 'real: seca de 2024 (El Niño)'
+- pais: BFA
+  indicador: democracia
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: junta militar dissolveu partidos'
+- pais: GNB
+  indicador: democracia
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: adiamento das eleições e repressão'
+- pais: SDN
+  indicador: direitos_fh
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: guerra civil'
+- pais: SYR
+  indicador: direitos_fh
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: queda do regime de Assad em dez. 2024'
+- pais: AFG
+  indicador: expressao
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: regime talibã'
+- pais: BFA
+  indicador: expressao
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: junta militar'
+- pais: NIC
+  indicador: expressao
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: repressão'
+- pais: RUS
+  indicador: expressao
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: repressão em tempo de guerra'
+- pais: SYR
+  indicador: expressao
+  ano: 2025
+  verificacao: quebra
+  nota: 'real: queda do regime de Assad'
+- pais: ERI
+  indicador: internet
+  ano: 2020
+  verificacao: quebra
+  nota: 'plausível: estimativa da UIT a partir de base muito baixa'
+- pais: KIR
+  indicador: combustiveis_exportacoes
+  ano: 2021
+  verificacao: quebra
+  nota: 'plausível: reexportações de combustível pontuais num país sem petróleo'

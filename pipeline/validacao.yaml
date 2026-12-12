@@ -1,0 +1,60 @@
+# Regras da validação automática dos dados (`python -m pipeline validar --ano AAAA`).
+# Verifica o valor que cada país usa na avaliação do ano (o mais recente até ao ano de referência).
+# Uma anomalia nova faz falhar o comando (e a atualização automática) até ser revista:
+#   - erro da fonte  -> acrescentar a dados/correcoes.yaml
+#   - valor real     -> acrescentar a dados/validacao_revista.yaml com a explicação
+
+# Valores impossíveis ou quase impossíveis (não são «maus»: são sinais de erro da fonte).
+limites:
+  crescimento_pib: [-40, 70]
+  inflacao_ipc: [-15, 1000]
+  pib_pc_ppp: [400, 250000]
+  emprego_agricultura: [0, 95]
+  credito_privado: [0.5, 300]
+  npl: [0, 60]
+  capital_bancario: [0, 40]
+  receita: [3, 120]
+  divida_publica: [0, 300]
+  reservas_meses: [0, 40]
+  desemprego: [0, 50]
+  informalidade: [0, 100]
+  neet: [0, 50]
+  gini: [0.15, 0.7]
+  pobreza_monetaria: [0, 100]
+  mortalidade_infantil: [0.5, 150]
+  oop_saude: [0, 100]
+  matricula_superior: [0, 150]
+  agua: [0, 100]
+  saneamento: [0, 100]
+  eletricidade: [0, 100]
+  movel: [0, 250]
+  internet: [0, 100]
+  combustiveis_exportacoes: [0, 100]
+  participacao_feminina: [0, 100]
+  protecao_social: [0, 100]
+  esperanca_vida: [40, 90]
+  homicidios: [0, 120]
+  anos_escolaridade: [3, 25]
+  subnutricao: [0, 80]
+  tfr: [0.6, 8]
+  dependencia_idosos: [0, 45]
+  saldo_migratorio: [-5, 5]
+
+# Quebra de série: o valor usado difere muito da mediana dos 5 anos anteriores
+# (rácio acima de `racio` ou abaixo de 1/`racio`, e diferença absoluta acima de `minimo`).
+quebras:
+  racio: 2.5
+  minimo: 3
+  indicadores: [credito_privado, neet, receita, divida_publica, reservas_meses, divida_externa, informalidade,
+                emprego_agricultura, va_manufatura, fbkf, remessas, gini, npl, capital_bancario, matricula_superior,
+                internet, movel, agua, saneamento, eletricidade, protecao_social, divida_familias, oop_saude,
+                mortalidade_infantil, dependencia_idosos, tfr, esperanca_vida, homicidios, subnutricao, pib_pc_ppp,
+                servico_divida, combustiveis_exportacoes, participacao_feminina, dep_cereais, anos_escolaridade,
+                spar, cpi, democracia, direitos_fh, expressao, idh_d, pobreza_monetaria, desemprego]
+  # divida_curto_prazo fica de fora: é um rácio sobre as reservas, que variam muito de um ano para o outro
+
+# Fontes diferentes que medem o mesmo: diferença máxima em percentis entre os países.
+cruzamentos:
+  - {a: wgi_cc, b: cpi, max_percentis: 35, nome: "Corrupção: WGI vs Transparency International"}
+  - {a: democracia, b: direitos_fh, max_percentis: 45, nome: "Democracia: V-Dem vs Freedom House"}
+  - {a: wgi_va, b: direitos_fh, max_percentis: 40, nome: "Voz e responsabilização (WGI) vs Freedom House"}

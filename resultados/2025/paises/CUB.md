@@ -3,9 +3,9 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 30,5/100 · Fit share: 47% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.1 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 28,3/100 · Fit share: 42% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F2, G, H)). Cenário central: 30,5. Cenário pessimista: 15,7. Cenário optimista: 66,0.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F2, G, H)). Cenário central: 28,3. Cenário pessimista: 14,2. Cenário optimista: 66,0.
 
 ## Scores por bloco
 
@@ -18,7 +18,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E
 | E Trabalho e Social | 16,0% | 72,0 | ×0,95 — deteriorando (-5,4 pontos) | 68,4 | 71% | `██████████████░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 46,1 | ×1,00 — estável (-0,4 pontos) | 46,1 | 45% ⚠ Parcial | `█████████░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 12,6 | ×0,95 — deteriorando (-15,6 pontos) | 11,9 | 100% | `██░░░░░░░░░░░░░░░░░░` |
-| G Demografia e Migração | 10,0% | 22,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 22,3 | 85% | `████░░░░░░░░░░░░░░░░` |
+| G Demografia e Migração | 10,0% | 5,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 5,6 | 70% | `█░░░░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 6,7 | ×1,00 — estável (+0,1 pontos) | 6,7 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
@@ -105,7 +105,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 6,80 | 2024 | Observado | 100,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 16,58 | 2023 | Observado | 100,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
-| Saúde e alimentação › Esperança de vida à nascença (anos) | 78,26 | 2024 | Observado | 88,4 | 15% × 30% | Banco Mundial WDI (SP.DYN.LE00.IN) |
+| Saúde e alimentação › Esperança de vida à nascença (anos) | 78,26 | 2024 | Projeção | 88,4 | 15% × 30% | Banco Mundial WDI (SP.DYN.LE00.IN) |
 | Saúde e alimentação › Subnutrição (% da população) | 3,50 | 2024 | Observado | 88,9 | 15% × 20% | FAO via Banco Mundial (SN.ITK.DEFC.ZS); A FAO publica «< 2,5%» como 2,5 |
 | Educação (Matrícula + LAYS) › Matrícula no ensino superior (%) | 43,10 | 2024 | Observado | 72,4 | 10% × 40% | Banco Mundial WDI (SE.TER.ENRR) |
 | Educação (Matrícula + LAYS) › LAYS (anos; provisório) | — | — | Excluído | — | 10% × 20% | Sem dados |
@@ -150,9 +150,9 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Taxa de fecundidade total | 1,45 | 2024 | Observado | 11,3 | 35% | Banco Mundial WDI (SP.DYN.TFRT.IN) |
-| População com 65+ anos (% do total) | 17,04 | 2025 | Observado | 0,0 | 35% | Banco Mundial WDI (SP.POP.65UP.TO.ZS) |
-| Saldo migratório (% pop./ano) | -0,20 | 2025 | Derivado (método) | 100,0 | 15% | Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL); Migração líquida / população |
+| Taxa de fecundidade total | 1,45 | 2024 | Projeção | 11,3 | 35% | Banco Mundial WDI (SP.DYN.TFRT.IN) |
+| População com 65+ anos (% do total) | 17,04 | 2025 | Projeção | 0,0 | 35% | Banco Mundial WDI (SP.POP.65UP.TO.ZS) |
+| Saldo migratório (% pop./ano) | -0,11 | 2021 | Excluído | — | 15% | Fora da janela de idade (4 anos > 3) |
 | Emigração de qualificados (%) | — | — | Excluído | — | 15% | Sem dados |
 
 ### H. Liberdades e direitos

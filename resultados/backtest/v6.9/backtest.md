@@ -13,17 +13,17 @@ AUC = probabilidade de um país-ano sem crise ter score mais alto do que um com 
 | Crise nos 3 anos seguintes | Anos *t* | Obs. | Com crise | Taxa base | AUC do score | IC 95% |
 |---|---|---|---|---|---|---|
 | Default soberano | 2005–2021 | 2884 | 111 | 3,8% | **0,73** | 0,68–0,79 |
-| Crise cambial | 2005–2021 | 3128 | 143 | 4,6% | **0,71** | 0,66–0,76 |
+| Crise cambial | 2005–2021 | 3128 | 143 | 4,6% | **0,72** | 0,67–0,76 |
 | Default ou cambial | 2005–2021 | 2777 | 188 | 6,8% | **0,72** | 0,67–0,76 |
-| Crise bancária | 2005–2014 | 1847 | 85 | 4,6% | **0,25** | 0,20–0,29 |
+| Crise bancária | 2005–2014 | 1847 | 85 | 4,6% | **0,25** | 0,21–0,29 |
 
 **Por período** (calibrar com o 1.º, confirmar com o 2.º):
 
 | Crise | AUC 2005–2014 | AUC 2015–2021 |
 |---|---|---|
-| Default soberano | 0,75 (54 crises) | 0,72 (57 crises) |
+| Default soberano | 0,74 (54 crises) | 0,72 (57 crises) |
 | Crise cambial | 0,62 (81 crises) | 0,83 (62 crises) |
-| Default ou cambial | 0,67 (103 crises) | 0,78 (85 crises) |
+| Default ou cambial | 0,66 (103 crises) | 0,78 (85 crises) |
 
 ## 2. Taxa de crise por classe
 
@@ -31,14 +31,14 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 
 | Classe | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|
-| Forte | 0,0% (0/510) | 0,8% (4/520) | 0,6% (3/510) | 15,5% (41/264) |
-| Moderado | 2,5% (27/1068) | 2,9% (32/1103) | 5,3% (56/1055) | 5,0% (33/654) |
-| Intermédio | 3,6% (31/861) | 3,7% (35/947) | 6,1% (50/821) | 1,3% (8/627) |
-| Frágil | 9,7% (37/380) | 11,0% (51/465) | 17,3% (59/342) | 1,1% (3/263) |
-| Crítico | 24,6% (16/65) | 22,6% (21/93) | 40,8% (20/49) | 0,0% (0/39) |
+| Forte | 0,0% (0/515) | 0,8% (4/529) | 0,6% (3/515) | 15,1% (41/272) |
+| Moderado | 2,6% (28/1072) | 2,9% (32/1113) | 5,4% (57/1059) | 5,0% (33/664) |
+| Intermédio | 3,6% (31/856) | 3,8% (35/933) | 6,1% (50/816) | 1,3% (8/614) |
+| Frágil | 9,8% (37/378) | 10,9% (51/466) | 17,4% (59/340) | 1,2% (3/259) |
+| Crítico | 23,8% (15/63) | 24,1% (21/87) | 40,4% (19/47) | 0,0% (0/38) |
 
-- **Default soberano:** os países Frágeis/Críticos tiveram 7,0 vezes mais crises do que os Fortes/Moderados (11,9% contra 1,7%).
-- **Crise cambial:** os países Frágeis/Críticos tiveram 5,8 vezes mais crises do que os Fortes/Moderados (12,9% contra 2,2%).
+- **Default soberano:** os países Frágeis/Críticos tiveram 6,7 vezes mais crises do que os Fortes/Moderados (11,8% contra 1,8%).
+- **Crise cambial:** os países Frágeis/Críticos tiveram 5,9 vezes mais crises do que os Fortes/Moderados (13,0% contra 2,2%).
 
 ### Vetos macro: taxa de crise quando acionados
 
@@ -46,7 +46,7 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 |---|---|---|---|---|---|
 | divida | 483 | 9,1% vs 3,1% | 7,6% vs 4,1% | 11,5% vs 6,1% | 0,0% vs 5,0% |
 | inflacao | 87 | 12,5% vs 3,7% | 41,5% vs 4,1% | 43,5% vs 6,5% | 0,0% vs 4,7% |
-| reservas | 243 | 8,4% vs 3,6% | 19,3% vs 3,5% | 20,0% vs 6,0% | 0,7% vs 4,9% |
+| reservas | 223 | 8,2% vs 3,6% | 21,4% vs 3,5% | 20,4% vs 6,0% | 0,8% vs 4,9% |
 | servico_divida | 85 | 10,8% vs 3,7% | 7,1% vs 4,5% | 16,1% vs 6,6% | 11,5% vs 4,5% |
 
 *Taxa com o veto acionado vs taxa sem ele.*
@@ -58,15 +58,15 @@ AUC de cada bloco sozinho (só país-anos com o bloco calculado). Um bloco perto
 | Bloco | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|
 | A | 0,68 | 0,60 | 0,63 | 0,30 |
-| B | 0,64 | 0,78 | 0,69 | 0,40 |
+| B | 0,64 | 0,78 | 0,68 | 0,40 |
 | C | 0,67 | 0,63 | 0,61 | 0,32 |
-| D | 0,65 | 0,55 | 0,60 | 0,55 |
+| D | 0,64 | 0,56 | 0,60 | 0,56 |
 | E | 0,59 | 0,63 | 0,60 | 0,17 |
 | F1 | 0,67 | 0,67 | 0,67 | 0,26 |
 | F2 | 0,70 | 0,74 | 0,73 | 0,27 |
 | G | 0,48 | 0,41 | 0,44 | 0,75 |
 | H | 0,60 | 0,67 | 0,64 | 0,19 |
-| Fit share | 0,50 | 0,45 | 0,48 | 0,37 |
+| Fit share | 0,47 | 0,48 | 0,47 | 0,39 |
 
 ## 4. Por grupo de rendimento (default ou cambial)
 
@@ -75,7 +75,7 @@ AUC de cada bloco sozinho (só país-anos com o bloco calculado). Um bloco perto
 | alto | 1036 | 25 | 0,83 |
 | medio alto | 824 | 79 | 0,63 |
 | medio baixo | 652 | 42 | 0,67 |
-| baixo | 265 | 42 | 0,59 |
+| baixo | 265 | 42 | 0,58 |
 
 ## 5. Os maiores erros
 
@@ -98,6 +98,7 @@ AUC de cada bloco sozinho (só país-anos com o bloco calculado). Um bloco perto
 | United States | 2006 | 80,6 | Forte | Crise bancária |
 | Iceland | 2007 | 79,2 | Forte | Crise bancária |
 | Iceland | 2007 | 79,2 | Forte | Crise cambial |
+| St. Kitts and Nevis | 2007 | 78,0 | Moderado | Default soberano |
 | Brazil | 2012 | 77,4 | Forte | Crise cambial |
 | Cyprus | 2008 | 77,1 | Forte | Crise bancária |
 | Mongolia | 2006 | 75,6 | Forte | Crise bancária |
@@ -107,13 +108,12 @@ AUC de cada bloco sozinho (só país-anos com o bloco calculado). Um bloco perto
 | Italy | 2007 | 73,0 | Moderado | Crise bancária |
 | Spain | 2005 | 73,0 | Moderado | Crise bancária |
 | Portugal | 2007 | 72,7 | Moderado | Crise bancária |
-| Suriname | 2013 | 71,7 | Moderado | Crise cambial |
 
 ### Alarmes sem crise (classe Crítico, nenhuma crise nos 3 anos seguintes)
 
 | País | Anos | Score médio |
 |---|---|---|
-| Bahrain | 2016, 2017, 2018, 2019, 2020, 2021 | 53,9 |
+| Bahrain | 2016, 2017, 2018, 2019, 2020, 2021 | 53,8 |
 | Burundi | 2005, 2019, 2020 | 32,0 |
 | Eritrea | 2006, 2007, 2008 | 19,7 |
 | Ethiopia | 2008, 2012, 2017 | 35,6 |
@@ -121,7 +121,6 @@ AUC de cada bloco sozinho (só país-anos com o bloco calculado). Um bloco perto
 | Pakistan | 2013, 2018 | 34,5 |
 | Lebanon | 2015, 2016 | 46,1 |
 | Lao PDR | 2017, 2018 | 41,5 |
-| Antigua and Barbuda | 2012 | 75,0 |
 | Gambia, The | 2014 | 24,7 |
 | Yemen, Rep. | 2015 | 23,0 |
 | Dominican Republic | 2020 | 54,5 |

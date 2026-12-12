@@ -17,7 +17,8 @@ Regras de tradução para os vetos do método (provisórias, a rever pelo autor)
 - Montantes residuais (ex.: obrigações chinesas anteriores a 1949, holdouts) não contam.
 - conflito: intensidade 2 no UCDP (≥ 1.000 mortes em combate no ano) no território do país = «guerra»;
   intensidade 1 = «baixa_intensidade» (alerta). Conflitos extra-sistémicos não contam. O critério de
-  controlo territorial não está nas fontes e fica para o analista.
+  controlo territorial não está nas fontes e fica para o analista. Governos que combatem em coligação fora do
+  seu território (ex.: EUA e Reino Unido no Iémen) ficam com `conflito_externo`, que é só informativo.
 """
 from __future__ import annotations
 
@@ -150,24 +151,38 @@ def nova_crise_default(atual: dict, anterior: dict, pib_usd, pib_ant) -> bool:
 
 # ---------------------------------------------------------------- conflitos (UCDP)
 
-def ler_conflitos(zip_path: pathlib.Path, nomes_wb: dict) -> tuple[dict, list[str]]:
+def ler_conflitos(zip_path: pathlib.Path, nomes_wb: dict) -> tuple[dict, list[str], dict]:
     zf = zipfile.ZipFile(zip_path)
     nome = next(n for n in zf.namelist() if n.endswith(".csv"))
-    out, sem = {}, set()
+    out, sem, externos = {}, set(), {}
     for r in csv.DictReader(io.TextIOWrapper(zf.open(nome), encoding="utf-8")):
         if r["type_of_conflict"] == "1":          # extra-sistémico
             continue
         ano, inten = int(r["year"]), int(r["intensity_level"])
+        novo = "guerra" if inten == 2 else "baixa_intensidade"
+        fora = {_iso(n, nomes_wb) for n in governos_fora(r)}
         for loc in r["location"].split(","):
             iso = _iso(loc, nomes_wb)
             if iso is None:
                 sem.add(loc.strip())
                 continue
-            atual = out.setdefault(iso, {}).get(ano)
-            novo = "guerra" if inten == 2 else "baixa_intensidade"
-            if atual != "guerra":
-                out[iso][ano] = novo
-    return out, sorted(sem)
+            destino = externos if iso in fora else out
+            if destino.setdefault(iso, {}).get(ano) != "guerra":
+                destino[iso][ano] = novo
+    return out, sorted(sem), externos
+
+
+def governos_fora(r: dict) -> set[str]:
+    """Governos que combatem fora do seu território num conflito interestatal (revisão de 2026).
+
+    No UCDP/PRIO, `location` de um conflito interestatal lista os territórios de TODOS os governos envolvidos,
+    mesmo quando só se combate num deles. Quando um dos lados é uma coligação de dois ou mais governos
+    (ex.: EUA e Reino Unido contra os Houthis no Iémen, 2024–2025), a coligação está a intervir no
+    estrangeiro: esses países ficam com «conflito no estrangeiro» e não com conflito no seu território."""
+    if r.get("type_of_conflict") != "2":
+        return set()
+    lados = [x for x in (r.get("side_a", ""), r.get("side_b", "")) if x.count("Government of") >= 2]
+    return {n.replace("Government of", "").strip() for lado in lados for n in lado.split(",")}
 
 
 # ---------------------------------------------------------------- crises
@@ -208,7 +223,7 @@ def construir(raiz: pathlib.Path, cache: pathlib.Path, paises: list[dict], baixa
     cambio = baixar_serie(SERIE_CAMBIO, anos, cache, forcar)
 
     defaults, sem_boc = ler_defaults(boc, nomes_wb)
-    conflitos, sem_ucdp = ler_conflitos(ucdp, nomes_wb)
+    conflitos, sem_ucdp, externos = ler_conflitos(ucdp, nomes_wb)
     bancarias = crises_bancarias(raiz / "dados" / "fontes_eventos" / "crises_bancarias_laeven_valencia_2018.csv")
     cambiais = crises_cambiais({k: v for k, v in cambio.items() if k in isos})
     ultimo_boc = max(a for s in defaults.values() for a in s)
@@ -231,6 +246,8 @@ def construir(raiz: pathlib.Path, cache: pathlib.Path, paises: list[dict], baixa
                 e["nota_default"] = "; ".join(notas)
             if ano <= ultimo_ucdp:
                 e["conflito"] = conflitos.get(iso, {}).get(ano, "nenhum")
+                if ano in externos.get(iso, {}):
+                    e["conflito_externo"] = externos[iso][ano]
             if ano <= 2017:
                 e["crise_bancaria"] = ano in bancarias.get(iso, set())
             eventos.setdefault(iso, {})[ano] = e

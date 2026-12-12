@@ -66,6 +66,7 @@ INDIC = {
     "reer_desvio": ("Desvio da taxa de câmbio real face à média", "{v}%", 1),
     "juros_reais": ("Juros reais", "{v} pontos percentuais", 1),
     "credito_privado": ("Crédito a famílias e empresas", "{v}% do PIB", 0),
+    "credit_gap": ("Crédito acima da tendência (credit gap)", "{v} pontos do PIB", 1),
     "npl": ("Crédito malparado", "{v}% dos empréstimos", 1),
     "saldo_fiscal": ("Saldo do orçamento antes de juros", "{v}% do PIB", 1),
     "receita": ("Receita do Estado", "{v}% do PIB", 1),
@@ -642,7 +643,33 @@ def cartao_area(bid, bl, res, folhas) -> str:
             f'<ul class="indicadores">{"".join(linhas)}</ul>{sem}</article>')
 
 
-def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None) -> str:
+def notas_dados(entrada: dict | None) -> str:
+    """Caixa com as correções manuais aos dados e as ressalvas dos eventos (revisão de dados de 2026)."""
+    if not entrada:
+        return ""
+    itens = []
+    for ind, e in (entrada.get("dados") or {}).items():
+        if e.get("correcao"):
+            nm = INDIC.get(ind, (ind.replace("_", " "),))[0]
+            itens.append(f"<li><strong>{html.escape(nm)}</strong>: {html.escape(e['correcao'])}.</li>")
+    ev = entrada.get("eventos") or {}
+    nd = str(ev.get("nota_default") or "")
+    if ev.get("default") not in (None, "nenhum") and "última edição" in nd:
+        itens.append("<li><strong>Incumprimento da dívida</strong>: registado na última base disponível (estado de "
+                     "2024, Bank of Canada / Bank of England) e ainda não confirmado para o ano atual.</li>")
+    elif nd.startswith("revisto"):
+        itens.append(f"<li><strong>Incumprimento da dívida</strong>: {html.escape(nd[len('revisto: '):])}.</li>")
+    if ev.get("conflito_externo"):
+        itens.append("<li><strong>Conflito armado</strong>: o país participa num conflito fora do seu território "
+                     "(UCDP). Não conta como conflito no país.</li>")
+    if not itens:
+        return ""
+    return ('<div class="caixa-info"><h2>Notas sobre os dados</h2><ul>' + "".join(itens) + "</ul>"
+            '<p class="menor">Corrigimos à mão os dados das fontes quando estão comprovadamente errados. '
+            'Ver <a href="../metodo.html#revisao">como revemos os dados</a>.</p></div>')
+
+
+def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None) -> str:
     nome = l["nome_pt"]
     res = {**r["central"]["blocos"], **(r.get("coesao") or {}).get("blocos", {})}
     folhas = {bl.id: [f for ln in bl.linhas for f in ln.folhas if f.estado == "ok" and f.score is not None]
@@ -670,7 +697,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None) -> str:
                   + "".join(f'<li class="aviso-forte">⚠️ {VETO_TXT.get(v["id"], v["nome"])}</li>' for v in graves)
                   + "</ul></div>")
         corpo = (cab + '<div class="caixa-info"><h2>Sem dados suficientes para dar uma nota</h2>' + explica + "</div>"
-                 + alerta
+                 + alerta + notas_dados(entrada)
                  + '<h2>O que se sabe</h2><div class="areas-ficha">'
                  + "".join(cartao_area(b, None, res.get(b), folhas.get(b, [])) for b in AREAS if b in res)
                  + "</div>")
@@ -726,7 +753,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None) -> str:
                     if (est := faltas_importantes(r)[1]) else ""))
     tecnico = (f'<details class="tecnico"><summary>Ver detalhes técnicos (todos os indicadores, fontes e anos)</summary>'
                f'{md_para_html(md, saltar_titulo=True)}</details>')
-    corpo = (cab + topo + resumo + avisos + f'<h2>As áreas, uma a uma</h2><div class="areas-ficha">{areas}</div>'
+    corpo = (cab + topo + resumo + avisos + notas_dados(entrada) + f'<h2>As áreas, uma a uma</h2><div class="areas-ficha">{areas}</div>'
              + evol + comparacao + qualidade + tecnico)
     return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao pais">{corpo}</section>', raiz="../",
                   descricao=f"{nome}: nota {_n(score, 0)} em 100, classe {l['classe_final']}. Retrato do país em dados.")
@@ -786,6 +813,23 @@ nota das relações com o exterior desce; acima de 60%, esse indicador vale zero
 de um sistema financeiro desenvolvido; muito acima disso, é endividamento excessivo.</li>
 <li><strong>Desemprego baixo não chega.</strong> Onde muita gente trabalha por conta própria ou sem contrato, o
 desemprego oficial é enganador — por isso também medimos o emprego precário.</li>
+</ul>
+<h2 id="revisao">Como revemos os dados</h2>
+<p>As fontes oficiais também erram: quebras de série, projeções apresentadas como dados medidos e bases que só
+são atualizadas um ano depois. Por isso:</p>
+<ul>
+<li><strong>Validação automática.</strong> Antes de cada publicação, um programa procura valores impossíveis, saltos
+bruscos de um ano para o outro e fontes que se contradizem. Se aparecer um problema novo, o site não é atualizado
+até alguém o rever.</li>
+<li><strong>Correções à mão, sempre assinaladas.</strong> Quando um dado está comprovadamente errado, apagamo-lo ou
+corrigimo-lo, e a página do país diz o que mudou e porquê. Dados oficiais duvidosos, sem alternativa fiável, ficam
+com um aviso.</li>
+<li><strong>Projeções valem menos.</strong> A população, a fecundidade, a esperança de vida e a migração dos anos
+mais recentes são projeções da ONU, não medições, e contam como dados estimados.</li>
+<li><strong>Incumprimentos revistos.</strong> A base de incumprimentos de dívida descreve o ano anterior. Os casos
+já resolvidos são corrigidos à mão; os restantes aparecem como «por confirmar».</li>
+<li><strong>Conflitos no sítio certo.</strong> Um país que combate fora do seu território (por exemplo, numa
+coligação) não fica com «conflito no país».</li>
 </ul>
 <h2>Limites</h2>
 <p>Os resultados são automáticos. Alguns indicadores do método completo (por exemplo, liberdade religiosa,
@@ -862,13 +906,13 @@ alerta estava ligado, houve crise bancária em 20 de cada 100 casos, contra 4 em
 
 def calcular_historico(raiz: pathlib.Path, anos, config) -> pathlib.Path:
     """Nota e classe de cada país em cada ano (usa a cache de dados do pipeline)."""
-    from .__main__ import _carregar, carregar_eventos
-    from .montar import montar_ano, series_do_indicador
+    from .__main__ import _carregar, carregar_correcoes, carregar_eventos
+    from .montar import calcular_finais, montar_ano
     cfg = carregar_config(config)
     cfg["monte_carlo"]["ativo"] = False
     fontes, paises, brutos = _carregar()
     isos = {p["iso3"] for p in paises}
-    finais = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in fontes["indicadores"].items()}
+    finais = calcular_finais(fontes, brutos, isos, carregar_correcoes(raiz))
     eventos = carregar_eventos()
     destino = raiz / "resultados" / "historico.csv"
     with open(destino, "w", newline="", encoding="utf-8") as f:
@@ -927,7 +971,7 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
         r = analisar(entrada, cfg)
         (saida / "paises" / f"{l['iso3']}.html").write_text(
             pagina_pais(l, r, md, hist.get(l["iso3"], []), med_reg.get(l["regiao_pt"], {}),
-                        med_rend.get(l["rend_pt"], {}), regime_de(entrada)), encoding="utf-8")
+                        med_rend.get(l["rend_pt"], {}), regime_de(entrada), entrada), encoding="utf-8")
     bt = res / "backtest"
     if bt.exists():
         for v in sorted(bt.iterdir()):
