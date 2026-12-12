@@ -200,12 +200,20 @@ def main(argv=None):
     t.add_argument("--ate", type=int, default=2021)
     t.add_argument("--horizonte", type=int, default=3)
     t.add_argument("--config", default=str(RAIZ / "config" / "v6.7.yaml"))
+    k = sub.add_parser("cobertura", help="relatório de cobertura dos dados (depois de `correr`)")
+    k.add_argument("--ano", type=int, required=True)
+    k.add_argument("--config", default=str(RAIZ / "config" / "v6.7.yaml"))
     w = sub.add_parser("site", help="gerar o site estático (pasta site/)")
     w.add_argument("--ano", type=int, help="ano dos resultados (por omissão o mais recente)")
     a = ap.parse_args(argv)
     if a.cmd == "baixar":
         _carregar(a.forcar)
         print("Séries em cache/")
+    elif a.cmd == "cobertura":
+        from .cobertura import relatorio
+        destino = RAIZ / "resultados" / str(a.ano) / "cobertura.md"
+        destino.write_text(relatorio(RAIZ, a.ano, carregar_config(a.config)), encoding="utf-8")
+        print(f"Relatório em {destino}")
     elif a.cmd == "site":
         from .site import gerar
         print(f"Site em {gerar(RAIZ, a.ano)}")

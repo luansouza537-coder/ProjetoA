@@ -52,6 +52,7 @@ python -m pipeline baixar                       # descarrega as séries para cac
 python -m pipeline eventos                      # base de eventos: defaults, conflitos, crises
 python -m pipeline correr --ano 2025            # todos os países
 python -m pipeline backtest                     # 2005–2021: o score antecipa as crises?
+python -m pipeline cobertura --ano 2025         # que países e indicadores têm dados
 python -m pipeline site                         # gera o site estático em site/
 python -m pipeline correr --ano 2025 --paises BRA PRT MEX
 ```
