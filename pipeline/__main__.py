@@ -205,6 +205,7 @@ def main(argv=None):
     k.add_argument("--config", default=str(RAIZ / "config" / "v6.7.yaml"))
     w = sub.add_parser("site", help="gerar o site estático (pasta site/)")
     w.add_argument("--ano", type=int, help="ano dos resultados (por omissão o mais recente)")
+    w.add_argument("--sem-historico", action="store_true", help="não recalcular resultados/historico.csv")
     a = ap.parse_args(argv)
     if a.cmd == "baixar":
         _carregar(a.forcar)
@@ -215,8 +216,12 @@ def main(argv=None):
         destino.write_text(relatorio(RAIZ, a.ano, carregar_config(a.config)), encoding="utf-8")
         print(f"Relatório em {destino}")
     elif a.cmd == "site":
-        from .site import gerar
-        print(f"Site em {gerar(RAIZ, a.ano)}")
+        from .site import calcular_historico, gerar
+        anos_res = sorted(int(p.name) for p in (RAIZ / "resultados").iterdir() if p.name.isdigit())
+        ano = a.ano or anos_res[-1]
+        if not a.sem_historico and CACHE.exists():
+            print(f"Histórico em {calcular_historico(RAIZ, range(2005, ano + 1), str(RAIZ / 'config' / 'v6.7.yaml'))}")
+        print(f"Site em {gerar(RAIZ, ano)}")
     elif a.cmd == "backtest":
         backtest(a.de, a.ate, a.config, a.horizonte)
     elif a.cmd == "eventos":

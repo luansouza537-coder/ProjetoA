@@ -1,5 +1,6 @@
 """Testes do gerador do site (conversão de markdown)."""
-from pipeline.site import md_para_html, selo
+from pipeline.markdown_html import md_para_html
+from pipeline.site import selo
 
 
 def test_tabela_e_barra():

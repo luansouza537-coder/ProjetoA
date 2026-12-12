@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O método é fiável? — Raio-X dos Países</title>
+<meta name="description" content="Um retrato de cada país em dados: economia, contas públicas, sociedade, instituições e população, explicados em linguagem simples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo"><div class="faixa topo-in">
+<a class="marca" href="index.html"><span class="marca-icone" aria-hidden="true">◎</span>Raio-X dos Países</a>
+<nav aria-label="Principal"><a href="index.html">Início</a><a href="explorar.html">Explorar</a><a href="comparar.html">Comparar</a><a href="metodo.html">Como funciona</a></nav>
+</div></header>
+<main>
+
+<section class="faixa secao estreito">
+<h1>O método é fiável?</h1>
+<p class="lead">Uma nota só é útil se medir algo real. Por isso testámos o método com 20 anos de dados.</p>
+<h2>Como testámos</h2>
+<p>Calculámos a nota de cada país em cada ano de 2005 a 2021, usando <strong>só os dados que existiam até esse
+ano</strong>. Depois vimos o que aconteceu nos 3 anos seguintes: o país deixou de pagar a dívida? A moeda caiu a
+pique?</p>
+<h2>O resultado</h2>
+<p>Quantos países de cada classe tiveram uma crise de dívida ou de moeda nos 3 anos seguintes:</p>
+<div class="hbars" role="img" aria-label="Forte: 3 em cada 100; Moderado: 5 em cada 100; Intermédio: 8 em cada 100; Frágil: 18 em cada 100; Crítico: 40 em cada 100"><div class="hbar" title="Forte: 2,9% (20 de 691 casos)"><div class="hbar-rot"><span class="selo selo-0">Forte</span></div><div class="hbar-trilho"><i style="width:7.2%"></i></div><div class="hbar-val">3 em 100</div></div><div class="hbar" title="Moderado: 5,2% (52 de 993 casos)"><div class="hbar-rot"><span class="selo selo-1">Moderado</span></div><div class="hbar-trilho"><i style="width:13.1%"></i></div><div class="hbar-val">5 em 100</div></div><div class="hbar" title="Intermédio: 7,7% (51 de 663 casos)"><div class="hbar-rot"><span class="selo selo-2">Intermédio</span></div><div class="hbar-trilho"><i style="width:19.2%"></i></div><div class="hbar-val">8 em 100</div></div><div class="hbar" title="Frágil: 18,1% (39 de 215 casos)"><div class="hbar-rot"><span class="selo selo-3">Frágil</span></div><div class="hbar-trilho"><i style="width:45.3%"></i></div><div class="hbar-val">18 em 100</div></div><div class="hbar" title="Crítico: 40,0% (16 de 40 casos)"><div class="hbar-rot"><span class="selo selo-4">Crítico</span></div><div class="hbar-trilho"><i style="width:100.0%"></i></div><div class="hbar-val">40 em 100</div></div></div>
+<p>Quanto pior a classe, mais crises — em todos os degraus. Os países Frágeis e Críticos tiveram cerca de
+<strong>7 vezes mais incumprimentos de dívida</strong> do que os Fortes e Moderados.</p>
+<h2>Um exemplo</h2>
+<p>Em 2006, a Irlanda e a Espanha tinham notas altas, mas o crédito tinha crescido muito acima do normal. A versão
+nova do método (em teste) assinala estes «booms de crédito» — e as crises bancárias chegaram em 2008. Quando esse
+alerta estava ligado, houve crise bancária em 20 de cada 100 casos, contra 4 em 100 sem ele.</p>
+<h2>O que o teste não prova</h2>
+<ul>
+<li>Usámos os dados corrigidos de hoje, não os que se conheciam na altura: o resultado real seria um pouco pior.</li>
+<li>A nota descreve o estado do país; não diz quando, nem se, uma crise vai acontecer.</li>
+</ul>
+<h2>Para quem quer os detalhes</h2>
+<ul><li><a href="backtest/v6.7.html">Relatório técnico — método v6.7</a></li><li><a href="backtest/v7.0-rascunho.html">Relatório técnico — método v7.0-rascunho</a></li><li><a href="backtest/v7.1-rascunho.html">Relatório técnico — método v7.1-rascunho</a></li></ul>
+</section>
+
+</main>
+<footer class="rodape"><div class="faixa">
+<p><strong>Raio-X dos Países</strong> — um retrato de cada país com dados públicos. Resultados automáticos e provisórios;
+não é aconselhamento de investimento.</p>
+<p><a href="metodo.html">Como funciona</a> · <a href="validacao.html">O método é fiável?</a> ·
+Dados: Banco Mundial, FMI, UCDP (Uppsala), Bank of Canada / Bank of England.</p>
+</div></footer>
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -94,10 +94,19 @@ python -m pipeline backtest --config config/v6.7.yaml
 python -m pipeline backtest --config config/v7.1-rascunho.yaml
 ```
 
-## Site (Vercel)
+## Site (Vercel) — «Raio-X dos Países»
 
-`python -m pipeline site` gera em `site/` um site estático com o ranking (pesquisa e filtros), a ficha de cada país,
-o backtest e o método. Não precisa de servidor.
+`python -m pipeline site` gera em `site/` um site estático para o público em geral:
+
+- **Início:** o que é o projeto, as 9 áreas, como ler a nota, mapa-múndi, destaques e perguntas frequentes.
+- **Ficha de cada país:** resumo em linguagem simples, as áreas em cartões com os números principais explicados,
+  evolução da nota desde 2005, comparação com a região e o grupo de rendimento, e os detalhes técnicos num botão.
+- **Explorar** (ordenar por nota geral ou por área, filtros) e **Comparar** (até 3 países lado a lado).
+- **Como funciona** e **O método é fiável?** (o backtest em linguagem simples).
+
+O comando também recalcula `resultados/historico.csv` (nota de cada país em cada ano; usa a cache de dados).
+Os textos e nomes simples dos indicadores estão em `pipeline/site.py`; o estilo e o JavaScript em
+`pipeline/site_estatico/`. O mapa vem de `dados/mapa_mundo.json` (Natural Earth, gerado por `pipeline/mapa.py`).
 
 Publicar na Vercel (uma vez): entrar em vercel.com com a conta do GitHub → **Add New… → Project** → escolher este
 repositório → **Deploy**. O `vercel.json` já diz à Vercel para servir a pasta `site/` sem build. A partir daí,

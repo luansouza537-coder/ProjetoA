@@ -3,17 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Backtest v6.7</title>
-<meta name="description" content="Robustez estrutural de 217 países: score, classe, vetos e backtest contra crises.">
+<title>Relatório técnico do backtest — v6.7</title>
+<meta name="description" content="Um retrato de cada país em dados: economia, contas públicas, sociedade, instituições e população, explicados em linguagem simples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../estilo.css">
 </head>
 <body>
-<header class="topo"><div class="faixa">
-<a class="marca" href="../index.html">Análise de País</a>
-<nav><a href="../index.html">Ranking</a><a href="../backtest.html">Backtest</a><a href="../metodo.html">Método</a></nav>
+<header class="topo"><div class="faixa topo-in">
+<a class="marca" href="../index.html"><span class="marca-icone" aria-hidden="true">◎</span>Raio-X dos Países</a>
+<nav aria-label="Principal"><a href="../index.html">Início</a><a href="../explorar.html">Explorar</a><a href="../comparar.html">Comparar</a><a href="../metodo.html">Como funciona</a></nav>
 </div></header>
-<main class="faixa">
-<article class="relatorio"><p class="menor"><a href="../backtest.html">← Backtest</a></p><h2>Backtest do método v6.7 — 2005–2021</h2>
+<main>
+<section class="faixa secao"><p class="migalhas"><a href="../validacao.html">← O método é fiável?</a></p><article class="relatorio"><h2>Backtest do método v6.7 — 2005–2021</h2>
 <p>Para cada país e ano <em>t</em> calcula-se o score só com dados até <em>t</em> e verifica-se se começa uma crise nos 3 anos seguintes (<em>t</em>+1 … <em>t</em>+3). Só contam crises novas (o país sai da amostra desse tipo se teve um início do mesmo tipo em <em>t</em>−2 … <em>t</em>, ou se já está em default). Mede-se o score sem os vetos existenciais e a classe após os vetos macro.</p>
 <p>Amostra: 3042 observações país-ano · 184 países.</p>
 <div class="nota"><strong>Limites.</strong> As séries são as revistas de hoje, não as que se conheciam na altura, e alguns dados de <em>t</em> só saem em <em>t</em>+1: o resultado é um pouco otimista. As crises bancárias só existem até 2017 e os defaults até 2024; cada tipo é avaliado só nos anos em que a janela cabe na cobertura. Os anos seguidos do mesmo país não são independentes, por isso os intervalos de confiança são aproximados (estreitos demais).</div>
@@ -38,8 +41,14 @@
 <h4>Crises que o método não viu (classe Forte ou Moderado no ano anterior à crise)</h4>
 <div class="tabela"><table><thead><tr><th>País</th><th>Ano <em>t</em></th><th>Score</th><th>Classe</th><th>Crise</th></tr></thead><tbody><tr><td>Sweden</td><td>2006</td><td>90,6</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>Netherlands</td><td>2007</td><td>90,2</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>Denmark</td><td>2006</td><td>89,4</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>Ireland</td><td>2005</td><td>87,0</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>Switzerland</td><td>2007</td><td>85,1</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>Austria</td><td>2007</td><td>84,6</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>United Kingdom</td><td>2005</td><td>84,5</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>Belgium</td><td>2007</td><td>84,2</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>Colombia</td><td>2013</td><td>82,7</td><td>Forte</td><td>Crise cambial</td></tr><tr><td>Azerbaijan</td><td>2013</td><td>82,7</td><td>Forte</td><td>Crise cambial</td></tr><tr><td>France</td><td>2006</td><td>81,4</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>Luxembourg</td><td>2006</td><td>81,0</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>Germany</td><td>2007</td><td>80,6</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>Slovenia</td><td>2006</td><td>80,2</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>Mongolia</td><td>2006</td><td>80,0</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>United States</td><td>2006</td><td>79,5</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>Russian Federation</td><td>2012</td><td>79,4</td><td>Forte</td><td>Crise cambial</td></tr><tr><td>Suriname</td><td>2013</td><td>78,4</td><td>Forte</td><td>Crise cambial</td></tr><tr><td>Russian Federation</td><td>2021</td><td>78,3</td><td>Forte</td><td>Default soberano</td></tr><tr><td>Brazil</td><td>2012</td><td>77,7</td><td>Forte</td><td>Crise cambial</td></tr><tr><td>Argentina</td><td>2011</td><td>77,7</td><td>Forte</td><td>Crise cambial</td></tr><tr><td>Kazakhstan</td><td>2014</td><td>76,1</td><td>Forte</td><td>Crise cambial</td></tr><tr><td>Turkiye</td><td>2015</td><td>76,1</td><td>Forte</td><td>Crise cambial</td></tr><tr><td>Iceland</td><td>2007</td><td>75,9</td><td>Forte</td><td>Crise bancária</td></tr><tr><td>Iceland</td><td>2007</td><td>75,9</td><td>Forte</td><td>Crise cambial</td></tr></tbody></table></div>
 <h4>Alarmes sem crise (classe Crítico, nenhuma crise nos 3 anos seguintes)</h4>
-<div class="tabela"><table><thead><tr><th>País</th><th>Anos</th><th>Score médio</th></tr></thead><tbody><tr><td>Bahrain</td><td>2016, 2017, 2018, 2019, 2020, 2021</td><td>65,5</td></tr><tr><td>Burundi</td><td>2005, 2019, 2020</td><td>38,3</td></tr><tr><td>Ethiopia</td><td>2008, 2012, 2017</td><td>43,6</td></tr><tr><td>Mongolia</td><td>2008, 2017, 2018</td><td>65,8</td></tr><tr><td>Pakistan</td><td>2013, 2018</td><td>39,6</td></tr><tr><td>Lebanon</td><td>2015, 2016</td><td>50,1</td></tr><tr><td>Lao PDR</td><td>2017, 2018</td><td>50,3</td></tr><tr><td>Antigua and Barbuda</td><td>2012</td><td>70,0</td></tr><tr><td>Dominican Republic</td><td>2020</td><td>53,0</td></tr><tr><td>Montenegro</td><td>2020</td><td>52,5</td></tr></tbody></table></div></article>
+<div class="tabela"><table><thead><tr><th>País</th><th>Anos</th><th>Score médio</th></tr></thead><tbody><tr><td>Bahrain</td><td>2016, 2017, 2018, 2019, 2020, 2021</td><td>65,5</td></tr><tr><td>Burundi</td><td>2005, 2019, 2020</td><td>38,3</td></tr><tr><td>Ethiopia</td><td>2008, 2012, 2017</td><td>43,6</td></tr><tr><td>Mongolia</td><td>2008, 2017, 2018</td><td>65,8</td></tr><tr><td>Pakistan</td><td>2013, 2018</td><td>39,6</td></tr><tr><td>Lebanon</td><td>2015, 2016</td><td>50,1</td></tr><tr><td>Lao PDR</td><td>2017, 2018</td><td>50,3</td></tr><tr><td>Antigua and Barbuda</td><td>2012</td><td>70,0</td></tr><tr><td>Dominican Republic</td><td>2020</td><td>53,0</td></tr><tr><td>Montenegro</td><td>2020</td><td>52,5</td></tr></tbody></table></div></article></section>
 </main>
-<footer class="faixa rodape"><p>Resultado automático e provisório, calculado com dados públicos do Banco Mundial, do FMI, do UCDP e do Bank of Canada/Bank of England. Cerca de um terço dos indicadores do método ainda não é automático. Não é aconselhamento de investimento.</p></footer>
+<footer class="rodape"><div class="faixa">
+<p><strong>Raio-X dos Países</strong> — um retrato de cada país com dados públicos. Resultados automáticos e provisórios;
+não é aconselhamento de investimento.</p>
+<p><a href="../metodo.html">Como funciona</a> · <a href="../validacao.html">O método é fiável?</a> ·
+Dados: Banco Mundial, FMI, UCDP (Uppsala), Bank of Canada / Bank of England.</p>
+</div></footer>
+<script src="../app.js" defer></script>
 </body>
 </html>

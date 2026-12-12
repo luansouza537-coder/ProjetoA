@@ -1,9 +1,9 @@
-"""Site estático com os resultados (pasta site/, publicada pela Vercel).
+"""Site estático «Raio-X dos Países» (pasta site/, publicada pela Vercel).
 
     python -m pipeline site            # usa o ano mais recente em resultados/
 
-Não descarrega nada: lê resultados/<ano>/, resultados/backtest/ e docs/, e escreve HTML simples
-(sem dependências externas, sem JavaScript de terceiros).
+Lê resultados/<ano>/, resultados/historico.csv, resultados/backtest/, dados/auto/<ano>/ e docs/.
+Escreve HTML simples, sem dependências externas além de uma fonte do Google Fonts.
 """
 from __future__ import annotations
 
@@ -14,261 +14,664 @@ import json
 import pathlib
 import re
 import shutil
+import statistics
 
+import yaml
+
+from motor import analisar, carregar_config
+
+from .markdown_html import md_para_html
+
+NOME_SITE = "Raio-X dos Países"
 CLASSES = ["Forte", "Moderado", "Intermédio", "Frágil", "Crítico"]
+CLASSE_TXT = {
+    "Forte": "Economia equilibrada, contas em ordem, boas condições de vida e instituições sólidas.",
+    "Moderado": "Base sólida no geral, com alguns pontos fracos a acompanhar.",
+    "Intermédio": "Pontos fortes e fracos em equilíbrio; mais exposto quando as coisas correm mal.",
+    "Frágil": "Desequilíbrios importantes em várias áreas ao mesmo tempo.",
+    "Crítico": "Problemas graves — guerra, dívida em incumprimento, inflação descontrolada — ou várias áreas muito fracas.",
+}
+# área: (nome simples, ícone, o que mede)
+AREAS = {
+    "A": ("Economia e produção", "🏭", "Crescimento, rendimento por pessoa, investimento e indústria."),
+    "B": ("Preços, moeda e bancos", "💶", "Inflação, taxa de câmbio, juros e saúde do crédito."),
+    "C": ("Contas do Estado", "🏛️", "Saldo do orçamento, receita, dívida pública e quanto se paga de juros."),
+    "D": ("Relações com o exterior", "🌍", "Comércio, reservas em moeda estrangeira e dívida ao exterior."),
+    "E": ("Trabalho e condições de vida", "👥", "Emprego, desigualdade, pobreza, saúde e educação."),
+    "F1": ("Capacidade do Estado", "⚙️", "Eficácia do governo e acesso a água, saneamento, eletricidade e internet."),
+    "F2": ("Instituições e democracia", "⚖️", "Liberdades, estabilidade política, corrupção e Estado de direito."),
+    "G": ("População", "📈", "Filhos por mulher, envelhecimento e migração."),
+    "H": ("Liberdade religiosa", "🕊️", "Restrições do Estado à religião (ainda sem dados automáticos)."),
+}
 REGIOES = {
     "East Asia & Pacific": "Ásia Oriental e Pacífico",
     "Europe & Central Asia": "Europa e Ásia Central",
     "Latin America & Caribbean": "América Latina e Caraíbas",
-    "Middle East, North Africa, Afghanistan & Pakistan": "Médio Oriente, Norte de África, Afeganistão e Paquistão",
+    "Middle East, North Africa, Afghanistan & Pakistan": "Médio Oriente e Norte de África",
     "North America": "América do Norte",
     "South Asia": "Ásia do Sul",
     "Sub-Saharan Africa": "África Subsariana",
 }
 RENDIMENTO = {"alto": "Alto", "medio_alto": "Médio-alto", "medio_baixo": "Médio-baixo", "baixo": "Baixo"}
-AVISO = ("Resultado automático e provisório, calculado com dados públicos do Banco Mundial, do FMI, do UCDP e do "
-         "Bank of Canada/Bank of England. Cerca de um terço dos indicadores do método ainda não é automático. "
-         "Não é aconselhamento de investimento.")
+# indicador: (nome simples, formato do valor, casas decimais)
+INDIC = {
+    "crescimento_pib": ("Crescimento da economia", "{v}% ao ano", 1),
+    "pib_pc_ppp": ("Rendimento médio por pessoa", "{v} dólares por ano (paridade de poder de compra)", 0),
+    "fbkf": ("Investimento", "{v}% do PIB", 1),
+    "producao_industrial": ("Crescimento da indústria", "{v}% ao ano", 1),
+    "emprego_agricultura": ("Emprego na agricultura", "{v}% dos empregos", 1),
+    "va_manufatura": ("Peso da indústria transformadora", "{v}% do PIB", 1),
+    "inflacao_ipc": ("Inflação", "{v}% ao ano", 1),
+    "reer_desvio": ("Desvio da taxa de câmbio real face à média", "{v}%", 1),
+    "juros_reais": ("Juros reais", "{v} pontos percentuais", 1),
+    "credito_privado": ("Crédito a famílias e empresas", "{v}% do PIB", 0),
+    "npl": ("Crédito malparado", "{v}% dos empréstimos", 1),
+    "saldo_fiscal": ("Saldo do orçamento antes de juros", "{v}% do PIB", 1),
+    "receita": ("Receita do Estado", "{v}% do PIB", 1),
+    "juros_receita": ("Juros da dívida pública", "{v}% da receita", 1),
+    "divida_publica": ("Dívida pública", "{v}% do PIB", 0),
+    "balanca_comercial": ("Exportações menos importações", "{v}% do PIB", 1),
+    "conta_corrente": ("Saldo com o exterior", "{v}% do PIB", 1),
+    "reservas_meses": ("Reservas em moeda estrangeira", "{v} meses de importações", 1),
+    "divida_externa": ("Dívida externa", "{v}% do rendimento nacional", 0),
+    "servico_divida": ("Pagamento da dívida externa", "{v}% das exportações", 1),
+    "remessas": ("Dinheiro enviado por emigrantes", "{v}% do PIB", 1),
+    "basic_balance": ("Saldo externo básico (conta corrente + investimento estrangeiro)", "{v}% do PIB", 1),
+    "ied_liquido": ("Investimento estrangeiro líquido", "{v}% do PIB", 1),
+    "dep_energia": ("Energia importada", "{v}% do consumo", 0),
+    "desemprego": ("Desemprego", "{v}%", 1),
+    "neet": ("Jovens sem estudar nem trabalhar", "{v}%", 1),
+    "gini": ("Desigualdade de rendimentos (Gini, 0 a 1)", "{v}", 2),
+    "pobreza_monetaria": ("Pobreza extrema", "{v}% da população", 1),
+    "mortalidade_infantil": ("Mortalidade infantil", "{v} por mil nascimentos", 1),
+    "oop_saude": ("Saúde paga do próprio bolso", "{v}% da despesa em saúde", 0),
+    "matricula_superior": ("Acesso ao ensino superior", "{v}% (taxa bruta)", 0),
+    "lays": ("Anos de escola com aprendizagem efetiva", "{v} anos", 1),
+    "suicidio": ("Taxa de suicídio", "{v} por 100 mil", 1),
+    "casamento_infantil": ("Casamento antes dos 18 anos", "{v}% das mulheres", 0),
+    "wgi_ge": ("Eficácia do governo", "melhor do que {v}% dos países", 0),
+    "agua": ("Acesso a água potável", "{v}% da população", 0),
+    "saneamento": ("Acesso a saneamento", "{v}% da população", 0),
+    "eletricidade": ("Acesso a eletricidade", "{v}% da população", 0),
+    "movel": ("Telemóveis", "{v} por 100 habitantes", 0),
+    "internet": ("Utilizadores de internet", "{v}% da população", 0),
+    "produtividade": ("Crescimento da produtividade", "{v}% ao ano", 1),
+    "wgi_va": ("Liberdade de expressão e eleições", "melhor do que {v}% dos países", 0),
+    "wgi_pv": ("Estabilidade política", "melhor do que {v}% dos países", 0),
+    "wgi_rq": ("Qualidade das regras para empresas", "melhor do que {v}% dos países", 0),
+    "wgi_cc": ("Controlo da corrupção", "melhor do que {v}% dos países", 0),
+    "estado_direito": ("Estado de direito", "melhor do que {v}% dos países", 0),
+    "tfr": ("Filhos por mulher", "{v}", 1),
+    "dependencia_idosos": ("População com 65 ou mais anos", "{v}% do total", 1),
+    "saldo_migratorio": ("Saldo migratório", "{v}% da população por ano", 2),
+}
+VETO_TXT = {
+    "divida": "A dívida pública está acima do nível considerado seguro e continua a subir.",
+    "inflacao": "A inflação está muito alta (acima de 25% ao ano).",
+    "reservas": "As reservas em moeda estrangeira cobrem menos de 2 meses de importações.",
+    "emp": "A moeda está sob forte pressão.",
+    "servico_divida": "O pagamento da dívida externa consome mais de 40% das exportações.",
+    "conflito": "O país está em guerra (mais de 1000 mortes por ano em combates).",
+    "default": "O país está em incumprimento da dívida (default).",
+}
+ALERTA_TXT = {
+    "divida": "A dívida pública está perto do nível considerado seguro.",
+    "inflacao": "A inflação está perto do limite de alerta.",
+    "reservas": "As reservas em moeda estrangeira estão perto do mínimo recomendado.",
+    "servico_divida": "O pagamento da dívida externa está perto do limite de alerta.",
+    "conflito": "Há conflito armado de baixa intensidade no país.",
+    "default": "A análise de dívida do FMI aponta risco alto.",
+}
+FAQ = [
+    ("De onde vêm os dados?",
+     "De fontes públicas e gratuitas: Banco Mundial, Fundo Monetário Internacional, Universidade de Uppsala "
+     "(conflitos armados) e Bank of Canada / Bank of England (incumprimentos de dívida). Os dados são atualizados "
+     "todos os meses."),
+    ("A nota é uma previsão?",
+     "Não. É um retrato do estado do país hoje, área a área. Mas o método foi testado nos últimos 20 anos e os "
+     "países com nota baixa tiveram muito mais crises — sinal de que a nota mede algo real."),
+    ("Porque é que um país não tem nota?",
+     "Para dar uma nota exigimos dados suficientes em pelo menos 5 áreas. Alguns microestados, territórios e "
+     "países fechados (como a Coreia do Norte) não publicam dados suficientes."),
+    ("Posso usar isto para investir?",
+     "Serve para perceber e comparar países, não é aconselhamento de investimento. Os resultados são automáticos "
+     "e cerca de um terço dos indicadores do método ainda não está incluído."),
+    ("De quando são os dados?",
+     "Usamos o dado mais recente de cada indicador. Na ficha de cada país, em «Ver detalhes técnicos», está o ano "
+     "e a fonte de cada número."),
+]
 
 
-# ---------------------------------------------------------------- markdown → HTML (o subconjunto usado nos relatórios)
-
-def _inline(t: str) -> str:
-    t = html.escape(t, quote=False)
-
-    def codigo(m):
-        c = m.group(1)
-        if c and set(c) <= {"█", "░"}:                     # barra de score desenhada com blocos
-            pct = 100 * c.count("█") / len(c)
-            return f'<span class="barra" aria-hidden="true"><i style="width:{pct:.0f}%"></i></span>'
-        return f"<code>{c}</code>"
-    t = re.sub(r"`([^`]*)`", codigo, t)
-    t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
-    t = re.sub(r"(?<![\w*])\*([^*\s][^*]*?)\*(?![\w*])", r"<em>\1</em>", t)
-
-    def link(m):
-        txt, url = m.group(1), m.group(2)
-        url = re.sub(r"^paises/([A-Z]{3})\.md$", r"\1.html", url)
-        return f'<a href="{url}">{txt}</a>'
-    t = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, t)
-    t = re.sub(r"(?<![\"'>=])(https?://[^\s<]+)", r'<a href="\1">\1</a>', t)
-    return t
+def _n(x, d=1) -> str:
+    if x is None or x == "":
+        return "—"
+    s = f"{float(x):,.{d}f}"
+    return s.replace(",", " ").replace(".", ",")
 
 
-def md_para_html(md: str, saltar_titulo=False) -> str:
-    out, para, lista, tabela = [], [], None, []
-
-    def fechar():
-        nonlocal para, lista, tabela
-        if para:
-            out.append("<p>" + _inline(" ".join(para)) + "</p>")
-            para = []
-        if lista is not None:
-            out.append("<ul>" + "".join(f"<li>{_inline(x)}</li>" for x in lista) + "</ul>")
-            lista = None
-        if tabela:
-            linhas = [[c.strip() for c in l.strip().strip("|").split("|")] for l in tabela]
-            cab, corpo = linhas[0], [l for l in linhas[1:] if not all(set(c) <= set("-: ") for c in l)]
-            h = "<div class=\"tabela\"><table><thead><tr>" + "".join(f"<th>{_inline(c)}</th>" for c in cab)
-            h += "</tr></thead><tbody>"
-            for l in corpo:
-                h += "<tr>" + "".join(f"<td>{_inline(c)}</td>" for c in l) + "</tr>"
-            out.append(h + "</tbody></table></div>")
-            tabela = []
-
-    for linha in md.splitlines():
-        s = linha.rstrip()
-        if s.startswith("|"):
-            if para or lista is not None:
-                fechar()
-            tabela.append(s)
-            continue
-        if tabela:
-            fechar()
-        if not s.strip():
-            fechar()
-        elif m := re.match(r"^(#{1,4}) (.*)", s):
-            fechar()
-            nivel = len(m.group(1))
-            if nivel == 1 and saltar_titulo:
-                continue
-            out.append(f"<h{nivel + 1}>{_inline(m.group(2))}</h{nivel + 1}>")
-        elif s.startswith("> "):
-            fechar()
-            out.append(f'<div class="nota">{_inline(s[2:])}</div>')
-        elif re.match(r"^\s*([-*]|\d+\.) ", s):
-            if para:
-                fechar()
-            lista = (lista or []) + [re.sub(r"^\s*([-*]|\d+\.) ", "", s)]
-        elif lista is not None and s.startswith("  "):
-            lista[-1] += " " + s.strip()
-        else:
-            if lista is not None:
-                fechar()
-            para.append(s.strip())
-    fechar()
-    return "\n".join(out)
+def _f(x):
+    return None if x in (None, "") else float(x)
 
 
-# ---------------------------------------------------------------- moldura das páginas
+def leitura(score) -> tuple[str, str]:
+    if score is None:
+        return "Sem dados", "na"
+    if score >= 70:
+        return "Bom", "bom"
+    if score >= 40:
+        return "Médio", "medio"
+    return "Fraco", "fraco"
 
-def pagina(titulo: str, corpo: str, raiz: str = "", ativo: str = "") -> str:
+
+def classe_base(c: str) -> str | None:
+    partes = [p for p in c.split(" / ") if p in CLASSES]
+    return partes[-1] if partes else None
+
+
+def selo(classe: str, grande=False) -> str:
+    partes = [p for p in classe.split(" / ") if p in CLASSES]
+    if not partes:
+        return '<span class="selo selo-na">Sem nota</span>'
+    g = " selo-g" if grande else ""
+    return " ou ".join(f'<span class="selo selo-{CLASSES.index(p)}{g}">{p}</span>' for p in partes)
+
+
+def barra(score, cls="") -> str:
+    if score is None:
+        return '<span class="barra vazia" aria-hidden="true"></span>'
+    return f'<span class="barra {cls}" aria-hidden="true"><i style="width:{max(0, min(100, score)):.0f}%"></i></span>'
+
+
+def area_min(b: str) -> str:
+    """Nome da área em minúsculas para o meio de uma frase (mantém «Estado»)."""
+    return AREAS[b][0][0].lower() + AREAS[b][0][1:]
+
+
+def _lista_pt(xs: list[str]) -> str:
+    return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " e " + xs[-1]
+
+
+# ---------------------------------------------------------------- moldura
+
+def pagina(titulo: str, corpo: str, raiz: str = "", ativo: str = "", descricao: str = "") -> str:
     def nav(href, nome, chave):
         cur = ' aria-current="page"' if chave == ativo else ""
         return f'<a href="{raiz}{href}"{cur}>{nome}</a>'
+    desc = descricao or ("Um retrato de cada país em dados: economia, contas públicas, sociedade, instituições e "
+                         "população, explicados em linguagem simples.")
     return f"""<!doctype html>
 <html lang="pt-PT">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(titulo)}</title>
-<meta name="description" content="Robustez estrutural de 217 países: score, classe, vetos e backtest contra crises.">
+<meta name="description" content="{html.escape(desc)}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{raiz}estilo.css">
 </head>
 <body>
-<header class="topo"><div class="faixa">
-<a class="marca" href="{raiz}index.html">Análise de País</a>
-<nav>{nav("index.html", "Ranking", "ranking")}{nav("backtest.html", "Backtest", "backtest")}{nav("metodo.html", "Método", "metodo")}</nav>
+<header class="topo"><div class="faixa topo-in">
+<a class="marca" href="{raiz}index.html"><span class="marca-icone" aria-hidden="true">◎</span>{NOME_SITE}</a>
+<nav aria-label="Principal">{nav("index.html", "Início", "inicio")}{nav("explorar.html", "Explorar", "explorar")}{nav("comparar.html", "Comparar", "comparar")}{nav("metodo.html", "Como funciona", "metodo")}</nav>
 </div></header>
-<main class="faixa">
+<main>
 {corpo}
 </main>
-<footer class="faixa rodape"><p>{AVISO}</p></footer>
+<footer class="rodape"><div class="faixa">
+<p><strong>{NOME_SITE}</strong> — um retrato de cada país com dados públicos. Resultados automáticos e provisórios;
+não é aconselhamento de investimento.</p>
+<p><a href="{raiz}metodo.html">Como funciona</a> · <a href="{raiz}validacao.html">O método é fiável?</a> ·
+Dados: Banco Mundial, FMI, UCDP (Uppsala), Bank of Canada / Bank of England.</p>
+</div></footer>
+<script src="{raiz}app.js" defer></script>
 </body>
 </html>
 """
 
 
-def selo(classe: str) -> str:
-    c = classe if classe in CLASSES else None
-    if c is None:
-        partes = [p for p in classe.split(" / ") if p in CLASSES]
-        if partes:
-            return " / ".join(selo(p) for p in partes)
-        return f'<span class="selo selo-na">{html.escape(classe.replace("Indeterminada — ", "Sem classe: "))}</span>'
-    k = CLASSES.index(c)
-    return f'<span class="selo selo-{k}"><span class="ponto" aria-hidden="true"></span>{c}</span>'
+# ---------------------------------------------------------------- dados
 
-
-# ---------------------------------------------------------------- páginas
-
-def _n(x, d=1):
-    return "—" if x in (None, "") else f"{float(x):,.{d}f}".replace(",", " ").replace(".", ",")
-
-
-def ler_resumo(pasta: pathlib.Path, nomes: dict) -> list[dict]:
+def carregar(raiz: pathlib.Path, ano: int):
+    pasta = raiz / "resultados" / str(ano)
+    with open(raiz / "dados" / "nomes_pt.csv", encoding="utf-8") as f:
+        nomes = {r["iso3"]: r["nome"] for r in csv.DictReader(f)}
     with open(pasta / "resumo.csv", encoding="utf-8") as f:
         linhas = list(csv.DictReader(f))
     for l in linhas:
         l["nome_pt"] = nomes.get(l["iso3"], l["pais"])
         l["regiao_pt"] = REGIOES.get(l["regiao"], l["regiao"])
         l["rend_pt"] = RENDIMENTO.get(l["rendimento"], l["rendimento"])
-    return linhas
-
-
-def pagina_ranking(linhas, ano, versao) -> str:
-    ok = sorted([l for l in linhas if l["score"] and "insuficientes" not in l["classe_final"]],
-                key=lambda l: -float(l["score"]))
-    fora = sorted([l for l in linhas if l not in ok], key=lambda l: l["nome_pt"])
-    dist = {c: 0 for c in CLASSES}
-    for l in ok:
-        dist[l["classe_final"].split(" / ")[-1]] += 1
-    dados = [{"i": l["iso3"], "n": l["nome_pt"], "r": l["regiao_pt"], "g": l["rend_pt"],
-              "s": float(l["score"]), "c": l["classe_final"], "k": CLASSES.index(l["classe_final"].split(" / ")[-1]),
-              "f": float(l["fit_share"]), "v": "; ".join(x for x in (l["vetos_existenciais"], l["vetos_macro"]) if x),
-              "a": l["alertas"]} for l in ok]
-    linhas_html = []
+        l["classificado"] = bool(l["score"]) and "insuficientes" not in l["classe_final"]
+        l["base"] = classe_base(l["classe_final"]) if l["classificado"] else None
+    ok = sorted([l for l in linhas if l["classificado"]], key=lambda l: -float(l["score"]))
     for pos, l in enumerate(ok, 1):
-        vet = "; ".join(x for x in (l["vetos_existenciais"], l["vetos_macro"]) if x)
-        linhas_html.append(
-            f'<tr data-i="{l["iso3"]}"><td class="num">{pos}</td>'
-            f'<td><a href="paises/{l["iso3"]}.html">{html.escape(l["nome_pt"])}</a></td>'
-            f'<td class="num">{_n(l["score"])}</td><td>{selo(l["classe_final"])}</td>'
-            f'<td class="num">{_n(l["fit_share"], 0)}%</td>'
-            f'<td class="menor">{html.escape(vet) or "—"}</td></tr>')
-    total = sum(dist.values())
-    barras = "".join(
-        f'<div class="dist-item"><div class="dist-rotulo">{selo(c)}</div>'
-        f'<div class="dist-barra" title="{c}: {dist[c]} países"><i style="width:{100 * dist[c] / max(dist.values()):.1f}%"></i></div>'
-        f'<div class="dist-valor">{dist[c]}</div></div>' for c in CLASSES)
-    opc = lambda xs: "".join(f'<option value="{html.escape(x)}">{html.escape(x)}</option>' for x in xs)
-    corpo = f"""
-<h1>Robustez estrutural dos países — {ano}</h1>
-<p class="lead">Score de 0 a 100 e classe de cada país pelo método v{versao}: nove blocos (atividade, preços e finanças,
-fiscal, setor externo, social, capacidade do Estado, instituições, demografia, liberdade religiosa) e vetos para
-guerra, default, inflação alta, reservas baixas e dívida.</p>
-<div class="nota">{AVISO}</div>
+        l["pos"] = pos
+    hist = {}
+    hp = raiz / "resultados" / "historico.csv"
+    if hp.exists():
+        with open(hp, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                hist.setdefault(r["iso3"], []).append((int(r["ano"]), _f(r["score"]), r["classe"]))
+    return linhas, ok, hist
 
-<section class="cartoes">
-<div class="cartao"><div class="cartao-n">{total}</div><div class="cartao-t">países classificados</div></div>
-<div class="cartao"><div class="cartao-n">{len(fora)}</div><div class="cartao-t">sem dados suficientes</div></div>
-<div class="cartao"><div class="cartao-n">0,75</div><div class="cartao-t">AUC do score a prever defaults (<a href="backtest.html">backtest</a>)</div></div>
+
+def medias(linhas, chave) -> dict:
+    grupos = {}
+    for l in linhas:
+        if l["classificado"]:
+            grupos.setdefault(l[chave], []).append(l)
+    out = {}
+    for g, ls in grupos.items():
+        out[g] = {b: (statistics.mean(v) if (v := [float(x[f"bloco_{b}"]) for x in ls if x[f"bloco_{b}"]]) else None)
+                  for b in AREAS}
+        out[g]["score"] = statistics.mean(float(x["score"]) for x in ls)
+    return out
+
+
+# ---------------------------------------------------------------- página principal
+
+def mapa_svg(raiz: pathlib.Path, linhas, prefixo="paises/") -> tuple[str, list]:
+    f = raiz / "dados" / "mapa_mundo.json"
+    if not f.exists():
+        return "", []
+    m = json.loads(f.read_text(encoding="utf-8"))
+    por_iso = {l["iso3"]: l for l in linhas}
+    caminhos = []
+    for iso, d in m["paises"].items():
+        l = por_iso.get(iso)
+        if l and l["classificado"]:
+            k = CLASSES.index(l["base"])
+            tip = f'{l["nome_pt"]}: {l["classe_final"]}, nota {_n(l["score"])}'
+            caminhos.append(f'<a href="{prefixo}{iso}.html" aria-label="{html.escape(tip)}"><path class="m{k}" d="{d}">'
+                            f'<title>{html.escape(tip)}</title></path></a>')
+        elif l:
+            tip = f'{l["nome_pt"]}: sem dados suficientes'
+            caminhos.append(f'<a href="{prefixo}{iso}.html" aria-label="{html.escape(tip)}"><path class="mna" d="{d}">'
+                            f'<title>{html.escape(tip)}</title></path></a>')
+        else:
+            caminhos.append(f'<path class="mfora" d="{d}"><title>Sem dados no Banco Mundial</title></path>')
+    fora_do_mapa = sorted([l for l in linhas if l["iso3"] not in m["paises"] and l["classificado"]],
+                          key=lambda l: l["nome_pt"])
+    svg = (f'<svg class="mapa" viewBox="{m["viewBox"]}" role="img" '
+           f'aria-label="Mapa-múndi com a classe de cada país">{"".join(caminhos)}</svg>')
+    return svg, fora_do_mapa
+
+
+def legenda_classes(contagem=None) -> str:
+    itens = []
+    for k, c in enumerate(CLASSES):
+        n = f" <span class='leg-n'>{contagem[c]}</span>" if contagem else ""
+        itens.append(f'<li><span class="leg-cor m{k}b" aria-hidden="true"></span>{c}{n}</li>')
+    itens.append('<li><span class="leg-cor mnab" aria-hidden="true"></span>Sem dados suficientes</li>')
+    return '<ul class="legenda">' + "".join(itens) + "</ul>"
+
+
+def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
+    contagem = {c: sum(1 for l in ok if l["base"] == c) for c in CLASSES}
+    mapa, fora = mapa_svg(raiz, linhas)
+    areas = "".join(
+        f'<div class="area-cartao"><div class="area-icone" aria-hidden="true">{ic}</div>'
+        f'<h3>{nome}</h3><p>{txt}</p></div>' for nome, ic, txt in AREAS.values())
+    classes = "".join(
+        f'<div class="classe-cartao c{k}"><div class="classe-topo">{selo(c)}'
+        f'<span class="classe-faixa">nota {lim}</span></div><p>{CLASSE_TXT[c]}</p>'
+        f'<p class="menor">{contagem[c]} países</p></div>'
+        for k, (c, lim) in enumerate(zip(CLASSES, ["75 a 100", "55 a 75", "40 a 55", "25 a 40", "0 a 25"])))
+
+    def lista(ls):
+        return "".join(f'<li><a href="paises/{l["iso3"]}.html"><span>{html.escape(l["nome_pt"])}</span>'
+                       f'<span class="nota-peq">{_n(l["score"], 0)}</span></a></li>' for l in ls)
+    destaques = (f'<div class="destaques"><div><h3>Notas mais altas</h3><ol class="lista-paises">{lista(ok[:5])}</ol></div>'
+                 f'<div><h3>Notas mais baixas</h3><ol class="lista-paises">{lista(ok[-5:][::-1])}</ol></div></div>')
+    por_area = "".join(f'<a class="chip" href="explorar.html?ordem={b}">{AREAS[b][1]} {AREAS[b][0]}</a>'
+                       for b in AREAS if b != "H")
+    faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in FAQ)
+    nomes = json.dumps(sorted([[l["nome_pt"], l["iso3"]] for l in linhas]), ensure_ascii=False)
+    forte_crit = ""
+    if taxas:
+        forte_crit = (f"Nos últimos 20 anos, só {_n(taxas[0][1], 0)} em cada 100 países com nota Forte tiveram uma crise "
+                      f"de dívida ou de moeda nos 3 anos seguintes; nos Críticos foram {_n(taxas[-1][1], 0)} em cada 100.")
+    corpo = f"""
+<section class="heroi"><div class="faixa">
+<p class="sobretitulo">Dados de {ano} · {len(ok)} países com nota</p>
+<h1>Conheça qualquer país<br>através dos dados.</h1>
+<p class="heroi-txt">Economia, contas do Estado, condições de vida, instituições e população — avaliadas com o mesmo
+método para todos os países e explicadas em linguagem simples.</p>
+<form class="procura" role="search" data-procura>
+<label for="procura" class="sr">Procurar um país</label>
+<input id="procura" list="lista-paises" placeholder="Procure um país — por exemplo, Brasil" autocomplete="off">
+<datalist id="lista-paises"></datalist>
+<button type="submit">Ver país</button>
+</form>
+<p class="menor heroi-ex">Experimente: <a href="paises/BRA.html">Brasil</a> · <a href="paises/PRT.html">Portugal</a> ·
+<a href="paises/AGO.html">Angola</a> · <a href="paises/MOZ.html">Moçambique</a> · <a href="paises/USA.html">Estados Unidos</a></p>
+</div></section>
+<script type="application/json" id="dados-nomes">{nomes}</script>
+
+<section class="faixa secao">
+<h2>O que é o {NOME_SITE}?</h2>
+<div class="duas-col">
+<p class="grande">É um retrato de cada país feito com dados públicos. Junta dezenas de indicadores — do crescimento
+da economia à corrupção, da dívida pública ao acesso à internet — e resume-os numa <strong>nota de 0 a 100</strong>,
+numa <strong>classe</strong> e numa leitura área a área.</p>
+<div>
+<p><strong>Para quê?</strong> Para perceber como está um país, o que corre bem e o que corre mal, e compará-lo com
+outros de forma justa, com as mesmas regras para todos.</p>
+<p><strong>Para quem?</strong> Estudantes, jornalistas, investidores e qualquer pessoa curiosa sobre o mundo.</p>
+</div></div>
 </section>
 
-<h2>Distribuição por classe</h2>
-<div class="dist" role="img" aria-label="{'; '.join(f'{c}: {dist[c]}' for c in CLASSES)}">{barras}</div>
+<section class="faixa secao">
+<h2>O que analisamos</h2>
+<p class="lead">Nove áreas da vida de um país. Cada uma recebe uma nota de 0 a 100; a nota geral junta todas.</p>
+<div class="areas">{areas}</div>
+</section>
 
-<h2>Ranking</h2>
-<div class="filtros">
-<label>Pesquisar <input id="q" type="search" placeholder="Nome do país" autocomplete="off"></label>
-<label>Região <select id="fr"><option value="">Todas</option>{opc(sorted(set(REGIOES.values())))}</select></label>
-<label>Classe <select id="fc"><option value="">Todas</option>{opc(CLASSES)}</select></label>
-<label>Rendimento <select id="fg"><option value="">Todos</option>{opc(RENDIMENTO.values())}</select></label>
-<span id="contagem" class="menor"></span>
+<section class="faixa secao">
+<h2>Como ler a nota</h2>
+<p class="lead">Cada país fica numa de cinco classes. Guerra, dívida em incumprimento ou inflação descontrolada
+baixam a classe, seja qual for a nota.</p>
+<div class="classes">{classes}</div>
+</section>
+
+<section class="faixa secao">
+<h2>O mundo em {ano}</h2>
+<p class="lead">Clique num país para ver a sua ficha.</p>
+{legenda_classes(contagem)}
+<div class="mapa-caixa">{mapa}</div>
+<p class="menor">Países pequenos que não aparecem no mapa: {", ".join(f'<a href="paises/{l["iso3"]}.html">{html.escape(l["nome_pt"])}</a>' for l in fora)}.</p>
+</section>
+
+<section class="faixa secao">
+<h2>Explorar</h2>
+{destaques}
+<p><strong>Quem está melhor em cada área?</strong></p>
+<div class="chips">{por_area}</div>
+<p><a class="botao" href="explorar.html">Ver todos os países</a> <a class="botao sec" href="comparar.html">Comparar países</a></p>
+</section>
+
+<section class="faixa secao">
+<div class="caixa-info">
+<h2>O método é fiável?</h2>
+<p>{forte_crit} <a href="validacao.html">Ver como testámos o método</a>.</p>
 </div>
-<div class="tabela"><table id="ranking">
-<thead><tr><th class="num" data-o="pos">#</th><th data-o="n">País</th><th class="num" data-o="s">Score</th>
-<th data-o="k">Classe</th><th class="num" data-o="f">Dados usados</th><th>Vetos</th></tr></thead>
-<tbody>{"".join(linhas_html)}</tbody></table></div>
-<p class="menor">Clique no cabeçalho para ordenar. «Dados usados» = fit share: a parte do método coberta por dados observados.</p>
+</section>
 
-<h2>Sem dados suficientes ({len(fora)})</h2>
-<p class="menor">{", ".join(f'<a href="paises/{l["iso3"]}.html">{html.escape(l["nome_pt"])}</a>' for l in fora)}</p>
-
-<script>
-const D = {json.dumps({d["i"]: d for d in dados}, ensure_ascii=False)};
-const tb = document.querySelector("#ranking tbody"), linhas = [...tb.rows];
-linhas.forEach((tr, i) => tr.dataset.pos = i + 1);
-const norm = s => s.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase();
-function filtrar() {{
-  const q = norm(document.getElementById("q").value), r = document.getElementById("fr").value,
-        c = document.getElementById("fc").value, g = document.getElementById("fg").value;
-  let n = 0;
-  for (const tr of linhas) {{
-    const d = D[tr.dataset.i];
-    const ok = (!q || norm(d.n).includes(q) || d.i.toLowerCase() === q) && (!r || d.r === r)
-               && (!c || d.c.split(" / ").includes(c)) && (!g || d.g === g);
-    tr.hidden = !ok; n += ok;
-  }}
-  document.getElementById("contagem").textContent = n + " países";
-}}
-["q", "fr", "fc", "fg"].forEach(id => document.getElementById(id).addEventListener("input", filtrar));
-let ordem = {{o: "pos", asc: true}};
-document.querySelectorAll("#ranking th[data-o]").forEach(th => th.addEventListener("click", () => {{
-  const o = th.dataset.o;
-  ordem = {{o, asc: ordem.o === o ? !ordem.asc : (o === "n" || o === "pos" || o === "k")}};
-  const v = tr => o === "pos" ? +tr.dataset.pos : D[tr.dataset.i][o];
-  linhas.sort((a, b) => {{ const x = v(a), y = v(b);
-    return (typeof x === "string" ? x.localeCompare(y, "pt") : x - y) * (ordem.asc ? 1 : -1); }});
-  linhas.forEach(tr => tb.appendChild(tr));
-  document.querySelectorAll("#ranking th").forEach(t => t.removeAttribute("aria-sort"));
-  th.setAttribute("aria-sort", ordem.asc ? "ascending" : "descending");
-}}));
-filtrar();
-</script>
+<section class="faixa secao">
+<h2>Perguntas frequentes</h2>
+<div class="faq">{faq}</div>
+</section>
 """
-    return pagina(f"Robustez estrutural dos países — {ano}", corpo, ativo="ranking")
+    return pagina(f"{NOME_SITE} — conheça qualquer país através dos dados", corpo, ativo="inicio")
 
 
-def pagina_pais(md: str, linha: dict) -> str:
-    titulo = f"{linha['nome_pt']} — análise de país"
-    corpo = (f'<p class="menor"><a href="../index.html">← Ranking</a></p>'
-             f"<h1>{html.escape(linha['nome_pt'])}</h1>"
-             f'<p class="lead">{selo(linha["classe_final"])} &nbsp; Score <strong>{_n(linha["score"])}</strong>/100 · '
-             f'{html.escape(linha["regiao_pt"])} · rendimento {linha["rend_pt"].lower()}</p>'
-             f'<div class="nota">{AVISO}</div>'
-             + md_para_html(md, saltar_titulo=True))
-    return pagina(titulo, f'<article class="relatorio">{corpo}</article>', raiz="../")
+# ---------------------------------------------------------------- explorar e comparar
+
+def dados_json(linhas) -> str:
+    out = []
+    for l in linhas:
+        out.append({"i": l["iso3"], "n": l["nome_pt"], "r": l["regiao_pt"], "g": l["rend_pt"],
+                    "s": _f(l["score"]) if l["classificado"] else None, "c": l["classe_final"] if l["classificado"] else "",
+                    "k": CLASSES.index(l["base"]) if l["base"] else None,
+                    "b": {b: _f(l[f"bloco_{b}"]) for b in AREAS if b != "H"}})
+    return json.dumps(out, ensure_ascii=False)
+
+
+def pagina_explorar(linhas, ano) -> str:
+    opc = lambda xs: "".join(f'<option value="{html.escape(x)}">{html.escape(x)}</option>' for x in xs)
+    ordens = '<option value="s">Nota geral</option>' + "".join(
+        f'<option value="{b}">{AREAS[b][0]}</option>' for b in AREAS if b != "H")
+    corpo = f"""
+<section class="faixa secao">
+<h1>Explorar os países</h1>
+<p class="lead">Todos os países com nota em {ano}. Ordene pela nota geral ou por uma área, e filtre por região,
+classe ou rendimento.</p>
+<div class="filtros">
+<label>Procurar<input id="q" type="search" placeholder="Nome do país" autocomplete="off"></label>
+<label>Ordenar por<select id="ordem">{ordens}</select></label>
+<label>Região<select id="fr"><option value="">Todas</option>{opc(sorted(set(REGIOES.values())))}</select></label>
+<label>Classe<select id="fc"><option value="">Todas</option>{opc(CLASSES)}</select></label>
+<label>Rendimento<select id="fg"><option value="">Todos</option>{opc(RENDIMENTO.values())}</select></label>
+</div>
+<p class="menor" id="contagem" aria-live="polite"></p>
+<ol class="ranking" id="ranking"></ol>
+<p class="menor">Rendimento: grupos do Banco Mundial pelo rendimento médio por pessoa.</p>
+</section>
+<script type="application/json" id="dados-paises">{dados_json(linhas)}</script>
+<script type="application/json" id="dados-areas">{json.dumps({b: AREAS[b][0] for b in AREAS}, ensure_ascii=False)}</script>
+"""
+    return pagina(f"Explorar os países — {NOME_SITE}", corpo, ativo="explorar")
+
+
+def pagina_comparar(linhas) -> str:
+    corpo = f"""
+<section class="faixa secao">
+<h1>Comparar países</h1>
+<p class="lead">Escolha até três países e veja-os lado a lado, área a área.</p>
+<div class="filtros" id="escolhas">
+<label>País 1<select data-p="0"></select></label>
+<label>País 2<select data-p="1"></select></label>
+<label>País 3<select data-p="2"></select></label>
+</div>
+<div id="comparacao"></div>
+</section>
+<script type="application/json" id="dados-paises">{dados_json(linhas)}</script>
+<script type="application/json" id="dados-areas">{json.dumps({b: [AREAS[b][0], AREAS[b][1]] for b in AREAS if b != "H"}, ensure_ascii=False)}</script>
+"""
+    return pagina(f"Comparar países — {NOME_SITE}", corpo, ativo="comparar")
+
+
+# ---------------------------------------------------------------- ficha de país
+
+def grafico_historico(hist) -> str:
+    pts = [(a, s, c) for a, s, c in hist if s is not None]
+    if len(pts) < 3:
+        return ""
+    a0, a1 = min(a for a, _, _ in hist), max(a for a, _, _ in hist)
+    W, H, ml, mr, mt, mb = 640, 230, 34, 86, 12, 28
+    x = lambda a: ml + (a - a0) / max(1, a1 - a0) * (W - ml - mr)
+    y = lambda s: mt + (100 - s) / 100 * (H - mt - mb)
+    g = []
+    for lim, nome in [(75, "Forte"), (55, "Moderado"), (40, "Intermédio"), (25, "Frágil")]:
+        g.append(f'<line class="g" x1="{ml}" x2="{W - mr}" y1="{y(lim):.1f}" y2="{y(lim):.1f}"/>')
+    for (lo, hi), nome in zip([(75, 100), (55, 75), (40, 55), (25, 40), (0, 25)], CLASSES):
+        g.append(f'<text class="gl" x="{W - mr + 8}" y="{(y(lo) + y(hi)) / 2 + 4:.1f}">{nome}</text>')
+    for s in (0, 50, 100):
+        g.append(f'<text class="ax" x="{ml - 6}" y="{y(s) + 4:.1f}" text-anchor="end">{s}</text>')
+    for a in range(a0, a1 + 1):
+        if a % 5 == 0 or a == a1:
+            g.append(f'<text class="ax" x="{x(a):.1f}" y="{H - 8}" text-anchor="middle">{a}</text>')
+    seg, segs = [], []
+    for a, s, c in hist:
+        if s is None:
+            if seg:
+                segs.append(seg)
+            seg = []
+        else:
+            seg.append((a, s, c))
+    if seg:
+        segs.append(seg)
+    for sg in segs:
+        g.append('<polyline class="linha" points="' + " ".join(f"{x(a):.1f},{y(s):.1f}" for a, s, _ in sg) + '"/>')
+    for a, s, c in pts:
+        g.append(f'<circle class="ponto" cx="{x(a):.1f}" cy="{y(s):.1f}" r="4"><title>{a}: nota {_n(s)} — '
+                 f'{html.escape(c)}</title></circle>')
+    a_ult, s_ult, _ = pts[-1]
+    g.append(f'<text class="rot" x="{x(a_ult) - 6:.1f}" y="{y(s_ult) - 10:.1f}" text-anchor="end">{_n(s_ult, 0)}</text>')
+    tabela = "".join(f"<tr><td>{a}</td><td>{_n(s)}</td><td>{html.escape(c)}</td></tr>" for a, s, c in pts)
+    return (f'<svg class="hist" viewBox="0 0 {W} {H}" role="img" aria-label="Evolução da nota de {a0} a {a1}">'
+            + "".join(g) + "</svg>"
+            + f'<details class="menor"><summary>Ver os valores em tabela</summary><div class="tabela"><table>'
+              f"<thead><tr><th>Ano</th><th>Nota</th><th>Classe</th></tr></thead><tbody>{tabela}</tbody></table></div></details>")
+
+
+def resumo_texto(l, r, hist) -> str:
+    nome = l["nome_pt"]
+    blocos = {b: v["ajustado"] for b, v in r["central"]["blocos"].items() if v["ajustado"] is not None and b in AREAS}
+    ordem = sorted(blocos.items(), key=lambda kv: -kv[1])
+    fortes = [area_min(b) for b, s in ordem if s >= 60][:2]
+    fracos = [area_min(b) for b, s in sorted(blocos.items(), key=lambda kv: kv[1]) if s < 50][:2]
+    partes = []
+    cls = l["classe_final"]
+    if " / " in cls:
+        partes.append(f"{nome} tem nota <strong>{_n(l['score'], 0)}</strong> em 100. A classe é <strong>{cls.replace(' / ', ' ou ')}</strong>: "
+                      "depende de o Estado continuar a funcionar normalmente apesar do conflito ou da crise que atravessa.")
+    else:
+        partes.append(f"{nome} tem nota <strong>{_n(l['score'], 0)}</strong> em 100 e está na classe <strong>{cls}</strong>. "
+                      + CLASSE_TXT[cls])
+    if fortes:
+        partes.append(f"Destaca-se em {_lista_pt(fortes)}.")
+    if fracos:
+        partes.append(f"Os pontos mais fracos são {_lista_pt(fracos)}.")
+    ant = [(a, s) for a, s, _ in hist if s is not None and a <= int(r["ano_referencia"]) - 10]
+    if ant:
+        a, s = ant[-1]
+        dif = float(l["score"]) - s
+        if abs(dif) >= 3:
+            partes.append(f"Em {a} a nota era {_n(s, 0)}: {'melhorou' if dif > 0 else 'piorou'} {_n(abs(dif), 0)} pontos.")
+        else:
+            partes.append(f"Em {a} a nota era {_n(s, 0)}: está praticamente igual.")
+    return " ".join(partes)
+
+
+def cartao_area(bid, bl, res, folhas) -> str:
+    nome, ic, txt = AREAS[bid]
+    s = res.get("ajustado") if res else None
+    rot, cls = leitura(s)
+    linhas = []
+    for f in sorted(folhas, key=lambda f: -f.peso_global)[:4]:
+        nm, fmt, d = INDIC.get(f.id, (f.nome, "{v}", 1))
+        valor = fmt.format(v=_n(f.valor, d)) if isinstance(f.valor, (int, float)) else html.escape(str(f.valor))
+        lr, lc = leitura(f.score)
+        linhas.append(f'<li><span class="ind-nome">{nm}</span><span class="ind-valor">{valor}</span>'
+                      f'<span class="tag t-{lc}">{lr}</span></li>')
+    sem = "" if linhas else '<p class="menor">Ainda sem dados automáticos para esta área.</p>'
+    nota = f'<span class="area-nota">{_n(s, 0)}</span>' if s is not None else '<span class="area-nota na">—</span>'
+    return (f'<article class="area-ficha"><header><span class="area-icone" aria-hidden="true">{ic}</span>'
+            f'<div><h3>{nome}</h3><p class="menor">{txt}</p></div>{nota}</header>'
+            f'<div class="area-barra">{barra(s, cls)}<span class="tag t-{cls}">{rot}</span></div>'
+            f'<ul class="indicadores">{"".join(linhas)}</ul>{sem}</article>')
+
+
+def pagina_pais(l, r, md, hist, med_reg, med_rend) -> str:
+    nome = l["nome_pt"]
+    res = {**r["central"]["blocos"], **(r.get("coesao") or {}).get("blocos", {})}
+    folhas = {bl.id: [f for ln in bl.linhas for f in ln.folhas if f.estado == "ok" and f.score is not None]
+              for bl in r["blocos"]}
+    cab = (f'<p class="migalhas"><a href="../index.html">Início</a> › <a href="../explorar.html">Explorar</a> › {html.escape(nome)}</p>'
+           f'<h1>{html.escape(nome)}</h1>'
+           f'<p class="menor">{html.escape(l["regiao_pt"])} · rendimento {l["rend_pt"].lower()} · dados de {r["ano_referencia"]}</p>')
+    if not l["classificado"]:
+        com = [area_min(b) for b, v in res.items() if b in AREAS and v.get("cobertura") and v["cobertura"] >= 0.5]
+        corpo = (cab + '<div class="caixa-info"><h2>Sem dados suficientes para dar uma nota</h2>'
+                 f"<p>Para dar uma nota exigimos dados suficientes em pelo menos 5 das 9 áreas. Para {html.escape(nome)} "
+                 f"só há dados suficientes em {len(com)}{': ' + _lista_pt(com) if com else ''}. "
+                 "Isto acontece com microestados, territórios e países que deixaram de publicar estatísticas.</p></div>"
+                 '<h2>O que se sabe</h2><div class="areas-ficha">'
+                 + "".join(cartao_area(b, None, res.get(b), folhas.get(b, [])) for b in AREAS if b in res)
+                 + "</div>")
+        return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao">{corpo}</section>', raiz="../")
+
+    score = float(l["score"])
+    vetos = [v for v in r["vetos"] if v["estado"] == "acionado"]
+    alertas = [v for v in r["vetos"] if v["alerta"] and v["estado"] != "acionado"]
+    fs = r["fit_share"]
+    qual = "alta" if fs >= 65 else "média" if fs >= 55 else "baixa"
+    topo = (f'<div class="pais-topo"><div class="pais-nota"><div class="nota-grande">{_n(score, 0)}</div>'
+            f'<div class="menor">nota em 100</div></div><div class="pais-classe">{selo(l["classe_final"], True)}'
+            f'<p class="menor">{l["pos"]}.º de {l["_total"]} países</p></div></div>')
+    resumo = f'<p class="resumo">{resumo_texto(l, r, hist)}</p>'
+    avisos = ""
+    if vetos or alertas:
+        itens = "".join(f'<li class="aviso-forte">⚠️ {VETO_TXT.get(v["id"], v["nome"])}</li>' for v in vetos)
+        itens += "".join(f'<li>ℹ️ {ALERTA_TXT.get(v["id"], v["nome"] + " (perto do limite)")}</li>' for v in alertas)
+        avisos = (f'<div class="avisos{" grave" if vetos else ""}"><h2>{"Alertas graves" if vetos else "A acompanhar"}</h2>'
+                  f'<ul>{itens}</ul></div>')
+    areas = "".join(cartao_area(b, None, res.get(b), folhas.get(b, [])) for b in AREAS if b in res and b != "H")
+    linhas_cmp = []
+    for b in AREAS:
+        if b == "H" or b not in res:
+            continue
+        s = res[b].get("ajustado")
+        mr, mg = med_reg.get(b), med_rend.get(b)
+        linhas_cmp.append(f"<tr><th scope='row'>{AREAS[b][1]} {AREAS[b][0]}</th><td class='num'><strong>{_n(s, 0)}</strong></td>"
+                          f"<td class='num'>{_n(mr, 0)}</td><td class='num'>{_n(mg, 0)}</td></tr>")
+    comparacao = (f'<h2>Comparado com outros países</h2><p class="menor">Média dos países da mesma região '
+                  f'({html.escape(l["regiao_pt"])}) e do mesmo grupo de rendimento ({l["rend_pt"].lower()}).</p>'
+                  f'<div class="tabela"><table class="cmp"><thead><tr><th>Área</th><th class="num">{html.escape(nome)}</th>'
+                  f'<th class="num">Região</th><th class="num">Rendimento {l["rend_pt"].lower()}</th></tr></thead><tbody>'
+                  f'<tr><th scope="row">Nota geral</th><td class="num"><strong>{_n(score, 0)}</strong></td>'
+                  f'<td class="num">{_n(med_reg.get("score"), 0)}</td><td class="num">{_n(med_rend.get("score"), 0)}</td></tr>'
+                  + "".join(linhas_cmp) + "</tbody></table></div>"
+                  f'<p><a class="botao sec" href="../comparar.html?p={l["iso3"]}">Comparar {html.escape(nome)} com outro país</a></p>')
+    hist_html = grafico_historico(hist)
+    evol = (f"<h2>Evolução da nota</h2><p class=\"menor\">Nota calculada para cada ano com os dados disponíveis "
+            f"nesse ano.</p>{hist_html}") if hist_html else ""
+    qualidade = (f'<h2>Qualidade dos dados: {qual}</h2><p>Usámos dados para {_n(fs, 0)}% do que o método avalia. '
+                 "O resto são indicadores ainda não automáticos ou sem dados recentes para este país. "
+                 "Quanto mais alta esta percentagem, mais completa é a fotografia.</p>")
+    tecnico = (f'<details class="tecnico"><summary>Ver detalhes técnicos (todos os indicadores, fontes e anos)</summary>'
+               f'{md_para_html(md, saltar_titulo=True)}</details>')
+    corpo = (cab + topo + resumo + avisos + f'<h2>As áreas, uma a uma</h2><div class="areas-ficha">{areas}</div>'
+             + evol + comparacao + qualidade + tecnico)
+    return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao pais">{corpo}</section>', raiz="../",
+                  descricao=f"{nome}: nota {_n(score, 0)} em 100, classe {l['classe_final']}. Retrato do país em dados.")
+
+
+# ---------------------------------------------------------------- método e validação
+
+def pagina_metodo(cfg, versao) -> str:
+    pesos = "".join(
+        f'<tr><td>{AREAS[b][1]} {AREAS[b][0]}</td><td>{AREAS[b][2]}</td><td class="num">{_n(v["peso"], 0)}%</td></tr>'
+        for b, v in cfg["blocos"].items() if b in AREAS)
+    corpo = f"""
+<section class="faixa secao estreito">
+<h1>Como funciona</h1>
+<p class="lead">Em quatro passos, com as mesmas regras para todos os países.</p>
+<ol class="passos">
+<li><strong>Recolher dados públicos.</strong> Cerca de 50 indicadores do Banco Mundial e do FMI, mais as bases de
+conflitos armados (Universidade de Uppsala) e de incumprimentos de dívida (Bank of Canada / Bank of England).
+Atualizados todos os meses.</li>
+<li><strong>Dar uma nota a cada indicador.</strong> Cada indicador tem um nível bom e um nível preocupante. Por
+exemplo, inflação até 5% vale 100; a partir de 10% vale 0; entre os dois, a nota desce aos poucos.</li>
+<li><strong>Juntar por área e no total.</strong> Os indicadores formam nove áreas, e as áreas formam a nota geral,
+com estes pesos:</li>
+</ol>
+<div class="tabela"><table><thead><tr><th>Área</th><th>O que mede</th><th class="num">Peso</th></tr></thead>
+<tbody>{pesos}</tbody></table></div>
+<ol class="passos" start="4">
+<li><strong>Aplicar os alertas graves.</strong> Algumas situações baixam a classe seja qual for a nota: guerra,
+dívida em incumprimento, inflação acima de 25%, reservas abaixo de 2 meses de importações, dívida pública acima do
+nível seguro e a subir, ou pagamento da dívida externa acima de 40% das exportações.</li>
+</ol>
+<h2>As classes</h2>
+<div class="tabela"><table><thead><tr><th>Classe</th><th>Nota</th><th>O que quer dizer</th></tr></thead><tbody>
+{"".join(f'<tr><td>{selo(c)}</td><td>{lim}</td><td>{CLASSE_TXT[c]}</td></tr>' for c, lim in zip(CLASSES, ["75 a 100", "55 a 75", "40 a 55", "25 a 40", "0 a 25"]))}
+</tbody></table></div>
+<h2>Regras de justiça</h2>
+<ul>
+<li><strong>Dados em falta não contam como zero.</strong> A nota usa só o que existe, e a página de cada país diz
+quanto do método ficou coberto.</li>
+<li><strong>Dados antigos ou estimados valem menos.</strong> Projeções e substituições baixam a confiança.</li>
+<li><strong>Cada país é comparado com o que faz sentido.</strong> Por exemplo, o limite de dívida pública segura é
+diferente para países ricos e para países em desenvolvimento.</li>
+<li><strong>Sem dados em pelo menos 5 áreas, não há nota.</strong> Preferimos não dar nota a dar uma nota errada.</li>
+</ul>
+<h2>Limites</h2>
+<p>Os resultados são automáticos. Cerca de um terço dos indicadores do método completo (por exemplo, liberdade de
+imprensa ou concentração das exportações) ainda não está incluído. A nota não é uma previsão nem um conselho de
+investimento.</p>
+<h2>Documentação completa</h2>
+<ul>
+<li><a href="metodo/Sistema_de_Analise_de_Pais_v{versao}.html">Documento do método v{versao}</a>
+(<a href="metodo/Sistema_de_Analise_de_Pais_v{versao}.pdf">PDF</a>) — para quem quer todos os detalhes.</li>
+<li><a href="validacao.html">O método é fiável?</a> — o teste com 20 anos de dados.</li>
+</ul>
+</section>
+"""
+    return pagina(f"Como funciona — {NOME_SITE}", corpo, ativo="metodo")
 
 
 def _taxas(painel: pathlib.Path, alvo="qualquer"):
@@ -283,181 +686,123 @@ def _taxas(painel: pathlib.Path, alvo="qualquer"):
 
 
 def grafico_taxas(taxas) -> str:
-    """Barras horizontais (uma série): taxa de default ou crise cambial em 3 anos por classe."""
     mx = max(t[1] for t in taxas) or 1
     linhas = "".join(
-        f'<div class="dist-item" title="{c}: {_n(p)}% ({k} de {n} país-anos)">'
-        f'<div class="dist-rotulo">{selo(c)}</div>'
-        f'<div class="dist-barra"><i style="width:{100 * p / mx:.1f}%"></i></div>'
-        f'<div class="dist-valor">{_n(p)}%</div></div>' for c, p, k, n in taxas)
-    desc = "; ".join(f"{c} {_n(p)}%" for c, p, _, _ in taxas)
-    return f'<div class="dist" role="img" aria-label="Taxa de crise por classe: {desc}">{linhas}</div>'
+        f'<div class="hbar" title="{c}: {_n(p)}% ({k} de {n} casos)"><div class="hbar-rot">{selo(c)}</div>'
+        f'<div class="hbar-trilho"><i style="width:{100 * p / mx:.1f}%"></i></div>'
+        f'<div class="hbar-val">{_n(p, 0)} em 100</div></div>' for c, p, k, n in taxas)
+    desc = "; ".join(f"{c}: {_n(p, 0)} em cada 100" for c, p, _, _ in taxas)
+    return f'<div class="hbars" role="img" aria-label="{desc}">{linhas}</div>'
 
 
-def pagina_backtest(raiz: pathlib.Path) -> str:
-    conclusoes = (raiz / "docs" / "backtest_conclusoes.md").read_text(encoding="utf-8")
-    conclusoes = conclusoes[conclusoes.find("\n## "):]          # sem o parágrafo com caminhos do repositório
+def pagina_validacao(raiz, taxas) -> str:
     pasta = raiz / "resultados" / "backtest"
-    corpo = ["<h1>O método antecipa crises?</h1>",
-             '<p class="lead">Para cada país e ano de 2005 a 2021, o score foi calculado só com os dados até esse ano '
-             "e comparado com as crises dos 3 anos seguintes.</p>"]
-    p67 = pasta / "v6.7" / "painel.csv"
-    if p67.exists():
-        corpo += ["<h2>Default ou crise cambial nos 3 anos seguintes, por classe (v6.7)</h2>",
-                  grafico_taxas(_taxas(p67)),
-                  '<p class="menor">Percentagem de país-anos de cada classe com um default soberano ou uma crise '
-                  "cambial nova nos 3 anos seguintes.</p>"]
-    corpo.append(md_para_html(conclusoes, saltar_titulo=True))
-    rel = [f'<li><a href="backtest/{v.name}.html">Relatório completo — {v.name}</a></li>'
+    rel = [f'<li><a href="backtest/{v.name}.html">Relatório técnico — método {v.name}</a></li>'
            for v in sorted(pasta.iterdir()) if (v / "backtest.md").exists()] if pasta.exists() else []
-    if rel:
-        corpo += ["<h2>Relatórios completos</h2>", "<ul>" + "".join(rel) + "</ul>"]
-    return pagina("Backtest — o método antecipa crises?", "\n".join(corpo), ativo="backtest")
-
-
-def pagina_metodo(versao: str) -> str:
-    corpo = f"""<h1>Método</h1>
-<p class="lead">O Sistema de Análise de País mede a robustez estrutural de um país: a capacidade de atravessar choques
-sem crise de dívida, cambial ou institucional.</p>
+    grafico = grafico_taxas(taxas) if taxas else ""
+    corpo = f"""
+<section class="faixa secao estreito">
+<h1>O método é fiável?</h1>
+<p class="lead">Uma nota só é útil se medir algo real. Por isso testámos o método com 20 anos de dados.</p>
+<h2>Como testámos</h2>
+<p>Calculámos a nota de cada país em cada ano de 2005 a 2021, usando <strong>só os dados que existiam até esse
+ano</strong>. Depois vimos o que aconteceu nos 3 anos seguintes: o país deixou de pagar a dívida? A moeda caiu a
+pique?</p>
+<h2>O resultado</h2>
+<p>Quantos países de cada classe tiveram uma crise de dívida ou de moeda nos 3 anos seguintes:</p>
+{grafico}
+<p>Quanto pior a classe, mais crises — em todos os degraus. Os países Frágeis e Críticos tiveram cerca de
+<strong>7 vezes mais incumprimentos de dívida</strong> do que os Fortes e Moderados.</p>
+<h2>Um exemplo</h2>
+<p>Em 2006, a Irlanda e a Espanha tinham notas altas, mas o crédito tinha crescido muito acima do normal. A versão
+nova do método (em teste) assinala estes «booms de crédito» — e as crises bancárias chegaram em 2008. Quando esse
+alerta estava ligado, houve crise bancária em 20 de cada 100 casos, contra 4 em 100 sem ele.</p>
+<h2>O que o teste não prova</h2>
 <ul>
-<li><a href="metodo/Sistema_de_Analise_de_Pais_v{versao}.html">Documento do método v{versao} (HTML)</a></li>
-<li><a href="metodo/Sistema_de_Analise_de_Pais_v{versao}.pdf">Documento do método v{versao} (PDF)</a></li>
+<li>Usámos os dados corrigidos de hoje, não os que se conheciam na altura: o resultado real seria um pouco pior.</li>
+<li>A nota descreve o estado do país; não diz quando, nem se, uma crise vai acontecer.</li>
 </ul>
-<h2>Como ler o resultado</h2>
-<ul>
-<li><strong>Score (0–100):</strong> média ponderada de nove blocos, cada um feito de indicadores pontuados contra limiares.</li>
-<li><strong>Classe:</strong> Forte, Moderado, Intermédio, Frágil ou Crítico, depois de aplicados os vetos.</li>
-<li><strong>Vetos:</strong> eventos que baixam a classe seja qual for o score — guerra e default (existenciais),
-inflação acima de 25%, reservas abaixo de 2 meses de importações, dívida acima do limiar e a crescer, serviço da
-dívida acima de 40% das exportações (macro).</li>
-<li><strong>Dados usados (fit share):</strong> a parte do método coberta por dados observados. Projeções,
-substituições e indicadores em falta baixam-no.</li>
-</ul>
-<h2>Fontes</h2>
-<ul>
-<li>Banco Mundial — World Development Indicators, Worldwide Governance Indicators, Global Financial Development</li>
-<li>FMI — World Economic Outlook e Fiscal Monitor</li>
-<li>UCDP/PRIO Armed Conflict Dataset (Universidade de Uppsala) — conflitos armados</li>
-<li>Bank of Canada / Bank of England Sovereign Default Database — defaults soberanos</li>
-<li>Laeven &amp; Valencia (2018), FMI — crises bancárias</li>
-</ul>
-<p>O código e os dados estão no repositório do projeto; o site é gerado automaticamente a partir dos resultados.</p>
+<h2>Para quem quer os detalhes</h2>
+<ul>{"".join(rel)}</ul>
+</section>
 """
-    return pagina("Método", corpo, ativo="metodo")
+    return pagina(f"O método é fiável? — {NOME_SITE}", corpo, ativo="")
 
 
-CSS = """
-:root {
-  color-scheme: light;
-  --fundo: #ffffff; --superficie: #f6f6f4; --texto: #191919; --texto-2: #5c5c5c; --linha: #e4e4e0;
-  --acento: #1f6fc9; --barra: #257de0; --nota: #fff8e6; --nota-borda: #e0b84a;
-  --c0: #0aac23; --c1: #6b9e2e; --c2: #d99a00; --c3: #f18a59; --c4: #dc3c3d; --cna: #9a9a9a;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-    --fundo: #141414; --superficie: #1e1e1e; --texto: #efefef; --texto-2: #a3a3a3; --linha: #333333;
-    --acento: #6aa9f0; --barra: #338ced; --nota: #2a2416; --nota-borda: #8a6d1f;
-  }
-}
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --fundo: #141414; --superficie: #1e1e1e; --texto: #efefef; --texto-2: #a3a3a3; --linha: #333333;
-  --acento: #6aa9f0; --barra: #338ced; --nota: #2a2416; --nota-borda: #8a6d1f;
-}
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--fundo); color: var(--texto);
-  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-a { color: var(--acento); }
-.faixa { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
-.topo { border-bottom: 1px solid var(--linha); background: var(--fundo); position: sticky; top: 0; z-index: 2; }
-.topo .faixa { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; flex-wrap: wrap; }
-.marca { font-weight: 700; color: var(--texto); text-decoration: none; }
-nav a { margin-left: 18px; color: var(--texto-2); text-decoration: none; }
-nav a[aria-current="page"], nav a:hover { color: var(--texto); text-decoration: underline; text-underline-offset: 4px; }
-main { padding-top: 8px; padding-bottom: 32px; }
-h1 { font-size: 1.9rem; line-height: 1.2; margin: 28px 0 10px; }
-h2 { font-size: 1.3rem; margin: 32px 0 10px; }
-h3 { font-size: 1.1rem; margin: 24px 0 8px; }
-h4, h5 { font-size: 1rem; margin: 20px 0 6px; }
-.lead { font-size: 1.08rem; color: var(--texto-2); max-width: 70ch; }
-.menor { font-size: .88rem; color: var(--texto-2); }
-.nota { background: var(--nota); border-left: 3px solid var(--nota-borda); padding: 10px 14px; margin: 14px 0;
-  font-size: .92rem; border-radius: 4px; }
-.cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 20px 0; }
-.cartao { background: var(--superficie); border-radius: 8px; padding: 14px 16px; }
-.cartao-n { font-size: 2rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-.cartao-t { color: var(--texto-2); font-size: .9rem; }
-.dist { display: grid; gap: 8px; max-width: 640px; }
-.dist-item { display: grid; grid-template-columns: 130px 1fr 64px; align-items: center; gap: 10px; }
-.dist-barra { height: 14px; }
-.dist-barra i { display: block; height: 100%; background: var(--barra); border-radius: 0 4px 4px 0; min-width: 2px; }
-.dist-valor { font-variant-numeric: tabular-nums; text-align: right; }
-.selo { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; font-size: .92rem; }
-.ponto { width: 9px; height: 9px; border-radius: 50%; display: inline-block; background: var(--cna); }
-.selo-0 .ponto { background: var(--c0); } .selo-1 .ponto { background: var(--c1); }
-.selo-2 .ponto { background: var(--c2); } .selo-3 .ponto { background: var(--c3); }
-.selo-4 .ponto { background: var(--c4); } .selo-na { color: var(--texto-2); }
-.filtros { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; margin: 8px 0 12px; }
-.filtros label { display: flex; flex-direction: column; font-size: .85rem; color: var(--texto-2); gap: 4px; }
-.filtros input, .filtros select { font: inherit; color: var(--texto); background: var(--fundo);
-  border: 1px solid var(--linha); border-radius: 6px; padding: 6px 8px; min-width: 150px; max-width: 100%; }
-.tabela { overflow-x: auto; margin: 10px 0; }
-table { border-collapse: collapse; width: 100%; font-size: .92rem; }
-th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--linha); vertical-align: top; }
-th { font-weight: 600; color: var(--texto-2); background: var(--fundo); white-space: nowrap; }
-th[data-o] { cursor: pointer; }
-th[aria-sort="ascending"]::after { content: " ▲"; } th[aria-sort="descending"]::after { content: " ▼"; }
-td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
-tbody tr:hover { background: var(--superficie); }
-.barra { display: inline-block; width: 90px; height: 8px; background: var(--linha); border-radius: 4px; overflow: hidden; vertical-align: middle; }
-.barra i { display: block; height: 100%; background: var(--barra); }
-code { font-size: .88em; background: var(--superficie); padding: 1px 4px; border-radius: 4px; }
-.relatorio p, .relatorio li { max-width: 80ch; }
-.rodape { border-top: 1px solid var(--linha); color: var(--texto-2); font-size: .85rem; padding-top: 12px; padding-bottom: 24px; }
-@media (max-width: 600px) {
-  h1 { font-size: 1.5rem; }
-  nav a { margin-left: 0; margin-right: 14px; }
-  .dist-item { grid-template-columns: 110px 1fr 54px; }
-  .filtros label, .filtros input, .filtros select { width: 100%; }
-}
-"""
+# ---------------------------------------------------------------- histórico
+
+def calcular_historico(raiz: pathlib.Path, anos, config) -> pathlib.Path:
+    """Nota e classe de cada país em cada ano (usa a cache de dados do pipeline)."""
+    from .__main__ import _carregar, carregar_eventos
+    from .montar import montar_pais, series_do_indicador
+    cfg = carregar_config(config)
+    cfg["monte_carlo"]["ativo"] = False
+    fontes, paises, brutos = _carregar()
+    isos = {p["iso3"] for p in paises}
+    finais = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in fontes["indicadores"].items()}
+    eventos = carregar_eventos()
+    destino = raiz / "resultados" / "historico.csv"
+    with open(destino, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["iso3", "ano", "score", "classe"])
+        for t in anos:
+            for meta in paises:
+                r = analisar(montar_pais(meta, t, finais, fontes, eventos), cfg)
+                insuf = r["score"] is None or (r["motivo_condicional"] and "dados insuficientes" in r["motivo_condicional"])
+                if insuf:
+                    w.writerow([meta["iso3"], t, "", ""])
+                    continue
+                cls = (" / ".join(dict.fromkeys(c["final"] for c in r["classificacao"])) if r["classificacao"]
+                       else "Indeterminada")
+                w.writerow([meta["iso3"], t, round(r["score"], 1), cls])
+    return destino
 
 
-def gerar(raiz: pathlib.Path, ano: int | None = None) -> pathlib.Path:
+# ---------------------------------------------------------------- geração
+
+def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None) -> pathlib.Path:
     res = raiz / "resultados"
     anos = sorted(int(p.name) for p in res.iterdir() if p.is_dir() and p.name.isdigit() and (p / "resumo.csv").exists())
     ano = ano or anos[-1]
-    pasta = res / str(ano)
-    with open(raiz / "dados" / "nomes_pt.csv", encoding="utf-8") as f:
-        nomes = {r["iso3"]: r["nome"] for r in csv.DictReader(f)}
-    linhas = ler_resumo(pasta, nomes)
-    primeiro = (pasta / "paises" / f"{linhas[0]['iso3']}.md").read_text(encoding="utf-8")
+    linhas, ok, hist = carregar(raiz, ano)
+    for l in linhas:
+        l["_total"] = len(ok)
+    primeiro = (res / str(ano) / "paises" / f"{linhas[0]['iso3']}.md").read_text(encoding="utf-8")
     versao = re.search(r"método v([\w.\-]+)\)", primeiro).group(1)
+    cfg = carregar_config(config or raiz / "config" / f"v{versao}.yaml")
+    med_reg, med_rend = medias(linhas, "regiao_pt"), medias(linhas, "rend_pt")
+    p67 = res / "backtest" / "v6.7" / "painel.csv"
+    taxas = _taxas(p67) if p67.exists() else None
 
     saida = raiz / "site"
     if saida.exists():
         shutil.rmtree(saida)
-    (saida / "paises").mkdir(parents=True)
-    (saida / "backtest").mkdir()
-    (saida / "metodo").mkdir()
-    (saida / "estilo.css").write_text(CSS.strip() + "\n", encoding="utf-8")
-    (saida / "index.html").write_text(pagina_ranking(linhas, ano, versao), encoding="utf-8")
+    for d in ("paises", "backtest", "metodo"):
+        (saida / d).mkdir(parents=True)
+    estaticos = pathlib.Path(__file__).parent / "site_estatico"
+    for f in estaticos.iterdir():
+        shutil.copy(f, saida / f.name)
+    (saida / "index.html").write_text(pagina_inicio(raiz, linhas, ok, ano, taxas), encoding="utf-8")
+    (saida / "explorar.html").write_text(pagina_explorar(linhas, ano), encoding="utf-8")
+    (saida / "comparar.html").write_text(pagina_comparar(linhas), encoding="utf-8")
+    (saida / "metodo.html").write_text(pagina_metodo(cfg, versao), encoding="utf-8")
+    (saida / "validacao.html").write_text(pagina_validacao(raiz, taxas), encoding="utf-8")
+    auto = raiz / "dados" / "auto" / str(ano)
     for l in linhas:
-        md = (pasta / "paises" / f"{l['iso3']}.md").read_text(encoding="utf-8")
-        (saida / "paises" / f"{l['iso3']}.html").write_text(pagina_pais(md, l), encoding="utf-8")
-    (saida / "backtest.html").write_text(pagina_backtest(raiz), encoding="utf-8")
+        md = (res / str(ano) / "paises" / f"{l['iso3']}.md").read_text(encoding="utf-8")
+        entrada = yaml.safe_load((auto / f"{l['iso3']}.yaml").read_text(encoding="utf-8"))
+        r = analisar(entrada, cfg)
+        (saida / "paises" / f"{l['iso3']}.html").write_text(
+            pagina_pais(l, r, md, hist.get(l["iso3"], []), med_reg.get(l["regiao_pt"], {}),
+                        med_rend.get(l["rend_pt"], {})), encoding="utf-8")
     bt = res / "backtest"
     if bt.exists():
         for v in sorted(bt.iterdir()):
             if (v / "backtest.md").exists():
-                corpo = (f'<p class="menor"><a href="../backtest.html">← Backtest</a></p>'
-                         + md_para_html((v / "backtest.md").read_text(encoding="utf-8")))
+                corpo = (f'<section class="faixa secao"><p class="migalhas"><a href="../validacao.html">← O método é fiável?</a></p>'
+                         f'<article class="relatorio">{md_para_html((v / "backtest.md").read_text(encoding="utf-8"))}</article></section>')
                 (saida / "backtest" / f"{v.name}.html").write_text(
-                    pagina(f"Backtest {v.name}", f'<article class="relatorio">{corpo}</article>', raiz="../"),
-                    encoding="utf-8")
-    (saida / "metodo.html").write_text(pagina_metodo(versao), encoding="utf-8")
+                    pagina(f"Relatório técnico do backtest — {v.name}", corpo, raiz="../"), encoding="utf-8")
     for f in (raiz / "docs").glob(f"Sistema_de_Analise_de_Pais_v{versao}.*"):
         if f.suffix in (".html", ".pdf"):
             shutil.copy(f, saida / "metodo" / f.name)
