@@ -117,12 +117,22 @@ def _emp(s):
     return out
 
 
+def _dep_cereais(s):
+    """Rácio de dependência de importação de cereais (FAO): importações / (produção + importações − exportações)."""
+    p, m, x = s["producao"], s["importacoes"], s["exportacoes"]
+    out = {}
+    for t in m:
+        if t in p and t in x and p[t] + m[t] - x[t] > 0:
+            out[t] = max(0.0, min(100.0, m[t] / (p[t] + m[t] - x[t]) * 100))
+    return out
+
+
 def _soma(s):
     partes = list(s.values())
     return {t: sum(p[t] for p in partes) for t in partes[0] if all(t in p for p in partes)}
 
 
-DERIVADOS = {"emp": _emp, "soma": _soma, "credit_gap": _credit_gap, "reer_desvio": _reer_desvio, "juros_receita": _juros_receita, "ied_liquido": _ied_liquido,
+DERIVADOS = {"dep_cereais": _dep_cereais, "emp": _emp, "soma": _soma, "credit_gap": _credit_gap, "reer_desvio": _reer_desvio, "juros_receita": _juros_receita, "ied_liquido": _ied_liquido,
              "crescimento": _crescimento, "migracao": _migracao}
 
 

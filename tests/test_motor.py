@@ -369,7 +369,7 @@ def test_v69_liberdades_teto_duplo_e_pesos():
 
 def test_v70_pesos_e_novos_indicadores():
     v70 = carregar_config(RAIZ / "config" / "v7.0.yaml")
-    assert v70["versao"] == "7.0" and v70["ignorar_dados"] == []
+    assert v70["versao"] == "7.0" and v70["ignorar_dados"] == ["spar", "dep_cereais"]
     b = v70["blocos"]
     assert set(b["B"]["indicadores"]["endividamento_privado"]["sub"]) == {"credito_privado", "divida_familias"}
     assert "esperanca_vida" in b["E"]["indicadores"]["saude_linha"]["sub"]
@@ -385,3 +385,12 @@ def test_v70_sem_bloco_macro_nao_ha_nota():
     if cub.exists():
         r = analisar(yaml.safe_load(cub.read_text(encoding="utf-8")), v70)
         assert "sem dados económicos centrais" in r["motivo_condicional"]
+
+
+def test_v71_novos_indicadores_e_pesos():
+    v71 = carregar_config(RAIZ / "config" / "v7.1.yaml")
+    e = v71["blocos"]["E"]["indicadores"]
+    assert "subnutricao" in e["saude_linha"]["sub"] and "anos_escolaridade" in e["educacao_linha"]["sub"]
+    assert "cpi" in v71["blocos"]["F2"]["indicadores"]["governanca"]["sub"]
+    assert v71["blocos"]["D"]["indicadores"]["dep_cereais"]["peso"] == 8
+    assert v71["cobertura_minima"]["pelo_menos_um_macro"] == ["B", "C", "D"]      # herdado da v7.0

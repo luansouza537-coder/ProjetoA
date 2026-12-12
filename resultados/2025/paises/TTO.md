@@ -1,12 +1,12 @@
-# Trinidad and Tobago — Análise de país (método v7.0)
+# Trinidad and Tobago — Análise de país (método v7.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.0 · Classificação: Moderado · Score: 67,2/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.1 · Classificação: Moderado · Score: 65,7/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 54,8 · máximo 73,5 (informativos)
+- Limites extremos: mínimo 54,6 · máximo 71,5 (informativos)
 
 ## Scores por bloco
 
@@ -15,10 +15,10 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | A Atividade e Transformação Produtiva | 9,0% | 54,0 | ×1,00 — estável (+2,0 pontos) | 54,0 | 95% | `███████████░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 96,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,1 | 84% | `███████████████████░` |
 | C Fiscal | 13,0% | 56,4 | ×1,05 — melhorando (+24,0 pontos) | 59,2 | 94% | `████████████░░░░░░░░` |
-| D Setor Externo | 16,0% | 91,5 | ×1,05 — melhorando (+43,7 pontos) | 96,0 | 59% | `███████████████████░` |
-| E Trabalho e Social | 16,0% | 66,2 | ×1,00 — série de 5 anos em 8/20 indicadores — ×1,00 declarado | 66,2 | 73% | `█████████████░░░░░░░` |
+| D Setor Externo | 16,0% | 78,8 | ×1,05 — melhorando (+35,0 pontos) | 82,8 | 65% | `█████████████████░░░` |
+| E Trabalho e Social | 16,0% | 64,5 | ×1,00 — estável (+0,7 pontos) | 64,5 | 78% | `█████████████░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 56,7 | ×0,95 — deteriorando (-6,2 pontos) | 53,8 | 70% | `███████████░░░░░░░░░` |
-| F2 Governação e Estado de direito | 7,0% | 29,9 | ×1,00 — estável (-3,1 pontos) | 29,9 | 100% | `██████░░░░░░░░░░░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 30,4 | ×1,00 — estável (-2,0 pontos) | 30,4 | 100% | `██████░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 38,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 38,0 | 85% | `████████░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 93,6 | ×1,00 — estável (+2,4 pontos) | 93,6 | 90% | `███████████████████░` |
 
@@ -80,15 +80,15 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Balança comercial (% PIB) | — | — | Excluído | — | 7% | Sem dados |
+| Balança comercial (% PIB) | — | — | Excluído | — | 4% | Sem dados |
 | Conta corrente (% PIB) | 5,00 | 2025 | Observado | 100,0 | 10% | FMI WEO (BCA_NGDPD) |
 | Reservas brutas (meses de importações) | 5,50 | 2025 | Observado | 83,2 | 13% | Banco Mundial WDI (FI.RES.TOTL.MO) |
 | Dívida externa (% PIB; líquida em P1/P3) | — | — | Excluído | — | 10% | Sem dados |
 | Serviço da dívida externa (% exportações) | — | — | Excluído | — | 13% | Sem dados |
 | Basic Balance (CC + IED líquido, % PIB) | 3,44 | 2025 | Derivado (método) | 100,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
-| Remessas (% PIB) | 0,77 | 2025 | Observado | 100,0 | 8% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
+| Remessas (% PIB) | 0,77 | 2025 | Observado | 100,0 | 5% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |
-| Dependência de importação de cereais (%) | — | — | Excluído | — | 2% | Sem dados |
+| Dependência de importação de cereais (%) | 100,00 | 2024 | Derivado (método) | 0,0 | 8% | Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production); FAO: importações / (produção + importações − exportações) de cereais, em % |
 | Dependência de importação de energia líquida (%; exportador ≤ 0) | -69,05 | 2024 | Observado | 100,0 | 8% | Banco Mundial WDI (EG.IMP.CONS.ZS) |
 | Combustíveis (% das exportações de bens) | 32,56 | 2025 | Observado | 68,6 | 8% | Banco Mundial WDI (TX.VAL.FUEL.ZS.UN) |
 | Dívida externa de curto prazo (% das reservas) | — | — | Excluído | — | 6% | Sem dados |
@@ -104,14 +104,16 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,40 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 4 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
-| Mortalidade infantil + OOP › Mortalidade infantil (por 1.000) | 17,00 | 2024 | Observado | 92,0 | 15% × 35% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
-| Mortalidade infantil + OOP › OOP saúde (% despesa) | 45,27 | 2023 | Observado | 0,0 | 15% × 25% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
-| Mortalidade infantil + OOP › Esperança de vida à nascença (anos) | 73,62 | 2024 | Observado | 57,4 | 15% × 40% | Banco Mundial WDI (SP.DYN.LE00.IN) |
-| Educação (Matrícula + LAYS) › Matrícula no ensino superior (%) | 23,85 | 2024 | Observado | 0,0 | 10% × 60% | Banco Mundial WDI (SE.TER.ENRR) |
-| Educação (Matrícula + LAYS) › LAYS (anos; provisório) | 9,12 | 2020 | Observado | 77,9 | 10% × 40% | Banco Mundial WDI (HD.HCI.LAYS) |
+| Saúde e alimentação › Mortalidade infantil (por 1.000) | 17,00 | 2024 | Observado | 92,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
+| Saúde e alimentação › OOP saúde (% despesa) | 45,27 | 2023 | Observado | 0,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
+| Saúde e alimentação › Esperança de vida à nascença (anos) | 73,62 | 2024 | Observado | 57,4 | 15% × 30% | Banco Mundial WDI (SP.DYN.LE00.IN) |
+| Saúde e alimentação › Subnutrição (% da população) | 10,40 | 2024 | Observado | 28,7 | 15% × 20% | FAO via Banco Mundial (SN.ITK.DEFC.ZS); A FAO publica «< 2,5%» como 2,5 |
+| Educação (Matrícula + LAYS) › Matrícula no ensino superior (%) | 23,85 | 2024 | Observado | 0,0 | 10% × 40% | Banco Mundial WDI (SE.TER.ENRR) |
+| Educação (Matrícula + LAYS) › LAYS (anos; provisório) | 9,12 | 2020 | Observado | 77,9 | 10% × 20% | Banco Mundial WDI (HD.HCI.LAYS) |
+| Educação (Matrícula + LAYS) › Anos esperados de escolaridade | 14,00 | 2025 | Observado | 80,1 | 10% × 40% | PNUD via Our World in Data (expected-years-of-schooling) |
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
-| IHR SPAR da OMS (substitui o GHS Index) | — | — | Excluído | — | 5% | Sem dados |
+| Preparação para emergências de saúde (OMS SPAR, 0–100) | 64,00 | 2024 | Derivado (método) | 20,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
 | Taxa de suicídio (por 100 mil) | 13,34 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
 | Casamento infantil (%) | 4,20 | 2022 | Observado | 100,0 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 1,84 | 2024 | Derivado (substituição) | 79,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
@@ -141,7 +143,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 |---|---|---|---|---|---|---|
 | Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 61,16 | 2025 | Derivado (método) | 56,7 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
 | Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 46,08 | 2025 | Derivado (método) | 29,2 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
-| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 42,23 | 2025 | Derivado (método) | 22,2 | 60% × 33% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 42,23 | 2025 | Derivado (método) | 22,2 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 41,00 | 2024 | Observado | 27,5 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
 | WGI Rule of Law (percentil) | 41,26 | 2025 | Derivado (método) | 20,5 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração

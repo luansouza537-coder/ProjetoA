@@ -37,7 +37,7 @@ AREAS = {
     "B": ("Preços, moeda e bancos", "💶", "Inflação, taxa de câmbio, juros e saúde do crédito."),
     "C": ("Contas do Estado", "🏛️", "Saldo do orçamento, receita, dívida pública e quanto se paga de juros."),
     "D": ("Relações com o exterior", "🌍", "Comércio, reservas em moeda estrangeira e dívida ao exterior."),
-    "E": ("Trabalho e condições de vida", "👥", "Emprego, desigualdade, pobreza, esperança de vida, saúde e educação."),
+    "E": ("Trabalho e condições de vida", "👥", "Emprego, desigualdade, pobreza, fome, esperança de vida, saúde e educação."),
     "F1": ("Capacidade do Estado", "⚙️", "Eficácia do governo, segurança e acesso a água, saneamento, eletricidade e internet."),
     "F2": ("Governação e justiça", "⚖️", "Estabilidade política, qualidade das regras, corrupção e Estado de direito."),
     "G": ("População", "📈", "Filhos por mulher, envelhecimento e migração."),
@@ -118,6 +118,11 @@ INDIC = {
     "ituc": ("Respeito pelos direitos laborais (OIT; 0 = pleno)", "{v} em 10", 1),
     "esperanca_vida": ("Esperança de vida", "{v} anos", 1),
     "homicidios": ("Homicídios", "{v} por 100 mil habitantes", 1),
+    "anos_escolaridade": ("Anos de escola esperados para uma criança", "{v} anos", 1),
+    "spar": ("Preparação para epidemias (OMS, 0 a 100)", "{v}", 0),
+    "cpi": ("Perceção da corrupção (TI; 100 = muito limpo)", "{v}", 0),
+    "subnutricao": ("Pessoas subnutridas", "{v}% da população", 1),
+    "dep_cereais": ("Cereais importados", "{v}% do consumo", 0),
     "tfr": ("Filhos por mulher", "{v}", 1),
     "dependencia_idosos": ("População com 65 ou mais anos", "{v}% do total", 1),
     "saldo_migratorio": ("Saldo migratório", "{v}% da população por ano", 2),
@@ -576,7 +581,7 @@ def resumo_texto(l, r, hist) -> str:
 
 
 LIMITES = [(75, "Moderado", "Forte"), (55, "Intermédio", "Moderado"), (40, "Frágil", "Intermédio"), (25, "Crítico", "Frágil")]
-IMPORTANTES = {"democracia": "democracia", "gini": "desigualdade", "pobreza_monetaria": "pobreza", "esperanca_vida": "esperança de vida", "informalidade": "emprego precário",
+IMPORTANTES = {"democracia": "democracia", "gini": "desigualdade", "pobreza_monetaria": "pobreza", "esperanca_vida": "esperança de vida", "subnutricao": "fome", "informalidade": "emprego precário",
                "divida_publica": "dívida pública", "inflacao_ipc": "inflação", "saldo_fiscal": "saldo do orçamento",
                "reservas_meses": "reservas", "desemprego": "desemprego"}
 

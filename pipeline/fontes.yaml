@@ -82,6 +82,12 @@ indicadores:
   ituc:                 {fonte: owid, codigo: level-of-national-compliance-with-labor-rights, coluna: _8_8_2__sl_lbr_ntlcpl, nome_fonte: "OIT (ODS 8.8.2) via Our World in Data", tipo: substituicao, nota: "Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"}
   esperanca_vida:       {fonte: wb, codigo: SP.DYN.LE00.IN}
   homicidios:           {fonte: wb, codigo: VC.IHR.PSRC.P5}
+  # v7.1
+  anos_escolaridade:    {fonte: owid, codigo: expected-years-of-schooling, coluna: eys__sex_total, nome_fonte: "PNUD via Our World in Data"}
+  spar:                 {fonte: owid, codigo: ihr-core-capacity-index-sdgs, colunas: ["_3_d_1__sh_ihr_caps__"], minimo_colunas: 7, nome_fonte: "OMS (ODS 3.d.1) via Our World in Data", tipo: metodo, nota: "Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)"}
+  cpi:                  {fonte: owid, codigo: corruption-perceptions-index, coluna: cpi_score, nome_fonte: "Transparência Internacional via Our World in Data"}
+  subnutricao:          {fonte: wb, codigo: SN.ITK.DEFC.ZS, nome_fonte: "FAO via Banco Mundial", nota: "A FAO publica «< 2,5%» como 2,5"}
+  dep_cereais:          {derivado: dep_cereais, series: {importacoes: {fonte: owid, codigo: cereals-imports-vs-exports, coluna: cereals__excluding_beer__00002905__imports__005611__tonnes}, exportacoes: {fonte: owid, codigo: cereals-imports-vs-exports, coluna: cereals__excluding_beer__00002905__exports__005911__tonnes}, producao: {fonte: owid, codigo: cereal-production, coluna: cereals__00001717__production__005510__tonnes}}, tipo: metodo, nota: "FAO: importações / (produção + importações − exportações) de cereais, em %"}
   # Liberdades e direitos (bloco H na v6.9)
   democracia:           {fonte: owid, codigo: liberal-democracy-index, coluna: libdem_vdem__estimate_best, escala: 100, nome_fonte: "V-Dem via Our World in Data", nota: "Índice de democracia liberal do V-Dem (0–1) × 100"}
   direitos_fh:          {derivado: soma, series: {civis: {fonte: owid, codigo: civil-liberties-score-fh, coluna: civlibs_score}, politicos: {fonte: owid, codigo: political-rights-score-fh, coluna: polrights_score}}, tipo: metodo, nota: "Freedom House: liberdades civis (0–60) + direitos políticos (0–40)"}

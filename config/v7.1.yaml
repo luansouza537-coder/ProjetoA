@@ -1,0 +1,41 @@
+# v7.1 — educação atualizada, preparação para epidemias, corrupção, fome e dependência de cereais.
+# Não confundir com a proposta v7.1-rascunho (dois scores, novos vetos), que continua rascunho.
+# Ver docs/alteracoes_v7.1.md.
+herda: v7.0.yaml
+versao: "7.1"
+ignorar_dados: []
+
+blocos:
+  D:
+    indicadores:
+      # 1. Dependência de cereais calculada com a FAO: importações / (produção + importações − exportações).
+      #    Recupera o peso original de 8; a dívida de curto prazo da v7.0 fica com 6 retirados à balança e às remessas.
+      dep_cereais: {peso: 8, nome: "Dependência de importação de cereais (%)"}
+      balanca_comercial: {peso: 4}
+      remessas: {peso: 5}
+  E:
+    indicadores:
+      # 2. Fome: subnutrição (FAO). Entra na linha da saúde.
+      saude_linha:
+        nome: Saúde e alimentação
+        sub:
+          mortalidade_infantil: {peso: 30}
+          oop_saude: {peso: 20}
+          esperanca_vida: {peso: 30}
+          subnutricao: {nome: "Subnutrição (% da população)", peso: 20, escala: {tipo: banda, verde: 2.5, vermelho: 15, mid: 7}, janela: indice_anual}
+      # 3. Educação: anos esperados de escolaridade (PNUD, atualizado todos os anos). O LAYS do Banco Mundial
+      #    para em 2020 e sai da janela em 2026.
+      educacao_linha:
+        sub:
+          matricula_superior: {peso: 40}
+          lays: {peso: 20}
+          anos_escolaridade: {nome: "Anos esperados de escolaridade", peso: 40, escala: {tipo: banda, verde: 15, vermelho: 10}, janela: indice_anual}
+      # 4. SPAR da OMS (preparação para emergências de saúde): média das capacidades do RSI, 0–100.
+      spar: {nome: "Preparação para emergências de saúde (OMS SPAR, 0–100)"}
+  F2:
+    indicadores:
+      governanca:
+        sub:
+          # 5. Corrupção: metade WGI, metade Índice de Perceção da Corrupção (Transparência Internacional).
+          wgi_cc: {peso: 17}
+          cpi: {nome: "Índice de Perceção da Corrupção (TI, 0–100)", peso: 16, escala: {tipo: banda, verde: 70, vermelho: 30}, janela: indice_anual}

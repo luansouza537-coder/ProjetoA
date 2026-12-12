@@ -68,7 +68,8 @@ def _baixar_owid(serie: dict, anos) -> dict:
     url = url_serie(serie, anos)
     for i in range(4):
         try:
-            with urllib.request.urlopen(url, timeout=120) as r:
+            pedido = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; raio-x-paises/1.0)"})
+            with urllib.request.urlopen(pedido, timeout=120) as r:
                 texto = r.read().decode("utf-8")
             break
         except Exception as e:
@@ -78,6 +79,13 @@ def _baixar_owid(serie: dict, anos) -> dict:
     mapa = serie.get("mapa")
     saida: dict[str, dict[int, float]] = {}
     for linha in csv.DictReader(io.StringIO(texto)):
+        if serie.get("colunas"):             # média das colunas com dado (ex.: as capacidades do SPAR da OMS)
+            if not serie.get("_prefixo_ok"):
+                cols = [c for c in linha if any(c.startswith(p) for p in serie["colunas"])]
+                serie = {**serie, "_cols": cols, "_prefixo_ok": True}
+            vals = [float(linha[c]) for c in serie["_cols"] if linha.get(c) not in (None, "")]
+            linha["_media"] = str(sum(vals) / len(vals)) if len(vals) >= serie.get("minimo_colunas", 1) else ""
+            serie["coluna"] = "_media"
         iso, ano, v = linha.get("code") or "", linha.get("year") or "", linha.get(serie["coluna"])
         iso = {"OWID_KOS": "XKX"}.get(iso, iso)
         if len(iso) != 3 or not ano.lstrip("-").isdigit() or v in (None, ""):
@@ -94,7 +102,11 @@ def _baixar_owid(serie: dict, anos) -> dict:
 
 def chave(serie: dict) -> str:
     desde = f"_desde{serie['desde']}" if serie.get("desde") else ""     # série com histórico mais longo
-    return f"{serie['fonte']}_{serie.get('source', '')}_{serie['codigo']}{desde}".replace("/", "_")
+    col = ""
+    if serie["fonte"] == "owid":         # o mesmo gráfico pode ter várias colunas (ex.: importações e exportações)
+        import hashlib
+        col = "_" + hashlib.sha1(str(serie.get("coluna") or serie.get("colunas")).encode()).hexdigest()[:8]
+    return f"{serie['fonte']}_{serie.get('source', '')}_{serie['codigo']}{desde}{col}".replace("/", "_")
 
 
 def baixar_serie(serie: dict, anos, cache: pathlib.Path, forcar: bool = False) -> dict:

@@ -17,8 +17,8 @@ def test_todos_os_indicadores_existem_no_metodo():
     ids = set()
     v7 = carregar_config(RAIZ / "config" / "v7-rascunho.yaml")
     v69 = carregar_config(RAIZ / "config" / "v6.9.yaml")
-    v70 = carregar_config(RAIZ / "config" / "v7.0.yaml")
-    for b in [*CFG["blocos"].values(), *v7["blocos"].values(), *v69["blocos"].values(), *v70["blocos"].values()]:
+    v71 = carregar_config(RAIZ / "config" / "v7.1.yaml")
+    for b in [*CFG["blocos"].values(), *v7["blocos"].values(), *v69["blocos"].values(), *v71["blocos"].values()]:
         for lid, linha in b["indicadores"].items():
             ids |= set(linha["sub"]) if "sub" in linha else {lid}
     entradas_derivadas = {"ied_liquido", "regime"}  # entrada do Basic Balance; tipo de regime (só informativo)
@@ -138,7 +138,7 @@ def test_owid_mapa_de_regime(monkeypatch):
     class R(io.BytesIO):
         def __enter__(self): return self
         def __exit__(self, *a): pass
-    monkeypatch.setattr(baixar.urllib.request, "urlopen", lambda url, timeout=0: R(texto.encode()))
+    monkeypatch.setattr(baixar.urllib.request, "urlopen", lambda pedido, timeout=0: R(texto.encode()))
     d = baixar._baixar_owid(FONTES["indicadores"]["regime"], (2000, 2026))
     assert d == {"OMN": {2025: 0.0}, "XKX": {2025: 2.0}}
 
@@ -172,3 +172,26 @@ def test_pib_recente_para_avaliar_default():
     assert pib_recente(pib, 2024) == 107e9 and pib_recente(pib, 2026) is None
     estado, nota = avaliar_default({"FC bank loans": 3000.0}, pib_recente(pib, 2024))
     assert estado == "default" and "privados" in nota
+
+
+def test_dependencia_de_cereais_fao():
+    s = {"producao": {2024: 60.0}, "importacoes": {2024: 50.0}, "exportacoes": {2024: 10.0}}
+    assert DERIVADOS["dep_cereais"](s)[2024] == pytest.approx(50)       # 50 / (60 + 50 − 10)
+    s = {"producao": {2024: 1.0}, "importacoes": {2024: 50.0}, "exportacoes": {2024: 45.0}}
+    assert DERIVADOS["dep_cereais"](s)[2024] == 100                     # reexportação: limitado a 100%
+
+
+def test_owid_chave_distingue_colunas_e_media_de_colunas(monkeypatch):
+    import io
+    from pipeline import baixar
+    a = {"fonte": "owid", "codigo": "x", "coluna": "imp"}
+    b = {"fonte": "owid", "codigo": "x", "coluna": "exp"}
+    assert chave(a) != chave(b)
+    texto = "entity,code,year,cap_a,cap_b,cap_c\nDenmark,DNK,2024,100,80,\nChad,TCD,2024,40,,\n"
+
+    class R(io.BytesIO):
+        def __enter__(self): return self
+        def __exit__(self, *x): pass
+    monkeypatch.setattr(baixar.urllib.request, "urlopen", lambda pedido, timeout=0: R(texto.encode()))
+    d = baixar._baixar_owid({"fonte": "owid", "codigo": "x", "colunas": ["cap_"], "minimo_colunas": 2}, (2000, 2026))
+    assert d == {"DNK": {2024: 90.0}}                                   # Chade só tem 1 coluna: fica de fora
