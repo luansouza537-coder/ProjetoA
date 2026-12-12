@@ -18,6 +18,16 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `tests/` | 51 testes (motor, pipeline, correções da auditoria, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
 
+## Instalação
+
+Precisa do Python 3.10 ou mais recente.
+
+```bash
+git clone https://github.com/luansouza537-coder/ProjetoA.git
+cd ProjetoA
+pip install -r requirements.txt
+```
+
 ## Uso
 
 Requer Python 3.10+ e `pyyaml`; `pandoc` é opcional (para HTML).
