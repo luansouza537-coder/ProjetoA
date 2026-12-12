@@ -4765,17 +4765,20 @@ CUB:
     nota_default: 'credores privados externos: 2.5% do PIB'
   2022:
     conflito: nenhum
-    default: nenhum
+    default: default
+    nota_default: 'credores privados externos: 2.5% do PIB'
   2023:
     conflito: nenhum
-    default: nenhum
+    default: default
+    nota_default: 'credores privados externos: 2.6% do PIB'
   2024:
     conflito: nenhum
-    default: nenhum
+    default: default
+    nota_default: 'credores privados externos: 2.8% do PIB'
   2025:
     conflito: nenhum
-    default: nenhum
-    nota_default: estado de 2024 (última edição BoC–BoE)
+    default: default
+    nota_default: 'credores privados externos: 2.8% do PIB; estado de 2024 (última edição BoC–BoE)'
 CUW:
   2000:
     conflito: nenhum
@@ -6082,19 +6085,23 @@ ERI:
   2013:
     conflito: nenhum
     crise_bancaria: false
-    default: nenhum
+    default: default
+    nota_default: 'credores privados externos: 8.6% do PIB'
   2014:
     conflito: nenhum
     crise_bancaria: false
-    default: nenhum
+    default: default
+    nota_default: 'credores privados externos: 9.2% do PIB'
   2015:
     conflito: nenhum
     crise_bancaria: false
-    default: nenhum
+    default: default
+    nota_default: 'credores privados externos: 9.8% do PIB'
   2016:
     conflito: baixa_intensidade
     crise_bancaria: false
-    default: nenhum
+    default: default
+    nota_default: 'credores privados externos: 10.5% do PIB'
   2017:
     conflito: nenhum
     crise_bancaria: false
@@ -18479,16 +18486,20 @@ SSD:
   2017:
     conflito: baixa_intensidade
     crise_bancaria: false
-    default: nenhum
+    default: default
+    nota_default: 'credores privados externos: 4.7% do PIB'
   2018:
     conflito: baixa_intensidade
-    default: nenhum
+    default: default
+    nota_default: 'credores privados externos: 5.1% do PIB'
   2019:
     conflito: baixa_intensidade
-    default: nenhum
+    default: default
+    nota_default: 'credores privados externos: 5.2% do PIB'
   2020:
     conflito: baixa_intensidade
-    default: nenhum
+    default: default
+    nota_default: 'credores privados externos: 5.4% do PIB'
   2021:
     conflito: baixa_intensidade
     default: nenhum
@@ -19457,10 +19468,11 @@ SYR:
   2024:
     conflito: guerra
     default: nenhum
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 17.7% do PIB (BoC–BoE); sem veto automático'
   2025:
     conflito: baixa_intensidade
     default: nenhum
-    nota_default: estado de 2024 (última edição BoC–BoE)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 17.7% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 TCA:
   2000:
     conflito: nenhum
@@ -22222,15 +22234,19 @@ YEM:
   2020:
     conflito: guerra
     default: nenhum
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 10.0% do PIB (BoC–BoE); sem veto automático'
   2021:
     conflito: guerra
     default: nenhum
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 11.5% do PIB (BoC–BoE); sem veto automático'
   2022:
     conflito: guerra
     default: nenhum
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 13.0% do PIB (BoC–BoE); sem veto automático'
   2023:
     conflito: baixa_intensidade
     default: nenhum
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 14.6% do PIB (BoC–BoE); sem veto automático'
   2024:
     conflito: baixa_intensidade
     default: nenhum

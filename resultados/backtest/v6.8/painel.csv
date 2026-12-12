@@ -2302,7 +2302,7 @@ SLB,Solomon Islands,2017,59.27,Moderado,68.0,medio_baixo,,50.8,62.9,87.4,64.9,47
 SLE,Sierra Leone,2017,33.94,Frágil,64.3,baixo,,35.8,19.0,26.4,49.0,23.6,17.2,9.8,58.8,,,,0,
 SLV,El Salvador,2017,64.9,Crítico,71.2,medio_alto,divida;servico_divida,53.5,100.0,72.4,33.9,65.6,82.6,24.0,94.1,,,,0,
 SRB,Serbia,2017,64.31,Moderado,67.4,medio_alto,,63.7,97.2,92.9,45.1,65.8,85.3,72.0,26.9,,0,,0,0
-SSD,South Sudan,2017,35.83,Crítico,60.4,baixo,divida;reservas;inflacao,0.5,0.0,77.0,75.9,18.1,0.0,0.0,41.2,,0,,,
+SSD,South Sudan,2017,35.83,Crítico,60.4,baixo,divida;reservas;inflacao,0.5,0.0,77.0,75.9,18.1,0.0,0.0,41.2,,,,,
 STP,Sao Tome and Principe,2017,48.42,Frágil,64.9,medio_baixo,divida,55.8,54.0,58.7,35.8,49.0,24.5,48.3,54.6,,0,,0,0
 SUR,Suriname,2017,59.85,Intermédio,59.7,medio_alto,divida,73.4,13.8,25.4,64.3,62.9,76.4,59.5,100.0,,1,,,
 SVK,Slovak Republic,2017,86.1,Forte,68.9,alto,,91.3,100.0,100.0,80.5,95.5,94.0,100.0,30.0,,0,,0,0

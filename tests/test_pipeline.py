@@ -164,3 +164,11 @@ def test_ignorar_dados_mantem_versoes_antigas_reprodutiveis():
     finais["emp"] = {"XYZ": {2024: 1.0}}
     assert "democracia" not in montar_ano([meta], 2025, finais, FONTES, {}, v68)[0]["dados"]
     assert {"democracia", "emp"} <= set(montar_ano([meta], 2025, finais, FONTES, {}, v70)[0]["dados"])
+
+
+def test_pib_recente_para_avaliar_default():
+    from pipeline.eventos import avaliar_default, pib_recente
+    pib = {2018: 100e9, 2019: 105e9, 2020: 107e9}          # o Banco Mundial deixou de publicar depois de 2020
+    assert pib_recente(pib, 2024) == 107e9 and pib_recente(pib, 2026) is None
+    estado, nota = avaliar_default({"FC bank loans": 3000.0}, pib_recente(pib, 2024))
+    assert estado == "default" and "privados" in nota

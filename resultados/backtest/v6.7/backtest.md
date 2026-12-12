@@ -12,7 +12,7 @@ AUC = probabilidade de um país-ano sem crise ter score mais alto do que um com 
 
 | Crise nos 3 anos seguintes | Anos *t* | Obs. | Com crise | Taxa base | AUC do score | IC 95% |
 |---|---|---|---|---|---|---|
-| Default soberano | 2005–2021 | 2709 | 105 | 3,9% | **0,74** | 0,69–0,80 |
+| Default soberano | 2005–2021 | 2708 | 105 | 3,9% | **0,74** | 0,69–0,80 |
 | Crise cambial | 2005–2021 | 2910 | 137 | 4,7% | **0,69** | 0,64–0,74 |
 | Default ou cambial | 2005–2021 | 2612 | 181 | 6,9% | **0,69** | 0,65–0,73 |
 | Crise bancária | 2005–2014 | 1707 | 85 | 5,0% | **0,32** | 0,27–0,37 |
@@ -35,7 +35,7 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 | Moderado | 3,3% (32/983) | 2,9% (30/1027) | 5,5% (53/958) | 5,5% (35/633) |
 | Intermédio | 4,4% (32/734) | 3,8% (31/808) | 7,6% (53/695) | 1,8% (9/501) |
 | Frágil | 11,6% (26/225) | 14,7% (42/285) | 19,7% (41/208) | 1,4% (2/147) |
-| Crítico | 24,1% (13/54) | 24,6% (17/69) | 40,0% (16/40) | 0,0% (0/21) |
+| Crítico | 24,5% (13/53) | 24,6% (17/69) | 40,0% (16/40) | 0,0% (0/21) |
 
 - **Default soberano:** os países Frágeis/Críticos tiveram 7,0 vezes mais crises do que os Fortes/Moderados (14,0% contra 2,0%).
 - **Crise cambial:** os países Frágeis/Críticos tiveram 6,2 vezes mais crises do que os Fortes/Moderados (16,7% contra 2,7%).
@@ -45,8 +45,8 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 | Veto | País-anos acionado | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|---|
 | divida | 456 | 9,0% vs 3,1% | 8,1% vs 4,2% | 11,5% vs 6,3% | 0,0% vs 5,4% |
-| inflacao | 75 | 10,8% vs 3,8% | 45,7% vs 4,2% | 40,9% vs 6,6% | 0,0% vs 5,1% |
-| reservas | 225 | 8,8% vs 3,6% | 18,3% vs 3,7% | 21,0% vs 6,1% | 0,7% vs 5,3% |
+| inflacao | 75 | 11,1% vs 3,8% | 45,7% vs 4,2% | 40,9% vs 6,6% | 0,0% vs 5,1% |
+| reservas | 225 | 8,9% vs 3,6% | 18,3% vs 3,7% | 21,0% vs 6,1% | 0,7% vs 5,3% |
 | servico_divida | 85 | 10,8% vs 3,7% | 7,1% vs 4,6% | 16,1% vs 6,7% | 11,5% vs 4,9% |
 
 *Taxa com o veto acionado vs taxa sem ele.*

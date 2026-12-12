@@ -6,6 +6,12 @@ versao: "7.0"
 
 ignorar_dados: []        # a v7.0 usa todos os dados automáticos
 
+# 8. Sem nota sem economia (correção de dezembro de 2026, caso de Cuba): além de 5 blocos com dados, é
+#    preciso pelo menos um dos blocos macroeconómicos centrais com ≥ 50% dos dados. Sem isso a nota
+#    vinha só de indicadores sociais e políticos (e de valores estimados) e parecia mais precisa do que é.
+cobertura_minima:
+  pelo_menos_um_macro: [B, C, D]
+
 blocos:
   B:
     indicadores:

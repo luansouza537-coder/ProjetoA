@@ -374,3 +374,14 @@ def test_v70_pesos_e_novos_indicadores():
     assert set(b["B"]["indicadores"]["endividamento_privado"]["sub"]) == {"credito_privado", "divida_familias"}
     assert "esperanca_vida" in b["E"]["indicadores"]["saude_linha"]["sub"]
     assert "homicidios" in b["F1"]["indicadores"] and "divida_curto_prazo" in b["D"]["indicadores"]
+
+
+def test_v70_sem_bloco_macro_nao_ha_nota():
+    import yaml
+    v70 = carregar_config(RAIZ / "config" / "v7.0.yaml")
+    assert v70["cobertura_minima"]["pelo_menos_um_macro"] == ["B", "C", "D"]
+    assert v70["cobertura_minima"]["blocos"] == 5                       # o resto da regra mantém-se
+    cub = RAIZ / "dados" / "auto" / "2025" / "CUB.yaml"
+    if cub.exists():
+        r = analisar(yaml.safe_load(cub.read_text(encoding="utf-8")), v70)
+        assert "sem dados económicos centrais" in r["motivo_condicional"]

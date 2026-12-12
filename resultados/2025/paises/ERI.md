@@ -3,7 +3,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.0 · Classificação: Indeterminada — dados insuficientes · Score: 23,4/100 · Fit share: 37% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 23,4/100 · Fit share: 37% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 23,4. Cenário pessimista: 8,9. Cenário optimista: 70,2.
 
@@ -33,7 +33,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | EMP > 2 dp | macro | — | 2,0 | Não verificável |  | Sem dado válido |
 | Serviço da dívida/exportações > 40% | macro | — | 40,0 | Não verificável |  | Sem dado válido |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
-| Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Default / debt distress | existencial | default | incumprimento, atrasados, reestruturação ou DSA «em distress» | **Sim** |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

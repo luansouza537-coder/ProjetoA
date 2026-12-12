@@ -59,6 +59,8 @@ def relatorio(raiz: pathlib.Path, ano: int, cfg: dict) -> str:
             motivo = f"só {len(com)} blocos com ≥ 50% dos dados (mínimo {cm['blocos']})"
             if not set(com) & set(cm["pelo_menos_um_de"]):
                 motivo += f"; nenhum de {', '.join(cm['pelo_menos_um_de'])}"
+            if cm.get("pelo_menos_um_macro") and not set(com) & set(cm["pelo_menos_um_macro"]):
+                motivo += f"; nenhum bloco macro ({', '.join(cm['pelo_menos_um_macro'])})"
             sem.append((nomes.get(iso, iso), proprios, motivo, ", ".join(faltam)))
 
     ok = [l for l in linhas_pais if not l[5]]

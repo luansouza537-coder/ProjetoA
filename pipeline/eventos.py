@@ -116,6 +116,19 @@ def avaliar_default(credores: dict, pib_usd: float | None) -> tuple[str | None, 
     return None, ""
 
 
+PIB_IDADE_MAX = 5
+
+
+def pib_recente(serie: dict, ano: int) -> float | None:
+    """PIB em USD do ano, ou o último conhecido até PIB_IDADE_MAX anos antes (Cuba, Eritreia: o Banco Mundial
+    deixou de publicar; sem isto o incumprimento não era avaliado). Um PIB antigo tende a ser maior do que o
+    atual em USD nestes casos, por isso o rácio fica conservador."""
+    for a in range(ano, ano - PIB_IDADE_MAX - 1, -1):
+        if serie.get(a):
+            return serie[a]
+    return None
+
+
 def estado_default(credores: dict, pib_usd: float | None) -> str | None:
     return avaliar_default(credores, pib_usd)[0]
 
@@ -209,7 +222,7 @@ def construir(raiz: pathlib.Path, cache: pathlib.Path, paises: list[dict], baixa
             ano_boc = min(ano, ultimo_boc)
             cred = defaults.get(iso, {}).get(ano_boc, {})
             y = pib.get(iso, {})
-            d, nota = avaliar_default(cred, y.get(ano_boc) or y.get(ano_boc - 1))
+            d, nota = avaliar_default(cred, pib_recente(y, ano_boc))
             e["default"] = d or "nenhum"
             notas = [nota] if nota else []
             if ano > ultimo_boc:

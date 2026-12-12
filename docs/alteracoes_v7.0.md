@@ -87,3 +87,31 @@ contra 3,8% quando não dispara; para crises cambiais, 8,1% contra 4,5%.
   EGDI.
 
 Qualquer destes pode entrar como ficheiro manual em `dados/`.
+
+## Correções de dezembro de 2026 (caso de Cuba)
+
+Cuba aparecia em 4.º lugar a contar do fim, com 29, ao lado do Sudão e do Sudão do Sul. A nota usava só 47% dos
+dados e nenhum dos blocos macroeconómicos centrais: B tinha 0% de cobertura, C 11% e D 16%. Tinha dois erros em
+sentidos opostos.
+
+1. **Default com o último PIB conhecido** (`pipeline/eventos.py`, até 5 anos de idade).
+   - O incumprimento só era avaliado com o PIB do próprio ano ou do anterior. Cuba (PIB até 2020) ficava sem o
+     veto, apesar de 14,5 mil milhões de USD em atraso, dos quais 3 mil milhões a bancos estrangeiros
+     (2,8% do PIB).
+   - A Eritreia tem PIB só até 2011, fora do limite de 5 anos. Declara-se à mão em `dados/eventos.yaml`
+     (≈ 18% do PIB a credores privados).
+   - A Síria passa a «A REVER» (17,7% do PIB em atraso a credores oficiais).
+2. **Sem bloco macro, não há nota** (`cobertura_minima.pelo_menos_um_macro: [B, C, D]`, só na v7.0). Além de
+   5 blocos com dados, é preciso que B, C ou D tenha pelo menos 50% de cobertura.
+   - Ficam sem nota 6 países que a tinham: Cuba, Bermudas, Palau, Territórios palestinianos, Somália e
+     Turquemenistão.
+   - Cuba só tinha passado a ter nota na v6.9, por causa dos valores estimados.
+3. **A página dos países sem nota mostra os alertas graves** e explica quando o que falta são os dados
+   económicos.
+
+Depois das correções:
+
+- **Ranking 2025:** 188 países com nota. Forte 35, Moderado 72, Intermédio 39, Frágil 24, Crítico 18.
+- **Notas mais baixas:** Iémen, Sudão, Sudão do Sul, Moçambique e Afeganistão.
+- **Backtest v7.0:** AUC 0,75 para default, 0,72 para crise cambial e 0,72 para default ou cambial. Os
+  backtests das outras versões foram recalculados com a base de eventos corrigida; as conclusões não mudam.

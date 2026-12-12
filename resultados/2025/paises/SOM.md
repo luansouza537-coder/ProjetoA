@@ -3,14 +3,9 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-Estado indeterminado — reportam-se os dois resultados (4.9):
+**Método: v7.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 32,3/100 · Fit share: 60% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: —**
 
-- Funcional: **Método: v7.0 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 32,3/100 · Fit share: 60% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
-- Não funcional: **Método: v7.0 · Classificação: Frágil (Estado não funcional) · Score: 32,3/100 · Fit share: 60% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
-
-- Classe central: Frágil; faixa Crítico a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Classe central: Frágil; faixa Crítico a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 20,6 · máximo 59,0 (informativos)
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 32,3. Cenário pessimista: 20,6. Cenário optimista: 59,0.
 
 ## Scores por bloco
 

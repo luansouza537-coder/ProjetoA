@@ -11,3 +11,10 @@
 #     divida_predominante_fx: false
 #     racionamento_divisas: false
 #     teste_funcionalidade: {}    # só com conflito ativo
+
+# Eritreia: a base BoC–BoE regista atrasados a bancos estrangeiros desde os anos 2000, mas o Banco Mundial só
+# publica o PIB até 2011 (fora dos 5 anos que o pipeline aceita para o rácio). Com o PIB de 2011, o
+# incumprimento a privados é de 18% do PIB (2024) — declara-se o default à mão.
+ERI:
+  2024: {default: default, nota_default: "declarado: atrasados a credores privados de ~18% do PIB (BoC–BoE 2025; PIB de 2011)"}
+  2025: {default: default, nota_default: "declarado: atrasados a credores privados de ~18% do PIB (BoC–BoE 2025; PIB de 2011)"}

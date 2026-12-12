@@ -18,7 +18,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `dados/eventos_auto.yaml` | Base de eventos gerada (`python -m pipeline eventos`) |
 | `resultados/crises.csv` | Inícios de crise 2000+ (default, bancária, cambial), alvo do backtest |
 | `resultados/` | Resultados do pipeline: ranking, resumo CSV e relatório de cada país |
-| `tests/` | 76 testes (motor, pipeline, correções da auditoria, países âncora sintéticos) |
+| `tests/` | 78 testes (motor, pipeline, correções da auditoria, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
 
 ## Instalação
@@ -87,7 +87,7 @@ Num default, conta como novo episódio em `crises.csv` a entrada em default, um 
 só com dados até esse ano e verifica se começa uma crise nova nos 3 anos seguintes. Resultados em
 `resultados/backtest/v<versão>/` e conclusões em `docs/backtest_conclusoes.md`.
 
-Resumo (v7.0, versão oficial): AUC 0,74 para default e 0,72 para default ou crise cambial (0,69 na v6.8); só 0,7% dos
+Resumo (v7.0, versão oficial): AUC 0,75 para default e 0,72 para default ou crise cambial (0,69 na v6.8); só 0,7% dos
 país-anos Fortes tiveram default ou crise cambial nos 3 anos seguintes (1,2% na v6.8).
 
 Resumo (v6.7): AUC 0,75 para default e 0,69 para crise cambial; taxa de default ou crise cambial em 3 anos de

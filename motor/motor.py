@@ -442,6 +442,8 @@ def analisar(pais: dict, cfg: dict) -> dict:
     cm = cfg["cobertura_minima"]
     com_dados = [b for b, r in central["blocos"].items() if r["cobertura"] >= cm["cobertura_bloco"]]
     cobertura_ok = len(com_dados) >= cm["blocos"] and any(b in com_dados for b in cm["pelo_menos_um_de"])
+    sem_macro = bool(cm.get("pelo_menos_um_macro")) and not any(b in com_dados for b in cm["pelo_menos_um_macro"])
+    cobertura_ok = cobertura_ok and not sem_macro
 
     vetos = avaliar_vetos(pais, folhas, cfg, ctx)
     ativos = [v for v in vetos if v["estado"] == "acionado"]
@@ -457,7 +459,7 @@ def analisar(pais: dict, cfg: dict) -> dict:
     condicional = dados_insuf or bool(bloqueio)
     motivos = []
     if dados_insuf:
-        motivos.append("dados insuficientes")
+        motivos.append("dados insuficientes" + (" (sem dados económicos centrais)" if sem_macro else ""))
     if bloqueio:
         motivos.append("eventos de veto por declarar")
     resultado = {

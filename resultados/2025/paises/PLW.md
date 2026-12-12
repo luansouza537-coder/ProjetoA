@@ -3,10 +3,9 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.0 · Classificação: Forte · Score: 75,8/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 75,8/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
 
-- Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 47,2 · máximo 85,1 (informativos)
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F2, G, H)). Cenário central: 75,8. Cenário pessimista: 47,2. Cenário optimista: 85,1.
 
 ## Scores por bloco
 

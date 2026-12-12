@@ -149,8 +149,9 @@ FAQ = [
      "Não. É um retrato do estado do país hoje, área a área. Mas o método foi testado nos últimos 20 anos e os "
      "países com nota baixa tiveram muito mais crises — sinal de que a nota mede algo real."),
     ("Porque é que um país não tem nota?",
-     "Para dar uma nota exigimos dados suficientes em pelo menos 5 áreas. Alguns microestados, territórios e "
-     "países fechados (como a Coreia do Norte) não publicam dados suficientes."),
+     "Para dar uma nota exigimos dados suficientes em pelo menos 5 áreas, e pelo menos uma tem de ser económica "
+     "(preços e moeda, contas do Estado ou relações com o exterior). Alguns microestados, territórios e países "
+     "fechados (como a Coreia do Norte ou Cuba) não publicam dados suficientes."),
     ("Posso usar isto para investir?",
      "Serve para perceber e comparar países, não é aconselhamento de investimento. Os resultados são automáticos "
      "e alguns indicadores do método ainda não estão incluídos."),
@@ -649,11 +650,23 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None) -> str:
            + f' · dados de {r["ano_referencia"]}</p>')
     if not l["classificado"]:
         com = [area_min(b) for b, v in res.items() if b in AREAS and v.get("cobertura") and v["cobertura"] >= 0.5]
-        corpo = (cab + '<div class="caixa-info"><h2>Sem dados suficientes para dar uma nota</h2>'
-                 f"<p>Para dar uma nota exigimos dados suficientes em pelo menos 5 das 9 áreas. Para {html.escape(nome)} "
-                 f"só há dados suficientes em {len(com)}{': ' + _lista_pt(com) if com else ''}. "
-                 "Isto acontece com microestados, territórios e países que deixaram de publicar estatísticas.</p></div>"
-                 '<h2>O que se sabe</h2><div class="areas-ficha">'
+        if "económicos" in (r.get("motivo_condicional") or "") and len(com) >= 5:
+            explica = (f"<p>Há dados em {len(com)} áreas ({_lista_pt(com)}), mas faltam os dados económicos centrais: "
+                       f"{html.escape(nome)} não publica com regularidade inflação, contas do Estado, dívida ou reservas. "
+                       "Uma nota feita só com indicadores sociais e políticos pareceria mais precisa do que é — por isso "
+                       "não a damos. Abaixo está o que se sabe, área a área.</p>")
+        else:
+            explica = (f"<p>Para dar uma nota exigimos dados suficientes em pelo menos 5 das 9 áreas, uma delas "
+                       f"económica. Para {html.escape(nome)} só há dados suficientes em {len(com)}"
+                       f"{': ' + _lista_pt(com) if com else ''}. "
+                       "Isto acontece com microestados, territórios e países que deixaram de publicar estatísticas.</p>")
+        graves = [v for v in r["vetos"] if v["estado"] == "acionado"]
+        alerta = ("" if not graves else '<div class="avisos grave"><h2>Alertas graves</h2><ul>'
+                  + "".join(f'<li class="aviso-forte">⚠️ {VETO_TXT.get(v["id"], v["nome"])}</li>' for v in graves)
+                  + "</ul></div>")
+        corpo = (cab + '<div class="caixa-info"><h2>Sem dados suficientes para dar uma nota</h2>' + explica + "</div>"
+                 + alerta
+                 + '<h2>O que se sabe</h2><div class="areas-ficha">'
                  + "".join(cartao_area(b, None, res.get(b), folhas.get(b, [])) for b in AREAS if b in res)
                  + "</div>")
         return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao">{corpo}</section>', raiz="../")
@@ -754,7 +767,9 @@ página do país marca-o como «estimado».</li>
 <li><strong>Dados antigos ou estimados valem menos.</strong> Projeções e substituições baixam a confiança.</li>
 <li><strong>Cada país é comparado com o que faz sentido.</strong> Por exemplo, o limite de dívida pública segura é
 diferente para países ricos e para países em desenvolvimento.</li>
-<li><strong>Sem dados em pelo menos 5 áreas, não há nota.</strong> Preferimos não dar nota a dar uma nota errada.</li>
+<li><strong>Sem dados em pelo menos 5 áreas — uma delas económica — não há nota.</strong> Preferimos não dar nota a
+dar uma nota errada. Um país que não publica inflação, contas do Estado nem dados do setor externo fica sem nota,
+mesmo que haja muitos dados sociais e políticos.</li>
 <li><strong>Sem liberdades ou sem justiça, não há «Forte».</strong> Se a área «Liberdades e direitos» tiver nota
 abaixo de 25 (regimes sem eleições livres nem imprensa livre), ou a área «Governação e justiça» abaixo de 15, o país
 não passa de Moderado, por mais rico que seja.</li>
