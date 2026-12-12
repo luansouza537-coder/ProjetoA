@@ -1,0 +1,46 @@
+# v7.0 — mais dados: pressão cambial, endividamento, proteção social, saúde, segurança e direitos laborais.
+# Não confundir com as propostas v7-rascunho / v7.1-rascunho (dois scores, novos vetos), que continuam rascunhos.
+# Ver docs/alteracoes_v7.0.md.
+herda: v6.9.yaml
+versao: "7.0"
+
+ignorar_dados: []        # a v7.0 usa todos os dados automáticos
+
+blocos:
+  B:
+    indicadores:
+      # 1. EMP (pressão cambial) passa a ser calculada: liga também o alerta grave «EMP > 2 dp».
+      # 2. Endividamento privado: crédito (em U, como na v6.8) + dívida das famílias (FMI Global Debt Database).
+      credito_privado: null
+      endividamento_privado:
+        nome: Endividamento privado
+        peso: 15
+        sub:
+          credito_privado: {nome: "Crédito ao setor privado (% PIB)", peso: 60, escala: {tipo: u, verde: [40, 100], vermelho: [20, 180]}, janela: macro}
+          divida_familias: {nome: "Dívida das famílias (% PIB)", peso: 40, escala: {tipo: banda, verde: 60, vermelho: 100}, janela: macro}
+  C:
+    indicadores:
+      # 3. Proteção social: cobertura da população (OIT, ODS 1.3.1), como substituição da despesa em % do PIB.
+      protecao_social: {nome: "Proteção social — população coberta por pelo menos uma prestação (%)", escala: {tipo: banda, verde: 80, vermelho: 30}}
+  D:
+    indicadores:
+      # 4. Dívida externa de curto prazo em % das reservas (regra de Guidotti–Greenspan: reservas ≥ dívida a 1 ano).
+      #    O peso sai da dependência de cereais, que continua sem fonte automática.
+      dep_cereais: {peso: 2}
+      divida_curto_prazo: {nome: "Dívida externa de curto prazo (% das reservas)", peso: 6, escala: {tipo: banda, verde: 30, vermelho: 100}, janela: macro}
+  E:
+    indicadores:
+      # 5. Saúde: entra a esperança de vida.
+      saude_linha:
+        sub:
+          mortalidade_infantil: {peso: 35}
+          oop_saude: {peso: 25}
+          esperanca_vida: {nome: "Esperança de vida à nascença (anos)", peso: 40, escala: {tipo: banda, verde: 80, vermelho: 65}, janela: indice_anual}
+      # 6. Direitos laborais: cumprimento medido pela OIT (ODS 8.8.2; 0 = melhor, 10 = pior) em vez do ITUC.
+      ituc: {nome: "Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor)", escala: {tipo: banda, verde: 1, vermelho: 5, mid: null}}
+  F1:
+    indicadores:
+      # 7. Segurança: homicídios por 100 mil habitantes (UNODC, via Banco Mundial). Sai peso da execução do
+      #    investimento, que não tem fonte automática.
+      execucao_investimento: {peso: 10}
+      homicidios: {nome: "Homicídios (por 100 mil habitantes)", peso: 10, escala: {tipo: banda, verde: 2, vermelho: 15, mid: 5}, janela: inquerito}

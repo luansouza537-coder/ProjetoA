@@ -1,0 +1,89 @@
+# Alterações da v7.0 (face à v6.9)
+
+**Motivo.** Acrescentar dados que faltavam ao retrato do país, usando só fontes públicas que se podem descarregar
+automaticamente. A configuração está em `config/v7.0.yaml` (herda a v6.9).
+
+Não confundir com as propostas `v7-rascunho` e `v7.1-rascunho` (dois scores, novos vetos): essas continuam a ser
+rascunhos.
+
+## Dados novos
+
+| Indicador | Bloco | Fonte | Escala (0 → 100) |
+|---|---|---|---|
+| **EMP — pressão cambial** | B | Banco Mundial, calculada (câmbio PA.NUS.FCRF e reservas FI.RES.TOTL.CD) | 2 → 1 desvio-padrão |
+| **Dívida das famílias** (% PIB) | B, com o crédito privado | FMI Global Debt Database (HH_LS) | 100 → 60 |
+| **Dívida externa de curto prazo** (% das reservas) | D | Banco Mundial DT.DOD.DSTC.IR.ZS | 100 → 30 |
+| **Proteção social** (% da população coberta) | C | OIT, ODS 1.3.1, via Our World in Data — substituição | 30 → 80 |
+| **IDH ajustado à desigualdade** | E | PNUD via Our World in Data | 0,5 → 0,7 |
+| **Esperança de vida** | E (saúde) | Banco Mundial SP.DYN.LE00.IN | 65 → 80 anos |
+| **Direitos laborais** (cumprimento, 0 a 10) | E | OIT, ODS 8.8.2, via Our World in Data — substitui o ITUC | 5 → 1 |
+| **Homicídios** (por 100 mil habitantes) | F1 | UNODC via Banco Mundial VC.IHR.PSRC.P5 | 15 → 2 |
+
+### Como se calcula a EMP
+
+Usa a versão anual de Eichengreen, Rose e Wyplosz, sem a componente dos juros:
+
+- EMP = variação % do câmbio − *w* × variação % das reservas, com *w* = dp(câmbio) / dp(reservas).
+- O resultado é expresso em desvios-padrão face aos 10 a 20 anos anteriores do próprio país, sem usar informação
+  futura.
+- Acima de 2 desvios-padrão liga o alerta grave «EMP > 2 dp», que já existia no método mas estava sempre por
+  verificar. Continua a não se aplicar aos perfis P1 e P2.
+- Validação em episódios conhecidos: Sri Lanka 2022 = 10,6, Argentina 2023 = 4,2, Nigéria 2024 = 5,2.
+
+## Pesos que mudam
+
+- **B:** o crédito privado passa a ser a linha «Endividamento privado», com o mesmo peso de 15: crédito 60% e dívida
+  das famílias 40%.
+- **D:** a dependência de cereais (sem fonte) passa de 8 para 2. Os 6 pontos vão para a dívida de curto prazo.
+- **E, saúde:** mortalidade infantil 35, despesa do próprio bolso 25, esperança de vida 40.
+- **F1:** a execução do investimento (sem fonte) passa de 20 para 10. Os 10 pontos vão para os homicídios, com
+  janela de 5 anos porque os dados do UNODC saem com atraso.
+
+## Reprodutibilidade das versões anteriores
+
+Todas as versões partilham o mesmo `pipeline/fontes.yaml`. Por isso cada configuração tem agora uma lista
+`ignorar_dados`: dados automáticos que essa versão ainda não usava.
+
+| Versões | `ignorar_dados` |
+|---|---|
+| v6.7, v6.8 e rascunhos v7 | democracia, rsf, emp, proteção social, IDH-D, ituc |
+| v6.9 | emp, proteção social, IDH-D, ituc |
+| v7.0 | lista vazia |
+
+Verificação: com esta regra, a v6.7, a v6.8 e a v6.9 dão exatamente os mesmos resultados de antes.
+
+## Efeito no ranking de 2025
+
+- **Distribuição:** Forte 36, Moderado 73, Intermédio 41, Frágil 26, Crítico 18.
+- **9 países mudam de classe:**
+  - entram em Forte a Letónia e o Luxemburgo; Antígua e Barbuda sai;
+  - Uzbequistão e Quirguistão: Intermédio → Moderado;
+  - Tunísia e Madagáscar: Frágil → Intermédio;
+  - Kosovo: Moderado → Intermédio;
+  - as Bermudas passam a ter nota.
+- **Mais dados:** o fit share mediano dos classificados sobe de 77% para 80% (máximo 86%). O peso do método sem
+  fonte automática desce para 12%.
+
+## Backtest 2005–2021 (`resultados/backtest/v7.0/`)
+
+| | v6.9 | v7.0 |
+|---|---|---|
+| AUC default soberano | 0,73 | 0,74 |
+| AUC crise cambial | 0,71 | 0,71 |
+| AUC default ou cambial | 0,72 | 0,72 |
+| Default ou cambial em 3 anos — classe Forte | 0,6% | 0,7% |
+| Default ou cambial em 3 anos — classe Crítico | 42,3% | 40,0% |
+
+O alerta de pressão cambial é informativo. Quando dispara, 7,5% dos país-anos têm default nos 3 anos seguintes,
+contra 3,8% quando não dispara; para crises cambiais, 8,1% contra 4,5%.
+
+## O que continua sem fonte automática
+
+- **Bloqueados:**
+  - risco de dívida do FMI (DSA): a lista do FMI recusa downloads automáticos;
+  - liberdade religiosa (GRI), dependência de cereais e emigração de qualificados: não estão no Our World in Data;
+  - PEFA e execução do investimento: o site do PEFA não está autorizado na rede.
+- **Sem série pública utilizável:** SIGI, SPAR, salários, inflação núcleo e expectativas, regras fiscais, pensões e
+  EGDI.
+
+Qualquer destes pode entrar como ficheiro manual em `dados/`.

@@ -2,7 +2,7 @@
 
 Para cada país e ano *t* calcula-se o score só com dados até *t* e verifica-se se começa uma crise nos 3 anos seguintes (*t*+1 … *t*+3). Só contam crises novas (o país sai da amostra desse tipo se teve um início do mesmo tipo em *t*−2 … *t*, ou se já está em default). Mede-se o score sem os vetos existenciais e a classe após os vetos macro.
 
-Amostra: 2852 observações país-ano · 176 países.
+Amostra: 2873 observações país-ano · 177 países.
 
 > **Limites.** As séries são as revistas de hoje, não as que se conheciam na altura, e alguns dados de *t* só saem em *t*+1: o resultado é um pouco otimista. As crises bancárias só existem até 2017 e os defaults até 2024; cada tipo é avaliado só nos anos em que a janela cabe na cobertura. Os anos seguidos do mesmo país não são independentes, por isso os intervalos de confiança são aproximados (estreitos demais).
 
@@ -12,17 +12,17 @@ AUC = probabilidade de um país-ano sem crise ter score mais alto do que um com 
 
 | Crise nos 3 anos seguintes | Anos *t* | Obs. | Com crise | Taxa base | AUC do score | IC 95% |
 |---|---|---|---|---|---|---|
-| Default soberano | 2005–2021 | 2562 | 97 | 3,8% | **0,75** | 0,70–0,81 |
-| Crise cambial | 2005–2021 | 2718 | 128 | 4,7% | **0,68** | 0,63–0,73 |
-| Default ou cambial | 2005–2021 | 2467 | 168 | 6,8% | **0,69** | 0,64–0,74 |
-| Crise bancária | 2005–2014 | 1572 | 85 | 5,4% | **0,27** | 0,23–0,32 |
+| Default soberano | 2005–2021 | 2583 | 97 | 3,8% | **0,74** | 0,68–0,80 |
+| Crise cambial | 2005–2021 | 2739 | 128 | 4,7% | **0,68** | 0,63–0,73 |
+| Default ou cambial | 2005–2021 | 2488 | 168 | 6,8% | **0,69** | 0,64–0,73 |
+| Crise bancária | 2005–2014 | 1582 | 85 | 5,4% | **0,27** | 0,22–0,31 |
 
 **Por período** (calibrar com o 1.º, confirmar com o 2.º):
 
 | Crise | AUC 2005–2014 | AUC 2015–2021 |
 |---|---|---|
-| Default soberano | 0,78 (42 crises) | 0,73 (55 crises) |
-| Crise cambial | 0,57 (76 crises) | 0,83 (52 crises) |
+| Default soberano | 0,76 (42 crises) | 0,72 (55 crises) |
+| Crise cambial | 0,58 (76 crises) | 0,82 (52 crises) |
 | Default ou cambial | 0,63 (91 crises) | 0,75 (77 crises) |
 
 ## 2. Taxa de crise por classe
@@ -31,25 +31,25 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 
 | Classe | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|
-| Forte | 0,5% (3/600) | 1,3% (8/602) | 1,7% (10/598) | 9,9% (31/313) |
-| Moderado | 3,0% (25/822) | 3,6% (31/850) | 5,9% (47/798) | 3,9% (20/517) |
-| Intermédio | 3,5% (26/752) | 4,3% (35/808) | 7,3% (52/716) | 3,7% (19/515) |
-| Frágil | 8,7% (26/298) | 10,4% (37/356) | 13,8% (39/282) | 6,3% (12/189) |
-| Crítico | 18,9% (17/90) | 16,7% (17/102) | 27,4% (20/73) | 7,9% (3/38) |
+| Forte | 0,8% (5/629) | 1,4% (9/632) | 2,1% (13/627) | 9,5% (31/327) |
+| Moderado | 2,8% (22/785) | 3,2% (26/804) | 5,4% (41/761) | 3,7% (18/481) |
+| Intermédio | 3,2% (24/755) | 4,3% (35/817) | 7,0% (51/724) | 3,7% (20/534) |
+| Frágil | 9,1% (29/318) | 11,1% (42/379) | 14,5% (43/297) | 6,5% (13/201) |
+| Crítico | 17,7% (17/96) | 15,0% (16/107) | 25,3% (20/79) | 7,7% (3/39) |
 
-- **Default soberano:** os países Frágeis/Críticos tiveram 5,6 vezes mais crises do que os Fortes/Moderados (11,1% contra 2,0%).
-- **Crise cambial:** os países Frágeis/Críticos tiveram 4,4 vezes mais crises do que os Fortes/Moderados (11,8% contra 2,7%).
+- **Default soberano:** os países Frágeis/Críticos tiveram 5,8 vezes mais crises do que os Fortes/Moderados (11,1% contra 1,9%).
+- **Crise cambial:** os países Frágeis/Críticos tiveram 4,9 vezes mais crises do que os Fortes/Moderados (11,9% contra 2,4%).
 
 ### Vetos macro: taxa de crise quando acionados
 
 | Veto | País-anos acionado | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|---|
-| boom_credito | 246 | 2,5% vs 3,9% | 4,1% vs 4,8% | 6,8% vs 6,8% | 20,2% vs 3,7% |
-| crise_bancaria | 29 | 6,9% vs 3,8% | 7,4% vs 4,7% | 11,1% vs 6,8% | — |
-| divida | 411 | 9,6% vs 2,9% | 8,2% vs 4,2% | 11,7% vs 6,1% | 0,0% vs 5,8% |
-| inflacao | 61 | 8,8% vs 3,7% | 44,8% vs 4,3% | 31,6% vs 6,6% | 0,0% vs 5,5% |
-| reservas | 202 | 9,8% vs 3,4% | 17,7% vs 3,8% | 21,3% vs 6,0% | 0,8% vs 5,8% |
-| servico_divida | 84 | 10,8% vs 3,6% | 7,2% vs 4,6% | 16,1% vs 6,6% | 11,5% vs 5,3% |
+| boom_credito | 250 | 2,5% vs 3,9% | 4,0% vs 4,7% | 6,6% vs 6,8% | 19,8% vs 3,7% |
+| crise_bancaria | 29 | 6,9% vs 3,7% | 7,4% vs 4,6% | 11,1% vs 6,7% | — |
+| divida | 423 | 9,3% vs 2,9% | 8,0% vs 4,1% | 11,3% vs 6,1% | 0,0% vs 5,8% |
+| inflacao | 61 | 8,8% vs 3,7% | 44,8% vs 4,2% | 31,6% vs 6,6% | 0,0% vs 5,5% |
+| reservas | 206 | 9,5% vs 3,4% | 17,3% vs 3,8% | 20,6% vs 6,0% | 0,8% vs 5,7% |
+| servico_divida | 84 | 10,8% vs 3,6% | 7,2% vs 4,6% | 16,1% vs 6,5% | 11,5% vs 5,3% |
 
 *Taxa com o veto acionado vs taxa sem ele.*
 
@@ -60,24 +60,24 @@ AUC de cada bloco sozinho (só país-anos com o bloco calculado). Um bloco perto
 | Bloco | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|
 | A | 0,68 | 0,60 | 0,62 | 0,32 |
-| B | 0,62 | 0,76 | 0,67 | 0,46 |
-| C | 0,68 | 0,62 | 0,59 | 0,31 |
+| B | 0,62 | 0,76 | 0,67 | 0,47 |
+| C | 0,68 | 0,61 | 0,59 | 0,31 |
 | D | 0,65 | 0,51 | 0,58 | 0,58 |
-| E | 0,58 | 0,60 | 0,58 | 0,17 |
+| E | 0,56 | 0,62 | 0,58 | 0,18 |
 | F1 | 0,66 | 0,66 | 0,66 | 0,30 |
 | F2 | 0,68 | 0,72 | 0,71 | 0,27 |
-| G | 0,47 | 0,42 | 0,44 | 0,75 |
+| G | 0,47 | 0,41 | 0,44 | 0,75 |
 | H | — | — | — | — |
-| Fit share | 0,51 | 0,48 | 0,49 | 0,48 |
+| Fit share | 0,50 | 0,47 | 0,49 | 0,47 |
 
 ## 4. Por grupo de rendimento (default ou cambial)
 
 | Grupo | Obs. | Com crise | AUC |
 |---|---|---|---|
-| alto | 878 | 20 | 0,78 |
-| medio alto | 730 | 74 | 0,60 |
-| medio baixo | 628 | 41 | 0,66 |
-| baixo | 231 | 33 | 0,53 |
+| alto | 895 | 20 | 0,78 |
+| medio alto | 733 | 74 | 0,59 |
+| medio baixo | 629 | 41 | 0,65 |
+| baixo | 231 | 33 | 0,54 |
 
 ## 5. Os maiores erros
 
@@ -85,54 +85,54 @@ AUC de cada bloco sozinho (só país-anos com o bloco calculado). Um bloco perto
 
 | País | Ano *t* | Score | Classe | Crise |
 |---|---|---|---|---|
-| Netherlands | 2007 | 95,7 | Forte | Crise bancária |
-| Sweden | 2006 | 93,6 | Moderado | Crise bancária |
+| Netherlands | 2007 | 95,9 | Forte | Crise bancária |
+| Sweden | 2006 | 94,2 | Moderado | Crise bancária |
 | Switzerland | 2007 | 92,9 | Forte | Crise bancária |
-| Denmark | 2006 | 92,7 | Moderado | Crise bancária |
-| Austria | 2007 | 92,2 | Forte | Crise bancária |
-| Germany | 2007 | 90,2 | Forte | Crise bancária |
-| Slovenia | 2006 | 88,7 | Forte | Crise bancária |
-| Russian Federation | 2021 | 86,7 | Forte | Default soberano |
-| United Kingdom | 2005 | 86,4 | Forte | Crise bancária |
-| Luxembourg | 2006 | 86,0 | Forte | Crise bancária |
-| Belgium | 2007 | 85,9 | Forte | Crise bancária |
-| France | 2006 | 84,8 | Forte | Crise bancária |
-| Russian Federation | 2012 | 83,8 | Forte | Crise cambial |
-| Ireland | 2005 | 82,8 | Moderado | Crise bancária |
-| Russian Federation | 2007 | 81,9 | Forte | Crise bancária |
-| Colombia | 2013 | 78,9 | Forte | Crise cambial |
-| United States | 2006 | 78,8 | Forte | Crise bancária |
-| Azerbaijan | 2013 | 78,5 | Forte | Crise cambial |
-| Argentina | 2011 | 77,5 | Forte | Crise cambial |
-| Mongolia | 2006 | 76,5 | Forte | Crise bancária |
-| Belarus | 2019 | 76,2 | Forte | Default soberano |
-| Kazakhstan | 2014 | 76,1 | Forte | Crise cambial |
-| Suriname | 2013 | 75,9 | Forte | Crise cambial |
-| Italy | 2006 | 74,3 | Moderado | Crise bancária |
-| Uzbekistan | 2015 | 72,9 | Moderado | Crise cambial |
+| Denmark | 2006 | 92,9 | Moderado | Crise bancária |
+| Austria | 2007 | 92,5 | Forte | Crise bancária |
+| Germany | 2007 | 91,2 | Forte | Crise bancária |
+| Slovenia | 2005 | 89,2 | Forte | Crise bancária |
+| Russian Federation | 2021 | 87,2 | Forte | Default soberano |
+| Belgium | 2007 | 86,8 | Forte | Crise bancária |
+| United Kingdom | 2005 | 86,7 | Forte | Crise bancária |
+| France | 2006 | 86,2 | Forte | Crise bancária |
+| Luxembourg | 2006 | 85,9 | Forte | Crise bancária |
+| Russian Federation | 2012 | 84,7 | Forte | Crise cambial |
+| Ireland | 2005 | 83,3 | Moderado | Crise bancária |
+| Russian Federation | 2007 | 82,3 | Forte | Crise bancária |
+| United States | 2006 | 79,2 | Forte | Crise bancária |
+| Colombia | 2013 | 79,0 | Forte | Crise cambial |
+| Argentina | 2011 | 78,6 | Forte | Crise cambial |
+| Kazakhstan | 2014 | 77,4 | Forte | Crise cambial |
+| Suriname | 2013 | 76,9 | Forte | Crise cambial |
+| Belarus | 2019 | 76,7 | Forte | Default soberano |
+| Italy | 2006 | 75,5 | Forte | Crise bancária |
+| Azerbaijan | 2013 | 75,5 | Forte | Crise cambial |
+| Iceland | 2007 | 75,2 | Moderado | Crise bancária |
+| Iceland | 2007 | 75,2 | Moderado | Crise cambial |
 
 ### Alarmes sem crise (classe Crítico, nenhuma crise nos 3 anos seguintes)
 
 | País | Anos | Score médio |
 |---|---|---|
-| Fiji | 2005, 2006, 2008, 2021 | 59,9 |
-| Burundi | 2005, 2019, 2020 | 35,0 |
-| Kazakhstan | 2005, 2007, 2008 | 62,9 |
-| Ethiopia | 2008, 2012, 2017 | 42,0 |
-| Mongolia | 2008, 2017, 2018 | 62,6 |
-| St. Lucia | 2007, 2008 | 60,9 |
-| Maldives | 2007, 2008 | 54,9 |
-| Hungary | 2008, 2009 | 66,8 |
-| Mauritania | 2008, 2009 | 23,1 |
-| Armenia | 2013, 2020 | 50,9 |
-| Pakistan | 2013, 2018 | 37,8 |
-| Lebanon | 2015, 2016 | 43,5 |
-| Bahrain | 2016, 2017 | 62,1 |
-| Lao PDR | 2017, 2018 | 43,5 |
-| Japan | 2020, 2021 | 76,2 |
-| United States | 2020, 2021 | 69,8 |
-| United Kingdom | 2007 | 79,5 |
-| Denmark | 2008 | 81,0 |
-| Spain | 2008 | 63,3 |
-| Greece | 2008 | 53,5 |
+| Bahrain | 2016, 2017, 2018, 2019, 2020, 2021 | 62,5 |
+| Fiji | 2005, 2006, 2008, 2021 | 60,1 |
+| Burundi | 2005, 2019, 2020 | 32,6 |
+| Kazakhstan | 2005, 2007, 2008 | 64,2 |
+| Ethiopia | 2008, 2012, 2017 | 39,4 |
+| Mongolia | 2008, 2017, 2018 | 62,2 |
+| St. Lucia | 2007, 2008 | 62,8 |
+| Maldives | 2007, 2008 | 57,0 |
+| Hungary | 2008, 2009 | 68,3 |
+| Mauritania | 2008, 2009 | 23,2 |
+| Armenia | 2013, 2020 | 52,6 |
+| Pakistan | 2013, 2018 | 36,4 |
+| Lebanon | 2015, 2016 | 46,2 |
+| Lao PDR | 2017, 2018 | 41,4 |
+| Japan | 2020, 2021 | 76,9 |
+| United States | 2020, 2021 | 70,8 |
+| United Kingdom | 2007 | 80,2 |
+| Denmark | 2008 | 81,6 |
+| Spain | 2008 | 65,5 |
+| Greece | 2008 | 55,3 |
 

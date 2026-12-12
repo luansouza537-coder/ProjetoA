@@ -1,23 +1,23 @@
-# Sierra Leone — Análise de país (método v6.9)
+# Sierra Leone — Análise de país (método v7.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.9 · Classificação: Crítico (2+ vetos) · Score: 39,7/100 · Fit share: 73% · Vetos: 1 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.0 · Classificação: Crítico (2+ vetos) · Score: 40,8/100 · Fit share: 77% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15)
-- Limites extremos: mínimo 30,1 · máximo 54,7 (informativos)
+- Limites extremos: mínimo 33,1 · máximo 52,9 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 62,3 | ×1,05 — melhorando (+50,7 pontos) | 65,5 | 95% | `█████████████░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 35,6 | ×0,95 — deteriorando (-16,3 pontos) | 33,9 | 55% | `███████░░░░░░░░░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 34,1 | ×0,95 — deteriorando (-37,3 pontos) | 32,4 | 75% | `██████░░░░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 34,1 | ×0,95 — deteriorando (-10,1 pontos) | 32,4 | 75% | `██████░░░░░░░░░░░░░░` |
-| D Setor Externo | 16,0% | 43,5 | ×1,00 — estável (+0,7 pontos) | 43,5 | 74% | `█████████░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 26,5 | ×1,00 — série de 5 anos em 5/19 indicadores — ×1,00 declarado | 26,5 | 56% | `█████░░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 32,7 | ×1,05 — melhorando (+21,5 pontos) | 34,3 | 60% | `███████░░░░░░░░░░░░░` |
+| D Setor Externo | 16,0% | 46,9 | ×1,00 — estável (-0,4 pontos) | 46,9 | 81% | `█████████░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 31,0 | ×1,00 — série de 5 anos em 8/20 indicadores — ×1,00 declarado | 31,0 | 63% | `██████░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 39,7 | ×1,05 — melhorando (+18,4 pontos) | 41,7 | 70% | `████████░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,2 | ×1,00 — estável (-3,5 pontos) | 0,2 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 48,4 | ×1,00 — estável (-4,1 pontos) | 48,4 | 90% | `██████████░░░░░░░░░░` |
@@ -31,7 +31,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Dívida pública/PIB acima do limiar e crescente | macro | 51,4 | 55,0 | Não | ⚠ | Limiar: threshold fixo (fronteira) |
 | Reservas < 2 meses de importações | macro | 1,8 | 2,0 | **Sim** |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 7,6 | 25,0 | Não |  |  |
-| EMP > 2 dp | macro | — | 2,0 | Não verificável |  | Sem dado válido |
+| EMP > 2 dp | macro | 3,8 | 2,0 | **Sim** |  |  |
 | Serviço da dívida/exportações > 40% | macro | 7,6 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | default | incumprimento, atrasados, reestruturação ou DSA «em distress» | **Sim** |  |  |
@@ -59,9 +59,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação núcleo e expectativas › Expectativas de inflação a 12 meses (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | REER — desvio absoluto vs média de 10 anos (%) | 4,14 | 2025 | Derivado (método) | 100,0 | 10% | Banco Mundial WDI (PX.REX.REER); |REER / média dos 10 anos anteriores − 1| |
 | Taxa de juros real ex-post (p.p.) | 18,27 | 2025 | Derivado (substituição) | 0,0 | 10% | Banco Mundial WDI (FR.INR.RINR); Taxa de empréstimo real (deflator do PIB) em vez da taxa de política |
-| Crédito ao setor privado (% PIB) | 5,50 | 2025 | Observado | 0,0 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
 | NPLs (% crédito) | — | — | Excluído | — | 15% | Sem dados |
-| EMP (dp) | — | — | Excluído | — | 20% | Sem dados |
+| EMP (dp) | 3,84 | 2023 | Derivado (método) | 0,0 | 20% | Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD); Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores |
+| Endividamento privado › Crédito ao setor privado (% PIB) | 5,50 | 2025 | Observado | 0,0 | 15% × 60% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
+| Endividamento privado › Dívida das famílias (% PIB) | 0,00 | 2024 | Observado | 100,0 | 15% × 40% | FMI Global Debt Database (HH_LS) |
 
 ### C. Fiscal
 
@@ -73,7 +74,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Dívida pública (% PIB) | 51,40 | 2025 | Observado | 18,0 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
-| Proteção social (% PIB) | — | — | Excluído | — | 10% | Sem dados |
+| Proteção social — população coberta por pelo menos uma prestação (%) | 4,40 | 2019 | Excluído | — | 10% | Fora da janela de idade (6 anos > 3) |
 
 ### D. Setor Externo
 
@@ -87,9 +88,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Basic Balance (CC + IED líquido, % PIB) | -3,45 | 2024 | Derivado (método) | 0,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
 | Remessas (% PIB) | 4,60 | 2024 | Observado | 100,0 | 8% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |
-| Dependência de importação de cereais (%) | — | — | Excluído | — | 8% | Sem dados |
+| Dependência de importação de cereais (%) | — | — | Excluído | — | 2% | Sem dados |
 | Dependência de importação de energia líquida (%; exportador ≤ 0) | — | — | Excluído | — | 8% | Sem dados |
 | Combustíveis (% das exportações de bens) | 0,14 | 2018 | Excluído | — | 8% | Fora da janela de idade (7 anos > 2) |
+| Dívida externa de curto prazo (% das reservas) | 40,14 | 2024 | Observado | 85,5 | 6% | Banco Mundial WDI (DT.DOD.DSTC.IR.ZS) |
 
 ### E. Trabalho e Social
 
@@ -101,9 +103,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,39 | 2025 | Triangulado | 56,0 | 15% × 40% | Imputação prudente: percentil 25 de 14 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 85,30 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 14 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018) |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
-| Gini + Pobreza + IDH-D › IDH-D (provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
-| Mortalidade infantil + OOP › Mortalidade infantil (por 1.000) | 54,60 | 2024 | Observado | 0,0 | 15% × 60% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
-| Mortalidade infantil + OOP › OOP saúde (% despesa) | 54,47 | 2023 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
+| Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,30 | 2025 | Observado | 0,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
+| Mortalidade infantil + OOP › Mortalidade infantil (por 1.000) | 54,60 | 2024 | Observado | 0,0 | 15% × 35% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
+| Mortalidade infantil + OOP › OOP saúde (% despesa) | 54,47 | 2023 | Observado | 0,0 | 15% × 25% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
+| Mortalidade infantil + OOP › Esperança de vida à nascença (anos) | 61,96 | 2024 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SP.DYN.LE00.IN) |
 | Educação (Matrícula + LAYS) › Matrícula no ensino superior (%) | 1,99 | 2002 | Excluído | — | 10% × 60% | Fora da janela de idade (23 anos > 3) |
 | Educação (Matrícula + LAYS) › LAYS (anos; provisório) | 4,85 | 2020 | Observado | 0,0 | 10% × 40% | Banco Mundial WDI (HD.HCI.LAYS) |
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
@@ -111,7 +114,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | IHR SPAR da OMS (substitui o GHS Index) | — | — | Excluído | — | 5% | Sem dados |
 | Taxa de suicídio (por 100 mil) | 6,14 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
 | Casamento infantil (%) | 29,60 | 2019 | Excluído | — | 5% | Fora da janela de idade (6 anos > 5) |
-| ITUC Global Rights Index (1–5+; 5+ = 5) | — | — | Excluído | — | 5% | Sem dados |
+| Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 0,75 | 2024 | Derivado (substituição) | 100,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |
 | Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 50% | Sem dados |
 | Igualdade de género › Participação feminina no trabalho (% da masculina) | 93,53 | 2025 | Observado | 100,0 | 5% × 50% | Banco Mundial WDI (SL.TLF.CACT.FM.ZS) |
@@ -122,7 +125,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 |---|---|---|---|---|---|---|
 | Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 12,75 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
-| Execução do investimento de capital (%) | — | — | Excluído | — | 20% | Sem dados |
+| Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 68,08 | 2024 | Observado | 51,7 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 24,91 | 2024 | Observado | 0,0 | 20% × 33% | Banco Mundial WDI (SH.STA.BASS.ZS) |
 | Infraestrutura básica › Acesso a eletricidade (%) | 39,20 | 2024 | Observado | 0,0 | 20% × 33% | Banco Mundial WDI (EG.ELC.ACCS.ZS) |
@@ -130,6 +133,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Digitalização › Utilizadores de internet (%) | 25,11 | 2024 | Observado | 0,0 | 15% × 33% | Banco Mundial WDI (IT.NET.USER.ZS) |
 | Digitalização › EGDI (0–1) | — | — | Excluído | — | 15% × 33% | Sem dados |
 | Crescimento da produtividade por trabalhador (%) | 2,23 | 2025 | Derivado (método) | 100,0 | 15% | Banco Mundial WDI (SL.GDP.PCAP.EM.KD); Variação anual do PIB por trabalhador (PPP constante) |
+| Homicídios (por 100 mil habitantes) | 2,22 | 2020 | Observado | 96,3 | 10% | Banco Mundial WDI (VC.IHR.PSRC.P5) |
 
 ### F2. Governação e Estado de direito
 

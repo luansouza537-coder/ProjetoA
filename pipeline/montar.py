@@ -90,12 +90,39 @@ def _credit_gap(s):
     return out
 
 
+MIN_ANOS_EMP = 10
+
+
+def _emp(s):
+    """Exchange Market Pressure (Eichengreen, Rose e Wyplosz, versão anual sem juros):
+    EMP = %Δ câmbio (moeda local por USD; + = depreciação) − w × %Δ reservas, com w = dp(Δcâmbio)/dp(Δreservas).
+    O resultado vem em desvios-padrão face à história do próprio país até t−1 (sem informação futura)."""
+    e, r = s["cambio"], s["reservas"]
+    de = {t: (e[t] / e[t - 1] - 1) * 100 for t in e if t - 1 in e and e[t - 1]}
+    dr = {t: (r[t] / r[t - 1] - 1) * 100 for t in r if t - 1 in r and r[t - 1]}
+    anos = sorted(set(de) & set(dr))
+    out = {}
+    for t in anos:
+        hist = [a for a in anos if t - 20 <= a < t]
+        if len(hist) < MIN_ANOS_EMP:
+            continue
+        sd_e, sd_r = statistics.pstdev([de[a] for a in hist]), statistics.pstdev([dr[a] for a in hist])
+        if not sd_e or not sd_r:
+            continue
+        w = sd_e / sd_r
+        emp = {a: de[a] - w * dr[a] for a in hist + [t]}
+        m, sd = statistics.mean(emp[a] for a in hist), statistics.pstdev([emp[a] for a in hist])
+        if sd:
+            out[t] = (emp[t] - m) / sd
+    return out
+
+
 def _soma(s):
     partes = list(s.values())
     return {t: sum(p[t] for p in partes) for t in partes[0] if all(t in p for p in partes)}
 
 
-DERIVADOS = {"soma": _soma, "credit_gap": _credit_gap, "reer_desvio": _reer_desvio, "juros_receita": _juros_receita, "ied_liquido": _ied_liquido,
+DERIVADOS = {"emp": _emp, "soma": _soma, "credit_gap": _credit_gap, "reer_desvio": _reer_desvio, "juros_receita": _juros_receita, "ied_liquido": _ied_liquido,
              "crescimento": _crescimento, "migracao": _migracao}
 
 
@@ -264,5 +291,8 @@ def imputar(metas: list[dict], entradas: list[dict], cfg: dict) -> None:
 def montar_ano(paises: list[dict], ano_ref: int, finais: dict, fontes: dict, eventos: dict, cfg: dict) -> list[dict]:
     """Entradas de todos os países num ano, já com a imputação da configuração aplicada."""
     entradas = [montar_pais(m, ano_ref, finais, fontes, eventos) for m in paises]
+    for ent in entradas:          # dados que esta versão do método ainda não usava (reprodutibilidade)
+        for ind in cfg.get("ignorar_dados") or []:
+            ent["dados"].pop(ind, None)
     imputar(paises, entradas, cfg)
     return entradas

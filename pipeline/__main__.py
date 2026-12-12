@@ -25,7 +25,7 @@ from .montar import montar_ano, series_do_indicador
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CACHE = RAIZ / "cache"
-CONFIG_PADRAO = "v6.9.yaml"          # versão oficial do método usada por omissão
+CONFIG_PADRAO = "v7.0.yaml"          # versão oficial do método usada por omissão
 
 
 def _carregar(forcar=False):

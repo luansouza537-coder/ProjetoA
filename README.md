@@ -1,11 +1,12 @@
-# Sistema de Análise de País — v6.9
+# Sistema de Análise de País — v7.0
 
 Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, fit share e classificação. Inclui um motor de cálculo em Python.
 
 | Pasta | Conteúdo |
 |---|---|
 | `docs/` | Documento do método v6.7 (`.md`, `.pdf`, `.html`) |
-| `config/v6.9.yaml` | Versão oficial: v6.8 + bloco «Liberdades e direitos», dois tetos, imputação prudente, percentis mais exigentes e dependência do petróleo (ver `docs/alteracoes_v6.9.md`) |
+| `config/v7.0.yaml` | Versão oficial: v6.9 + pressão cambial (EMP), dívida das famílias e de curto prazo, proteção social, IDH-D, esperança de vida, direitos laborais (OIT) e homicídios (ver `docs/alteracoes_v7.0.md`) |
+| `config/v6.9.yaml` | v6.8 + bloco «Liberdades e direitos», dois tetos, imputação prudente, percentis mais exigentes e dependência do petróleo (ver `docs/alteracoes_v6.9.md`) |
 | `config/v6.8.yaml` | v6.7 + teto institucional, crédito em U e informalidade (ver `docs/alteracoes_v6.8.md`) |
 | `config/v6.7.yaml` | Todas as regras numéricas da v6.7 (pesos, thresholds, perfis, vetos, janelas) |
 | `config/v7.1-rascunho.yaml` | v7 corrigida pelo backtest (F2 no score, G como sinal de longo prazo, veto de boom de crédito) |
@@ -17,7 +18,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `dados/eventos_auto.yaml` | Base de eventos gerada (`python -m pipeline eventos`) |
 | `resultados/crises.csv` | Inícios de crise 2000+ (default, bancária, cambial), alvo do backtest |
 | `resultados/` | Resultados do pipeline: ranking, resumo CSV e relatório de cada país |
-| `tests/` | 73 testes (motor, pipeline, correções da auditoria, países âncora sintéticos) |
+| `tests/` | 76 testes (motor, pipeline, correções da auditoria, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
 
 ## Instalação
@@ -62,7 +63,8 @@ python -m pipeline correr --ano 2025 --paises BRA PRT MEX
 O mapa entre os indicadores do método e as séries das APIs está em `pipeline/fontes.yaml`. Os resultados ficam em `resultados/<ano>/` (`ranking.md`, `resumo.csv` e `paises/<ISO3>.md`).
 
 Limites atuais:
-- Parte do peso do método ainda não é automático (ITUC, SIGI, GRI, PEFA, HHI por produto, EMP, entre outros): conta como Excluído e baixa o fit share. Na v6.9, democracia, liberdades, desigualdade, pobreza e emprego em falta são imputados de forma prudente (pior quartil dos países parecidos, tipo Triangulado).
+- Cerca de 12% do peso do método ainda não é automático (SIGI, GRI, PEFA, DSA, dependência de cereais, emigração de qualificados, entre outros): conta como Excluído e baixa o fit share.
+- Todas as versões partilham `pipeline/fontes.yaml`; cada configuração lista em `ignorar_dados` os dados que ainda não usava, para os resultados antigos se manterem reprodutíveis. Na v6.9, democracia, liberdades, desigualdade, pobreza e emprego em falta são imputados de forma prudente (pior quartil dos países parecidos, tipo Triangulado).
 - Controlo territorial e capacidade do Estado (funcional / não funcional) não são automáticos: declare-os em `dados/eventos.yaml`.
 - Perfis (P1–P3), acesso a mercado e dívida em moeda estrangeira são atribuídos automaticamente e devem ser revistos.
 
@@ -85,8 +87,8 @@ Num default, conta como novo episódio em `crises.csv` a entrada em default, um 
 só com dados até esse ano e verifica se começa uma crise nova nos 3 anos seguintes. Resultados em
 `resultados/backtest/v<versão>/` e conclusões em `docs/backtest_conclusoes.md`.
 
-Resumo (v6.9, versão oficial): AUC 0,72 para default ou crise cambial (0,69 na v6.8); só 0,6% dos país-anos Fortes
-tiveram default ou crise cambial nos 3 anos seguintes (1,2% na v6.8).
+Resumo (v7.0, versão oficial): AUC 0,74 para default e 0,72 para default ou crise cambial (0,69 na v6.8); só 0,7% dos
+país-anos Fortes tiveram default ou crise cambial nos 3 anos seguintes (1,2% na v6.8).
 
 Resumo (v6.7): AUC 0,75 para default e 0,69 para crise cambial; taxa de default ou crise cambial em 3 anos de
 2,9% nos Fortes contra 40% nos Críticos. O score não antecipa crises bancárias; o veto de boom de crédito da

@@ -37,8 +37,8 @@ AREAS = {
     "B": ("Preços, moeda e bancos", "💶", "Inflação, taxa de câmbio, juros e saúde do crédito."),
     "C": ("Contas do Estado", "🏛️", "Saldo do orçamento, receita, dívida pública e quanto se paga de juros."),
     "D": ("Relações com o exterior", "🌍", "Comércio, reservas em moeda estrangeira e dívida ao exterior."),
-    "E": ("Trabalho e condições de vida", "👥", "Emprego, desigualdade, pobreza, saúde e educação."),
-    "F1": ("Capacidade do Estado", "⚙️", "Eficácia do governo e acesso a água, saneamento, eletricidade e internet."),
+    "E": ("Trabalho e condições de vida", "👥", "Emprego, desigualdade, pobreza, esperança de vida, saúde e educação."),
+    "F1": ("Capacidade do Estado", "⚙️", "Eficácia do governo, segurança e acesso a água, saneamento, eletricidade e internet."),
     "F2": ("Governação e justiça", "⚖️", "Estabilidade política, qualidade das regras, corrupção e Estado de direito."),
     "G": ("População", "📈", "Filhos por mulher, envelhecimento e migração."),
     "H": ("Liberdades e direitos", "🗽", "Democracia, direitos políticos e civis, liberdade de expressão e de imprensa, poder político das mulheres."),
@@ -110,6 +110,14 @@ INDIC = {
     "mulheres_poder": ("Poder político das mulheres (V-Dem, 0 a 100)", "{v}", 0),
     "combustiveis_exportacoes": ("Peso do petróleo e gás nas exportações", "{v}% das exportações de bens", 0),
     "participacao_feminina": ("Mulheres no mercado de trabalho", "{v} por cada 100 homens", 0),
+    "emp": ("Pressão sobre a moeda", "{v} desvios face ao normal do país", 1),
+    "divida_familias": ("Dívida das famílias", "{v}% do PIB", 0),
+    "divida_curto_prazo": ("Dívida externa a pagar num ano", "{v}% das reservas", 0),
+    "protecao_social": ("Pessoas com alguma proteção social", "{v}% da população", 0),
+    "idh_d": ("Desenvolvimento humano ajustado à desigualdade (0 a 1)", "{v}", 2),
+    "ituc": ("Respeito pelos direitos laborais (OIT; 0 = pleno)", "{v} em 10", 1),
+    "esperanca_vida": ("Esperança de vida", "{v} anos", 1),
+    "homicidios": ("Homicídios", "{v} por 100 mil habitantes", 1),
     "tfr": ("Filhos por mulher", "{v}", 1),
     "dependencia_idosos": ("População com 65 ou mais anos", "{v}% do total", 1),
     "saldo_migratorio": ("Saldo migratório", "{v}% da população por ano", 2),
@@ -567,7 +575,7 @@ def resumo_texto(l, r, hist) -> str:
 
 
 LIMITES = [(75, "Moderado", "Forte"), (55, "Intermédio", "Moderado"), (40, "Frágil", "Intermédio"), (25, "Crítico", "Frágil")]
-IMPORTANTES = {"democracia": "democracia", "gini": "desigualdade", "pobreza_monetaria": "pobreza", "informalidade": "emprego precário",
+IMPORTANTES = {"democracia": "democracia", "gini": "desigualdade", "pobreza_monetaria": "pobreza", "esperanca_vida": "esperança de vida", "informalidade": "emprego precário",
                "divida_publica": "dívida pública", "inflacao_ipc": "inflação", "saldo_fiscal": "saldo do orçamento",
                "reservas_meses": "reservas", "desemprego": "desemprego"}
 
@@ -750,6 +758,8 @@ diferente para países ricos e para países em desenvolvimento.</li>
 <li><strong>Sem liberdades ou sem justiça, não há «Forte».</strong> Se a área «Liberdades e direitos» tiver nota
 abaixo de 25 (regimes sem eleições livres nem imprensa livre), ou a área «Governação e justiça» abaixo de 15, o país
 não passa de Moderado, por mais rico que seja.</li>
+<li><strong>Pressão sobre a moeda.</strong> Medimos se a moeda está a cair e as reservas a esvaziar mais do que é
+normal no próprio país. Acima de 2 desvios do normal, é um alerta grave.</li>
 <li><strong>Depender do petróleo é um risco.</strong> Quando petróleo e gás pesam mais de 20% das exportações, a
 nota das relações com o exterior desce; acima de 60%, esse indicador vale zero.</li>
 <li><strong>Crédito a mais também conta como risco.</strong> Crédito a famílias e empresas até 100% do PIB é sinal
@@ -759,7 +769,7 @@ desemprego oficial é enganador — por isso também medimos o emprego precário
 </ul>
 <h2>Limites</h2>
 <p>Os resultados são automáticos. Alguns indicadores do método completo (por exemplo, liberdade religiosa,
-direitos laborais ou a avaliação das finanças públicas PEFA) ainda não estão incluídos. A nota não é uma previsão nem um conselho de
+a avaliação das finanças públicas PEFA ou a análise de risco de dívida do FMI) ainda não estão incluídos. A nota não é uma previsão nem um conselho de
 investimento.</p>
 <h2>Documentação completa</h2>
 <ul>

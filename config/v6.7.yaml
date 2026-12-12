@@ -12,6 +12,10 @@
 
 versao: "6.7"
 
+# Dados automáticos que existem no pipeline mas que esta versão ainda não usava (acrescentados depois):
+# ficam de fora para os resultados da versão continuarem reprodutíveis.
+ignorar_dados: [democracia, rsf, emp, protecao_social, idh_d, ituc]
+
 classes:            # limite inferior de cada classe (4.8)
   Forte: 75
   Moderado: 55

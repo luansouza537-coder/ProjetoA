@@ -17,7 +17,8 @@ def test_todos_os_indicadores_existem_no_metodo():
     ids = set()
     v7 = carregar_config(RAIZ / "config" / "v7-rascunho.yaml")
     v69 = carregar_config(RAIZ / "config" / "v6.9.yaml")
-    for b in list(CFG["blocos"].values()) + list(v7["blocos"].values()) + list(v69["blocos"].values()):
+    v70 = carregar_config(RAIZ / "config" / "v7.0.yaml")
+    for b in [*CFG["blocos"].values(), *v7["blocos"].values(), *v69["blocos"].values(), *v70["blocos"].values()]:
         for lid, linha in b["indicadores"].items():
             ids |= set(linha["sub"]) if "sub" in linha else {lid}
     entradas_derivadas = {"ied_liquido", "regime"}  # entrada do Basic Balance; tipo de regime (só informativo)
@@ -140,3 +141,26 @@ def test_owid_mapa_de_regime(monkeypatch):
     monkeypatch.setattr(baixar.urllib.request, "urlopen", lambda url, timeout=0: R(texto.encode()))
     d = baixar._baixar_owid(FONTES["indicadores"]["regime"], (2000, 2026))
     assert d == {"OMN": {2025: 0.0}, "XKX": {2025: 2.0}}
+
+
+def test_emp_em_desvios_padrao_e_sem_futuro():
+    anos = range(1995, 2016)
+    cambio = {a: 100.0 * (1.02 ** (a - 1995)) * (1 + 0.01 * ((-1) ** a)) for a in anos}   # depreciação suave
+    reservas = {a: 50.0 * (1.03 ** (a - 1995)) * (1 + 0.02 * ((-1) ** a)) for a in anos}
+    cambio[2016], reservas[2016] = cambio[2015] * 1.5, reservas[2015] * 0.7          # crise: moeda cai, reservas caem
+    e = DERIVADOS["emp"]({"cambio": cambio, "reservas": reservas})
+    assert e[2016] > 2 and abs(e[2015]) < 2
+    assert DERIVADOS["emp"]({"cambio": {**cambio, 2017: cambio[2016]}, "reservas": {**reservas, 2017: reservas[2016]}})[2016] \
+        == pytest.approx(e[2016])      # acrescentar um ano futuro não muda o valor de 2016
+
+
+def test_ignorar_dados_mantem_versoes_antigas_reprodutiveis():
+    from pipeline.montar import montar_ano
+    v68 = carregar_config(RAIZ / "config" / "v6.8.yaml")
+    v70 = carregar_config(RAIZ / "config" / "v7.0.yaml")
+    meta = {"iso3": "XYZ", "nome": "X", "regiao": "R", "rendimento": "HIC", "emprestimo": "LNX"}
+    finais = {k: {} for k in FONTES["indicadores"]}
+    finais["democracia"] = {"XYZ": {2024: 80.0}}
+    finais["emp"] = {"XYZ": {2024: 1.0}}
+    assert "democracia" not in montar_ano([meta], 2025, finais, FONTES, {}, v68)[0]["dados"]
+    assert {"democracia", "emp"} <= set(montar_ano([meta], 2025, finais, FONTES, {}, v70)[0]["dados"])
