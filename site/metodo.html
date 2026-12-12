@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Método</title>
+<meta name="description" content="Robustez estrutural de 217 países: score, classe, vetos e backtest contra crises.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo"><div class="faixa">
+<a class="marca" href="index.html">Análise de País</a>
+<nav><a href="index.html">Ranking</a><a href="backtest.html">Backtest</a><a href="metodo.html" aria-current="page">Método</a></nav>
+</div></header>
+<main class="faixa">
+<h1>Método</h1>
+<p class="lead">O Sistema de Análise de País mede a robustez estrutural de um país: a capacidade de atravessar choques
+sem crise de dívida, cambial ou institucional.</p>
+<ul>
+<li><a href="metodo/Sistema_de_Analise_de_Pais_v6.7.html">Documento do método v6.7 (HTML)</a></li>
+<li><a href="metodo/Sistema_de_Analise_de_Pais_v6.7.pdf">Documento do método v6.7 (PDF)</a></li>
+</ul>
+<h2>Como ler o resultado</h2>
+<ul>
+<li><strong>Score (0–100):</strong> média ponderada de nove blocos, cada um feito de indicadores pontuados contra limiares.</li>
+<li><strong>Classe:</strong> Forte, Moderado, Intermédio, Frágil ou Crítico, depois de aplicados os vetos.</li>
+<li><strong>Vetos:</strong> eventos que baixam a classe seja qual for o score — guerra e default (existenciais),
+inflação acima de 25%, reservas abaixo de 2 meses de importações, dívida acima do limiar e a crescer, serviço da
+dívida acima de 40% das exportações (macro).</li>
+<li><strong>Dados usados (fit share):</strong> a parte do método coberta por dados observados. Projeções,
+substituições e indicadores em falta baixam-no.</li>
+</ul>
+<h2>Fontes</h2>
+<ul>
+<li>Banco Mundial — World Development Indicators, Worldwide Governance Indicators, Global Financial Development</li>
+<li>FMI — World Economic Outlook e Fiscal Monitor</li>
+<li>UCDP/PRIO Armed Conflict Dataset (Universidade de Uppsala) — conflitos armados</li>
+<li>Bank of Canada / Bank of England Sovereign Default Database — defaults soberanos</li>
+<li>Laeven &amp; Valencia (2018), FMI — crises bancárias</li>
+</ul>
+<p>O código e os dados estão no repositório do projeto; o site é gerado automaticamente a partir dos resultados.</p>
+
+</main>
+<footer class="faixa rodape"><p>Resultado automático e provisório, calculado com dados públicos do Banco Mundial, do FMI, do UCDP e do Bank of Canada/Bank of England. Cerca de um terço dos indicadores do método ainda não é automático. Não é aconselhamento de investimento.</p></footer>
+</body>
+</html>

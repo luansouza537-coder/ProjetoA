@@ -52,6 +52,7 @@ python -m pipeline baixar                       # descarrega as séries para cac
 python -m pipeline eventos                      # base de eventos: defaults, conflitos, crises
 python -m pipeline correr --ano 2025            # todos os países
 python -m pipeline backtest                     # 2005–2021: o score antecipa as crises?
+python -m pipeline site                         # gera o site estático em site/
 python -m pipeline correr --ano 2025 --paises BRA PRT MEX
 ```
 
@@ -91,3 +92,16 @@ Comparar versões:
 python -m pipeline backtest --config config/v6.7.yaml
 python -m pipeline backtest --config config/v7.1-rascunho.yaml
 ```
+
+## Site (Vercel)
+
+`python -m pipeline site` gera em `site/` um site estático com o ranking (pesquisa e filtros), a ficha de cada país,
+o backtest e o método. Não precisa de servidor.
+
+Publicar na Vercel (uma vez): entrar em vercel.com com a conta do GitHub → **Add New… → Project** → escolher este
+repositório → **Deploy**. O `vercel.json` já diz à Vercel para servir a pasta `site/` sem build. A partir daí,
+cada push para `main` atualiza o site.
+
+Atualização automática: `.github/workflows/atualizar.yml` corre no dia 3 de cada mês (ou no botão **Run workflow**
+do separador Actions), descarrega os dados, recalcula o ranking do ano anterior e o backtest, gera o site e grava
+no repositório.

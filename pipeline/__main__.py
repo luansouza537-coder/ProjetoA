@@ -5,6 +5,7 @@
     python -m pipeline correr --ano 2025      # monta os ficheiros de todos os países e corre o motor
     python -m pipeline correr --ano 2025 --paises BRA MEX PRT
     python -m pipeline backtest --de 2005 --ate 2021   # o score antecipa as crises seguintes?
+    python -m pipeline site                   # gera o site estático em site/ (publicado pela Vercel)
 """
 from __future__ import annotations
 
@@ -199,10 +200,15 @@ def main(argv=None):
     t.add_argument("--ate", type=int, default=2021)
     t.add_argument("--horizonte", type=int, default=3)
     t.add_argument("--config", default=str(RAIZ / "config" / "v6.7.yaml"))
+    w = sub.add_parser("site", help="gerar o site estático (pasta site/)")
+    w.add_argument("--ano", type=int, help="ano dos resultados (por omissão o mais recente)")
     a = ap.parse_args(argv)
     if a.cmd == "baixar":
         _carregar(a.forcar)
         print("Séries em cache/")
+    elif a.cmd == "site":
+        from .site import gerar
+        print(f"Site em {gerar(RAIZ, a.ano)}")
     elif a.cmd == "backtest":
         backtest(a.de, a.ate, a.config, a.horizonte)
     elif a.cmd == "eventos":

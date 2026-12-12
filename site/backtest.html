@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backtest — o método antecipa crises?</title>
+<meta name="description" content="Robustez estrutural de 217 países: score, classe, vetos e backtest contra crises.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo"><div class="faixa">
+<a class="marca" href="index.html">Análise de País</a>
+<nav><a href="index.html">Ranking</a><a href="backtest.html" aria-current="page">Backtest</a><a href="metodo.html">Método</a></nav>
+</div></header>
+<main class="faixa">
+<h1>O método antecipa crises?</h1>
+<p class="lead">Para cada país e ano de 2005 a 2021, o score foi calculado só com os dados até esse ano e comparado com as crises dos 3 anos seguintes.</p>
+<h2>Default ou crise cambial nos 3 anos seguintes, por classe (v6.7)</h2>
+<div class="dist" role="img" aria-label="Taxa de crise por classe: Forte 2,9%; Moderado 5,2%; Intermédio 7,7%; Frágil 18,1%; Crítico 40,0%"><div class="dist-item" title="Forte: 2,9% (20 de 691 país-anos)"><div class="dist-rotulo"><span class="selo selo-0"><span class="ponto" aria-hidden="true"></span>Forte</span></div><div class="dist-barra"><i style="width:7.2%"></i></div><div class="dist-valor">2,9%</div></div><div class="dist-item" title="Moderado: 5,2% (52 de 993 país-anos)"><div class="dist-rotulo"><span class="selo selo-1"><span class="ponto" aria-hidden="true"></span>Moderado</span></div><div class="dist-barra"><i style="width:13.1%"></i></div><div class="dist-valor">5,2%</div></div><div class="dist-item" title="Intermédio: 7,7% (51 de 663 país-anos)"><div class="dist-rotulo"><span class="selo selo-2"><span class="ponto" aria-hidden="true"></span>Intermédio</span></div><div class="dist-barra"><i style="width:19.2%"></i></div><div class="dist-valor">7,7%</div></div><div class="dist-item" title="Frágil: 18,1% (39 de 215 país-anos)"><div class="dist-rotulo"><span class="selo selo-3"><span class="ponto" aria-hidden="true"></span>Frágil</span></div><div class="dist-barra"><i style="width:45.3%"></i></div><div class="dist-valor">18,1%</div></div><div class="dist-item" title="Crítico: 40,0% (16 de 40 país-anos)"><div class="dist-rotulo"><span class="selo selo-4"><span class="ponto" aria-hidden="true"></span>Crítico</span></div><div class="dist-barra"><i style="width:100.0%"></i></div><div class="dist-valor">40,0%</div></div></div>
+<p class="menor">Percentagem de país-anos de cada classe com um default soberano ou uma crise cambial nova nos 3 anos seguintes.</p>
+<h3>1. A v6.7 antecipa defaults e crises cambiais</h3>
+<div class="tabela"><table><thead><tr><th>Crise nos 3 anos seguintes</th><th>AUC v6.7</th><th>2005–2014</th><th>2015–2021</th></tr></thead><tbody><tr><td>Default soberano</td><td><strong>0,75</strong></td><td>0,75</td><td>0,74</td></tr><tr><td>Crise cambial</td><td><strong>0,69</strong></td><td>0,59</td><td>0,81</td></tr><tr><td>Default ou cambial</td><td><strong>0,69</strong></td><td>0,63</td><td>0,76</td></tr><tr><td>Crise bancária</td><td><strong>0,32</strong></td><td>—</td><td>—</td></tr></tbody></table></div>
+<p>(0,5 = acaso; 0,7 = útil; 0,8+ = bom.) O resultado do default é estável nos dois períodos.</p>
+<p>Taxa de default ou crise cambial nos 3 anos seguintes, por classe: Forte 2,9% · Moderado 5,2% · Intermédio 7,7% · Frágil 18,1% · Crítico 40,0%. Os países Frágeis/Críticos tiveram cerca de 7 vezes mais defaults do que os Fortes/Moderados.</p>
+<p><strong>Todos os vetos macro se confirmam:</strong> com o veto acionado, a taxa de crise sobe — inflação &gt; 25% (crise cambial 47% contra 4%), reservas baixas (cambial 18% contra 4%), dívida acima do limiar e crescente (default 9% contra 3%), serviço da dívida &gt; 40% das exportações (default 11% contra 4%).</p>
+<h3>2. O que falhava</h3>
+<ul><li><strong>Crises bancárias (AUC 0,32).</strong> 64 das 85 observações com crise são de países ricos na vaga de 2007–08. O método mede robustez estrutural e não via o ciclo de crédito.</li><li><strong>Bloco G (demografia), AUC 0,44.</strong> Os países envelhecidos, que o bloco penaliza, são os que menos entram em default. Pode medir um risco real de longo prazo, mas não antecipa crises a 3 anos.</li><li><strong>v7.0-rascunho pior do que a v6.7</strong> (default ou cambial 0,65 contra 0,69), porque tirava o F2 do score de Robustez — e o F2 é dos blocos mais preditivos (0,72).</li></ul>
+<h3>3. O que foi acrescentado</h3>
+<ul><li><strong>Credit gap</strong> (crédito privado/PIB menos a tendência HP unilateral, λ = 1562,5, o equivalente anual do λ do BIS), calculado só com os anos até <em>t</em>. Séries do Banco Mundial desde 1980, completadas com a GFDD antes de 2001 nos países do euro. Disponível para 186 países.</li><li><strong>Capital bancário / ativos</strong> (Banco Mundial FB.BNK.CAPA.ZS) — cobertura curta antes de 2008.</li><li><strong>v7.1-rascunho</strong> (<code>config/v7.1-rascunho.yaml</code>), que herda o v7 e:</li><li>devolve o F2 ao score de Robustez (a Coesão fica com H e os normativos sociais de E);</li><li>reporta o bloco G como <strong>sinal de longo prazo</strong>, ao lado do score, sem classificar;</li><li>cria o veto macro <strong>boom de crédito</strong>: credit gap &gt; 10 p.p. (o limite superior do BIS para a reserva contracíclica — limiar externo, não ajustado aos dados).</li></ul>
+<h3>4. Resultado</h3>
+<div class="tabela"><table><thead><tr><th></th><th>v6.7</th><th>v7.0</th><th>v7.1</th></tr></thead><tbody><tr><td>AUC default</td><td>0,75</td><td>0,73</td><td><strong>0,75</strong></td></tr><tr><td>AUC crise cambial</td><td><strong>0,69</strong></td><td>0,64</td><td>0,68</td></tr><tr><td>AUC default ou cambial</td><td><strong>0,69</strong></td><td>0,65</td><td><strong>0,69</strong></td></tr><tr><td>Default ou cambial em 3 anos: Forte → Crítico</td><td>2,9% → 40%</td><td>3,4% → 41%</td><td><strong>1,7%</strong> → 27%</td></tr><tr><td>Crise bancária com boom de crédito vs sem</td><td>—</td><td>—</td><td><strong>20,2% vs 3,7%</strong></td></tr></tbody></table></div>
+<ul><li><strong>O credit gap sozinho antecipa crises bancárias com AUC 0,78</strong>, o nível da literatura do BIS. Diluído na média do bloco B perde-se; como veto funciona: o boom de crédito foi acionado antes das crises da Irlanda, Espanha, Islândia, Dinamarca, Suécia, Chipre, Grécia, Eslovénia, Letónia, Hungria, Cazaquistão, Mongólia e Ucrânia.</li><li>A v7.1 recupera o nível da v6.7 nos defaults e torna a classe Forte mais fiável (1,7% de crises em 3 anos contra 2,9%).</li><li>O AUC do score para crises bancárias continua baixo: o score mede robustez estrutural e os países ricos continuam a ter score alto. <strong>A crise bancária é vista pelo veto, não pelo score</strong> — é assim que deve ser lida.</li><li>O boom de crédito dá falsos alarmes (130 país-anos sem crise em 246): é um alerta de risco, não uma previsão.</li></ul>
+<h3>5. Recomendações</h3>
+<ul><li><strong>Adotar as três mudanças da v7.1</strong> na v7 final.</li><li>Não reajustar pesos com base neste teste: as mudanças da v7.1 foram motivadas por este mesmo backtest, por isso o resultado da v7.1 é dentro da amostra. O limiar do boom de crédito vem do BIS, não dos dados.</li><li>Automatizar os indicadores que faltam (Freedom House, RSF, HHI de exportações, EMP) e repetir o backtest.</li><li>Rever o crédito malparado (NPL): tem pouca cobertura antes de 2010.</li></ul>
+<h3>Limites</h3>
+<p>Séries revistas (não as da altura); alguns dados de <em>t</em> só são publicados em <em>t</em>+1; crises bancárias só até 2017; anos seguidos do mesmo país não independentes (intervalos de confiança estreitos demais); regras de default e de crise cambial da base de eventos deste projeto (ver README).</p>
+<h2>Relatórios completos</h2>
+<ul><li><a href="backtest/v6.7.html">Relatório completo — v6.7</a></li><li><a href="backtest/v7.0-rascunho.html">Relatório completo — v7.0-rascunho</a></li><li><a href="backtest/v7.1-rascunho.html">Relatório completo — v7.1-rascunho</a></li></ul>
+</main>
+<footer class="faixa rodape"><p>Resultado automático e provisório, calculado com dados públicos do Banco Mundial, do FMI, do UCDP e do Bank of Canada/Bank of England. Cerca de um terço dos indicadores do método ainda não é automático. Não é aconselhamento de investimento.</p></footer>
+</body>
+</html>
