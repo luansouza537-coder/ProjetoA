@@ -1,12 +1,12 @@
-# Paraguay — Análise de país (método v6.7)
+# Paraguay — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Forte · Score: 80,9/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Forte · Score: 80,2/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 54,3 · máximo 87,4 (informativos)
+- Limites extremos: mínimo 55,5 · máximo 87,1 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 60% | `████████████████████` |
 | C Fiscal | 15,0% | 81,0 | ×1,05 — melhorando (+33,8 pontos) | 85,0 | 83% | `█████████████████░░░` |
 | D Setor Externo | 18,0% | 71,2 | ×0,95 — deteriorando (-21,4 pontos) | 67,6 | 83% | `██████████████░░░░░░` |
-| E Trabalho e Social | 18,0% | 67,6 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 67,6 | 41% ⚠ Parcial | `██████████████░░░░░░` |
+| E Trabalho e Social | 18,0% | 64,2 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 64,2 | 49% ⚠ Parcial | `█████████████░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 83,1 | ×1,05 — melhorando (+7,4 pontos) | 87,2 | 60% | `█████████████████░░░` |
 | F2 Qualidade Institucional | 7,0% | 31,5 | ×1,00 — estável (+3,3 pontos) | 31,5 | 57% | `██████░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 4,80 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 36,09 | 2025 | Derivado (substituição) | 79,7 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 18,59 | 2017 | Excluído | — | 20% × 20% | Fora da janela de idade (8 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,44 | 2024 | Observado | 8,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 2,10 | 2024 | Observado | 98,8 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

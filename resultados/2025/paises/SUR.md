@@ -1,12 +1,12 @@
-# Suriname — Análise de país (método v6.7)
+# Suriname — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Crítico (2+ vetos) · Score: 57,2/100 · Fit share: 60% · Vetos: 1 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v6.8 · Classificação: Crítico (2+ vetos) · Score: 58,6/100 · Fit share: 61% · Vetos: 1 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico
-- Limites extremos: mínimo 35,6 · máximo 74,6 (informativos)
+- Limites extremos: mínimo 37,1 · máximo 74,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 29,8 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 29,8 | 45% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 41,6 | ×1,05 — melhorando (+16,4 pontos) | 43,7 | 75% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 24,6 | ×0,95 — deteriorando (-50,9 pontos) | 23,4 | 75% | `█████░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 58,9 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 58,9 | 43% ⚠ Parcial | `████████████░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 68,3 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 68,3 | 52% | `██████████████░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 84,9 | ×1,05 — melhorando (+22,1 pontos) | 89,1 | 60% | `██████████████████░░` |
 | F2 Qualidade Institucional | 7,0% | 55,2 | ×1,00 — estável (-3,9 pontos) | 55,2 | 57% | `███████████░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 93,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 93,0 | 85% | `███████████████████░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 7,83 | 2025 | Observado | 43,3 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 18,38 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 18,19 | 2016 | Excluído | — | 20% × 20% | Fora da janela de idade (9 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,39 | 2022 | Observado | 58,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 2,20 | 2022 | Observado | 97,5 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

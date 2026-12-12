@@ -1,12 +1,12 @@
-# Togo — Análise de país (método v6.7)
+# Togo — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Frágil (1 veto macro) · Score: 43,6/100 · Fit share: 57% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Frágil (1 veto macro) · Score: 41,5/100 · Fit share: 59% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Frágil; faixa Frágil a Intermédio
-- Limites extremos: mínimo 25,3 · máximo 67,8 (informativos)
+- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 25,3 · máximo 66,2 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 71,1 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 71,1 | 45% ⚠ Parcial | `██████████████░░░░░░` |
 | C Fiscal | 15,0% | 37,4 | ×1,05 — melhorando (+16,7 pontos) | 39,2 | 75% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 30,7 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 30,7 | 43% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 43,1 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 43,1 | 45% ⚠ Parcial | `█████████░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 30,7 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 30,7 | 54% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 28,0 | ×1,05 — melhorando (+9,4 pontos) | 29,4 | 60% | `██████░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 6,6 | ×1,00 — estável (+1,3 pontos) | 6,6 | 57% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 2,00 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 75,03 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 13,02 | 2022 | Observado | 79,9 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,38 | 2021 | Observado | 71,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 34,70 | 2021 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

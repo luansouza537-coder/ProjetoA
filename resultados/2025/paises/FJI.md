@@ -1,22 +1,22 @@
-# Fiji — Análise de país (método v6.7)
+# Fiji — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio (1 veto macro) · Score: 70,2/100 · Fit share: 63% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Intermédio (1 veto macro) · Score: 70,2/100 · Fit share: 64% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Intermédio a Moderado
-- Limites extremos: mínimo 45,3 · máximo 81,1 (informativos)
+- Limites extremos: mínimo 46,3 · máximo 80,6 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 10,0% | 56,2 | ×1,05 — melhorando (+32,3 pontos) | 59,0 | 95% | `████████████░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 91,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,2 | 55% | `██████████████████░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 84,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,7 | 55% | `█████████████████░░░` |
 | C Fiscal | 15,0% | 67,9 | ×1,05 — melhorando (+23,1 pontos) | 71,3 | 75% | `██████████████░░░░░░` |
 | D Setor Externo | 18,0% | 27,7 | ×1,00 — estável (+4,2 pontos) | 27,7 | 74% | `██████░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 76,3 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 76,3 | 44% ⚠ Parcial | `███████████████░░░░░` |
+| E Trabalho e Social | 18,0% | 79,4 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 79,4 | 53% | `████████████████░░░░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 97,3 | ×1,05 — melhorando (+24,4 pontos) | 100,0 | 57% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
@@ -59,7 +59,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação núcleo e expectativas › Expectativas de inflação a 12 meses (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | REER — desvio absoluto vs média de 10 anos (%) | 3,69 | 2025 | Derivado (método) | 100,0 | 10% | Banco Mundial WDI (PX.REX.REER); |REER / média dos 10 anos anteriores − 1| |
 | Taxa de juros real ex-post (p.p.) | -1,45 | 2024 | Derivado (substituição) | 51,5 | 10% | Banco Mundial WDI (FR.INR.RINR); Taxa de empréstimo real (deflator do PIB) em vez da taxa de política |
-| Crédito ao setor privado (% PIB) | 118,96 | 2025 | Observado | 100,0 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
+| Crédito ao setor privado (% PIB) | 118,96 | 2025 | Observado | 76,3 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
 | NPLs (% crédito) | 8,48 | 2021 | Excluído | — | 15% | Fora da janela de idade (4 anos > 2) |
 | EMP (dp) | — | — | Excluído | — | 20% | Sem dados |
 
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,35 | 2025 | Observado | 93,1 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 32,79 | 2025 | Derivado (substituição) | 90,7 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 20,79 | 2024 | Observado | 28,1 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,31 | 2019 | Excluído | — | 15% × 40% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 4,70 | 2019 | Excluído | — | 15% × 40% | Fora da janela de idade (6 anos > 5) |

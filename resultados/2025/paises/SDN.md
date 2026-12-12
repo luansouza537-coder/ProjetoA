@@ -1,12 +1,12 @@
-# Sudan — Análise de país (método v6.7)
+# Sudan — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Crítico (2+ vetos) · Score: 34,5/100 · Fit share: 52% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v6.8 · Classificação: Crítico (2+ vetos) · Score: 35,7/100 · Fit share: 53% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Crítico; faixa Crítico a Crítico
-- Limites extremos: mínimo 18,2 · máximo 66,8 (informativos)
+- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 19,3 · máximo 66,3 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 1/8 indicadores — ×1,00 declarado | 0,0 | 20% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 29,7 | ×1,05 — melhorando (+14,1 pontos) | 31,2 | 75% | `██████░░░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 62,7 | ×1,05 — melhorando (+10,0 pontos) | 65,8 | 69% | `█████████████░░░░░░░` |
-| E Trabalho e Social | 18,0% | 0,0 | ×1,00 — série de 5 anos em 2/18 indicadores — ×1,00 declarado | 0,0 | 24% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 20,1 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 20,1 | 33% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 12,1 | ×1,05 — melhorando (+11,1 pontos) | 12,7 | 40% ⚠ Parcial | `███░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -98,7 +98,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 7,53 | 2022 | Excluído | — | 20% × 40% | Fora da janela de idade (3 anos > 2) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 39,67 | 2022 | Derivado (substituição) | 67,8 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 46,53 | 2022 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2014 | Excluído | — | 15% × 40% | Fora da janela de idade (11 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 10,10 | 2014 | Excluído | — | 15% × 40% | Fora da janela de idade (11 anos > 5) |

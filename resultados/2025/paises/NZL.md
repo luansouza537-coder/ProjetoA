@@ -1,22 +1,22 @@
-# New Zealand — Análise de país (método v6.7)
+# New Zealand — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 68,6/100 · Fit share: 61% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 67,9/100 · Fit share: 63% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 42,0 · máximo 80,1 (informativos)
+- Limites extremos: mínimo 42,5 · máximo 79,1 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 10,0% | 52,1 | ×0,95 — deteriorando (-23,3 pontos) | 49,4 | 95% | `██████████░░░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 81,8 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 81,8 | 69% | `████████████████░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 67,0 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 67,0 | 69% | `█████████████░░░░░░░` |
 | C Fiscal | 15,0% | 82,3 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 82,3 | 83% | `████████████████░░░░` |
 | D Setor Externo | 18,0% | 51,4 | ×0,95 — deteriorando (-38,8 pontos) | 48,8 | 49% ⚠ Parcial | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 96,8 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 96,8 | 39% ⚠ Parcial | `███████████████████░` |
+| E Trabalho e Social | 18,0% | 98,1 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 98,1 | 47% ⚠ Parcial | `████████████████████` |
 | F1 Capacidade Estatal | 7,0% | 82,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 82,8 | 60% | `█████████████████░░░` |
 | F2 Qualidade Institucional | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 57% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 35,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 35,1 | 85% | `███████░░░░░░░░░░░░░` |
@@ -59,7 +59,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação núcleo e expectativas › Expectativas de inflação a 12 meses (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | REER — desvio absoluto vs média de 10 anos (%) | 2,84 | 2025 | Derivado (método) | 100,0 | 10% | Banco Mundial WDI (PX.REX.REER); |REER / média dos 10 anos anteriores − 1| |
 | Taxa de juros real ex-post (p.p.) | -3,50 | 2025 | Derivado (substituição) | 0,0 | 10% | Banco Mundial WDI (FR.INR.RINR); Taxa de empréstimo real (deflator do PIB) em vez da taxa de política |
-| Crédito ao setor privado (% PIB) | 143,38 | 2025 | Observado | 100,0 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
+| Crédito ao setor privado (% PIB) | 143,38 | 2025 | Observado | 45,8 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
 | NPLs (% crédito) | — | — | Excluído | — | 15% | Sem dados |
 | EMP (dp) | — | — | Não aplicável | — | 20% | Não aplicável pelo perfil |
 
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,08 | 2025 | Observado | 98,5 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 12,57 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 12,78 | 2024 | Observado | 81,5 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

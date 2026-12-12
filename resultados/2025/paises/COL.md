@@ -1,12 +1,12 @@
-# Colombia — Análise de país (método v6.7)
+# Colombia — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio (1 veto macro) · Score: 60,5/100 · Fit share: 69% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio (1 veto macro) · Score: 60,9/100 · Fit share: 70% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 42,7 · máximo 73,0 (informativos)
+- Limites extremos: mínimo 43,6 · máximo 72,4 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 85,0 | ×1,05 — melhorando (+15,6 pontos) | 89,2 | 70% | `██████████████████░░` |
 | C Fiscal | 15,0% | 66,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 66,5 | 83% | `█████████████░░░░░░░` |
 | D Setor Externo | 18,0% | 54,5 | ×1,05 — melhorando (+10,2 pontos) | 57,2 | 83% | `███████████░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 51,5 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 51,5 | 52% | `██████████░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 55,2 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 55,2 | 60% | `███████████░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 72,4 | ×1,00 — estável (-3,7 pontos) | 72,4 | 60% | `██████████████░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 27,4 | ×0,95 — deteriorando (-11,5 pontos) | 26,1 | 57% | `█████░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 64,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 64,1 | 85% | `█████████████░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 8,29 | 2025 | Observado | 34,2 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 42,96 | 2025 | Derivado (substituição) | 56,8 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 21,98 | 2025 | Observado | 20,1 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,54 | 2024 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 8,50 | 2024 | Observado | 18,8 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

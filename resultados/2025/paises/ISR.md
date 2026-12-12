@@ -1,16 +1,16 @@
-# Israel — Análise de país (método v6.7)
+# Israel — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v6.7 · Classificação: Moderado (alerta geopolítico (Estado funcional)) · Score: 81,8/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
-- Não funcional: **Método: v6.7 · Classificação: Intermédio (Estado não funcional) · Score: 81,8/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+- Funcional: **Método: v6.8 · Classificação: Moderado (alerta geopolítico (Estado funcional)) · Score: 82,3/100 · Fit share: 66% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+- Não funcional: **Método: v6.8 · Classificação: Intermédio (Estado não funcional) · Score: 82,3/100 · Fit share: 66% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
 - Classe central: Intermédio; faixa Frágil a Intermédio
-- Limites extremos: mínimo 53,5 · máximo 88,1 (informativos)
+- Limites extremos: mínimo 55,0 · máximo 88,1 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 60% | `████████████████████` |
 | C Fiscal | 15,0% | 64,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 64,1 | 83% | `█████████████░░░░░░░` |
 | D Setor Externo | 18,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 58% | `████████████████████` |
-| E Trabalho e Social | 18,0% | 92,4 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 92,4 | 57% | `██████████████████░░` |
+| E Trabalho e Social | 18,0% | 93,8 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 93,8 | 65% | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 93,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 93,1 | 60% | `███████████████████░` |
 | F2 Qualidade Institucional | 7,0% | 86,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 86,0 | 57% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 51,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 51,3 | 85% | `██████████░░░░░░░░░░` |
@@ -102,7 +102,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 3,49 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 7,70 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 15,27 | 2024 | Observado | 64,9 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,38 | 2022 | Observado | 67,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,40 | 2022 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

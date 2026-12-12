@@ -1,12 +1,12 @@
-# Saudi Arabia — Análise de país (método v6.7)
+# Saudi Arabia — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Forte · Score: 86,3/100 · Fit share: 61% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Forte · Score: 86,7/100 · Fit share: 62% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 53,4 · máximo 91,5 (informativos)
+- Limites extremos: mínimo 54,9 · máximo 91,5 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 100,0 | 45% ⚠ Parcial | `████████████████████` |
 | C Fiscal | 15,0% | 66,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 66,1 | 83% | `█████████████░░░░░░░` |
 | D Setor Externo | 18,0% | 81,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,5 | 58% | `████████████████░░░░` |
-| E Trabalho e Social | 18,0% | 90,1 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 90,1 | 44% ⚠ Parcial | `██████████████████░░` |
+| E Trabalho e Social | 18,0% | 92,4 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 92,4 | 53% | `██████████████████░░` |
 | F1 Capacidade Estatal | 7,0% | 81,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,2 | 60% | `████████████████░░░░` |
 | F2 Qualidade Institucional | 7,0% | 78,6 | ×1,05 — melhorando (+23,1 pontos) | 82,5 | 57% | `████████████████░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 85% | `████████████████████` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 3,04 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 1,66 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 16,39 | 2025 | Observado | 57,4 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

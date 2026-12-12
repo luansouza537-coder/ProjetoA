@@ -1,12 +1,12 @@
-# Mauritania — Análise de país (método v6.7)
+# Mauritania — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 57,3/100 · Fit share: 56% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 56,6/100 · Fit share: 57% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 32,8 · máximo 77,0 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 33,1 · máximo 75,8 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/8 indicadores — ×1,00 declarado | 100,0 | 20% ⚠ Parcial | `████████████████████` |
 | C Fiscal | 15,0% | 86,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 86,2 | 75% | `█████████████████░░░` |
 | D Setor Externo | 18,0% | 61,0 | ×1,05 — melhorando (+32,8 pontos) | 64,1 | 60% | `█████████████░░░░░░░` |
-| E Trabalho e Social | 18,0% | 7,1 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 7,1 | 34% ⚠ Parcial | `█░░░░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 11,5 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 11,5 | 42% ⚠ Parcial | `██░░░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 30,9 | ×1,05 — melhorando (+15,4 pontos) | 32,4 | 60% | `██████░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 10,32 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 53,35 | 2025 | Derivado (substituição) | 22,2 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 44,09 | 2019 | Excluído | — | 20% × 20% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,32 | 2019 | Excluído | — | 15% × 40% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 10,20 | 2019 | Excluído | — | 15% × 40% | Fora da janela de idade (6 anos > 5) |

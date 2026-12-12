@@ -1,9 +1,9 @@
-# Tuvalu — Análise de país (método v6.7)
+# Tuvalu — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 76,2/100 · Fit share: 43% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 76,2/100 · Fit share: 43% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: C, F2, G)). Cenário central: 76,2. Cenário pessimista: 33,8. Cenário optimista: 91,4.
 

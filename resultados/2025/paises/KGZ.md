@@ -1,12 +1,12 @@
-# Kyrgyz Republic — Análise de país (método v6.7)
+# Kyrgyz Republic — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 61,0/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 61,9/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 42,3 · máximo 73,7 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 43,9 · máximo 73,7 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 14,9 | ×0,95 — deteriorando (-10,8 pontos) | 14,1 | 60% | `███░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 94,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,1 | 75% | `███████████████████░` |
 | D Setor Externo | 18,0% | 13,7 | ×0,95 — deteriorando (-21,9 pontos) | 13,0 | 83% | `███░░░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 82,0 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 82,0 | 57% | `████████████████░░░░` |
+| E Trabalho e Social | 18,0% | 84,6 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 84,6 | 65% | `█████████████████░░░` |
 | F1 Capacidade Estatal | 7,0% | 62,5 | ×1,05 — melhorando (+33,0 pontos) | 65,6 | 60% | `█████████████░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 10,5 | ×1,05 — melhorando (+5,3 pontos) | 11,0 | 57% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 95,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 95,9 | 85% | `███████████████████░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 3,53 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 28,97 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 19,31 | 2023 | Observado | 38,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,28 | 2024 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 2,20 | 2024 | Observado | 97,5 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

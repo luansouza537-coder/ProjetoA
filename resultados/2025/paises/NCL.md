@@ -1,11 +1,11 @@
-# New Caledonia — Análise de país (método v6.7)
+# New Caledonia — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 68,8/100 · Fit share: 21% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 70,9/100 · Fit share: 23% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: G)). Cenário central: 68,8. Cenário pessimista: 14,5. Cenário optimista: 93,6.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: G)). Cenário central: 70,9. Cenário pessimista: 16,0. Cenário optimista: 93,6.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: G)).
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/8 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 15,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 18,0% | 0,0 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 0,0 | 8% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 0,6 | ×1,00 — série de 5 anos em 2/18 indicadores — ×1,00 declarado | 0,6 | 13% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 40,3 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 40,3 | 21% ⚠ Parcial | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 88,1 | ×1,00 — série de 5 anos em 3/10 indicadores — ×1,00 declarado | 88,1 | 25% ⚠ Parcial | `██████████████████░░` |
 | F2 Qualidade Institucional | 7,0% | 92,0 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 92,0 | 49% ⚠ Parcial | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 71,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 71,9 | 85% | `██████████████░░░░░░` |
@@ -95,7 +95,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 11,17 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 14,16 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 24,74 | 2023 | Observado | 1,7 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

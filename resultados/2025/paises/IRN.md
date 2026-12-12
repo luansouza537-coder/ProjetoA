@@ -1,12 +1,12 @@
-# Iran, Islamic Rep. — Análise de país (método v6.7)
+# Iran, Islamic Rep. — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Crítico (2+ vetos) · Score: 53,1/100 · Fit share: 58% · Vetos: 1 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v6.8 · Classificação: Crítico (2+ vetos) · Score: 54,3/100 · Fit share: 59% · Vetos: 1 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Crítico; faixa Crítico a Crítico
-- Limites extremos: mínimo 32,1 · máximo 72,7 (informativos)
+- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 33,1 · máximo 72,2 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 1/8 indicadores — ×1,00 declarado | 0,0 | 20% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 36,7 | ×0,95 — deteriorando (-19,7 pontos) | 34,9 | 83% | `███████░░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 85,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 85,4 | 52% | `█████████████████░░░` |
-| E Trabalho e Social | 18,0% | 59,8 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 59,8 | 52% | `████████████░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 65,7 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 65,7 | 60% | `█████████████░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 43,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 43,8 | 60% | `█████████░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 78,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,8 | 85% | `████████████████░░░░` |
@@ -98,7 +98,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 8,30 | 2025 | Observado | 34,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 39,52 | 2025 | Derivado (substituição) | 68,3 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 24,32 | 2024 | Observado | 4,5 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,36 | 2023 | Observado | 91,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 2,50 | 2023 | Observado | 93,8 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

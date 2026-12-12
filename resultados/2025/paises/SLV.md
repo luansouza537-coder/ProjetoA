@@ -1,12 +1,12 @@
-# El Salvador — Análise de país (método v6.7)
+# El Salvador — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio (1 veto macro) · Score: 62,5/100 · Fit share: 70% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio (1 veto macro) · Score: 62,9/100 · Fit share: 71% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 44,8 · máximo 73,1 (informativos)
+- Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 46,3 · máximo 73,1 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 83% | `████████████████████` |
 | C Fiscal | 15,0% | 60,9 | ×1,05 — melhorando (+21,3 pontos) | 63,9 | 83% | `█████████████░░░░░░░` |
 | D Setor Externo | 18,0% | 7,8 | ×0,95 — deteriorando (-22,6 pontos) | 7,4 | 80% | `█░░░░░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 65,0 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 65,0 | 57% | `█████████████░░░░░░░` |
+| E Trabalho e Social | 18,0% | 67,2 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 67,2 | 65% | `█████████████░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 81,5 | ×1,05 — melhorando (+34,2 pontos) | 85,6 | 60% | `█████████████████░░░` |
 | F2 Qualidade Institucional | 7,0% | 19,8 | ×0,95 — deteriorando (-10,2 pontos) | 18,8 | 57% | `████░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 89,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 89,0 | 85% | `██████████████████░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 3,30 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 30,82 | 2025 | Derivado (substituição) | 97,3 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 19,09 | 2025 | Observado | 39,4 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,40 | 2023 | Observado | 52,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 4,60 | 2023 | Observado | 67,5 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

@@ -1,12 +1,12 @@
-# Belgium — Análise de país (método v6.7)
+# Belgium — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 67,2/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 68,1/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 45,8 · máximo 77,2 (informativos)
+- Limites extremos: mínimo 47,3 · máximo 77,2 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 83% | `████████████████████` |
 | C Fiscal | 15,0% | 53,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 53,4 | 83% | `███████████░░░░░░░░░` |
 | D Setor Externo | 18,0% | 54,1 | ×0,95 — deteriorando (-30,9 pontos) | 51,4 | 61% | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 95,6 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 95,6 | 57% | `███████████████████░` |
+| E Trabalho e Social | 18,0% | 97,1 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 97,1 | 65% | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 87,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 87,2 | 60% | `█████████████████░░░` |
 | F2 Qualidade Institucional | 7,0% | 96,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,0 | 57% | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 21,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 21,8 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,91 | 2025 | Observado | 81,9 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 11,04 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 7,35 | 2025 | Observado | 100,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,27 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,10 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

@@ -1,9 +1,9 @@
-# British Virgin Islands — Análise de país (método v6.7)
+# British Virgin Islands — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 51,6/100 · Fit share: 13% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 51,6/100 · Fit share: 13% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
 Classificação indeterminada (fit share 13% < 20%; cobertura mínima falhada (blocos com dados: G)). Cenário central: 51,6. Cenário pessimista: 6,6. Cenário optimista: 93,9.
 

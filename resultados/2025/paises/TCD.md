@@ -1,12 +1,12 @@
-# Chad — Análise de país (método v6.7)
+# Chad — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 56,5/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Intermédio · Score: 54,5/100 · Fit share: 59% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
-- Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 33,1 · máximo 74,9 (informativos)
+- Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 33,1 · máximo 73,3 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 57,1 | ×1,00 — série de 5 anos em 2/8 indicadores — ×1,00 declarado | 57,1 | 35% ⚠ Parcial | `███████████░░░░░░░░░` |
 | C Fiscal | 15,0% | 82,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 82,3 | 75% | `████████████████░░░░` |
 | D Setor Externo | 18,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 52% | `████████████████████` |
-| E Trabalho e Social | 18,0% | 31,7 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 31,7 | 45% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 22,8 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 22,8 | 54% | `█████░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 20,2 | ×1,05 — melhorando (+16,4 pontos) | 21,2 | 60% | `████░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 57,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 57,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 1,06 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 90,22 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 42,32 | 2022 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,37 | 2022 | Observado | 76,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 39,50 | 2022 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

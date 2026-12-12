@@ -1,9 +1,9 @@
-# Grenada — Análise de país (método v6.7)
+# Grenada — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 62,9/100 · Fit share: 55% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 62,9/100 · Fit share: 55% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
 - Limites extremos: mínimo 35,4 · máximo 79,7 (informativos)

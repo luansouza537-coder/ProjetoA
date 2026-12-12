@@ -1,9 +1,9 @@
-# St. Martin (French part) — Análise de país (método v6.7)
+# St. Martin (French part) — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 43,4/100 · Fit share: 10% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 43,4/100 · Fit share: 10% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
 Classificação indeterminada (fit share 10% < 20%; cobertura mínima falhada (blocos com dados: G)). Cenário central: 43,4. Cenário pessimista: 4,3. Cenário optimista: 94,4.
 

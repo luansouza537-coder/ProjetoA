@@ -1,12 +1,12 @@
-# Benin — Análise de país (método v6.7)
+# Benin — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Frágil (1 veto macro) · Score: 44,8/100 · Fit share: 63% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Frágil (1 veto macro) · Score: 42,7/100 · Fit share: 64% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio
-- Limites extremos: mínimo 27,6 · máximo 63,7 (informativos)
+- Limites extremos: mínimo 27,6 · máximo 62,2 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 57,1 | ×1,00 — série de 5 anos em 2/8 indicadores — ×1,00 declarado | 57,1 | 35% ⚠ Parcial | `███████████░░░░░░░░░` |
 | C Fiscal | 15,0% | 40,7 | ×1,00 — estável (+4,0 pontos) | 40,7 | 75% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 19,4 | ×0,95 — deteriorando (-38,7 pontos) | 18,5 | 69% | `████░░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 40,4 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 40,4 | 57% | `████████░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 29,2 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 29,2 | 65% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 58,9 | ×1,05 — melhorando (+13,1 pontos) | 61,9 | 60% | `████████████░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 31,3 | ×0,95 — deteriorando (-8,5 pontos) | 29,8 | 57% | `██████░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 1,59 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 78,53 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 14,24 | 2022 | Observado | 71,7 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 27,20 | 2021 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

@@ -1,12 +1,12 @@
-# Belize — Análise de país (método v6.7)
+# Belize — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 70,1/100 · Fit share: 62% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 71,3/100 · Fit share: 64% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 45,0 · máximo 82,0 (informativos)
+- Limites extremos: mínimo 46,5 · máximo 82,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 88,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 88,1 | 70% | `██████████████████░░` |
 | C Fiscal | 15,0% | 77,2 | ×1,05 — melhorando (+39,5 pontos) | 81,0 | 75% | `████████████████░░░░` |
 | D Setor Externo | 18,0% | 54,3 | ×1,05 — melhorando (+11,5 pontos) | 57,0 | 74% | `███████████░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 39,0 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 39,0 | 31% ⚠ Parcial | `████████░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 56,1 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 56,1 | 39% ⚠ Parcial | `███████████░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 57,8 | ×0,95 — deteriorando (-5,8 pontos) | 54,9 | 60% | `███████████░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 53,8 | ×1,00 — estável (+4,1 pontos) | 53,8 | 57% | `███████████░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 85% | `████████████████████` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 8,86 | 2025 | Observado | 22,9 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 29,84 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 24,88 | 2019 | Excluído | — | 20% × 20% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,40 | 2018 | Excluído | — | 15% × 40% | Fora da janela de idade (7 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 1,00 | 2018 | Excluído | — | 15% × 40% | Fora da janela de idade (7 anos > 5) |

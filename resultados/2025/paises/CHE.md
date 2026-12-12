@@ -1,22 +1,22 @@
-# Switzerland — Análise de país (método v6.7)
+# Switzerland — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Forte · Score: 82,6/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Forte · Score: 81,2/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 55,9 · máximo 88,2 (informativos)
+- Limites extremos: mínimo 56,2 · máximo 86,9 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 10,0% | 71,1 | ×1,05 — melhorando (+10,1 pontos) | 74,6 | 95% | `███████████████░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 88% | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 85,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 85,9 | 88% | `█████████████████░░░` |
 | C Fiscal | 15,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 83% | `████████████████████` |
 | D Setor Externo | 18,0% | 81,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,8 | 61% | `████████████████░░░░` |
-| E Trabalho e Social | 18,0% | 99,0 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 99,0 | 52% | `████████████████████` |
+| E Trabalho e Social | 18,0% | 99,0 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 99,0 | 60% | `████████████████████` |
 | F1 Capacidade Estatal | 7,0% | 93,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 93,9 | 60% | `███████████████████░` |
 | F2 Qualidade Institucional | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 57% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -59,7 +59,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação núcleo e expectativas › Expectativas de inflação a 12 meses (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | REER — desvio absoluto vs média de 10 anos (%) | 4,74 | 2025 | Derivado (método) | 100,0 | 10% | Banco Mundial WDI (PX.REX.REER); |REER / média dos 10 anos anteriores − 1| |
 | Taxa de juros real ex-post (p.p.) | 2,53 | 2025 | Derivado (substituição) | 100,0 | 10% | Banco Mundial WDI (FR.INR.RINR); Taxa de empréstimo real (deflator do PIB) em vez da taxa de política |
-| Crédito ao setor privado (% PIB) | 152,59 | 2025 | Observado | 100,0 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
+| Crédito ao setor privado (% PIB) | 152,59 | 2025 | Observado | 34,3 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
 | NPLs (% crédito) | 0,77 | 2025 | Observado | 100,0 | 15% | Banco Mundial WDI (FB.AST.NPER.ZS) |
 | EMP (dp) | — | — | Não aplicável | — | 20% | Não aplicável pelo perfil |
 
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 4,87 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 9,60 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 6,99 | 2025 | Observado | 100,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,10 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

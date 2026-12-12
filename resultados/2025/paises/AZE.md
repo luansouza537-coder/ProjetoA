@@ -1,12 +1,12 @@
-# Azerbaijan — Análise de país (método v6.7)
+# Azerbaijan — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 70,7/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 68,9/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
-- Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 46,7 · máximo 80,2 (informativos)
+- Classe central: Moderado; faixa Intermédio a Forte
+- Limites extremos: mínimo 47,0 · máximo 79,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 60,4 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 60,4 | 60% | `████████████░░░░░░░░` |
 | C Fiscal | 15,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 83% | `████████████████████` |
 | D Setor Externo | 18,0% | 94,1 | ×1,05 — melhorando (+32,2 pontos) | 98,8 | 83% | `████████████████████` |
-| E Trabalho e Social | 18,0% | 74,3 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 74,3 | 40% ⚠ Parcial | `███████████████░░░░░` |
+| E Trabalho e Social | 18,0% | 60,2 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 60,2 | 48% ⚠ Parcial | `████████████░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 90,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,6 | 60% | `██████████████████░░` |
 | F2 Qualidade Institucional | 7,0% | 28,4 | ×1,05 — melhorando (+19,6 pontos) | 29,8 | 57% | `██████░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 49,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 49,2 | 85% | `██████████░░░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,46 | 2025 | Observado | 90,9 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 53,84 | 2025 | Derivado (substituição) | 20,5 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 9,64 | 2010 | Excluído | — | 20% × 20% | Fora da janela de idade (15 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,27 | 2005 | Excluído | — | 15% × 40% | Fora da janela de idade (20 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,00 | 2005 | Excluído | — | 15% × 40% | Fora da janela de idade (20 anos > 5) |

@@ -1,12 +1,12 @@
-# Jordan — Análise de país (método v6.7)
+# Jordan — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio (1 veto macro) · Score: 60,7/100 · Fit share: 63% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio (1 veto macro) · Score: 62,6/100 · Fit share: 64% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 39,6 · máximo 75,6 (informativos)
+- Limites extremos: mínimo 41,2 · máximo 75,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 74,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 74,7 | 60% | `███████████████░░░░░` |
 | C Fiscal | 15,0% | 52,7 | ×1,00 — estável (+1,9 pontos) | 52,7 | 83% | `███████████░░░░░░░░░` |
 | D Setor Externo | 18,0% | 33,6 | ×1,00 — estável (+3,8 pontos) | 33,6 | 75% | `███████░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 39,9 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 39,9 | 44% ⚠ Parcial | `████████░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 55,9 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 55,9 | 53% | `███████████░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 90,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,5 | 60% | `██████████████████░░` |
 | F2 Qualidade Institucional | 7,0% | 70,4 | ×1,00 — estável (+3,0 pontos) | 70,4 | 57% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 78,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,1 | 85% | `████████████████░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 16,54 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 7,86 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 29,39 | 2024 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2010 | Excluído | — | 15% × 40% | Fora da janela de idade (15 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,10 | 2010 | Excluído | — | 15% × 40% | Fora da janela de idade (15 anos > 5) |

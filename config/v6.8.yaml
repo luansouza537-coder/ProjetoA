@@ -1,0 +1,17 @@
+# v6.8 — correções a partir da revisão de casos (Camboja, Nicarágua, Equador classificados «Forte»).
+herda: v6.7.yaml
+versao: "6.8"
+
+# 1. Teto institucional: com o bloco F2 (qualidade institucional) abaixo de 25, a classe não passa de Moderado.
+teto_instituicoes:
+  ativo: true
+  bloco: F2
+  limiar: 25
+  teto: Moderado
+
+blocos:
+  B:
+    indicadores:
+      # 2. Crédito em forma de U: até 100% do PIB é profundidade financeira; acima disso, risco de excesso
+      #    («too much finance», Arcand, Berkes e Panizza, 2015). 180% ou mais vale 0.
+      credito_privado: {escala: {tipo: u, verde: [40, 100], vermelho: [20, 180]}}

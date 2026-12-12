@@ -1,12 +1,12 @@
-# Egypt, Arab Rep. — Análise de país (método v6.7)
+# Egypt, Arab Rep. — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio · Score: 50,7/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio · Score: 52,0/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
-- Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 34,8 · máximo 66,3 (informativos)
+- Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 36,3 · máximo 66,3 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 9,7 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 9,7 | 45% ⚠ Parcial | `██░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 32,3 | ×0,95 — deteriorando (-7,0 pontos) | 30,7 | 83% | `██████░░░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 40,2 | ×0,95 — deteriorando (-13,2 pontos) | 38,2 | 83% | `████████░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 58,8 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 58,8 | 57% | `████████████░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 65,5 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 65,5 | 65% | `█████████████░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 89,5 | ×1,05 — melhorando (+22,6 pontos) | 94,0 | 60% | `███████████████████░` |
 | F2 Qualidade Institucional | 7,0% | 2,5 | ×1,00 — estável (+2,9 pontos) | 2,5 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 90,3 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,3 | 85% | `██████████████████░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 6,78 | 2025 | Observado | 64,4 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 23,94 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 23,78 | 2024 | Observado | 8,2 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,28 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 1,40 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

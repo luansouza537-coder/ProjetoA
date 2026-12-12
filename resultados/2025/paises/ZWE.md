@@ -1,12 +1,12 @@
-# Zimbabwe — Análise de país (método v6.7)
+# Zimbabwe — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Crítico (2+ vetos) · Score: 47,7/100 · Fit share: 63% · Vetos: 2 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v6.8 · Classificação: Crítico (2+ vetos) · Score: 46,8/100 · Fit share: 64% · Vetos: 2 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Crítico; faixa Crítico a Crítico
-- Limites extremos: mínimo 30,9 · máximo 67,1 (informativos)
+- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 30,9 · máximo 65,5 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 0,0 | 45% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 69,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 69,3 | 75% | `██████████████░░░░░░` |
 | D Setor Externo | 18,0% | 66,5 | ×0,95 — deteriorando (-11,1 pontos) | 63,2 | 83% | `█████████████░░░░░░░` |
-| E Trabalho e Social | 18,0% | 19,8 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 19,8 | 39% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 18,1 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 18,1 | 47% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 33,3 | ×1,05 — melhorando (+22,2 pontos) | 35,0 | 60% | `███████░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 9,29 | 2025 | Observado | 14,1 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 68,21 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 28,82 | 2025 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,50 | 2019 | Excluído | — | 15% × 40% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 49,20 | 2019 | Excluído | — | 15% × 40% | Fora da janela de idade (6 anos > 5) |

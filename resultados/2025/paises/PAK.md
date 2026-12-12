@@ -1,16 +1,16 @@
-# Pakistan — Análise de país (método v6.7)
+# Pakistan — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v6.7 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 47,2/100 · Fit share: 67% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
-- Não funcional: **Método: v6.7 · Classificação: Frágil (Estado não funcional) · Score: 47,2/100 · Fit share: 67% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+- Funcional: **Método: v6.8 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 46,0/100 · Fit share: 68% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+- Não funcional: **Método: v6.8 · Classificação: Frágil (Estado não funcional) · Score: 46,0/100 · Fit share: 68% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Frágil; faixa Frágil a Intermédio
-- Classe central: Frágil; faixa Frágil a Frágil
-- Limites extremos: mínimo 31,9 · máximo 65,0 (informativos)
+- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (instituições: F2 < 25)
+- Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 32,1 · máximo 63,7 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | B Preços, Moeda e Financeiro | 10,0% | 66,5 | ×1,05 — melhorando (+55,3 pontos) | 69,8 | 60% | `██████████████░░░░░░` |
 | C Fiscal | 15,0% | 31,5 | ×1,05 — melhorando (+9,7 pontos) | 33,1 | 75% | `███████░░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 55,2 | ×1,05 — melhorando (+13,1 pontos) | 58,0 | 83% | `████████████░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 32,9 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 32,9 | 52% | `███████░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 26,7 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 26,7 | 60% | `█████░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 46,0 | ×1,05 — melhorando (+24,5 pontos) | 48,3 | 60% | `██████████░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -102,7 +102,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,42 | 2025 | Observado | 91,6 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 55,51 | 2025 | Derivado (substituição) | 15,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 28,52 | 2025 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2024 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 23,00 | 2024 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

@@ -1,12 +1,12 @@
-# Tajikistan — Análise de país (método v6.7)
+# Tajikistan — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 70,6/100 · Fit share: 64% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 71,3/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 47,1 · máximo 81,3 (informativos)
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 48,6 · máximo 81,3 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 57,1 | ×1,00 — série de 5 anos em 2/8 indicadores — ×1,00 declarado | 57,1 | 35% ⚠ Parcial | `███████████░░░░░░░░░` |
 | C Fiscal | 15,0% | 100,0 | ×1,05 — melhorando (+49,9 pontos) | 100,0 | 75% | `████████████████████` |
 | D Setor Externo | 18,0% | 74,9 | ×1,05 — melhorando (+15,9 pontos) | 78,7 | 83% | `████████████████░░░░` |
-| E Trabalho e Social | 18,0% | 56,7 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 56,7 | 53% | `███████████░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 62,7 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 62,7 | 61% | `█████████████░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 51,7 | ×1,00 — estável (-3,6 pontos) | 51,7 | 60% | `██████████░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 2,3 | ×1,00 — estável (+0,6 pontos) | 2,3 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 77,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 77,9 | 85% | `████████████████░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 6,93 | 2025 | Observado | 61,4 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 27,98 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 41,33 | 2016 | Excluído | — | 20% × 20% | Fora da janela de idade (9 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,36 | 2024 | Observado | 89,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 6,10 | 2024 | Observado | 48,8 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

@@ -1,12 +1,12 @@
-# Afghanistan — Análise de país (método v6.7)
+# Afghanistan — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio · Score: 40,4/100 · Fit share: 51% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Frágil · Score: 39,2/100 · Fit share: 52% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
-- Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 21,0 · máximo 69,4 (informativos)
+- Classe central: Frágil; faixa Crítico a Intermédio — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 21,0 · máximo 67,9 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/8 indicadores — ×1,00 declarado | 100,0 | 20% ⚠ Parcial | `████████████████████` |
 | C Fiscal | 15,0% | 84,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,8 | 75% | `█████████████████░░░` |
 | D Setor Externo | 18,0% | 37,0 | ×1,00 — série de 5 anos em 2/10 indicadores — ×1,00 declarado | 37,0 | 29% ⚠ Parcial | `███████░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 0,7 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 0,7 | 38% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 0,7 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 0,7 | 46% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 16,2 | ×0,95 — deteriorando (-12,1 pontos) | 15,4 | 60% | `███░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 13,35 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 81,77 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 43,77 | 2021 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

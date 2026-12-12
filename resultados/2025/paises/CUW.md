@@ -1,9 +1,9 @@
-# Curacao — Análise de país (método v6.7)
+# Curacao — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 45,5/100 · Fit share: 17% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 45,5/100 · Fit share: 17% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
 Classificação indeterminada (fit share 17% < 20%; cobertura mínima falhada (blocos com dados: G)). Cenário central: 45,5. Cenário pessimista: 7,4. Cenário optimista: 91,3.
 

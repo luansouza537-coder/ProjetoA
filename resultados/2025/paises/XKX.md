@@ -1,9 +1,9 @@
-# Kosovo — Análise de país (método v6.7)
+# Kosovo — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 61,2/100 · Fit share: 37% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 61,2/100 · Fit share: 37% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, B, F2, G)). Cenário central: 61,2. Cenário pessimista: 24,6. Cenário optimista: 86,2.
 

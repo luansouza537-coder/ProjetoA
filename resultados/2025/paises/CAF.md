@@ -1,12 +1,12 @@
-# Central African Republic — Análise de país (método v6.7)
+# Central African Republic — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio · Score: 44,6/100 · Fit share: 57% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio · Score: 42,2/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
-- Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 24,8 · máximo 67,6 (informativos)
+- Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 24,8 · máximo 66,1 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 66,7 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 66,7 | 45% ⚠ Parcial | `█████████████░░░░░░░` |
 | C Fiscal | 15,0% | 45,2 | ×0,95 — deteriorando (-19,5 pontos) | 42,9 | 75% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 72,1 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 72,1 | 43% ⚠ Parcial | `██████████████░░░░░░` |
-| E Trabalho e Social | 18,0% | 27,5 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 27,5 | 41% ⚠ Parcial | `█████░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 15,0 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 15,0 | 49% ⚠ Parcial | `███░░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 4,2 | ×1,00 — estável (-1,4 pontos) | 4,2 | 60% | `█░░░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 6,25 | 2025 | Observado | 75,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 79,42 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | — | — | Excluído | — | 20% × 20% | Sem dados |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,43 | 2021 | Observado | 20,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 71,60 | 2021 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

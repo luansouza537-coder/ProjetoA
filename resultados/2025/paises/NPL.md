@@ -1,12 +1,12 @@
-# Nepal — Análise de país (método v6.7)
+# Nepal — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 69,4/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 68,6/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 47,4 · máximo 81,1 (informativos)
+- Limites extremos: mínimo 47,4 · máximo 79,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 91,3 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 91,3 | 50% | `██████████████████░░` |
 | C Fiscal | 15,0% | 65,0 | ×1,05 — melhorando (+17,2 pontos) | 68,2 | 75% | `██████████████░░░░░░` |
 | D Setor Externo | 18,0% | 77,8 | ×1,05 — melhorando (+5,7 pontos) | 81,7 | 83% | `████████████████░░░░` |
-| E Trabalho e Social | 18,0% | 34,2 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 34,2 | 53% | `███████░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 34,2 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 34,2 | 61% | `███████░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 57,0 | ×1,05 — melhorando (+29,0 pontos) | 59,8 | 60% | `████████████░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 27,5 | ×1,00 — estável (+0,6 pontos) | 27,5 | 57% | `██████░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 91,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,4 | 85% | `██████████████████░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 10,46 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 76,98 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 34,76 | 2017 | Excluído | — | 20% × 20% | Fora da janela de idade (8 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,30 | 2022 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 2,40 | 2022 | Observado | 95,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

@@ -1,12 +1,12 @@
-# Moldova — Análise de país (método v6.7)
+# Moldova — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 65,1/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 63,8/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 45,4 · máximo 75,7 (informativos)
+- Limites extremos: mínimo 45,4 · máximo 74,2 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 61,9 | ×1,00 — estável (+1,5 pontos) | 61,9 | 70% | `████████████░░░░░░░░` |
 | C Fiscal | 15,0% | 84,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,7 | 83% | `█████████████████░░░` |
 | D Setor Externo | 18,0% | 36,2 | ×1,00 — estável (+2,5 pontos) | 36,2 | 83% | `███████░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 93,4 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 93,4 | 52% | `███████████████████░` |
+| E Trabalho e Social | 18,0% | 80,6 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 80,6 | 60% | `████████████████░░░░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 63,4 | ×1,05 — melhorando (+27,4 pontos) | 66,6 | 57% | `█████████████░░░░░░░` |
 | G Demografia e Migração | 10,0% | 42,3 | ×1,00 — estável (-4,4 pontos) | 42,3 | 85% | `████████░░░░░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 1,50 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 58,62 | 2025 | Derivado (substituição) | 4,6 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 9,05 | 2025 | Observado | 100,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,27 | 2024 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,00 | 2024 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

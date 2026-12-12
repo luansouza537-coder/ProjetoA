@@ -1,22 +1,22 @@
-# Cambodia — Análise de país (método v6.7)
+# Cambodia — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Forte · Score: 75,1/100 · Fit share: 65% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 72,6/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 48,9 · máximo 84,0 (informativos)
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 48,9 · máximo 82,5 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 10,0% | 79,7 | ×1,05 — melhorando (+55,0 pontos) | 83,7 | 95% | `█████████████████░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 80,8 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 80,8 | 50% | `████████████████░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 73,0 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 73,0 | 50% | `███████████████░░░░░` |
 | C Fiscal | 15,0% | 69,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 69,2 | 75% | `██████████████░░░░░░` |
 | D Setor Externo | 18,0% | 76,5 | ×1,05 — melhorando (+14,7 pontos) | 80,3 | 83% | `████████████████░░░░` |
-| E Trabalho e Social | 18,0% | 64,7 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 64,7 | 44% ⚠ Parcial | `█████████████░░░░░░░` |
+| E Trabalho e Social | 18,0% | 52,8 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 52,8 | 53% | `███████████░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 73,4 | ×1,05 — melhorando (+40,1 pontos) | 77,1 | 60% | `███████████████░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 13,4 | ×1,05 — melhorando (+14,6 pontos) | 14,1 | 57% | `███░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 98,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 98,0 | 85% | `████████████████████` |
@@ -59,7 +59,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação núcleo e expectativas › Expectativas de inflação a 12 meses (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | REER — desvio absoluto vs média de 10 anos (%) | — | — | Excluído | — | 10% | Sem dados |
 | Taxa de juros real ex-post (p.p.) | — | — | Excluído | — | 10% | Derivado sem entradas: taxa_politica |
-| Crédito ao setor privado (% PIB) | 120,68 | 2025 | Observado | 100,0 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
+| Crédito ao setor privado (% PIB) | 120,68 | 2025 | Observado | 74,1 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
 | NPLs (% crédito) | 6,56 | 2024 | Observado | 35,9 | 15% | Banco Mundial WDI (FB.AST.NPER.ZS) |
 | EMP (dp) | — | — | Excluído | — | 20% | Sem dados |
 
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 0,26 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 52,32 | 2025 | Derivado (substituição) | 25,6 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 9,73 | 2025 | Observado | 100,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

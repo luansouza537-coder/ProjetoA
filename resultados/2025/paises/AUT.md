@@ -1,12 +1,12 @@
-# Austria — Análise de país (método v6.7)
+# Austria — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 73,4/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 74,2/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 49,4 · máximo 82,1 (informativos)
+- Limites extremos: mínimo 51,0 · máximo 82,1 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 83% | `████████████████████` |
 | C Fiscal | 15,0% | 64,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 64,2 | 83% | `█████████████░░░░░░░` |
 | D Setor Externo | 18,0% | 80,5 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 80,5 | 61% | `████████████████░░░░` |
-| E Trabalho e Social | 18,0% | 94,9 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 94,9 | 52% | `███████████████████░` |
+| E Trabalho e Social | 18,0% | 96,9 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 96,9 | 60% | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 92,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 92,9 | 60% | `███████████████████░` |
 | F2 Qualidade Institucional | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 57% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,58 | 2025 | Observado | 88,4 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 7,85 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 13,41 | 2025 | Observado | 77,3 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,31 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,50 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

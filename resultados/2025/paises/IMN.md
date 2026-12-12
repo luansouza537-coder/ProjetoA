@@ -1,9 +1,9 @@
-# Isle of Man — Análise de país (método v6.7)
+# Isle of Man — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 43,4/100 · Fit share: 12% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 43,4/100 · Fit share: 12% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
 Classificação indeterminada (fit share 12% < 20%; cobertura mínima falhada (blocos com dados: G)). Cenário central: 43,4. Cenário pessimista: 5,2. Cenário optimista: 93,3.
 

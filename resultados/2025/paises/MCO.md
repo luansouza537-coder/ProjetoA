@@ -1,9 +1,9 @@
-# Monaco — Análise de país (método v6.7)
+# Monaco — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 82,2/100 · Fit share: 20% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 82,2/100 · Fit share: 20% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G)). Cenário central: 82,2. Cenário pessimista: 16,1. Cenário optimista: 96,5.
 

@@ -1,16 +1,16 @@
-# Burkina Faso — Análise de país (método v6.7)
+# Burkina Faso — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v6.7 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 54,3/100 · Fit share: 61% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
-- Não funcional: **Método: v6.7 · Classificação: Frágil (Estado não funcional) · Score: 54,3/100 · Fit share: 61% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+- Funcional: **Método: v6.8 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 52,2/100 · Fit share: 62% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+- Não funcional: **Método: v6.8 · Classificação: Frágil (Estado não funcional) · Score: 52,2/100 · Fit share: 62% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Frágil; faixa Frágil a Intermédio
-- Classe central: Frágil; faixa Frágil a Frágil
-- Limites extremos: mínimo 33,3 · máximo 71,3 (informativos)
+- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (instituições: F2 < 25)
+- Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 33,3 · máximo 69,8 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | B Preços, Moeda e Financeiro | 10,0% | 63,0 | ×1,00 — série de 5 anos em 2/8 indicadores — ×1,00 declarado | 63,0 | 35% ⚠ Parcial | `█████████████░░░░░░░` |
 | C Fiscal | 15,0% | 71,9 | ×1,05 — melhorando (+25,9 pontos) | 75,5 | 75% | `███████████████░░░░░` |
 | D Setor Externo | 18,0% | 87,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 87,9 | 60% | `██████████████████░░` |
-| E Trabalho e Social | 18,0% | 29,6 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 29,6 | 57% | `██████░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 21,3 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 21,3 | 65% | `████░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 28,3 | ×1,00 — estável (-0,4 pontos) | 28,3 | 60% | `██████░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 8,9 | ×0,95 — deteriorando (-11,7 pontos) | 8,5 | 57% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -102,7 +102,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 3,48 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 80,56 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 24,47 | 2025 | Observado | 3,5 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,37 | 2021 | Observado | 76,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 42,10 | 2021 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

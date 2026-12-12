@@ -1,12 +1,12 @@
-# Tanzania — Análise de país (método v6.7)
+# Tanzania — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 58,5/100 · Fit share: 62% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 56,2/100 · Fit share: 63% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 36,2 · máximo 73,1 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 36,2 · máximo 71,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 70,0 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 70,0 | 50% | `██████████████░░░░░░` |
 | C Fiscal | 15,0% | 51,7 | ×0,95 — deteriorando (-8,1 pontos) | 49,1 | 75% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 80,7 | ×0,95 — deteriorando (-5,7 pontos) | 76,7 | 69% | `███████████████░░░░░` |
-| E Trabalho e Social | 18,0% | 51,2 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 51,2 | 44% ⚠ Parcial | `██████████░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 37,1 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 37,1 | 53% | `███████░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 49,0 | ×1,05 — melhorando (+27,4 pontos) | 51,4 | 60% | `██████████░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 14,1 | ×1,00 — estável (+3,1 pontos) | 14,1 | 57% | `███░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 1,57 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 83,65 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 15,20 | 2025 | Observado | 65,3 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,41 | 2018 | Excluído | — | 15% × 40% | Fora da janela de idade (7 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 51,30 | 2018 | Excluído | — | 15% × 40% | Fora da janela de idade (7 anos > 5) |

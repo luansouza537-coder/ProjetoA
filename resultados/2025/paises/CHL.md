@@ -1,22 +1,22 @@
-# Chile — Análise de país (método v6.7)
+# Chile — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 71,3/100 · Fit share: 65% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 72,3/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 46,9 · máximo 81,2 (informativos)
+- Limites extremos: mínimo 48,4 · máximo 81,2 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 10,0% | 72,5 | ×1,05 — melhorando (+23,8 pontos) | 76,2 | 95% | `███████████████░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 60% | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 99,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,3 | 60% | `████████████████████` |
 | C Fiscal | 15,0% | 84,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,3 | 83% | `█████████████████░░░` |
 | D Setor Externo | 18,0% | 70,9 | ×0,95 — deteriorando (-11,7 pontos) | 67,3 | 58% | `█████████████░░░░░░░` |
-| E Trabalho e Social | 18,0% | 62,4 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 62,4 | 57% | `████████████░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 69,8 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 69,8 | 65% | `██████████████░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 97,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 97,4 | 60% | `███████████████████░` |
 | F2 Qualidade Institucional | 7,0% | 95,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 95,8 | 57% | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -59,7 +59,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação núcleo e expectativas › Expectativas de inflação a 12 meses (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | REER — desvio absoluto vs média de 10 anos (%) | 6,16 | 2025 | Derivado (método) | 100,0 | 10% | Banco Mundial WDI (PX.REX.REER); |REER / média dos 10 anos anteriores − 1| |
 | Taxa de juros real ex-post (p.p.) | 2,55 | 2018 | Excluído | — | 10% | Fora da janela de idade (7 anos > 2) |
-| Crédito ao setor privado (% PIB) | 102,08 | 2025 | Observado | 100,0 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
+| Crédito ao setor privado (% PIB) | 102,08 | 2025 | Observado | 97,4 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
 | NPLs (% crédito) | 2,40 | 2025 | Observado | 100,0 | 15% | Banco Mundial WDI (FB.AST.NPER.ZS) |
 | EMP (dp) | — | — | Excluído | — | 20% | Sem dados |
 
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 8,97 | 2025 | Observado | 20,5 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 20,93 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 13,44 | 2025 | Observado | 77,1 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,43 | 2024 | Observado | 20,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,40 | 2024 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

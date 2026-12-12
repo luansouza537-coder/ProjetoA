@@ -1,12 +1,12 @@
-# Libya — Análise de país (método v6.7)
+# Libya — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 65,5/100 · Fit share: 55% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 68,0/100 · Fit share: 56% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 38,3 · máximo 82,7 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 39,8 · máximo 82,7 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 57,1 | ×1,00 — série de 5 anos em 2/8 indicadores — ×1,00 declarado | 57,1 | 35% ⚠ Parcial | `███████████░░░░░░░░░` |
 | C Fiscal | 15,0% | 44,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 44,0 | 83% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 100,0 | ×1,05 — melhorando (+100,0 pontos) | 100,0 | 49% ⚠ Parcial | `████████████████████` |
-| E Trabalho e Social | 18,0% | 50,0 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 50,0 | 29% ⚠ Parcial | `██████████░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 75,0 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 75,0 | 38% ⚠ Parcial | `███████████████░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 55,2 | ×1,05 — melhorando (+36,9 pontos) | 58,0 | 60% | `████████████░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 18,76 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 21,59 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | — | — | Excluído | — | 20% × 20% | Sem dados |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

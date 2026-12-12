@@ -1,12 +1,12 @@
-# Sao Tome and Principe — Análise de país (método v6.7)
+# Sao Tome and Principe — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio · Score: 46,2/100 · Fit share: 60% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio · Score: 48,1/100 · Fit share: 61% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 29,2 · máximo 67,9 (informativos)
+- Limites extremos: mínimo 30,4 · máximo 67,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 65,0 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 65,0 | 60% | `█████████████░░░░░░░` |
 | C Fiscal | 15,0% | 39,7 | ×0,95 — deteriorando (-40,2 pontos) | 37,7 | 75% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 56,0 | ×1,05 — melhorando (+29,1 pontos) | 58,8 | 74% | `████████████░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 52,8 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 52,8 | 24% ⚠ Parcial | `███████████░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 71,6 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 71,6 | 33% ⚠ Parcial | `██████████████░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 16,7 | ×0,95 — deteriorando (-13,2 pontos) | 15,8 | 60% | `███░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 52,3 | ×1,00 — estável (-3,3 pontos) | 52,3 | 57% | `██████████░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 9,13 | 2025 | Observado | 17,4 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 34,99 | 2025 | Derivado (substituição) | 83,4 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 45,50 | 2017 | Excluído | — | 20% × 20% | Fora da janela de idade (8 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,41 | 2017 | Excluído | — | 15% × 40% | Fora da janela de idade (8 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 13,00 | 2017 | Excluído | — | 15% × 40% | Fora da janela de idade (8 anos > 5) |

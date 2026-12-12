@@ -1,11 +1,11 @@
-# Eritrea — Análise de país (método v6.7)
+# Eritrea — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 38,0/100 · Fit share: 20% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 36,6/100 · Fit share: 22% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G)). Cenário central: 38,0. Cenário pessimista: 7,3. Cenário optimista: 87,0.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G)). Cenário central: 36,6. Cenário pessimista: 7,9. Cenário optimista: 86,1.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, 
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/8 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 15,0% | — | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 18,0% | — | ×1,00 — série de 5 anos em 0/10 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| E Trabalho e Social | 18,0% | 61,7 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 61,7 | 24% ⚠ Parcial | `████████████░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 50,3 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 50,3 | 33% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 0,0 | ×1,00 — série de 5 anos em 3/10 indicadores — ×1,00 declarado | 0,0 | 27% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -95,7 +95,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,98 | 2025 | Observado | 80,4 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 47,89 | 2025 | Derivado (substituição) | 40,4 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | — | — | Excluído | — | 20% × 20% | Sem dados |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

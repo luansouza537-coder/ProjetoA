@@ -1,9 +1,9 @@
-# Aruba — Análise de país (método v6.7)
+# Aruba — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 76,7/100 · Fit share: 47% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 76,7/100 · Fit share: 47% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, C, F2, G)). Cenário central: 76,7. Cenário pessimista: 37,0. Cenário optimista: 89,2.
 

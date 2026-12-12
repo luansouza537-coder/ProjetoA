@@ -1,22 +1,22 @@
-# Macao SAR, China — Análise de país (método v6.7)
+# Macao SAR, China — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Forte · Score: 76,4/100 · Fit share: 51% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Forte · Score: 77,0/100 · Fit share: 52% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 39,1 · máximo 87,9 (informativos)
+- Limites extremos: mínimo 40,6 · máximo 88,0 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 10,0% | 57,9 | ×0,95 — deteriorando (-18,7 pontos) | 55,0 | 95% | `███████████░░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 93,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 93,2 | 60% | `███████████████████░` |
+| B Preços, Moeda e Financeiro | 10,0% | 87,9 | ×1,05 — melhorando (+27,3 pontos) | 92,3 | 60% | `██████████████████░░` |
 | C Fiscal | 15,0% | 100,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 100,0 | 44% ⚠ Parcial | `████████████████████` |
 | D Setor Externo | 18,0% | 100,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 49% ⚠ Parcial | `████████████████████` |
-| E Trabalho e Social | 18,0% | 100,0 | ×1,00 — série de 5 anos em 2/18 indicadores — ×1,00 declarado | 100,0 | 19% ⚠ Parcial | `████████████████████` |
+| E Trabalho e Social | 18,0% | 100,0 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 100,0 | 27% ⚠ Parcial | `████████████████████` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 90,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,2 | 57% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -59,7 +59,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação núcleo e expectativas › Expectativas de inflação a 12 meses (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | REER — desvio absoluto vs média de 10 anos (%) | — | — | Excluído | — | 10% | Sem dados |
 | Taxa de juros real ex-post (p.p.) | 4,97 | 2025 | Derivado (substituição) | 75,8 | 10% | Banco Mundial WDI (FR.INR.RINR); Taxa de empréstimo real (deflator do PIB) em vez da taxa de política |
-| Crédito ao setor privado (% PIB) | 117,05 | 2025 | Observado | 100,0 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
+| Crédito ao setor privado (% PIB) | 117,05 | 2025 | Observado | 78,7 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
 | NPLs (% crédito) | 4,43 | 2025 | Observado | 89,1 | 15% | Banco Mundial WDI (FB.AST.NPER.ZS) |
 | EMP (dp) | — | — | Excluído | — | 20% | Sem dados |
 
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 2,35 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 3,33 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 4,96 | 2016 | Excluído | — | 20% × 20% | Fora da janela de idade (9 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

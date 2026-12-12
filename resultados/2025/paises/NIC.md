@@ -1,12 +1,12 @@
-# Nicaragua — Análise de país (método v6.7)
+# Nicaragua — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Forte · Score: 75,6/100 · Fit share: 64% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 74,7/100 · Fit share: 65% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 48,5 · máximo 84,4 (informativos)
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 49,6 · máximo 83,9 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 91,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,8 | 70% | `██████████████████░░` |
 | C Fiscal | 15,0% | 100,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 75% | `████████████████████` |
 | D Setor Externo | 18,0% | 54,1 | ×1,05 — melhorando (+8,2 pontos) | 56,8 | 83% | `███████████░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 70,2 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 70,2 | 35% ⚠ Parcial | `██████████████░░░░░░` |
+| E Trabalho e Social | 18,0% | 63,8 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 63,8 | 43% ⚠ Parcial | `█████████████░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 52,6 | ×1,05 — melhorando (+41,3 pontos) | 55,3 | 47% ⚠ Parcial | `███████████░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 6,4 | ×1,05 — melhorando (+9,1 pontos) | 6,7 | 57% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 85% | `████████████████████` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,04 | 2025 | Observado | 99,2 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 38,86 | 2025 | Derivado (substituição) | 70,5 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 24,49 | 2014 | Excluído | — | 20% × 20% | Fora da janela de idade (11 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,46 | 2014 | Excluído | — | 15% × 40% | Fora da janela de idade (11 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 6,60 | 2014 | Excluído | — | 15% × 40% | Fora da janela de idade (11 anos > 5) |

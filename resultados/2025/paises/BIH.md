@@ -1,12 +1,12 @@
-# Bosnia and Herzegovina — Análise de país (método v6.7)
+# Bosnia and Herzegovina — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 68,0/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 69,5/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 47,2 · máximo 79,1 (informativos)
+- Limites extremos: mínimo 48,7 · máximo 79,1 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 60% | `████████████████████` |
 | C Fiscal | 15,0% | 90,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,9 | 83% | `██████████████████░░` |
 | D Setor Externo | 18,0% | 65,8 | ×1,00 — estável (-2,7 pontos) | 65,8 | 83% | `█████████████░░░░░░░` |
-| E Trabalho e Social | 18,0% | 63,5 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 63,5 | 52% | `█████████████░░░░░░░` |
+| E Trabalho e Social | 18,0% | 73,7 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 73,7 | 60% | `███████████████░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 71,3 | ×1,05 — melhorando (+21,8 pontos) | 74,9 | 53% | `███████████████░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 32,5 | ×1,00 — estável (+2,0 pontos) | 32,5 | 57% | `██████░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 27,1 | ×1,05 — melhorando (+5,6 pontos) | 28,5 | 85% | `██████░░░░░░░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 11,04 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 18,11 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 14,47 | 2025 | Observado | 70,2 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,30 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,30 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

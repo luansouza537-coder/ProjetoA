@@ -1,12 +1,12 @@
-# Barbados — Análise de país (método v6.7)
+# Barbados — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 69,9/100 · Fit share: 47% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 71,0/100 · Fit share: 49% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 33,2 · máximo 85,6 (informativos; obrigatórios porque o fit share < 50%)
+- Limites extremos: mínimo 34,7 · máximo 85,6 (informativos; obrigatórios porque o fit share < 50%)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/8 indicadores — ×1,00 declarado | 100,0 | 35% ⚠ Parcial | `████████████████████` |
 | C Fiscal | 15,0% | 62,0 | ×0,95 — deteriorando (-7,2 pontos) | 58,9 | 83% | `████████████░░░░░░░░` |
 | D Setor Externo | 18,0% | 0,0 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 0,0 | 11% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 73,1 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 73,1 | 31% ⚠ Parcial | `███████████████░░░░░` |
+| E Trabalho e Social | 18,0% | 79,9 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 79,9 | 39% ⚠ Parcial | `████████████████░░░░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 57% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 49,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 49,4 | 85% | `██████████░░░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 6,52 | 2025 | Observado | 69,5 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 18,80 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 28,99 | 2016 | Excluído | — | 20% × 20% | Fora da janela de idade (9 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2016 | Excluído | — | 15% × 40% | Fora da janela de idade (9 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 1,70 | 2016 | Excluído | — | 15% × 40% | Fora da janela de idade (9 anos > 5) |

@@ -1,12 +1,12 @@
-# Uzbekistan — Análise de país (método v6.7)
+# Uzbekistan — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 66,8/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 67,1/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 45,2 · máximo 77,2 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 46,6 · máximo 77,1 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 47,2 | ×0,95 — deteriorando (-12,5 pontos) | 44,9 | 60% | `█████████░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 94,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,6 | 75% | `███████████████████░` |
 | D Setor Externo | 18,0% | 42,1 | ×0,95 — deteriorando (-6,6 pontos) | 40,0 | 83% | `████████░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 89,0 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 89,0 | 53% | `██████████████████░░` |
+| E Trabalho e Social | 18,0% | 87,3 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 87,3 | 61% | `█████████████████░░░` |
 | F1 Capacidade Estatal | 7,0% | 84,6 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,6 | 60% | `█████████████████░░░` |
 | F2 Qualidade Institucional | 7,0% | 10,6 | ×1,05 — melhorando (+12,3 pontos) | 11,2 | 57% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 59,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 59,4 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 4,62 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 33,32 | 2025 | Derivado (substituição) | 88,9 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | — | — | Excluído | — | 20% × 20% | Sem dados |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,33 | 2025 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 2,30 | 2025 | Observado | 96,2 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

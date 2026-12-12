@@ -1,12 +1,12 @@
-# Albania — Análise de país (método v6.7)
+# Albania — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 73,9/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 74,3/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 51,5 · máximo 82,8 (informativos)
+- Limites extremos: mínimo 52,2 · máximo 82,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 95,5 | ×1,05 — melhorando (+38,4 pontos) | 100,0 | 60% | `████████████████████` |
 | C Fiscal | 15,0% | 94,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,9 | 83% | `███████████████████░` |
 | D Setor Externo | 18,0% | 81,3 | ×1,05 — melhorando (+59,4 pontos) | 85,4 | 83% | `█████████████████░░░` |
-| E Trabalho e Social | 18,0% | 57,9 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 57,9 | 52% | `████████████░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 62,9 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 62,9 | 60% | `█████████████░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 96,6 | ×1,05 — melhorando (+32,3 pontos) | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 72,4 | ×1,05 — melhorando (+17,8 pontos) | 76,0 | 57% | `███████████████░░░░░` |
 | G Demografia e Migração | 10,0% | 11,4 | ×0,95 — deteriorando (-8,3 pontos) | 10,8 | 85% | `██░░░░░░░░░░░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 10,93 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 46,03 | 2025 | Derivado (substituição) | 46,6 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 21,03 | 2024 | Observado | 26,5 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,29 | 2020 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,30 | 2020 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

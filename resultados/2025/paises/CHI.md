@@ -1,11 +1,11 @@
-# Channel Islands — Análise de país (método v6.7)
+# Channel Islands — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 36,1/100 · Fit share: 14% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 42,3/100 · Fit share: 15% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
-Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (blocos com dados: G)). Cenário central: 36,1. Cenário pessimista: 5,0. Cenário optimista: 91,1.
+Classificação indeterminada (fit share 15% < 20%; cobertura mínima falhada (blocos com dados: G)). Cenário central: 42,3. Cenário pessimista: 6,6. Cenário optimista: 91,1.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (b
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/8 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 15,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 18,0% | — | ×1,00 — série de 5 anos em 0/10 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| E Trabalho e Social | 18,0% | 76,6 | ×1,00 — série de 5 anos em 1/18 indicadores — ×1,00 declarado | 76,6 | 8% ⚠ Parcial | `███████████████░░░░░` |
+| E Trabalho e Social | 18,0% | 88,3 | ×1,00 — série de 5 anos em 2/18 indicadores — ×1,00 declarado | 88,3 | 17% ⚠ Parcial | `██████████████████░░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 100,0 | 7% ⚠ Parcial | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | — | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -95,7 +95,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 6,17 | 2025 | Observado | 76,6 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 4,17 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | — | — | Excluído | — | 20% × 20% | Sem dados |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

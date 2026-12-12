@@ -1,12 +1,12 @@
-# Malawi — Análise de país (método v6.7)
+# Malawi — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Crítico (2+ vetos) · Score: 38,8/100 · Fit share: 60% · Vetos: 2 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v6.8 · Classificação: Crítico (2+ vetos) · Score: 37,3/100 · Fit share: 62% · Vetos: 2 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico
-- Limites extremos: mínimo 23,5 · máximo 62,5 (informativos)
+- Limites extremos: mínimo 23,5 · máximo 61,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 21,7 | ×0,95 — deteriorando (-14,3 pontos) | 20,7 | 70% | `████░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 22,8 | ×1,05 — melhorando (+18,1 pontos) | 24,0 | 75% | `█████░░░░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 55,4 | ×1,00 — estável (+0,0 pontos) | 55,4 | 60% | `███████████░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 39,7 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 39,7 | 44% ⚠ Parcial | `████████░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 29,3 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 29,3 | 53% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 10,7 | ×1,05 — melhorando (+5,1 pontos) | 11,3 | 60% | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 41,5 | ×1,00 — estável (-3,5 pontos) | 41,5 | 57% | `████████░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,07 | 2025 | Observado | 98,6 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 59,91 | 2025 | Derivado (substituição) | 0,3 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 39,42 | 2024 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,39 | 2019 | Excluído | — | 15% × 40% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 75,40 | 2019 | Excluído | — | 15% × 40% | Fora da janela de idade (6 anos > 5) |

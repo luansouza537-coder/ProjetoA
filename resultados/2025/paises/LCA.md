@@ -1,12 +1,12 @@
-# St. Lucia — Análise de país (método v6.7)
+# St. Lucia — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 56,6/100 · Fit share: 61% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 58,2/100 · Fit share: 62% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 34,9 · máximo 73,6 (informativos)
+- Limites extremos: mínimo 36,4 · máximo 73,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 78,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,6 | 70% | `████████████████░░░░` |
 | C Fiscal | 15,0% | 63,2 | ×1,05 — melhorando (+41,4 pontos) | 66,4 | 75% | `█████████████░░░░░░░` |
 | D Setor Externo | 18,0% | 46,8 | ×1,05 — melhorando (+20,6 pontos) | 49,1 | 67% | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 30,0 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 30,0 | 39% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 46,5 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 46,5 | 47% ⚠ Parcial | `█████████░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 80,4 | ×0,95 — deteriorando (-28,9 pontos) | 76,4 | 60% | `███████████████░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 57% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 41,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 41,4 | 85% | `████████░░░░░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 9,45 | 2025 | Observado | 11,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 21,99 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 25,50 | 2025 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,44 | 2015 | Excluído | — | 15% × 40% | Fora da janela de idade (10 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,10 | 2015 | Excluído | — | 15% × 40% | Fora da janela de idade (10 anos > 5) |

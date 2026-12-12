@@ -1,12 +1,12 @@
-# Zambia — Análise de país (método v6.7)
+# Zambia — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 48,7/100 · Fit share: 67% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 47,2/100 · Fit share: 68% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio
-- Limites extremos: mínimo 32,9 · máximo 66,0 (informativos)
+- Limites extremos: mínimo 32,9 · máximo 64,4 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 41,7 | ×1,05 — melhorando (+48,4 pontos) | 43,8 | 60% | `█████████░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 56,0 | ×1,05 — melhorando (+36,8 pontos) | 58,8 | 75% | `████████████░░░░░░░░` |
 | D Setor Externo | 18,0% | 50,5 | ×0,95 — deteriorando (-10,7 pontos) | 48,0 | 83% | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 31,3 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 31,3 | 51% | `██████░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 24,6 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 24,6 | 59% | `█████░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 29,0 | ×1,05 — melhorando (+11,0 pontos) | 30,5 | 60% | `██████░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 24,8 | ×1,05 — melhorando (+21,6 pontos) | 26,0 | 57% | `█████░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,92 | 2025 | Observado | 81,6 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 70,17 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 26,69 | 2024 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,52 | 2022 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 71,70 | 2022 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

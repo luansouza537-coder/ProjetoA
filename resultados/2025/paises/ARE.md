@@ -1,12 +1,12 @@
-# United Arab Emirates — Análise de país (método v6.7)
+# United Arab Emirates — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Forte · Score: 89,2/100 · Fit share: 56% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Forte · Score: 89,4/100 · Fit share: 57% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 49,8 · máximo 93,8 (informativos)
+- Limites extremos: mínimo 51,3 · máximo 93,8 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 98,5 | ×1,00 — série de 5 anos em 2/8 indicadores — ×1,00 declarado | 98,5 | 35% ⚠ Parcial | `████████████████████` |
 | C Fiscal | 15,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 83% | `████████████████████` |
 | D Setor Externo | 18,0% | 92,8 | ×1,00 — série de 5 anos em 3/10 indicadores — ×1,00 declarado | 92,8 | 49% ⚠ Parcial | `███████████████████░` |
-| E Trabalho e Social | 18,0% | 99,2 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 99,2 | 39% ⚠ Parcial | `████████████████████` |
+| E Trabalho e Social | 18,0% | 99,2 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 99,2 | 47% ⚠ Parcial | `████████████████████` |
 | F1 Capacidade Estatal | 7,0% | 81,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,2 | 60% | `████████████████░░░░` |
 | F2 Qualidade Institucional | 7,0% | 86,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 86,0 | 57% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 2,17 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 1,50 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 7,46 | 2025 | Observado | 100,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,26 | 2018 | Excluído | — | 15% × 40% | Fora da janela de idade (7 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,00 | 2018 | Excluído | — | 15% × 40% | Fora da janela de idade (7 anos > 5) |

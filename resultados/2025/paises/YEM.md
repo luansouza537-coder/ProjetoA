@@ -1,11 +1,11 @@
-# Yemen, Rep. — Análise de país (método v6.7)
+# Yemen, Rep. — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 29,1/100 · Fit share: 42% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 29,9/100 · Fit share: 43% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: C, F2, G)). Cenário central: 29,1. Cenário pessimista: 12,6. Cenário optimista: 71,2.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: C, F2, G)). Cenário central: 29,9. Cenário pessimista: 13,4. Cenário optimista: 70,4.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: C, F
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 1/8 indicadores — ×1,00 declarado | 0,0 | 20% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 40,0 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 40,0 | 55% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 41,9 | ×1,00 — série de 5 anos em 2/10 indicadores — ×1,00 declarado | 41,9 | 33% ⚠ Parcial | `████████░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 4,7 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 4,7 | 34% ⚠ Parcial | `█░░░░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 14,3 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 14,3 | 42% ⚠ Parcial | `███░░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 19,9 | ×1,05 — melhorando (+18,5 pontos) | 20,9 | 40% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -95,7 +95,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 17,32 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 45,59 | 2025 | Derivado (substituição) | 48,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 44,77 | 2014 | Excluído | — | 20% × 20% | Fora da janela de idade (11 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,37 | 2014 | Excluído | — | 15% × 40% | Fora da janela de idade (11 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 33,30 | 2014 | Excluído | — | 15% × 40% | Fora da janela de idade (11 anos > 5) |

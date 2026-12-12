@@ -1,12 +1,12 @@
-# Kenya — Análise de país (método v6.7)
+# Kenya — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Frágil (1 veto macro) · Score: 49,8/100 · Fit share: 68% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Frágil (1 veto macro) · Score: 48,3/100 · Fit share: 69% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Frágil; faixa Frágil a Intermédio
-- Limites extremos: mínimo 33,7 · máximo 65,8 (informativos)
+- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 33,7 · máximo 64,3 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 45,0 | ×1,00 — estável (-3,0 pontos) | 45,0 | 60% | `█████████░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 29,8 | ×1,05 — melhorando (+17,8 pontos) | 31,3 | 75% | `██████░░░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 52,6 | ×1,05 — melhorando (+7,2 pontos) | 55,3 | 83% | `███████████░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 51,6 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 51,6 | 57% | `██████████░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 42,4 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 42,4 | 65% | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 60,9 | ×1,05 — melhorando (+23,6 pontos) | 64,0 | 60% | `█████████████░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 18,8 | ×1,05 — melhorando (+8,4 pontos) | 19,8 | 57% | `████░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 72,5 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 72,5 | 85% | `███████████████░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,45 | 2025 | Observado | 91,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 63,83 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 18,50 | 2021 | Observado | 43,3 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,39 | 2022 | Observado | 65,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 45,50 | 2022 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

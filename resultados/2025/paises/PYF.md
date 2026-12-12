@@ -1,11 +1,11 @@
-# French Polynesia — Análise de país (método v6.7)
+# French Polynesia — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 57,8/100 · Fit share: 21% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 60,8/100 · Fit share: 22% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: G)). Cenário central: 57,8. Cenário pessimista: 11,6. Cenário optimista: 91,5.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: G)). Cenário central: 60,8. Cenário pessimista: 13,1. Cenário optimista: 91,5.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: G)).
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/8 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 15,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 18,0% | 0,0 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 0,0 | 8% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 0,0 | ×1,00 — série de 5 anos em 1/18 indicadores — ×1,00 declarado | 0,0 | 8% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 50,0 | ×1,00 — série de 5 anos em 2/18 indicadores — ×1,00 declarado | 50,0 | 17% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 100,0 | 25% ⚠ Parcial | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 94,1 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 94,1 | 49% ⚠ Parcial | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 39,1 | ×0,95 — deteriorando (-19,0 pontos) | 37,1 | 85% | `███████░░░░░░░░░░░░░` |
@@ -95,7 +95,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 11,66 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 14,78 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | — | — | Excluído | — | 20% × 20% | Sem dados |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

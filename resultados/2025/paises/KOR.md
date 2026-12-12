@@ -1,22 +1,22 @@
-# Korea, Rep. — Análise de país (método v6.7)
+# Korea, Rep. — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Forte · Score: 77,5/100 · Fit share: 65% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Forte · Score: 75,8/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 50,6 · máximo 84,9 (informativos)
+- Limites extremos: mínimo 50,7 · máximo 83,5 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 10,0% | 64,5 | ×1,05 — melhorando (+5,9 pontos) | 67,7 | 95% | `██████████████░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 75% | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 81,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,1 | 75% | `████████████████░░░░` |
 | C Fiscal | 15,0% | 88,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 88,1 | 83% | `██████████████████░░` |
 | D Setor Externo | 18,0% | 80,5 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 80,5 | 61% | `████████████████░░░░` |
-| E Trabalho e Social | 18,0% | 93,1 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 93,1 | 47% ⚠ Parcial | `███████████████████░` |
+| E Trabalho e Social | 18,0% | 93,1 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 93,1 | 56% | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 88,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 88,8 | 60% | `██████████████████░░` |
 | F2 Qualidade Institucional | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 57% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -59,7 +59,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação núcleo e expectativas › Expectativas de inflação a 12 meses (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | REER — desvio absoluto vs média de 10 anos (%) | 5,45 | 2021 | Excluído | — | 10% | Fora da janela de idade (4 anos > 2) |
 | Taxa de juros real ex-post (p.p.) | 1,03 | 2025 | Derivado (substituição) | 100,0 | 10% | Banco Mundial WDI (FR.INR.RINR); Taxa de empréstimo real (deflator do PIB) em vez da taxa de política |
-| Crédito ao setor privado (% PIB) | 160,35 | 2024 | Observado | 100,0 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
+| Crédito ao setor privado (% PIB) | 160,35 | 2024 | Observado | 24,6 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
 | NPLs (% crédito) | 0,26 | 2023 | Observado | 100,0 | 15% | Banco Mundial WDI (FB.AST.NPER.ZS) |
 | EMP (dp) | — | — | Não aplicável | — | 20% | Não aplicável pelo perfil |
 
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 2,68 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 17,69 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 10,76 | 2002 | Excluído | — | 20% × 20% | Fora da janela de idade (23 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,33 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,10 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

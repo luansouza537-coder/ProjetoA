@@ -1,12 +1,12 @@
-# Guinea — Análise de país (método v6.7)
+# Guinea — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Frágil (1 veto macro) · Score: 46,4/100 · Fit share: 59% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Frágil (1 veto macro) · Score: 44,0/100 · Fit share: 60% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Frágil; faixa Frágil a Intermédio
-- Limites extremos: mínimo 27,4 · máximo 67,2 (informativos)
+- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 27,4 · máximo 65,7 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 49,8 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 49,8 | 50% | `██████████░░░░░░░░░░` |
 | C Fiscal | 15,0% | 42,3 | ×0,95 — deteriorando (-26,2 pontos) | 40,2 | 75% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 44,9 | ×0,95 — deteriorando (-5,5 pontos) | 42,7 | 74% | `█████████░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 43,0 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 43,0 | 28% ⚠ Parcial | `█████████░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 21,5 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 21,5 | 37% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 34,2 | ×1,05 — melhorando (+6,1 pontos) | 35,9 | 60% | `███████░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,16 | 2025 | Observado | 96,7 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 79,17 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 34,30 | 2019 | Excluído | — | 20% × 20% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,30 | 2018 | Excluído | — | 15% × 40% | Fora da janela de idade (7 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 11,70 | 2018 | Excluído | — | 15% × 40% | Fora da janela de idade (7 anos > 5) |

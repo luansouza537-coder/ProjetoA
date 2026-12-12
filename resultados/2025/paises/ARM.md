@@ -1,12 +1,12 @@
-# Armenia — Análise de país (método v6.7)
+# Armenia — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 60,2/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 61,8/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 42,8 · máximo 72,7 (informativos)
+- Limites extremos: mínimo 44,2 · máximo 72,5 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 71,4 | ×0,95 — deteriorando (-20,8 pontos) | 67,9 | 70% | `██████████████░░░░░░` |
 | C Fiscal | 15,0% | 92,6 | ×1,05 — melhorando (+32,9 pontos) | 97,2 | 83% | `███████████████████░` |
 | D Setor Externo | 18,0% | 19,0 | ×0,95 — deteriorando (-7,8 pontos) | 18,0 | 83% | `████░░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 56,9 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 56,9 | 52% | `███████████░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 67,5 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 67,5 | 60% | `██████████████░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 81,6 | ×1,05 — melhorando (+36,2 pontos) | 85,7 | 60% | `█████████████████░░░` |
 | F2 Qualidade Institucional | 7,0% | 60,1 | ×0,95 — deteriorando (-18,1 pontos) | 57,1 | 57% | `███████████░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 43,4 | ×0,95 — deteriorando (-9,3 pontos) | 41,2 | 85% | `████████░░░░░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 12,87 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 32,85 | 2025 | Derivado (substituição) | 90,5 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 20,18 | 2023 | Observado | 32,2 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,27 | 2024 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,80 | 2024 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

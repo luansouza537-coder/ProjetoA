@@ -1,16 +1,16 @@
-# Somalia, Fed. Rep. — Análise de país (método v6.7)
+# Somalia, Fed. Rep. — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v6.7 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 42,4/100 · Fit share: 45% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: Baixa**
-- Não funcional: **Método: v6.7 · Classificação: Frágil (Estado não funcional) · Score: 42,4/100 · Fit share: 45% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: Média**
+- Funcional: **Método: v6.8 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 42,8/100 · Fit share: 46% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: Baixa**
+- Não funcional: **Método: v6.8 · Classificação: Frágil (Estado não funcional) · Score: 42,8/100 · Fit share: 46% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: Média**
 
-- Classe central: Frágil; faixa Crítico a Intermédio
-- Classe central: Frágil; faixa Crítico a Frágil
-- Limites extremos: mínimo 19,3 · máximo 74,5 (informativos; obrigatórios porque o fit share < 50%)
+- Classe central: Frágil; faixa Crítico a Intermédio — teto Moderado (instituições: F2 < 25)
+- Classe central: Frágil; faixa Crítico a Frágil — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 20,0 · máximo 73,7 (informativos; obrigatórios porque o fit share < 50%)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | B Preços, Moeda e Financeiro | 10,0% | 70,0 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 70,0 | 50% | `██████████████░░░░░░` |
 | C Fiscal | 15,0% | 0,0 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 0,0 | 20% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 57,5 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 57,5 | 43% ⚠ Parcial | `████████████░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 7,9 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 7,9 | 28% ⚠ Parcial | `██░░░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 18,6 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 18,6 | 37% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 7,2 | ×1,05 — melhorando (+6,8 pontos) | 7,6 | 60% | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -102,7 +102,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 18,95 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 45,97 | 2025 | Derivado (substituição) | 46,8 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 50,95 | 2022 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

@@ -1,11 +1,11 @@
-# West Bank and Gaza — Análise de país (método v6.7)
+# West Bank and Gaza — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 53,8/100 · Fit share: 39% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 59,0/100 · Fit share: 40% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G)). Cenário central: 53,8. Cenário pessimista: 22,3. Cenário optimista: 83,9.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F2, G)). Cenário central: 59,0. Cenário pessimista: 23,8. Cenário optimista: 83,9.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/8 indicadores — ×1,00 declarado | 100,0 | 30% ⚠ Parcial | `████████████████████` |
 | C Fiscal | 15,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 18,0% | 28,6 | ×1,00 — série de 5 anos em 3/10 indicadores — ×1,00 declarado | 28,6 | 30% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 50,8 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 50,8 | 48% ⚠ Parcial | `██████████░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 71,3 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 71,3 | 57% | `██████████████░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 44,7 | ×0,95 — deteriorando (-10,3 pontos) | 42,5 | 45% ⚠ Parcial | `█████████░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 4,8 | ×0,95 — deteriorando (-7,7 pontos) | 4,6 | 57% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 69,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 69,1 | 85% | `██████████████░░░░░░` |
@@ -95,7 +95,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 24,42 | 2022 | Excluído | — | 20% × 40% | Fora da janela de idade (3 anos > 2) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 18,38 | 2022 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 25,78 | 2025 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,36 | 2023 | Observado | 86,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 2,10 | 2023 | Observado | 98,8 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

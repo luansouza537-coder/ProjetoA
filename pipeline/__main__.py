@@ -25,6 +25,7 @@ from .montar import montar_pais, series_do_indicador
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CACHE = RAIZ / "cache"
+CONFIG_PADRAO = "v6.8.yaml"          # versão oficial do método usada por omissão
 
 
 def _carregar(forcar=False):
@@ -190,7 +191,7 @@ def main(argv=None):
     b.add_argument("--forcar", action="store_true", help="ignorar a cache e descarregar tudo outra vez")
     c = sub.add_parser("correr")
     c.add_argument("--ano", type=int, required=True)
-    c.add_argument("--config", default=str(RAIZ / "config" / "v6.7.yaml"))
+    c.add_argument("--config", default=str(RAIZ / "config" / CONFIG_PADRAO))
     c.add_argument("--paises", nargs="*")
     c.add_argument("--forcar", action="store_true")
     e = sub.add_parser("eventos", help="construir a base de eventos (defaults, conflitos, crises)")
@@ -199,10 +200,10 @@ def main(argv=None):
     t.add_argument("--de", type=int, default=2005)
     t.add_argument("--ate", type=int, default=2021)
     t.add_argument("--horizonte", type=int, default=3)
-    t.add_argument("--config", default=str(RAIZ / "config" / "v6.7.yaml"))
+    t.add_argument("--config", default=str(RAIZ / "config" / CONFIG_PADRAO))
     k = sub.add_parser("cobertura", help="relatório de cobertura dos dados (depois de `correr`)")
     k.add_argument("--ano", type=int, required=True)
-    k.add_argument("--config", default=str(RAIZ / "config" / "v6.7.yaml"))
+    k.add_argument("--config", default=str(RAIZ / "config" / CONFIG_PADRAO))
     w = sub.add_parser("site", help="gerar o site estático (pasta site/)")
     w.add_argument("--ano", type=int, help="ano dos resultados (por omissão o mais recente)")
     w.add_argument("--sem-historico", action="store_true", help="não recalcular resultados/historico.csv")
@@ -220,7 +221,8 @@ def main(argv=None):
         anos_res = sorted(int(p.name) for p in (RAIZ / "resultados").iterdir() if p.name.isdigit())
         ano = a.ano or anos_res[-1]
         if not a.sem_historico and CACHE.exists():
-            print(f"Histórico em {calcular_historico(RAIZ, range(2005, ano + 1), str(RAIZ / 'config' / 'v6.7.yaml'))}")
+            cfg_hist = str(RAIZ / "config" / CONFIG_PADRAO)
+            print(f"Histórico em {calcular_historico(RAIZ, range(2005, ano + 1), cfg_hist)}")
         print(f"Site em {gerar(RAIZ, ano)}")
     elif a.cmd == "backtest":
         backtest(a.de, a.ate, a.config, a.horizonte)

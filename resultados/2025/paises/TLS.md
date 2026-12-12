@@ -1,12 +1,12 @@
-# Timor-Leste — Análise de país (método v6.7)
+# Timor-Leste — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 65,7/100 · Fit share: 62% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 63,9/100 · Fit share: 63% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 41,2 · máximo 78,6 (informativos)
+- Limites extremos: mínimo 41,3 · máximo 77,1 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 98,2 | ×1,00 — série de 5 anos em 2/5 indicadores — ×1,00 declarado | 98,2 | 58% | `████████████████████` |
 | C Fiscal | 15,0% | 70,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 70,7 | 75% | `██████████████░░░░░░` |
 | D Setor Externo | 18,0% | 55,4 | ×0,95 — deteriorando (-66,7 pontos) | 52,6 | 70% | `███████████░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 51,1 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 51,1 | 39% ⚠ Parcial | `██████████░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 40,1 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 40,1 | 47% ⚠ Parcial | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 68,3 | ×1,05 — melhorando (+12,2 pontos) | 71,8 | 55% | `██████████████░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 34,0 | ×1,00 — estável (+4,5 pontos) | 34,0 | 57% | `███████░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 94,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,8 | 85% | `███████████████████░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 1,59 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 58,63 | 2025 | Derivado (substituição) | 4,6 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 29,12 | 2022 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,29 | 2014 | Excluído | — | 15% × 40% | Fora da janela de idade (11 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 44,00 | 2014 | Excluído | — | 15% × 40% | Fora da janela de idade (11 anos > 5) |

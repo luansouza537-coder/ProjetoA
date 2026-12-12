@@ -1,11 +1,11 @@
-# Korea, Dem. People's Rep. — Análise de país (método v6.7)
+# Korea, Dem. People's Rep. — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 51,7/100 · Fit share: 22% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 49,7/100 · Fit share: 23% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G)). Cenário central: 51,7. Cenário pessimista: 11,5. Cenário optimista: 89,9.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G)). Cenário central: 49,7. Cenário pessimista: 11,7. Cenário optimista: 88,6.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, 
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/8 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 15,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 18,0% | 100,0 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 100,0 | 9% ⚠ Parcial | `████████████████████` |
-| E Trabalho e Social | 18,0% | 100,0 | ×1,00 — série de 5 anos em 2/18 indicadores — ×1,00 declarado | 100,0 | 18% ⚠ Parcial | `████████████████████` |
+| E Trabalho e Social | 18,0% | 74,5 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 74,5 | 26% ⚠ Parcial | `███████████████░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 20,6 | ×1,00 — estável (+0,0 pontos) | 20,6 | 40% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 7,5 | ×1,00 — estável (+4,2 pontos) | 7,5 | 57% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 64,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 64,8 | 85% | `█████████████░░░░░░░` |
@@ -95,7 +95,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 3,54 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 56,77 | 2025 | Derivado (substituição) | 10,8 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | — | — | Excluído | — | 20% × 20% | Sem dados |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

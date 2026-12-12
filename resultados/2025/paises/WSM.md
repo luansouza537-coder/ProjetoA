@@ -1,12 +1,12 @@
-# Samoa — Análise de país (método v6.7)
+# Samoa — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Forte · Score: 79,9/100 · Fit share: 59% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Forte · Score: 79,5/100 · Fit share: 60% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 48,5 · máximo 88,6 (informativos)
+- Limites extremos: mínimo 49,4 · máximo 88,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 98,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 98,9 | 70% | `████████████████████` |
 | C Fiscal | 15,0% | 100,0 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 100,0 | 40% ⚠ Parcial | `████████████████████` |
 | D Setor Externo | 18,0% | 79,6 | ×1,05 — melhorando (+37,0 pontos) | 83,6 | 74% | `█████████████████░░░` |
-| E Trabalho e Social | 18,0% | 69,2 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 69,2 | 44% ⚠ Parcial | `██████████████░░░░░░` |
+| E Trabalho e Social | 18,0% | 68,3 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 68,3 | 53% | `██████████████░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 81,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,2 | 55% | `████████████████░░░░` |
 | F2 Qualidade Institucional | 7,0% | 96,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,0 | 57% | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 49,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 49,6 | 85% | `██████████░░░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,00 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 41,64 | 2025 | Derivado (substituição) | 61,2 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 30,09 | 2022 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,39 | 2013 | Excluído | — | 15% × 40% | Fora da janela de idade (12 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 4,50 | 2013 | Excluído | — | 15% × 40% | Fora da janela de idade (12 anos > 5) |

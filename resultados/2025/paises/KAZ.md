@@ -1,12 +1,12 @@
-# Kazakhstan — Análise de país (método v6.7)
+# Kazakhstan — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio (1 veto macro) · Score: 71,6/100 · Fit share: 67% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Intermédio (1 veto macro) · Score: 72,1/100 · Fit share: 68% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Intermédio a Moderado
-- Limites extremos: mínimo 48,6 · máximo 80,8 (informativos)
+- Limites extremos: mínimo 50,1 · máximo 80,8 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 41,6 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 41,6 | 50% | `████████░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 70,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 70,3 | 83% | `██████████████░░░░░░` |
 | D Setor Externo | 18,0% | 50,6 | ×1,05 — melhorando (+7,5 pontos) | 53,2 | 83% | `███████████░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 95,1 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 95,1 | 53% | `███████████████████░` |
+| E Trabalho e Social | 18,0% | 95,1 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 95,1 | 61% | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 37,0 | ×1,05 — melhorando (+5,2 pontos) | 38,8 | 57% | `████████░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 68,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 68,3 | 85% | `██████████████░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 4,77 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 24,79 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 9,49 | 2016 | Excluído | — | 20% × 20% | Fora da janela de idade (9 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,29 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,00 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

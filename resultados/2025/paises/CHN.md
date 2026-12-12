@@ -1,22 +1,22 @@
-# China — Análise de país (método v6.7)
+# China — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio (1 veto macro) · Score: 74,2/100 · Fit share: 69% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Intermédio (1 veto macro) · Score: 71,7/100 · Fit share: 70% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Intermédio a Moderado
-- Limites extremos: mínimo 52,2 · máximo 81,6 (informativos)
+- Limites extremos: mínimo 51,7 · máximo 79,6 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 10,0% | 90,4 | ×1,05 — melhorando (+20,3 pontos) | 94,9 | 95% | `███████████████████░` |
-| B Preços, Moeda e Financeiro | 10,0% | 95,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 95,9 | 88% | `███████████████████░` |
+| B Preços, Moeda e Financeiro | 10,0% | 74,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 74,5 | 88% | `███████████████░░░░░` |
 | C Fiscal | 15,0% | 44,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 44,0 | 83% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 97,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 97,9 | 76% | `████████████████████` |
-| E Trabalho e Social | 18,0% | 92,1 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 92,1 | 53% | `██████████████████░░` |
+| E Trabalho e Social | 18,0% | 90,4 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 90,4 | 61% | `██████████████████░░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 41,7 | ×1,00 — estável (+4,8 pontos) | 41,7 | 57% | `████████░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -59,7 +59,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação núcleo e expectativas › Expectativas de inflação a 12 meses (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | REER — desvio absoluto vs média de 10 anos (%) | 9,35 | 2025 | Derivado (método) | 100,0 | 10% | Banco Mundial WDI (PX.REX.REER); |REER / média dos 10 anos anteriores − 1| |
 | Taxa de juros real ex-post (p.p.) | 5,15 | 2024 | Derivado (substituição) | 71,2 | 10% | Banco Mundial WDI (FR.INR.RINR); Taxa de empréstimo real (deflator do PIB) em vez da taxa de política |
-| Crédito ao setor privado (% PIB) | 194,31 | 2024 | Observado | 100,0 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
+| Crédito ao setor privado (% PIB) | 194,31 | 2024 | Observado | 0,0 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
 | NPLs (% crédito) | 1,50 | 2024 | Observado | 100,0 | 15% | Banco Mundial WDI (FB.AST.NPER.ZS) |
 | EMP (dp) | — | — | Não aplicável | — | 20% | Não aplicável pelo perfil |
 
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 4,62 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 33,40 | 2025 | Derivado (substituição) | 88,7 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 12,69 | 2000 | Excluído | — | 20% × 20% | Fora da janela de idade (25 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,36 | 2022 | Observado | 90,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,00 | 2022 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

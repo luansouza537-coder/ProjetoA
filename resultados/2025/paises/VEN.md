@@ -1,11 +1,11 @@
-# Venezuela, RB — Análise de país (método v6.7)
+# Venezuela, RB — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 58,4/100 · Fit share: 46% · Vetos: 1 macro + 1 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 59,0/100 · Fit share: 47% · Vetos: 1 macro + 1 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, C, F2, G)). Cenário central: 58,4. Cenário pessimista: 27,5. Cenário optimista: 81,9.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, C, F2, G)). Cenário central: 59,0. Cenário pessimista: 28,6. Cenário optimista: 81,5.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, C
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 1/8 indicadores — ×1,00 declarado | 0,0 | 20% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 33,0 | ×1,05 — melhorando (+41,6 pontos) | 34,6 | 61% | `███████░░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 98,0 | ×1,05 — melhorando (+63,8 pontos) | 100,0 | 44% ⚠ Parcial | `████████████████████` |
-| E Trabalho e Social | 18,0% | 63,9 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 63,9 | 28% ⚠ Parcial | `█████████████░░░░░░░` |
+| E Trabalho e Social | 18,0% | 66,9 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 66,9 | 37% ⚠ Parcial | `█████████████░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 42,5 | ×1,05 — melhorando (+18,6 pontos) | 44,7 | 45% ⚠ Parcial | `█████████░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 82,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 82,2 | 85% | `████████████████░░░░` |
@@ -95,7 +95,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,31 | 2025 | Observado | 93,9 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 37,30 | 2025 | Derivado (substituição) | 75,7 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 37,13 | 2020 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,45 | 2006 | Excluído | — | 15% × 40% | Fora da janela de idade (19 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 9,70 | 2006 | Excluído | — | 15% × 40% | Fora da janela de idade (19 anos > 5) |

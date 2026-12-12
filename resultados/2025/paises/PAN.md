@@ -1,22 +1,22 @@
-# Panama — Análise de país (método v6.7)
+# Panama — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Forte · Score: 75,3/100 · Fit share: 65% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Forte · Score: 75,4/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 49,7 · máximo 84,0 (informativos)
+- Limites extremos: mínimo 50,8 · máximo 83,6 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 10,0% | 82,5 | ×1,05 — melhorando (+38,9 pontos) | 86,7 | 95% | `█████████████████░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 83% | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 83% | `████████████████████` |
 | C Fiscal | 15,0% | 53,9 | ×1,05 — melhorando (+17,1 pontos) | 56,6 | 83% | `███████████░░░░░░░░░` |
 | D Setor Externo | 18,0% | 80,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 80,5 | 51% | `████████████████░░░░` |
-| E Trabalho e Social | 18,0% | 51,2 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 51,2 | 52% | `██████████░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 55,2 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 55,2 | 60% | `███████████░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,05 — melhorando (+40,5 pontos) | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 56,7 | ×0,95 — deteriorando (-14,7 pontos) | 53,9 | 57% | `███████████░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 84,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,4 | 85% | `█████████████████░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 8,36 | 2025 | Observado | 32,8 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 37,87 | 2025 | Derivado (substituição) | 73,8 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 15,09 | 2025 | Observado | 66,1 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,50 | 2024 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 3,10 | 2024 | Observado | 86,2 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

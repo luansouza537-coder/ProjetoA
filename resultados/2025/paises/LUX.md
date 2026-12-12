@@ -1,22 +1,22 @@
-# Luxembourg — Análise de país (método v6.7)
+# Luxembourg — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P1, P2, P3 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 67,5/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 68,3/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 45,1 · máximo 77,8 (informativos)
+- Limites extremos: mínimo 46,6 · máximo 77,8 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 10,0% | 31,6 | ×1,00 — estável (-0,9 pontos) | 31,6 | 95% | `██████░░░░░░░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 83% | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 83% | `████████████████████` |
 | C Fiscal | 15,0% | 85,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 85,9 | 83% | `█████████████████░░░` |
 | D Setor Externo | 18,0% | 61,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 61,0 | 61% | `████████████░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 83,7 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 83,7 | 52% | `█████████████████░░░` |
+| E Trabalho e Social | 18,0% | 86,1 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 86,1 | 60% | `█████████████████░░░` |
 | F1 Capacidade Estatal | 7,0% | 81,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,2 | 60% | `████████████████░░░░` |
 | F2 Qualidade Institucional | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 57% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 6,34 | 2025 | Observado | 73,1 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 6,95 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 7,73 | 2025 | Observado | 100,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,10 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

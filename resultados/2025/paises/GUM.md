@@ -1,11 +1,11 @@
-# Guam — Análise de país (método v6.7)
+# Guam — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 77,2/100 · Fit share: 19% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 79,0/100 · Fit share: 20% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
-Classificação indeterminada (fit share 19% < 20%; cobertura mínima falhada (blocos com dados: F2, G)). Cenário central: 77,2. Cenário pessimista: 13,9. Cenário optimista: 95,9.
+Classificação indeterminada (fit share 20% < 20%; cobertura mínima falhada (blocos com dados: F2, G)). Cenário central: 79,0. Cenário pessimista: 15,4. Cenário optimista: 95,9.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (fit share 19% < 20%; cobertura mínima falhada (b
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/8 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 15,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 18,0% | — | ×1,00 — série de 5 anos em 0/10 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| E Trabalho e Social | 18,0% | 88,6 | ×1,00 — série de 5 anos em 1/18 indicadores — ×1,00 declarado | 88,6 | 8% ⚠ Parcial | `██████████████████░░` |
+| E Trabalho e Social | 18,0% | 94,3 | ×1,00 — série de 5 anos em 2/18 indicadores — ×1,00 declarado | 94,3 | 17% ⚠ Parcial | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 100,0 | 35% ⚠ Parcial | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 57% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 53,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 53,9 | 85% | `███████████░░░░░░░░░` |
@@ -95,7 +95,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,57 | 2025 | Observado | 88,6 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 11,75 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | — | — | Excluído | — | 20% × 20% | Sem dados |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

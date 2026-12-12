@@ -1,12 +1,12 @@
-# Maldives — Análise de país (método v6.7)
+# Maldives — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio (1 veto macro) · Score: 73,3/100 · Fit share: 61% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Intermédio (1 veto macro) · Score: 73,9/100 · Fit share: 63% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Intermédio a Moderado
-- Limites extremos: mínimo 45,9 · máximo 84,1 (informativos)
+- Limites extremos: mínimo 47,5 · máximo 84,1 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 68,3 | ×1,05 — melhorando (+13,3 pontos) | 71,7 | 60% | `██████████████░░░░░░` |
 | C Fiscal | 15,0% | 69,7 | ×1,05 — melhorando (+26,4 pontos) | 73,2 | 75% | `███████████████░░░░░` |
 | D Setor Externo | 18,0% | 52,1 | ×1,05 — melhorando (+30,2 pontos) | 54,7 | 74% | `███████████░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 98,7 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 98,7 | 31% ⚠ Parcial | `████████████████████` |
+| E Trabalho e Social | 18,0% | 98,7 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 98,7 | 39% ⚠ Parcial | `████████████████████` |
 | F1 Capacidade Estatal | 7,0% | 80,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 80,9 | 60% | `████████████████░░░░` |
 | F2 Qualidade Institucional | 7,0% | 55,3 | ×0,95 — deteriorando (-5,6 pontos) | 52,6 | 57% | `███████████░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 75,3 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 75,3 | 85% | `███████████████░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 4,51 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 16,91 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 26,27 | 2019 | Excluído | — | 20% × 20% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,29 | 2019 | Excluído | — | 15% × 40% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,00 | 2019 | Excluído | — | 15% × 40% | Fora da janela de idade (6 anos > 5) |

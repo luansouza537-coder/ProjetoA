@@ -1,9 +1,9 @@
-# Andorra — Análise de país (método v6.7)
+# Andorra — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 82,8/100 · Fit share: 45% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 82,8/100 · Fit share: 45% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, C, F2, G)). Cenário central: 82,8. Cenário pessimista: 37,4. Cenário optimista: 92,5.
 

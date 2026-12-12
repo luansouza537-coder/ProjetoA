@@ -1,12 +1,12 @@
-# Madagascar — Análise de país (método v6.7)
+# Madagascar — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio · Score: 43,8/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio · Score: 42,2/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
-- Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 28,9 · máximo 62,1 (informativos)
+- Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 28,9 · máximo 60,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 15,7 | ×0,95 — deteriorando (-16,8 pontos) | 14,9 | 60% | `███░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 48,1 | ×1,05 — melhorando (+20,7 pontos) | 50,5 | 75% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 53,3 | ×1,05 — melhorando (+9,3 pontos) | 56,0 | 74% | `███████████░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 36,2 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 36,2 | 57% | `███████░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 27,9 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 27,9 | 65% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 3,0 | ×1,00 — estável (+4,2 pontos) | 3,0 | 60% | `█░░░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 2,4 | ×1,00 — estável (-0,4 pontos) | 2,4 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 3,04 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 84,42 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 24,33 | 2022 | Observado | 4,5 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,37 | 2021 | Observado | 82,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 69,20 | 2021 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

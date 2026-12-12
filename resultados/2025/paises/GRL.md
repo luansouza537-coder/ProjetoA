@@ -1,9 +1,9 @@
-# Greenland — Análise de país (método v6.7)
+# Greenland — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 69,2/100 · Fit share: 23% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 69,2/100 · Fit share: 23% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G)). Cenário central: 69,2. Cenário pessimista: 15,3. Cenário optimista: 93,0.
 

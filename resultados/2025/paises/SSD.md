@@ -1,11 +1,11 @@
-# South Sudan — Análise de país (método v6.7)
+# South Sudan — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 36,8/100 · Fit share: 46% · Vetos: 3 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 35,9/100 · Fit share: 47% · Vetos: 3 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: C, F2, G)). Cenário central: 36,8. Cenário pessimista: 17,3. Cenário optimista: 71,3.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: C, F2, G)). Cenário central: 35,9. Cenário pessimista: 17,3. Cenário optimista: 69,8.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: C, F
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 0,0 | 45% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 63,7 | ×1,05 — melhorando (+8,1 pontos) | 66,8 | 75% | `█████████████░░░░░░░` |
 | D Setor Externo | 18,0% | 25,8 | ×1,00 — série de 5 anos em 3/10 indicadores — ×1,00 declarado | 25,8 | 33% ⚠ Parcial | `█████░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 8,6 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 8,6 | 28% ⚠ Parcial | `██░░░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 8,6 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 8,6 | 37% ⚠ Parcial | `██░░░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 40% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -95,7 +95,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 12,37 | 2023 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 80,26 | 2023 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 29,06 | 2008 | Excluído | — | 20% × 20% | Fora da janela de idade (17 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,44 | 2016 | Excluído | — | 15% × 40% | Fora da janela de idade (9 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 76,50 | 2016 | Excluído | — | 15% × 40% | Fora da janela de idade (9 anos > 5) |

@@ -1,12 +1,12 @@
-# Gambia, The — Análise de país (método v6.7)
+# Gambia, The — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio · Score: 48,9/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio · Score: 47,5/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 32,5 · máximo 65,8 (informativos)
+- Limites extremos: mínimo 32,5 · máximo 64,3 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 33,5 | ×0,95 — deteriorando (-13,3 pontos) | 31,8 | 55% | `██████░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 52,0 | ×0,95 — deteriorando (-7,6 pontos) | 49,4 | 75% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 47,0 | ×1,05 — melhorando (+17,0 pontos) | 49,3 | 74% | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 31,0 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 31,0 | 57% | `██████░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 25,3 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 25,3 | 65% | `█████░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 53,5 | ×1,05 — melhorando (+23,4 pontos) | 56,2 | 60% | `███████████░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 31,0 | ×0,95 — deteriorando (-10,0 pontos) | 29,5 | 57% | `██████░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 6,52 | 2025 | Observado | 69,6 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 63,51 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 36,47 | 2025 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,39 | 2020 | Observado | 62,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 22,00 | 2020 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

@@ -1,9 +1,9 @@
-# Turks and Caicos Islands — Análise de país (método v6.7)
+# Turks and Caicos Islands — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 51,8/100 · Fit share: 17% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 51,8/100 · Fit share: 17% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
 Classificação indeterminada (fit share 17% < 20%; cobertura mínima falhada (blocos com dados: G)). Cenário central: 51,8. Cenário pessimista: 8,8. Cenário optimista: 91,6.
 

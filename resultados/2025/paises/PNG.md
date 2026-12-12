@@ -1,12 +1,12 @@
-# Papua New Guinea — Análise de país (método v6.7)
+# Papua New Guinea — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 56,2/100 · Fit share: 60% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Intermédio · Score: 54,6/100 · Fit share: 61% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
-- Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 34,5 · máximo 75,1 (informativos)
+- Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 34,5 · máximo 73,5 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 67,9 | ×1,05 — melhorando (+10,3 pontos) | 71,3 | 70% | `██████████████░░░░░░` |
 | C Fiscal | 15,0% | 48,8 | ×1,05 — melhorando (+34,8 pontos) | 51,2 | 75% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 62,8 | ×1,05 — melhorando (+32,5 pontos) | 65,9 | 67% | `█████████████░░░░░░░` |
-| E Trabalho e Social | 18,0% | 49,9 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 49,9 | 33% ⚠ Parcial | `██████████░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 38,1 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 38,1 | 41% ⚠ Parcial | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 19,6 | ×1,05 — melhorando (+15,6 pontos) | 20,5 | 60% | `████░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 11,7 | ×1,00 — estável (-3,5 pontos) | 11,7 | 57% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 76,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 76,4 | 85% | `███████████████░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 2,57 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 71,16 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 27,69 | 2022 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,42 | 2009 | Excluído | — | 15% × 40% | Fora da janela de idade (16 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 52,20 | 2009 | Excluído | — | 15% × 40% | Fora da janela de idade (16 anos > 5) |

@@ -1,12 +1,12 @@
-# Lebanon — Análise de país (método v6.7)
+# Lebanon — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 47,6/100 · Fit share: 62% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 50,2/100 · Fit share: 63% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Frágil; faixa Frágil a Intermédio
-- Limites extremos: mínimo 31,3 · máximo 68,3 (informativos)
+- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 32,8 · máximo 68,3 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 1/8 indicadores — ×1,00 declarado | 0,0 | 20% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 56,7 | ×1,05 — melhorando (+50,5 pontos) | 59,5 | 83% | `████████████░░░░░░░░` |
 | D Setor Externo | 18,0% | 33,8 | ×1,00 — estável (+2,6 pontos) | 33,8 | 83% | `███████░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 49,0 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 49,0 | 47% ⚠ Parcial | `██████████░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 65,6 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 65,6 | 56% | `█████████████░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 35,5 | ×0,95 — deteriorando (-19,0 pontos) | 33,7 | 60% | `███████░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 2,9 | ×1,00 — estável (+2,5 pontos) | 2,9 | 57% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 79,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 79,7 | 85% | `████████████████░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 10,98 | 2023 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 19,39 | 2023 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 23,52 | 2019 | Excluído | — | 20% × 20% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,35 | 2022 | Observado | 95,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 5,80 | 2022 | Observado | 52,5 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

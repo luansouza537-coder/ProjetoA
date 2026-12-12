@@ -1,12 +1,12 @@
-# Vanuatu — Análise de país (método v6.7)
+# Vanuatu — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 68,9/100 · Fit share: 56% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 67,3/100 · Fit share: 57% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 39,4 · máximo 83,4 (informativos)
+- Limites extremos: mínimo 39,5 · máximo 82,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 88,2 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 88,2 | 45% ⚠ Parcial | `██████████████████░░` |
 | C Fiscal | 15,0% | 98,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 98,4 | 75% | `████████████████████` |
 | D Setor Externo | 18,0% | 45,7 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 45,7 | 43% ⚠ Parcial | `█████████░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 60,8 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 60,8 | 38% ⚠ Parcial | `████████████░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 51,4 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 51,4 | 46% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 29,0 | ×1,05 — melhorando (+6,7 pontos) | 30,4 | 55% | `██████░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 86,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 86,7 | 57% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,07 | 2025 | Observado | 98,5 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 57,99 | 2025 | Derivado (substituição) | 6,7 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 29,27 | 2025 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,32 | 2019 | Excluído | — | 15% × 40% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 19,50 | 2019 | Excluído | — | 15% × 40% | Fora da janela de idade (6 anos > 5) |

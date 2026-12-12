@@ -1,12 +1,12 @@
-# Tunisia — Análise de país (método v6.7)
+# Tunisia — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio (1 veto macro) · Score: 60,8/100 · Fit share: 67% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio (1 veto macro) · Score: 62,6/100 · Fit share: 68% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 42,2 · máximo 74,2 (informativos)
+- Limites extremos: mínimo 43,8 · máximo 74,2 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 95,6 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 95,6 | 45% ⚠ Parcial | `███████████████████░` |
 | C Fiscal | 15,0% | 59,3 | ×1,05 — melhorando (+20,9 pontos) | 62,3 | 83% | `████████████░░░░░░░░` |
 | D Setor Externo | 18,0% | 38,2 | ×1,05 — melhorando (+17,7 pontos) | 40,1 | 83% | `████████░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 52,8 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 52,8 | 57% | `███████████░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 64,4 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 64,4 | 65% | `█████████████░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 74,7 | ×1,05 — melhorando (+10,1 pontos) | 78,5 | 60% | `████████████████░░░░` |
 | F2 Qualidade Institucional | 7,0% | 27,9 | ×0,95 — deteriorando (-39,3 pontos) | 26,5 | 57% | `█████░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 82,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 82,7 | 85% | `█████████████████░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 15,11 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 17,94 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 22,65 | 2023 | Observado | 15,7 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,70 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

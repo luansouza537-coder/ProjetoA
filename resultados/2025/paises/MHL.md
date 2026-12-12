@@ -1,9 +1,9 @@
-# Marshall Islands — Análise de país (método v6.7)
+# Marshall Islands — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 71,9/100 · Fit share: 52% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 71,9/100 · Fit share: 52% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, C, F2, G)). Cenário central: 71,9. Cenário pessimista: 38,1. Cenário optimista: 87,2.
 

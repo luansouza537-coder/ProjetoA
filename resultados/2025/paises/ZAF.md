@@ -1,22 +1,22 @@
-# South Africa — Análise de país (método v6.7)
+# South Africa — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio (1 veto macro) · Score: 64,9/100 · Fit share: 69% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio (1 veto macro) · Score: 65,9/100 · Fit share: 70% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 45,5 · máximo 75,5 (informativos)
+- Limites extremos: mínimo 47,0 · máximo 75,5 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 10,0% | 33,6 | ×1,00 — estável (+3,6 pontos) | 33,6 | 95% | `███████░░░░░░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 84,0 | ×0,95 — deteriorando (-27,1 pontos) | 79,8 | 70% | `████████████████░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 84,0 | ×0,95 — deteriorando (-14,9 pontos) | 79,8 | 70% | `████████████████░░░░` |
 | C Fiscal | 15,0% | 56,9 | ×1,05 — melhorando (+16,3 pontos) | 59,7 | 83% | `████████████░░░░░░░░` |
 | D Setor Externo | 18,0% | 83,7 | ×1,05 — melhorando (+26,7 pontos) | 87,9 | 83% | `██████████████████░░` |
-| E Trabalho e Social | 18,0% | 19,5 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 19,5 | 52% | `████░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 32,8 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 32,8 | 60% | `███████░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 74,9 | ×0,95 — deteriorando (-10,7 pontos) | 71,1 | 60% | `██████████████░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 70,7 | ×0,95 — deteriorando (-17,1 pontos) | 67,1 | 57% | `█████████████░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 85% | `████████████████████` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 32,39 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 11,66 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 34,61 | 2024 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,54 | 2022 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 17,40 | 2022 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

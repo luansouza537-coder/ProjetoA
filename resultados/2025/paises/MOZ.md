@@ -1,12 +1,12 @@
-# Mozambique — Análise de país (método v6.7)
+# Mozambique — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Crítico (2+ vetos) · Score: 32,6/100 · Fit share: 64% · Vetos: 1 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v6.8 · Classificação: Crítico (2+ vetos) · Score: 31,3/100 · Fit share: 65% · Vetos: 1 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Crítico; faixa Crítico a Crítico
-- Limites extremos: mínimo 21,4 · máximo 55,9 (informativos)
+- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 21,4 · máximo 54,4 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 36,6 | ×1,00 — estável (-2,0 pontos) | 36,6 | 60% | `███████░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 56,6 | ×0,95 — deteriorando (-7,1 pontos) | 53,8 | 75% | `███████████░░░░░░░░░` |
 | D Setor Externo | 18,0% | 33,6 | ×1,05 — melhorando (+7,0 pontos) | 35,3 | 83% | `███████░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 27,0 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 27,0 | 51% | `█████░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 19,9 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 19,9 | 59% | `████░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 4,0 | ×1,00 — estável (+4,2 pontos) | 4,0 | 60% | `█░░░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (-2,2 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 6,63 | 2025 | Observado | 67,4 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 83,68 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 19,24 | 2022 | Observado | 38,4 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,50 | 2022 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 81,40 | 2022 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

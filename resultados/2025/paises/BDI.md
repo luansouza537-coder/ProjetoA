@@ -1,12 +1,12 @@
-# Burundi — Análise de país (método v6.7)
+# Burundi — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Crítico (2+ vetos) · Score: 48,0/100 · Fit share: 63% · Vetos: 2 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v6.8 · Classificação: Crítico (2+ vetos) · Score: 46,0/100 · Fit share: 64% · Vetos: 2 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Crítico; faixa Crítico a Crítico
-- Limites extremos: mínimo 30,2 · máximo 66,8 (informativos)
+- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 30,2 · máximo 65,3 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 41,3 | ×0,95 — deteriorando (-22,5 pontos) | 39,2 | 70% | `████████░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 57,3 | ×1,05 — melhorando (+17,7 pontos) | 60,2 | 75% | `████████████░░░░░░░░` |
 | D Setor Externo | 18,0% | 49,0 | ×1,00 — estável (-1,5 pontos) | 49,0 | 67% | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 55,3 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 55,3 | 52% | `███████████░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 42,3 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 42,3 | 60% | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 12,2 | ×1,05 — melhorando (+6,5 pontos) | 12,8 | 60% | `███░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 0,92 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 83,66 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 11,17 | 2020 | Observado | 92,2 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,38 | 2020 | Observado | 75,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 74,20 | 2020 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

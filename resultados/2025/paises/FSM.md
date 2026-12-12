@@ -1,9 +1,9 @@
-# Micronesia, Fed. Sts. — Análise de país (método v6.7)
+# Micronesia, Fed. Sts. — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Forte · Score: 81,0/100 · Fit share: 46% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Média**
+**Método: v6.8 · Classificação: Forte · Score: 81,0/100 · Fit share: 46% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
 - Limites extremos: mínimo 36,9 · máximo 91,9 (informativos; obrigatórios porque o fit share < 50%)

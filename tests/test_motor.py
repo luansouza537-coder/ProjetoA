@@ -336,3 +336,15 @@ def test_veto_generico_por_indicador():
     assert avaliar_vetos({}, {"credit_gap": F(12.0)}, cfg, ctx)[0]["estado"] == "acionado"
     assert avaliar_vetos({}, {"credit_gap": F(8.0)}, cfg, ctx)[0]["estado"] == "nao"
     assert avaliar_vetos({}, {}, cfg, ctx)[0]["estado"] == "nao_verificavel"
+
+
+def test_v68_teto_institucional_e_credito_em_u():
+    from motor.escalas import pontuar
+    v68 = carregar_config(RAIZ / "config" / "v6.8.yaml")
+    esc = v68["blocos"]["B"]["indicadores"]["credito_privado"]["escala"]
+    assert pontuar(70, esc) == 100 and pontuar(180, esc) == 0 and 0 < pontuar(140, esc) < 100
+    from motor.motor import teto_por_blocos
+    res = {"F2": {"ajustado": 14.0, "cobertura": 0.6}}
+    idx, nota = teto_por_blocos(res, v68)
+    assert CLASSES[idx] == "Moderado" and "instituições" in nota
+    assert CLASSES[teto_por_blocos({"F2": {"ajustado": 30.0, "cobertura": 0.6}}, v68)[0]] == "Forte"   # sem teto

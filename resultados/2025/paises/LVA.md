@@ -1,12 +1,12 @@
-# Latvia — Análise de país (método v6.7)
+# Latvia — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 68,7/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 69,5/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 46,3 · máximo 78,6 (informativos)
+- Limites extremos: mínimo 47,8 · máximo 78,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 | B Preços, Moeda e Financeiro | 10,0% | 84,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,0 | 83% | `█████████████████░░░` |
 | C Fiscal | 15,0% | 82,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 82,0 | 83% | `████████████████░░░░` |
 | D Setor Externo | 18,0% | 33,6 | ×0,95 — deteriorando (-58,0 pontos) | 31,9 | 61% | `██████░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 85,5 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 85,5 | 52% | `█████████████████░░░` |
+| E Trabalho e Social | 18,0% | 88,3 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 88,3 | 60% | `██████████████████░░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 57% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 6,57 | 2025 | Observado | 68,6 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 8,62 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 9,12 | 2025 | Observado | 100,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,40 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

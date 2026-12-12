@@ -44,6 +44,7 @@ indicadores:
   dep_energia:          {fonte: wb, codigo: EG.IMP.CONS.ZS}
   # E — Trabalho e social
   desemprego:           {fonte: wb, codigo: SL.UEM.TOTL.ZS}
+  informalidade:        {fonte: wb, codigo: SL.EMP.VULN.ZS, tipo: substituicao, nota: "Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"}
   neet:                 {fonte: wb, codigo: SL.UEM.NEET.ZS}
   gini:                 {fonte: wb, codigo: SI.POV.GINI, escala: 0.01}
   pobreza_monetaria:    {fonte: wb, codigo: SI.POV.DDAY}

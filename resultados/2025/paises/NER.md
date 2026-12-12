@@ -1,12 +1,12 @@
-# Niger — Análise de país (método v6.7)
+# Niger — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio · Score: 51,4/100 · Fit share: 61% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio · Score: 49,4/100 · Fit share: 62% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
-- Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 31,6 · máximo 70,4 (informativos)
+- Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 31,6 · máximo 68,9 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 57,1 | ×1,00 — série de 5 anos em 2/8 indicadores — ×1,00 declarado | 57,1 | 35% ⚠ Parcial | `███████████░░░░░░░░░` |
 | C Fiscal | 15,0% | 45,9 | ×1,00 — estável (-3,5 pontos) | 45,9 | 75% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 73,4 | ×1,05 — melhorando (+28,9 pontos) | 77,1 | 69% | `███████████████░░░░░` |
-| E Trabalho e Social | 18,0% | 41,6 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 41,6 | 45% ⚠ Parcial | `████████░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 30,0 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 30,0 | 54% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 19,6 | ×1,05 — melhorando (+15,7 pontos) | 20,6 | 60% | `████░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×0,95 — deteriorando (-7,4 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 0,39 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 83,73 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 15,66 | 2022 | Observado | 62,3 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,33 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 60,50 | 2021 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

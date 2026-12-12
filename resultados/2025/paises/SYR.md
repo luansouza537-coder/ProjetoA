@@ -1,11 +1,11 @@
-# Syrian Arab Republic — Análise de país (método v6.7)
+# Syrian Arab Republic — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 48,9/100 · Fit share: 25% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 52,2/100 · Fit share: 26% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G)). Cenário central: 48,9. Cenário pessimista: 13,3. Cenário optimista: 88,1.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G)). Cenário central: 52,2. Cenário pessimista: 14,3. Cenário optimista: 87,6.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, 
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/8 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 15,0% | — | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 18,0% | 25,6 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 25,6 | 9% ⚠ Parcial | `█████░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 31,1 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 31,1 | 37% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 45,1 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 45,1 | 45% ⚠ Parcial | `█████████░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 28,8 | ×0,95 — deteriorando (-17,5 pontos) | 27,4 | 40% ⚠ Parcial | `█████░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 91,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,8 | 85% | `██████████████████░░` |
@@ -95,7 +95,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 13,57 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 38,86 | 2025 | Derivado (substituição) | 70,5 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | — | — | Excluído | — | 20% × 20% | Sem dados |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,26 | 2022 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 18,00 | 2022 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

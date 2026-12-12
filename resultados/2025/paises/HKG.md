@@ -1,22 +1,22 @@
-# Hong Kong SAR, China — Análise de país (método v6.7)
+# Hong Kong SAR, China — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P3 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 68,4/100 · Fit share: 59% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 66,7/100 · Fit share: 60% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 40,6 · máximo 81,3 (informativos)
+- Limites extremos: mínimo 40,6 · máximo 79,8 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 10,0% | 57,9 | ×1,05 — melhorando (+21,1 pontos) | 60,8 | 95% | `████████████░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 99,5 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,5 | 60% | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 74,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 74,5 | 60% | `███████████████░░░░░` |
 | C Fiscal | 15,0% | 53,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 53,9 | 83% | `███████████░░░░░░░░░` |
 | D Setor Externo | 18,0% | 82,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 82,7 | 58% | `█████████████████░░░` |
-| E Trabalho e Social | 18,0% | 100,0 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 100,0 | 23% ⚠ Parcial | `████████████████████` |
+| E Trabalho e Social | 18,0% | 100,0 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 100,0 | 32% ⚠ Parcial | `████████████████████` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 89,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 89,3 | 57% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -59,7 +59,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação núcleo e expectativas › Expectativas de inflação a 12 meses (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | REER — desvio absoluto vs média de 10 anos (%) | 7,41 | 2021 | Excluído | — | 10% | Fora da janela de idade (4 anos > 2) |
 | Taxa de juros real ex-post (p.p.) | 4,11 | 2025 | Derivado (substituição) | 97,2 | 10% | Banco Mundial WDI (FR.INR.RINR); Taxa de empréstimo real (deflator do PIB) em vez da taxa de política |
-| Crédito ao setor privado (% PIB) | 222,65 | 2025 | Observado | 100,0 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
+| Crédito ao setor privado (% PIB) | 222,65 | 2025 | Observado | 0,0 | 15% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
 | NPLs (% crédito) | 1,56 | 2025 | Observado | 100,0 | 15% | Banco Mundial WDI (FB.AST.NPER.ZS) |
 | EMP (dp) | — | — | Excluído | — | 20% | Sem dados |
 
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 2,80 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 5,76 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 5,95 | 2025 | Observado | 100,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

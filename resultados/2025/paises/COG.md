@@ -1,12 +1,12 @@
-# Congo, Rep. — Análise de país (método v6.7)
+# Congo, Rep. — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 47,9/100 · Fit share: 56% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 47,1/100 · Fit share: 57% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Frágil; faixa Frágil a Intermédio
-- Limites extremos: mínimo 27,3 · máximo 71,5 (informativos)
+- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 27,3 · máximo 70,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 40,0 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 40,0 | 50% | `████████░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 65,6 | ×1,00 — estável (-2,6 pontos) | 65,6 | 75% | `█████████████░░░░░░░` |
 | D Setor Externo | 18,0% | 58,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,3 | 52% | `████████████░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 18,4 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 18,4 | 35% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 18,4 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 18,4 | 43% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 12,1 | ×1,05 — melhorando (+11,6 pontos) | 12,7 | 47% ⚠ Parcial | `███░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 19,88 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 75,89 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 22,27 | 2009 | Excluído | — | 20% × 20% | Fora da janela de idade (16 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,49 | 2011 | Excluído | — | 15% × 40% | Fora da janela de idade (14 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 39,20 | 2011 | Excluído | — | 15% × 40% | Fora da janela de idade (14 anos > 5) |

@@ -1,12 +1,12 @@
-# Eswatini — Análise de país (método v6.7)
+# Eswatini — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio (1 veto macro) · Score: 61,0/100 · Fit share: 64% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio (1 veto macro) · Score: 62,2/100 · Fit share: 65% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 40,8 · máximo 75,4 (informativos)
+- Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 42,3 · máximo 75,4 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 45,1 | ×0,95 — deteriorando (-7,8 pontos) | 42,8 | 60% | `█████████░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 58,3 | ×0,95 — deteriorando (-30,9 pontos) | 55,4 | 75% | `███████████░░░░░░░░░` |
 | D Setor Externo | 18,0% | 81,0 | ×1,05 — melhorando (+7,4 pontos) | 85,1 | 83% | `█████████████████░░░` |
-| E Trabalho e Social | 18,0% | 22,0 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 22,0 | 38% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 38,0 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 38,0 | 46% ⚠ Parcial | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 53,8 | ×1,05 — melhorando (+21,7 pontos) | 56,5 | 60% | `███████████░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×0,95 — deteriorando (-19,9 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 91,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,0 | 85% | `██████████████████░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 34,20 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 28,38 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 36,47 | 2023 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,55 | 2016 | Excluído | — | 15% × 40% | Fora da janela de idade (9 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 44,50 | 2016 | Excluído | — | 15% × 40% | Fora da janela de idade (9 anos > 5) |

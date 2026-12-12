@@ -1,12 +1,12 @@
-# Guyana — Análise de país (método v6.7)
+# Guyana — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio (1 veto macro) · Score: 68,0/100 · Fit share: 60% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio (1 veto macro) · Score: 69,3/100 · Fit share: 61% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 41,9 · máximo 81,0 (informativos)
+- Limites extremos: mínimo 43,4 · máximo 81,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 54,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 54,5 | 55% | `███████████░░░░░░░░░` |
 | C Fiscal | 15,0% | 51,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 51,9 | 75% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 79,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 79,0 | 67% | `████████████████░░░░` |
-| E Trabalho e Social | 18,0% | 22,5 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 22,5 | 44% ⚠ Parcial | `█████░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 38,5 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 38,5 | 53% | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 99,2 | ×1,05 — melhorando (+31,4 pontos) | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 49,2 | ×1,00 — estável (+4,3 pontos) | 49,2 | 57% | `██████████░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 98,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 98,7 | 85% | `████████████████████` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 11,96 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 25,34 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 31,31 | 2024 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

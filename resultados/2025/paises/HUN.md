@@ -1,12 +1,12 @@
-# Hungary — Análise de país (método v6.7)
+# Hungary — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 65,3/100 · Fit share: 63% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 66,0/100 · Fit share: 64% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 41,1 · máximo 77,4 (informativos)
+- Limites extremos: mínimo 42,6 · máximo 77,4 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 91,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,8 | 70% | `██████████████████░░` |
 | C Fiscal | 15,0% | 65,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 65,4 | 83% | `█████████████░░░░░░░` |
 | D Setor Externo | 18,0% | 50,6 | ×0,95 — deteriorando (-33,5 pontos) | 48,1 | 58% | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 98,0 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 98,0 | 39% ⚠ Parcial | `████████████████████` |
+| E Trabalho e Social | 18,0% | 98,0 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 98,0 | 47% ⚠ Parcial | `████████████████████` |
 | F1 Capacidade Estatal | 7,0% | 91,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,7 | 60% | `██████████████████░░` |
 | F2 Qualidade Institucional | 7,0% | 90,8 | ×0,95 — deteriorando (-10,7 pontos) | 86,3 | 57% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 18,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 18,7 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 4,52 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 7,83 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 9,55 | 2025 | Observado | 100,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,31 | 2017 | Excluído | — | 15% × 40% | Fora da janela de idade (8 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,90 | 2017 | Excluído | — | 15% × 40% | Fora da janela de idade (8 anos > 5) |

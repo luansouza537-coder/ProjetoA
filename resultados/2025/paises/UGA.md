@@ -1,12 +1,12 @@
-# Uganda — Análise de país (método v6.7)
+# Uganda — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio · Score: 48,3/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio · Score: 46,5/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
-- Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 32,1 · máximo 65,7 (informativos)
+- Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 32,1 · máximo 64,2 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 69,5 | ×0,95 — deteriorando (-6,3 pontos) | 66,1 | 60% | `█████████████░░░░░░░` |
 | C Fiscal | 15,0% | 16,8 | ×1,00 — estável (-4,6 pontos) | 16,8 | 75% | `███░░░░░░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 54,9 | ×1,05 — melhorando (+24,4 pontos) | 57,6 | 83% | `████████████░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 45,4 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 45,4 | 45% ⚠ Parcial | `█████████░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 33,2 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 33,2 | 54% | `███████░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 41,5 | ×1,05 — melhorando (+28,2 pontos) | 43,6 | 60% | `█████████░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,2 | ×1,00 — estável (-3,6 pontos) | 0,2 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 2,75 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 74,39 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 13,77 | 2021 | Observado | 74,9 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,38 | 2023 | Observado | 68,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 54,40 | 2023 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

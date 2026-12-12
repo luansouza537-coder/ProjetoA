@@ -1,12 +1,12 @@
-# Russian Federation — Análise de país (método v6.7)
+# Russian Federation — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Crítico (2+ vetos) · Score: 69,3/100 · Fit share: 66% · Vetos: 0 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v6.8 · Classificação: Crítico (2+ vetos) · Score: 69,9/100 · Fit share: 67% · Vetos: 0 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Crítico; faixa Crítico a Crítico
-- Limites extremos: mínimo 46,3 · máximo 80,0 (informativos)
+- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 47,9 · máximo 80,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 61,4 | ×1,05 — melhorando (+5,3 pontos) | 64,4 | 55% | `█████████████░░░░░░░` |
 | C Fiscal | 15,0% | 78,6 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,6 | 83% | `████████████████░░░░` |
 | D Setor Externo | 18,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 72% | `████████████████████` |
-| E Trabalho e Social | 18,0% | 95,8 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 95,8 | 52% | `███████████████████░` |
+| E Trabalho e Social | 18,0% | 95,8 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 95,8 | 60% | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 67,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 67,5 | 60% | `█████████████░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×0,95 — deteriorando (-5,2 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 19,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 19,5 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -98,7 +98,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 2,13 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 4,93 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 6,68 | 2025 | Observado | 100,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,33 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,10 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

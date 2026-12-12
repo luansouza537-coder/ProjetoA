@@ -1,12 +1,12 @@
-# Guatemala — Análise de país (método v6.7)
+# Guatemala — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 68,1/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 67,6/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 47,1 · máximo 78,8 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 48,3 · máximo 78,5 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 79,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 79,9 | 60% | `████████████████░░░░` |
 | C Fiscal | 15,0% | 67,1 | ×1,05 — melhorando (+31,1 pontos) | 70,5 | 83% | `██████████████░░░░░░` |
 | D Setor Externo | 18,0% | 76,5 | ×1,05 — melhorando (+15,3 pontos) | 80,3 | 83% | `████████████████░░░░` |
-| E Trabalho e Social | 18,0% | 39,8 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 39,8 | 52% | `████████░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 40,7 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 40,7 | 60% | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 57,6 | ×1,05 — melhorando (+25,3 pontos) | 60,5 | 60% | `████████████░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 13,2 | ×1,05 — melhorando (+6,2 pontos) | 13,8 | 57% | `███░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 2,60 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 36,16 | 2025 | Derivado (substituição) | 79,5 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 22,25 | 2025 | Observado | 18,3 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,45 | 2023 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 9,70 | 2023 | Observado | 3,8 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

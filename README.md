@@ -1,10 +1,11 @@
-# Sistema de Análise de País — v6.7
+# Sistema de Análise de País — v6.8
 
 Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, fit share e classificação. Inclui um motor de cálculo em Python.
 
 | Pasta | Conteúdo |
 |---|---|
 | `docs/` | Documento do método v6.7 (`.md`, `.pdf`, `.html`) |
+| `config/v6.8.yaml` | Versão oficial: v6.7 + teto institucional, crédito em U e informalidade (ver `docs/alteracoes_v6.8.md`) |
 | `config/v6.7.yaml` | Todas as regras numéricas da v6.7 (pesos, thresholds, perfis, vetos, janelas) |
 | `config/v7.1-rascunho.yaml` | v7 corrigida pelo backtest (F2 no score, G como sinal de longo prazo, veto de boom de crédito) |
 | `config/v7-rascunho.yaml` | Proposta v7: herda a v6.7 e liga as decisões estruturais (dois scores, teto por bloco crítico, novos vetos e indicadores, Monte Carlo) |

@@ -1,9 +1,9 @@
-# Sint Maarten (Dutch part) — Análise de país (método v6.7)
+# Sint Maarten (Dutch part) — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 41,6/100 · Fit share: 14% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 41,6/100 · Fit share: 14% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
 Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (blocos com dados: G)). Cenário central: 41,6. Cenário pessimista: 5,6. Cenário optimista: 92,1.
 

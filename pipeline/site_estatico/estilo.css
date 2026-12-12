@@ -159,6 +159,7 @@ nav a[aria-current="page"] { background: var(--acento-2); color: var(--acento); 
 .pais-topo { display: flex; align-items: center; gap: 28px; margin: 18px 0 8px; flex-wrap: wrap; }
 .nota-grande { font-size: 4rem; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
 .pais-classe p { margin: 8px 0 0; }
+.fronteira { background: var(--medio-f); border-radius: 10px; padding: 8px 14px; font-size: .95rem; max-width: 72ch; }
 .resumo { font-size: 1.15rem; line-height: 1.65; max-width: 72ch; background: var(--cartao); border: 1px solid var(--linha);
   border-left: 5px solid var(--acento); border-radius: 12px; padding: 16px 20px; }
 .avisos { background: var(--medio-f); border-radius: 12px; padding: 2px 20px 8px; margin-top: 16px; }

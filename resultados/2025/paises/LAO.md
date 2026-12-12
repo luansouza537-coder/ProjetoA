@@ -1,12 +1,12 @@
-# Lao PDR — Análise de país (método v6.7)
+# Lao PDR — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio (1 veto macro) · Score: 62,2/100 · Fit share: 60% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio (1 veto macro) · Score: 60,1/100 · Fit share: 61% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 38,1 · máximo 77,3 (informativos)
+- Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 38,1 · máximo 75,8 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 46,0 | ×1,00 — série de 5 anos em 1/8 indicadores — ×1,00 declarado | 46,0 | 20% ⚠ Parcial | `█████████░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 56,7 | ×1,05 — melhorando (+26,1 pontos) | 59,6 | 75% | `████████████░░░░░░░░` |
 | D Setor Externo | 18,0% | 69,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 69,8 | 75% | `██████████████░░░░░░` |
-| E Trabalho e Social | 18,0% | 45,4 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 45,4 | 57% | `█████████░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 36,5 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 36,5 | 65% | `███████░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 56,4 | ×1,05 — melhorando (+32,3 pontos) | 59,2 | 60% | `████████████░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 16,3 | ×1,00 — estável (+1,3 pontos) | 16,3 | 57% | `███░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 1,19 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 76,38 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 22,51 | 2022 | Observado | 16,6 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,35 | 2024 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 7,10 | 2024 | Observado | 36,2 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

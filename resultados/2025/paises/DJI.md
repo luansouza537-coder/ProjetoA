@@ -1,12 +1,12 @@
-# Djibouti — Análise de país (método v6.7)
+# Djibouti — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Intermédio (1 veto macro) · Score: 66,0/100 · Fit share: 60% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Intermédio (1 veto macro) · Score: 67,0/100 · Fit share: 61% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 40,6 · máximo 79,9 (informativos)
+- Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 42,1 · máximo 79,9 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 77,7 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 77,7 | 50% | `████████████████░░░░` |
 | C Fiscal | 15,0% | 76,2 | ×1,00 — estável (+1,7 pontos) | 76,2 | 75% | `███████████████░░░░░` |
 | D Setor Externo | 18,0% | 66,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 66,7 | 74% | `█████████████░░░░░░░` |
-| E Trabalho e Social | 18,0% | 9,6 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 9,6 | 28% ⚠ Parcial | `██░░░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 32,2 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 32,2 | 37% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 47,8 | ×1,05 — melhorando (+7,6 pontos) | 50,2 | 60% | `██████████░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 95,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 95,1 | 85% | `███████████████████░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 26,02 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 30,29 | 2025 | Derivado (substituição) | 99,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 44,02 | 2025 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,42 | 2017 | Excluído | — | 15% × 40% | Fora da janela de idade (8 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 25,40 | 2017 | Excluído | — | 15% × 40% | Fora da janela de idade (8 anos > 5) |

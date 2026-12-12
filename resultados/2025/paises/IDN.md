@@ -1,12 +1,12 @@
-# Indonesia — Análise de país (método v6.7)
+# Indonesia — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Forte · Score: 83,4/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Forte · Score: 82,4/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 57,4 · máximo 88,7 (informativos)
+- Limites extremos: mínimo 57,9 · máximo 87,7 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 87,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 87,1 | 60% | `█████████████████░░░` |
 | C Fiscal | 15,0% | 58,0 | ×1,05 — melhorando (+22,6 pontos) | 60,9 | 83% | `████████████░░░░░░░░` |
 | D Setor Externo | 18,0% | 93,8 | ×1,05 — melhorando (+38,2 pontos) | 98,5 | 83% | `████████████████████` |
-| E Trabalho e Social | 18,0% | 77,4 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 77,4 | 52% | `███████████████░░░░░` |
+| E Trabalho e Social | 18,0% | 72,0 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 72,0 | 60% | `██████████████░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 45,9 | ×0,95 — deteriorando (-10,8 pontos) | 43,6 | 57% | `█████████░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 96,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,8 | 85% | `███████████████████░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 3,24 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 49,96 | 2025 | Derivado (substituição) | 33,5 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 21,57 | 2023 | Observado | 22,9 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2025 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 3,70 | 2025 | Observado | 78,8 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

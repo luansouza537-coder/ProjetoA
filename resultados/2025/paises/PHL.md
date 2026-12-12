@@ -1,12 +1,12 @@
-# Philippines — Análise de país (método v6.7)
+# Philippines — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 73,6/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 74,1/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 51,4 · máximo 81,2 (informativos)
+- Limites extremos: mínimo 53,1 · máximo 81,8 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 60% | `████████████████████` |
 | C Fiscal | 15,0% | 58,4 | ×0,95 — deteriorando (-9,2 pontos) | 55,5 | 83% | `███████████░░░░░░░░░` |
 | D Setor Externo | 18,0% | 64,7 | ×0,95 — deteriorando (-36,4 pontos) | 61,5 | 83% | `████████████░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 68,1 | ×1,00 — série de 5 anos em 8/18 indicadores — ×1,00 declarado | 68,1 | 57% | `██████████████░░░░░░` |
+| E Trabalho e Social | 18,0% | 68,4 | ×1,05 — melhorando (+24,2 pontos) | 71,8 | 65% | `██████████████░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 99,3 | ×1,05 — melhorando (+53,2 pontos) | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 30,9 | ×1,05 — melhorando (+9,6 pontos) | 32,5 | 57% | `██████░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 85% | `████████████████████` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 2,23 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 33,62 | 2025 | Derivado (substituição) | 87,9 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 16,46 | 2024 | Observado | 56,9 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,39 | 2023 | Observado | 57,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 5,30 | 2023 | Observado | 58,8 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

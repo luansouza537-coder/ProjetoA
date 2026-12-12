@@ -31,6 +31,7 @@ jobs:
       - name: Backtest
         run: |
           python -m pipeline backtest --config config/v6.7.yaml
+          python -m pipeline backtest --config config/v6.8.yaml
           python -m pipeline backtest --config config/v7.1-rascunho.yaml
       - name: Testes
         run: python -m pytest -q

@@ -1,12 +1,12 @@
-# Bahrain — Análise de país (método v6.7)
+# Bahrain — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Crítico (2+ vetos) · Score: 71,3/100 · Fit share: 56% · Vetos: 2 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v6.8 · Classificação: Crítico (2+ vetos) · Score: 71,9/100 · Fit share: 58% · Vetos: 2 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico
-- Limites extremos: mínimo 40,6 · máximo 84,0 (informativos)
+- Limites extremos: mínimo 42,1 · máximo 84,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/8 indicadores — ×1,00 declarado | 100,0 | 30% ⚠ Parcial | `████████████████████` |
 | C Fiscal | 15,0% | 0,1 | ×0,95 — deteriorando (-5,6 pontos) | 0,1 | 83% | `░░░░░░░░░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 71,7 | ×1,05 — melhorando (+66,7 pontos) | 75,3 | 49% ⚠ Parcial | `███████████████░░░░░` |
-| E Trabalho e Social | 18,0% | 92,6 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 92,6 | 35% ⚠ Parcial | `███████████████████░` |
+| E Trabalho e Social | 18,0% | 92,6 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 92,6 | 43% ⚠ Parcial | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 67,9 | ×1,05 — melhorando (+13,7 pontos) | 71,3 | 57% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 85% | `████████████████████` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 1,10 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 0,75 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | — | — | Excluído | — | 20% × 20% | Sem dados |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

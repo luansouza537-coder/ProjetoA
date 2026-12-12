@@ -1,12 +1,12 @@
-# Lesotho — Análise de país (método v6.7)
+# Lesotho — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 61,7/100 · Fit share: 64% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 62,6/100 · Fit share: 65% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 40,6 · máximo 76,5 (informativos)
+- Limites extremos: mínimo 41,9 · máximo 76,3 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 78,5 | ×1,05 — melhorando (+18,4 pontos) | 82,4 | 70% | `████████████████░░░░` |
 | C Fiscal | 15,0% | 80,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 80,8 | 75% | `████████████████░░░░` |
 | D Setor Externo | 18,0% | 64,1 | ×1,05 — melhorando (+40,5 pontos) | 67,3 | 74% | `█████████████░░░░░░░` |
-| E Trabalho e Social | 18,0% | 21,9 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 21,9 | 38% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 36,5 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 36,5 | 46% ⚠ Parcial | `███████░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 20,7 | ×1,05 — melhorando (+9,1 pontos) | 21,7 | 60% | `████░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 37,2 | ×1,00 — estável (+1,6 pontos) | 37,2 | 57% | `███████░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 93,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 93,2 | 85% | `███████████████████░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 16,32 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 32,64 | 2025 | Derivado (substituição) | 91,2 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 37,98 | 2024 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,45 | 2017 | Excluído | — | 15% × 40% | Fora da janela de idade (8 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 41,90 | 2017 | Excluído | — | 15% × 40% | Fora da janela de idade (8 anos > 5) |

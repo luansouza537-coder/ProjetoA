@@ -1,11 +1,11 @@
-# Bahamas, The — Análise de país (método v6.7)
+# Bahamas, The — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 59,3/100 · Fit share: 54% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 61,4/100 · Fit share: 56% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, C, F2, G)). Cenário central: 59,3. Cenário pessimista: 33,3. Cenário optimista: 78,4.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, C, F2, G)). Cenário central: 61,4. Cenário pessimista: 34,8. Cenário optimista: 78,4.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, C
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 100,0 | 40% ⚠ Parcial | `████████████████████` |
 | C Fiscal | 15,0% | 44,1 | ×1,05 — melhorando (+19,8 pontos) | 46,3 | 83% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 30,4 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 30,4 | 49% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 45,5 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 45,5 | 24% ⚠ Parcial | `█████████░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 69,5 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 69,5 | 33% ⚠ Parcial | `██████████████░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 98,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 98,9 | 47% ⚠ Parcial | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 93,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 93,9 | 57% | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 28,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 28,9 | 85% | `██████░░░░░░░░░░░░░░` |
@@ -95,7 +95,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 9,21 | 2025 | Observado | 15,9 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 15,94 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | — | — | Excluído | — | 20% × 20% | Sem dados |
 | Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |

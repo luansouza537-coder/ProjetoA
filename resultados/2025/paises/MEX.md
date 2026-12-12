@@ -1,12 +1,12 @@
-# Mexico — Análise de país (método v6.7)
+# Mexico — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 71,9/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 72,2/100 · Fit share: 71% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
-- Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 50,7 · máximo 79,6 (informativos)
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 52,2 · máximo 79,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 94,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,1 | 70% | `███████████████████░` |
 | C Fiscal | 15,0% | 67,0 | ×1,00 — estável (-4,8 pontos) | 67,0 | 83% | `█████████████░░░░░░░` |
 | D Setor Externo | 18,0% | 79,4 | ×1,00 — estável (-1,4 pontos) | 79,4 | 83% | `████████████████░░░░` |
-| E Trabalho e Social | 18,0% | 72,2 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 72,2 | 57% | `██████████████░░░░░░` |
+| E Trabalho e Social | 18,0% | 73,8 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 73,8 | 65% | `███████████████░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 68,0 | ×0,95 — deteriorando (-6,1 pontos) | 64,6 | 60% | `█████████████░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 12,5 | ×0,95 — deteriorando (-8,2 pontos) | 11,9 | 57% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 91,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,1 | 85% | `██████████████████░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 2,67 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 25,31 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 16,18 | 2025 | Observado | 58,8 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,43 | 2024 | Observado | 24,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 1,60 | 2024 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

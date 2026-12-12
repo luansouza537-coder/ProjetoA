@@ -1,16 +1,16 @@
-# Myanmar — Análise de país (método v6.7)
+# Myanmar — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v6.7 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 54,6/100 · Fit share: 50% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
-- Não funcional: **Método: v6.7 · Classificação: Frágil (Estado não funcional) · Score: 54,6/100 · Fit share: 50% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+- Funcional: **Método: v6.8 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 52,2/100 · Fit share: 52% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+- Não funcional: **Método: v6.8 · Classificação: Frágil (Estado não funcional) · Score: 52,2/100 · Fit share: 52% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Frágil; faixa Frágil a Intermédio
-- Classe central: Frágil; faixa Frágil a Frágil
-- Limites extremos: mínimo 27,5 · máximo 76,9 (informativos)
+- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (instituições: F2 < 25)
+- Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 27,5 · máximo 75,4 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 1/8 indicadores — ×1,00 declarado | 0,0 | 20% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 46,9 | ×1,05 — melhorando (+22,4 pontos) | 49,2 | 75% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 100,0 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 100,0 | 44% ⚠ Parcial | `████████████████████` |
-| E Trabalho e Social | 18,0% | 49,6 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 49,6 | 33% ⚠ Parcial | `██████████░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 33,8 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 33,8 | 41% ⚠ Parcial | `███████░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 37,5 | ×1,05 — melhorando (+7,9 pontos) | 39,4 | 55% | `████████░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 96,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,9 | 85% | `███████████████████░` |
@@ -102,7 +102,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 3,05 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 62,89 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 15,02 | 2020 | Observado | 66,5 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,31 | 2017 | Excluído | — | 15% × 40% | Fora da janela de idade (8 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 10,30 | 2017 | Excluído | — | 15% × 40% | Fora da janela de idade (8 anos > 5) |

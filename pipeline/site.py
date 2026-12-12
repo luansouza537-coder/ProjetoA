@@ -81,6 +81,7 @@ INDIC = {
     "dep_energia": ("Energia importada", "{v}% do consumo", 0),
     "desemprego": ("Desemprego", "{v}%", 1),
     "neet": ("Jovens sem estudar nem trabalhar", "{v}%", 1),
+    "informalidade": ("Emprego precário (por conta própria ou familiar)", "{v}% dos empregos", 0),
     "gini": ("Desigualdade de rendimentos (Gini, 0 a 1)", "{v}", 2),
     "pobreza_monetaria": ("Pobreza extrema", "{v}% da população", 1),
     "mortalidade_infantil": ("Mortalidade infantil", "{v} por mil nascimentos", 1),
@@ -521,6 +522,15 @@ def resumo_texto(l, r, hist) -> str:
     else:
         partes.append(f"{nome} tem nota <strong>{_n(l['score'], 0)}</strong> em 100 e está na classe <strong>{cls}</strong>. "
                       + CLASSE_TXT[cls])
+    c0 = (r.get("classificacao") or [{}])[0]
+    if c0 and c0.get("base") and c0["base"] != c0.get("final"):
+        motivo = []
+        if c0.get("apos_teto") != c0["base"]:
+            motivo.append("as instituições muito fracas (nota abaixo de 25) limitam a classe" if "instituições" in (c0.get("teto") or "")
+                          else "uma área em situação crítica limita a classe")
+        if c0.get("apos_teto") != c0["final"]:
+            motivo.append("os alertas graves descritos abaixo baixam a classe")
+        partes.append(f"Pela nota seria {c0['base']}, mas {' e '.join(motivo)}.")
     if fortes:
         partes.append(f"Destaca-se em {_lista_pt(fortes)}.")
     if fracos:
@@ -534,6 +544,30 @@ def resumo_texto(l, r, hist) -> str:
         else:
             partes.append(f"Em {a} a nota era {_n(s, 0)}: está praticamente igual.")
     return " ".join(partes)
+
+
+LIMITES = [(75, "Moderado", "Forte"), (55, "Intermédio", "Moderado"), (40, "Frágil", "Intermédio"), (25, "Crítico", "Frágil")]
+IMPORTANTES = {"gini": "desigualdade", "pobreza_monetaria": "pobreza", "informalidade": "emprego precário",
+               "divida_publica": "dívida pública", "inflacao_ipc": "inflação", "saldo_fiscal": "saldo do orçamento",
+               "reservas_meses": "reservas", "desemprego": "desemprego"}
+
+
+def fronteira(score: float, classe: str, margem: float = 2.5, pode_subir: bool = True) -> str:
+    """Texto quando a nota está a menos de `margem` pontos do corte entre duas classes."""
+    if " / " in classe:
+        return ""
+    for corte, baixo, alto in LIMITES:
+        if score < corte and not pode_subir:
+            continue
+        if abs(score - corte) < margem:
+            return (f"No limite entre {baixo} e {alto}: a nota ({_n(score)}) está a menos de {_n(margem)} pontos do "
+                    f"corte ({corte}). Pequenas mudanças nos dados podem mudar a classe.")
+    return ""
+
+
+def faltas_importantes(r) -> list[str]:
+    ok = {f.id for bl in r["blocos"] for ln in bl.linhas for f in ln.folhas if f.estado in ("ok", "na")}
+    return [nome for k, nome in IMPORTANTES.items() if k not in ok]
 
 
 def cartao_area(bid, bl, res, folhas) -> str:
@@ -578,10 +612,14 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend) -> str:
     vetos = [v for v in r["vetos"] if v["estado"] == "acionado"]
     alertas = [v for v in r["vetos"] if v["alerta"] and v["estado"] != "acionado"]
     fs = r["fit_share"]
-    qual = "alta" if fs >= 65 else "média" if fs >= 55 else "baixa"
+    qual = "boa" if fs >= 65 else "razoável" if fs >= 55 else "limitada"
+    c0 = (r.get("classificacao") or [{}])[0]
+    limite = (fronteira(score, l["classe_final"], pode_subir=not c0.get("teto"))
+              if c0.get("base") == c0.get("final") else "")
     topo = (f'<div class="pais-topo"><div class="pais-nota"><div class="nota-grande">{_n(score, 0)}</div>'
             f'<div class="menor">nota em 100</div></div><div class="pais-classe">{selo(l["classe_final"], True)}'
-            f'<p class="menor">{l["pos"]}.º de {l["_total"]} países</p></div></div>')
+            f'<p class="menor">{l["pos"]}.º de {l["_total"]} países</p></div></div>'
+            + (f'<p class="fronteira">↔ {limite}</p>' if limite else ""))
     resumo = f'<p class="resumo">{resumo_texto(l, r, hist)}</p>'
     avisos = ""
     if vetos or alertas:
@@ -609,9 +647,12 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend) -> str:
     hist_html = grafico_historico(hist)
     evol = (f"<h2>Evolução da nota</h2><p class=\"menor\">Nota calculada para cada ano com os dados disponíveis "
             f"nesse ano.</p>{hist_html}") if hist_html else ""
-    qualidade = (f'<h2>Qualidade dos dados: {qual}</h2><p>Usámos dados para {_n(fs, 0)}% do que o método avalia. '
-                 "O resto são indicadores ainda não automáticos ou sem dados recentes para este país. "
-                 "Quanto mais alta esta percentagem, mais completa é a fotografia.</p>")
+    qualidade = (f'<h2>Dados disponíveis: {qual}</h2><p>Usámos dados para {_n(fs, 0)}% do que o método avalia '
+                 "(nenhum país passa de 70%, porque cerca de um terço dos indicadores ainda não é automático). "
+                 "O resto são indicadores por automatizar ou sem dados recentes para este país. "
+                 "Quanto mais baixa esta percentagem, mais a nota deve ser lida com cautela.</p>"
+                 + (f"<p><strong>Faltam dados importantes:</strong> {_lista_pt(faltas)}. Quando faltam, a nota usa só o "
+                    "que existe — e o que falta costuma ser o que está pior.</p>" if (faltas := faltas_importantes(r)) else ""))
     tecnico = (f'<details class="tecnico"><summary>Ver detalhes técnicos (todos os indicadores, fontes e anos)</summary>'
                f'{md_para_html(md, saltar_titulo=True)}</details>')
     corpo = (cab + topo + resumo + avisos + f'<h2>As áreas, uma a uma</h2><div class="areas-ficha">{areas}</div>'
@@ -622,7 +663,8 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend) -> str:
 
 # ---------------------------------------------------------------- método e validação
 
-def pagina_metodo(cfg, versao) -> str:
+def pagina_metodo(cfg, versao, versao_doc=None) -> str:
+    versao_doc = versao_doc or versao
     pesos = "".join(
         f'<tr><td>{AREAS[b][1]} {AREAS[b][0]}</td><td>{AREAS[b][2]}</td><td class="num">{_n(v["peso"], 0)}%</td></tr>'
         for b, v in cfg["blocos"].items() if b in AREAS)
@@ -658,6 +700,12 @@ quanto do método ficou coberto.</li>
 <li><strong>Cada país é comparado com o que faz sentido.</strong> Por exemplo, o limite de dívida pública segura é
 diferente para países ricos e para países em desenvolvimento.</li>
 <li><strong>Sem dados em pelo menos 5 áreas, não há nota.</strong> Preferimos não dar nota a dar uma nota errada.</li>
+<li><strong>Instituições muito fracas limitam a classe.</strong> Se a área «Instituições e democracia» tiver nota
+abaixo de 25, o país não passa de Moderado, por melhor que esteja a economia.</li>
+<li><strong>Crédito a mais também conta como risco.</strong> Crédito a famílias e empresas até 100% do PIB é sinal
+de um sistema financeiro desenvolvido; muito acima disso, é endividamento excessivo.</li>
+<li><strong>Desemprego baixo não chega.</strong> Onde muita gente trabalha por conta própria ou sem contrato, o
+desemprego oficial é enganador — por isso também medimos o emprego precário.</li>
 </ul>
 <h2>Limites</h2>
 <p>Os resultados são automáticos. Cerca de um terço dos indicadores do método completo (por exemplo, liberdade de
@@ -665,8 +713,9 @@ imprensa ou concentração das exportações) ainda não está incluído. A nota
 investimento.</p>
 <h2>Documentação completa</h2>
 <ul>
-<li><a href="metodo/Sistema_de_Analise_de_Pais_v{versao}.html">Documento do método v{versao}</a>
-(<a href="metodo/Sistema_de_Analise_de_Pais_v{versao}.pdf">PDF</a>) — para quem quer todos os detalhes.</li>
+<li><a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.html">Documento do método v{versao_doc}</a>
+(<a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.pdf">PDF</a>) — para quem quer todos os detalhes.
+{"" if versao_doc == versao else f"O site usa a versão {versao}, que acrescenta ao documento as alterações descritas acima em «Regras de justiça»."}</li>
 <li><a href="validacao.html">O método é fiável?</a> — o teste com 20 anos de dados.</li>
 </ul>
 </section>
@@ -771,8 +820,10 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     versao = re.search(r"método v([\w.\-]+)\)", primeiro).group(1)
     cfg = carregar_config(config or raiz / "config" / f"v{versao}.yaml")
     med_reg, med_rend = medias(linhas, "regiao_pt"), medias(linhas, "rend_pt")
-    p67 = res / "backtest" / "v6.7" / "painel.csv"
-    taxas = _taxas(p67) if p67.exists() else None
+    p_of = res / "backtest" / f"v{versao}" / "painel.csv"
+    if not p_of.exists():
+        p_of = res / "backtest" / "v6.7" / "painel.csv"
+    taxas = _taxas(p_of) if p_of.exists() else None
 
     saida = raiz / "site"
     if saida.exists():
@@ -785,7 +836,9 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     (saida / "index.html").write_text(pagina_inicio(raiz, linhas, ok, ano, taxas), encoding="utf-8")
     (saida / "explorar.html").write_text(pagina_explorar(linhas, ano), encoding="utf-8")
     (saida / "comparar.html").write_text(pagina_comparar(linhas), encoding="utf-8")
-    (saida / "metodo.html").write_text(pagina_metodo(cfg, versao), encoding="utf-8")
+    docs = sorted((raiz / "docs").glob("Sistema_de_Analise_de_Pais_v*.pdf"))
+    versao_doc = re.search(r"_v([\d.]+)\.pdf$", docs[-1].name).group(1) if docs else versao
+    (saida / "metodo.html").write_text(pagina_metodo(cfg, versao, versao_doc), encoding="utf-8")
     (saida / "validacao.html").write_text(pagina_validacao(raiz, taxas), encoding="utf-8")
     auto = raiz / "dados" / "auto" / str(ano)
     for l in linhas:
@@ -803,7 +856,7 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
                          f'<article class="relatorio">{md_para_html((v / "backtest.md").read_text(encoding="utf-8"))}</article></section>')
                 (saida / "backtest" / f"{v.name}.html").write_text(
                     pagina(f"Relatório técnico do backtest — {v.name}", corpo, raiz="../"), encoding="utf-8")
-    for f in (raiz / "docs").glob(f"Sistema_de_Analise_de_Pais_v{versao}.*"):
+    for f in (raiz / "docs").glob("Sistema_de_Analise_de_Pais_v*.*"):
         if f.suffix in (".html", ".pdf"):
             shutil.copy(f, saida / "metodo" / f.name)
     if (raiz / "docs" / "estilo.css").exists():

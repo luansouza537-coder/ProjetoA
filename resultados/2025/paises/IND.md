@@ -1,12 +1,12 @@
-# India — Análise de país (método v6.7)
+# India — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 72,3/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v6.8 · Classificação: Moderado · Score: 70,7/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 49,5 · máximo 80,7 (informativos)
+- Limites extremos: mínimo 49,5 · máximo 79,2 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 3/8 indicadores — ×1,00 declarado | 100,0 | 50% | `████████████████████` |
 | C Fiscal | 15,0% | 31,9 | ×1,05 — melhorando (+19,6 pontos) | 33,5 | 83% | `███████░░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 88,0 | ×0,95 — deteriorando (-11,8 pontos) | 83,6 | 83% | `█████████████████░░░` |
-| E Trabalho e Social | 18,0% | 60,1 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 60,1 | 57% | `████████████░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 51,9 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 51,9 | 65% | `██████████░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 93,5 | ×1,05 — melhorando (+42,9 pontos) | 98,1 | 60% | `████████████████████` |
 | F2 Qualidade Institucional | 7,0% | 51,3 | ×1,00 — estável (-2,9 pontos) | 51,3 | 57% | `██████████░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 97,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 97,8 | 85% | `████████████████████` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 4,22 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 71,58 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 25,55 | 2025 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,23 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 2,60 | 2023 | Observado | 92,5 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

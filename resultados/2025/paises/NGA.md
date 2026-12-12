@@ -1,16 +1,16 @@
-# Nigeria — Análise de país (método v6.7)
+# Nigeria — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v6.7 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 50,1/100 · Fit share: 64% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
-- Não funcional: **Método: v6.7 · Classificação: Frágil (Estado não funcional) · Score: 50,1/100 · Fit share: 64% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+- Funcional: **Método: v6.8 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 48,0/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+- Não funcional: **Método: v6.8 · Classificação: Frágil (Estado não funcional) · Score: 48,0/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Frágil; faixa Frágil a Intermédio
-- Classe central: Frágil; faixa Frágil a Frágil
-- Limites extremos: mínimo 32,5 · máximo 67,7 (informativos)
+- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (instituições: F2 < 25)
+- Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 32,5 · máximo 66,2 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | B Preços, Moeda e Financeiro | 10,0% | 14,2 | ×0,95 — deteriorando (-30,0 pontos) | 13,5 | 70% | `███░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 54,5 | ×1,05 — melhorando (+10,2 pontos) | 57,3 | 75% | `███████████░░░░░░░░░` |
 | D Setor Externo | 18,0% | 77,8 | ×1,00 — estável (-2,6 pontos) | 77,8 | 75% | `████████████████░░░░` |
-| E Trabalho e Social | 18,0% | 41,0 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 41,0 | 51% | `████████░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 29,2 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 29,2 | 59% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 23,1 | ×1,05 — melhorando (+8,8 pontos) | 24,2 | 60% | `█████░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 1,9 | ×1,00 — estável (+1,5 pontos) | 1,9 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -102,7 +102,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 3,06 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 66,48 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 11,91 | 2024 | Observado | 87,3 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2022 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 41,80 | 2022 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

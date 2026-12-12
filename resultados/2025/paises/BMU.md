@@ -1,9 +1,9 @@
-# Bermuda — Análise de país (método v6.7)
+# Bermuda — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 48,0/100 · Fit share: 25% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 48,0/100 · Fit share: 25% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, G)). Cenário central: 48,0. Cenário pessimista: 11,7. Cenário optimista: 87,4.
 

@@ -1,9 +1,9 @@
-# American Samoa — Análise de país (método v6.7)
+# American Samoa — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 83,3/100 · Fit share: 15% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v6.8 · Classificação: Indeterminada — dados insuficientes · Score: 83,3/100 · Fit share: 15% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
 Classificação indeterminada (fit share 15% < 20%; cobertura mínima falhada (blocos com dados: F2, G)). Cenário central: 83,3. Cenário pessimista: 12,0. Cenário optimista: 97,6.
 

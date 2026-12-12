@@ -1,12 +1,12 @@
-# Angola — Análise de país (método v6.7)
+# Angola — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Frágil · Score: 37,3/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Frágil · Score: 36,8/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
-- Classe central: Frágil; faixa Crítico a Intermédio
-- Limites extremos: mínimo 25,5 · máximo 57,9 (informativos)
+- Classe central: Frágil; faixa Crítico a Intermédio — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 25,5 · máximo 56,4 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 11,5 | ×0,95 — deteriorando (-7,8 pontos) | 10,9 | 60% | `██░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 15,0% | 30,1 | ×0,95 — deteriorando (-16,3 pontos) | 28,6 | 83% | `██████░░░░░░░░░░░░░░` |
 | D Setor Externo | 18,0% | 66,1 | ×1,05 — melhorando (+19,1 pontos) | 69,5 | 83% | `██████████████░░░░░░` |
-| E Trabalho e Social | 18,0% | 13,7 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 13,7 | 44% ⚠ Parcial | `███░░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 13,7 | ×1,00 — série de 5 anos em 5/18 indicadores — ×1,00 declarado | 13,7 | 53% | `███░░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 9,3 | ×1,05 — melhorando (+5,4 pontos) | 9,7 | 60% | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 0,3 | ×1,00 — estável (+0,4 pontos) | 0,3 | 57% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 14,11 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 66,27 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 24,90 | 2025 | Observado | 0,6 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,51 | 2018 | Excluído | — | 15% × 40% | Fora da janela de idade (7 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 39,30 | 2018 | Excluído | — | 15% × 40% | Fora da janela de idade (7 anos > 5) |

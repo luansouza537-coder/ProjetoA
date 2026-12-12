@@ -1,12 +1,12 @@
-# Solomon Islands — Análise de país (método v6.7)
+# Solomon Islands — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 67,6/100 · Fit share: 61% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 65,5/100 · Fit share: 62% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 42,4 · máximo 80,7 (informativos)
+- Limites extremos: mínimo 42,4 · máximo 79,1 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 64,4 | ×1,00 — estável (-1,8 pontos) | 64,4 | 60% | `█████████████░░░░░░░` |
 | C Fiscal | 15,0% | 80,6 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 80,6 | 75% | `████████████████░░░░` |
 | D Setor Externo | 18,0% | 82,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 82,6 | 74% | `█████████████████░░░` |
-| E Trabalho e Social | 18,0% | 76,7 | ×1,00 — série de 5 anos em 3/18 indicadores — ×1,00 declarado | 76,7 | 28% ⚠ Parcial | `███████████████░░░░░` |
+| E Trabalho e Social | 18,0% | 54,4 | ×1,00 — série de 5 anos em 4/18 indicadores — ×1,00 declarado | 54,4 | 37% ⚠ Parcial | `███████████░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 12,8 | ×1,05 — melhorando (+8,4 pontos) | 13,4 | 60% | `███░░░░░░░░░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 75,9 | ×1,00 — estável (-0,6 pontos) | 75,9 | 57% | `███████████████░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 1,43 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 68,65 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 7,04 | 2013 | Excluído | — | 20% × 20% | Fora da janela de idade (12 anos > 5) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,37 | 2012 | Excluído | — | 15% × 40% | Fora da janela de idade (13 anos > 5) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 40,30 | 2012 | Excluído | — | 15% × 40% | Fora da janela de idade (13 anos > 5) |

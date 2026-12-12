@@ -1,12 +1,12 @@
-# Honduras — Análise de país (método v6.7)
+# Honduras — Análise de país (método v6.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Moderado · Score: 65,8/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.8 · Classificação: Moderado · Score: 65,6/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 44,8 · máximo 77,5 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (instituições: F2 < 25)
+- Limites extremos: mínimo 46,1 · máximo 77,3 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 83,3 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 83,3 | 60% | `█████████████████░░░` |
 | C Fiscal | 15,0% | 88,9 | ×1,05 — melhorando (+46,1 pontos) | 93,3 | 75% | `███████████████████░` |
 | D Setor Externo | 18,0% | 43,7 | ×1,00 — estável (+2,1 pontos) | 43,7 | 83% | `█████████░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 37,4 | ×1,00 — série de 5 anos em 6/18 indicadores — ×1,00 declarado | 37,4 | 52% | `███████░░░░░░░░░░░░░` |
+| E Trabalho e Social | 18,0% | 40,2 | ×1,00 — série de 5 anos em 7/18 indicadores — ×1,00 declarado | 40,2 | 60% | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 52,1 | ×1,05 — melhorando (+25,4 pontos) | 54,7 | 60% | `███████████░░░░░░░░░` |
 | F2 Qualidade Institucional | 7,0% | 2,6 | ×1,00 — estável (+1,3 pontos) | 2,6 | 57% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
@@ -96,7 +96,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 4,92 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 33,87 | 2025 | Derivado (substituição) | 87,1 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 29,02 | 2025 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,46 | 2024 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 15,70 | 2024 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |
