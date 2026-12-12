@@ -1,13 +1,12 @@
 # Montenegro — Análise de país (método v6.7)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
-> ⚠️ **Eventos de veto por declarar:** Conflito armado ativo; Default / debt distress. A classificação fica indeterminada até serem declarados no ficheiro de dados (secção `eventos`).
-
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — eventos de veto por declarar · Score: 64,3/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v6.7 · Classificação: Moderado · Score: 64,3/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
-Classificação indeterminada (vetos existenciais por declarar: Conflito armado ativo, Default / debt distress). Cenário central: 64,3. Cenário pessimista: 46,0. Cenário optimista: 75,3.
+- Classe central: Moderado; faixa Intermédio a Forte
+- Limites extremos: mínimo 46,0 · máximo 75,3 (informativos)
 
 ## Scores por bloco
 
@@ -34,8 +33,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação > 25% ou deflação persistente com recessão | macro | 3,9 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Serviço da dívida/exportações > 40% | macro | 30,4 | 40,0 | Não |  |  |
-| Conflito armado ativo | existencial | — | — | Não verificável |  | Evento não declarado |
-| Default / debt distress | existencial | — | — | Não verificável |  | Evento não declarado e sem DSA |
+| Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
+| Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

@@ -1,13 +1,16 @@
 # Israel — Análise de país (método v6.7)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
-> ⚠️ **Eventos de veto por declarar:** Conflito armado ativo; Default / debt distress. A classificação fica indeterminada até serem declarados no ficheiro de dados (secção `eventos`).
-
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — eventos de veto por declarar · Score: 81,8/100 · Fit share: 65% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
+Estado indeterminado — reportam-se os dois resultados (4.9):
 
-Classificação indeterminada (vetos existenciais por declarar: Conflito armado ativo, Default / debt distress). Cenário central: 81,8. Cenário pessimista: 53,5. Cenário optimista: 88,1.
+- Funcional: **Método: v6.7 · Classificação: Moderado (alerta geopolítico (Estado funcional)) · Score: 81,8/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+- Não funcional: **Método: v6.7 · Classificação: Intermédio (Estado não funcional) · Score: 81,8/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+
+- Classe central: Moderado; faixa Intermédio a Moderado
+- Classe central: Intermédio; faixa Frágil a Intermédio
+- Limites extremos: mínimo 53,5 · máximo 88,1 (informativos)
 
 ## Scores por bloco
 
@@ -34,8 +37,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação > 25% ou deflação persistente com recessão | macro | 3,0 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | 2,0 | Não verificável |  | Sem dado válido |
 | Serviço da dívida/exportações > 40% | macro | — | 40,0 | Não verificável |  | Sem dado válido |
-| Conflito armado ativo | existencial | — | — | Não verificável |  | Evento não declarado |
-| Default / debt distress | existencial | — | — | Não verificável |  | Evento não declarado e sem DSA |
+| Conflito armado ativo | existencial | guerra | guerra (≥1.000 mortes/ano) ou controlo territorial | **Sim** |  |  |
+| Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+
+Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 ## Folha de cálculo por bloco (Passo 3)
 

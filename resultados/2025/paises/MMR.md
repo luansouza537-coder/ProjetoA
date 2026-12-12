@@ -1,13 +1,16 @@
 # Myanmar — Análise de país (método v6.7)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
-> ⚠️ **Eventos de veto por declarar:** Conflito armado ativo; Default / debt distress. A classificação fica indeterminada até serem declarados no ficheiro de dados (secção `eventos`).
-
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — eventos de veto por declarar · Score: 54,6/100 · Fit share: 50% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
+Estado indeterminado — reportam-se os dois resultados (4.9):
 
-Classificação indeterminada (vetos existenciais por declarar: Conflito armado ativo, Default / debt distress). Cenário central: 54,6. Cenário pessimista: 27,5. Cenário optimista: 76,9.
+- Funcional: **Método: v6.7 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 54,6/100 · Fit share: 50% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+- Não funcional: **Método: v6.7 · Classificação: Frágil (Estado não funcional) · Score: 54,6/100 · Fit share: 50% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+
+- Classe central: Frágil; faixa Frágil a Intermédio
+- Classe central: Frágil; faixa Frágil a Frágil
+- Limites extremos: mínimo 27,5 · máximo 76,9 (informativos)
 
 ## Scores por bloco
 
@@ -34,8 +37,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação > 25% ou deflação persistente com recessão | macro | 21,1 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | 2,0 | Não verificável |  | Sem dado válido |
 | Serviço da dívida/exportações > 40% | macro | 7,6 | 40,0 | Não |  |  |
-| Conflito armado ativo | existencial | — | — | Não verificável |  | Evento não declarado |
-| Default / debt distress | existencial | — | — | Não verificável |  | Evento não declarado e sem DSA |
+| Conflito armado ativo | existencial | guerra | guerra (≥1.000 mortes/ano) ou controlo territorial | **Sim** |  |  |
+| Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+
+Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 ## Folha de cálculo por bloco (Passo 3)
 

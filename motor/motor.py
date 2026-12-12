@@ -467,6 +467,9 @@ def analisar(pais: dict, cfg: dict) -> dict:
         hi = classificar(min(100.0, score + w), central["blocos"], n_macro, n_exist, estado, cfg)
         resultado["classificacao"] = cls
         faixas, confs = [], []
+        # a escada pode devolver 1 ou 2 saídas consoante a classe-base (Crítico → 1): alinhar pelo índice
+        lo = [lo[min(i, len(lo) - 1)] for i in range(len(cls))]
+        hi = [hi[min(i, len(hi) - 1)] for i in range(len(cls))]
         for c, a, b in zip(cls, lo, hi):
             n = b["indice"] - a["indice"] + 1
             faixas.append((a["final"], b["final"]))

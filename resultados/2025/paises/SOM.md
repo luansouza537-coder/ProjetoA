@@ -1,13 +1,16 @@
 # Somalia, Fed. Rep. — Análise de país (método v6.7)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
-> ⚠️ **Eventos de veto por declarar:** Conflito armado ativo; Default / debt distress. A classificação fica indeterminada até serem declarados no ficheiro de dados (secção `eventos`).
-
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — eventos de veto por declarar · Score: 42,4/100 · Fit share: 45% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+Estado indeterminado — reportam-se os dois resultados (4.9):
 
-Classificação indeterminada (vetos existenciais por declarar: Conflito armado ativo, Default / debt distress). Cenário central: 42,4. Cenário pessimista: 19,3. Cenário optimista: 74,5.
+- Funcional: **Método: v6.7 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 42,4/100 · Fit share: 45% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: Baixa**
+- Não funcional: **Método: v6.7 · Classificação: Frágil (Estado não funcional) · Score: 42,4/100 · Fit share: 45% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: Média**
+
+- Classe central: Frágil; faixa Crítico a Intermédio
+- Classe central: Frágil; faixa Crítico a Frágil
+- Limites extremos: mínimo 19,3 · máximo 74,5 (informativos; obrigatórios porque o fit share < 50%)
 
 ## Scores por bloco
 
@@ -34,8 +37,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação > 25% ou deflação persistente com recessão | macro | 3,7 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | 2,0 | Não verificável |  | Sem dado válido |
 | Serviço da dívida/exportações > 40% | macro | 0,5 | 40,0 | Não |  |  |
-| Conflito armado ativo | existencial | — | — | Não verificável |  | Evento não declarado |
-| Default / debt distress | existencial | — | — | Não verificável |  | Evento não declarado e sem DSA |
+| Conflito armado ativo | existencial | guerra | guerra (≥1.000 mortes/ano) ou controlo territorial | **Sim** |  |  |
+| Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+
+Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 ## Folha de cálculo por bloco (Passo 3)
 

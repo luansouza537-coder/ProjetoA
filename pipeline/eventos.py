@@ -1,0 +1,228 @@
+"""Base de eventos: defaults soberanos, conflitos armados, crises bancárias e cambiais.
+
+Fontes:
+- Defaults: Base de Dados de Defaults Soberanos BoC–BoE (Bank of Canada / Bank of England), edição 2025.
+- Conflitos: UCDP/PRIO Armed Conflict Dataset, versão 26.1 (Universidade de Uppsala).
+- Crises bancárias: Laeven e Valencia (2018), «Systemic Banking Crises Revisited», FMI WP/18/206, Tabela 1
+  do anexo (cobre até 2017); transcrita em dados/fontes_eventos/.
+- Crises cambiais: calculadas com a taxa de câmbio oficial do Banco Mundial (PA.NUS.FCRF), definição de
+  Laeven–Valencia: depreciação ≥ 30% face ao dólar e ≥ 10 p.p. acima da do ano anterior.
+
+Regras de tradução para os vetos do método (provisórias, a rever pelo autor):
+- default (aciona o veto): incumprimento a credores privados externos (obrigações e empréstimos em moeda
+  estrangeira, outros privados) ≥ 0,5% do PIB, ou atrasados ao FMI > 0.
+- a rever (não aciona o veto; fica uma nota para o analista): incumprimento total (sem atrasados internos)
+  ≥ 1% do PIB só a credores oficiais ou em moeda local. A base BoC–BoE conta como incumprimento algumas
+  renegociações oficiais (ex.: extensões de prazo dos empréstimos europeus a Portugal e à Irlanda em 2013).
+- Montantes residuais (ex.: obrigações chinesas anteriores a 1949, holdouts) não contam.
+- conflito: intensidade 2 no UCDP (≥ 1.000 mortes em combate no ano) no território do país = «guerra»;
+  intensidade 1 = «baixa_intensidade» (alerta). Conflitos extra-sistémicos não contam. O critério de
+  controlo territorial não está nas fontes e fica para o analista.
+"""
+from __future__ import annotations
+
+import csv
+import io
+import pathlib
+import urllib.request
+import zipfile
+
+URL_BOC = "https://www.bankofcanada.ca/wp-content/uploads/2025/10/BoC-BoE-Database-2025.xlsx"
+URL_UCDP = "https://ucdp.uu.se/downloads/ucdpprio/ucdp-prio-acd-261-csv.zip"
+SERIE_CAMBIO = {"fonte": "wb", "codigo": "PA.NUS.FCRF"}
+SERIE_PIB = {"fonte": "wb", "codigo": "NY.GDP.MKTP.CD"}
+
+PRIVADOS = {"FC bank loans", "FC bonds", "Other private creditors"}
+LIMIAR_PIB = 1.0          # % do PIB: incumprimento total que vai para revisão
+LIMIAR_PRIVADO = 0.5      # % do PIB: incumprimento a credores privados externos que aciona o veto
+
+# Nomes das fontes que não coincidem com os do Banco Mundial
+ALIASES = {
+    "bahamas": "BHS", "bosnia & herzegovina": "BIH", "rep. of congo (brazzaville)": "COG",
+    "dem. rep. of congo (kinshasa)": "COD", "côte d’ivoire": "CIV", "curaçao": "CUW", "egypt": "EGY",
+    "the gambia": "GMB", "iran": "IRN", "korea, democratic people's republic of (north)": "PRK", "laos": "LAO",
+    "micronesia": "FSM", "nauru": "NRU", "puerto rico": "PRI", "st. kitts & nevis": "KNA",
+    "são tomé and príncipe": "STP", "sint maarten": "SXM", "somalia": "SOM", "eswatini (swaziland)": "SWZ",
+    "syria": "SYR", "trinidad & tobago": "TTO", "turkey": "TUR", "ussr/russian federation": "RUS",
+    "venezuela": "VEN", "vietnam": "VNM", "west bank & gaza": "PSE", "yemen": "YEM", "yugoslavia": "SRB",
+    # UCDP
+    "cambodia (kampuchea)": "KHM", "congo": "COG", "dr congo (zaire)": "COD", "ivory coast": "CIV",
+    "kyrgyzstan": "KGZ", "myanmar (burma)": "MMR", "russia (soviet union)": "RUS",
+    "united states of america": "USA", "yemen (north yemen)": "YEM", "bosnia-herzegovina": "BIH",
+    "gambia": "GMB", "madagascar (malagasy)": "MDG", "north korea": "PRK", "serbia (yugoslavia)": "SRB",
+    "south korea": "KOR", "zimbabwe (rhodesia)": "ZWE",
+}
+
+
+def _iso(nome: str, nomes_wb: dict) -> str | None:
+    k = nome.strip().lower()
+    return ALIASES.get(k) or nomes_wb.get(k)
+
+
+def baixar(url: str, destino: pathlib.Path, forcar=False) -> pathlib.Path:
+    if not destino.exists() or forcar:
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        with urllib.request.urlopen(url, timeout=180) as r:
+            destino.write_bytes(r.read())
+    return destino
+
+
+# ---------------------------------------------------------------- defaults (BoC–BoE)
+
+def ler_defaults(xlsx: pathlib.Path, nomes_wb: dict) -> tuple[dict, list[str]]:
+    """{ISO3: {ano: {credor: US$ mil}}} e lista de nomes sem correspondência."""
+    import openpyxl
+    ws = openpyxl.load_workbook(xlsx, read_only=True, data_only=True)["2025 in Progress"]
+    linhas = list(ws.iter_rows(values_only=True))
+    anos = {i: int(str(h).rstrip("p")) for i, h in enumerate(linhas[0]) if h and str(h).rstrip("p").isdigit()}
+    out, sem, iso, em_b = {}, [], None, False
+    for r in linhas:
+        if r[2] and str(r[2]).startswith("B. Sovereign Debt"):
+            em_b = True
+            continue
+        if not em_b:
+            continue
+        if isinstance(r[1], int) and r[2]:
+            iso = _iso(r[2], nomes_wb)
+            if iso is None:
+                sem.append(r[2].strip())
+            continue
+        if iso and r[2] and str(r[2]).strip().startswith("- "):
+            credor = str(r[2]).strip()[2:].strip()
+            for i, a in anos.items():
+                v = r[i]
+                if isinstance(v, (int, float)) and v > 0:
+                    out.setdefault(iso, {}).setdefault(a, {})[credor] = float(v)
+        elif r[2] and not str(r[2]).strip().startswith("- ") and not isinstance(r[1], int):
+            iso = None if str(r[2]).startswith(("FC --", "LC --", "p --")) else iso
+    return out, sem
+
+
+def avaliar_default(credores: dict, pib_usd: float | None) -> tuple[str | None, str]:
+    """(estado, nota): estado «default» aciona o veto; nota descreve casos a rever."""
+    if not credores:
+        return None, ""
+    if credores.get("IMF", 0) > 0:
+        return "default", "atrasados ao FMI"
+    if not pib_usd:
+        return None, ""
+    pct = lambda v: v * 1e6 / pib_usd * 100
+    privado = pct(sum(v for c, v in credores.items() if c in PRIVADOS))
+    total = pct(sum(v for c, v in credores.items() if c != "Domestic arrears"))
+    if privado >= LIMIAR_PRIVADO:
+        return "default", f"credores privados externos: {privado:.1f}% do PIB"
+    if total >= LIMIAR_PIB:
+        return None, f"A REVER: incumprimento oficial/moeda local de {total:.1f}% do PIB (BoC–BoE); sem veto automático"
+    return None, ""
+
+
+def estado_default(credores: dict, pib_usd: float | None) -> str | None:
+    return avaliar_default(credores, pib_usd)[0]
+
+
+def nova_crise_default(atual: dict, anterior: dict, pib_usd, pib_ant) -> bool:
+    """Início ou agravamento de um default (alvo do backtest): entrada em default, obrigações em
+    incumprimento que não existiam no ano anterior, ou subida ≥ 2 p.p. do PIB do incumprimento privado."""
+    if not estado_default(atual, pib_usd):
+        return False
+    if not estado_default(anterior, pib_ant):
+        return True
+    if atual.get("FC bonds", 0) > 0 and anterior.get("FC bonds", 0) <= 0:
+        return True
+    if pib_usd and pib_ant:
+        priv = lambda c, y: sum(v for k, v in c.items() if k in PRIVADOS) * 1e6 / y * 100
+        return priv(atual, pib_usd) - priv(anterior, pib_ant) >= 2
+    return False
+
+
+# ---------------------------------------------------------------- conflitos (UCDP)
+
+def ler_conflitos(zip_path: pathlib.Path, nomes_wb: dict) -> tuple[dict, list[str]]:
+    zf = zipfile.ZipFile(zip_path)
+    nome = next(n for n in zf.namelist() if n.endswith(".csv"))
+    out, sem = {}, set()
+    for r in csv.DictReader(io.TextIOWrapper(zf.open(nome), encoding="utf-8")):
+        if r["type_of_conflict"] == "1":          # extra-sistémico
+            continue
+        ano, inten = int(r["year"]), int(r["intensity_level"])
+        for loc in r["location"].split(","):
+            iso = _iso(loc, nomes_wb)
+            if iso is None:
+                sem.add(loc.strip())
+                continue
+            atual = out.setdefault(iso, {}).get(ano)
+            novo = "guerra" if inten == 2 else "baixa_intensidade"
+            if atual != "guerra":
+                out[iso][ano] = novo
+    return out, sorted(sem)
+
+
+# ---------------------------------------------------------------- crises
+
+def crises_bancarias(csv_path: pathlib.Path) -> dict:
+    out = {}
+    with open(csv_path, encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            out.setdefault(r["iso3"], set()).add(int(r["ano_inicio"]))
+    return out
+
+
+def crises_cambiais(cambio: dict) -> dict:
+    out = {}
+    for iso, s in cambio.items():
+        dep = {t: (s[t] / s[t - 1] - 1) * 100 for t in s if t - 1 in s and s[t - 1]}
+        for t, d in dep.items():
+            if d >= 30 and (t - 1 not in dep or d - dep[t - 1] >= 10):
+                out.setdefault(iso, set()).add(t)
+    return out
+
+
+# ---------------------------------------------------------------- base consolidada
+
+def construir(raiz: pathlib.Path, cache: pathlib.Path, paises: list[dict], baixar_serie, anos=(2000, 2026),
+              forcar=False) -> dict:
+    nomes_wb = {p["nome"].lower(): p["iso3"] for p in paises}
+    isos = {p["iso3"] for p in paises}
+    boc = baixar(URL_BOC, cache / "eventos" / "boc-boe-2025.xlsx", forcar)
+    ucdp = baixar(URL_UCDP, cache / "eventos" / "ucdp-prio-acd-261.zip", forcar)
+    pib = baixar_serie(SERIE_PIB, anos, cache, forcar)
+    cambio = baixar_serie(SERIE_CAMBIO, anos, cache, forcar)
+
+    defaults, sem_boc = ler_defaults(boc, nomes_wb)
+    conflitos, sem_ucdp = ler_conflitos(ucdp, nomes_wb)
+    bancarias = crises_bancarias(raiz / "dados" / "fontes_eventos" / "crises_bancarias_laeven_valencia_2018.csv")
+    cambiais = crises_cambiais({k: v for k, v in cambio.items() if k in isos})
+    ultimo_boc = max(a for s in defaults.values() for a in s)
+    ultimo_ucdp = max(a for s in conflitos.values() for a in s)
+
+    eventos, crises = {}, []
+    for iso in sorted(isos):
+        for ano in range(max(anos[0], 2000), anos[1]):
+            e = {}
+            # default: usa o último ano da edição BoC para os anos seguintes, declarado na nota
+            ano_boc = min(ano, ultimo_boc)
+            cred = defaults.get(iso, {}).get(ano_boc, {})
+            y = pib.get(iso, {})
+            d, nota = avaliar_default(cred, y.get(ano_boc) or y.get(ano_boc - 1))
+            e["default"] = d or "nenhum"
+            notas = [nota] if nota else []
+            if ano > ultimo_boc:
+                notas.append(f"estado de {ultimo_boc} (última edição BoC–BoE)")
+            if notas:
+                e["nota_default"] = "; ".join(notas)
+            if ano <= ultimo_ucdp:
+                e["conflito"] = conflitos.get(iso, {}).get(ano, "nenhum")
+            if ano <= 2017:
+                e["crise_bancaria"] = ano in bancarias.get(iso, set())
+            eventos.setdefault(iso, {})[ano] = e
+            if anos[0] < ano <= ultimo_boc and nova_crise_default(   # o 1.º ano é censurado à esquerda
+                    cred, defaults.get(iso, {}).get(ano - 1, {}), y.get(ano) or y.get(ano - 1), y.get(ano - 1) or y.get(ano - 2)):
+                # episódio novo: não conta agravamentos a menos de 3 anos do último início registado
+                if not any(c[0] == iso and c[2] == "default" and ano - c[1] < 3 for c in crises):
+                    crises.append((iso, ano, "default"))
+            if ano in bancarias.get(iso, set()):
+                crises.append((iso, ano, "bancaria"))
+            if ano in cambiais.get(iso, set()):
+                crises.append((iso, ano, "cambial"))
+    return {"eventos": eventos, "crises": crises, "sem_correspondencia": {"boc": sem_boc, "ucdp": sem_ucdp},
+            "cobertura": {"defaults_ate": ultimo_boc, "conflitos_ate": ultimo_ucdp, "bancarias_ate": 2017}}

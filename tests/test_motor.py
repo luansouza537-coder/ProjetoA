@@ -316,3 +316,9 @@ def test_dependencia_de_idosos_como_percentagem_65_mais():
     esc = V66["blocos"]["G"]["indicadores"]["dependencia_idosos"]
     assert "65+" in esc["nome"]
     assert pontuar(10.5, esc["escala"]) == 50
+
+
+def test_confianca_alinhada_quando_limite_inferior_e_critico():
+    from motor.vetos import aplicar_escada
+    assert len(aplicar_escada(0, 0, 1, "indeterminado")) == 1
+    assert len(aplicar_escada(2, 0, 1, "indeterminado")) == 2

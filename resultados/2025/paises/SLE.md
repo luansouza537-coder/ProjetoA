@@ -1,13 +1,12 @@
 # Sierra Leone — Análise de país (método v6.7)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
-> ⚠️ **Eventos de veto por declarar:** Conflito armado ativo; Default / debt distress. A classificação fica indeterminada até serem declarados no ficheiro de dados (secção `eventos`).
-
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — eventos de veto por declarar · Score: 43,0/100 · Fit share: 61% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v6.7 · Classificação: Crítico (2+ vetos) · Score: 43,0/100 · Fit share: 61% · Vetos: 1 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
-Classificação indeterminada (vetos existenciais por declarar: Conflito armado ativo, Default / debt distress). Cenário central: 43,0. Cenário pessimista: 25,9. Cenário optimista: 64,1.
+- Classe central: Crítico; faixa Crítico a Crítico
+- Limites extremos: mínimo 25,9 · máximo 64,1 (informativos)
 
 ## Scores por bloco
 
@@ -34,8 +33,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação > 25% ou deflação persistente com recessão | macro | 7,6 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | 2,0 | Não verificável |  | Sem dado válido |
 | Serviço da dívida/exportações > 40% | macro | 7,6 | 40,0 | Não |  |  |
-| Conflito armado ativo | existencial | — | — | Não verificável |  | Evento não declarado |
-| Default / debt distress | existencial | — | — | Não verificável |  | Evento não declarado e sem DSA |
+| Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
+| Default / debt distress | existencial | default | incumprimento, atrasados, reestruturação ou DSA «em distress» | **Sim** |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

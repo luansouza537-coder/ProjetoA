@@ -1,6 +1,7 @@
 """Pipeline de dados automático.
 
     python -m pipeline baixar                 # descarrega (ou atualiza com --forcar) as séries para cache/
+    python -m pipeline eventos                # constrói dados/eventos_auto.yaml e resultados/crises.csv
     python -m pipeline correr --ano 2025      # monta os ficheiros de todos os países e corre o motor
     python -m pipeline correr --ano 2025 --paises BRA MEX PRT
 """
@@ -41,7 +42,10 @@ def _linha_resumo(meta, entrada, r, cfg):
         prov = classificar(r["score"], r["central"]["blocos"], r["n_macro"], 0, "funcional", cfg)[0]["final"]
     else:
         prov = "Indeterminada — dados insuficientes"
-    final = (r["classificacao"][0]["final"] if r["classificacao"] else "Indeterminada — " + r["motivo_condicional"])
+    if r["classificacao"]:   # Estado por declarar com veto existencial: «funcional / não funcional»
+        final = " / ".join(dict.fromkeys(c["final"] for c in r["classificacao"]))
+    else:
+        final = "Indeterminada — " + r["motivo_condicional"]
     blocos = r["central"]["blocos"]
     return {
         "iso3": meta["iso3"], "pais": meta["nome"], "regiao": meta["regiao"],
@@ -50,6 +54,8 @@ def _linha_resumo(meta, entrada, r, cfg):
         "classe_provisoria": prov, "classe_final": final,
         "fit_share": round(r["fit_share"], 0),
         "vetos_macro": "; ".join(v["nome"] for v in r["vetos"] if v["estado"] == "acionado" and v["categoria"] == "macro"),
+        "vetos_existenciais": "; ".join(v["nome"] for v in r["vetos"]
+                                        if v["estado"] == "acionado" and v["categoria"] == "existencial"),
         "alertas": "; ".join(v["nome"] for v in r["vetos"] if v["alerta"]),
         "indicadores_automaticos": len(entrada["dados"]),
         **{f"bloco_{b}": (None if blocos.get(b, {}).get("ajustado") is None else round(blocos[b]["ajustado"], 1))
@@ -58,31 +64,71 @@ def _linha_resumo(meta, entrada, r, cfg):
 
 
 def _ranking_md(linhas, ano, cfg):
-    ok = sorted([l for l in linhas if l["score"] is not None and "dados insuficientes" not in l["classe_provisoria"]],
+    ok = sorted([l for l in linhas if l["score"] is not None and "dados insuficientes" not in l["classe_final"]],
                 key=lambda l: -l["score"])
     fora = [l for l in linhas if l not in ok]
     out = [f"# Ranking automático — ano de referência {ano} (método v{cfg['versao']})", "",
            "Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultado provisório:**",
            "",
            "- Só entram os indicadores automáticos; os restantes contam como Excluídos e baixam o fit share.",
-           "- **Classe provisória** = classe após os vetos macro. Os vetos existenciais (conflito armado, default) "
-           "ainda não estão declarados (`dados/eventos.yaml`), por isso a classe final fica indeterminada até lá.",
+           "- **Classe** = classe final após a escada de vetos. Conflito armado (UCDP/PRIO) e default soberano "
+           "(BoC–BoE) vêm da base de eventos (`python -m pipeline eventos`); correções manuais em `dados/eventos.yaml`.",
+           "- O default usa o estado de 2024 (última edição BoC–BoE); com veto existencial e Estado por declarar "
+           "mostram-se as duas saídas (funcional / não funcional).",
            "- Perfis, acesso a mercado e dívida em moeda estrangeira são atribuídos automaticamente e devem ser revistos.",
            "",
-           "| # | País | Score | Classe provisória | Fit share | Vetos macro | Alertas |",
+           "| # | País | Score | Classe | Fit share | Vetos | Alertas |",
            "|---|---|---|---|---|---|---|"]
     for i, l in enumerate(ok, 1):
-        out.append(f"| {i} | [{l['pais']}](paises/{l['iso3']}.md) | {n(l['score'])} | {l['classe_provisoria']} | "
-                   f"{n(l['fit_share'], 0)}% | {l['vetos_macro']} | {l['alertas']} |")
+        out.append(f"| {i} | [{l['pais']}](paises/{l['iso3']}.md) | {n(l['score'])} | {l['classe_final']} | "
+                   f"{n(l['fit_share'], 0)}% | {'; '.join(x for x in (l['vetos_existenciais'], l['vetos_macro']) if x)} | "
+                   f"{l['alertas']} |")
     if fora:
         out += ["", f"## Sem dados suficientes ({len(fora)})", "",
                 ", ".join(f"{l['pais']}" for l in sorted(fora, key=lambda l: l["pais"]))]
     contagem = {}
     for l in ok:
-        contagem[l["classe_provisoria"]] = contagem.get(l["classe_provisoria"], 0) + 1
+        c = l["classe_final"].split(" / ")[-1]           # caso pior quando há duas saídas
+        contagem[c] = contagem.get(c, 0) + 1
     out[4:4] = ["**Distribuição:** " + " · ".join(f"{c} {contagem.get(c, 0)}" for c in
-                                                 ["Forte", "Moderado", "Intermédio", "Frágil", "Crítico"]), ""]
+                                                 ["Forte", "Moderado", "Intermédio", "Frágil", "Crítico"])
+                + " (com duas saídas conta a pior)", ""]
     return "\n".join(out) + "\n"
+
+
+def carregar_eventos() -> dict:
+    """Eventos automáticos (dados/eventos_auto.yaml) com as declarações manuais (dados/eventos.yaml) por cima."""
+    def ler(f):
+        return (yaml.safe_load(f.read_text(encoding="utf-8")) or {}) if f.exists() else {}
+    auto, manual = ler(RAIZ / "dados" / "eventos_auto.yaml"), ler(RAIZ / "dados" / "eventos.yaml")
+    for iso, anos in manual.items():
+        for ano, ev in (anos or {}).items():
+            auto.setdefault(iso, {}).setdefault(int(ano), {}).update(ev or {})
+    return auto
+
+
+def gerar_eventos(forcar: bool):
+    from . import eventos as ev
+    paises = baixar_paises(CACHE)
+    base = ev.construir(RAIZ, CACHE, paises, baixar_serie, forcar=forcar)
+    cab = ("# GERADO AUTOMATICAMENTE por `python -m pipeline eventos` — não editar à mão.\n"
+           "# Correções e casos de controlo territorial vão para dados/eventos.yaml, que tem prioridade.\n"
+           f"# Cobertura: defaults até {base['cobertura']['defaults_ate']} (BoC–BoE), conflitos até "
+           f"{base['cobertura']['conflitos_ate']} (UCDP 26.1), crises bancárias até 2017 (Laeven–Valencia).\n")
+    (RAIZ / "dados" / "eventos_auto.yaml").write_text(
+        cab + yaml.safe_dump(base["eventos"], allow_unicode=True, sort_keys=True, width=200), encoding="utf-8")
+    (RAIZ / "resultados").mkdir(exist_ok=True)
+    nomes = {p["iso3"]: p["nome"] for p in paises}
+    with open(RAIZ / "resultados" / "crises.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["iso3", "pais", "ano", "tipo"])
+        for iso, ano, tipo in sorted(base["crises"], key=lambda c: (c[1], c[0], c[2])):
+            w.writerow([iso, nomes.get(iso, iso), ano, tipo])
+    por_tipo = {}
+    for _, _, t in base["crises"]:
+        por_tipo[t] = por_tipo.get(t, 0) + 1
+    print(f"Eventos: {len(base['eventos'])} países · crises 2000+: {por_tipo}")
+    print(f"Sem correspondência (ignorados): {base['sem_correspondencia']}")
 
 
 def correr(ano: int, config: str, apenas: list[str] | None, forcar: bool):
@@ -92,8 +138,7 @@ def correr(ano: int, config: str, apenas: list[str] | None, forcar: bool):
         paises = [p for p in paises if p["iso3"] in apenas]
     isos = {p["iso3"] for p in baixar_paises(CACHE)}
     finais = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in fontes["indicadores"].items()}
-    ev_f = RAIZ / "dados" / "eventos.yaml"
-    eventos = (yaml.safe_load(ev_f.read_text(encoding="utf-8")) or {}) if ev_f.exists() else {}
+    eventos = carregar_eventos()
 
     pasta_dados = RAIZ / "dados" / "auto" / str(ano)
     pasta_res = RAIZ / "resultados" / str(ano)
@@ -126,10 +171,14 @@ def main(argv=None):
     c.add_argument("--config", default=str(RAIZ / "config" / "v6.7.yaml"))
     c.add_argument("--paises", nargs="*")
     c.add_argument("--forcar", action="store_true")
+    e = sub.add_parser("eventos", help="construir a base de eventos (defaults, conflitos, crises)")
+    e.add_argument("--forcar", action="store_true")
     a = ap.parse_args(argv)
     if a.cmd == "baixar":
         _carregar(a.forcar)
         print("Séries em cache/")
+    elif a.cmd == "eventos":
+        gerar_eventos(a.forcar)
     else:
         correr(a.ano, a.config, a.paises, a.forcar)
     return 0

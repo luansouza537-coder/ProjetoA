@@ -1,0 +1,253 @@
+iso3,pais,ano,tipo
+NIC,Nicaragua,2000,bancaria
+TUR,Turkiye,2000,bancaria
+AGO,Angola,2001,cambial
+AGO,Angola,2001,default
+ARG,Argentina,2001,bancaria
+ARG,Argentina,2001,default
+BLR,Belarus,2001,cambial
+CIV,Cote d'Ivoire,2001,default
+COD,"Congo, Dem. Rep.",2001,cambial
+COD,"Congo, Dem. Rep.",2001,default
+COG,"Congo, Rep.",2001,default
+GAB,Gabon,2001,default
+GHA,Ghana,2001,cambial
+IDN,Indonesia,2001,default
+IRQ,Iraq,2001,default
+MMR,Myanmar,2001,default
+MOZ,Mozambique,2001,cambial
+NGA,Nigeria,2001,default
+NRU,Naoero,2001,default
+ROU,Romania,2001,cambial
+SUR,Suriname,2001,cambial
+SUR,Suriname,2001,default
+SYC,Seychelles,2001,default
+TUR,Turkiye,2001,cambial
+YEM,"Yemen, Rep.",2001,default
+ARG,Argentina,2002,cambial
+CMR,Cameroon,2002,default
+DMA,Dominica,2002,default
+IRN,"Iran, Islamic Rep.",2002,cambial
+LBR,Liberia,2002,default
+LBY,Libya,2002,cambial
+MDA,Moldova,2002,default
+MDG,Madagascar,2002,default
+PRY,Paraguay,2002,cambial
+PRY,Paraguay,2002,default
+URY,Uruguay,2002,cambial
+UZB,Uzbekistan,2002,default
+VEN,"Venezuela, RB",2002,cambial
+ZMB,Zambia,2002,default
+ATG,Antigua and Barbuda,2003,default
+CUB,Cuba,2003,default
+DJI,Djibouti,2003,default
+DOM,Dominican Republic,2003,bancaria
+DOM,Dominican Republic,2003,cambial
+EGY,"Egypt, Arab Rep.",2003,cambial
+GMB,"Gambia, The",2003,cambial
+HTI,Haiti,2003,cambial
+KNA,St. Kitts and Nevis,2003,default
+NIC,Nicaragua,2003,default
+SLE,Sierra Leone,2003,default
+URY,Uruguay,2003,default
+VCT,St. Vincent and the Grenadines,2003,default
+ZWE,Zimbabwe,2003,cambial
+COG,"Congo, Rep.",2004,default
+DOM,Dominican Republic,2004,default
+GRD,Grenada,2004,default
+MDG,Madagascar,2004,cambial
+NRU,Naoero,2004,default
+GIN,Guinea,2005,cambial
+BLZ,Belize,2006,default
+BRA,Brazil,2006,default
+JOR,Jordan,2006,default
+ZWE,Zimbabwe,2006,cambial
+DJI,Djibouti,2007,default
+GBR,United Kingdom,2007,bancaria
+MOZ,Mozambique,2007,default
+NRU,Naoero,2007,default
+SRB,Serbia,2007,default
+USA,United States,2007,bancaria
+ZWE,Zimbabwe,2007,cambial
+ZWE,Zimbabwe,2007,default
+AUT,Austria,2008,bancaria
+BEL,Belgium,2008,bancaria
+CHE,Switzerland,2008,bancaria
+CYP,Cyprus,2008,cambial
+DEU,Germany,2008,bancaria
+DNK,Denmark,2008,bancaria
+ECU,Ecuador,2008,default
+ESP,Spain,2008,bancaria
+FRA,France,2008,bancaria
+GNB,Guinea-Bissau,2008,default
+GRC,Greece,2008,bancaria
+GUY,Guyana,2008,default
+HUN,Hungary,2008,bancaria
+IRL,Ireland,2008,bancaria
+ISL,Iceland,2008,bancaria
+ISL,Iceland,2008,cambial
+ITA,Italy,2008,bancaria
+KAZ,Kazakhstan,2008,bancaria
+KNA,St. Kitts and Nevis,2008,default
+LUX,Luxembourg,2008,bancaria
+LVA,Latvia,2008,bancaria
+MLT,Malta,2008,cambial
+MNG,Mongolia,2008,bancaria
+NIC,Nicaragua,2008,default
+NLD,Netherlands,2008,bancaria
+PRT,Portugal,2008,bancaria
+RUS,Russian Federation,2008,bancaria
+SVN,Slovenia,2008,bancaria
+SWE,Sweden,2008,bancaria
+SYC,Seychelles,2008,cambial
+SYC,Seychelles,2008,default
+UKR,Ukraine,2008,bancaria
+ZWE,Zimbabwe,2008,cambial
+ATG,Antigua and Barbuda,2009,default
+BLR,Belarus,2009,cambial
+COD,"Congo, Dem. Rep.",2009,cambial
+GHA,Ghana,2009,cambial
+NGA,Nigeria,2009,bancaria
+SDN,Sudan,2009,default
+UKR,Ukraine,2009,cambial
+ZMB,Zambia,2009,cambial
+ZMB,Zambia,2009,default
+JAM,Jamaica,2010,default
+NRU,Naoero,2010,default
+TJK,Tajikistan,2010,default
+BLR,Belarus,2011,cambial
+CUB,Cuba,2011,default
+CYP,Cyprus,2011,bancaria
+KNA,St. Kitts and Nevis,2011,default
+SYR,Syrian Arab Republic,2011,cambial
+VEN,"Venezuela, RB",2011,cambial
+BLZ,Belize,2012,default
+EGY,"Egypt, Arab Rep.",2012,default
+ERI,Eritrea,2012,default
+GRC,Greece,2012,default
+GRD,Grenada,2012,default
+MMR,Myanmar,2012,cambial
+MWI,Malawi,2012,cambial
+SDN,Sudan,2012,cambial
+SDN,Sudan,2012,default
+CYP,Cyprus,2013,default
+IRN,"Iran, Islamic Rep.",2013,cambial
+JAM,Jamaica,2013,default
+SSD,South Sudan,2013,default
+SYR,Syrian Arab Republic,2013,cambial
+VEN,"Venezuela, RB",2013,cambial
+ARG,Argentina,2014,cambial
+ARG,Argentina,2014,default
+GHA,Ghana,2014,cambial
+GNB,Guinea-Bissau,2014,bancaria
+KNA,St. Kitts and Nevis,2014,default
+LVA,Latvia,2014,cambial
+MDA,Moldova,2014,bancaria
+TCD,Chad,2014,default
+UKR,Ukraine,2014,bancaria
+UKR,Ukraine,2014,cambial
+AZE,Azerbaijan,2015,cambial
+BLR,Belarus,2015,cambial
+BRA,Brazil,2015,cambial
+COL,Colombia,2015,cambial
+GRC,Greece,2015,default
+MDA,Moldova,2015,cambial
+MOZ,Mozambique,2015,default
+NRU,Naoero,2015,default
+PRI,Puerto Rico (US),2015,default
+RUS,Russian Federation,2015,cambial
+SYR,Syrian Arab Republic,2015,cambial
+UKR,Ukraine,2015,cambial
+UKR,Ukraine,2015,default
+ZMB,Zambia,2015,cambial
+AGO,Angola,2016,cambial
+ARG,Argentina,2016,cambial
+AZE,Azerbaijan,2016,cambial
+BLZ,Belize,2016,default
+COG,"Congo, Rep.",2016,default
+EGY,"Egypt, Arab Rep.",2016,cambial
+GAB,Gabon,2016,default
+KAZ,Kazakhstan,2016,cambial
+LBY,Libya,2016,default
+MOZ,Mozambique,2016,cambial
+MWI,Malawi,2016,cambial
+NGA,Nigeria,2016,cambial
+SDN,Sudan,2016,default
+SSD,South Sudan,2016,cambial
+SUR,Suriname,2016,cambial
+SYR,Syrian Arab Republic,2016,cambial
+VEN,"Venezuela, RB",2016,cambial
+VEN,"Venezuela, RB",2016,default
+COD,"Congo, Dem. Rep.",2017,cambial
+EGY,"Egypt, Arab Rep.",2017,cambial
+SLV,El Salvador,2017,default
+UZB,Uzbekistan,2017,cambial
+AGO,Angola,2018,cambial
+ARG,Argentina,2018,cambial
+BRB,Barbados,2018,default
+GHA,Ghana,2018,default
+PRI,Puerto Rico (US),2018,default
+SDN,Sudan,2018,cambial
+TCD,Chad,2018,default
+TUR,Turkiye,2018,cambial
+GNQ,Equatorial Guinea,2019,default
+HTI,Haiti,2019,cambial
+NRU,Naoero,2019,default
+VEN,"Venezuela, RB",2019,default
+YEM,"Yemen, Rep.",2019,cambial
+AGO,Angola,2020,cambial
+ARG,Argentina,2020,default
+BLZ,Belize,2020,default
+BRA,Brazil,2020,cambial
+COG,"Congo, Rep.",2020,default
+ECU,Ecuador,2020,default
+LBN,Lebanon,2020,default
+MOZ,Mozambique,2020,default
+SDN,Sudan,2020,default
+SUR,Suriname,2020,default
+SYR,Syrian Arab Republic,2020,cambial
+ZMB,Zambia,2020,cambial
+ZMB,Zambia,2020,default
+ZWE,Zimbabwe,2020,default
+LBY,Libya,2021,cambial
+MDV,Maldives,2021,default
+SDN,Sudan,2021,cambial
+SSD,South Sudan,2021,cambial
+SUR,Suriname,2021,cambial
+TCD,Chad,2021,default
+ZWE,Zimbabwe,2021,cambial
+BLR,Belarus,2022,default
+BRB,Barbados,2022,default
+GHA,Ghana,2022,cambial
+GHA,Ghana,2022,default
+LAO,Lao PDR,2022,cambial
+LKA,Sri Lanka,2022,cambial
+LKA,Sri Lanka,2022,default
+MLI,Mali,2022,default
+RUS,Russian Federation,2022,default
+SLE,Sierra Leone,2022,cambial
+SLV,El Salvador,2022,default
+SYR,Syrian Arab Republic,2022,cambial
+TUR,Turkiye,2022,cambial
+UKR,Ukraine,2022,default
+ZWE,Zimbabwe,2022,cambial
+AGO,Angola,2023,cambial
+ARG,Argentina,2023,cambial
+EGY,"Egypt, Arab Rep.",2023,cambial
+ETH,Ethiopia,2023,default
+GNB,Guinea-Bissau,2023,default
+LBN,Lebanon,2023,cambial
+LBN,Lebanon,2023,default
+MWI,Malawi,2023,default
+NER,Niger,2023,default
+NGA,Nigeria,2023,cambial
+PAK,Pakistan,2023,cambial
+SDN,Sudan,2023,default
+SLE,Sierra Leone,2023,cambial
+SUR,Suriname,2023,cambial
+SUR,Suriname,2023,default
+ZWE,Zimbabwe,2023,cambial
+ARG,Argentina,2024,cambial
+ETH,Ethiopia,2024,cambial
+NGA,Nigeria,2024,cambial
+SSD,South Sudan,2024,cambial

@@ -10,7 +10,9 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `motor/` | Motor de cálculo |
 | `dados/exemplaria.yaml` | Modelo de ficheiro de entrada (país **fictício**, valores ilustrativos) |
 | `pipeline/` | Pipeline de dados automático (APIs do Banco Mundial e do FMI) |
-| `dados/eventos.yaml` | Eventos de veto declarados pelo analista, por país e ano |
+| `dados/eventos.yaml` | Correções manuais aos eventos de veto, por país e ano (sobrepõem-se à base automática) |
+| `dados/eventos_auto.yaml` | Base de eventos gerada (`python -m pipeline eventos`) |
+| `resultados/crises.csv` | Inícios de crise 2000+ (default, bancária, cambial), alvo do backtest |
 | `resultados/` | Resultados do pipeline: ranking, resumo CSV e relatório de cada país |
 | `tests/` | 51 testes (motor, pipeline, correções da auditoria, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
@@ -36,6 +38,7 @@ Descarrega ~45 indicadores das APIs públicas do Banco Mundial (WDI e WGI) e do 
 
 ```bash
 python -m pipeline baixar                       # descarrega as séries para cache/ (cerca de 15 min da primeira vez)
+python -m pipeline eventos                      # base de eventos: defaults, conflitos, crises
 python -m pipeline correr --ano 2025            # todos os países
 python -m pipeline correr --ano 2025 --paises BRA PRT MEX
 ```
@@ -44,5 +47,18 @@ O mapa entre os indicadores do método e as séries das APIs está em `pipeline/
 
 Limites atuais:
 - Cerca de um terço do peso do método ainda não é automático (Freedom House, RSF, ITUC, SIGI, GRI, PEFA, HHI, EMP, entre outros): conta como Excluído e baixa o fit share.
-- Conflito armado e default têm de ser declarados em `dados/eventos.yaml`. Sem eles, a classificação final fica indeterminada; o ranking mostra a **classe provisória** (após os vetos macro).
+- Controlo territorial e capacidade do Estado (funcional / não funcional) não são automáticos: declare-os em `dados/eventos.yaml`.
 - Perfis (P1–P3), acesso a mercado e dívida em moeda estrangeira são atribuídos automaticamente e devem ser revistos.
+
+## Base de eventos
+
+`python -m pipeline eventos` gera `dados/eventos_auto.yaml` (eventos por país e ano, lidos pelo `correr`) e `resultados/crises.csv`.
+
+| Evento | Fonte | Regra |
+|---|---|---|
+| Default soberano (veto existencial) | BoC–BoE Sovereign Default Database 2025 (até 2024) | Atrasados ao FMI, ou incumprimento a credores privados externos ≥ 0,5% do PIB. Incumprimento só oficial ou em moeda local ≥ 1% do PIB fica com nota «A REVER», sem veto. Anos após 2024 usam o estado de 2024. |
+| Conflito armado | UCDP/PRIO Armed Conflict v26.1 (até 2025) | Intensidade 2 (≥ 1000 mortes/ano) = guerra; intensidade 1 = baixa intensidade (alerta). Conflitos extrassistémicos excluídos. Nos conflitos entre Estados contam todos os países listados como local. |
+| Crise bancária | Laeven & Valencia (2018), tabela do anexo | Anos de início 2000–2017 (`dados/fontes_eventos/`). Depois de 2017 não há dados. |
+| Crise cambial | Banco Mundial PA.NUS.FCRF (calculada) | Depreciação face ao USD ≥ 30% e ≥ 10 p.p. acima da do ano anterior. |
+
+Num default, conta como novo episódio em `crises.csv` a entrada em default, um novo incumprimento de obrigações em moeda estrangeira ou uma subida ≥ 2 p.p. do PIB do incumprimento privado, com pelo menos 3 anos entre episódios. O primeiro ano da série (2000) não conta.

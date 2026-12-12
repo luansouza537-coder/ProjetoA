@@ -1,13 +1,11 @@
 # South Sudan — Análise de país (método v6.7)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
-> ⚠️ **Eventos de veto por declarar:** Conflito armado ativo; Default / debt distress. A classificação fica indeterminada até serem declarados no ficheiro de dados (secção `eventos`).
-
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes e eventos de veto por declarar · Score: 36,8/100 · Fit share: 46% · Vetos: 3 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 36,8/100 · Fit share: 46% · Vetos: 3 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (vetos existenciais por declarar: Conflito armado ativo, Default / debt distress; cobertura mínima falhada (blocos com dados: C, F2, G)). Cenário central: 36,8. Cenário pessimista: 17,3. Cenário optimista: 71,3.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: C, F2, G)). Cenário central: 36,8. Cenário pessimista: 17,3. Cenário optimista: 71,3.
 
 ## Scores por bloco
 
@@ -34,8 +32,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação > 25% ou deflação persistente com recessão | macro | 97,6 | 25,0 | **Sim** |  |  |
 | EMP > 2 dp | macro | — | 2,0 | Não verificável |  | Sem dado válido |
 | Serviço da dívida/exportações > 40% | macro | — | 40,0 | Não verificável |  | Sem dado válido |
-| Conflito armado ativo | existencial | — | — | Não verificável |  | Evento não declarado |
-| Default / debt distress | existencial | — | — | Não verificável |  | Evento não declarado e sem DSA |
+| Conflito armado ativo | existencial | baixa_intensidade | guerra (≥1.000 mortes/ano) ou controlo territorial | Não | ⚠ | Conflito de baixa intensidade (UCDP 25–999): alerta qualitativo |
+| Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

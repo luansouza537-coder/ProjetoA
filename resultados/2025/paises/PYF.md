@@ -1,13 +1,11 @@
 # French Polynesia — Análise de país (método v6.7)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
-> ⚠️ **Eventos de veto por declarar:** Conflito armado ativo; Default / debt distress. A classificação fica indeterminada até serem declarados no ficheiro de dados (secção `eventos`).
-
 ## Saída obrigatória
 
-**Método: v6.7 · Classificação: Indeterminada — dados insuficientes e eventos de veto por declarar · Score: 57,8/100 · Fit share: 21% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v6.7 · Classificação: Indeterminada — dados insuficientes · Score: 57,8/100 · Fit share: 21% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (vetos existenciais por declarar: Conflito armado ativo, Default / debt distress; cobertura mínima falhada (blocos com dados: G)). Cenário central: 57,8. Cenário pessimista: 11,6. Cenário optimista: 91,5.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: G)). Cenário central: 57,8. Cenário pessimista: 11,6. Cenário optimista: 91,5.
 
 ## Scores por bloco
 
@@ -34,8 +32,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação > 25% ou deflação persistente com recessão | macro | — | 25,0 | Não verificável |  | Sem dado válido |
 | EMP > 2 dp | macro | — | 2,0 | Não verificável |  | Sem dado válido |
 | Serviço da dívida/exportações > 40% | macro | — | 40,0 | Não verificável |  | Sem dado válido |
-| Conflito armado ativo | existencial | — | — | Não verificável |  | Evento não declarado |
-| Default / debt distress | existencial | — | — | Não verificável |  | Evento não declarado e sem DSA |
+| Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
+| Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
