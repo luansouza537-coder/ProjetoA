@@ -26,6 +26,8 @@ indicadores:
   juros_reais:          {fonte: wb, codigo: FR.INR.RINR, tipo: substituicao, nota: "Taxa de empréstimo real (deflator do PIB) em vez da taxa de política"}
   credito_privado:      {fonte: wb, codigo: FS.AST.PRVT.GD.ZS}
   npl:                  {fonte: wb, codigo: FB.AST.NPER.ZS}
+  credit_gap:           {derivado: credit_gap, series: {credito: {fonte: wb, codigo: FS.AST.PRVT.GD.ZS, desde: 1980}, historico: {fonte: wb, codigo: GFDD.DI.12, source: 32, desde: 1980, opcional: true}}, tipo: metodo, nota: "crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"}
+  capital_bancario:     {fonte: wb, codigo: FB.BNK.CAPA.ZS}
   # C — Fiscal
   saldo_fiscal:         {fonte: imf, codigo: GGXONLB_G01_GDP_PT, nome_fonte: "FMI Fiscal Monitor"}
   receita:              {fonte: imf, codigo: GGR_G01_GDP_PT, nome_fonte: "FMI Fiscal Monitor"}

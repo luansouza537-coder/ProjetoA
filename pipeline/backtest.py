@@ -24,6 +24,7 @@ CLASSES = ["Forte", "Moderado", "Intermédio", "Frágil", "Crítico"]
 BLOCOS = ["A", "B", "C", "D", "E", "F1", "F2", "G", "H"]
 # último ano com dados de cada tipo de crise
 COBERTURA = {"default": 2024, "bancaria": 2017, "cambial": 2024}
+PERIODOS = [(2005, 2014), (2015, 2021)]   # treino / teste
 NOMES = {"default": "Default soberano", "bancaria": "Crise bancária", "cambial": "Crise cambial",
          "qualquer": "Default ou cambial"}
 
@@ -47,9 +48,13 @@ def painel(paises, anos, finais, fontes, eventos, cfg, montar_pais, crises, hori
                 continue
             prov = classificar(r["score"], r["central"]["blocos"], r["n_macro"], 0, "funcional", cfg)[0]["final"]
             l = {"iso3": iso, "pais": meta["nome"], "ano": t, "score": round(r["score"], 2), "classe": prov,
-                 "fit_share": round(r["fit_share"], 1), "rendimento": entrada["grupo_rendimento"]}
+                 "fit_share": round(r["fit_share"], 1), "rendimento": entrada["grupo_rendimento"],
+                 "vetos_macro": ";".join(v["id"] for v in r["vetos"]
+                                         if v["estado"] == "acionado" and v["categoria"] == "macro")}
+            todos = {**r["central"]["blocos"], **(r.get("coesao") or {}).get("blocos", {}),
+                     **(r.get("longo_prazo") or {}).get("blocos", {})}
             for b in BLOCOS:
-                v = r["central"]["blocos"].get(b, {}).get("ajustado")
+                v = todos.get(b, {}).get("ajustado")
                 l[f"bloco_{b}"] = None if v is None else round(v, 1)
             em_default = (eventos.get(iso, {}).get(t, {}) or {}).get("default") == "default"
             for tipo, fim in COBERTURA.items():
@@ -132,6 +137,16 @@ def relatorio(linhas, anos, cfg, horizonte=3) -> str:
         out.append(f"| {NOMES[alvo]} | {anos_a[0]}–{anos_a[-1]} | {nt} | {n1} | {_n(100 * n1 / nt)}% | "
                    f"**{_n(a, 2)}** | {_n(lo, 2)}–{_n(hi, 2)} |")
 
+    out += ["", "**Por período** (calibrar com o 1.º, confirmar com o 2.º):", "",
+            "| Crise | AUC 2005–2014 | AUC 2015–2021 |", "|---|---|---|"]
+    for alvo in ["default", "cambial", "qualquer"]:
+        cel = []
+        for a0, a1 in PERIODOS:
+            sub = [l for l in linhas if a0 <= l["ano"] <= a1]
+            a, n1, _ = _auc_de(sub, alvo, "score")
+            cel.append(f"{_n(a, 2)} ({n1} crises)")
+        out.append(f"| {NOMES[alvo]} | " + " | ".join(cel) + " |")
+
     out += ["", "## 2. Taxa de crise por classe", "",
             "Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos seguintes.", "",
             "| Classe | " + " | ".join(NOMES[a] for a in alvos) + " |",
@@ -155,6 +170,24 @@ def relatorio(linhas, anos, cfg, horizonte=3) -> str:
         elif frageis:
             out.append(f"- **{NOMES[alvo]}:** nenhum país Forte/Moderado teve esta crise; "
                        f"{_n(100 * sum(l[alvo] for l in frageis) / len(frageis))}% dos Frágeis/Críticos tiveram.")
+
+    out += ["", "### Vetos macro: taxa de crise quando acionados", "",
+            "| Veto | País-anos acionado | " + " | ".join(NOMES[a] for a in alvos) + " |",
+            "|---|---|" + "---|" * len(alvos)]
+    ids = sorted({v for l in linhas for v in (l["vetos_macro"] or "").split(";") if v})
+    for vid in ids:
+        com = [l for l in linhas if vid in (l["vetos_macro"] or "").split(";")]
+        cel = []
+        for alvo in alvos:
+            c = [l for l in com if l[alvo] is not None]
+            sem = [l for l in linhas if l[alvo] is not None and l not in com]
+            if not c or not sem:
+                cel.append("—")
+                continue
+            tc, ts = sum(l[alvo] for l in c) / len(c), sum(l[alvo] for l in sem) / len(sem)
+            cel.append(f"{_n(100 * tc)}% vs {_n(100 * ts)}%")
+        out.append(f"| {vid} | {len(com)} | " + " | ".join(cel) + " |")
+    out.append("\n*Taxa com o veto acionado vs taxa sem ele.*")
 
     out += ["", "## 3. Que blocos antecipam melhor?", "",
             "AUC de cada bloco sozinho (só país-anos com o bloco calculado). Um bloco perto de 0,5 não "

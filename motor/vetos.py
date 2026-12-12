@@ -144,6 +144,14 @@ def avaliar_vetos(pais: dict, folhas: dict, cfg: dict, ctx: dict) -> list[dict]:
             else:
                 linhas.append(_linha(vid, cv, bool(ev), "Sim", "acionado" if ev else "nao"))
 
+        elif "indicador" in cv:          # veto genérico: indicador acima do limiar
+            v = _num(folhas.get(cv["indicador"]))
+            lim = cv["limiar"]
+            if v is None:
+                linhas.append(_linha(vid, cv, limiar=lim, estado="nao_verificavel", nota="Sem dado válido"))
+                continue
+            linhas.append(_linha(vid, cv, v, lim, "acionado" if v > lim else "nao", _perto(v, lim, tol)))
+
         else:
             linhas.append(_linha(vid, cv, estado="nao_verificavel", nota="Veto sem regra de avaliação no motor"))
     return linhas

@@ -58,7 +58,8 @@ def _baixar_imf(serie: dict, anos) -> dict:
 
 
 def chave(serie: dict) -> str:
-    return f"{serie['fonte']}_{serie.get('source', '')}_{serie['codigo']}".replace("/", "_")
+    desde = f"_desde{serie['desde']}" if serie.get("desde") else ""     # série com histórico mais longo
+    return f"{serie['fonte']}_{serie.get('source', '')}_{serie['codigo']}{desde}".replace("/", "_")
 
 
 def baixar_serie(serie: dict, anos, cache: pathlib.Path, forcar: bool = False) -> dict:
@@ -67,6 +68,8 @@ def baixar_serie(serie: dict, anos, cache: pathlib.Path, forcar: bool = False) -
     if f.exists() and not forcar:
         bruto = json.loads(f.read_text())
         return {iso: {int(a): v for a, v in s.items()} for iso, s in bruto.items()}
+    if serie.get("desde"):
+        anos = (serie["desde"], anos[1])
     dados = _baixar_wb(serie, anos) if serie["fonte"] == "wb" else _baixar_imf(serie, anos)
     cache.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(dados))

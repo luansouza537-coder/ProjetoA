@@ -1,0 +1,26 @@
+# Proposta v7.1 (rascunho) — v7 corrigida com o backtest 2005–2021 (docs/backtest_conclusoes.md).
+herda: v7-rascunho.yaml
+versao: "7.1-rascunho"
+
+# F2 (qualidade institucional) volta ao score de Robustez: é dos blocos que melhor antecipam crises.
+# O Índice de Coesão fica com H e os normativos sociais de E.
+coesao:
+  blocos: [H]
+  linhas_E: [sigi, ituc, suicidio, casamento_infantil]
+
+cobertura_minima:
+  pelo_menos_um_de: [E, F1, F2]
+
+# G (demografia) mede um risco de longo prazo que não antecipa crises a 3 anos (AUC < 0,5):
+# passa a ser reportado ao lado do score, sem classificar.
+longo_prazo:
+  blocos: [G]
+
+# O credit gap prevê crises bancárias sozinho (AUC 0,78) mas perde-se na média do bloco B.
+# Acima de 10 p.p. (limite superior do BIS para a reserva contracíclica) passa a veto macro.
+vetos:
+  boom_credito:
+    nome: Boom de crédito (credit gap > 10 p.p.)
+    categoria: macro
+    indicador: credit_gap
+    limiar: 10

@@ -15,7 +15,8 @@ CFG = carregar_config(RAIZ / "config" / "v6.7.yaml")
 
 def test_todos_os_indicadores_existem_no_metodo():
     ids = set()
-    for b in CFG["blocos"].values():
+    v7 = carregar_config(RAIZ / "config" / "v7-rascunho.yaml")
+    for b in list(CFG["blocos"].values()) + list(v7["blocos"].values()):
         for lid, linha in b["indicadores"].items():
             ids |= set(linha["sub"]) if "sub" in linha else {lid}
     entradas_derivadas = {"ied_liquido"}           # entrada do Basic Balance, não é folha
@@ -81,3 +82,28 @@ def test_eventos_declarados_desbloqueiam():
     assert e["acesso_mercado"] is False
     r = analisar(e, CFG)
     assert "eventos de veto" not in r["motivo_condicional"]
+
+
+def test_hp_de_uma_reta_e_a_propria_reta():
+    from pipeline.montar import tendencia_hp
+    y = [2.0 * i + 1 for i in range(15)]
+    assert tendencia_hp(y, 1562.5) == pytest.approx(y)
+
+
+def test_credit_gap_unilateral_e_com_minimo_de_anos():
+    c = {a: 50.0 for a in range(1990, 2005)} | {2005: 70.0}
+    gap = DERIVADOS["credit_gap"]({"credito": c})
+    assert 1998 not in gap and 1999 in gap               # 10 anos seguidos
+    assert gap[2004] == pytest.approx(0, abs=1e-9)
+    assert gap[2005] > 15                                # boom de crédito → gap positivo
+    c2 = c | {2006: 50.0}
+    assert DERIVADOS["credit_gap"]({"credito": c2})[2005] == pytest.approx(gap[2005])   # não usa o futuro
+
+
+def test_emendar_credito_com_serie_historica():
+    from pipeline.montar import emendar_credito
+    atual = {2001: 100.0, 2002: 110.0}
+    hist = {1997: 40.0, 1998: 45.0, 2001: 50.0}
+    c = emendar_credito(atual, hist)
+    assert c[1997] == pytest.approx(80) and c[1998] == pytest.approx(90)
+    assert c[1999] == pytest.approx(93.33, abs=0.01)           # buraco de 2 anos interpolado

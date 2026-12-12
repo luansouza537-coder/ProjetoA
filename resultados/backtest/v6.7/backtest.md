@@ -17,6 +17,14 @@ AUC = probabilidade de um país-ano sem crise ter score mais alto do que um com 
 | Default ou cambial | 2005–2021 | 2602 | 178 | 6,8% | **0,69** | 0,65–0,74 |
 | Crise bancária | 2005–2014 | 1694 | 85 | 5,0% | **0,32** | 0,27–0,37 |
 
+**Por período** (calibrar com o 1.º, confirmar com o 2.º):
+
+| Crise | AUC 2005–2014 | AUC 2015–2021 |
+|---|---|---|
+| Default soberano | 0,75 (45 crises) | 0,74 (57 crises) |
+| Crise cambial | 0,59 (77 crises) | 0,81 (59 crises) |
+| Default ou cambial | 0,63 (94 crises) | 0,76 (84 crises) |
+
 ## 2. Taxa de crise por classe
 
 Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos seguintes.
@@ -31,6 +39,17 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 
 - **Default soberano:** os países Frágeis/Críticos tiveram 6,7 vezes mais crises do que os Fortes/Moderados (13,4% contra 2,0%).
 - **Crise cambial:** os países Frágeis/Críticos tiveram 5,6 vezes mais crises do que os Fortes/Moderados (15,6% contra 2,8%).
+
+### Vetos macro: taxa de crise quando acionados
+
+| Veto | País-anos acionado | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
+|---|---|---|---|---|---|
+| divida | 456 | 9,0% vs 3,0% | 8,1% vs 4,1% | 11,5% vs 6,2% | 0,0% vs 5,4% |
+| inflacao | 74 | 8,3% vs 3,7% | 47,1% vs 4,2% | 38,1% vs 6,6% | 0,0% vs 5,1% |
+| reservas | 225 | 8,8% vs 3,5% | 18,3% vs 3,7% | 21,0% vs 6,0% | 0,7% vs 5,4% |
+| servico_divida | 85 | 10,8% vs 3,6% | 7,1% vs 4,6% | 16,1% vs 6,6% | 11,5% vs 4,9% |
+
+*Taxa com o veto acionado vs taxa sem ele.*
 
 ## 3. Que blocos antecipam melhor?
 

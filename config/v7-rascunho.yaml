@@ -45,8 +45,8 @@ blocos:
       credito_privado: {peso: 10}
       npl: {peso: 10}
       emp: {peso: 15}
-      capital_bancario: {nome: "Rácio de capital bancário (% RWA)", peso: 10, escala: {tipo: banda, verde: 15, vermelho: 10}, janela: macro}
-      credit_gap: {nome: "Credit-to-GDP gap (BIS, p.p.)", peso: 10, escala: {tipo: banda, verde: 2, vermelho: 10}, janela: macro}
+      capital_bancario: {nome: "Capital bancário / ativos (%)", peso: 10, escala: {tipo: banda, verde: 10, vermelho: 6}, janela: macro}
+      credit_gap: {nome: "Credit-to-GDP gap (p.p., método BIS)", peso: 10, escala: {tipo: banda, verde: 2, vermelho: 10}, janela: macro}
   C:
     indicadores:
       saldo_fiscal: {peso: 18}

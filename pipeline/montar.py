@@ -42,7 +42,55 @@ def _migracao(s):
     return {t: m[t] / p[t] * 100 for t in m if t in p and p[t]}
 
 
-DERIVADOS = {"reer_desvio": _reer_desvio, "juros_receita": _juros_receita, "ied_liquido": _ied_liquido,
+LAMBDA_HP_ANUAL = 400_000 / 4 ** 4    # λ do BIS (trimestral, 400 000) convertido para dados anuais (Ravn–Uhlig)
+MIN_ANOS_GAP = 10
+
+
+def tendencia_hp(y: list[float], lam: float) -> list[float]:
+    """Filtro Hodrick–Prescott: resolve (I + λ D'D) τ = y."""
+    import numpy as np
+    n = len(y)
+    d = np.zeros((n - 2, n))
+    for i in range(n - 2):
+        d[i, i:i + 3] = [1, -2, 1]
+    return list(np.linalg.solve(np.eye(n) + lam * d.T @ d, np.asarray(y, dtype=float)))
+
+
+def emendar_credito(atual: dict, historico: dict, max_buraco: int = 2) -> dict:
+    """Completa a série atual com a histórica (escalada pelo rácio no 1.º ano comum) nos anos em falta,
+    e interpola buracos de até `max_buraco` anos. Nos países do euro a série do WDI só começa em 2001."""
+    c = dict(atual)
+    comuns = sorted(set(atual) & set(historico))
+    if comuns and historico[comuns[0]]:
+        k = atual[comuns[0]] / historico[comuns[0]]
+        for a, v in historico.items():
+            if a < comuns[0]:
+                c.setdefault(a, v * k)
+    anos = sorted(c)
+    for a0, a1 in zip(anos, anos[1:]):
+        if 1 < a1 - a0 <= max_buraco + 1:
+            for a in range(a0 + 1, a1):
+                c[a] = c[a0] + (c[a1] - c[a0]) * (a - a0) / (a1 - a0)
+    return c
+
+
+def _credit_gap(s):
+    """Credit-to-GDP gap à maneira do BIS: crédito/PIB menos a tendência HP calculada só com os anos até t
+    (filtro unilateral — não usa informação futura). Precisa de ≥ 10 anos seguidos."""
+    c = emendar_credito(s["credito"], s.get("historico") or {})
+    out = {}
+    for t in sorted(c):
+        anos = []
+        a = t
+        while a in c:                    # só o troço contínuo que acaba em t
+            anos.insert(0, a)
+            a -= 1
+        if len(anos) >= MIN_ANOS_GAP:
+            out[t] = float(c[t] - tendencia_hp([c[x] for x in anos], LAMBDA_HP_ANUAL)[-1])
+    return out
+
+
+DERIVADOS = {"credit_gap": _credit_gap, "reer_desvio": _reer_desvio, "juros_receita": _juros_receita, "ied_liquido": _ied_liquido,
              "crescimento": _crescimento, "migracao": _migracao}
 
 
@@ -79,7 +127,7 @@ def series_do_indicador(spec: dict, brutos: dict, paises: set[str]) -> dict:
     out = {}
     for iso in paises:
         partes = {k: brutos[chave(s)].get(iso, {}) for k, s in spec["series"].items()}
-        if all(partes.values()):
+        if all(v for k, v in partes.items() if not spec["series"][k].get("opcional")):
             r = f(partes)
             if r:
                 out[iso] = r

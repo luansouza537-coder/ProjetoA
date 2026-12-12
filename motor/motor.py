@@ -62,7 +62,7 @@ class Bloco:
     id: str
     nome: str
     peso: float
-    grupo: str           # robustez | coesao
+    grupo: str           # robustez | coesao | longo_prazo
     linhas: list
 
 
@@ -216,6 +216,10 @@ def preparar(pais: dict, cfg: dict) -> tuple[list[Bloco], dict]:
         peso_mov = sum(l.peso for l in mover)
         blocos.append(Bloco("EN", "Normativos sociais (de E)", e.peso * peso_mov / 100, "coesao", mover))
         e.peso, e.linhas = e.peso * (100 - peso_mov) / 100, ficar
+    # blocos reportados como sinal de longo prazo: não entram no score que classifica
+    for bl in blocos:
+        if bl.id in (cfg.get("longo_prazo") or {}).get("blocos", []):
+            bl.grupo = "longo_prazo"
     return blocos, ctx
 
 
@@ -484,6 +488,9 @@ def analisar(pais: dict, cfg: dict) -> dict:
         co = agregar(blocos, cfg, pais, mult, "coesao")
         co_fs, _ = fit_share(blocos, cfg, "coesao")
         resultado["coesao"] = {"score": co["composto"], "blocos": co["blocos"], "fit_share": co_fs}
+    if (cfg.get("longo_prazo") or {}).get("blocos"):
+        lp = agregar(blocos, cfg, pais, mult, "longo_prazo")
+        resultado["longo_prazo"] = {"score": lp["composto"], "blocos": lp["blocos"]}
     return resultado
 
 

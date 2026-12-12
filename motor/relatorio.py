@@ -84,16 +84,22 @@ def gerar_markdown(r: dict, cfg: dict) -> str:
         p(f"Score: {n(co['score'])}/100 · Fit share: {n(co['fit_share'], 0)}% · "
           + " · ".join(f"{b} {n(v['ajustado'])}" for b, v in co["blocos"].items()) + "\n")
 
+    if "longo_prazo" in r:
+        lp = r["longo_prazo"]
+        p("### Sinal de longo prazo (não classifica)\n")
+        p(" · ".join(f"{b} {n(v['ajustado'])}" for b, v in lp["blocos"].items()) + "\n")
+
     p("## Scores por bloco\n")
     p("| Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |")
     p("|---|---|---|---|---|---|---|")
-    grupos = {**r["central"]["blocos"], **(r.get("coesao", {}).get("blocos", {}))}
+    grupos = {**r["central"]["blocos"], **(r.get("coesao", {}).get("blocos", {})),
+              **(r.get("longo_prazo", {}).get("blocos", {}))}
     for bl in r["blocos"]:
         if bl.id not in grupos:
             continue
         b = grupos[bl.id]
         parcial = " ⚠ Parcial" if b["cobertura"] < cfg["cobertura_parcial"] else ""
-        marca = " (coesão)" if bl.grupo == "coesao" else ""
+        marca = {"coesao": " (coesão)", "longo_prazo": " (longo prazo)"}.get(bl.grupo, "")
         p(f"| {bl.id} {bl.nome}{marca} | {n(bl.peso)}% | {n(b['bruto'])} | ×{n(r['multiplicadores'][bl.id], 2)} — "
           f"{r['trajetoria'][bl.id]} | {n(b['ajustado'])} | {n(b['cobertura'] * 100, 0)}%{parcial} | `{barra(b['ajustado'])}` |")
     ic = r["contagio"]

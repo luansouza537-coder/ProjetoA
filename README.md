@@ -6,6 +6,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 |---|---|
 | `docs/` | Documento do método v6.7 (`.md`, `.pdf`, `.html`) |
 | `config/v6.7.yaml` | Todas as regras numéricas da v6.7 (pesos, thresholds, perfis, vetos, janelas) |
+| `config/v7.1-rascunho.yaml` | v7 corrigida pelo backtest (F2 no score, G como sinal de longo prazo, veto de boom de crédito) |
 | `config/v7-rascunho.yaml` | Proposta v7: herda a v6.7 e liga as decisões estruturais (dois scores, teto por bloco crítico, novos vetos e indicadores, Monte Carlo) |
 | `motor/` | Motor de cálculo |
 | `dados/exemplaria.yaml` | Modelo de ficheiro de entrada (país **fictício**, valores ilustrativos) |
@@ -71,4 +72,12 @@ só com dados até esse ano e verifica se começa uma crise nova nos 3 anos segu
 `resultados/backtest/v<versão>/` e conclusões em `docs/backtest_conclusoes.md`.
 
 Resumo (v6.7): AUC 0,75 para default e 0,69 para crise cambial; taxa de default ou crise cambial em 3 anos de
-2,9% nos Fortes contra 40% nos Críticos. Não antecipa crises bancárias (vaga de 2007–08 nos países ricos).
+2,9% nos Fortes contra 40% nos Críticos. O score não antecipa crises bancárias; o veto de boom de crédito da
+v7.1-rascunho (credit gap > 10 p.p.) sim: 20% de crises bancárias em 3 anos quando acionado, contra 4%.
+
+Comparar versões:
+
+```bash
+python -m pipeline backtest --config config/v6.7.yaml
+python -m pipeline backtest --config config/v7.1-rascunho.yaml
+```

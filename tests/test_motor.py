@@ -322,3 +322,17 @@ def test_confianca_alinhada_quando_limite_inferior_e_critico():
     from motor.vetos import aplicar_escada
     assert len(aplicar_escada(0, 0, 1, "indeterminado")) == 1
     assert len(aplicar_escada(2, 0, 1, "indeterminado")) == 2
+
+
+def test_veto_generico_por_indicador():
+    from motor.vetos import avaliar_vetos
+
+    class F:                                    # folha mínima
+        def __init__(self, v):
+            self.valor, self.estado = v, "ok"
+    cfg = {"vetos": {"boom": {"nome": "Boom", "categoria": "macro", "indicador": "credit_gap", "limiar": 10}},
+           "alerta_proximidade": 0.1, "perfis": {}}
+    ctx = {"perfis": [], "divida_fx": False}
+    assert avaliar_vetos({}, {"credit_gap": F(12.0)}, cfg, ctx)[0]["estado"] == "acionado"
+    assert avaliar_vetos({}, {"credit_gap": F(8.0)}, cfg, ctx)[0]["estado"] == "nao"
+    assert avaliar_vetos({}, {}, cfg, ctx)[0]["estado"] == "nao_verificavel"
