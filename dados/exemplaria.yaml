@@ -1,0 +1,125 @@
+# País FICTÍCIO para demonstração do motor. Os valores são ilustrativos, não são dados reais.
+# Modelo de ficheiro de entrada: copie este ficheiro e substitua os valores e as fontes.
+#
+# Cada indicador: valor, tipo, ano, fonte (obrigatória), url/acesso (recomendados), valor_5a (para trajetória e
+# veto da dívida), subgrupos [mín, máx] (verificação de coerência), nota.
+# Tipos: observado | substituicao | projecao | triangulado | excluido | nao_aplicavel
+# (o tipo «metodo» é atribuído pelo motor aos derivados que ele próprio calcula).
+
+pais: Exemplária (fictício)
+ano_referencia: 2025
+perfis: [P4]
+grupo_rendimento: medio_alto        # alto | medio_alto | medio_baixo | baixo
+divida_predominante_fx: false
+acesso_mercado: true               # acesso a mercado (FMI MAC): o DSA de baixo rendimento fica Não aplicável
+racionamento_divisas: false
+
+peer_group: {}                      # opcional: {divida_p75: 62.0}
+
+eventos:
+  conflito: nenhum                  # nenhum | baixa_intensidade | guerra | controlo_territorial
+  default: nenhum                   # nenhum | default | atrasados | reestruturacao | em_distress
+  deflacao_persistente_com_recessao: false
+  crise_bancaria: false             # (v7)
+  golpe_24m: false                  # (v7)
+
+teste_funcionalidade:               # só é usado se houver veto existencial de conflito (ou golpe na v7)
+  financiamento_externo: cumprido
+  reservas_3_meses: cumprido
+  banco_central_independente: cumprido
+  instituicoes_eleitorais: cumprido
+  servicos_publicos: cumprido
+
+contagio:
+  parceiros:
+    - {nome: Parceiro 1, peso: 0.30, emp_dp: 0.8, rating: BBB}
+    - {nome: Parceiro 2, peso: 0.25, emp_dp: 1.5, rating: [BB+, BB]}
+    - {nome: Parceiro 3, peso: 0.20, emp_dp: -0.4, rating: A-}
+    - {nome: Parceiro 4, peso: 0.15, emp_dp: 2.6, rating: B}
+    - {nome: Parceiro 5, peso: 0.10, emp_dp: 0.2, rating: null}
+
+dados:
+  # A
+  crescimento_pib: {valor: 2.4, tipo: projecao, ano: 2025, fonte: "FMI WEO (ilustrativo)", valor_5a: 1.1}
+  pib_pc_ppp: {valor: 21500, ano: 2024, fonte: "Banco Mundial WDI (ilustrativo)", valor_5a: 18900}
+  fbkf: {valor: 18.6, ano: 2024, fonte: "Contas nacionais (ilustrativo)", valor_5a: 17.2}
+  producao_industrial: {valor: 1.2, ano: 2024, fonte: "INE (ilustrativo)", valor_5a: -0.5}
+  emprego_agricultura: {valor: 12.5, ano: 2024, fonte: "OIT ILOSTAT (ilustrativo)", valor_5a: 14.8}
+  va_manufatura: {valor: 13.1, ano: 2024, fonte: "Banco Mundial WDI (ilustrativo)", valor_5a: 13.9}
+  vendas_varejo: {valor: 1.5, ano: 2024, fonte: "INE (ilustrativo)"}
+  # B
+  inflacao_ipc: {valor: 6.8, ano: 2024, fonte: "INE (ilustrativo)", valor_5a: 4.1}
+  inflacao_nucleo: {valor: 5.9, ano: 2024, fonte: "Banco central (ilustrativo)"}
+  expectativas_inflacao: {valor: 5.2, ano: 2025, fonte: "Inquérito do banco central (ilustrativo)"}
+  reer_desvio: {valor: 12.0, ano: 2024, fonte: "BIS (ilustrativo)"}
+  taxa_politica: {valor: 9.25, ano: 2024, fonte: "Banco central (ilustrativo)", valor_5a: 6.0}
+  credito_privado: {valor: 52.0, ano: 2024, fonte: "Banco Mundial WDI (ilustrativo)", valor_5a: 47.0}
+  npl: {valor: 3.4, ano: 2024, fonte: "FMI FSI (ilustrativo)", valor_5a: 3.9}
+  emp: {valor: 0.9, ano: 2024, fonte: "Cálculo do analista (glossário EMP) (ilustrativo)"}
+  # C
+  saldo_fiscal: {valor: -1.6, ano: 2024, fonte: "Ministério das Finanças, governo geral, primário (ilustrativo)", valor_5a: -0.8}
+  receita: {valor: 27.5, ano: 2024, fonte: "FMI GFS (ilustrativo)", valor_5a: 26.0}
+  juros_receita: {valor: 14.0, ano: 2024, fonte: "FMI GFS (ilustrativo)", valor_5a: 11.5}
+  divida_publica: {valor: 68.0, ano: 2024, fonte: "FMI WEO (ilustrativo)", valor_5a: 61.0}
+  # dsa: só para países sem acesso a mercado — {valor: baixo|moderado|alto|em_distress, ano, fonte}
+  regras_fiscais: {valor: regra_sem_correcao, ano: 2024, fonte: "FMI Fiscal Rules Dataset (ilustrativo)"}
+  protecao_social: {valor: 9.4, ano: 2022, fonte: "OIT World Social Protection Report (ilustrativo)"}
+  # D
+  balanca_comercial: {valor: -1.8, ano: 2024, fonte: "Banco central (ilustrativo)"}
+  conta_corrente: {valor: -3.1, ano: 2024, fonte: "FMI BOP (ilustrativo)", valor_5a: -2.2}
+  reservas_brutas: {valor: 41.0, ano: 2024, fonte: "FMI IFS, USD mil milhões (ilustrativo)", valor_5a: 38.0}
+  importacoes_bs: {valor: 96.0, ano: 2024, fonte: "FMI BOP, USD mil milhões (ilustrativo)", valor_5a: 80.0}
+  divida_externa: {valor: 44.0, ano: 2024, fonte: "Banco Mundial IDS (ilustrativo)"}
+  servico_divida: {valor: 21.0, ano: 2024, fonte: "Banco Mundial IDS (ilustrativo)"}
+  ied_liquido: {valor: 1.9, ano: 2024, fonte: "UNCTAD (ilustrativo)", valor_5a: 2.3}
+  remessas: {valor: 2.1, ano: 2024, fonte: "Banco Mundial KNOMAD (ilustrativo)"}
+  hhi_exportacoes: {valor: 0.12, ano: 2023, fonte: "UN Comtrade (ilustrativo)"}
+  dep_cereais: {valor: 35.0, ano: 2022, fonte: "FAO FAOSTAT (ilustrativo)"}
+  dep_energia: {valor: 28.0, ano: 2023, fonte: "IEA (ilustrativo)"}
+  # E
+  desemprego: {valor: 7.9, ano: 2024, fonte: "OIT ILOSTAT (ilustrativo)", valor_5a: 9.1}
+  informalidade: {valor: 41.0, ano: 2023, fonte: "OIT ILOSTAT (ilustrativo)"}
+  neet: {valor: 19.0, ano: 2023, fonte: "OIT ILOSTAT (ilustrativo)"}
+  gini: {valor: 0.44, ano: 2022, fonte: "Banco Mundial PIP (ilustrativo)"}
+  pobreza_monetaria: {valor: 3.5, ano: 2022, fonte: "Banco Mundial PIP (ilustrativo)"}
+  pobreza_multidim: {valor: 4.0, ano: 2021, fonte: "PNUD/OPHI MPI (ilustrativo)"}
+  idh_d: {valor: 0.62, ano: 2023, fonte: "PNUD (ilustrativo)"}
+  mortalidade_infantil: {valor: 12.5, ano: 2023, fonte: "UN IGME (ilustrativo)", subgrupos: [11.2, 13.8]}
+  oop_saude: {valor: 27.0, ano: 2022, fonte: "OMS GHED (ilustrativo)"}
+  matricula_superior: {valor: 55.0, ano: 2023, fonte: "UNESCO UIS (ilustrativo)"}
+  lays: {valor: 7.8, ano: 2020, fonte: "Banco Mundial HCI (ilustrativo)"}
+  salario_medio: {valor: 1450, ano: 2023, fonte: "OIT (ilustrativo)"}
+  salario_minimo: {valor: 520, ano: 2024, fonte: "Legislação nacional (ilustrativo)"}
+  sigi: {valor: 24.0, ano: 2023, fonte: "OCDE SIGI (ilustrativo)"}
+  spar: {valor: 71.0, ano: 2024, fonte: "OMS e-SPAR (ilustrativo)"}
+  suicidio: {valor: 6.5, ano: 2021, fonte: "OMS (ilustrativo)"}
+  casamento_infantil: {valor: 18.0, ano: 2021, fonte: "UNICEF (ilustrativo)"}
+  ituc: {valor: 4, ano: 2025, fonte: "ITUC Global Rights Index (ilustrativo)"}
+  # pensoes: opcional — sem dados, sai do denominador
+  # F1
+  pefa: {valor: C+, ano: 2019, fonte: "PEFA (ilustrativo)"}
+  wgi_ge: {valor: 52.0, ano: 2023, fonte: "Banco Mundial WGI (ilustrativo)"}
+  execucao_investimento: {valor: 74.0, ano: 2023, fonte: "Ministério das Finanças (ilustrativo)"}
+  agua: {valor: 97.0, ano: 2022, fonte: "JMP OMS/UNICEF (ilustrativo)"}
+  saneamento: {valor: 88.0, ano: 2022, fonte: "JMP OMS/UNICEF (ilustrativo)"}
+  eletricidade: {valor: 99.5, ano: 2022, fonte: "Banco Mundial (ilustrativo)"}
+  movel: {valor: 128.0, ano: 2023, fonte: "UIT (ilustrativo)"}
+  internet: {valor: 81.0, ano: 2023, fonte: "UIT (ilustrativo)"}
+  egdi: {valor: 0.76, ano: 2024, fonte: "ONU EGDI (ilustrativo)"}
+  produtividade: {valor: 0.8, ano: 2024, fonte: "OIT (ilustrativo)", valor_5a: 0.3}
+  # F2
+  wgi_va: {valor: 58.0, ano: 2023, fonte: "Banco Mundial WGI (ilustrativo)"}
+  wgi_pv: {valor: 35.0, ano: 2023, fonte: "Banco Mundial WGI (ilustrativo)"}
+  wgi_rq: {valor: 55.0, ano: 2023, fonte: "Banco Mundial WGI (ilustrativo)"}
+  wgi_cc: {valor: 44.0, ano: 2023, fonte: "Banco Mundial WGI (ilustrativo)"}
+  democracia: {valor: 72, ano: 2024, fonte: "Freedom House (ilustrativo)"}
+  estado_direito: {valor: 47.0, ano: 2023, fonte: "Banco Mundial WGI (ilustrativo)"}
+  rsf: {valor: 88, ano: 2025, fonte: "RSF (ilustrativo)"}
+  # G
+  tfr: {valor: 1.65, ano: 2023, fonte: "ONU WPP (ilustrativo)", valor_5a: 1.75}
+  # dependencia_idosos = % da população com 65+ anos (decisão v6.7)
+  dependencia_idosos: {valor: 15.2, ano: 2023, fonte: "ONU WPP (ilustrativo)", valor_5a: 12.9}
+  saldo_migratorio: {valor: -0.1, ano: 2023, fonte: "ONU WPP (ilustrativo)"}
+  emigracao_qualificados: {valor: 9.0, ano: 2015, fonte: "OCDE DIOC (ilustrativo)"}
+  # H
+  gri: {valor: 3.1, ano: 2022, fonte: "Pew Research Center (ilustrativo)"}

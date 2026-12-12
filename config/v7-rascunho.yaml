@@ -1,0 +1,58 @@
+# Proposta v7 (rascunho) — herda a v6.7 e liga as decisões estruturais.
+# Cada bloco abaixo é uma decisão do autor: apagar a linha volta ao comportamento da v6.7.
+
+herda: v6.7.yaml
+versao: "7.0-rascunho"
+
+construto: duplo            # Score de Robustez classifica; Índice de Coesão e Legitimidade é reportado ao lado
+coesao:
+  blocos: [F2, H]
+  linhas_E: [sigi, ituc, suicidio, casamento_infantil]
+
+cobertura_minima:
+  pelo_menos_um_de: [E, F1]  # F2 deixa de estar no score de robustez
+
+teto_bloco_critico:
+  ativo: true
+
+racionamento_divisas:
+  modo: veto
+
+monte_carlo:
+  ativo: true
+
+teste_funcionalidade_para: [conflito, golpe]
+
+vetos:
+  crise_bancaria:
+    nome: Crise bancária sistémica (critérios Laeven–Valencia)
+    categoria: macro
+  racionamento:
+    nome: Racionamento de divisas
+    categoria: macro
+  hiperinflacao:
+    nome: Hiperinflação (> 100% ao ano)
+    categoria: existencial
+    limiar: 100
+  golpe:
+    nome: Mudança inconstitucional de governo (últimos 24 meses)
+    categoria: existencial
+
+blocos:
+  B:
+    indicadores:
+      inflacao_ipc: {peso: 15}
+      credito_privado: {peso: 10}
+      npl: {peso: 10}
+      emp: {peso: 15}
+      capital_bancario: {nome: "Rácio de capital bancário (% RWA)", peso: 10, escala: {tipo: banda, verde: 15, vermelho: 10}, janela: macro}
+      credit_gap: {nome: "Credit-to-GDP gap (BIS, p.p.)", peso: 10, escala: {tipo: banda, verde: 2, vermelho: 10}, janela: macro}
+  C:
+    indicadores:
+      saldo_fiscal: {peso: 18}
+      receita: {peso: 15}
+      juros_receita: {peso: 12}
+      divida_publica: {peso: 18}
+      protecao_social: {peso: 7}
+      necessidades_financiamento: {nome: "Necessidades brutas de financiamento (% PIB)", peso: 10, escala: {tipo: banda, verde: 10, vermelho: 15}, janela: macro}
+      divida_fx: {nome: "Dívida pública em moeda estrangeira (% do total)", peso: 5, escala: {tipo: banda, verde: 20, vermelho: 50}, janela: macro}
