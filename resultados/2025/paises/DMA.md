@@ -1,26 +1,26 @@
-# Dominica — Análise de país (método v6.8)
+# Dominica — Análise de país (método v6.9)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v6.8 · Classificação: Intermédio (alerta geopolítico (Estado funcional)) · Score: 60,4/100 · Fit share: 54% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v6.9 · Classificação: Intermédio (alerta geopolítico (Estado funcional)) · Score: 56,9/100 · Fit share: 64% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 33,1 · máximo 78,4 (informativos)
+- Classe central: Intermédio; faixa Frágil a Intermédio
+- Limites extremos: mínimo 40,2 · máximo 69,7 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
-| A Atividade e Transformação Produtiva | 10,0% | 76,4 | ×1,05 — melhorando (+52,7 pontos) | 80,2 | 60% | `████████████████░░░░` |
+| A Atividade e Transformação Produtiva | 9,0% | 76,4 | ×1,05 — melhorando (+52,7 pontos) | 80,2 | 60% | `████████████████░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 76,5 | ×1,05 — melhorando (+30,2 pontos) | 80,4 | 70% | `████████████████░░░░` |
-| C Fiscal | 15,0% | 73,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,3 | 75% | `███████████████░░░░░` |
-| D Setor Externo | 18,0% | 32,6 | ×1,00 — estável (-1,2 pontos) | 32,6 | 67% | `███████░░░░░░░░░░░░░` |
-| E Trabalho e Social | 18,0% | 42,5 | ×1,00 — série de 5 anos em 2/18 indicadores — ×1,00 declarado | 42,5 | 20% ⚠ Parcial | `█████████░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 94,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,2 | 38% ⚠ Parcial | `███████████████████░` |
-| F2 Qualidade Institucional | 7,0% | 99,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,0 | 57% | `████████████████████` |
+| C Fiscal | 13,0% | 73,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,3 | 75% | `███████████████░░░░░` |
+| D Setor Externo | 16,0% | 40,3 | ×1,00 — estável (-1,2 pontos) | 40,3 | 75% | `████████░░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 46,1 | ×1,00 — série de 5 anos em 2/19 indicadores — ×1,00 declarado | 46,1 | 48% ⚠ Parcial | `█████████░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 68,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 68,6 | 38% ⚠ Parcial | `██████████████░░░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 67,4 | ×0,95 — deteriorando (-6,1 pontos) | 64,0 | 100% | `█████████████░░░░░░░` |
 | G Demografia e Migração | 10,0% | 30,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 30,6 | 85% | `██████░░░░░░░░░░░░░░` |
-| H Liberdade Religiosa | 5,0% | — | ×1,00 — série de 5 anos em 0/1 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
+| H Liberdades e direitos | 12,0% | 54,7 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 54,7 | 90% | `███████████░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -86,20 +86,20 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Serviço da dívida externa (% exportações) | 18,51 | 2025 | Observado | 64,9 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
 | Basic Balance (CC + IED líquido, % PIB) | -31,86 | 2025 | Derivado (método) | 0,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
 | Remessas (% PIB) | 5,48 | 2025 | Observado | 100,0 | 8% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
-| Concentração exportadora (HHI por produto) | — | — | Excluído | — | 8% | Sem dados |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |
 | Dependência de importação de cereais (%) | — | — | Excluído | — | 8% | Sem dados |
 | Dependência de importação de energia líquida (%; exportador ≤ 0) | — | — | Excluído | — | 8% | Sem dados |
+| Combustíveis (% das exportações de bens) | 0,01 | 2023 | Observado | 100,0 | 8% | Banco Mundial WDI (TX.VAL.FUEL.ZS.UN) |
 
 ### E. Trabalho e Social
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
-| Desemprego + Informalidade + NEET › Informalidade (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
-| Desemprego + Informalidade + NEET › NEET (%) | — | — | Excluído | — | 20% × 20% | Sem dados |
-| Gini + Pobreza + IDH-D › Gini (0–1) | — | — | Excluído | — | 15% × 40% | Sem dados |
-| Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | — | — | Excluído | — | 15% × 40% | Sem dados |
+| Desemprego + Informalidade + NEET › Informalidade (%) | 36,16 | 2025 | Triangulado | 79,5 | 20% × 40% | Imputação prudente: percentil 25 de 16 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
+| Desemprego + Informalidade + NEET › NEET (%) | 22,25 | 2025 | Triangulado | 18,3 | 20% × 20% | Imputação prudente: percentil 25 de 12 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
+| Gini + Pobreza + IDH-D › Gini (0–1) | 0,45 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 12 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
+| Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 4,60 | 2025 | Triangulado | 67,5 | 15% × 40% | Imputação prudente: percentil 25 de 12 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
 | Mortalidade infantil + OOP › Mortalidade infantil (por 1.000) | 33,30 | 2024 | Observado | 26,8 | 15% × 60% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
@@ -108,19 +108,20 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Educação (Matrícula + LAYS) › LAYS (anos; provisório) | 8,01 | 2020 | Observado | 50,2 | 10% × 40% | Banco Mundial WDI (HD.HCI.LAYS) |
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
-| SIGI (género) | — | — | Excluído | — | 5% | Sem dados |
 | IHR SPAR da OMS (substitui o GHS Index) | — | — | Excluído | — | 5% | Sem dados |
 | Taxa de suicídio (por 100 mil) | — | — | Excluído | — | 5% | Sem dados |
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | ITUC Global Rights Index (1–5+; 5+ = 5) | — | — | Excluído | — | 5% | Sem dados |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |
+| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 50% | Sem dados |
+| Igualdade de género › Participação feminina no trabalho (% da masculina) | 64,87 | 2025 | Triangulado | 49,6 | 5% × 50% | Imputação prudente: percentil 25 de 16 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 
 ### F1. Capacidade Estatal
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 54,41 | 2025 | Derivado (método) | 100,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 54,41 | 2025 | Derivado (método) | 44,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 20% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 97,00 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 80,37 | 2017 | Excluído | — | 20% × 33% | Fora da janela de idade (8 anos > 3) |
@@ -130,17 +131,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Digitalização › EGDI (0–1) | — | — | Excluído | — | 15% × 33% | Sem dados |
 | Crescimento da produtividade por trabalhador (%) | — | — | Excluído | — | 15% | Sem dados |
 
-### F2. Qualidade Institucional
+### F2. Governação e Estado de direito
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governança (4 dimensões WGI) › WGI Voice & Accountability (percentil) | 66,83 | 2025 | Derivado (método) | 100,0 | 32% × 25% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Governança (4 dimensões WGI) › WGI Political Stability (percentil) | 80,10 | 2025 | Derivado (método) | 100,0 | 32% × 25% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governança (4 dimensões WGI) › WGI Regulatory Quality (percentil) | 57,84 | 2025 | Derivado (método) | 92,8 | 32% × 25% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
-| Governança (4 dimensões WGI) › WGI Control of Corruption (percentil; ou CPI em percentil) | 68,93 | 2025 | Derivado (método) | 100,0 | 32% × 25% | Banco Mundial WGI (GOV_WGI_CC.EST) |
-| Qualidade democrática (FH 0–100; V-Dem × 100) | — | — | Excluído | — | 31% | Sem dados |
-| WGI Rule of Law (percentil) | 64,08 | 2025 | Derivado (método) | 100,0 | 25% | Banco Mundial WGI (GOV_WGI_RL.EST) |
-| Liberdade de imprensa (posição RSF) | — | — | Excluído | — | 12% | Sem dados |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 80,10 | 2025 | Derivado (método) | 91,1 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 57,84 | 2025 | Derivado (método) | 50,6 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 68,93 | 2025 | Derivado (método) | 70,8 | 60% × 33% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| WGI Rule of Law (percentil) | 64,08 | 2025 | Derivado (método) | 62,0 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração
 
@@ -151,11 +149,17 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo migratório (% pop./ano) | -0,37 | 2025 | Derivado (método) | 100,0 | 15% | Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL); Migração líquida / população |
 | Emigração de qualificados (%) | — | — | Excluído | — | 15% | Sem dados |
 
-### H. Liberdade Religiosa
+### H. Liberdades e direitos
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| GRI — Government Restrictions Index (0–10) | — | — | Excluído | — | 100% | Sem dados |
+| GRI — Government Restrictions Index (0–10) | — | — | Excluído | — | 10% | Sem dados |
+| Democracia liberal (V-Dem × 100) | 37,60 | 2025 | Triangulado | 19,0 | 25% | Imputação prudente: percentil 25 de 13 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
+| Direitos políticos e liberdades civis (Freedom House, 0–100) | 92,00 | 2025 | Derivado (método) | 100,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
+| Liberdade de expressão (V-Dem × 100) | 70,60 | 2025 | Triangulado | 58,9 | 15% | Imputação prudente: percentil 25 de 13 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
+| WGI Voice & Accountability (percentil) | 66,83 | 2025 | Derivado (método) | 67,0 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
+| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 38,45 | 2025 | Triangulado | 26,2 | 10% | Imputação prudente: percentil 25 de 14 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
+| Empoderamento político das mulheres (V-Dem × 100) | 72,20 | 2025 | Triangulado | 63,4 | 10% | Imputação prudente: percentil 25 de 13 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

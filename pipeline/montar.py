@@ -7,7 +7,7 @@ import statistics
 
 from .baixar import chave, url_serie
 
-NOMES_FONTE = {"wb": "Banco Mundial WDI", "imf": "FMI", "wgi": "Banco Mundial WGI"}
+NOMES_FONTE = {"wb": "Banco Mundial WDI", "imf": "FMI", "wgi": "Banco Mundial WGI", "owid": "Our World in Data"}
 
 
 # ---------------------------------------------------------------- séries derivadas pelo método
@@ -90,7 +90,12 @@ def _credit_gap(s):
     return out
 
 
-DERIVADOS = {"credit_gap": _credit_gap, "reer_desvio": _reer_desvio, "juros_receita": _juros_receita, "ied_liquido": _ied_liquido,
+def _soma(s):
+    partes = list(s.values())
+    return {t: sum(p[t] for p in partes) for t in partes[0] if all(t in p for p in partes)}
+
+
+DERIVADOS = {"soma": _soma, "credit_gap": _credit_gap, "reer_desvio": _reer_desvio, "juros_receita": _juros_receita, "ied_liquido": _ied_liquido,
              "crescimento": _crescimento, "migracao": _migracao}
 
 
@@ -140,7 +145,8 @@ def _descricao_fonte(spec: dict) -> tuple[str, str]:
     for s in series:
         nome = "Banco Mundial WGI" if s.get("source") == 3 else spec.get("nome_fonte") or NOMES_FONTE[s["fonte"]]
         partes.append(f"{nome} ({s['codigo']})")
-        urls.append(url_serie(s, (2000, 2026)))
+        urls.append(f"https://ourworldindata.org/grapher/{s['codigo']}" if s["fonte"] == "owid"
+                    else url_serie(s, (2000, 2026)))
     return "; ".join(partes), urls[0]
 
 
@@ -189,3 +195,74 @@ def montar_pais(pais_meta: dict, ano_ref: int, finais: dict, fontes: dict, event
     if entrada["racionamento_divisas"] is None:
         entrada.pop("racionamento_divisas")
     return entrada
+
+
+# ---------------------------------------------------------------- imputação conservadora (v6.9)
+
+def _folhas_cfg(cfg: dict) -> dict:
+    out = {}
+    for b in cfg["blocos"].values():
+        for lid, linha in b["indicadores"].items():
+            for fid, folha in (linha["sub"].items() if "sub" in linha else [(lid, linha)]):
+                out[fid] = folha
+    return out
+
+
+def imputar(metas: list[dict], entradas: list[dict], cfg: dict) -> None:
+    """Preenche indicadores em falta com um valor prudente dos países parecidos (config `imputacao`).
+
+    Dadores: países com dado dentro da janela, da mesma região e grupo de rendimento (pelo menos
+    `minimo_dadores`); se não houver que cheguem, do mesmo grupo de rendimento em todo o mundo.
+    Valor: o do dador no percentil `percentil` do *score* (25 = pior quartil) — quem não publica
+    não fica com uma nota média de graça. Entra como Triangulado (perde metade do peso no fit share)."""
+    imp = cfg.get("imputacao") or {}
+    if not imp.get("ativo"):
+        return
+    from motor.escalas import pontuar
+    folhas = _folhas_cfg(cfg)
+    minimo, pct = int(imp.get("minimo_dadores", 3)), float(imp.get("percentil", 25))
+    for ind in imp["indicadores"]:
+        folha = folhas.get(ind)
+        if folha is None:
+            continue
+        janela = cfg["janelas"][folha["janela"]]
+
+        def fresco(e, ent):
+            return (e is not None and e.get("valor") is not None and e.get("tipo") not in ("excluido", "triangulado")
+                    and e.get("ano") is not None and ent["ano_referencia"] - int(e["ano"]) <= janela)
+
+        dadores = []
+        for m, ent in zip(metas, entradas):
+            e = ent["dados"].get(ind)
+            if fresco(e, ent):
+                try:
+                    sc = pontuar(e["valor"], folha["escala"], "emergente")
+                except Exception:
+                    continue
+                dadores.append((m["regiao"], ent["grupo_rendimento"], sc, e["valor"]))
+        for m, ent in zip(metas, entradas):
+            if fresco(ent["dados"].get(ind), ent):
+                continue
+            grupo = [d for d in dadores if d[0] == m["regiao"] and d[1] == ent["grupo_rendimento"]]
+            onde = "mesma região e rendimento"
+            if len(grupo) < minimo:
+                grupo, onde = [d for d in dadores if d[1] == ent["grupo_rendimento"]], "mesmo grupo de rendimento"
+            if len(grupo) < minimo:
+                continue
+            grupo.sort(key=lambda d: d[2])
+            k = min(len(grupo) - 1, int(round(pct / 100 * (len(grupo) - 1))))
+            antigo = ent["dados"].get(ind)
+            ent["dados"][ind] = {
+                "valor": round(grupo[k][3], 4), "tipo": "triangulado", "ano": ent["ano_referencia"],
+                "fonte": f"Imputação prudente: percentil {pct:g} de {len(grupo)} países ({onde})",
+                "nota": "Sem dado recente: valor estimado a partir de países parecidos" +
+                        (f" (último dado próprio: {antigo['ano']})" if antigo and antigo.get("ano") else ""),
+                "imputado": True,
+            }
+
+
+def montar_ano(paises: list[dict], ano_ref: int, finais: dict, fontes: dict, eventos: dict, cfg: dict) -> list[dict]:
+    """Entradas de todos os países num ano, já com a imputação da configuração aplicada."""
+    entradas = [montar_pais(m, ano_ref, finais, fontes, eventos) for m in paises]
+    imputar(paises, entradas, cfg)
+    return entradas

@@ -348,3 +348,20 @@ def test_v68_teto_institucional_e_credito_em_u():
     idx, nota = teto_por_blocos(res, v68)
     assert CLASSES[idx] == "Moderado" and "instituições" in nota
     assert CLASSES[teto_por_blocos({"F2": {"ajustado": 30.0, "cobertura": 0.6}}, v68)[0]] == "Forte"   # sem teto
+
+
+def test_v69_liberdades_teto_duplo_e_pesos():
+    from motor.motor import teto_por_blocos
+    v69 = carregar_config(RAIZ / "config" / "v6.9.yaml")
+    assert v69["blocos"]["H"]["peso"] == 12 and "democracia" in v69["blocos"]["H"]["indicadores"]
+    assert "democracia" not in v69["blocos"]["F2"]["indicadores"]
+    assert sum(b["peso"] for b in v69["blocos"].values()) == 100
+    # liberdades quase inexistentes: no máximo Moderado, mesmo com governação perfeita
+    idx, nota = teto_por_blocos({"F2": {"ajustado": 100.0, "cobertura": 1.0}, "H": {"ajustado": 5.0, "cobertura": 0.8}}, v69)
+    assert CLASSES[idx] == "Moderado" and "liberdades" in nota
+    # governação: o limiar desceu para 15 com a escala mais exigente
+    assert CLASSES[teto_por_blocos({"F2": {"ajustado": 20.0, "cobertura": 1.0}}, v69)[0]] == "Forte"
+    idx, nota = teto_por_blocos({"F2": {"ajustado": 10.0, "cobertura": 1.0}}, v69)
+    assert CLASSES[idx] == "Moderado" and "governação" in nota
+    # H sem cobertura suficiente não aplica teto
+    assert CLASSES[teto_por_blocos({"H": {"ajustado": 5.0, "cobertura": 0.2}}, v69)[0]] == "Forte"

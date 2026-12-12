@@ -1,0 +1,77 @@
+# v6.9 — liberdades e direitos com peso próprio (revisão do caso das monarquias do Golfo no topo).
+# Problema na v6.8: a democracia era 1 de 5 linhas do F2 (7% do total) e os indicadores onde estes
+# Estados pontuam pior (democracia, imprensa, religião, direitos laborais, género) não tinham dados —
+# e o que falta sai do denominador. Ver docs/alteracoes_v6.9.md.
+herda: v6.8.yaml
+versao: "6.9"
+
+# 1. Dois tetos: governação muito fraca (F2) e liberdades quase inexistentes (H) limitam a classe a Moderado.
+#    Um país pode ser rico e bem gerido, mas sem liberdades básicas não chega a «Forte».
+#    O limiar do F2 desce de 25 para 15 porque a escala ficou mais exigente (ponto 5): 15 corresponde,
+#    como antes, a governação abaixo do percentil ~38 do mundo.
+teto_instituicoes:
+  - {ativo: true, bloco: F2, limiar: 15, teto: Moderado, motivo: "governação"}
+  - {ativo: true, bloco: H, limiar: 25, teto: Moderado, motivo: "liberdades"}
+
+# 2. Imputação prudente: sem dado recente, usa-se o pior quartil dos países parecidos (mesma região e
+#    rendimento; senão, mesmo rendimento) e o dado conta como Triangulado. Não publicar deixa de compensar.
+imputacao:
+  ativo: true
+  percentil: 25
+  minimo_dadores: 3
+  indicadores: [democracia, direitos_fh, expressao, mulheres_poder, rsf, wgi_va,
+                gini, pobreza_monetaria, neet, informalidade, participacao_feminina]
+
+blocos:
+  # Pesos dos blocos: H passa de 5 para 12; o resto sai de A, C, D e E (soma 100).
+  A: {peso: 9}
+  C: {peso: 13}
+  D:
+    peso: 16
+    indicadores:
+      # 3. Concentração exportadora medida: peso dos combustíveis nas exportações de bens (Banco Mundial).
+      #    O HHI por produto continua sem fonte automática e sai.
+      hhi_exportacoes: null
+      combustiveis_exportacoes: {nome: "Combustíveis (% das exportações de bens)", peso: 8, escala: {tipo: banda, verde: 20, vermelho: 60}, janela: macro}
+  E:
+    peso: 16
+    indicadores:
+      # 4. Género: SIGI (sem fonte automática) acompanhado da participação feminina no trabalho.
+      sigi: null
+      genero:
+        nome: Igualdade de género
+        peso: 5
+        sub:
+          sigi: {nome: "SIGI (género)", peso: 50, escala: {tipo: banda, verde: 20, vermelho: 40}, janela: periodico}
+          participacao_feminina: {nome: "Participação feminina no trabalho (% da masculina)", peso: 50, escala: {tipo: banda, verde: 80, vermelho: 50}, janela: indice_anual}
+  F1:
+    indicadores:
+      capacidade_impl:
+        sub:
+          # 5. Percentis: 100 só a partir do percentil 85 (antes bastava o 60 e o topo ficava todo empatado).
+          wgi_ge: {escala: {tipo: banda, verde: 85, vermelho: 30, mid: null}}
+  F2:
+    nome: Governação e Estado de direito
+    indicadores:
+      governanca:
+        nome: Governação (3 dimensões WGI)
+        peso: 60
+        sub:
+          wgi_va: null
+          wgi_pv: {peso: 34, escala: {verde: 85, vermelho: 30}}
+          wgi_rq: {peso: 33, escala: {verde: 85, vermelho: 30}}
+          wgi_cc: {nome: "WGI Control of Corruption (percentil)", peso: 33, escala: {verde: 85, vermelho: 30}}
+      democracia: null
+      rsf: null
+      estado_direito: {peso: 40, escala: {verde: 85, vermelho: 30}}
+  H:
+    nome: Liberdades e direitos
+    peso: 12
+    indicadores:
+      democracia: {nome: "Democracia liberal (V-Dem × 100)", peso: 25, escala: {tipo: banda, verde: 70, vermelho: 30}, janela: indice_anual}
+      direitos_fh: {nome: "Direitos políticos e liberdades civis (Freedom House, 0–100)", peso: 20, escala: {tipo: banda, verde: 80, vermelho: 40}, janela: indice_anual}
+      expressao: {nome: "Liberdade de expressão (V-Dem × 100)", peso: 15, escala: {tipo: banda, verde: 85, vermelho: 50}, janela: indice_anual}
+      wgi_va: {nome: "WGI Voice & Accountability (percentil)", peso: 10, escala: {tipo: banda, verde: 85, vermelho: 30}, janela: indice_anual}
+      rsf: {nome: "Liberdade de imprensa (pontuação RSF; 0 = mais livre)", peso: 10, escala: {tipo: banda, verde: 20, vermelho: 45}, janela: periodico}
+      mulheres_poder: {nome: "Empoderamento político das mulheres (V-Dem × 100)", peso: 10, escala: {tipo: banda, verde: 85, vermelho: 50}, janela: indice_anual}
+      gri: {peso: 10}

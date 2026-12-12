@@ -21,11 +21,11 @@ from motor.motor import classificar
 from motor.relatorio import gerar_markdown, n
 
 from .baixar import baixar_paises, baixar_serie, chave, series_necessarias
-from .montar import montar_pais, series_do_indicador
+from .montar import montar_ano, series_do_indicador
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CACHE = RAIZ / "cache"
-CONFIG_PADRAO = "v6.8.yaml"          # versão oficial do método usada por omissão
+CONFIG_PADRAO = "v6.9.yaml"          # versão oficial do método usada por omissão
 
 
 def _carregar(forcar=False):
@@ -148,8 +148,7 @@ def correr(ano: int, config: str, apenas: list[str] | None, forcar: bool):
     (pasta_res / "paises").mkdir(parents=True, exist_ok=True)
     pasta_dados.mkdir(parents=True, exist_ok=True)
     linhas = []
-    for meta in paises:
-        entrada = montar_pais(meta, ano, finais, fontes, eventos)
+    for meta, entrada in zip(paises, montar_ano(paises, ano, finais, fontes, eventos, cfg)):
         (pasta_dados / f"{meta['iso3']}.yaml").write_text(
             yaml.safe_dump(entrada, allow_unicode=True, sort_keys=False, width=200), encoding="utf-8")
         r = analisar(entrada, cfg)
@@ -173,7 +172,7 @@ def backtest(de: int, ate: int, config: str, horizonte: int):
     finais = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in fontes["indicadores"].items()}
     crises = bt.ler_crises(RAIZ / "resultados" / "crises.csv")
     anos = list(range(de, ate + 1))
-    linhas = bt.painel(paises, anos, finais, fontes, carregar_eventos(), cfg, montar_pais, crises, horizonte)
+    linhas = bt.painel(paises, anos, finais, fontes, carregar_eventos(), cfg, montar_ano, crises, horizonte)
     pasta = RAIZ / "resultados" / "backtest" / f"v{cfg['versao']}"
     pasta.mkdir(parents=True, exist_ok=True)
     with open(pasta / "painel.csv", "w", newline="", encoding="utf-8") as f:

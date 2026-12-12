@@ -3,6 +3,7 @@
 #
 #   fonte: wb  -> API do Banco Mundial (WDI; source 3 = WGI)
 #   fonte: imf -> API DataMapper do FMI (WEO e Fiscal Monitor)
+#   fonte: owid -> gráfico do Our World in Data em CSV (codigo = nome do gráfico, coluna = coluna do valor)
 #   tipo: observado (por defeito) | metodo | substituicao — o tipo do método (Passo 2)
 #   escala: multiplicador aplicado ao valor (ex.: Gini 0–100 -> 0–1)
 #   derivado: cálculo feito pelo pipeline a partir de várias séries (ver pipeline/montar.py)
@@ -68,6 +69,17 @@ indicadores:
   wgi_rq:               {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_RQ.EST, source: 3}}, tipo: metodo}
   wgi_cc:               {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_CC.EST, source: 3}}, tipo: metodo}
   estado_direito:       {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_RL.EST, source: 3}}, tipo: metodo}
+  # D — concentração das exportações (v6.9)
+  combustiveis_exportacoes: {fonte: wb, codigo: TX.VAL.FUEL.ZS.UN}
+  # E — género (v6.9)
+  participacao_feminina: {fonte: wb, codigo: SL.TLF.CACT.FM.ZS}
+  # Liberdades e direitos (bloco H na v6.9)
+  democracia:           {fonte: owid, codigo: liberal-democracy-index, coluna: libdem_vdem__estimate_best, escala: 100, nome_fonte: "V-Dem via Our World in Data", nota: "Índice de democracia liberal do V-Dem (0–1) × 100"}
+  direitos_fh:          {derivado: soma, series: {civis: {fonte: owid, codigo: civil-liberties-score-fh, coluna: civlibs_score}, politicos: {fonte: owid, codigo: political-rights-score-fh, coluna: polrights_score}}, tipo: metodo, nota: "Freedom House: liberdades civis (0–60) + direitos políticos (0–40)"}
+  expressao:            {fonte: owid, codigo: freedom-of-expression-index, coluna: freeexpr_vdem__estimate_best, escala: 100, nome_fonte: "V-Dem via Our World in Data", nota: "Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"}
+  rsf:                  {fonte: owid, codigo: press-freedom-index-rsf, coluna: press_freedom_score, nome_fonte: "RSF via Our World in Data", tipo: substituicao, nota: "Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021"}
+  mulheres_poder:       {fonte: owid, codigo: women-political-empowerment-index, coluna: wom_emp_vdem__estimate_best, escala: 100, nome_fonte: "V-Dem via Our World in Data", nota: "Empoderamento político das mulheres (V-Dem, 0–1) × 100"}
+  regime:               {fonte: owid, codigo: political-regime, coluna: regime_row_owid, mapa: {"Closed autocracy": 0, "Electoral autocracy": 1, "Electoral democracy": 2, "Liberal democracy": 3}, nome_fonte: "Regimes of the World (V-Dem) via Our World in Data", nota: "0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal"}
   # G — Demografia
   tfr:                  {fonte: wb, codigo: SP.DYN.TFRT.IN}
   dependencia_idosos:   {fonte: wb, codigo: SP.POP.65UP.TO.ZS}

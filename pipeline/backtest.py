@@ -37,12 +37,11 @@ def ler_crises(path: pathlib.Path) -> dict:
     return out
 
 
-def painel(paises, anos, finais, fontes, eventos, cfg, montar_pais, crises, horizonte=3):
+def painel(paises, anos, finais, fontes, eventos, cfg, montar_ano, crises, horizonte=3):
     linhas = []
     for t in anos:
-        for meta in paises:
+        for meta, entrada in zip(paises, montar_ano(paises, t, finais, fontes, eventos, cfg)):
             iso = meta["iso3"]
-            entrada = montar_pais(meta, t, finais, fontes, eventos)
             r = analisar(entrada, cfg)
             if r["score"] is None or (r["motivo_condicional"] and "dados insuficientes" in r["motivo_condicional"]):
                 continue

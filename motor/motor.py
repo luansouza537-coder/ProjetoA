@@ -369,16 +369,23 @@ def teto_por_blocos(res_blocos: dict, cfg: dict) -> tuple[int, str]:
 
 
 def _teto_instituicoes(res_blocos: dict, cfg: dict) -> tuple[int, str]:
-    """v6.8: instituições muito fracas limitam a classe (um país sem Estado de direito não é «Forte»)."""
-    t = cfg.get("teto_instituicoes") or {}
-    b = t.get("bloco")
-    if not t.get("ativo") or b not in res_blocos:
-        return len(CLASSES) - 1, ""
-    r = res_blocos[b]
-    if (r["ajustado"] is not None and r["cobertura"] >= cfg["cobertura_minima"]["cobertura_bloco"]
-            and r["ajustado"] < t["limiar"]):
-        return CLASSES.index(t["teto"]), f"teto {t['teto']} (instituições: {b} < {t['limiar']})"
-    return len(CLASSES) - 1, ""
+    """v6.8: instituições muito fracas limitam a classe (um país sem Estado de direito não é «Forte»).
+    v6.9: aceita uma lista de regras (ex.: também o bloco de liberdades)."""
+    regras = cfg.get("teto_instituicoes") or {}
+    if isinstance(regras, dict):
+        regras = [regras]
+    idx, notas = len(CLASSES) - 1, []
+    for t in regras:
+        b = t.get("bloco")
+        if not t.get("ativo") or b not in res_blocos:
+            continue
+        r = res_blocos[b]
+        if (r["ajustado"] is not None and r["cobertura"] >= cfg["cobertura_minima"]["cobertura_bloco"]
+                and r["ajustado"] < t["limiar"]):
+            i = CLASSES.index(t["teto"])
+            notas.append(f"teto {t['teto']} ({t.get('motivo', 'instituições')}: {b} < {t['limiar']})")
+            idx = min(idx, i)
+    return idx, "; ".join(notas)
 
 
 def _teto_blocos_criticos(res_blocos: dict, cfg: dict) -> tuple[int, str]:

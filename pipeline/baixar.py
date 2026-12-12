@@ -9,6 +9,7 @@ import urllib.request
 
 WB = "https://api.worldbank.org/v2"
 IMF = "https://www.imf.org/external/datamapper/api/v1"
+OWID = "https://ourworldindata.org/grapher"
 
 
 def _get_json(url: str, tentativas: int = 4):
@@ -30,6 +31,8 @@ def url_serie(serie: dict, anos: tuple[int, int]) -> str:
         return f"{WB}/country/all/indicator/{serie['codigo']}?{urllib.parse.urlencode(q)}"
     if serie["fonte"] == "imf":
         return f"{IMF}/{serie['codigo']}"
+    if serie["fonte"] == "owid":
+        return f"{OWID}/{serie['codigo']}.csv?v=1&csvType=full&useColumnShortNames=true"
     raise ValueError(f"fonte desconhecida: {serie['fonte']}")
 
 
@@ -57,6 +60,38 @@ def _baixar_imf(serie: dict, anos) -> dict:
             for iso, s in valores.items()}
 
 
+def _baixar_owid(serie: dict, anos) -> dict:
+    """Gráfico do Our World in Data em CSV (colunas entity, code, year, <coluna>). Valores de texto
+    (ex.: tipo de regime) convertem-se pelo `mapa` da série; agregados regionais (OWID_*) ficam de fora."""
+    import csv
+    import io
+    url = url_serie(serie, anos)
+    for i in range(4):
+        try:
+            with urllib.request.urlopen(url, timeout=120) as r:
+                texto = r.read().decode("utf-8")
+            break
+        except Exception as e:
+            if i == 3:
+                raise RuntimeError(f"Falha a descarregar {url}: {e}") from e
+            time.sleep(2 ** i)
+    mapa = serie.get("mapa")
+    saida: dict[str, dict[int, float]] = {}
+    for linha in csv.DictReader(io.StringIO(texto)):
+        iso, ano, v = linha.get("code") or "", linha.get("year") or "", linha.get(serie["coluna"])
+        iso = {"OWID_KOS": "XKX"}.get(iso, iso)
+        if len(iso) != 3 or not ano.lstrip("-").isdigit() or v in (None, ""):
+            continue
+        if not anos[0] <= int(ano) <= anos[1]:
+            continue
+        if mapa is not None:
+            if v not in mapa:
+                continue
+            v = mapa[v]
+        saida.setdefault(iso, {})[int(ano)] = float(v)
+    return saida
+
+
 def chave(serie: dict) -> str:
     desde = f"_desde{serie['desde']}" if serie.get("desde") else ""     # série com histórico mais longo
     return f"{serie['fonte']}_{serie.get('source', '')}_{serie['codigo']}{desde}".replace("/", "_")
@@ -70,7 +105,7 @@ def baixar_serie(serie: dict, anos, cache: pathlib.Path, forcar: bool = False) -
         return {iso: {int(a): v for a, v in s.items()} for iso, s in bruto.items()}
     if serie.get("desde"):
         anos = (serie["desde"], anos[1])
-    dados = _baixar_wb(serie, anos) if serie["fonte"] == "wb" else _baixar_imf(serie, anos)
+    dados = {"wb": _baixar_wb, "imf": _baixar_imf, "owid": _baixar_owid}[serie["fonte"]](serie, anos)
     cache.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(dados))
     return dados

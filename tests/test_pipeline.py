@@ -16,10 +16,11 @@ CFG = carregar_config(RAIZ / "config" / "v6.7.yaml")
 def test_todos_os_indicadores_existem_no_metodo():
     ids = set()
     v7 = carregar_config(RAIZ / "config" / "v7-rascunho.yaml")
-    for b in list(CFG["blocos"].values()) + list(v7["blocos"].values()):
+    v69 = carregar_config(RAIZ / "config" / "v6.9.yaml")
+    for b in list(CFG["blocos"].values()) + list(v7["blocos"].values()) + list(v69["blocos"].values()):
         for lid, linha in b["indicadores"].items():
             ids |= set(linha["sub"]) if "sub" in linha else {lid}
-    entradas_derivadas = {"ied_liquido"}           # entrada do Basic Balance, não é folha
+    entradas_derivadas = {"ied_liquido", "regime"}  # entrada do Basic Balance; tipo de regime (só informativo)
     assert set(FONTES["indicadores"]) - ids <= entradas_derivadas
 
 
@@ -107,3 +108,35 @@ def test_emendar_credito_com_serie_historica():
     c = emendar_credito(atual, hist)
     assert c[1997] == pytest.approx(80) and c[1998] == pytest.approx(90)
     assert c[1999] == pytest.approx(93.33, abs=0.01)           # buraco de 2 anos interpolado
+
+
+def test_imputacao_prudente_usa_pior_quartil_dos_parecidos():
+    from pipeline.montar import imputar
+    cfg = carregar_config(RAIZ / "config" / "v6.9.yaml")
+    metas, entradas = [], []
+    for i, v in enumerate([10, 20, 30, 40, 50]):          # democracia: quanto mais alto, melhor
+        metas.append({"iso3": f"P{i}", "regiao": "R", "nome": f"P{i}"})
+        entradas.append({"ano_referencia": 2025, "grupo_rendimento": "alto",
+                         "dados": {"democracia": {"valor": v, "tipo": "observado", "ano": 2024}}})
+    metas.append({"iso3": "SEM", "regiao": "R", "nome": "Sem dados"})
+    entradas.append({"ano_referencia": 2025, "grupo_rendimento": "alto",
+                     "dados": {"democracia": {"valor": 90, "tipo": "observado", "ano": 2015}}})   # fora da janela
+    imputar(metas, entradas, cfg)
+    e = entradas[-1]["dados"]["democracia"]
+    assert e["valor"] == 20 and e["tipo"] == "triangulado" and e["imputado"]
+    assert entradas[0]["dados"]["democracia"]["valor"] == 10          # dados reais ficam como estão
+    assert "2015" in e["nota"]
+
+
+def test_owid_mapa_de_regime(monkeypatch):
+    import io
+    from pipeline import baixar
+    texto = ("entity,code,year,regime_row_owid\nOman,OMN,2025,Closed autocracy\nKosovo,OWID_KOS,2025,Electoral democracy\n"
+             "World,OWID_WRL,2025,Liberal democracy\n")
+
+    class R(io.BytesIO):
+        def __enter__(self): return self
+        def __exit__(self, *a): pass
+    monkeypatch.setattr(baixar.urllib.request, "urlopen", lambda url, timeout=0: R(texto.encode()))
+    d = baixar._baixar_owid(FONTES["indicadores"]["regime"], (2000, 2026))
+    assert d == {"OMN": {2025: 0.0}, "XKX": {2025: 2.0}}

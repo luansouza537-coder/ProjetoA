@@ -232,3 +232,7 @@ code { font-size: .88em; background: var(--superficie); padding: 1px 4px; border
   nav a { padding: 6px 8px; font-size: .9rem; }
   table.cmp { font-size: .85rem; }
 }
+
+/* v6.9: valor estimado (imputação prudente) */
+.estimado { display: inline-block; margin-left: .35em; padding: 0 .4em; border-radius: .6em; font-size: .75em;
+  border: 1px dashed currentColor; opacity: .75; vertical-align: middle; }
