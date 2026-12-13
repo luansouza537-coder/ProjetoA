@@ -8,7 +8,7 @@ import csv
 import html
 import pathlib
 
-from .site import AREAS, CLASSES, INDIC, NOME_SITE, _f, _n, classe_base, pagina, selo
+from .site import AREAS, CLASSES, INDIC, NOME_SITE, _f, _n, classe_base, classe_da_nota, pagina, selo
 
 LIMIAR_NOTA = 3.0      # variação da nota (pontos) que conta como mudança mesmo sem mudar de classe
 LIMIAR_AREA = 3.0      # variação de uma área que se mostra como razão
@@ -73,10 +73,16 @@ def mudancas(antes: dict[str, dict], depois: dict[str, dict], rotulos: dict | No
             razoes.append("deixou de ter o alerta grave: " + ", ".join(saiu))
         explica = (novos and sentido == -1) or (saiu and sentido == 1)
         if ca and cd and ca != cd and sa is not None and sd is not None and not explica:
-            if sentido == -1 and CORTES.get(ca) is not None and sd < CORTES[ca] <= sa:
-                razoes.append(f"a nota desceu abaixo de {CORTES[ca]}, o limite de {ca}")
-            elif sentido == 1 and CORTES.get(cd) is not None and sa < CORTES[cd] <= sd:
-                razoes.append(f"a nota chegou a {CORTES[cd]}, o limite de {cd}")
+            # Os limites contam sobre a classe que a nota daria sozinha (antes dos alertas graves).
+            ba, bd = classe_da_nota(sa), classe_da_nota(sd)
+            if sentido == -1 and CORTES.get(ba) is not None and sd < CORTES[ba] <= sa:
+                razoes.append(f"a nota desceu abaixo de {CORTES[ba]}, o limite de {ba}")
+            elif sentido == 1 and CORTES.get(bd) is not None and sa < CORTES[bd] <= sd:
+                razoes.append(f"a nota chegou a {CORTES[bd]}, o limite de {bd}")
+            mantidos = sorted(rot.get(v, v) for v in _vetos(a) & _vetos(d))
+            if mantidos and cd != bd:
+                razoes.append(("mantém o alerta grave «" if len(mantidos) == 1 else "mantém os alertas graves «")
+                              + "», «".join(mantidos) + "», que baixa a classe")
         areas = []
         for b in AREAS:
             xa, xd = _f(a.get(f"bloco_{b}")), _f(d.get(f"bloco_{b}"))
@@ -131,7 +137,8 @@ def _tabela_mudancas(ms, nomes, prefixo="paises/") -> str:
         cls = {1: "sobe", -1: "desce", 0: ""}[m["sentido"]]
         classe = (f'{selo(m["classe_antes"] or "")} → {selo(m["classe_depois"] or "")}'
                   if m["classe_antes"] != m["classe_depois"] else selo(m["classe_depois"] or ""))
-        nota = (f'{_n(m["nota_antes"], 0)} → {_n(m["nota_depois"], 0)}'
+        casas = 1 if m["delta"] is not None and abs(m["delta"]) < 2 else 0   # 55,6 → 54,6, não «56 → 55»
+        nota = (f'{_n(m["nota_antes"], casas)} → {_n(m["nota_depois"], casas)}'
                 if m["nota_antes"] is not None and m["nota_depois"] is not None
                 else _n(m["nota_depois"] if m["nota_depois"] is not None else m["nota_antes"], 0))
         razoes = "; ".join(html.escape(r) for r in m["razoes"]) or "—"

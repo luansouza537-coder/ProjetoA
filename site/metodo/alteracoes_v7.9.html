@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alterações da v7.9 — Raio-X dos Países</title>
+<meta name="description" content="Um retrato de cada país em dados: economia, contas públicas, sociedade, instituições e população, explicados em linguagem simples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header class="topo"><div class="faixa topo-in">
+<a class="marca" href="../index.html">Raio-X dos Países</a>
+<nav aria-label="Principal"><a href="../index.html">Início</a><a href="../explorar.html">Explorar</a><a href="../comparar.html">Comparar</a><a href="../metodo.html">Como funciona</a><a href="../mudou.html">O que mudou</a></nav>
+</div></header>
+<main>
+<section class="faixa secao"><p class="migalhas"><a href="tecnico.html#versoes">← Documento técnico</a></p><article class="relatorio"><h2>Alterações da v7.9 (face à v7.8)</h2>
+<p><strong>Critério.</strong> O mesmo da v7.7: só entram dados com valores de 2022 ou mais recentes, que cubram pelo menos ~180 países e que se atualizem sozinhos numa fonte acessível ao pipeline (Banco Mundial, FMI, OIT, Our World in Data). Além disso, <strong>cada dado só fica na nota se o backtest 2005–2021 não piorar</strong>. Testou-se a v7.9 completa e depois a v7.9 sem cada uma das mudanças, uma de cada vez. Configuração: <code>config/v7.9.yaml</code>.</p>
+<h3>Entram na nota</h3>
+<div class="tabela"><table><thead><tr><th>Dado</th><th>Fonte</th><th>Países (último ano)</th><th>Onde</th><th>Escala</th></tr></thead><tbody><tr><td>Emprego informal (% do emprego)</td><td>OIT (ILOSTAT <code>EMP_NIFL_SEX_RT_A</code>)</td><td>~120 com o dado, os restantes com recurso (2025)</td><td>Trabalho › emprego, 40% (substitui o emprego vulnerável)</td><td>verde 30%, vermelho 60%</td></tr><tr><td>Refugiados que fugiram do país (% da população)</td><td>ACNUR via Our World in Data ÷ população (BM)</td><td>205 (2025)</td><td>Capacidade do Estado, 5%</td><td>verde 1%, vermelho 10%</td></tr><tr><td>Igualdade de mulheres e homens na lei (0–100)</td><td>Banco Mundial (Women, Business and the Law) via OWID</td><td>189 (2025)</td><td>Trabalho › igualdade de género, 30%</td><td>verde 90, vermelho 60</td></tr></tbody></table></div>
+<ul><li><strong>Emprego informal.</strong> Até à v7.8 usava-se o emprego vulnerável (por conta própria ou familiar) como substituto da informalidade. A OIT publica a taxa de informalidade medida em inquéritos ao emprego. Onde não publica (EUA, Japão e outros), o emprego vulnerável continua como recurso, marcado «substituição».</li><li><strong>Refugiados.</strong> São um sinal de um Estado que deixou de proteger a sua população, e até agora só se mediam a guerra e os homicídios. Exemplos: Síria 19%, Ucrânia 13%, Sudão do Sul ~20%. Limitação: o ACNUR não conta como refugiados a maioria dos venezuelanos que saíram (contam como «outras pessoas com necessidade de proteção internacional»), e por isso a Venezuela aparece com 1,5%.</li><li><strong>Igualdade na lei.</strong> O índice mede se a lei permite às mulheres trabalhar, receber o mesmo salário, casar, ter filhos sem perder o emprego, gerir bens, herdar, abrir uma empresa e ter a mesma pensão. Antes só se mediam o poder político das mulheres e a participação no trabalho.</li></ul>
+<p>Pesos que mudam para abrir espaço:</p>
+<ul><li><strong>Igualdade de género:</strong> SIGI 35, participação feminina no trabalho 35 e igualdade na lei 30 (antes 50/50).</li><li><strong>Capacidade do Estado:</strong> a digitalização desce de 15 para 10 e os refugiados entram com 5.</li></ul>
+<h3>Contexto (fichas e CSV, sem entrar na nota)</h3>
+<ul><li>Peso de minérios, metais, alimentos e matérias-primas agrícolas nas exportações.</li><li>Parte do rendimento do país que vai para quem trabalha (OIT).</li><li>População com insegurança alimentar moderada ou grave (FAO).</li><li>Inflação de dezembro a dezembro (FMI).</li></ul>
+<h3>Testados e postos de parte</h3>
+<div class="tabela"><table><thead><tr><th>Mudança testada</th><th>Resultado no backtest</th><th>Decisão</th></tr></thead><tbody><tr><td>Matérias-primas (sem combustíveis) na nota, 6% das Relações com o exterior</td><td>Pior: a AUC das Relações com o exterior desce de 0,593 para 0,588. Penalizava a Nova Zelândia e o Uruguai (~80% de exportações agrícolas), que não tiveram crises</td><td>Fica só como contexto</td></tr><tr><td>Estimativas modeladas da OIT como recurso para a pobreza extrema e os jovens sem trabalho nem estudos</td><td>Pior (AUC total −0,001)</td><td>Postas de parte</td></tr><tr><td>Retirar a liberdade de imprensa da RSF (a série do OWID parou em 2021)</td><td>Pior (AUC total −0,0014)</td><td>A RSF fica. Com a janela periódica (6 anos) e o aviso de dado antigo após 3 anos, sai sozinha em 2028 se não voltar a ser atualizada</td></tr><tr><td>Índice de desempenho logístico, desemprego do FMI, restrições judiciais ao governo (V-Dem)</td><td>—</td><td>Cobertura curta ou repetição de dados que já estão na nota</td></tr></tbody></table></div>
+<h3>Backtest 2005–2021</h3>
+<p>AUC com três casas decimais (<code>resultados/backtest/v7.9/painel.csv</code>):</p>
+<div class="tabela"><table><thead><tr><th></th><th>v7.8</th><th>v7.9</th></tr></thead><tbody><tr><td>Default</td><td>0,746</td><td>0,748</td></tr><tr><td>Crise cambial</td><td>0,711</td><td>0,712</td></tr><tr><td>Default ou crise cambial</td><td>0,713</td><td>0,715</td></tr><tr><td>Default ou crise cambial em 3 anos: Fortes</td><td>0,8%</td><td>0,8%</td></tr><tr><td>Default ou crise cambial em 3 anos: Críticos</td><td>35%</td><td>35%</td></tr></tbody></table></div>
+<p>As versões anteriores reproduzem-se sem mudanças: o painel da v7.8 é idêntico byte a byte.</p>
+<h3>Efeito em 2025</h3>
+<ul><li>Nota média −0,1 pontos. A maior descida é de cerca de 2 pontos (Botsuana, Essuatíni, Domínica); a maior subida também é de cerca de 2 pontos (Tuvalu, Ilhas Marshall).</li><li>Muda de classe a Jordânia, de Intermédio para Frágil (55,6 → 54,6), sobretudo pela igualdade na lei (62 em 100, perto do vermelho da escala, 60).</li></ul></article></section>
+</main>
+<footer class="rodape"><div class="faixa">
+<p><strong>Raio-X dos Países</strong> — um retrato de cada país com dados públicos. Resultados automáticos e provisórios;
+não é aconselhamento de investimento.</p>
+<p><a href="../metodo.html">Como funciona</a> · <a href="../validacao.html">O método é fiável?</a> ·
+<a href="../mudou.html">O que mudou</a> · <a href="../explorar.html#descargas">Descarregar os dados</a> ·
+Dados: Banco Mundial, FMI, OMS, OIT, UCDP (Uppsala), Bank of Canada / Bank of England e Our World in Data.</p>
+</div></footer>
+<script src="../app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1091 @@
+# Configuração completa do método v7.9, já com as heranças resolvidas (gerada pelo site).
+versao: '7.9'
+ignorar_dados: []
+classes:
+  Forte: 75
+  Moderado: 55
+  Intermédio: 40
+  Frágil: 25
+  Crítico: 0
+janelas:
+  macro: 2
+  indice_anual: 3
+  inquerito: 5
+  periodico: 6
+periodico_antigo_apos: 3
+fit_share:
+  penalizacao:
+    observado: 0.0
+    metodo: 0.0
+    substituicao: 0.25
+    projecao: 0.5
+    triangulado: 0.5
+    excluido: 1.0
+  incerteza:
+  - - 90
+    - 0
+  - - 70
+    - 5
+  - - 50
+    - 10
+  - - 30
+    - 15
+  - - 20
+    - 20
+  limiar_condicional: 20
+  bonus_incerteza_tipos:
+  - projecao
+  - triangulado
+  - substituicao
+  bonus_incerteza: 5
+cobertura_minima:
+  blocos: 5
+  cobertura_bloco: 0.5
+  pelo_menos_um_de:
+  - E
+  - F1
+  - F2
+  pelo_menos_um_macro:
+  - B
+  - C
+  - D
+cobertura_parcial: 0.5
+trajetoria:
+  limiar_pontos: 5
+  melhorar: 1.05
+  deteriorar: 0.95
+  serie_minima: 0.5
+  variacoes_minimas: 3
+contagio:
+  limiar_icr: 0.75
+  penalizacao: 5
+  parceiros_minimos: 3
+acesso_mercado:
+  nao_aplicavel:
+  - dsa
+vetos_por_declarar:
+  existencial: bloquear
+  macro: avisar
+racionamento_divisas:
+  modo: penalizacao
+  pontos: 20
+teto_bloco_critico:
+  ativo: false
+  blocos:
+  - B
+  - C
+  - D
+  limiar: 25
+  um_bloco: Intermédio
+  dois_blocos: Frágil
+construto: unico
+monte_carlo:
+  ativo: true
+  simulacoes: 500
+  semente: 42
+  desvio_padrao:
+    projecao: 10
+    triangulado: 10
+    substituicao: 5
+  excluidos: ignorar
+perfis:
+  P1:
+    nome: Emissor de moeda de reserva ou economia avançada com câmbio flutuante
+    nao_aplicavel:
+    - reservas_meses
+    - emp
+    - servico_divida
+    vetos_nao_aplicaveis:
+    - reservas
+    - emp
+    - servico_divida
+    notas:
+    - 'Dívida externa: usar a líquida.'
+  P2:
+    nome: Membro de união monetária ou economia dolarizada
+    nao_aplicavel:
+    - reer_desvio
+    - juros_reais
+    - emp
+    - reservas_meses
+    vetos_nao_aplicaveis:
+    - emp
+    - reservas
+    notas:
+    - 'Reservas: usar as da união, se existirem.'
+  P3:
+    nome: Centro financeiro ou PIB distorcido por multinacionais
+    nao_aplicavel: []
+    vetos_nao_aplicaveis: []
+    notas:
+    - 'Dívida externa: usar a líquida.'
+    - 'PIB per capita: usar RNB per capita.'
+  P4:
+    nome: Padrão (emergentes e fronteira)
+    nao_aplicavel: []
+    vetos_nao_aplicaveis: []
+vetos:
+  divida:
+    nome: Dívida pública/PIB acima do limiar e crescente
+    categoria: macro
+    crescente_pp: 3
+  reservas:
+    nome: Reservas < 2 meses de importações
+    categoria: macro
+    limiar: 2
+  inflacao:
+    nome: Inflação > 25% ou deflação persistente com recessão
+    categoria: macro
+    limiar: 25
+  emp:
+    nome: EMP > 2 dp
+    categoria: macro
+    limiar: 2
+  servico_divida:
+    nome: Serviço da dívida/exportações > 40%
+    categoria: macro
+    limiar: 40
+  conflito:
+    nome: Conflito armado ativo
+    categoria: existencial
+  default:
+    nome: Default / debt distress
+    categoria: existencial
+  risco_bancario:
+    nome: 'Risco bancário: crédito > 10 p.p. do PIB acima da tendência'
+    categoria: alerta
+    indicador: credit_gap
+    limiar: 10
+  credito_rapido:
+    nome: 'Crédito a subir depressa: > 20 p.p. do PIB em 5 anos'
+    categoria: alerta
+    indicador: credito_privado
+    variacao_5a: true
+    limiar: 20
+alerta_proximidade: 0.1
+teste_funcionalidade_para:
+- conflito
+blocos:
+  A:
+    nome: Atividade e Transformação Produtiva
+    peso: 9
+    indicadores:
+      crescimento_pib:
+        nome: Crescimento do PIB real (%)
+        peso: 25
+        escala:
+          tipo: banda
+          verde: 3
+          vermelho: 1
+        janela: macro
+      pib_pc_ppp:
+        nome: PIB per capita PPP (USD int.)
+        peso: 15
+        escala:
+          tipo: log
+          min: 1000
+          max: 75000
+        janela: macro
+      fbkf:
+        nome: FBKF (% PIB)
+        peso: 20
+        escala:
+          tipo: banda
+          verde: 22
+          vermelho: 17
+        janela: macro
+      producao_industrial:
+        nome: Produção industrial (var. anual %)
+        peso: 10
+        escala:
+          tipo: banda
+          verde: 3
+          vermelho: 0
+        janela: macro
+      emprego_agricultura:
+        nome: Emprego na agricultura (% emprego)
+        peso: 15
+        escala:
+          tipo: banda
+          verde: 10
+          vermelho: 40
+        janela: macro
+      va_manufatura:
+        nome: VA da manufatura (% PIB)
+        peso: 10
+        escala:
+          tipo: banda
+          verde: 15
+          vermelho: 8
+        janela: macro
+      vendas_varejo:
+        nome: Vendas no varejo (var. anual real %)
+        peso: 5
+        escala:
+          tipo: banda
+          verde: 2
+          vermelho: 0
+        janela: macro
+  B:
+    nome: Preços, Moeda e Financeiro
+    peso: 10
+    indicadores:
+      inflacao_ipc:
+        nome: Inflação IPC (%)
+        peso: 20
+        escala:
+          tipo: banda
+          verde: 5
+          vermelho: 10
+        janela: macro
+      nucleo_expectativas:
+        nome: Inflação núcleo e expectativas
+        peso: 10
+        sub:
+          inflacao_nucleo:
+            nome: Inflação núcleo (%)
+            peso: 50
+            escala:
+              tipo: banda
+              verde: 4
+              vermelho: 8
+            janela: macro
+          expectativas_inflacao:
+            nome: Expectativas de inflação a 12 meses (%)
+            peso: 50
+            escala:
+              tipo: banda
+              verde: 4
+              vermelho: 8
+            janela: macro
+      reer_desvio:
+        nome: REER — desvio absoluto vs média de 10 anos (%)
+        peso: 10
+        escala:
+          tipo: banda
+          verde: 10
+          vermelho: 30
+        janela: macro
+      juros_reais:
+        nome: Taxa de juros real ex-post (p.p.)
+        peso: 10
+        escala:
+          tipo: u
+          verde:
+          - 0
+          - 4
+          vermelho:
+          - -3
+          - 8
+          mid:
+          - -1.5
+          - 6
+        janela: macro
+        derivado: juros_reais
+      npl:
+        nome: NPLs (% crédito)
+        peso: 15
+        escala:
+          tipo: banda
+          verde: 4
+          vermelho: 8
+        janela: macro
+      emp:
+        nome: EMP (dp)
+        peso: 20
+        escala:
+          tipo: banda
+          verde: 1
+          vermelho: 2
+        janela: macro
+      endividamento_privado:
+        nome: Endividamento privado
+        peso: 15
+        sub:
+          credito_privado:
+            nome: Crédito ao setor privado (% PIB)
+            peso: 60
+            escala:
+              tipo: u
+              verde:
+              - 40
+              - 100
+              vermelho:
+              - 20
+              - 180
+            janela: macro
+          divida_familias:
+            nome: Dívida das famílias (% PIB)
+            peso: 40
+            escala:
+              tipo: banda
+              verde: 60
+              vermelho: 100
+            janela: macro
+  C:
+    nome: Fiscal
+    peso: 13
+    indicadores:
+      saldo_fiscal:
+        nome: Saldo primário do governo geral (% PIB)
+        peso: 22
+        escala:
+          tipo: banda
+          verde: 0
+          vermelho: -5
+        janela: macro
+      receita:
+        nome: Receita (% PIB)
+        peso: 20
+        escala:
+          tipo: banda
+          verde: 25
+          vermelho: 15
+        janela: macro
+      juros_receita:
+        nome: Juros (% receita)
+        peso: 13
+        escala:
+          tipo: banda
+          verde: 10
+          vermelho: 20
+        janela: macro
+      divida_publica:
+        nome: Dívida pública (% PIB)
+        peso: 20
+        janela: macro
+        escala:
+          tipo: por_grupo
+          grupos:
+            avancada:
+              verde: 60
+              vermelho: 90
+            emergente:
+              verde: 50
+              vermelho: 70
+            fronteira:
+              verde: 35
+              vermelho: 55
+            fx:
+              verde: 25
+              vermelho: 50
+            uniao_monetaria:
+              verde: 50
+              vermelho: 70
+      dsa:
+        nome: Risco de debt distress (DSA BM–FMI)
+        peso: 10
+        escala:
+          tipo: categorico
+          mapa:
+            baixo: 100
+            moderado: 50
+            alto: 15
+            em_distress: 0
+        janela: macro
+      regras_fiscais:
+        nome: Regras fiscais e conselhos
+        peso: 5
+        escala:
+          tipo: categorico
+          mapa:
+            regra_com_correcao_e_conselho: 100
+            regra_sem_correcao: 50
+            sem_regra: 0
+        janela: indice_anual
+      protecao_social:
+        nome: Proteção social — população coberta por pelo menos uma prestação (%)
+        peso: 10
+        escala:
+          tipo: banda
+          verde: 80
+          vermelho: 30
+        janela: indice_anual
+  D:
+    nome: Setor Externo
+    peso: 16
+    indicadores:
+      balanca_comercial:
+        nome: Balança comercial (% PIB)
+        peso: 4
+        escala:
+          tipo: banda
+          verde: 0
+          vermelho: -5
+        janela: macro
+      conta_corrente:
+        nome: Conta corrente (% PIB)
+        peso: 10
+        escala:
+          tipo: banda
+          verde: -2
+          vermelho: -5
+        janela: macro
+      reservas_meses:
+        nome: Reservas brutas (meses de importações)
+        peso: 13
+        escala:
+          tipo: banda
+          verde: 6
+          vermelho: 3
+        janela: macro
+        derivado: reservas_meses
+      divida_externa:
+        nome: Dívida externa (% PIB; líquida em P1/P3)
+        peso: 10
+        escala:
+          tipo: banda
+          verde: 30
+          vermelho: 50
+        janela: macro
+      servico_divida:
+        nome: Serviço da dívida externa (% exportações)
+        peso: 13
+        escala:
+          tipo: banda
+          verde: 15
+          vermelho: 25
+        janela: macro
+      basic_balance:
+        nome: Basic Balance (CC + IED líquido, % PIB)
+        peso: 8
+        escala:
+          tipo: banda
+          verde: 0
+          vermelho: -2
+        janela: macro
+        derivado: basic_balance
+      remessas:
+        nome: Remessas (% PIB)
+        peso: 5
+        escala:
+          tipo: banda
+          verde: 10
+          vermelho: 25
+        janela: macro
+      ssfssr:
+        nome: SSFSSR (definição pendente)
+        peso: 7
+        escala:
+          tipo: banda
+          verde: 100
+          vermelho: 80
+        janela: macro
+        estado: pendente
+      dep_cereais:
+        nome: Dependência de importação de cereais (%)
+        peso: 8
+        escala:
+          tipo: banda
+          verde: 30
+          vermelho: 60
+        janela: indice_anual
+      dep_energia:
+        nome: Dependência de importação de energia líquida (%; exportador ≤ 0)
+        peso: 8
+        escala:
+          tipo: banda
+          verde: 20
+          vermelho: 50
+        janela: indice_anual
+      combustiveis_exportacoes:
+        nome: Combustíveis (% das exportações de bens)
+        peso: 8
+        escala:
+          tipo: banda
+          verde: 20
+          vermelho: 60
+        janela: macro
+      divida_curto_prazo:
+        nome: Dívida externa de curto prazo (% das reservas)
+        peso: 6
+        escala:
+          tipo: banda
+          verde: 30
+          vermelho: 100
+        janela: macro
+  E:
+    nome: Trabalho e Social
+    peso: 16
+    indicadores:
+      emprego_linha:
+        nome: Desemprego + Informalidade + NEET
+        peso: 20
+        sub:
+          desemprego:
+            nome: Desemprego (%)
+            peso: 40
+            escala:
+              tipo: banda
+              verde: 5
+              vermelho: 10
+            janela: macro
+          neet:
+            nome: NEET (%)
+            peso: 20
+            escala:
+              tipo: banda
+              verde: 10
+              vermelho: 25
+            janela: inquerito
+          informalidade_oit:
+            nome: Emprego informal (% do emprego)
+            peso: 40
+            escala:
+              tipo: banda
+              verde: 30
+              vermelho: 60
+            janela: inquerito
+      desigualdade_linha:
+        nome: Gini + Pobreza + IDH-D
+        peso: 15
+        sub:
+          gini:
+            nome: Gini (0–1)
+            peso: 40
+            escala:
+              tipo: banda
+              verde: 0.35
+              vermelho: 0.45
+            janela: inquerito
+          pobreza_monetaria:
+            nome: Pobreza monetária (% na linha internacional; provisório)
+            peso: 40
+            escala:
+              tipo: banda
+              verde: 2
+              vermelho: 10
+            janela: inquerito
+          pobreza_multidim:
+            nome: Pobreza multidimensional (% MPI; provisório)
+            peso: 10
+            escala:
+              tipo: banda
+              verde: 5
+              vermelho: 25
+            janela: inquerito
+          idh_d:
+            nome: IDH-D (provisório)
+            peso: 10
+            escala:
+              tipo: banda
+              verde: 0.7
+              vermelho: 0.5
+            janela: indice_anual
+      saude_linha:
+        nome: Saúde e alimentação
+        peso: 15
+        sub:
+          mortalidade_infantil:
+            nome: Mortalidade infantil (por 1.000)
+            peso: 25
+            escala:
+              tipo: banda
+              verde: 15
+              vermelho: 40
+            janela: indice_anual
+          oop_saude:
+            nome: OOP saúde (% despesa)
+            peso: 15
+            escala:
+              tipo: banda
+              verde: 20
+              vermelho: 40
+            janela: inquerito
+          esperanca_vida:
+            nome: Esperança de vida à nascença (anos)
+            peso: 25
+            escala:
+              tipo: banda
+              verde: 80
+              vermelho: 65
+            janela: indice_anual
+          subnutricao:
+            nome: Subnutrição (% da população)
+            peso: 15
+            escala:
+              tipo: banda
+              verde: 2.5
+              vermelho: 15
+              mid: 7
+            janela: indice_anual
+          vacinacao:
+            nome: Vacinação contra o sarampo (% das crianças de 12–23 meses)
+            peso: 10
+            escala:
+              tipo: banda
+              verde: 95
+              vermelho: 80
+            janela: indice_anual
+          medicos:
+            nome: Médicos por 1.000 habitantes
+            peso: 10
+            escala:
+              tipo: banda
+              verde: 2.5
+              vermelho: 1
+            janela: periodico
+      educacao_linha:
+        nome: Educação
+        peso: 10
+        sub:
+          matricula_superior:
+            nome: Matrícula no ensino superior (%)
+            peso: 30
+            escala:
+              tipo: banda
+              verde: 50
+              vermelho: 25
+            janela: indice_anual
+          lays:
+            nome: LAYS (anos; provisório)
+            peso: 20
+            escala:
+              tipo: banda
+              verde: 10
+              vermelho: 6
+            janela: inquerito
+          anos_escolaridade:
+            nome: Anos esperados de escolaridade
+            peso: 30
+            escala:
+              tipo: banda
+              verde: 15
+              vermelho: 10
+            janela: indice_anual
+          conclusao_primario:
+            nome: Conclusão do ensino primário (% da idade; taxa bruta)
+            peso: 20
+            escala:
+              tipo: banda
+              verde: 95
+              vermelho: 70
+            janela: inquerito
+      salario_linha:
+        nome: Salário Médio + Mínimo (PPP mensal)
+        peso: 10
+        sub:
+          salario_medio:
+            nome: Salário médio PPP mensal (provisório)
+            peso: 50
+            escala:
+              tipo: banda
+              verde: 2500
+              vermelho: 1000
+            janela: inquerito
+          salario_minimo:
+            nome: Salário mínimo PPP mensal
+            peso: 50
+            escala:
+              tipo: banda
+              verde: 400
+              vermelho: 150
+            janela: macro
+      spar:
+        nome: Preparação para emergências de saúde (OMS SPAR, 0–100)
+        peso: 5
+        escala:
+          tipo: banda
+          verde: 80
+          vermelho: 60
+        janela: indice_anual
+      suicidio:
+        nome: Taxa de suicídio (por 100 mil)
+        peso: 5
+        escala:
+          tipo: banda
+          verde: 10
+          vermelho: 20
+        janela: periodico
+      casamento_infantil:
+        nome: Casamento infantil (%)
+        peso: 5
+        escala:
+          tipo: banda
+          verde: 10
+          vermelho: 30
+        janela: inquerito
+      ituc:
+        nome: Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor)
+        peso: 5
+        escala:
+          tipo: banda
+          verde: 1
+          vermelho: 5
+        janela: indice_anual
+      pensoes:
+        nome: Cobertura de pensões (%)
+        peso: 5
+        escala:
+          tipo: banda
+          verde: 70
+          vermelho: 40
+        janela: inquerito
+        opcional: true
+      genero:
+        nome: Igualdade de género
+        peso: 5
+        sub:
+          sigi:
+            nome: SIGI (género)
+            peso: 35
+            escala:
+              tipo: banda
+              verde: 20
+              vermelho: 40
+            janela: periodico
+          participacao_feminina:
+            nome: Participação feminina no trabalho (% da masculina)
+            peso: 35
+            escala:
+              tipo: banda
+              verde: 80
+              vermelho: 50
+            janela: indice_anual
+          mulheres_lei:
+            nome: Igualdade de mulheres e homens na lei (0–100)
+            peso: 30
+            escala:
+              tipo: banda
+              verde: 90
+              vermelho: 60
+            janela: indice_anual
+  F1:
+    nome: Capacidade Estatal
+    peso: 7
+    indicadores:
+      capacidade_impl:
+        nome: Capacidade de implementação (PEFA + WGI GE)
+        peso: 30
+        sub:
+          pefa:
+            nome: Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui
+              o PEFA)
+            peso: 50
+            escala:
+              tipo: banda
+              mapa:
+                A: 100
+                B+: 100
+                B: 100
+                C+: 75
+                C: 50
+                D+: 25
+                D: 0
+              verde: 80
+              vermelho: 50
+            janela: indice_anual
+          wgi_ge:
+            nome: WGI Government Effectiveness (percentil)
+            peso: 50
+            escala:
+              tipo: banda
+              verde: 90
+              vermelho: 10
+            janela: indice_anual
+      execucao_investimento:
+        nome: Execução do investimento de capital (%)
+        peso: 10
+        escala:
+          tipo: banda
+          verde: 80
+          vermelho: 50
+        janela: periodico
+      infraestrutura:
+        nome: Infraestrutura básica
+        peso: 20
+        sub:
+          agua:
+            nome: Acesso a água potável (%)
+            peso: 25
+            escala:
+              tipo: banda
+              verde: 85
+              vermelho: 50
+            janela: indice_anual
+          saneamento:
+            nome: Acesso a saneamento (%)
+            peso: 25
+            escala:
+              tipo: banda
+              verde: 75
+              vermelho: 40
+            janela: indice_anual
+          eletricidade:
+            nome: Acesso a eletricidade (%)
+            peso: 25
+            escala:
+              tipo: banda
+              verde: 95
+              vermelho: 75
+            janela: indice_anual
+          cozinha_limpa:
+            nome: Acesso a gás ou eletricidade para cozinhar (%)
+            peso: 25
+            escala:
+              tipo: banda
+              verde: 95
+              vermelho: 50
+            janela: indice_anual
+      digitalizacao:
+        nome: Digitalização
+        peso: 10
+        sub:
+          movel:
+            nome: Assinaturas móveis por 100 hab.
+            peso: 34
+            escala:
+              tipo: banda
+              verde: 100
+              vermelho: 70
+            janela: indice_anual
+          internet:
+            nome: Utilizadores de internet (%)
+            peso: 33
+            escala:
+              tipo: banda
+              verde: 70
+              vermelho: 30
+            janela: indice_anual
+          egdi:
+            nome: EGDI (0–1)
+            peso: 33
+            escala:
+              tipo: banda
+              verde: 0.7
+              vermelho: 0.4
+            janela: periodico
+      produtividade:
+        nome: Crescimento da produtividade por trabalhador (%)
+        peso: 15
+        escala:
+          tipo: banda
+          verde: 2
+          vermelho: 0
+        janela: macro
+      homicidios:
+        nome: Homicídios (por 100 mil habitantes)
+        peso: 10
+        escala:
+          tipo: banda
+          verde: 2
+          vermelho: 15
+          mid: 5
+        janela: inquerito
+      refugiados:
+        nome: Refugiados que fugiram do país (% da população)
+        peso: 5
+        escala:
+          tipo: banda
+          verde: 1
+          vermelho: 10
+        janela: indice_anual
+  F2:
+    nome: Governação e Estado de direito
+    peso: 7
+    indicadores:
+      governanca:
+        nome: Governação (3 dimensões WGI)
+        peso: 60
+        sub:
+          wgi_pv:
+            nome: WGI Political Stability (percentil)
+            peso: 34
+            escala:
+              tipo: banda
+              verde: 90
+              vermelho: 10
+            janela: indice_anual
+          wgi_rq:
+            nome: WGI Regulatory Quality (percentil)
+            peso: 33
+            escala:
+              tipo: banda
+              verde: 90
+              vermelho: 10
+            janela: indice_anual
+          wgi_cc:
+            nome: WGI Control of Corruption (percentil)
+            peso: 17
+            escala:
+              tipo: banda
+              verde: 90
+              vermelho: 10
+            janela: indice_anual
+          cpi:
+            nome: Índice de Perceção da Corrupção (TI, 0–100)
+            peso: 16
+            escala:
+              tipo: banda
+              verde: 75
+              vermelho: 15
+            janela: indice_anual
+      estado_direito:
+        nome: WGI Rule of Law (percentil)
+        peso: 40
+        escala:
+          tipo: banda
+          verde: 90
+          vermelho: 10
+        janela: indice_anual
+  G:
+    nome: Demografia e Migração
+    peso: 10
+    indicadores:
+      tfr:
+        nome: Taxa de fecundidade total
+        peso: 35
+        escala:
+          tipo: u
+          verde:
+          - 1.8
+          - 2.5
+          vermelho:
+          - 1.4
+          - 3.5
+          mid:
+          - 1.6
+          - 3.0
+        janela: indice_anual
+      dependencia_idosos:
+        nome: População com 65+ anos (% do total)
+        peso: 35
+        escala:
+          tipo: banda
+          verde: 7
+          vermelho: 14
+        janela: indice_anual
+      saldo_migratorio:
+        nome: Saldo migratório (% pop./ano)
+        peso: 15
+        escala:
+          tipo: banda
+          verde: -0.5
+          vermelho: -2
+        janela: indice_anual
+      emigracao_qualificados:
+        nome: Emigração de qualificados (%)
+        peso: 15
+        escala:
+          tipo: banda
+          verde: 5
+          vermelho: 15
+        janela: periodico
+  H:
+    nome: Liberdades e direitos
+    peso: 12
+    indicadores:
+      gri:
+        nome: GRI — Government Restrictions Index (0–10)
+        peso: 10
+        escala:
+          tipo: banda
+          verde: 2
+          vermelho: 5
+        janela: indice_anual
+      democracia:
+        nome: Democracia liberal (V-Dem × 100)
+        peso: 25
+        escala:
+          tipo: banda
+          verde: 70
+          vermelho: 30
+        janela: indice_anual
+      direitos_fh:
+        nome: Direitos políticos e liberdades civis (Freedom House, 0–100)
+        peso: 20
+        escala:
+          tipo: banda
+          verde: 80
+          vermelho: 40
+        janela: indice_anual
+      expressao:
+        nome: Liberdade de expressão (V-Dem × 100)
+        peso: 15
+        escala:
+          tipo: banda
+          verde: 85
+          vermelho: 50
+        janela: indice_anual
+      wgi_va:
+        nome: WGI Voice & Accountability (percentil)
+        peso: 10
+        escala:
+          tipo: banda
+          verde: 90
+          vermelho: 10
+        janela: indice_anual
+      rsf:
+        nome: Liberdade de imprensa (pontuação RSF; 0 = mais livre)
+        peso: 10
+        escala:
+          tipo: banda
+          verde: 20
+          vermelho: 45
+        janela: periodico
+      mulheres_poder:
+        nome: Empoderamento político das mulheres (V-Dem × 100)
+        peso: 10
+        escala:
+          tipo: banda
+          verde: 85
+          vermelho: 50
+        janela: indice_anual
+teto_instituicoes:
+- ativo: true
+  bloco: F2
+  limiar: 35
+  teto: Moderado
+  motivo: governação
+- ativo: true
+  bloco: H
+  limiar: 25
+  teto: Moderado
+  motivo: liberdades
+imputacao:
+  ativo: true
+  percentil: 25
+  minimo_dadores: 3
+  indicadores:
+  - democracia
+  - direitos_fh
+  - expressao
+  - mulheres_poder
+  - rsf
+  - wgi_va
+  - gini
+  - pobreza_monetaria
+  - neet
+  - informalidade_oit
+  - participacao_feminina
+grupos_divida_paises:
+  uniao_monetaria:
+  - BEN
+  - BFA
+  - CIV
+  - GNB
+  - MLI
+  - NER
+  - SEN
+  - TGO
+  - CMR
+  - CAF
+  - TCD
+  - COG
+  - GNQ
+  - GAB
+divida_fx_auto:
+  limiar: 60
+  idade_max: 3
+pior_com_default:
+- servico_divida
+encolher_blocos:
+  ativo: true
+  cobertura: 0.5
+  alvo: 50
+teto_dados:
+- fit_share_min: 65
+  teto: Moderado
+usar_alternativas:
+- juros_receita
+- informalidade_oit

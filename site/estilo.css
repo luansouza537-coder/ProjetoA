@@ -334,6 +334,7 @@ table.classes-tab td:first-child, table.classes-tab td.num { white-space: nowrap
 .hist .linha { fill: none; stroke: var(--azul-pervinca); stroke-width: 2; stroke-linejoin: round; }
 .hist .ponto { fill: var(--azul-pervinca); stroke: var(--sup-1); stroke-width: 2; }
 .hist .ponto:hover { r: 6; }
+.hist .ponto.desvio { fill: var(--sup-1); stroke: var(--azul-pervinca); }
 .hist .rot { fill: var(--texto-forte); font-weight: 700; font-size: 13px; font-family: var(--fonte); }
 .tecnico { margin: var(--e-32) 0; border-top: 1px solid var(--fio); border-bottom: 1px solid var(--fio); }
 .tecnico summary { cursor: pointer; font-weight: 700; color: var(--texto-forte); padding: var(--e-16) 0; }
@@ -447,4 +448,15 @@ h3.sub { font-size: var(--t-sub); margin: var(--e-32) 0 var(--e-4); }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+/* documento técnico: tabela de indicadores em blocos no telemóvel */
+.tecnico-tab .linha-grupo th { padding-top: var(--e-16); color: var(--texto-forte); font: var(--peso-forte) var(--t-pequeno)/1.25 var(--fonte); text-transform: none; letter-spacing: var(--tr-pequeno); }
+@media (max-width: 720px) {
+  .tecnico-tab thead { display: none; }
+  .tecnico-tab, .tecnico-tab tbody, .tecnico-tab tr, .tecnico-tab td, .tecnico-tab th { display: block; width: auto; }
+  .tecnico-tab tr { padding: var(--e-8) 0; border-bottom: 1px solid var(--fio); }
+  .tecnico-tab td { border: 0; padding: 2px 0; text-align: left; white-space: normal; }
+  .tecnico-tab td.num { text-align: left; }
+  .opc { display: none; }
 }

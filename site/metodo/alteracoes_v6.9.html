@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alterações da v6.9 — Raio-X dos Países</title>
+<meta name="description" content="Um retrato de cada país em dados: economia, contas públicas, sociedade, instituições e população, explicados em linguagem simples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header class="topo"><div class="faixa topo-in">
+<a class="marca" href="../index.html">Raio-X dos Países</a>
+<nav aria-label="Principal"><a href="../index.html">Início</a><a href="../explorar.html">Explorar</a><a href="../comparar.html">Comparar</a><a href="../metodo.html">Como funciona</a><a href="../mudou.html">O que mudou</a></nav>
+</div></header>
+<main>
+<section class="faixa secao"><p class="migalhas"><a href="tecnico.html#versoes">← Documento técnico</a></p><article class="relatorio"><h2>Alterações da v6.9 (face à v6.8)</h2>
+<p><strong>Motivo.</strong> Em 2025, as monarquias do Golfo ocupavam o topo do ranking v6.8: Omã 90, EAU 89, Qatar 89 e Arábia Saudita 87, todas acima da Dinamarca. Havia três causas:</p>
+<ul><li><strong>A democracia pesava muito pouco.</strong> Era 1 das 5 linhas do bloco F2, que vale 7% do total.</li><li><strong>Os dados em falta eram os que mais prejudicariam estes países.</strong> Faltavam democracia, imprensa, religião, direitos laborais e género. Como os dados em falta saem do denominador, a ausência ajudava-os.</li><li><strong>As escalas de percentis saturavam cedo.</strong> Bastava o percentil 60 do WGI para ter nota 100.</li></ul>
+<p>Faltava também medir a dependência do petróleo. A configuração está em <code>config/v6.9.yaml</code> (herda a v6.8).</p>
+<h3>As regras</h3>
+<ul><li><strong>Novo bloco H — «Liberdades e direitos» (peso 12, era 5).</strong> Junta democracia liberal (V-Dem), direitos políticos e liberdades civis (Freedom House), liberdade de expressão (V-Dem), voz e responsabilização (WGI), liberdade de imprensa (RSF), poder político das mulheres (V-Dem) e o GRI de religião, que continua sem fonte. Os 7 pontos de peso que H ganha saem de A (10 → 9), C (15 → 13), D (18 → 16) e E (18 → 16).</li><li><strong>F2 passa a «Governação e Estado de direito».</strong> Fica com as dimensões WGI de estabilidade política, qualidade regulatória e controlo da corrupção (60%) e com o Estado de direito (40%). Voz e responsabilização, democracia e imprensa passam para o bloco H.</li><li><strong>Dois tetos de classe</strong> (<code>teto_instituicoes</code> aceita agora uma lista de regras). Com cobertura suficiente:</li><li>H abaixo de 25 → no máximo Moderado (regimes sem eleições livres nem imprensa livre);</li><li>F2 abaixo de 15 → no máximo Moderado. O limiar desce de 25 para 15 porque a escala ficou mais exigente (regra 5); 15 corresponde, como antes, a governação abaixo do percentil ~38.</li><li><strong>Imputação prudente</strong> (<code>imputacao</code>). Quando falta um dado recente de democracia, liberdades, desigualdade, pobreza, NEET, emprego precário ou participação feminina, usa-se o valor do dador no <strong>percentil 25 do score</strong>.</li><li>Os dadores são os países da mesma região e grupo de rendimento (pelo menos 3). Se não houver 3, usam-se os países do mesmo grupo de rendimento.</li><li>O valor imputado entra como Triangulado: perde metade do peso no fit share e acrescenta incerteza.</li><li>O site marca estes valores como «estimado».</li><li><strong>Percentis mais exigentes.</strong> Nas dimensões WGI, a nota 100 só chega no percentil 85, contra 60 antes. A nota 0 fica no percentil 30.</li><li><strong>Dependência do petróleo medida.</strong> O indicador «Combustíveis em % das exportações de bens» (Banco Mundial TX.VAL.FUEL.ZS.UN) entra no bloco D no lugar do HHI, que não tinha fonte. Até 20% vale 100 e a partir de 60% vale 0.</li><li><strong>Género no bloco E.</strong> O SIGI passa a vir acompanhado da participação feminina no trabalho em % da masculina (OIT, SL.TLF.CACT.FM.ZS).</li></ul>
+<h3>Fontes novas</h3>
+<p>Todas são públicas e gratuitas. As séries de democracia e liberdades vêm do Our World in Data (<code>fonte: owid</code> em <code>pipeline/fontes.yaml</code>):</p>
+<div class="tabela"><table><thead><tr><th>Indicador</th><th>Fonte</th></tr></thead><tbody><tr><td>Democracia liberal</td><td>V-Dem</td></tr><tr><td>Liberdade de expressão</td><td>V-Dem</td></tr><tr><td>Poder político das mulheres</td><td>V-Dem</td></tr><tr><td>Direitos políticos e liberdades civis</td><td>Freedom House</td></tr><tr><td>Liberdade de imprensa</td><td>RSF</td></tr><tr><td>Tipo de regime (só informativo, mostrado no site)</td><td>Regimes of the World</td></tr></tbody></table></div>
+<p>A série da RSF no OWID termina em 2021. Por isso tem janela «periódico» e conta como substituição, porque usa a pontuação em vez da posição.</p>
+<h3>Efeito no ranking de 2025</h3>
+<ul><li><strong>Distribuição:</strong> Forte 35, Moderado 72, Intermédio 40, Frágil 28, Crítico 18. Ficam 24 países sem nota, contra 40 na v6.8, porque a imputação completa a cobertura mínima de microestados e de países que não publicam dados.</li><li><strong>Saem de Forte (16):</strong></li><li>Omã (90 → 73), EAU (89 → 73), Qatar (89 → 74), Arábia Saudita (87 → 71) e Kuwait (79 → 63);</li><li>Vietname, Brunei, Malásia, Indonésia, Macau;</li><li>Paraguai, Panamá, Mongólia, Micronésia, Samoa, Tonga.</li><li><strong>Entram em Forte:</strong></li><li>democracias ricas que a escala saturada deixava empatadas: Islândia, Áustria, Finlândia, Polónia, Uruguai, França, Japão, Nova Zelândia, Chile, Antígua e Barbuda;</li><li>países que passam a ter dados suficientes: Andorra, Seicheles, Aruba e Palau.</li><li><strong>Descem uma classe</strong> autocracias de rendimento médio, entre elas Uzbequistão, Argélia, Líbia, Bielorrússia, Jordânia, Laos e Bangladesh.</li></ul>
+<h3>Backtest 2005–2021 (<code>resultados/backtest/v6.9/</code>)</h3>
+<div class="tabela"><table><thead><tr><th></th><th>v6.8</th><th>v6.9</th></tr></thead><tbody><tr><td>AUC default soberano</td><td>0,74</td><td>0,73</td></tr><tr><td>AUC crise cambial</td><td>0,69</td><td>0,71</td></tr><tr><td>AUC default ou cambial</td><td>0,69</td><td><strong>0,72</strong></td></tr><tr><td>Default ou cambial em 3 anos — classe Forte</td><td>1,2%</td><td><strong>0,6%</strong></td></tr><tr><td>Default ou cambial em 3 anos — classe Crítico</td><td>40,0%</td><td>42,3%</td></tr><tr><td>AUC crise bancária (2005–2014)</td><td>0,33</td><td>0,25</td></tr></tbody></table></div>
+<p>A separação entre classes melhora nas crises de dívida e de moeda. Nas crises bancárias piora. Essas crises concentram-se nas democracias ricas em 2007–2008, que a v6.9 valoriza mais, e o score nunca as antecipou. É para isso que serve o veto de boom de crédito da v7.1-rascunho.</p>
+<h3>Limites conhecidos</h3>
+<ul><li><strong>A imputação é prudente dentro do grupo, não em termos absolutos.</strong> O pior quartil dos países ricos continua a ter pobreza extrema perto de zero. Por isso o Gini e a pobreza imputados ao Golfo ainda dão nota alta. A penalização no fit share e a marca «estimado» são o aviso.</li><li><strong>O teto H &lt; 25 apanha também autocracias eleitorais e democracias em erosão.</strong> Exemplos: Índia, Singapura, Tailândia. Para quase todos não faz diferença, porque a nota já está abaixo de Forte.</li><li><strong>Sem fonte automática:</strong> liberdade religiosa (GRI), direitos laborais (ITUC) e SIGI.</li></ul></article></section>
+</main>
+<footer class="rodape"><div class="faixa">
+<p><strong>Raio-X dos Países</strong> — um retrato de cada país com dados públicos. Resultados automáticos e provisórios;
+não é aconselhamento de investimento.</p>
+<p><a href="../metodo.html">Como funciona</a> · <a href="../validacao.html">O método é fiável?</a> ·
+<a href="../mudou.html">O que mudou</a> · <a href="../explorar.html#descargas">Descarregar os dados</a> ·
+Dados: Banco Mundial, FMI, OMS, OIT, UCDP (Uppsala), Bank of Canada / Bank of England e Our World in Data.</p>
+</div></footer>
+<script src="../app.js" defer></script>
+</body>
+</html>

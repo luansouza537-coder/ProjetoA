@@ -1,0 +1,15 @@
+# Cada versão do método: data em que passou a ser a usada no site (vigência) e resumo de uma linha.
+# Ao criar uma versão nova, acrescentar aqui uma entrada; o documento técnico do site lê este ficheiro.
+v6.7: {data: 2026-12-12, resumo: "Documento original completo do método (base de todas as versões seguintes)."}
+v6.8: {data: 2026-12-12, resumo: "Teto institucional (sem instituições mínimas não há Forte), crédito privado em U e informalidade automática."}
+v6.9: {data: 2026-12-12, resumo: "A democracia passa a pesar mais e os dados políticos em falta deixam de favorecer regimes fechados."}
+v7.0: {data: 2026-12-12, resumo: "Dados novos (pressão sobre a moeda, dívida das famílias, dívida de curto prazo) e pesos revistos."}
+v7.1: {data: 2026-12-12, resumo: "Mais fontes automáticas (capacidade sanitária, dependência de cereais) e pesos da saúde revistos."}
+v7.2: {data: 2026-12-13, resumo: "Dívida sobretudo em moeda estrangeira tem limites mais baixos; alerta de risco bancário."}
+v7.3: {data: 2026-12-13, resumo: "Suicídio e pobreza multidimensional ganham dados; janelas de idade revistas."}
+v7.4: {data: 2026-12-13, resumo: "Segundo alerta de risco bancário: crédito a subir mais de 20 pontos do PIB em 5 anos."}
+v7.5: {data: 2026-12-13, resumo: "Países com poucos dados deixam de parecer melhores: áreas incompletas puxadas para 50 e teto Moderado."}
+v7.6: {data: 2026-12-13, resumo: "Novos dados das fontes abertas testados um a um; entram só os que melhoram a previsão de crises."}
+v7.7: {data: 2026-12-13, resumo: "Saúde, educação e infraestruturas mais completas (vacinas, médicos, ensino primário, cozinha limpa)."}
+v7.8: {data: 2026-12-13, resumo: "Governação: um país a meio da tabela mundial passa a valer 50 (antes valia quase zero)."}
+v7.9: {data: 2026-12-13, resumo: "Emprego informal (OIT), refugiados (ACNUR) e igualdade das mulheres na lei (Banco Mundial)."}

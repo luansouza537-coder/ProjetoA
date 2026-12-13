@@ -174,7 +174,7 @@ def test_risco_bancario_na_ficha_e_significado_da_classe():
                             "rb": {"baixo": (1.8, 984), "alto": (15.7, 287)}, "anos": (2005, 2021), "anos_rb": (2005, 2014)})
     h = site.risco_bancario_html({"indice": 60.0, "nivel": "alto", "sinais": [
         {"nome": "Dívida das famílias", "valor": 100.1, "ano": 2024, "risco": 100.0, "formato": "{v}% do PIB"}]}, "Canadá")
-    assert "Alto" in h and "16 em cada 100" in h and "baixo: 2 em cada 100" in h and "sinal de risco" in h
+    assert "Alto" in h and "16 em cada 100" in h and "baixo: 2 em cada 100" in h and "em zona de risco" in h
     assert "não conta para a nota" in h
     assert "Sem dados de crédito" in site.risco_bancario_html(None, "Somália")
     t = site.significado_classe("Moderado")

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alterações da v7.5 — Raio-X dos Países</title>
+<meta name="description" content="Um retrato de cada país em dados: economia, contas públicas, sociedade, instituições e população, explicados em linguagem simples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header class="topo"><div class="faixa topo-in">
+<a class="marca" href="../index.html">Raio-X dos Países</a>
+<nav aria-label="Principal"><a href="../index.html">Início</a><a href="../explorar.html">Explorar</a><a href="../comparar.html">Comparar</a><a href="../metodo.html">Como funciona</a><a href="../mudou.html">O que mudou</a></nav>
+</div></header>
+<main>
+<section class="faixa secao"><p class="migalhas"><a href="tecnico.html#versoes">← Documento técnico</a></p><article class="relatorio"><h2>Alterações da v7.5 (face à v7.4)</h2>
+<p><strong>Motivo.</strong> Países com poucos dados pareciam melhores do que são. Andorra estava em 5.º lugar com classe Forte, com dados para só 56% do que o método avalia (a Dinamarca tem 79%). A nota usa apenas os indicadores que existem: se faltam justamente os que poderiam correr mal (bancos, dívida externa, desemprego), a falta não pesa. Em Andorra a área «Preços, moeda e bancos» tinha 100 só com a inflação. O mesmo acontecia com Liechtenstein (41% dos dados, Forte), Aruba (50%, Forte) e Antígua e Barbuda (60%, Forte). A configuração está em <code>config/v7.5.yaml</code>.</p>
+<h3>1. Áreas com poucos dados</h3>
+<p>Uma área com cobertura abaixo de 0,5 é puxada para 50 em proporção ao que falta: nota = 50 + (nota − 50) × cobertura ÷ 0,5. <strong>Só para baixo:</strong> uma área má com poucos dados não sobe. Numa primeira versão, simétrica, o Iémen subia de Crítico para Frágil, o que contraria a regra do método de que a falta de dados nunca dá vantagem.</p>
+<h3>2. Teto por falta de dados</h3>
+<p>Sem dados para pelo menos 65% do que o método avalia, a classe não passa de Moderado. O valor de 65% é o limiar a partir do qual o site já dizia «dados disponíveis: boa».</p>
+<h3>Efeito em 2025</h3>
+<div class="tabela"><table><thead><tr><th>País</th><th>Dados</th><th>Antes</th><th>Depois</th></tr></thead><tbody><tr><td>Andorra</td><td>56%</td><td>85,5 Forte (5.º)</td><td>83,6 Moderado (8.º)</td></tr><tr><td>Liechtenstein</td><td>41%</td><td>79,9 Forte (16.º)</td><td>76,2 Moderado (31.º)</td></tr><tr><td>Aruba</td><td>50%</td><td>79,5 Forte (18.º)</td><td>78,1 Moderado (22.º)</td></tr><tr><td>Antígua e Barbuda</td><td>60%</td><td>75,2 Forte (36.º)</td><td>75,1 Moderado (36.º)</td></tr><tr><td>Tuvalu</td><td>50%</td><td>69,1 (62.º)</td><td>66,2 (71.º)</td></tr><tr><td>Ilhas Marshall</td><td>56%</td><td>66,6 (69.º)</td><td>65,2 (79.º)</td></tr></tbody></table></div>
+<p>Os países com dados completos não mudam. Backtest: AUC 0,75 (default) e 0,72 (default ou cambial), como na v7.4.</p>
+<h3>Site</h3>
+<ul><li>Os países com menos de 65% dos dados têm a etiqueta «dados limitados» no Explorar e não entram nos destaques («Notas mais altas / mais baixas») da página inicial.</li><li>O resumo da ficha explica o teto: «só há dados para 56% do que o método avalia…».</li></ul>
+<h3>O que fica por resolver</h3>
+<p>A nota de Andorra continua alta (83,6) porque o que se mede é de facto bom: rendimento alto, dívida pública de 30% do PIB, excedente orçamental e inflação de 2,4%. Para a avaliar por completo faltam dados que as fontes internacionais não publicam para microestados: setor bancário (crédito, malparado, capital), dívida externa, reservas e desemprego.</p></article></section>
+</main>
+<footer class="rodape"><div class="faixa">
+<p><strong>Raio-X dos Países</strong> — um retrato de cada país com dados públicos. Resultados automáticos e provisórios;
+não é aconselhamento de investimento.</p>
+<p><a href="../metodo.html">Como funciona</a> · <a href="../validacao.html">O método é fiável?</a> ·
+<a href="../mudou.html">O que mudou</a> · <a href="../explorar.html#descargas">Descarregar os dados</a> ·
+Dados: Banco Mundial, FMI, OMS, OIT, UCDP (Uppsala), Bank of Canada / Bank of England e Our World in Data.</p>
+</div></footer>
+<script src="../app.js" defer></script>
+</body>
+</html>

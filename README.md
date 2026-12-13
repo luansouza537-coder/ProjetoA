@@ -4,7 +4,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 
 | Pasta | Conteúdo |
 |---|---|
-| `docs/` | Documento do método v6.7 (`.md`, `.pdf`, `.html`) |
+| `docs/` | Documento original do método v6.7 (`.md`, `.pdf`, `.html`), alterações de cada versão (`alteracoes_v*.md`) e datas e resumos das versões (`versoes.yaml`). O site gera ainda um documento técnico da versão em uso a partir da configuração (`site/metodo/tecnico.html`, `pipeline/documento.py`) |
 | `config/v7.9.yaml` | Versão oficial: v7.8 + emprego informal (OIT), refugiados (ACNUR) e igualdade de mulheres e homens na lei (Banco Mundial) na nota; 4 dados de contexto (ver `docs/alteracoes_v7.9.md`) |
 | `config/v7.8.yaml` | v7.7 com as escalas da governação revistas (percentil 50 do mundo → 50 em 100; teto da governação em 35; ver `docs/alteracoes_v7.8.md`) |
 | `config/v7.7.yaml` | v7.6 + vacinação, médicos, conclusão do primário e cozinha limpa na nota; 4 dados de contexto (ver `docs/alteracoes_v7.7.md`) |
@@ -30,7 +30,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `dados/correcoes.yaml` | Correções manuais aos dados das fontes (anular, substituir ou assinalar), com o motivo |
 | `dados/validacao_revista.yaml` | Anomalias da validação automática já revistas à mão |
 | `pipeline/validacao.yaml` | Regras da validação automática (limites, quebras de série, cruzamento de fontes) |
-| `tests/` | 122 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas «O que mudou», margem, CSV, países âncora sintéticos) |
+| `tests/` | 125 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas «O que mudou», margem, CSV, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
 
 ## Instalação
@@ -56,7 +56,7 @@ python -m pytest -q
 
 Para analisar um país real: copie `dados/exemplaria.yaml`, substitua valores, anos e fontes, e declare o tipo de cada valor (observado, projecao, triangulado, substituicao, excluido, nao_aplicavel). O motor calcula sozinho os derivados por método (juros reais, reservas em meses, Basic Balance) a partir das entradas.
 
-Para mudar o método, edite a configuração e suba `versao`. O motor não tem thresholds no código. Para testar uma decisão da v7 isoladamente, crie um ficheiro com `herda: v6.7.yaml` e só essa alteração.
+Para mudar o método, edite a configuração e suba `versao`; acrescente a versão a `docs/versoes.yaml` e escreva `docs/alteracoes_vX.md`. O motor não tem thresholds no código. Para testar uma decisão da v7 isoladamente, crie um ficheiro com `herda: v6.7.yaml` e só essa alteração.
 
 ## Pipeline de dados automático
 

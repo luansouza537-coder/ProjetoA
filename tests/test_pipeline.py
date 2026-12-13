@@ -475,3 +475,43 @@ def test_percentagem_e_contexto_derivado():
                                 "nome": "x", "unidade": "%"}}}
     finais = {CHAVE_OUTROS: {"mp": {"PRT": {2024: 30.0}}}}
     assert outros_dados("PRT", 2025, finais, fontes)["mp"]["valor"] == 30.0
+
+
+def test_versao_em_uso_documentada():
+    """A versão do site tem data de vigência e notas de alteração (o documento técnico lê-as)."""
+    from pipeline.__main__ import CONFIG_PADRAO
+    versao = CONFIG_PADRAO.removesuffix(".yaml")
+    datas = yaml.safe_load((RAIZ / "docs" / "versoes.yaml").read_text(encoding="utf-8"))
+    assert datas[versao]["data"] and datas[versao]["resumo"]
+    assert (RAIZ / "docs" / f"alteracoes_{versao}.md").exists()
+
+
+def test_decomposicao_soma_a_nota():
+    from pipeline.documento import decomposicao, escala_txt
+    f = RAIZ / "dados" / "auto" / "2025" / "BRA.yaml"          # gerado por «python -m pipeline baixar»
+    if not f.exists():
+        pytest.skip("sem dados descarregados")
+    entrada = yaml.safe_load(f.read_text(encoding="utf-8"))
+    r = analisar(entrada, carregar_config(RAIZ / "config" / "v7.9.yaml"))
+    linhas, composto, pen, score = decomposicao(r)
+    assert abs(composto - pen - score) < 1e-9
+    assert escala_txt({"tipo": "banda", "verde": 5, "vermelho": 10}) == "≤ 5 → 100; ≥ 10 → 0"
+    assert escala_txt({"tipo": "banda", "verde": 22, "vermelho": 17}) == "≥ 22 → 100; ≤ 17 → 0"
+
+
+def test_porque_classe_e_limites_em_o_que_mudou():
+    from pipeline import site
+    from pipeline.paginas_extra import mudancas
+    site.ROT_VETOS.update({"Dívida pública/PIB acima do limiar e crescente": "dívida pública alta e a subir"})
+    assert site.porque_classe("Moderado", 69.4, []) == ""
+    assert "alertas graves: dívida pública alta e a subir e x" in site.porque_classe(
+        "Crítico", 64.7, ["Dívida pública/PIB acima do limiar e crescente", "x"])
+    assert "limite de classe" in site.porque_classe("Moderado", 80, [])
+    assert site.porque_classe("Intermédio", 63.4, ["Dívida pública/PIB acima do limiar e crescente"]).startswith(
+        "pela nota seria Moderado; alerta grave: dívida pública alta e a subir")
+    v = "Dívida pública/PIB acima do limiar e crescente"
+    antes = {"JOR": {"score": "55.6", "classe_final": "Intermédio", "vetos_macro": v}}
+    depois = {"JOR": {"score": "54.6", "classe_final": "Frágil", "vetos_macro": v}}
+    m = mudancas(antes, depois, {v: "dívida pública alta e a subir"})[0]
+    assert m["razoes"][:2] == ["a nota desceu abaixo de 55, o limite de Moderado",
+                               "mantém o alerta grave «dívida pública alta e a subir», que baixa a classe"]

@@ -323,11 +323,13 @@ def carregar(raiz: pathlib.Path, ano: int):
         l["pos"] = pos
     hist = {}
     HIST_AREAS.clear()
+    HIST_VETOS.clear()
     hp = raiz / "resultados" / "historico.csv"
     if hp.exists():
         with open(hp, encoding="utf-8") as f:
             for r in csv.DictReader(f):
                 hist.setdefault(r["iso3"], []).append((int(r["ano"]), _f(r["score"]), r["classe"]))
+                HIST_VETOS.setdefault(r["iso3"], {})[int(r["ano"])] = [v for v in (r.get("vetos") or "").split("; ") if v]
                 for b in AREAS:
                     if r.get(f"bloco_{b}"):
                         HIST_AREAS.setdefault(r["iso3"], {}).setdefault(b, []).append((int(r["ano"]), float(r[f"bloco_{b}"])))
@@ -335,6 +337,27 @@ def carregar(raiz: pathlib.Path, ano: int):
 
 
 HIST_AREAS: dict[str, dict[str, list]] = {}      # {iso: {área: [(ano, nota)]}}, preenchido por carregar()
+HIST_VETOS: dict[str, dict[int, list[str]]] = {}  # {iso: {ano: [alertas graves (nome técnico)]}}, preenchido por carregar()
+ROT_VETOS: dict[str, str] = {}                    # nome técnico do alerta grave → texto curto, preenchido por gerar()
+
+
+def classe_da_nota(s: float) -> str:
+    """A classe que a nota daria sozinha, sem alertas graves nem limites."""
+    for lim, nome in ((75, "Forte"), (55, "Moderado"), (40, "Intermédio"), (25, "Frágil")):
+        if s >= lim:
+            return nome
+    return "Crítico"
+
+
+def porque_classe(classe: str, nota: float, vetos: list[str]) -> str:
+    """Frase curta quando a classe não é a que a nota daria (alertas graves ou limites de classe)."""
+    base = classe_da_nota(nota)
+    if classe_base(classe) in (None, base):
+        return ""
+    if vetos:
+        txt = _lista_pt([ROT_VETOS.get(v, v) for v in vetos])
+        return (f"pela nota seria {base}; {'alerta grave' if len(vetos) == 1 else 'alertas graves'}: {txt}")
+    return f"pela nota seria {base}; limite de classe (liberdades, governação ou poucos dados)"
 CALIBRACAO: dict = {}       # taxas históricas de crise por classe e por nível de risco bancário, preenchido por gerar()
 
 
@@ -470,8 +493,8 @@ def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
         if bons and bons[0]["iso3"] in centros:
             x, y = centros[bons[0]["iso3"]]
             marca = (f'<span class="heroi-marca" style="left:{x:.1f}%;top:{y:.1f}%"></span>'
-                     f'<span class="heroi-local" style="left:{x:.1f}%;top:{y:.1f}%">01 · {html.escape(bons[0]["nome_pt"])} · '
-                     f'{_n(bons[0]["score"], 0)}</span>')
+                     f'<span class="heroi-local" style="left:{x:.1f}%;top:{y:.1f}%">1.º lugar · {html.escape(bons[0]["nome_pt"])} · '
+                     f'nota {_n(bons[0]["score"], 0)}</span>')
         textura = f'<div class="heroi-ascii" aria-hidden="true"><div class="heroi-mapa"><pre>{ascii_txt}</pre>{marca}</div></div>'
 
     crises = forte_crit = ""
@@ -513,7 +536,7 @@ na nota, de onde vem cada número e o que falta.</p>
 <div class="distrib-rot">{distrib_rot}</div>
 <div class="mapa-caixa">{mapa}</div>
 <p class="menor" style="margin-top:16px">{f"{sem_nota} territórios sem dados suficientes para ter nota (a cinzento-escuro). " if sem_nota else ""}Pequenos
-demais para o mapa (têm nota, veja a ficha): {", ".join(f'<a href="paises/{l["iso3"]}.html">{html.escape(l["nome_pt"])}</a>' for l in fora)}.</p>
+demais para o mapa (têm nota, veja a ficha): {" · ".join(f'<a href="paises/{l["iso3"]}.html">{html.escape(l["nome_pt"])}</a>' for l in fora)}.</p>
 </section>
 
 <section class="faixa">
@@ -621,7 +644,7 @@ def pagina_comparar(linhas) -> str:
 
 # ---------------------------------------------------------------- ficha de país
 
-def grafico_historico(hist) -> str:
+def grafico_historico(hist, iso: str = "") -> str:
     pts = [(a, s, c) for a, s, c in hist if s is not None]
     if len(pts) < 3:
         return ""
@@ -651,16 +674,25 @@ def grafico_historico(hist) -> str:
         segs.append(seg)
     for sg in segs:
         g.append('<polyline class="linha" points="' + " ".join(f"{x(a):.1f},{y(s):.1f}" for a, s, _ in sg) + '"/>')
+    vetos = HIST_VETOS.get(iso, {})
+    porque = {a: porque_classe(c, s, vetos.get(a, [])) for a, s, c in pts}
     for a, s, c in pts:
-        g.append(f'<circle class="ponto" cx="{x(a):.1f}" cy="{y(s):.1f}" r="4"><title>{a}: nota {_n(s)} — '
-                 f'{html.escape(c)}</title></circle>')
+        g.append(f'<circle class="ponto{" desvio" if porque[a] else ""}" cx="{x(a):.1f}" cy="{y(s):.1f}" r="4">'
+                 f'<title>{a}: nota {_n(s)} — {html.escape(c)}{" (" + html.escape(porque[a]) + ")" if porque[a] else ""}'
+                 f'</title></circle>')
     a_ult, s_ult, _ = pts[-1]
     g.append(f'<text class="rot" x="{x(a_ult) - 6:.1f}" y="{y(s_ult) - 10:.1f}" text-anchor="end">{_n(s_ult, 0)}</text>')
-    tabela = "".join(f"<tr><td>{a}</td><td>{_n(s)}</td><td>{html.escape(c)}</td></tr>" for a, s, c in pts)
+    n_desvio = sum(1 for v in porque.values() if v)
+    col = lambda a: (f"<td class=\"menor\">{html.escape(porque[a][:1].upper() + porque[a][1:])}</td>" if n_desvio else "")
+    tabela = "".join(f"<tr><td>{a}</td><td>{_n(s)}</td><td>{html.escape(c)}</td>{col(a)}</tr>" for a, s, c in pts)
     return (f'<svg class="hist" viewBox="0 0 {W} {H}" role="img" aria-label="Evolução da nota de {a0} a {a1}">'
             + "".join(g) + "</svg>"
+            + (f'<p class="menor">Pontos vazios: anos em que a classe não é a que a nota daria sozinha — um alerta '
+               f'grave (guerra, dívida, inflação…) baixa a classe um degrau, dois ou mais levam a Crítico. '
+               f'Os motivos estão na tabela.</p>' if n_desvio else "")
             + f'<details class="menor"><summary>Ver os valores em tabela</summary><div class="tabela"><table>'
-              f"<thead><tr><th>Ano</th><th>Nota</th><th>Classe</th></tr></thead><tbody>{tabela}</tbody></table></div></details>")
+              f"<thead><tr><th>Ano</th><th>Nota</th><th>Classe</th>{'<th>Porquê esta classe</th>' if n_desvio else ''}</tr></thead>"
+              f"<tbody>{tabela}</tbody></table></div></details>")
 
 
 ANOS_ATIPICOS = {2020, 2021}     # pandemia: não servem de ponto de partida para comparar
@@ -788,7 +820,7 @@ def grafico_areas(hist_areas: dict | None, ano_ref: int) -> str:
         y = lambda v: mt + (100 - v) / 100 * (H - mt - mb)
         linha = " ".join(f"{x(a):.1f},{y(v):.1f}" for a, v in pts)
         ult = pts[-1][1]
-        var = _variacao(pts, ano_ref, 10)
+        var = _variacao(pts, ano_ref)          # mesmo ponto de partida que o resumo da ficha
         varx = "" if not var else f' <span class="menor">{"+" if var[1] >= 0 else "−"}{_n(abs(var[1]), 0)} desde {var[0]}</span>'
         caixas.append(
             f'<figure class="mini"><figcaption>{AREAS[b][0]}{varx}</figcaption>'
@@ -1038,9 +1070,13 @@ def risco_bancario_html(rb: dict | None, nome: str) -> str:
     itens = "".join(
         f'<li{" class=\"aviso-forte\"" if s["risco"] >= 50 else ""}>{s["nome"]}: '
         f'{s["formato"].format(v=_n(s["valor"], 0 if abs(s["valor"]) >= 10 else 1))} ({s["ano"]})'
-        f'{" — sinal de risco" if s["risco"] >= 50 else ""}</li>' for s in rb["sinais"])
+        f'{" — em zona de risco" if s["risco"] >= 50 else ""}</li>' for s in rb["sinais"])
+    n_risco = sum(1 for s in rb["sinais"] if s["risco"] >= 50)
+    nota_media = ("" if not n_risco or rb["nivel"] == "alto" else
+                  f'<p class="menor">O nível é a média dos {len(rb["sinais"])} sinais abaixo. '
+                  f'{"Um está" if n_risco == 1 else f"{n_risco} estão"} em zona de risco, mas os outros compensam.</p>')
     return (f'<div class="risco-banc nivel-{rb["nivel"]}">{titulo}<p class="rb-nivel">{NIVEL_TXT[rb["nivel"]]} '
-            f'<span class="menor">({_n(rb["indice"], 0)} em 100)</span></p>{hist}<ul>{itens}</ul>{porque}</div>')
+            f'<span class="menor">({_n(rb["indice"], 0)} em 100)</span></p>{hist}{nota_media}<ul>{itens}</ul>{porque}</div>')
 
 
 def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, med_outros=None) -> str:
@@ -1075,8 +1111,8 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                  + '<h2>O que se sabe</h2><div class="areas-ficha">'
                  + "".join(cartao_area(b, None, res.get(b), folhas.get(b, [])) for b in AREAS if b in res)
                  + "</div>" + outros_html(entrada, med_outros, l["regiao_pt"])
-                 + f'<p><a class="botao sec" href="../dados/paises/{l["iso3"]}.csv" download>Descarregar os dados de '
-                   f'{html.escape(nome)} (CSV)</a></p>')
+                 + f'<p><a class="botao sec" href="../dados/paises/{l["iso3"]}.csv" download>Descarregar os dados deste país '
+                   f'(CSV)</a></p>')
         return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao">{corpo}</section>', raiz="../")
 
     score = float(l["score"])
@@ -1118,10 +1154,10 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                   f'<td class="num">{_n(med_reg.get("score"), 0)}</td><td class="num">{_n(med_rend.get("score"), 0)}</td></tr>'
                   + "".join(linhas_cmp) + "</tbody></table></div>"
                   f'<p><a class="botao sec" href="../comparar.html?p={l["iso3"]}">Comparar {html.escape(nome)} com outro país</a></p>')
-    hist_html = grafico_historico(hist)
+    hist_html = grafico_historico(hist, l["iso3"])
     evol = (f"<h2>Evolução da nota</h2><p class=\"menor\">Nota calculada para cada ano com os dados disponíveis "
             f"nesse ano.</p>{hist_html}{grafico_areas(HIST_AREAS.get(l['iso3']), int(r['ano_referencia']))}") if hist_html else ""
-    qualidade = (f'<h2>Dados disponíveis: {qual}</h2><p>Usámos dados para {_n(fs, 0)}% do que o método avalia '
+    qualidade = (f'<h2>Cobertura dos dados: {qual}</h2><p>Usámos dados para {_n(fs, 0)}% do que o método avalia '
                  "(nenhum país passa de 85%, porque alguns indicadores ainda não são automáticos). "
                  "O resto são indicadores por automatizar, sem dados recentes ou estimados. "
                  "Quanto mais baixa esta percentagem, mais a nota deve ser lida com cautela.</p>"
@@ -1130,10 +1166,15 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                  + (f"<p><strong>Estimados (o país não publica dados recentes):</strong> {_lista_pt(est)}. Usámos um valor "
                     "prudente — o do quarto pior entre os países parecidos — para que não publicar dados não dê vantagem.</p>"
                     if (est := faltas_importantes(r)[1]) else ""))
-    tecnico = (f'<details class="tecnico"><summary>Ver detalhes técnicos (todos os indicadores, fontes e anos)</summary>'
+    from .documento import tabela_decomposicao
+    calculo = (f'<details class="tecnico"><summary>Como se chega à nota {_n(score, 0)}</summary>'
+               f'<p>Cada área tem uma nota de 0 a 100 (a média dos seus indicadores). A nota geral é a média das áreas '
+               f'com os pesos do método. <a href="../metodo/tecnico.html#exemplo">Exemplo completo, indicador a indicador</a>.</p>'
+               f'{tabela_decomposicao(r, nome)}</details>')
+    tecnico = calculo + (f'<details class="tecnico"><summary>Ver detalhes técnicos (todos os indicadores, fontes e anos)</summary>'
                f'{md_para_html(md, saltar_titulo=True)}</details>')
-    csv_link = (f'<p><a class="botao sec" href="../dados/paises/{l["iso3"]}.csv" download>Descarregar os dados de '
-                f'{html.escape(nome)} (CSV)</a></p>')
+    csv_link = (f'<p><a class="botao sec" href="../dados/paises/{l["iso3"]}.csv" download>Descarregar os dados deste país '
+                f'(CSV)</a></p>')
     corpo = (cab + topo + resumo + significado_classe(l["classe_final"]) + avisos
              + risco_bancario_html(l.get("rb"), nome) + notas_dados(entrada) + f'<h2>As áreas, uma a uma</h2><div class="areas-ficha">{areas}</div>'
              + evol + comparacao + outros_html(entrada, med_outros, l["regiao_pt"]) + qualidade + tecnico + csv_link)
@@ -1281,9 +1322,12 @@ a avaliação das finanças públicas PEFA ou a análise de risco de dívida do 
 investimento.</p>
 <h2>Documentação completa</h2>
 <ul>
-<li><a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.html">Documento do método v{versao_doc}</a>
-(<a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.pdf">PDF</a>) — para quem quer todos os detalhes.
-{"" if versao_doc == versao else f"O site usa a versão {versao}, que acrescenta ao documento as alterações descritas acima em «Regras de justiça»."}</li>
+<li><a href="metodo/tecnico.html">Documento técnico v{versao}</a> — todos os indicadores, pesos, escalas, fontes e
+alertas da versão em uso, gerado a partir da configuração que calcula as notas, com um exemplo de cálculo passo a passo
+e o histórico das versões.</li>
+<li><a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.html">Documento original do método (v{versao_doc})</a>
+(<a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.pdf">PDF</a>) — a fundamentação de cada escolha; as versões
+seguintes estão no histórico do documento técnico.</li>
 <li><a href="validacao.html">O método é fiável?</a> — o teste com os dados de 2005 a 2021.</li>
 </ul>
 </section>
@@ -1412,6 +1456,9 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     primeiro = (res / str(ano) / "paises" / f"{linhas[0]['iso3']}.md").read_text(encoding="utf-8")
     versao = re.search(r"método v([\w.\-]+)\)", primeiro).group(1)
     cfg = carregar_config(config or raiz / "config" / f"v{versao}.yaml")
+    from .paginas_extra import rotulos_vetos
+    ROT_VETOS.clear()
+    ROT_VETOS.update(rotulos_vetos(cfg))
     # margem provável da nota: só a incerteza dos valores estimados (os dados em falta ficam em falta, como na nota)
     cfg["monte_carlo"].update({"ativo": True, "simulacoes": 500, "excluidos": "ignorar"})
     med_reg, med_rend = medias(linhas, "regiao_pt"), medias(linhas, "rend_pt")
@@ -1448,10 +1495,13 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     for l in linhas:
         l["rb"] = risco_bancario(entradas[l["iso3"]].get("dados") or {}, ano)
     margens = {}
+    exemplo = None
     for l in linhas:
         md = (res / str(ano) / "paises" / f"{l['iso3']}.md").read_text(encoding="utf-8")
         entrada = entradas[l["iso3"]]
         r = analisar(entrada, cfg)
+        if l["iso3"] == "BRA" and l["classificado"]:
+            exemplo = (r, l["nome_pt"])
         if l["classificado"] and r.get("monte_carlo"):
             margens[l["iso3"]] = (r["monte_carlo"]["p05"], r["monte_carlo"]["p95"])
         (saida / "paises" / f"{l['iso3']}.html").write_text(
@@ -1486,6 +1536,10 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     for f in (raiz / "docs").glob("Sistema_de_Analise_de_Pais_v*.*"):
         if f.suffix in (".html", ".pdf"):
             shutil.copy(f, saida / "metodo" / f.name)
+    from .__main__ import carregar_fontes
+    from .documento import pagina_tecnico
+    (saida / "metodo" / "tecnico.html").write_text(
+        pagina_tecnico(raiz, saida / "metodo", cfg, carregar_fontes(), versao, exemplo, ano), encoding="utf-8")
     if (raiz / "docs" / "estilo.css").exists():
         shutil.copy(raiz / "docs" / "estilo.css", saida / "metodo" / "estilo.css")
     (saida / "gerado.txt").write_text(f"ano {ano} · método v{versao} · gerado em {dt.date.today().isoformat()}\n",
