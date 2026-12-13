@@ -74,4 +74,5 @@ KNA,São Cristóvão e Neves,poluicao_ar,"Poluição do ar (partículas finas PM
 KNA,São Cristóvão e Neves,stress_hidrico,Água doce retirada face à disponível (%),50.8333,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 KNA,São Cristóvão e Neves,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.3955,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 KNA,São Cristóvão e Neves,populacao_urbana,População a viver em cidades (%),31.8988,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+KNA,São Cristóvão e Neves,salario_minimo,Salário mínimo nacional (dólares PPP por mês),740.226,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 KNA,São Cristóvão e Neves,renovaveis,Energia renovável (% do consumo final),1.5,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

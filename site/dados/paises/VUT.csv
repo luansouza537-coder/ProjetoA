@@ -97,4 +97,5 @@ VUT,Vanuatu,exportacoes,Exportações de bens e serviços (% do PIB),25.3486,202
 VUT,Vanuatu,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.4318,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 VUT,Vanuatu,populacao_urbana,População a viver em cidades (%),22.322,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 VUT,Vanuatu,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),59.98,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+VUT,Vanuatu,salario_minimo,Salário mínimo nacional (dólares PPP por mês),458.355,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 VUT,Vanuatu,renovaveis,Energia renovável (% do consumo final),25.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

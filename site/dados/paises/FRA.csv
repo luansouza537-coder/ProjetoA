@@ -94,4 +94,6 @@ FRA,França,exportacoes,Exportações de bens e serviços (% do PIB),33.3928,202
 FRA,França,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.8149,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 FRA,França,populacao_urbana,População a viver em cidades (%),78.845,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 FRA,França,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),74.004,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+FRA,França,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),3083.586,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+FRA,França,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2460.065,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 FRA,França,renovaveis,Energia renovável (% do consumo final),16.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

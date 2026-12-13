@@ -97,4 +97,6 @@ ISL,Islândia,exportacoes,Exportações de bens e serviços (% do PIB),40.1138,2
 ISL,Islândia,ied_entradas,Investimento estrangeiro que entra (% do PIB),-2.1641,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 ISL,Islândia,populacao_urbana,População a viver em cidades (%),94.2179,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 ISL,Islândia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),87.512,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+ISL,Islândia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),5551.63,2020,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+ISL,Islândia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2730.214,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 ISL,Islândia,renovaveis,Energia renovável (% do consumo final),82.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

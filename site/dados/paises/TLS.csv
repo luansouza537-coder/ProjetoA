@@ -96,4 +96,6 @@ TLS,Timor-Leste,exportacoes,Exportações de bens e serviços (% do PIB),10.5576
 TLS,Timor-Leste,ied_entradas,Investimento estrangeiro que entra (% do PIB),13.313,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 TLS,Timor-Leste,populacao_urbana,População a viver em cidades (%),28.7864,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 TLS,Timor-Leste,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),67.375,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+TLS,Timor-Leste,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),578.152,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+TLS,Timor-Leste,salario_minimo,Salário mínimo nacional (dólares PPP por mês),252.348,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 TLS,Timor-Leste,renovaveis,Energia renovável (% do consumo final),11.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

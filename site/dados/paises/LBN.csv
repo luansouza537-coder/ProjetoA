@@ -100,4 +100,6 @@ LBN,Líbano,exportacoes,Exportações de bens e serviços (% do PIB),23.3165,202
 LBN,Líbano,ied_entradas,Investimento estrangeiro que entra (% do PIB),6.7925,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 LBN,Líbano,populacao_urbana,População a viver em cidades (%),90.9602,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 LBN,Líbano,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),48.033,2023,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+LBN,Líbano,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1571.45,2019,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+LBN,Líbano,salario_minimo,Salário mínimo nacional (dólares PPP por mês),343.519,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 LBN,Líbano,renovaveis,Energia renovável (% do consumo final),6.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

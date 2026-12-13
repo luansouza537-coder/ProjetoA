@@ -105,4 +105,6 @@ LKA,Sri Lanca,exportacoes,Exportações de bens e serviços (% do PIB),18.9674,2
 LKA,Sri Lanca,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.9593,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 LKA,Sri Lanca,populacao_urbana,População a viver em cidades (%),20.4501,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 LKA,Sri Lanca,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),53.798,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+LKA,Sri Lanca,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),677.644,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+LKA,Sri Lanca,salario_minimo,Salário mínimo nacional (dólares PPP por mês),200.024,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 LKA,Sri Lanca,renovaveis,Energia renovável (% do consumo final),48.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

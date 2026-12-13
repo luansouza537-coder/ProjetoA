@@ -414,3 +414,31 @@ def test_v77_dados_novos_so_na_v77():
                 for f in (l["sub"] if "sub" in l else {lid: l})}
     assert novos <= folhas(carregar_config(RAIZ / "config" / "v7.7.yaml"))
     assert not novos & folhas(carregar_config(RAIZ / "config" / "v7.6.yaml"))    # versões antigas não mudam
+
+
+def test_ilo_filtra_e_usa_mediana(monkeypatch):
+    import io
+    from pipeline import baixar
+    texto = ("ref_area,source,indicator,sex,classif1,time,obs_value\n"
+             "PRT,A,X,SEX_T,CUR_TYPE_PPP,2024,2000\nPRT,B,X,SEX_T,CUR_TYPE_PPP,2024,2200\n"
+             "PRT,A,X,SEX_F,CUR_TYPE_PPP,2024,1800\nPRT,A,X,SEX_T,CUR_TYPE_LCU,2024,1500\nX1,A,X,SEX_T,CUR_TYPE_PPP,2024,9\n")
+
+    class R(io.BytesIO):
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+    monkeypatch.setattr(baixar.urllib.request, "urlopen", lambda *a, **k: R(texto.encode()))
+    s = baixar._baixar_ilo({"fonte": "ilo", "codigo": "X", "filtro": {"sex": "SEX_T", "classif1": "CUR_TYPE_PPP"}},
+                           (2000, 2026))
+    assert s == {"PRT": {2024: 2100.0}}
+
+
+def test_outros_esconde_valores_implausiveis():
+    from pipeline.montar import CHAVE_OUTROS, outros_dados
+    fontes = {"outros": {"salario_minimo": {"fonte": "ilo", "codigo": "X", "minimo": 100},
+                         "salario_medio": {"fonte": "ilo", "codigo": "Y"}}}
+    finais = {CHAVE_OUTROS: {"salario_minimo": {"URY": {2024: 63.0}}, "salario_medio": {"URY": {2024: 1636.0}}}}
+    o = outros_dados("URY", 2025, finais, fontes)
+    assert "salario_minimo" not in o and o["salario_medio"]["valor"] == 1636.0

@@ -104,4 +104,6 @@ ARM,Arménia,exportacoes,Exportações de bens e serviços (% do PIB),48.0989,20
 ARM,Arménia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.4212,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 ARM,Arménia,populacao_urbana,População a viver em cidades (%),65.9287,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 ARM,Arménia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),70.814,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+ARM,Arménia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),983.062,2023,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+ARM,Arménia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),475.902,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 ARM,Arménia,renovaveis,Energia renovável (% do consumo final),9.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

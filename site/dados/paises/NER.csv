@@ -96,4 +96,6 @@ NER,Níger,exportacoes,Exportações de bens e serviços (% do PIB),15.7618,2025
 NER,Níger,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.1875,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 NER,Níger,populacao_urbana,População a viver em cidades (%),18.3741,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 NER,Níger,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),80.446,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+NER,Níger,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),369.316,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+NER,Níger,salario_minimo,Salário mínimo nacional (dólares PPP por mês),195.785,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 NER,Níger,renovaveis,Energia renovável (% do consumo final),79.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

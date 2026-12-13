@@ -101,4 +101,6 @@ KOR,Coreia do Sul,exportacoes,Exportações de bens e serviços (% do PIB),45.76
 KOR,Coreia do Sul,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.8441,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 KOR,Coreia do Sul,populacao_urbana,População a viver em cidades (%),81.174,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 KOR,Coreia do Sul,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),71.162,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+KOR,Coreia do Sul,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4525.448,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+KOR,Coreia do Sul,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2361.964,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 KOR,Coreia do Sul,renovaveis,Energia renovável (% do consumo final),3.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

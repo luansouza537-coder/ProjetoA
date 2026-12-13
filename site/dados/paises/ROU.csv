@@ -100,4 +100,6 @@ ROU,Roménia,exportacoes,Exportações de bens e serviços (% do PIB),35.4843,20
 ROU,Roménia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.1867,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 ROU,Roménia,populacao_urbana,População a viver em cidades (%),52.1729,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 ROU,Roménia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.914,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+ROU,Roménia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),3531.252,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+ROU,Roménia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1857.344,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 ROU,Roménia,renovaveis,Energia renovável (% do consumo final),23.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

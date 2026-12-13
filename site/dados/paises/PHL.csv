@@ -106,4 +106,6 @@ PHL,Filipinas,exportacoes,Exportações de bens e serviços (% do PIB),26.5503,2
 PHL,Filipinas,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.6675,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 PHL,Filipinas,populacao_urbana,População a viver em cidades (%),55.7733,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 PHL,Filipinas,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),63.667,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+PHL,Filipinas,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),971.02,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+PHL,Filipinas,salario_minimo,Salário mínimo nacional (dólares PPP por mês),400.222,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 PHL,Filipinas,renovaveis,Energia renovável (% do consumo final),28.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

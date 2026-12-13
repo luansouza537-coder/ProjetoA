@@ -97,4 +97,6 @@ MMR,Mianmar (Birmânia),stress_hidrico,Água doce retirada face à disponível (
 MMR,Mianmar (Birmânia),ied_entradas,Investimento estrangeiro que entra (% do PIB),1.3062,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 MMR,Mianmar (Birmânia),populacao_urbana,População a viver em cidades (%),30.5837,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 MMR,Mianmar (Birmânia),participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),59.778,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+MMR,Mianmar (Birmânia),salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),431.386,2020,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+MMR,Mianmar (Birmânia),salario_minimo,Salário mínimo nacional (dólares PPP por mês),249.751,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MMR,Mianmar (Birmânia),renovaveis,Energia renovável (% do consumo final),62.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

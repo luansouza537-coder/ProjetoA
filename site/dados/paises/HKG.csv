@@ -82,4 +82,5 @@ HKG,"Hong Kong, RAE da China",exportacoes,Exportações de bens e serviços (% d
 HKG,"Hong Kong, RAE da China",ied_entradas,Investimento estrangeiro que entra (% do PIB),28.3131,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 HKG,"Hong Kong, RAE da China",populacao_urbana,População a viver em cidades (%),100.0,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 HKG,"Hong Kong, RAE da China",participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),71.603,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+HKG,"Hong Kong, RAE da China",salario_minimo,Salário mínimo nacional (dólares PPP por mês),1186.436,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 HKG,"Hong Kong, RAE da China",renovaveis,Energia renovável (% do consumo final),0.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

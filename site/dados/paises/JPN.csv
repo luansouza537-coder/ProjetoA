@@ -97,4 +97,6 @@ JPN,Japão,exportacoes,Exportações de bens e serviços (% do PIB),21.9799,2024
 JPN,Japão,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.0328,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 JPN,Japão,populacao_urbana,População a viver em cidades (%),92.3001,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 JPN,Japão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),82.284,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+JPN,Japão,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2808.732,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+JPN,Japão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1838.571,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 JPN,Japão,renovaveis,Energia renovável (% do consumo final),8.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

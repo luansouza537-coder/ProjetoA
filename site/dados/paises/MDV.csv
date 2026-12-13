@@ -96,4 +96,6 @@ MDV,Maldivas,exportacoes,Exportações de bens e serviços (% do PIB),78.2142,20
 MDV,Maldivas,ied_entradas,Investimento estrangeiro que entra (% do PIB),11.0719,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 MDV,Maldivas,populacao_urbana,População a viver em cidades (%),42.5062,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 MDV,Maldivas,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.427,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+MDV,Maldivas,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1485.647,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+MDV,Maldivas,salario_minimo,Salário mínimo nacional (dólares PPP por mês),586.998,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MDV,Maldivas,renovaveis,Energia renovável (% do consumo final),1.2,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

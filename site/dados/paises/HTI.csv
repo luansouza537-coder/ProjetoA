@@ -93,4 +93,5 @@ HTI,Haiti,exportacoes,Exportações de bens e serviços (% do PIB),1.56,2025,con
 HTI,Haiti,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.038,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 HTI,Haiti,populacao_urbana,População a viver em cidades (%),55.6149,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 HTI,Haiti,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),65.312,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+HTI,Haiti,salario_minimo,Salário mínimo nacional (dólares PPP por mês),167.07,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 HTI,Haiti,renovaveis,Energia renovável (% do consumo final),76.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

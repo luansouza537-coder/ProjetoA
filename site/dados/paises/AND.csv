@@ -63,4 +63,5 @@ AND,Andorra,alta_tecnologia,Exportações de alta tecnologia (% das exportaçõe
 AND,Andorra,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",8.883,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 AND,Andorra,ied_entradas,Investimento estrangeiro que entra (% do PIB),5.9933,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 AND,Andorra,populacao_urbana,População a viver em cidades (%),88.9493,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+AND,Andorra,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1754.85,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 AND,Andorra,renovaveis,Energia renovável (% do consumo final),18.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -103,4 +103,6 @@ MNG,Mongólia,exportacoes,Exportações de bens e serviços (% do PIB),68.0691,2
 MNG,Mongólia,ied_entradas,Investimento estrangeiro que entra (% do PIB),10.8211,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 MNG,Mongólia,populacao_urbana,População a viver em cidades (%),71.1451,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 MNG,Mongólia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),63.617,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+MNG,Mongólia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1683.441,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+MNG,Mongólia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),591.131,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MNG,Mongólia,renovaveis,Energia renovável (% do consumo final),3.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

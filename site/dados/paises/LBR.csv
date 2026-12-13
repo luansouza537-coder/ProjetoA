@@ -93,4 +93,5 @@ LBR,Libéria,stress_hidrico,Água doce retirada face à disponível (%),0.2643,2
 LBR,Libéria,ied_entradas,Investimento estrangeiro que entra (% do PIB),9.5312,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 LBR,Libéria,populacao_urbana,População a viver em cidades (%),56.082,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 LBR,Libéria,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.596,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+LBR,Libéria,salario_minimo,Salário mínimo nacional (dólares PPP por mês),179.909,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 LBR,Libéria,renovaveis,Energia renovável (% do consumo final),92.8,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

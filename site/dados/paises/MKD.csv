@@ -105,4 +105,5 @@ MKD,Macedónia do Norte,exportacoes,Exportações de bens e serviços (% do PIB)
 MKD,Macedónia do Norte,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.5379,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 MKD,Macedónia do Norte,populacao_urbana,População a viver em cidades (%),62.891,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 MKD,Macedónia do Norte,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),65.843,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+MKD,Macedónia do Norte,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1609.333,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MKD,Macedónia do Norte,renovaveis,Energia renovável (% do consumo final),19.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

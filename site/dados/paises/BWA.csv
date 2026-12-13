@@ -100,4 +100,6 @@ BWA,Botsuana,exportacoes,Exportações de bens e serviços (% do PIB),32.0337,20
 BWA,Botsuana,ied_entradas,Investimento estrangeiro que entra (% do PIB),-3.2566,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 BWA,Botsuana,populacao_urbana,População a viver em cidades (%),67.956,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 BWA,Botsuana,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),71.205,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+BWA,Botsuana,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1232.066,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+BWA,Botsuana,salario_minimo,Salário mínimo nacional (dólares PPP por mês),354.438,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 BWA,Botsuana,renovaveis,Energia renovável (% do consumo final),27.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -91,4 +91,5 @@ GNB,Guiné-Bissau,exportacoes,Exportações de bens e serviços (% do PIB),13.86
 GNB,Guiné-Bissau,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.3281,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 GNB,Guiné-Bissau,populacao_urbana,População a viver em cidades (%),46.651,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 GNB,Guiné-Bissau,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),65.83,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+GNB,Guiné-Bissau,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),398.306,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 GNB,Guiné-Bissau,renovaveis,Energia renovável (% do consumo final),87.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

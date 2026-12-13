@@ -93,4 +93,5 @@ OMN,Omã,exportacoes,Exportações de bens e serviços (% do PIB),66.0726,2024,c
 OMN,Omã,ied_entradas,Investimento estrangeiro que entra (% do PIB),6.1559,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 OMN,Omã,populacao_urbana,População a viver em cidades (%),79.4781,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 OMN,Omã,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),70.438,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+OMN,Omã,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1756.93,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 OMN,Omã,renovaveis,Energia renovável (% do consumo final),0.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

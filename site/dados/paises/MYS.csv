@@ -102,4 +102,6 @@ MYS,Malásia,exportacoes,Exportações de bens e serviços (% do PIB),70.9678,20
 MYS,Malásia,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.5784,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 MYS,Malásia,populacao_urbana,População a viver em cidades (%),77.3949,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 MYS,Malásia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),70.707,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+MYS,Malásia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1865.889,2020,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+MYS,Malásia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1035.034,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MYS,Malásia,renovaveis,Energia renovável (% do consumo final),7.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

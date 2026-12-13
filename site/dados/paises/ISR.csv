@@ -101,4 +101,6 @@ ISR,Israel,exportacoes,Exportações de bens e serviços (% do PIB),27.5584,2025
 ISR,Israel,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.2965,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 ISR,Israel,populacao_urbana,População a viver em cidades (%),91.5783,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 ISR,Israel,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),74.401,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+ISR,Israel,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2699.581,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+ISR,Israel,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1629.725,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 ISR,Israel,renovaveis,Energia renovável (% do consumo final),6.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

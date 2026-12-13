@@ -85,4 +85,6 @@ SYC,Seicheles,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (
 SYC,Seicheles,exportacoes,Exportações de bens e serviços (% do PIB),79.6188,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
 SYC,Seicheles,ied_entradas,Investimento estrangeiro que entra (% do PIB),9.9951,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 SYC,Seicheles,populacao_urbana,População a viver em cidades (%),45.4828,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+SYC,Seicheles,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1602.598,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+SYC,Seicheles,salario_minimo,Salário mínimo nacional (dólares PPP por mês),766.059,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 SYC,Seicheles,renovaveis,Energia renovável (% do consumo final),1.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

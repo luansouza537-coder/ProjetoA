@@ -96,4 +96,5 @@ ITA,Itália,exportacoes,Exportações de bens e serviços (% do PIB),32.227,2025
 ITA,Itália,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.0346,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 ITA,Itália,populacao_urbana,População a viver em cidades (%),69.6809,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 ITA,Itália,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.604,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+ITA,Itália,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),5481.102,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 ITA,Itália,renovaveis,Energia renovável (% do consumo final),17.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

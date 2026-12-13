@@ -86,4 +86,5 @@ BRB,Barbados,stress_hidrico,Água doce retirada face à disponível (%),87.5,202
 BRB,Barbados,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.4066,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 BRB,Barbados,populacao_urbana,População a viver em cidades (%),59.6996,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 BRB,Barbados,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),78.297,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+BRB,Barbados,salario_minimo,Salário mínimo nacional (dólares PPP por mês),592.454,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 BRB,Barbados,renovaveis,Energia renovável (% do consumo final),5.5,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

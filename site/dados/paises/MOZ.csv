@@ -101,4 +101,6 @@ MOZ,Moçambique,exportacoes,Exportações de bens e serviços (% do PIB),41.3815
 MOZ,Moçambique,ied_entradas,Investimento estrangeiro que entra (% do PIB),25.7844,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 MOZ,Moçambique,populacao_urbana,População a viver em cidades (%),37.2078,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 MOZ,Moçambique,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),79.147,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+MOZ,Moçambique,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),562.634,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+MOZ,Moçambique,salario_minimo,Salário mínimo nacional (dólares PPP por mês),378.524,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MOZ,Moçambique,renovaveis,Energia renovável (% do consumo final),76.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

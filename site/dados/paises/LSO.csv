@@ -102,4 +102,6 @@ LSO,Lesoto,exportacoes,Exportações de bens e serviços (% do PIB),49.5308,2025
 LSO,Lesoto,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.3011,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 LSO,Lesoto,populacao_urbana,População a viver em cidades (%),44.6696,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 LSO,Lesoto,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),59.065,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+LSO,Lesoto,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),406.295,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+LSO,Lesoto,salario_minimo,Salário mínimo nacional (dólares PPP por mês),306.402,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 LSO,Lesoto,renovaveis,Energia renovável (% do consumo final),34.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

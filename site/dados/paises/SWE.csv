@@ -98,4 +98,5 @@ SWE,Suécia,exportacoes,Exportações de bens e serviços (% do PIB),53.2286,202
 SWE,Suécia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.5798,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 SWE,Suécia,populacao_urbana,População a viver em cidades (%),89.0779,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 SWE,Suécia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),83.853,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+SWE,Suécia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),5284.045,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 SWE,Suécia,renovaveis,Energia renovável (% do consumo final),57.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

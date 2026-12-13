@@ -98,4 +98,6 @@ COM,Comores,exportacoes,Exportações de bens e serviços (% do PIB),9.2978,2025
 COM,Comores,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.5069,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 COM,Comores,populacao_urbana,População a viver em cidades (%),33.9415,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 COM,Comores,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),57.387,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+COM,Comores,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),461.987,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+COM,Comores,salario_minimo,Salário mínimo nacional (dólares PPP por mês),217.927,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 COM,Comores,renovaveis,Energia renovável (% do consumo final),39.3,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

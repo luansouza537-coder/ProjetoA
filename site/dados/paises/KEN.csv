@@ -105,4 +105,6 @@ KEN,Quénia,exportacoes,Exportações de bens e serviços (% do PIB),15.7641,202
 KEN,Quénia,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.8171,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 KEN,Quénia,populacao_urbana,População a viver em cidades (%),32.2121,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 KEN,Quénia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),68.033,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+KEN,Quénia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),322.059,2019,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+KEN,Quénia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),361.174,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 KEN,Quénia,renovaveis,Energia renovável (% do consumo final),67.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

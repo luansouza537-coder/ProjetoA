@@ -96,4 +96,6 @@ DEU,Alemanha,exportacoes,Exportações de bens e serviços (% do PIB),40.4348,20
 DEU,Alemanha,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.8846,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 DEU,Alemanha,populacao_urbana,População a viver em cidades (%),82.1382,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 DEU,Alemanha,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),79.994,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+DEU,Alemanha,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),6134.911,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+DEU,Alemanha,salario_minimo,Salário mínimo nacional (dólares PPP por mês),3006.052,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 DEU,Alemanha,renovaveis,Energia renovável (% do consumo final),17.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

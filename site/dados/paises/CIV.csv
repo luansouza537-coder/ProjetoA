@@ -98,4 +98,6 @@ CIV,Costa do Marfim,exportacoes,Exportações de bens e serviços (% do PIB),29.
 CIV,Costa do Marfim,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.0301,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 CIV,Costa do Marfim,populacao_urbana,População a viver em cidades (%),54.549,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 CIV,Costa do Marfim,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),68.236,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+CIV,Costa do Marfim,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),554.816,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+CIV,Costa do Marfim,salario_minimo,Salário mínimo nacional (dólares PPP por mês),320.344,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 CIV,Costa do Marfim,renovaveis,Energia renovável (% do consumo final),58.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

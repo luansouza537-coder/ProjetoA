@@ -95,4 +95,5 @@ SLB,Ilhas Salomão,exportacoes,Exportações de bens e serviços (% do PIB),40.5
 SLB,Ilhas Salomão,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.8452,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 SLB,Ilhas Salomão,populacao_urbana,População a viver em cidades (%),31.3093,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 SLB,Ilhas Salomão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),85.84,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+SLB,Ilhas Salomão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),218.992,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 SLB,Ilhas Salomão,renovaveis,Energia renovável (% do consumo final),50.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

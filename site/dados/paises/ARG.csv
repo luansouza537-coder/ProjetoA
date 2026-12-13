@@ -105,4 +105,6 @@ ARG,Argentina,exportacoes,Exportações de bens e serviços (% do PIB),15.5557,2
 ARG,Argentina,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.6385,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 ARG,Argentina,populacao_urbana,População a viver em cidades (%),92.3519,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 ARG,Argentina,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),70.691,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+ARG,Argentina,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1522.602,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+ARG,Argentina,salario_minimo,Salário mínimo nacional (dólares PPP por mês),567.883,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 ARG,Argentina,renovaveis,Energia renovável (% do consumo final),9.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

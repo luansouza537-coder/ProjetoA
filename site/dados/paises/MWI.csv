@@ -101,4 +101,5 @@ MWI,Maláui,exportacoes,Exportações de bens e serviços (% do PIB),10.6489,202
 MWI,Maláui,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.5536,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 MWI,Maláui,populacao_urbana,População a viver em cidades (%),17.595,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 MWI,Maláui,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),63.228,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+MWI,Maláui,salario_minimo,Salário mínimo nacional (dólares PPP por mês),179.374,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MWI,Maláui,renovaveis,Energia renovável (% do consumo final),62.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

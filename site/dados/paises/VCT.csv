@@ -88,4 +88,5 @@ VCT,São Vicente e Granadinas,stress_hidrico,Água doce retirada face à dispon�
 VCT,São Vicente e Granadinas,ied_entradas,Investimento estrangeiro que entra (% do PIB),8.8742,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 VCT,São Vicente e Granadinas,populacao_urbana,População a viver em cidades (%),47.981,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 VCT,São Vicente e Granadinas,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),76.993,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+VCT,São Vicente e Granadinas,salario_minimo,Salário mínimo nacional (dólares PPP por mês),766.328,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 VCT,São Vicente e Granadinas,renovaveis,Energia renovável (% do consumo final),5.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

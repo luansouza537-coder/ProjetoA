@@ -101,4 +101,5 @@ ECU,Equador,exportacoes,Exportações de bens e serviços (% do PIB),31.4386,202
 ECU,Equador,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.0351,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 ECU,Equador,populacao_urbana,População a viver em cidades (%),63.3918,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 ECU,Equador,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),68.045,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+ECU,Equador,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1219.582,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 ECU,Equador,renovaveis,Energia renovável (% do consumo final),18.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

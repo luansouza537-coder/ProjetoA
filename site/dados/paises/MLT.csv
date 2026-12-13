@@ -98,4 +98,6 @@ MLT,Malta,exportacoes,Exportações de bens e serviços (% do PIB),119.1096,2025
 MLT,Malta,ied_entradas,Investimento estrangeiro que entra (% do PIB),51.7084,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 MLT,Malta,populacao_urbana,População a viver em cidades (%),95.6806,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 MLT,Malta,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),81.589,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+MLT,Malta,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),5257.114,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+MLT,Malta,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1574.474,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MLT,Malta,renovaveis,Energia renovável (% do consumo final),8.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -96,4 +96,5 @@ AUT,Áustria,exportacoes,Exportações de bens e serviços (% do PIB),54.7019,20
 AUT,Áustria,ied_entradas,Investimento estrangeiro que entra (% do PIB),-2.0158,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 AUT,Áustria,populacao_urbana,População a viver em cidades (%),69.7152,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 AUT,Áustria,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.946,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+AUT,Áustria,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),7259.17,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 AUT,Áustria,renovaveis,Energia renovável (% do consumo final),36.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

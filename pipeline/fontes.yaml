@@ -144,6 +144,11 @@ outros:
   ied_entradas:         {fonte: wb, codigo: BX.KLT.DINV.WD.GD.ZS, nome: "Investimento estrangeiro que entra", unidade: "% do PIB", casas: 1}
   populacao_urbana:     {fonte: wb, codigo: SP.URB.TOTL.IN.ZS, nome: "População a viver em cidades", unidade: "%", casas: 0}
   participacao_trabalho: {fonte: wb, codigo: SL.TLF.ACTI.ZS, nome: "Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho", unidade: "%", casas: 0}
+  # OIT (ILOSTAT), em dólares PPP por mês. Só contexto: o salário mínimo tem erros e valores legais congelados há
+  # décadas (abaixo de 100 não se mostra) e o salário médio só cobre os trabalhadores formais, o que nos países
+  # pobres o põe acima do PIB por pessoa — não é comparável entre países para entrar na nota.
+  salario_medio:        {fonte: ilo, codigo: EAR_EMTA_SEX_CUR_NB_A, filtro: {sex: SEX_T, classif1: CUR_TYPE_PPP}, nome_fonte: "OIT (ILOSTAT)", nome: "Salário médio dos trabalhadores por conta de outrem", unidade: "dólares PPP por mês", casas: 0}
+  salario_minimo:       {fonte: ilo, codigo: EAR_INEE_CUR_NB_A, filtro: {classif1: CUR_TYPE_PPP}, nome_fonte: "OIT (ILOSTAT)", nome: "Salário mínimo nacional", unidade: "dólares PPP por mês", casas: 0, minimo: 100}
   renovaveis:           {fonte: wb, codigo: EG.FEC.RNEW.ZS, nome: "Energia renovável", unidade: "% do consumo final", casas: 0}
 
 # Perfis de aplicabilidade (provisórios). Os restantes países são P4.

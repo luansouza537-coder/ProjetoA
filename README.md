@@ -20,7 +20,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `config/v7-rascunho.yaml` | Proposta v7: herda a v6.7 e liga as decisões estruturais (dois scores, teto por bloco crítico, novos vetos e indicadores, Monte Carlo) |
 | `motor/` | Motor de cálculo |
 | `dados/exemplaria.yaml` | Modelo de ficheiro de entrada (país **fictício**, valores ilustrativos) |
-| `pipeline/` | Pipeline de dados automático (APIs do Banco Mundial e do FMI; V-Dem, Freedom House e RSF via Our World in Data) |
+| `pipeline/` | Pipeline de dados automático (APIs do Banco Mundial, do FMI e da OIT; V-Dem, Freedom House e RSF via Our World in Data) |
 | `dados/eventos.yaml` | Correções manuais aos eventos de veto, por país e ano (sobrepõem-se à base automática) |
 | `dados/eventos_auto.yaml` | Base de eventos gerada (`python -m pipeline eventos`) |
 | `resultados/crises.csv` | Inícios de crise 2000+ (default, bancária, cambial), alvo do backtest |
@@ -28,7 +28,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `dados/correcoes.yaml` | Correções manuais aos dados das fontes (anular, substituir ou assinalar), com o motivo |
 | `dados/validacao_revista.yaml` | Anomalias da validação automática já revistas à mão |
 | `pipeline/validacao.yaml` | Regras da validação automática (limites, quebras de série, cruzamento de fontes) |
-| `tests/` | 115 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas «O que mudou», margem, CSV, países âncora sintéticos) |
+| `tests/` | 117 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas «O que mudou», margem, CSV, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
 
 ## Instalação
@@ -86,7 +86,7 @@ Limites atuais:
 - **Aviso automático.** Se a validação encontrar anomalias novas, a atualização mensal para e abre uma issue no GitHub com o relatório (ou comenta a issue que já estiver aberta).
 - **«O que mudou».** Quando `correr` produz resultados diferentes dos publicados, guarda os anteriores em `resultados/<ano>/resumo_anterior.csv` (com a data e a versão do método em `resumo_anterior.yaml`); a página `mudou.html` compara-os e compara também o ano anterior em `resultados/historico.csv`.
 - **Risco de crise bancária.** `pipeline/risco_bancario.py` calcula um índice à parte (fora da nota), com cinco sinais de crédito, porque a nota não antecipa crises bancárias. O backtest relata a sua AUC e as taxas de crise por nível; o site mostra-o nas fichas (ver `docs/alteracoes_v7.6.md`).
-- **Outros dados.** A secção `outros` de `pipeline/fontes.yaml` lista dados de contexto do Banco Mundial e do FMI mostrados nas fichas e nos CSV, sem entrar na nota; acrescentar um é uma linha.
+- **Outros dados.** A secção `outros` de `pipeline/fontes.yaml` lista dados de contexto do Banco Mundial, do FMI e da OIT mostrados nas fichas e nos CSV, sem entrar na nota; acrescentar um é uma linha.
 - **Margem e descargas.** As fichas mostram a margem provável da nota (Monte Carlo com 500 simulações sobre os valores estimados; os dados em falta não entram) e o site publica CSV em `site/dados/`.
 - **Edições novas das bases de eventos.** A base de defaults (BoC–BoE, edição 2025, cobre 2024) e a de conflitos (UCDP/PRIO 26.1, cobre 2025) saem uma vez por ano. Quando sair a edição nova, atualizar `URL_BOC`, o nome da folha e `URL_UCDP` em `pipeline/eventos.py`. A validação avisa em «Fontes desatualizadas» quando a última edição tem mais de um ano de atraso.
 - **Anos sem edição nova.** Repete-se o último estado conhecido, e as declarações de `dados/eventos.yaml` continuam válidas («declaração de AAAA, mantida até haver dados novos»). A validação lista-os em «Eventos por confirmar».

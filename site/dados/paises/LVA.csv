@@ -96,4 +96,6 @@ LVA,Letónia,exportacoes,Exportações de bens e serviços (% do PIB),62.573,202
 LVA,Letónia,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.8281,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 LVA,Letónia,populacao_urbana,População a viver em cidades (%),68.6326,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 LVA,Letónia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),76.585,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+LVA,Letónia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4206.382,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+LVA,Letónia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1340.276,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 LVA,Letónia,renovaveis,Energia renovável (% do consumo final),44.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

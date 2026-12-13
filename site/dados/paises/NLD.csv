@@ -95,4 +95,6 @@ NLD,Países Baixos,exportacoes,Exportações de bens e serviços (% do PIB),80.6
 NLD,Países Baixos,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.3018,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 NLD,Países Baixos,populacao_urbana,População a viver em cidades (%),95.9386,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 NLD,Países Baixos,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),85.59,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+NLD,Países Baixos,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),7383.402,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+NLD,Países Baixos,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2926.979,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 NLD,Países Baixos,renovaveis,Energia renovável (% do consumo final),12.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

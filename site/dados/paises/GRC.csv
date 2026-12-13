@@ -95,4 +95,6 @@ GRC,Grécia,exportacoes,Exportações de bens e serviços (% do PIB),39.4618,202
 GRC,Grécia,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.8371,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 GRC,Grécia,populacao_urbana,População a viver em cidades (%),79.2246,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 GRC,Grécia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),69.988,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+GRC,Grécia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),3333.599,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+GRC,Grécia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1770.522,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 GRC,Grécia,renovaveis,Energia renovável (% do consumo final),21.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

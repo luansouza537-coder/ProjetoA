@@ -100,4 +100,6 @@ NGA,Nigéria,stress_hidrico,Água doce retirada face à disponível (%),9.6682,2
 NGA,Nigéria,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.3774,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 NGA,Nigéria,populacao_urbana,População a viver em cidades (%),63.7754,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 NGA,Nigéria,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),83.303,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+NGA,Nigéria,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),288.05,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+NGA,Nigéria,salario_minimo,Salário mínimo nacional (dólares PPP por mês),244.784,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 NGA,Nigéria,renovaveis,Energia renovável (% do consumo final),80.3,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

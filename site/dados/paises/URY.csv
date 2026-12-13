@@ -99,4 +99,5 @@ URY,Uruguai,exportacoes,Exportações de bens e serviços (% do PIB),27.0714,202
 URY,Uruguai,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.2789,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 URY,Uruguai,populacao_urbana,População a viver em cidades (%),95.6537,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 URY,Uruguai,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.511,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+URY,Uruguai,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1636.238,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 URY,Uruguai,renovaveis,Energia renovável (% do consumo final),57.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

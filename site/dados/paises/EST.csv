@@ -93,4 +93,6 @@ EST,Estónia,exportacoes,Exportações de bens e serviços (% do PIB),78.3624,20
 EST,Estónia,ied_entradas,Investimento estrangeiro que entra (% do PIB),-2.1944,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 EST,Estónia,populacao_urbana,População a viver em cidades (%),70.7209,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 EST,Estónia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),81.121,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+EST,Estónia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4238.821,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+EST,Estónia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1318.961,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 EST,Estónia,renovaveis,Energia renovável (% do consumo final),38.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

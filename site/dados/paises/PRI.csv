@@ -55,4 +55,5 @@ PRI,Porto Rico,stress_hidrico,Água doce retirada face à disponível (%),19.535
 PRI,Porto Rico,exportacoes,Exportações de bens e serviços (% do PIB),46.8831,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
 PRI,Porto Rico,populacao_urbana,População a viver em cidades (%),94.3405,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 PRI,Porto Rico,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),56.77,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+PRI,Porto Rico,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2381.447,2020,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 PRI,Porto Rico,renovaveis,Energia renovável (% do consumo final),2.5,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

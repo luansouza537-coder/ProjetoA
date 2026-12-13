@@ -98,4 +98,6 @@ BTN,Butão,exportacoes,Exportações de bens e serviços (% do PIB),31.4949,2024
 BTN,Butão,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.2381,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 BTN,Butão,populacao_urbana,População a viver em cidades (%),43.4302,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 BTN,Butão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),67.69,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+BTN,Butão,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1333.472,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+BTN,Butão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),179.614,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 BTN,Butão,renovaveis,Energia renovável (% do consumo final),82.5,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

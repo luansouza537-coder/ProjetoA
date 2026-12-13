@@ -96,4 +96,5 @@ JAM,Jamaica,stress_hidrico,Água doce retirada face à disponível (%),12.3828,2
 JAM,Jamaica,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.2472,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 JAM,Jamaica,populacao_urbana,População a viver em cidades (%),59.4254,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 JAM,Jamaica,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),73.966,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+JAM,Jamaica,salario_minimo,Salário mínimo nacional (dólares PPP por mês),669.534,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 JAM,Jamaica,renovaveis,Energia renovável (% do consumo final),10.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

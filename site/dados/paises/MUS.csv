@@ -100,4 +100,6 @@ MUS,Maurícia,exportacoes,Exportações de bens e serviços (% do PIB),65.0364,2
 MUS,Maurícia,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.9786,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 MUS,Maurícia,populacao_urbana,População a viver em cidades (%),39.037,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 MUS,Maurícia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),68.781,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+MUS,Maurícia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1629.021,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+MUS,Maurícia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),753.151,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MUS,Maurícia,renovaveis,Energia renovável (% do consumo final),8.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

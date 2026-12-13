@@ -97,4 +97,6 @@ PAN,Panamá,exportacoes,Exportações de bens e serviços (% do PIB),44.3578,202
 PAN,Panamá,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.0374,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 PAN,Panamá,populacao_urbana,População a viver em cidades (%),66.1501,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 PAN,Panamá,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),71.932,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+PAN,Panamá,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1869.452,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+PAN,Panamá,salario_minimo,Salário mínimo nacional (dólares PPP por mês),943.474,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 PAN,Panamá,renovaveis,Energia renovável (% do consumo final),28.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

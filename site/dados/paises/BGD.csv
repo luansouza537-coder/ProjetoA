@@ -104,4 +104,6 @@ BGD,Bangladeche,exportacoes,Exportações de bens e serviços (% do PIB),11.1161
 BGD,Bangladeche,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.3911,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 BGD,Bangladeche,populacao_urbana,População a viver em cidades (%),33.2396,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 BGD,Bangladeche,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),61.294,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+BGD,Bangladeche,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),470.333,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+BGD,Bangladeche,salario_minimo,Salário mínimo nacional (dólares PPP por mês),378.896,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 BGD,Bangladeche,renovaveis,Energia renovável (% do consumo final),25.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

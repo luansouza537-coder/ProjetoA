@@ -107,4 +107,6 @@ MEX,México,exportacoes,Exportações de bens e serviços (% do PIB),39.6453,202
 MEX,México,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.4327,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 MEX,México,populacao_urbana,População a viver em cidades (%),80.0409,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 MEX,México,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.264,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+MEX,México,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),938.113,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+MEX,México,salario_minimo,Salário mínimo nacional (dólares PPP por mês),598.743,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MEX,México,renovaveis,Energia renovável (% do consumo final),13.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

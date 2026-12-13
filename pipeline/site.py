@@ -832,7 +832,7 @@ def outros_html(entrada: dict | None, med_reg_outros: dict | None = None, regiao
         linhas.append(f'<tr><th scope="row">{html.escape(spec["nome"])}</th>'
                       f'<td class="num"><strong>{_n(o["valor"], c)}</strong> <span class="menor">{html.escape(spec["unidade"])}'
                       f'</span></td><td class="num">{_n(med.get(ind), c)}</td><td class="num menor">{o["ano"]}</td></tr>')
-    return ('<h2>Outros dados</h2><p class="menor">Informação de contexto do Banco Mundial e do FMI. <strong>Não conta para a '
+    return ('<h2>Outros dados</h2><p class="menor">Informação de contexto do Banco Mundial, do FMI e da OIT. <strong>Não conta para a '
             f'nota.</strong> Mediana: valor do meio entre os países da mesma região ({html.escape(regiao)}).</p>'
             '<div class="tabela"><table class="cmp"><thead><tr><th>Indicador</th><th class="num">Valor</th>'
             '<th class="num">Mediana da região</th><th class="num">Ano</th></tr></thead><tbody>'

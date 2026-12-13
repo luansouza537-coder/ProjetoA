@@ -96,4 +96,6 @@ BEL,Bélgica,exportacoes,Exportações de bens e serviços (% do PIB),75.4501,20
 BEL,Bélgica,ied_entradas,Investimento estrangeiro que entra (% do PIB),-3.9684,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 BEL,Bélgica,populacao_urbana,População a viver em cidades (%),87.6726,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 BEL,Bélgica,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),71.006,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+BEL,Bélgica,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),8077.25,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+BEL,Bélgica,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2736.609,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 BEL,Bélgica,renovaveis,Energia renovável (% do consumo final),11.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -97,4 +97,6 @@ GIN,Guiné,exportacoes,Exportações de bens e serviços (% do PIB),41.4119,2025
 GIN,Guiné,ied_entradas,Investimento estrangeiro que entra (% do PIB),27.3881,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 GIN,Guiné,populacao_urbana,População a viver em cidades (%),38.5165,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 GIN,Guiné,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),53.58,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+GIN,Guiné,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),586.523,2019,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+GIN,Guiné,salario_minimo,Salário mínimo nacional (dólares PPP por mês),153.47,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 GIN,Guiné,renovaveis,Energia renovável (% do consumo final),66.6,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

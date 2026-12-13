@@ -98,4 +98,6 @@ POL,Polónia,exportacoes,Exportações de bens e serviços (% do PIB),49.9506,20
 POL,Polónia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.0222,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 POL,Polónia,populacao_urbana,População a viver em cidades (%),60.0853,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 POL,Polónia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),75.019,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+POL,Polónia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4195.725,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+POL,Polónia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2261.581,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 POL,Polónia,renovaveis,Energia renovável (% do consumo final),15.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -69,4 +69,6 @@ MHL,Ilhas Marshall,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/
 MHL,Ilhas Marshall,exportacoes,Exportações de bens e serviços (% do PIB),36.039,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
 MHL,Ilhas Marshall,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.0428,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 MHL,Ilhas Marshall,populacao_urbana,População a viver em cidades (%),79.1055,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+MHL,Ilhas Marshall,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),803.603,2019,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+MHL,Ilhas Marshall,salario_minimo,Salário mínimo nacional (dólares PPP por mês),655.414,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MHL,Ilhas Marshall,renovaveis,Energia renovável (% do consumo final),12.2,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

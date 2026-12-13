@@ -102,4 +102,6 @@ MDG,Madagáscar,exportacoes,Exportações de bens e serviços (% do PIB),21.3333
 MDG,Madagáscar,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.5309,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 MDG,Madagáscar,populacao_urbana,População a viver em cidades (%),32.9017,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 MDG,Madagáscar,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),86.886,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+MDG,Madagáscar,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),0.43,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+MDG,Madagáscar,salario_minimo,Salário mínimo nacional (dólares PPP por mês),210.266,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MDG,Madagáscar,renovaveis,Energia renovável (% do consumo final),83.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

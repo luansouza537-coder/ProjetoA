@@ -103,4 +103,6 @@ SLV,Salvador,exportacoes,Exportações de bens e serviços (% do PIB),32.0466,20
 SLV,Salvador,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.0805,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 SLV,Salvador,populacao_urbana,População a viver em cidades (%),75.5237,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 SLV,Salvador,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.21,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+SLV,Salvador,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1081.453,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+SLV,Salvador,salario_minimo,Salário mínimo nacional (dólares PPP por mês),760.005,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 SLV,Salvador,renovaveis,Energia renovável (% do consumo final),21.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

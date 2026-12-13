@@ -103,4 +103,5 @@ RWA,Ruanda,exportacoes,Exportações de bens e serviços (% do PIB),21.5547,2025
 RWA,Ruanda,ied_entradas,Investimento estrangeiro que entra (% do PIB),5.9092,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 RWA,Ruanda,populacao_urbana,População a viver em cidades (%),30.9134,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 RWA,Ruanda,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.123,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+RWA,Ruanda,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),193.281,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 RWA,Ruanda,renovaveis,Energia renovável (% do consumo final),79.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -95,4 +95,6 @@ WSM,Samoa,exportacoes,Exportações de bens e serviços (% do PIB),27.619,2025,c
 WSM,Samoa,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.1725,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 WSM,Samoa,populacao_urbana,População a viver em cidades (%),17.5064,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 WSM,Samoa,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),45.629,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+WSM,Samoa,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),896.934,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+WSM,Samoa,salario_minimo,Salário mínimo nacional (dólares PPP por mês),440.06,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 WSM,Samoa,renovaveis,Energia renovável (% do consumo final),35.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

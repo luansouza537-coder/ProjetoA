@@ -99,4 +99,5 @@ COG,Congo (Rep.),exportacoes,Exportações de bens e serviços (% do PIB),48.022
 COG,Congo (Rep.),ied_entradas,Investimento estrangeiro que entra (% do PIB),3.6568,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 COG,Congo (Rep.),populacao_urbana,População a viver em cidades (%),64.1237,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 COG,Congo (Rep.),participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),68.721,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+COG,Congo (Rep.),salario_minimo,Salário mínimo nacional (dólares PPP por mês),517.381,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 COG,Congo (Rep.),renovaveis,Energia renovável (% do consumo final),71.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

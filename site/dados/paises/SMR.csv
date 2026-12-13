@@ -69,3 +69,5 @@ SMR,São Marinho,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m�
 SMR,São Marinho,exportacoes,Exportações de bens e serviços (% do PIB),185.9928,2023,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
 SMR,São Marinho,ied_entradas,Investimento estrangeiro que entra (% do PIB),-0.8935,2023,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 SMR,São Marinho,populacao_urbana,População a viver em cidades (%),97.187,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+SMR,São Marinho,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2979.155,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+SMR,São Marinho,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2339.185,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),

@@ -75,4 +75,6 @@ KIR,Quiribáti,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ 
 KIR,Quiribáti,exportacoes,Exportações de bens e serviços (% do PIB),4.5159,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
 KIR,Quiribáti,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.1915,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 KIR,Quiribáti,populacao_urbana,População a viver em cidades (%),63.3851,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+KIR,Quiribáti,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),573.477,2023,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+KIR,Quiribáti,salario_minimo,Salário mínimo nacional (dólares PPP por mês),289.374,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 KIR,Quiribáti,renovaveis,Energia renovável (% do consumo final),41.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

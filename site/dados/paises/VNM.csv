@@ -103,4 +103,6 @@ VNM,Vietname,exportacoes,Exportações de bens e serviços (% do PIB),98.2444,20
 VNM,Vietname,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.2724,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 VNM,Vietname,populacao_urbana,População a viver em cidades (%),38.8299,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 VNM,Vietname,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),78.388,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+VNM,Vietname,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1198.144,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+VNM,Vietname,salario_minimo,Salário mínimo nacional (dólares PPP por mês),692.668,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 VNM,Vietname,renovaveis,Energia renovável (% do consumo final),24.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

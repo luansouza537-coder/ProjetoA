@@ -104,4 +104,6 @@ ALB,Albânia,exportacoes,Exportações de bens e serviços (% do PIB),37.0141,20
 ALB,Albânia,ied_entradas,Investimento estrangeiro que entra (% do PIB),6.0632,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 ALB,Albânia,populacao_urbana,População a viver em cidades (%),58.8715,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 ALB,Albânia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.003,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+ALB,Albânia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1266.603,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+ALB,Albânia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),848.937,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 ALB,Albânia,renovaveis,Energia renovável (% do consumo final),41.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

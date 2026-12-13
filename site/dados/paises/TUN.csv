@@ -98,4 +98,6 @@ TUN,Tunísia,exportacoes,Exportações de bens e serviços (% do PIB),46.6517,20
 TUN,Tunísia,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.9844,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 TUN,Tunísia,populacao_urbana,População a viver em cidades (%),70.7029,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 TUN,Tunísia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),51.067,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+TUN,Tunísia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),901.806,2019,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+TUN,Tunísia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),513.354,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 TUN,Tunísia,renovaveis,Energia renovável (% do consumo final),11.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

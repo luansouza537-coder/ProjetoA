@@ -105,4 +105,6 @@ HND,Honduras,exportacoes,Exportações de bens e serviços (% do PIB),34.9917,20
 HND,Honduras,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.7092,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 HND,Honduras,populacao_urbana,População a viver em cidades (%),59.2517,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 HND,Honduras,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),58.723,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+HND,Honduras,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),891.501,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+HND,Honduras,salario_minimo,Salário mínimo nacional (dólares PPP por mês),928.944,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 HND,Honduras,renovaveis,Energia renovável (% do consumo final),45.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

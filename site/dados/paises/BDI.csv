@@ -97,4 +97,5 @@ BDI,Burundi,stress_hidrico,Água doce retirada face à disponível (%),10.1929,2
 BDI,Burundi,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.0437,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 BDI,Burundi,populacao_urbana,População a viver em cidades (%),25.687,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 BDI,Burundi,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),79.072,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+BDI,Burundi,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),152.778,2020,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 BDI,Burundi,renovaveis,Energia renovável (% do consumo final),83.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

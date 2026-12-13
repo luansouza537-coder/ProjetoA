@@ -101,4 +101,6 @@ EGY,Egito,exportacoes,Exportações de bens e serviços (% do PIB),19.82,2025,co
 EGY,Egito,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.2307,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 EGY,Egito,populacao_urbana,População a viver em cidades (%),42.9043,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 EGY,Egito,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),47.368,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+EGY,Egito,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),815.941,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+EGY,Egito,salario_minimo,Salário mínimo nacional (dólares PPP por mês),863.082,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 EGY,Egito,renovaveis,Energia renovável (% do consumo final),6.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

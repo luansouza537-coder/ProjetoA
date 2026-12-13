@@ -50,3 +50,20 @@ Repetiam dados que já usamos:
 
 Os quatro indicadores não existem nas configurações anteriores. O backtest da v7.6 dá um resultado idêntico ao de
 antes.
+
+## Adenda: salários da OIT (só contexto)
+
+A OIT (ILOSTAT, `rplumber.ilo.org`) passou a ser uma fonte do pipeline (`fonte: ilo` em `pipeline/fontes.yaml`, com
+`filtro` para o sexo e a moeda). Testei os salários para preencher os dois lugares do método que estavam vazios, mas
+não têm qualidade para entrar na nota:
+
+- **Salário mínimo (167 países):**
+  - tem erros evidentes: Uruguai 63, Equador 87 e Camboja 0 dólares PPP por mês;
+  - tem valores legais congelados há décadas: Ruanda 7, Geórgia 18.
+- **Salário médio (133 países):**
+  - só conta os trabalhadores por conta de outrem; nos países pobres são uma minoria formal e o salário médio
+    chega a 4 vezes o PIB por pessoa (Afeganistão, Moçambique), por isso não se pode comparar entre países;
+  - tem quebras de série: Itália passa de 1.913 para 4.397 em 2021.
+
+Ficam como **contexto** nas fichas. O salário mínimo só se mostra quando é de pelo menos 100 dólares PPP por mês
+(`minimo` na secção `outros`). As notas não mudam.

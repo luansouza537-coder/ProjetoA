@@ -106,4 +106,6 @@ PER,Peru,exportacoes,Exportações de bens e serviços (% do PIB),29.9698,2025,c
 PER,Peru,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.0918,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 PER,Peru,populacao_urbana,População a viver em cidades (%),85.5963,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 PER,Peru,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.029,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+PER,Peru,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1042.024,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+PER,Peru,salario_minimo,Salário mínimo nacional (dólares PPP por mês),525.862,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 PER,Peru,renovaveis,Energia renovável (% do consumo final),30.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

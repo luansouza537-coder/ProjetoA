@@ -91,4 +91,5 @@ SDN,Sudão,exportacoes,Exportações de bens e serviços (% do PIB),1.103,2025,c
 SDN,Sudão,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.0,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 SDN,Sudão,populacao_urbana,População a viver em cidades (%),34.9349,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 SDN,Sudão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),37.918,2022,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+SDN,Sudão,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),692.78,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 SDN,Sudão,renovaveis,Energia renovável (% do consumo final),61.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -100,4 +100,6 @@ BIH,Bósnia e Herzegovina,exportacoes,Exportações de bens e serviços (% do PI
 BIH,Bósnia e Herzegovina,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.6118,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 BIH,Bósnia e Herzegovina,populacao_urbana,População a viver em cidades (%),52.6915,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 BIH,Bósnia e Herzegovina,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),63.059,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+BIH,Bósnia e Herzegovina,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2254.428,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+BIH,Bósnia e Herzegovina,salario_minimo,Salário mínimo nacional (dólares PPP por mês),850.112,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 BIH,Bósnia e Herzegovina,renovaveis,Energia renovável (% do consumo final),36.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

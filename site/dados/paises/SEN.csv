@@ -97,4 +97,6 @@ SEN,Senegal,exportacoes,Exportações de bens e serviços (% do PIB),32.4879,202
 SEN,Senegal,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.0988,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 SEN,Senegal,populacao_urbana,População a viver em cidades (%),55.7672,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 SEN,Senegal,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),53.347,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+SEN,Senegal,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),714.81,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+SEN,Senegal,salario_minimo,Salário mínimo nacional (dólares PPP por mês),279.897,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 SEN,Senegal,renovaveis,Energia renovável (% do consumo final),35.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

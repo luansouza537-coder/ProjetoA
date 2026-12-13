@@ -104,4 +104,6 @@ GTM,Guatemala,exportacoes,Exportações de bens e serviços (% do PIB),15.5592,2
 GTM,Guatemala,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.3903,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 GTM,Guatemala,populacao_urbana,População a viver em cidades (%),56.2972,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 GTM,Guatemala,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),61.781,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+GTM,Guatemala,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1120.476,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+GTM,Guatemala,salario_minimo,Salário mínimo nacional (dólares PPP por mês),962.546,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 GTM,Guatemala,renovaveis,Energia renovável (% do consumo final),62.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

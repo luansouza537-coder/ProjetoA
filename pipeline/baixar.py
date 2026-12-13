@@ -10,6 +10,8 @@ import urllib.request
 WB = "https://api.worldbank.org/v2"
 IMF = "https://www.imf.org/external/datamapper/api/v1"
 OWID = "https://ourworldindata.org/grapher"
+ILO = "https://rplumber.ilo.org/data/indicator/"      # ILOSTAT (OIT), v7.8
+UA = "Mozilla/5.0 (compatible; raio-x-paises/1.0)"
 
 
 def _get_json(url: str, tentativas: int = 4):
@@ -33,6 +35,8 @@ def url_serie(serie: dict, anos: tuple[int, int]) -> str:
         return f"{IMF}/{serie['codigo']}"
     if serie["fonte"] == "owid":
         return f"{OWID}/{serie['codigo']}.csv?v=1&csvType=full&useColumnShortNames=true"
+    if serie["fonte"] == "ilo":
+        return f"{ILO}?{urllib.parse.urlencode({'id': serie['codigo'], 'format': '.csv'})}"
     raise ValueError(f"fonte desconhecida: {serie['fonte']}")
 
 
@@ -100,12 +104,45 @@ def _baixar_owid(serie: dict, anos) -> dict:
     return saida
 
 
+def _baixar_ilo(serie: dict, anos) -> dict:
+    """Indicador do ILOSTAT em CSV (ref_area, time, obs_value e colunas de classificação). `filtro` escolhe as
+    linhas (ex.: sexo total e dólares PPP); se houver mais de uma fonte no mesmo ano, fica a mediana."""
+    import csv
+    import io
+    import statistics
+    url = url_serie(serie, anos)
+    for i in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=180) as r:
+                texto = r.read().decode("utf-8")
+            break
+        except Exception as e:
+            if i == 3:
+                raise RuntimeError(f"Falha a descarregar {url}: {e}") from e
+            time.sleep(2 ** i)
+    if texto.lstrip().startswith("{"):
+        raise RuntimeError(f"Resposta inesperada do ILOSTAT para {serie['codigo']}: {texto[:200]}")
+    filtro = serie.get("filtro") or {}
+    vals: dict[str, dict[int, list]] = {}
+    for linha in csv.DictReader(io.StringIO(texto)):
+        if any(linha.get(k) != v for k, v in filtro.items()):
+            continue
+        iso, ano, v = linha.get("ref_area") or "", linha.get("time") or "", linha.get("obs_value")
+        if len(iso) != 3 or not ano.isdigit() or v in (None, "") or not anos[0] <= int(ano) <= anos[1]:
+            continue
+        vals.setdefault(iso, {}).setdefault(int(ano), []).append(float(v))
+    return {iso: {a: statistics.median(vs) for a, vs in s.items()} for iso, s in vals.items()}
+
+
 def chave(serie: dict) -> str:
     desde = f"_desde{serie['desde']}" if serie.get("desde") else ""     # série com histórico mais longo
     col = ""
     if serie["fonte"] == "owid":         # o mesmo gráfico pode ter várias colunas (ex.: importações e exportações)
         import hashlib
         col = "_" + hashlib.sha1(str(serie.get("coluna") or serie.get("colunas")).encode()).hexdigest()[:8]
+    if serie["fonte"] == "ilo":          # o mesmo indicador com filtros diferentes (sexo, moeda)
+        import hashlib
+        col = "_" + hashlib.sha1(str(sorted((serie.get("filtro") or {}).items())).encode()).hexdigest()[:8]
     return f"{serie['fonte']}_{serie.get('source', '')}_{serie['codigo']}{desde}{col}".replace("/", "_")
 
 
@@ -117,7 +154,7 @@ def baixar_serie(serie: dict, anos, cache: pathlib.Path, forcar: bool = False) -
         return {iso: {int(a): v for a, v in s.items()} for iso, s in bruto.items()}
     if serie.get("desde"):
         anos = (serie["desde"], anos[1])
-    dados = {"wb": _baixar_wb, "imf": _baixar_imf, "owid": _baixar_owid}[serie["fonte"]](serie, anos)
+    dados = {"wb": _baixar_wb, "imf": _baixar_imf, "owid": _baixar_owid, "ilo": _baixar_ilo}[serie["fonte"]](serie, anos)
     cache.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(dados))
     return dados

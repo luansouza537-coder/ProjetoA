@@ -103,4 +103,6 @@ UZB,Usbequistão,exportacoes,Exportações de bens e serviços (% do PIB),22.036
 UZB,Usbequistão,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.0418,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 UZB,Usbequistão,populacao_urbana,População a viver em cidades (%),51.0173,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 UZB,Usbequistão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),62.871,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+UZB,Usbequistão,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1294.37,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+UZB,Usbequistão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),311.296,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 UZB,Usbequistão,renovaveis,Energia renovável (% do consumo final),1.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

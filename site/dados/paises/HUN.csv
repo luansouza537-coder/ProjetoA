@@ -99,4 +99,6 @@ HUN,Hungria,exportacoes,Exportações de bens e serviços (% do PIB),72.6304,202
 HUN,Hungria,ied_entradas,Investimento estrangeiro que entra (% do PIB),-28.3736,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 HUN,Hungria,populacao_urbana,População a viver em cidades (%),70.6937,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 HUN,Hungria,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),78.277,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+HUN,Hungria,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2227.732,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+HUN,Hungria,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1421.722,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 HUN,Hungria,renovaveis,Energia renovável (% do consumo final),15.3,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

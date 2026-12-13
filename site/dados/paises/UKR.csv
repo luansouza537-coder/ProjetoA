@@ -103,4 +103,6 @@ UKR,Ucrânia,exportacoes,Exportações de bens e serviços (% do PIB),25.3335,20
 UKR,Ucrânia,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.7576,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 UKR,Ucrânia,populacao_urbana,População a viver em cidades (%),69.5955,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 UKR,Ucrânia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.814,2021,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+UKR,Ucrânia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1540.192,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+UKR,Ucrânia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),674.273,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 UKR,Ucrânia,renovaveis,Energia renovável (% do consumo final),8.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

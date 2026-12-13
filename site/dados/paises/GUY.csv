@@ -93,4 +93,6 @@ GUY,Guiana,stress_hidrico,Água doce retirada face à disponível (%),3.2984,202
 GUY,Guiana,ied_entradas,Investimento estrangeiro que entra (% do PIB),33.0962,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 GUY,Guiana,populacao_urbana,População a viver em cidades (%),26.4914,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 GUY,Guiana,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),59.244,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+GUY,Guiana,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1404.86,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+GUY,Guiana,salario_minimo,Salário mínimo nacional (dólares PPP por mês),618.751,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 GUY,Guiana,renovaveis,Energia renovável (% do consumo final),12.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

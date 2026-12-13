@@ -101,4 +101,5 @@ CMR,Camarões,exportacoes,Exportações de bens e serviços (% do PIB),13.0892,2
 CMR,Camarões,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.0163,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 CMR,Camarões,populacao_urbana,População a viver em cidades (%),55.6692,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 CMR,Camarões,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),65.783,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+CMR,Camarões,salario_minimo,Salário mínimo nacional (dólares PPP por mês),211.815,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 CMR,Camarões,renovaveis,Energia renovável (% do consumo final),79.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

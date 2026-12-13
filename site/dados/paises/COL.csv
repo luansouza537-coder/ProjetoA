@@ -106,4 +106,6 @@ COL,Colômbia,exportacoes,Exportações de bens e serviços (% do PIB),14.984,20
 COL,Colômbia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.5297,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 COL,Colômbia,populacao_urbana,População a viver em cidades (%),78.7828,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 COL,Colômbia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),69.096,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+COL,Colômbia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1214.377,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+COL,Colômbia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),842.955,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 COL,Colômbia,renovaveis,Energia renovável (% do consumo final),29.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

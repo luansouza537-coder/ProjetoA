@@ -97,4 +97,6 @@ HRV,Croácia,exportacoes,Exportações de bens e serviços (% do PIB),47.972,202
 HRV,Croácia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.8467,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 HRV,Croácia,populacao_urbana,População a viver em cidades (%),57.8145,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 HRV,Croácia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),70.42,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+HRV,Croácia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4237.475,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+HRV,Croácia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1862.63,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 HRV,Croácia,renovaveis,Energia renovável (% do consumo final),34.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

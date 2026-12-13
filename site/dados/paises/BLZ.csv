@@ -94,4 +94,6 @@ BLZ,Belize,exportacoes,Exportações de bens e serviços (% do PIB),55.2234,2024
 BLZ,Belize,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.0072,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 BLZ,Belize,populacao_urbana,População a viver em cidades (%),41.5621,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 BLZ,Belize,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),62.205,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+BLZ,Belize,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),861.13,2020,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+BLZ,Belize,salario_minimo,Salário mínimo nacional (dólares PPP por mês),940.265,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 BLZ,Belize,renovaveis,Energia renovável (% do consumo final),30.8,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

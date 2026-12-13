@@ -96,4 +96,6 @@ CYP,Chipre,exportacoes,Exportações de bens e serviços (% do PIB),97.5738,2025
 CYP,Chipre,ied_entradas,Investimento estrangeiro que entra (% do PIB),27.0779,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 CYP,Chipre,populacao_urbana,População a viver em cidades (%),66.695,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 CYP,Chipre,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),79.264,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+CYP,Chipre,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4911.465,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+CYP,Chipre,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1688.474,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 CYP,Chipre,renovaveis,Energia renovável (% do consumo final),15.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

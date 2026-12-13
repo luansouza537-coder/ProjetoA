@@ -7,7 +7,8 @@ import statistics
 
 from .baixar import chave, url_serie
 
-NOMES_FONTE = {"wb": "Banco Mundial WDI", "imf": "FMI", "wgi": "Banco Mundial WGI", "owid": "Our World in Data"}
+NOMES_FONTE = {"wb": "Banco Mundial WDI", "imf": "FMI", "wgi": "Banco Mundial WGI", "owid": "Our World in Data",
+               "ilo": "OIT (ILOSTAT)"}
 
 
 # ---------------------------------------------------------------- séries derivadas pelo método
@@ -247,7 +248,7 @@ def outros_dados(iso: str, ano_ref: int, finais: dict, fontes: dict) -> dict:
         serie = (finais.get(CHAVE_OUTROS) or {}).get(ind, {}).get(iso) or {}
         anos = [a for a, v in serie.items() if ano_ref - IDADE_MAX_OUTROS <= a <= ano_ref and v is not None
                 and math.isfinite(v)]
-        if anos:
+        if anos and serie[max(anos)] >= spec.get("minimo", -math.inf):     # `minimo`: valor implausível, não se mostra
             fonte, url = _descricao_fonte(spec)
             out[ind] = {"valor": round(serie[max(anos)], 4), "ano": max(anos), "fonte": fonte, "url": url}
     return out
@@ -316,6 +317,7 @@ def _descricao_fonte(spec: dict) -> tuple[str, str]:
         nome = "Banco Mundial WGI" if s.get("source") == 3 else spec.get("nome_fonte") or NOMES_FONTE[s["fonte"]]
         partes.append(f"{nome} ({s['codigo']})")
         urls.append(f"https://ourworldindata.org/grapher/{s['codigo']}" if s["fonte"] == "owid"
+                    else f"https://ilostat.ilo.org/data/" if s["fonte"] == "ilo"
                     else url_serie(s, (2000, dt.date.today().year)))
     return "; ".join(partes), urls[0]
 
