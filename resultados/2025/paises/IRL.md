@@ -1,9 +1,9 @@
-# Ireland — Análise de país (método v7.9)
+# Ireland — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P1, P2, P3 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Forte · Score: 86,3/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v8.0 · Classificação: Forte · Score: 86,3/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Forte; faixa Forte a Forte
 - Limites extremos: mínimo 74,8 · máximo 88,3 (informativos)
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 88,32 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 93,14 | 2025 | Derivado (método) | 100,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 93,14 | 2025 | Derivado (método) | 100,0 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 97,10 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 89,73 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

@@ -1,9 +1,9 @@
-# Channel Islands — Análise de país (método v7.9)
+# Channel Islands — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 64,0/100 · Fit share: 19% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 64,0/100 · Fit share: 19% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
 Classificação indeterminada (fit share 19% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 64,0. Cenário pessimista: 19,4. Cenário optimista: 90,3.
 
@@ -16,7 +16,7 @@ Classificação indeterminada (fit share 19% < 20%; cobertura mínima falhada (b
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/10 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | E Trabalho e Social | 16,0% | 95,8 | ×1,00 — série de 5 anos em 4/26 indicadores — ×1,00 declarado | 86,1 | 39% ⚠ Parcial | `█████████████████░░░` |
-| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 1/13 indicadores — ×1,00 declarado | 55,0 | 5% ⚠ Parcial | `███████████░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 1/12 indicadores — ×1,00 declarado | 55,0 | 5% ⚠ Parcial | `███████████░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | — | ×1,00 — série de 5 anos em 0/5 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 91,0 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 91,0 | 90% | `██████████████████░░` |
@@ -130,8 +130,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| WGI Government Effectiveness (percentil) | — | — | Excluído | — | 30% | Sem dados |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | — | — | Excluído | — | 20% × 25% | Sem dados |
 | Infraestrutura básica › Acesso a saneamento (%) | — | — | Excluído | — | 20% × 25% | Sem dados |

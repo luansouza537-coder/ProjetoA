@@ -1,12 +1,12 @@
-# Madagascar — Análise de país (método v7.9)
+# Madagascar — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Intermédio · Score: 42,4/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Intermédio · Score: 42,1/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35)
-- Limites extremos: mínimo 37,1 · máximo 49,8 (informativos)
+- Limites extremos: mínimo 36,8 · máximo 49,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 36,0 | ×1,05 — melhorando (+15,1 pontos) | 37,8 | 85% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 65,6 | ×1,05 — melhorando (+9,3 pontos) | 68,9 | 91% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 32,4 | ×1,00 — estável (+3,0 pontos) | 32,4 | 88% | `██████░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 14,3 | ×1,05 — melhorando (+5,6 pontos) | 15,0 | 77% | `███░░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 10,8 | ×1,00 — estável (+3,6 pontos) | 10,8 | 77% | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 15,1 | ×1,00 — estável (+0,6 pontos) | 15,1 | 100% | `███░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 29,4 | ×0,95 — deteriorando (-9,6 pontos) | 27,9 | 90% | `██████░░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 57,50 | 2024 | Derivado (substituição) | 25,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 15,20 | 2025 | Derivado (método) | 6,5 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 15,20 | 2025 | Derivado (método) | 6,5 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 55,34 | 2024 | Observado | 15,3 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 15,37 | 2024 | Observado | 0,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

@@ -1,12 +1,12 @@
-# Paraguay — Análise de país (método v7.9)
+# Paraguay — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 72,3/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v8.0 · Classificação: Moderado · Score: 71,7/100 · Fit share: 83% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (governação: F2 < 35)
-- Limites extremos: mínimo 63,6 · máximo 75,7 (informativos)
+- Limites extremos: mínimo 63,1 · máximo 75,2 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 66,9 | ×1,05 — melhorando (+24,1 pontos) | 70,3 | 83% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 76,8 | ×0,95 — deteriorando (-17,2 pontos) | 73,0 | 100% | `███████████████░░░░░` |
 | E Trabalho e Social | 16,0% | 57,5 | ×1,05 — melhorando (+7,6 pontos) | 60,3 | 78% | `████████████░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 77,2 | ×1,05 — melhorando (+13,8 pontos) | 81,1 | 87% | `████████████████░░░░` |
+| F1 Capacidade Estatal | 7,0% | 69,7 | ×1,05 — melhorando (+6,7 pontos) | 73,2 | 87% | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 34,4 | ×1,00 — estável (-1,7 pontos) | 34,4 | 100% | `███████░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
 | H Liberdades e direitos | 12,0% | 45,7 | ×1,00 — estável (-0,8 pontos) | 45,7 | 90% | `█████████░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 74,21 | 2024 | Derivado (substituição) | 80,7 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 38,73 | 2025 | Derivado (método) | 35,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 38,73 | 2025 | Derivado (método) | 35,9 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 99,60 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 95,93 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

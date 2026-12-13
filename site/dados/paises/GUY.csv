@@ -98,6 +98,7 @@ GUY,Guiana,populacao_urbana,População a viver em cidades (%),26.4914,2025,cont
 GUY,Guiana,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),59.244,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 GUY,Guiana,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1404.86,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 GUY,Guiana,salario_minimo,Salário mínimo nacional (dólares PPP por mês),618.751,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+GUY,Guiana,spi,Qualidade das estatísticas oficiais (pontos em 100),54.0583,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 GUY,Guiana,renovaveis,Energia renovável (% do consumo final),12.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 GUY,Guiana,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",2.7618,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 GUY,Guiana,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),56.113,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

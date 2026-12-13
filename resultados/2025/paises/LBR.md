@@ -1,12 +1,12 @@
-# Liberia — Análise de país (método v7.9)
+# Liberia — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Intermédio · Score: 46,1/100 · Fit share: 72% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v8.0 · Classificação: Intermédio · Score: 45,7/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 35)
-- Limites extremos: mínimo 37,3 · máximo 57,2 (informativos)
+- Limites extremos: mínimo 37,0 · máximo 56,9 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 59,8 | ×1,00 — estável (+1,6 pontos) | 59,8 | 75% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 44,7 | ×1,00 — estável (+4,6 pontos) | 44,7 | 87% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 31,2 | ×1,00 — estável (-1,1 pontos) | 31,2 | 83% | `██████░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 36,2 | ×1,05 — melhorando (+15,2 pontos) | 38,0 | 77% | `████████░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 30,5 | ×1,05 — melhorando (+14,4 pontos) | 32,0 | 77% | `██████░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 20,3 | ×1,00 — estável (+1,9 pontos) | 20,3 | 100% | `████░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 59,2 | ×1,00 — estável (+1,8 pontos) | 59,2 | 90% | `████████████░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 59,12 | 2024 | Derivado (substituição) | 30,4 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 9,31 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 9,31 | 2025 | Derivado (método) | 0,0 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 78,83 | 2024 | Observado | 82,4 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 23,34 | 2024 | Observado | 0,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

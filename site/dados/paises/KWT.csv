@@ -99,6 +99,7 @@ KWT,Koweit,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.2628,202
 KWT,Koweit,populacao_urbana,População a viver em cidades (%),100.0,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 KWT,Koweit,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),75.057,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 KWT,Koweit,salario_minimo,Salário mínimo nacional (dólares PPP por mês),408.077,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+KWT,Koweit,spi,Qualidade das estatísticas oficiais (pontos em 100),63.3754,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 KWT,Koweit,renovaveis,Energia renovável (% do consumo final),0.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 KWT,Koweit,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",0.8136,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 KWT,Koweit,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),37.739,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

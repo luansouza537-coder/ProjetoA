@@ -99,6 +99,7 @@ SGP,Singapura,ied_entradas,Investimento estrangeiro que entra (% do PIB),26.3447
 SGP,Singapura,populacao_urbana,População a viver em cidades (%),100.0,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 SGP,Singapura,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),76.989,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 SGP,Singapura,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4419.631,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+SGP,Singapura,spi,Qualidade das estatísticas oficiais (pontos em 100),88.3187,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 SGP,Singapura,renovaveis,Energia renovável (% do consumo final),1.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 SGP,Singapura,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",3.4866,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 SGP,Singapura,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),43.218,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

@@ -105,6 +105,7 @@ GBR,Reino Unido,populacao_urbana,População a viver em cidades (%),83.3236,2025
 GBR,Reino Unido,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),76.673,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 GBR,Reino Unido,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4499.877,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 GBR,Reino Unido,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2902.134,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+GBR,Reino Unido,spi,Qualidade das estatísticas oficiais (pontos em 100),88.3775,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 GBR,Reino Unido,renovaveis,Energia renovável (% do consumo final),12.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 GBR,Reino Unido,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",12.8519,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 GBR,Reino Unido,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),57.704,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

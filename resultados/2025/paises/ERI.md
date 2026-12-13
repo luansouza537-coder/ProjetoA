@@ -1,11 +1,11 @@
-# Eritrea — Análise de país (método v7.9)
+# Eritrea — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 22,6/100 · Fit share: 35% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 22,0/100 · Fit share: 38% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 22,6. Cenário pessimista: 9,6. Cenário optimista: 68,2.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 22,0. Cenário pessimista: 9,6. Cenário optimista: 67,1.
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/11 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | E Trabalho e Social | 16,0% | 36,1 | ×1,00 — estável (+2,5 pontos) | 36,1 | 72% | `███████░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 0,0 | ×1,00 — série de 5 anos em 5/13 indicadores — ×1,00 declarado | 0,0 | 33% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 0,0 | ×1,00 — série de 5 anos em 5/12 indicadores — ×1,00 declarado | 0,0 | 48% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 3,1 | ×1,00 — estável (-0,5 pontos) | 3,1 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -130,8 +130,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 4,90 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 4,90 | 2025 | Derivado (método) | 0,0 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 51,85 | 2016 | Excluído | — | 20% × 25% | Fora da janela de idade (9 anos > 3) |
 | Infraestrutura básica › Acesso a saneamento (%) | 11,94 | 2016 | Excluído | — | 20% × 25% | Fora da janela de idade (9 anos > 3) |

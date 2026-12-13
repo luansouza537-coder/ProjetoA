@@ -85,6 +85,7 @@ VEN,Venezuela,exportacoes,Exportações de bens e serviços (% do PIB),14.9032,2
 VEN,Venezuela,ied_entradas,Investimento estrangeiro que entra (% do PIB),-0.5238,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 VEN,Venezuela,populacao_urbana,População a viver em cidades (%),89.3219,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 VEN,Venezuela,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),56.648,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+VEN,Venezuela,spi,Qualidade das estatísticas oficiais (pontos em 100),39.4575,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 VEN,Venezuela,renovaveis,Energia renovável (% do consumo final),33.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 VEN,Venezuela,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),9.691,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 VEN,Venezuela,inflacao_dezembro,Inflação de dezembro a dezembro (%),475.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

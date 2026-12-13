@@ -110,6 +110,7 @@ KEN,Quénia,populacao_urbana,População a viver em cidades (%),32.2121,2025,con
 KEN,Quénia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),68.033,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 KEN,Quénia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),322.059,2019,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 KEN,Quénia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),361.174,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+KEN,Quénia,spi,Qualidade das estatísticas oficiais (pontos em 100),73.355,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 KEN,Quénia,renovaveis,Energia renovável (% do consumo final),67.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 KEN,Quénia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",67.1284,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 KEN,Quénia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),33.276,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

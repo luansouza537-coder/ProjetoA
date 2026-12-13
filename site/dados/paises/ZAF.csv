@@ -111,6 +111,7 @@ ZAF,África do Sul,populacao_urbana,População a viver em cidades (%),63.8154,2
 ZAF,África do Sul,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),60.572,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 ZAF,África do Sul,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1076.012,2020,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 ZAF,África do Sul,salario_minimo,Salário mínimo nacional (dólares PPP por mês),620.216,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+ZAF,África do Sul,spi,Qualidade das estatísticas oficiais (pontos em 100),81.2879,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 ZAF,África do Sul,renovaveis,Energia renovável (% do consumo final),9.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 ZAF,África do Sul,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",45.1969,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 ZAF,África do Sul,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),52.636,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

@@ -67,5 +67,6 @@ TUV,Tuvalu,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura pa
 TUV,Tuvalu,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",5.224,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 TUV,Tuvalu,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.4097,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 TUV,Tuvalu,populacao_urbana,População a viver em cidades (%),65.4481,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+TUV,Tuvalu,spi,Qualidade das estatísticas oficiais (pontos em 100),43.0167,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 TUV,Tuvalu,renovaveis,Energia renovável (% do consumo final),5.2,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 TUV,Tuvalu,inflacao_dezembro,Inflação de dezembro a dezembro (%),5.8,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

@@ -84,6 +84,7 @@ DMA,Domínica,stress_hidrico,Água doce retirada face à disponível (%),10.0,20
 DMA,Domínica,ied_entradas,Investimento estrangeiro que entra (% do PIB),6.8354,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 DMA,Domínica,populacao_urbana,População a viver em cidades (%),73.9862,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 DMA,Domínica,salario_minimo,Salário mínimo nacional (dólares PPP por mês),999.709,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+DMA,Domínica,spi,Qualidade das estatísticas oficiais (pontos em 100),40.7071,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 DMA,Domínica,renovaveis,Energia renovável (% do consumo final),8.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 DMA,Domínica,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",42.2186,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 DMA,Domínica,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),34.4,2022,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),

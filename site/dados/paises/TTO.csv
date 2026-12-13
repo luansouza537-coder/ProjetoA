@@ -98,6 +98,7 @@ TTO,Trindade e Tobago,ied_entradas,Investimento estrangeiro que entra (% do PIB)
 TTO,Trindade e Tobago,populacao_urbana,População a viver em cidades (%),53.9696,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 TTO,Trindade e Tobago,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),67.267,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 TTO,Trindade e Tobago,salario_minimo,Salário mínimo nacional (dólares PPP por mês),908.939,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+TTO,Trindade e Tobago,spi,Qualidade das estatísticas oficiais (pontos em 100),59.3842,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 TTO,Trindade e Tobago,renovaveis,Energia renovável (% do consumo final),0.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 TTO,Trindade e Tobago,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",8.6023,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 TTO,Trindade e Tobago,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),45.202,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

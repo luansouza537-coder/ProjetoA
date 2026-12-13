@@ -91,6 +91,7 @@ LCA,Santa Lúcia,stress_hidrico,Água doce retirada face à disponível (%),14.3
 LCA,Santa Lúcia,ied_entradas,Investimento estrangeiro que entra (% do PIB),7.3021,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 LCA,Santa Lúcia,populacao_urbana,População a viver em cidades (%),29.0966,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 LCA,Santa Lúcia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),74.927,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+LCA,Santa Lúcia,spi,Qualidade das estatísticas oficiais (pontos em 100),64.1746,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 LCA,Santa Lúcia,renovaveis,Energia renovável (% do consumo final),9.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 LCA,Santa Lúcia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",49.832,2020,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 LCA,Santa Lúcia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),47.412,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

@@ -1,12 +1,12 @@
-# Panama — Análise de país (método v7.9)
+# Panama — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 71,4/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 71,0/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 59,7 · máximo 76,2 (informativos)
+- Limites extremos: mínimo 59,4 · máximo 75,8 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 56,0 | ×1,05 — melhorando (+24,9 pontos) | 58,8 | 94% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 68,6 | ×1,00 — estável (+0,0 pontos) | 68,6 | 64% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 54,0 | ×1,00 — estável (+2,1 pontos) | 54,0 | 81% | `███████████░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 82,7 | ×1,05 — melhorando (+21,2 pontos) | 86,9 | 87% | `█████████████████░░░` |
+| F1 Capacidade Estatal | 7,0% | 77,4 | ×1,05 — melhorando (+17,4 pontos) | 81,3 | 87% | `████████████████░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 43,9 | ×0,95 — deteriorando (-6,8 pontos) | 41,7 | 100% | `████████░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 84,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,4 | 85% | `█████████████████░░░` |
 | H Liberdades e direitos | 12,0% | 78,3 | ×1,00 — estável (+0,9 pontos) | 78,3 | 90% | `████████████████░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 77,73 | 2024 | Derivado (substituição) | 92,4 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 58,33 | 2025 | Derivado (método) | 60,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 58,33 | 2025 | Derivado (método) | 60,4 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 95,26 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 89,05 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

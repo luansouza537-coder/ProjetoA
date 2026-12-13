@@ -107,6 +107,7 @@ LSO,Lesoto,populacao_urbana,População a viver em cidades (%),44.6696,2025,cont
 LSO,Lesoto,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),59.065,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 LSO,Lesoto,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),406.295,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 LSO,Lesoto,salario_minimo,Salário mínimo nacional (dólares PPP por mês),306.402,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+LSO,Lesoto,spi,Qualidade das estatísticas oficiais (pontos em 100),58.2396,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 LSO,Lesoto,renovaveis,Energia renovável (% do consumo final),34.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 LSO,Lesoto,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",29.9098,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 LSO,Lesoto,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),54.583,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

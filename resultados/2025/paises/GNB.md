@@ -1,9 +1,9 @@
-# Guinea-Bissau — Análise de país (método v7.9)
+# Guinea-Bissau — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Frágil · Score: 32,3/100 · Fit share: 73% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v8.0 · Classificação: Frágil · Score: 32,3/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
 - Classe central: Frágil; faixa Crítico a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 26,0 · máximo 47,5 (informativos)
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | C Fiscal | 13,0% | 12,0 | ×0,95 — deteriorando (-15,7 pontos) | 11,4 | 75% | `██░░░░░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 31,0 | ×0,95 — deteriorando (-16,9 pontos) | 29,5 | 72% | `██████░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 34,5 | ×1,00 — estável (-4,4 pontos) | 34,5 | 73% | `███████░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 33,5 | ×1,05 — melhorando (+18,4 pontos) | 35,1 | 77% | `███████░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 33,5 | ×1,05 — melhorando (+20,7 pontos) | 35,1 | 77% | `███████░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 5,1 | ×1,00 — estável (-2,8 pontos) | 5,1 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 10,1 | ×0,95 — deteriorando (-21,5 pontos) | 9,6 | 90% | `██░░░░░░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 47,52 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 5,88 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 5,88 | 2025 | Derivado (método) | 0,0 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 61,81 | 2024 | Observado | 33,7 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 28,94 | 2024 | Observado | 0,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

@@ -100,6 +100,7 @@ STP,São Tomé e Príncipe,exportacoes,Exportações de bens e serviços (% do P
 STP,São Tomé e Príncipe,ied_entradas,Investimento estrangeiro que entra (% do PIB),10.5429,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 STP,São Tomé e Príncipe,populacao_urbana,População a viver em cidades (%),69.1722,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 STP,São Tomé e Príncipe,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),23.421,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+STP,São Tomé e Príncipe,spi,Qualidade das estatísticas oficiais (pontos em 100),52.9704,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 STP,São Tomé e Príncipe,renovaveis,Energia renovável (% do consumo final),42.5,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 STP,São Tomé e Príncipe,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",98.5353,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 STP,São Tomé e Príncipe,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),43.733,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

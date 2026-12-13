@@ -1,12 +1,12 @@
-# Antigua and Barbuda — Análise de país (método v7.9)
+# Antigua and Barbuda — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 74,9/100 · Fit share: 62% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v8.0 · Classificação: Moderado · Score: 75,3/100 · Fit share: 62% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 62% < 65%)
-- Limites extremos: mínimo 53,9 · máximo 82,5 (informativos)
+- Limites extremos: mínimo 54,2 · máximo 82,8 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 66,4 | ×1,05 — melhorando (+31,8 pontos) | 69,7 | 83% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 53,8 | ×1,05 — melhorando (+33,3 pontos) | 56,4 | 49% ⚠ Parcial | `███████████░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 75,8 | ×1,00 — série de 5 anos em 11/26 indicadores — ×1,00 declarado | 75,8 | 64% | `███████████████░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 72,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 72,6 | 72% | `███████████████░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 78,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,1 | 72% | `████████████████░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 81,9 | ×1,05 — melhorando (+6,8 pontos) | 86,0 | 90% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 46,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 46,2 | 85% | `█████████░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 91,3 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 91,3 | 90% | `██████████████████░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 63,21 | 2024 | Derivado (substituição) | 44,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 67,16 | 2025 | Derivado (método) | 71,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 67,16 | 2025 | Derivado (método) | 71,4 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 98,92 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 99,61 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

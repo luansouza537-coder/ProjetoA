@@ -1,9 +1,9 @@
-# French Polynesia — Análise de país (método v7.9)
+# French Polynesia — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 52,7/100 · Fit share: 26% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
+**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 52,7/100 · Fit share: 26% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 52,7. Cenário pessimista: 20,1. Cenário optimista: 83,6.
 
@@ -16,7 +16,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, 
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | 0,0 | ×1,00 — série de 5 anos em 1/11 indicadores — ×1,00 declarado | 0,0 | 4% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 81,3 | ×1,00 — série de 5 anos em 5/26 indicadores — ×1,00 declarado | 76,2 | 42% ⚠ Parcial | `███████████████░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 4/13 indicadores — ×1,00 declarado | 73,4 | 23% ⚠ Parcial | `███████████████░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 4/12 indicadores — ×1,00 declarado | 73,4 | 23% ⚠ Parcial | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 69,1 | ×1,00 — série de 5 anos em 2/5 indicadores — ×1,00 declarado | 69,1 | 71% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 39,1 | ×0,95 — deteriorando (-19,0 pontos) | 37,1 | 85% | `███████░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 34,0 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 34,0 | 90% | `███████░░░░░░░░░░░░░` |
@@ -130,8 +130,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| WGI Government Effectiveness (percentil) | — | — | Excluído | — | 30% | Sem dados |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 97,51 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

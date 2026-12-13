@@ -101,6 +101,7 @@ NZL,Nova Zelândia,populacao_urbana,População a viver em cidades (%),83.9979,2
 NZL,Nova Zelândia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),82.59,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 NZL,Nova Zelândia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4064.155,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 NZL,Nova Zelândia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2673.164,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+NZL,Nova Zelândia,spi,Qualidade das estatísticas oficiais (pontos em 100),91.7387,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 NZL,Nova Zelândia,renovaveis,Energia renovável (% do consumo final),28.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 NZL,Nova Zelândia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",81.3765,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 NZL,Nova Zelândia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),54.068,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

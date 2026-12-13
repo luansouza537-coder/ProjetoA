@@ -1,12 +1,12 @@
-# Togo — Análise de país (método v7.9)
+# Togo — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Intermédio · Score: 43,2/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Intermédio · Score: 42,6/100 · Fit share: 75% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 34,6 · máximo 55,5 (informativos)
+- Limites extremos: mínimo 34,1 · máximo 55,0 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | C Fiscal | 13,0% | 41,0 | ×1,05 — melhorando (+12,3 pontos) | 43,1 | 85% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 46,7 | ×0,95 — deteriorando (-36,4 pontos) | 44,4 | 66% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 45,1 | ×1,05 — melhorando (+11,7 pontos) | 47,4 | 78% | `█████████░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 43,6 | ×1,05 — melhorando (+9,8 pontos) | 45,8 | 77% | `█████████░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 35,2 | ×1,05 — melhorando (+8,7 pontos) | 37,0 | 77% | `███████░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 24,5 | ×1,00 — estável (+1,1 pontos) | 24,5 | 100% | `█████░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 18,9 | ×0,95 — deteriorando (-13,7 pontos) | 17,9 | 90% | `████░░░░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 66,55 | 2024 | Derivado (substituição) | 55,2 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 18,14 | 2025 | Derivado (método) | 10,2 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 18,14 | 2025 | Derivado (método) | 10,2 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 64,79 | 2024 | Observado | 42,2 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 25,17 | 2024 | Observado | 0,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

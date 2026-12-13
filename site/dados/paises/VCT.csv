@@ -92,6 +92,7 @@ VCT,São Vicente e Granadinas,ied_entradas,Investimento estrangeiro que entra (%
 VCT,São Vicente e Granadinas,populacao_urbana,População a viver em cidades (%),47.981,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 VCT,São Vicente e Granadinas,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),76.993,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 VCT,São Vicente e Granadinas,salario_minimo,Salário mínimo nacional (dólares PPP por mês),766.328,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+VCT,São Vicente e Granadinas,spi,Qualidade das estatísticas oficiais (pontos em 100),51.9592,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 VCT,São Vicente e Granadinas,renovaveis,Energia renovável (% do consumo final),5.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 VCT,São Vicente e Granadinas,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",73.3182,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 VCT,São Vicente e Granadinas,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),46.793,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

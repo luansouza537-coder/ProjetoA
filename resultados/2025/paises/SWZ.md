@@ -1,12 +1,12 @@
-# Eswatini — Análise de país (método v7.9)
+# Eswatini — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Frágil (1 veto macro) · Score: 50,5/100 · Fit share: 81% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Frágil (1 veto macro) · Score: 50,2/100 · Fit share: 82% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 44,9 · máximo 55,8 (informativos)
+- Limites extremos: mínimo 44,6 · máximo 55,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 52,9 | ×0,95 — deteriorando (-30,9 pontos) | 50,2 | 85% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 75,7 | ×1,05 — melhorando (+5,5 pontos) | 79,5 | 100% | `████████████████░░░░` |
 | E Trabalho e Social | 16,0% | 29,4 | ×1,00 — estável (-1,7 pontos) | 29,4 | 84% | `██████░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 53,8 | ×1,05 — melhorando (+18,2 pontos) | 56,5 | 87% | `███████████░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 49,3 | ×1,05 — melhorando (+16,6 pontos) | 51,8 | 87% | `██████████░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 19,9 | ×0,95 — deteriorando (-14,6 pontos) | 18,9 | 100% | `████░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 91,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,0 | 85% | `██████████████████░░` |
 | H Liberdades e direitos | 12,0% | 0,4 | ×1,00 — estável (+0,3 pontos) | 0,4 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 60,97 | 2024 | Derivado (substituição) | 36,6 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 17,65 | 2025 | Derivado (método) | 9,6 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 17,65 | 2025 | Derivado (método) | 9,6 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 80,37 | 2024 | Observado | 86,8 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 64,46 | 2024 | Observado | 69,9 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

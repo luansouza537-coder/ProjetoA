@@ -1,12 +1,12 @@
-# Argentina — Análise de país (método v7.9)
+# Argentina — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Intermédio (1 veto macro) · Score: 63,4/100 · Fit share: 82% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Intermédio (1 veto macro) · Score: 63,1/100 · Fit share: 84% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio
-- Limites extremos: mínimo 56,2 · máximo 67,5 (informativos)
+- Limites extremos: mínimo 55,8 · máximo 67,1 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 73,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,3 | 83% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 61,8 | ×0,95 — deteriorando (-10,9 pontos) | 58,7 | 100% | `████████████░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 64,2 | ×1,00 — estável (+3,3 pontos) | 64,2 | 86% | `█████████████░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 89,5 | ×1,05 — melhorando (+36,5 pontos) | 94,0 | 77% | `███████████████████░` |
+| F1 Capacidade Estatal | 7,0% | 83,6 | ×1,05 — melhorando (+36,9 pontos) | 87,8 | 77% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 48,2 | ×1,00 — estável (+0,9 pontos) | 48,2 | 100% | `██████████░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 36,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 36,4 | 85% | `███████░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 74,4 | ×0,95 — deteriorando (-17,1 pontos) | 70,6 | 90% | `██████████████░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 80,39 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 61,76 | 2025 | Derivado (método) | 64,7 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 61,76 | 2025 | Derivado (método) | 64,7 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 99,04 | 2016 | Excluído | — | 20% × 25% | Fora da janela de idade (9 anos > 3) |
 | Infraestrutura básica › Acesso a saneamento (%) | 94,82 | 2016 | Excluído | — | 20% × 25% | Fora da janela de idade (9 anos > 3) |

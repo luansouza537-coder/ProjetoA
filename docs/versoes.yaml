@@ -13,3 +13,4 @@ v7.6: {data: 2026-12-13, resumo: "Novos dados das fontes abertas testados um a u
 v7.7: {data: 2026-12-13, resumo: "Saúde, educação e infraestruturas mais completas (vacinas, médicos, ensino primário, cozinha limpa)."}
 v7.8: {data: 2026-12-13, resumo: "Governação: um país a meio da tabela mundial passa a valer 50 (antes valia quase zero)."}
 v7.9: {data: 2026-12-13, resumo: "Emprego informal (OIT), refugiados (ACNUR) e igualdade das mulheres na lei (Banco Mundial)."}
+v8.0: {data: 2026-12-13, resumo: "Auditoria dos substitutos (equivalentes deixam de baixar a cobertura; o SPI sai da nota) e teste dos pesos."}

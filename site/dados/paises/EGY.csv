@@ -106,6 +106,7 @@ EGY,Egito,populacao_urbana,População a viver em cidades (%),42.9043,2025,conte
 EGY,Egito,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),47.368,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 EGY,Egito,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),815.941,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 EGY,Egito,salario_minimo,Salário mínimo nacional (dólares PPP por mês),863.082,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+EGY,Egito,spi,Qualidade das estatísticas oficiais (pontos em 100),78.1379,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 EGY,Egito,renovaveis,Energia renovável (% do consumo final),6.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 EGY,Egito,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",27.5897,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 EGY,Egito,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),38.242,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

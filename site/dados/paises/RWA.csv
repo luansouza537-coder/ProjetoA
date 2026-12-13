@@ -107,6 +107,7 @@ RWA,Ruanda,ied_entradas,Investimento estrangeiro que entra (% do PIB),5.9092,202
 RWA,Ruanda,populacao_urbana,População a viver em cidades (%),30.9134,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 RWA,Ruanda,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.123,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 RWA,Ruanda,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),193.281,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+RWA,Ruanda,spi,Qualidade das estatísticas oficiais (pontos em 100),72.6017,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 RWA,Ruanda,renovaveis,Energia renovável (% do consumo final),79.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 RWA,Ruanda,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",48.9469,2022,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 RWA,Ruanda,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),39.766,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

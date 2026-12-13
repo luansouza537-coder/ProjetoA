@@ -104,6 +104,7 @@ HUN,Hungria,populacao_urbana,População a viver em cidades (%),70.6937,2025,con
 HUN,Hungria,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),78.277,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 HUN,Hungria,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2227.732,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 HUN,Hungria,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1421.722,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+HUN,Hungria,spi,Qualidade das estatísticas oficiais (pontos em 100),87.8717,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 HUN,Hungria,renovaveis,Energia renovável (% do consumo final),15.3,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 HUN,Hungria,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",10.6762,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 HUN,Hungria,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),51.296,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

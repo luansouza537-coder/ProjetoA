@@ -217,10 +217,16 @@ def alerta_txt(v: dict) -> str:
     num = isinstance(val, (int, float)) and isinstance(lim, (int, float))
     if v["id"] == "divida" and num:
         if val > lim:
-            tend = ("não há dados para ver se está a subir" if "não verificável" in (v.get("nota") or "")
-                    else "não está a subir depressa")
+            m = re.search(r"variação 5 anos ([+-]?[\d.]+)", v.get("nota") or "")
+            if "não verificável" in (v.get("nota") or "") or not m:
+                return (f"A dívida pública ({_n(val, 0)}% do PIB) está acima do nível preocupante para este tipo de país "
+                        f"({_n(lim, 0)}%), mas não há dados para ver se está a subir — por isso ainda não é um alerta grave.")
+            var = float(m.group(1))
+            mov = (f"desceu {_n(abs(var), 1)} pontos do PIB" if var < 0 else f"subiu só {_n(var, 1)} pontos do PIB")
             return (f"A dívida pública ({_n(val, 0)}% do PIB) está acima do nível preocupante para este tipo de país "
-                    f"({_n(lim, 0)}%), mas {tend} — por isso ainda não é um alerta grave.")
+                    f"({_n(lim, 0)}%), mas em 5 anos {mov} — por isso não é um alerta grave. O alerta exige as duas "
+                    "coisas: dívida alta e a subir 3 pontos ou mais. Uma dívida alta mas estável preocupa menos: "
+                    "mostra que o país a consegue pagar sem pedir cada vez mais.")
         casas = 1 if lim - val < 1 else 0          # 89,7 contra 90: não escrever «90% perto de 90%»
         return (f"A dívida pública ({_n(val, casas)}% do PIB) está perto do nível preocupante para este tipo de país "
                 f"({_n(lim, 0)}%).")
@@ -390,6 +396,7 @@ def carregar(raiz: pathlib.Path, ano: int):
 
 HIST_AREAS: dict[str, dict[str, list]] = {}      # {iso: {área: [(ano, nota)]}}, preenchido por carregar()
 HIST_VETOS: dict[str, dict[int, list[str]]] = {}  # {iso: {ano: [alertas graves (nome técnico)]}}, preenchido por carregar()
+COBERTURA_MAX = [85]                              # cobertura máxima possível (%), calculada por gerar()
 ROT_VETOS: dict[str, str] = {}                    # nome técnico do alerta grave → texto curto, preenchido por gerar()
 
 
@@ -1081,7 +1088,7 @@ TEMAS_OUTROS = [
                                        "despesa_saude", "despesa_educacao"]),
     ("Economia e Estado", ["pib_usd", "inflacao_dezembro", "carga_fiscal", "despesa_militar", "investigacao", "poupanca",
                            "exportacoes", "materias_primas", "alta_tecnologia", "ied_entradas", "rendas_recursos",
-                           "ajuda_externa"]),
+                           "ajuda_externa", "spi"]),
     ("Bancos e dinheiro", ["conta_bancaria", "divida_privada_total", "massa_monetaria", "liquidez_bancos", "spread_juros",
                            "bolsa"]),
     ("Ambiente e infraestruturas", ["renovaveis", "co2_pc", "poluicao_ar", "stress_hidrico", "banda_larga"]),
@@ -1297,7 +1304,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
     evol = (f"<h2>Evolução da nota</h2><p class=\"menor\">Nota calculada para cada ano com os dados disponíveis "
             f"nesse ano.</p>{hist_html}{grafico_areas(HIST_AREAS.get(l['iso3']), int(r['ano_referencia']))}") if hist_html else ""
     qualidade = (f'<h2>Cobertura dos dados: {qual}</h2><p>Usámos dados para {_n(fs, 0)}% do que o método avalia '
-                 "(nenhum país passa de 85%, porque alguns indicadores ainda não são automáticos). "
+                 f"(nenhum país passa de {COBERTURA_MAX[0]}%, porque alguns indicadores ainda não são automáticos). "
                  "O resto são indicadores por automatizar, sem dados recentes ou estimados. "
                  "Quanto mais baixa esta percentagem, mais a nota deve ser lida com cautela.</p>"
                  + (f"<p><strong>Faltam dados importantes:</strong> {_lista_pt(faltas)}. Quando faltam, a nota usa só o "
@@ -1340,7 +1347,7 @@ England). O site é recalculado todos os meses; a maioria das fontes atualiza os
 <li><strong>Dar uma nota a cada indicador.</strong> Cada indicador tem um nível bom e um nível preocupante. Por
 exemplo, inflação até 5% vale 100; a partir de 10% vale 0; entre os dois, a nota desce aos poucos.</li>
 <li><strong>Juntar por área e no total.</strong> Os indicadores formam nove áreas, e as áreas formam a nota geral,
-com estes pesos:</li>
+com estes pesos (<a href="sensibilidade.html">porquê estes, e o que muda com outros</a>):</li>
 </ol>
 <div class="tabela"><table><thead><tr><th>Área</th><th>O que mede</th><th class="num">Peso</th></tr></thead>
 <tbody>{pesos}</tbody></table></div>
@@ -1470,7 +1477,8 @@ e o histórico das versões.</li>
 <li><a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.html">Documento original do método (v{versao_doc})</a>
 (<a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.pdf">PDF</a>) — a fundamentação de cada escolha; as versões
 seguintes estão no histórico do documento técnico.</li>
-<li><a href="validacao.html">O método é fiável?</a> — o teste com os dados de 2005 a 2021.</li>
+<li><a href="validacao.html">O método é fiável?</a> — o teste com os dados de 2005 a 2021, e
+<a href="sensibilidade.html">o que muda com outros pesos</a>.</li>
 </ul>
 </section>
 """
@@ -1507,7 +1515,9 @@ def pagina_validacao(raiz, taxas, versao: str | None = None) -> str:
         return " (rascunho, não publicado)" if "rascunho" in nome else ""
     rel = [f'<li><a href="backtest/{v.name}.html">Relatório técnico — método {v.name}</a>{rotulo(v.name)}</li>'
            for v in sorted(pasta.iterdir(), key=lambda v: (v.name != f"v{versao}", v.name))
-           if (v / "backtest.md").exists()] if pasta.exists() else []
+           if (v / "backtest.md").exists() and "-pesos-" not in v.name] if pasta.exists() else []
+    rel.insert(1 if rel else 0, '<li><a href="sensibilidade.html">E se os pesos fossem outros?</a> — o ranking de 2025 e '
+                                'a previsão de crises com quatro esquemas de pesos alternativos.</li>')
     grafico = grafico_taxas(taxas) if taxas else ""
     conclusao = ""
     if taxas:
@@ -1601,6 +1611,9 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     from .paginas_extra import rotulos_vetos
     ROT_VETOS.clear()
     ROT_VETOS.update(rotulos_vetos(cfg))
+    from .__main__ import carregar_fontes
+    from .documento import cobertura_maxima
+    COBERTURA_MAX[0] = int(cobertura_maxima(cfg, carregar_fontes()))
     # margem provável da nota: só a incerteza dos valores estimados (os dados em falta ficam em falta, como na nota)
     cfg["monte_carlo"].update({"ativo": True, "simulacoes": 500, "excluidos": "ignorar"})
     med_reg, med_rend = medias(linhas, "regiao_pt"), medias(linhas, "rend_pt")
@@ -1655,6 +1668,11 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     links = px.escrever_csvs(saida, linhas, hist, entradas, margens, ano)
     (saida / "explorar.html").write_text(pagina_explorar(linhas, ano, px.secao_descargas(links, ano)), encoding="utf-8")
     nomes = {l["iso3"]: l["nome_pt"] for l in linhas}
+    from . import sensibilidade as sens
+    cfg_sens = carregar_config(config or raiz / "config" / f"v{versao}.yaml")
+    (saida / "sensibilidade.html").write_text(
+        sens.pagina(cfg_sens, sens.resultados_2025(entradas, cfg_sens, analisar), nomes, res / "backtest", pagina, NOME_SITE),
+        encoding="utf-8")
     anterior = res / str(ano) / "resumo_anterior.csv"
     meta = (yaml.safe_load((res / str(ano) / "resumo_anterior.yaml").read_text(encoding="utf-8"))
             if (res / str(ano) / "resumo_anterior.yaml").exists() else None)

@@ -108,6 +108,7 @@ KAZ,Cazaquistão,populacao_urbana,População a viver em cidades (%),62.3856,202
 KAZ,Cazaquistão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),76.975,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 KAZ,Cazaquistão,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2044.282,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 KAZ,Cazaquistão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),482.954,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+KAZ,Cazaquistão,spi,Qualidade das estatísticas oficiais (pontos em 100),84.8933,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 KAZ,Cazaquistão,renovaveis,Energia renovável (% do consumo final),2.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 KAZ,Cazaquistão,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",24.978,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 KAZ,Cazaquistão,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),41.333,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

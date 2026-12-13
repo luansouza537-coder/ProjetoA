@@ -103,6 +103,7 @@ GMB,Gâmbia,exportacoes,Exportações de bens e serviços (% do PIB),12.7304,202
 GMB,Gâmbia,ied_entradas,Investimento estrangeiro que entra (% do PIB),10.5535,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 GMB,Gâmbia,populacao_urbana,População a viver em cidades (%),64.9885,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 GMB,Gâmbia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),48.698,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+GMB,Gâmbia,spi,Qualidade das estatísticas oficiais (pontos em 100),67.0138,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 GMB,Gâmbia,renovaveis,Energia renovável (% do consumo final),47.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 GMB,Gâmbia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",98.9905,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 GMB,Gâmbia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),41.636,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

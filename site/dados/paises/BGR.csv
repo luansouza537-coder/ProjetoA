@@ -107,6 +107,7 @@ BGR,Bulgária,populacao_urbana,População a viver em cidades (%),74.1728,2025,c
 BGR,Bulgária,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),73.158,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 BGR,Bulgária,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),3357.729,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 BGR,Bulgária,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1328.938,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+BGR,Bulgária,spi,Qualidade das estatísticas oficiais (pontos em 100),83.5542,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 BGR,Bulgária,renovaveis,Energia renovável (% do consumo final),20.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 BGR,Bulgária,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",32.3022,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 BGR,Bulgária,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),50.717,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

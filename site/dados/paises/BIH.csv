@@ -105,6 +105,7 @@ BIH,Bósnia e Herzegovina,populacao_urbana,População a viver em cidades (%),52
 BIH,Bósnia e Herzegovina,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),63.059,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 BIH,Bósnia e Herzegovina,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2254.428,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 BIH,Bósnia e Herzegovina,salario_minimo,Salário mínimo nacional (dólares PPP por mês),850.112,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+BIH,Bósnia e Herzegovina,spi,Qualidade das estatísticas oficiais (pontos em 100),68.5588,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 BIH,Bósnia e Herzegovina,renovaveis,Energia renovável (% do consumo final),36.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 BIH,Bósnia e Herzegovina,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",21.3163,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 BIH,Bósnia e Herzegovina,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),56.168,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

@@ -1,12 +1,12 @@
-# Tajikistan — Análise de país (método v7.9)
+# Tajikistan — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 63,0/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 62,7/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 55,2 · máximo 68,2 (informativos)
+- Limites extremos: mínimo 54,9 · máximo 67,9 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 89,2 | ×1,05 — melhorando (+56,7 pontos) | 93,7 | 85% | `███████████████████░` |
 | D Setor Externo | 16,0% | 80,1 | ×1,05 — melhorando (+24,5 pontos) | 84,1 | 100% | `█████████████████░░░` |
 | E Trabalho e Social | 16,0% | 60,8 | ×1,05 — melhorando (+6,1 pontos) | 63,8 | 86% | `█████████████░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 70,0 | ×1,00 — estável (+4,9 pontos) | 70,0 | 87% | `██████████████░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 65,2 | ×1,00 — estável (+0,9 pontos) | 65,2 | 87% | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 10,6 | ×1,00 — estável (-2,1 pontos) | 10,6 | 100% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 77,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 77,9 | 85% | `████████████████░░░░` |
 | H Liberdades e direitos | 12,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 63,87 | 2024 | Derivado (substituição) | 46,2 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 24,02 | 2025 | Derivado (método) | 17,5 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 24,02 | 2025 | Derivado (método) | 17,5 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 89,19 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 95,99 | 2023 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

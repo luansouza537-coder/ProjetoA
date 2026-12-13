@@ -1,11 +1,11 @@
-# Monaco — Análise de país (método v7.9)
+# Monaco — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 85,4/100 · Fit share: 30% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 86,4/100 · Fit share: 32% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 85,4. Cenário pessimista: 33,2. Cenário optimista: 94,6.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F1, F2, G, H)). Cenário central: 86,4. Cenário pessimista: 34,3. Cenário optimista: 94,6.
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F
 | C Fiscal | 13,0% | 49,2 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 49,2 | 11% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/10 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | E Trabalho e Social | 16,0% | 98,0 | ×1,00 — série de 5 anos em 6/26 indicadores — ×1,00 declarado | 98,0 | 54% | `████████████████████` |
-| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,7 | 42% ⚠ Parcial | `██████████████████░░` |
+| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 57% | `████████████████████` |
 | F2 Governação e Estado de direito | 7,0% | 99,2 | ×1,00 — estável (+0,9 pontos) | 99,2 | 90% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 91,3 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 91,3 | 90% | `██████████████████░░` |
@@ -130,8 +130,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 94,12 | 2025 | Derivado (método) | 100,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 94,12 | 2025 | Derivado (método) | 100,0 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

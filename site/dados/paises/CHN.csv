@@ -109,6 +109,7 @@ CHN,China,populacao_urbana,População a viver em cidades (%),66.343,2025,contex
 CHN,China,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),74.025,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 CHN,China,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1434.75,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 CHN,China,salario_minimo,Salário mínimo nacional (dólares PPP por mês),543.541,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+CHN,China,spi,Qualidade das estatísticas oficiais (pontos em 100),57.9267,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 CHN,China,renovaveis,Energia renovável (% do consumo final),15.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 CHN,China,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",4.3142,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 CHN,China,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),51.228,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

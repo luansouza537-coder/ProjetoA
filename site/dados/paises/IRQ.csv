@@ -103,6 +103,7 @@ IRQ,Iraque,ied_entradas,Investimento estrangeiro que entra (% do PIB),-2.995,202
 IRQ,Iraque,populacao_urbana,População a viver em cidades (%),69.9397,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 IRQ,Iraque,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),43.355,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 IRQ,Iraque,salario_minimo,Salário mínimo nacional (dólares PPP por mês),626.093,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+IRQ,Iraque,spi,Qualidade das estatísticas oficiais (pontos em 100),53.9833,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 IRQ,Iraque,renovaveis,Energia renovável (% do consumo final),1.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 IRQ,Iraque,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",0.539,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 IRQ,Iraque,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),41.377,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

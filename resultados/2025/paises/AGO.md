@@ -1,12 +1,12 @@
-# Angola — Análise de país (método v7.9)
+# Angola — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Frágil · Score: 35,5/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Frágil · Score: 35,4/100 · Fit share: 83% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 32,0 · máximo 42,0 (informativos)
+- Limites extremos: mínimo 31,9 · máximo 41,9 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 24,1 | ×0,95 — deteriorando (-18,9 pontos) | 22,9 | 94% | `█████░░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 62,4 | ×1,05 — melhorando (+13,2 pontos) | 65,5 | 100% | `█████████████░░░░░░░` |
 | E Trabalho e Social | 16,0% | 24,4 | ×1,00 — estável (+2,1 pontos) | 24,4 | 88% | `█████░░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 22,0 | ×1,05 — melhorando (+7,2 pontos) | 23,1 | 77% | `█████░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 20,1 | ×1,05 — melhorando (+8,1 pontos) | 21,1 | 77% | `████░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 16,8 | ×1,05 — melhorando (+8,8 pontos) | 17,7 | 100% | `████░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 15,8 | ×1,00 — estável (+3,7 pontos) | 15,8 | 90% | `███░░░░░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 58,15 | 2024 | Derivado (substituição) | 27,2 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 23,53 | 2025 | Derivado (método) | 16,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 23,53 | 2025 | Derivado (método) | 16,9 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 67,96 | 2024 | Observado | 51,3 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 50,30 | 2022 | Observado | 29,4 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

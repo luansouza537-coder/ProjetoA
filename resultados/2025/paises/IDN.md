@@ -1,12 +1,12 @@
-# Indonesia — Análise de país (método v7.9)
+# Indonesia — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Forte · Score: 75,4/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 74,9/100 · Fit share: 83% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 66,9 · máximo 78,5 (informativos)
+- Classe central: Moderado; faixa Moderado a Forte
+- Limites extremos: mínimo 66,5 · máximo 78,1 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 58,0 | ×1,05 — melhorando (+22,6 pontos) | 60,9 | 83% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 93,7 | ×1,05 — melhorando (+26,1 pontos) | 98,4 | 100% | `████████████████████` |
 | E Trabalho e Social | 16,0% | 68,7 | ×1,05 — melhorando (+15,4 pontos) | 72,2 | 81% | `██████████████░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 93,2 | ×1,05 — melhorando (+39,2 pontos) | 97,9 | 87% | `████████████████████` |
+| F1 Capacidade Estatal | 7,0% | 87,0 | ×1,05 — melhorando (+42,3 pontos) | 91,4 | 87% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 38,4 | ×0,95 — deteriorando (-6,2 pontos) | 36,5 | 100% | `███████░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 96,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,8 | 85% | `███████████████████░` |
 | H Liberdades e direitos | 12,0% | 33,5 | ×0,95 — deteriorando (-7,0 pontos) | 31,8 | 90% | `██████░░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 82,34 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 60,29 | 2025 | Derivado (método) | 62,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 60,29 | 2025 | Derivado (método) | 62,9 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 89,01 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 88,20 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

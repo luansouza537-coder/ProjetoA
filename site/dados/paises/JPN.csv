@@ -102,6 +102,7 @@ JPN,Japão,populacao_urbana,População a viver em cidades (%),92.3001,2025,cont
 JPN,Japão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),82.284,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 JPN,Japão,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2808.732,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 JPN,Japão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1838.571,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+JPN,Japão,spi,Qualidade das estatísticas oficiais (pontos em 100),90.9929,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 JPN,Japão,renovaveis,Energia renovável (% do consumo final),8.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 JPN,Japão,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",5.3778,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 JPN,Japão,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),54.409,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

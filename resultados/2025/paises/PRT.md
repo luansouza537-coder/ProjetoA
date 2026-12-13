@@ -1,12 +1,12 @@
-# Portugal — Análise de país (método v7.9)
+# Portugal — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Forte · Score: 79,3/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Forte · Score: 79,2/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 68,7 · máximo 82,2 (informativos)
+- Limites extremos: mínimo 68,6 · máximo 82,1 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 | C Fiscal | 13,0% | 76,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 76,7 | 94% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 68,6 | ×1,05 — melhorando (+13,3 pontos) | 72,1 | 76% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 95,6 | ×1,05 — melhorando (+8,1 pontos) | 100,0 | 81% | `████████████████████` |
-| F1 Capacidade Estatal | 7,0% | 88,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 88,6 | 87% | `██████████████████░░` |
+| F1 Capacidade Estatal | 7,0% | 86,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 86,8 | 87% | `█████████████████░░░` |
 | F2 Governação e Estado de direito | 7,0% | 83,1 | ×0,95 — deteriorando (-6,4 pontos) | 79,0 | 100% | `████████████████░░░░` |
 | G Demografia e Migração | 10,0% | 18,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 18,7 | 85% | `████░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 98,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 98,8 | 90% | `████████████████████` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 90,71 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 81,37 | 2025 | Derivado (método) | 89,2 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 81,37 | 2025 | Derivado (método) | 89,2 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 99,29 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 99,66 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

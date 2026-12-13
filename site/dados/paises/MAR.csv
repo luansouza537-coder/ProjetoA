@@ -107,6 +107,7 @@ MAR,Marrocos,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.8195,2
 MAR,Marrocos,populacao_urbana,População a viver em cidades (%),63.1279,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 MAR,Marrocos,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),47.759,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 MAR,Marrocos,salario_minimo,Salário mínimo nacional (dólares PPP por mês),772.632,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+MAR,Marrocos,spi,Qualidade das estatísticas oficiais (pontos em 100),73.0683,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 MAR,Marrocos,renovaveis,Energia renovável (% do consumo final),10.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 MAR,Marrocos,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",16.4247,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 MAR,Marrocos,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),40.955,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

@@ -92,6 +92,7 @@ LBY,Líbia,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.7206,202
 LBY,Líbia,populacao_urbana,População a viver em cidades (%),87.9112,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 LBY,Líbia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),51.428,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 LBY,Líbia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),553.232,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+LBY,Líbia,spi,Qualidade das estatísticas oficiais (pontos em 100),34.7512,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 LBY,Líbia,renovaveis,Energia renovável (% do consumo final),3.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 LBY,Líbia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",0.8407,2019,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 LBY,Líbia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),44.28,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

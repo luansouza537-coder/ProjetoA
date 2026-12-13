@@ -90,6 +90,7 @@ BRN,Brunei,exportacoes,Exportações de bens e serviços (% do PIB),71.5713,2025
 BRN,Brunei,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.4112,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 BRN,Brunei,populacao_urbana,População a viver em cidades (%),75.011,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 BRN,Brunei,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),69.576,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+BRN,Brunei,spi,Qualidade das estatísticas oficiais (pontos em 100),61.4375,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 BRN,Brunei,renovaveis,Energia renovável (% do consumo final),0.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 BRN,Brunei,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",0.3199,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 BRN,Brunei,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),33.21,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

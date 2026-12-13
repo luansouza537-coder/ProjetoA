@@ -86,5 +86,6 @@ SYR,Síria,stress_hidrico,Água doce retirada face à disponível (%),124.3601,2
 SYR,Síria,exportacoes,Exportações de bens e serviços (% do PIB),6.7772,2022,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
 SYR,Síria,populacao_urbana,População a viver em cidades (%),72.0836,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 SYR,Síria,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),38.887,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+SYR,Síria,spi,Qualidade das estatísticas oficiais (pontos em 100),32.4175,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 SYR,Síria,renovaveis,Energia renovável (% do consumo final),1.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 SYR,Síria,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),34.241,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

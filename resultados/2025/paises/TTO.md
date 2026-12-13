@@ -1,12 +1,12 @@
-# Trinidad and Tobago — Análise de país (método v7.9)
+# Trinidad and Tobago — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 67,4/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 67,8/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 57,7 · máximo 72,3 (informativos)
+- Limites extremos: mínimo 58,0 · máximo 72,7 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 56,4 | ×1,05 — melhorando (+24,0 pontos) | 59,2 | 94% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 78,8 | ×1,05 — melhorando (+35,0 pontos) | 82,8 | 65% | `█████████████████░░░` |
 | E Trabalho e Social | 16,0% | 68,2 | ×1,00 — estável (+0,3 pontos) | 68,2 | 86% | `██████████████░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 54,4 | ×1,00 — estável (+4,6 pontos) | 54,4 | 87% | `███████████░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 59,4 | ×1,00 — estável (-4,3 pontos) | 59,4 | 87% | `████████████░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 45,9 | ×1,00 — estável (-1,4 pontos) | 45,9 | 100% | `█████████░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 38,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 38,0 | 85% | `████████░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 94,0 | ×1,00 — estável (+2,3 pontos) | 94,0 | 90% | `███████████████████░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 59,38 | 2024 | Derivado (substituição) | 31,3 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 59,31 | 2025 | Derivado (método) | 61,6 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 59,31 | 2025 | Derivado (método) | 61,6 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 99,25 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 94,18 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

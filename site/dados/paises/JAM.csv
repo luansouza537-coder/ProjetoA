@@ -100,6 +100,7 @@ JAM,Jamaica,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.2472,20
 JAM,Jamaica,populacao_urbana,População a viver em cidades (%),59.4254,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 JAM,Jamaica,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),73.966,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 JAM,Jamaica,salario_minimo,Salário mínimo nacional (dólares PPP por mês),669.534,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+JAM,Jamaica,spi,Qualidade das estatísticas oficiais (pontos em 100),73.4679,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 JAM,Jamaica,renovaveis,Energia renovável (% do consumo final),10.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 JAM,Jamaica,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",72.0625,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 JAM,Jamaica,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),53.447,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

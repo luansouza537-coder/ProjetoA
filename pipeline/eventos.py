@@ -37,6 +37,7 @@ SERIE_PIB = {"fonte": "wb", "codigo": "NY.GDP.MKTP.CD"}
 PRIVADOS = {"FC bank loans", "FC bonds", "Other private creditors"}
 LIMIAR_PIB = 1.0          # % do PIB: incumprimento total que vai para revisão
 LIMIAR_PRIVADO = 0.5      # % do PIB: incumprimento a credores privados externos que aciona o veto
+LIMIAR_FMI = 0.05         # % do PIB: atrasos ao FMI abaixo disto são de calendário, não incumprimento (Brasil 2006: 0,004%)
 
 # Nomes das fontes que não coincidem com os do Banco Mundial
 ALIASES = {
@@ -104,11 +105,14 @@ def avaliar_default(credores: dict, pib_usd: float | None) -> tuple[str | None, 
     """(estado, nota): estado «default» aciona o veto; nota descreve casos a rever."""
     if not credores:
         return None, ""
+    pct = lambda v: v * 1e6 / pib_usd * 100
     if credores.get("IMF", 0) > 0:
-        return "default", "atrasados ao FMI"
+        if not pib_usd or pct(credores["IMF"]) >= LIMIAR_FMI:
+            return "default", "atrasados ao FMI"
+        return None, (f"A REVER: atrasos ao FMI de {pct(credores['IMF']):.3f}% do PIB (BoC–BoE), abaixo de "
+                      f"{LIMIAR_FMI}%; sem veto automático")
     if not pib_usd:
         return None, ""
-    pct = lambda v: v * 1e6 / pib_usd * 100
     privado = pct(sum(v for c, v in credores.items() if c in PRIVADOS))
     total = pct(sum(v for c, v in credores.items() if c != "Domestic arrears"))
     if privado >= LIMIAR_PRIVADO:

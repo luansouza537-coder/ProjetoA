@@ -1,12 +1,12 @@
-# Timor-Leste — Análise de país (método v7.9)
+# Timor-Leste — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 61,8/100 · Fit share: 76% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 61,7/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 51,2 · máximo 68,1 (informativos)
+- Limites extremos: mínimo 51,1 · máximo 68,0 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 62,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 62,4 | 85% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 47,2 | ×0,95 — deteriorando (-60,0 pontos) | 44,9 | 90% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 46,6 | ×1,00 — estável (+1,7 pontos) | 46,6 | 81% | `█████████░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 66,8 | ×1,05 — melhorando (+12,9 pontos) | 70,1 | 73% | `██████████████░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 64,8 | ×1,05 — melhorando (+12,7 pontos) | 68,0 | 73% | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 36,8 | ×1,05 — melhorando (+7,9 pontos) | 38,6 | 100% | `████████░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 94,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,8 | 85% | `███████████████████░` |
 | H Liberdades e direitos | 12,0% | 74,8 | ×1,05 — melhorando (+10,0 pontos) | 78,6 | 90% | `████████████████░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 60,52 | 2024 | Derivado (substituição) | 35,1 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 29,41 | 2025 | Derivado (método) | 24,3 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 29,41 | 2025 | Derivado (método) | 24,3 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 87,33 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 72,94 | 2024 | Observado | 94,1 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

@@ -1,9 +1,9 @@
-# Congo, Rep. — Análise de país (método v7.9)
+# Congo, Rep. — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 34,4/100 · Fit share: 75% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 34,4/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Crítico a Frágil — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 28,4 · máximo 45,6 (informativos)
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | C Fiscal | 13,0% | 65,6 | ×1,00 — estável (-2,6 pontos) | 65,6 | 75% | `█████████████░░░░░░░` |
 | D Setor Externo | 16,0% | 19,6 | ×0,95 — deteriorando (-30,1 pontos) | 18,6 | 84% | `████░░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 28,4 | ×1,05 — melhorando (+10,2 pontos) | 29,8 | 81% | `██████░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 14,3 | ×1,05 — melhorando (+8,3 pontos) | 15,0 | 67% | `███░░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 14,3 | ×1,05 — melhorando (+9,7 pontos) | 15,0 | 67% | `███░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 6,3 | ×1,00 — estável (+2,4 pontos) | 6,3 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 3,6 | ×1,00 — estável (-1,8 pontos) | 3,6 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 38,87 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 9,80 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 9,80 | 2025 | Derivado (método) | 0,0 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 73,49 | 2021 | Excluído | — | 20% × 25% | Fora da janela de idade (4 anos > 3) |
 | Infraestrutura básica › Acesso a saneamento (%) | 20,55 | 2021 | Excluído | — | 20% × 25% | Fora da janela de idade (4 anos > 3) |

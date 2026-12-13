@@ -1,12 +1,12 @@
-# St. Kitts and Nevis — Análise de país (método v7.9)
+# St. Kitts and Nevis — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 63,0/100 · Fit share: 56% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 64,0/100 · Fit share: 57% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 56% < 65%)
-- Limites extremos: mínimo 41,8 · máximo 74,5 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 57% < 65%)
+- Limites extremos: mínimo 42,6 · máximo 75,3 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 59,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 59,1 | 83% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 21,7 | ×1,00 — série de 5 anos em 3/10 indicadores — ×1,00 declarado | 21,7 | 29% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 64,2 | ×1,00 — série de 5 anos em 9/26 indicadores — ×1,00 declarado | 64,2 | 58% | `█████████████░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 62,3 | ×1,00 — estável (-1,0 pontos) | 62,3 | 62% | `████████████░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 77,9 | ×1,00 — estável (-1,0 pontos) | 77,9 | 62% | `████████████████░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 80,4 | ×1,00 — estável (+3,6 pontos) | 80,4 | 90% | `████████████████░░░░` |
 | G Demografia e Migração | 10,0% | 44,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 44,0 | 85% | `█████████░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 91,4 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 91,4 | 90% | `██████████████████░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 42,66 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 72,55 | 2025 | Derivado (método) | 78,2 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 72,55 | 2025 | Derivado (método) | 78,2 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 98,61 | 2017 | Excluído | — | 20% × 25% | Fora da janela de idade (8 anos > 3) |
 | Infraestrutura básica › Acesso a saneamento (%) | 94,95 | 2017 | Excluído | — | 20% × 25% | Fora da janela de idade (8 anos > 3) |

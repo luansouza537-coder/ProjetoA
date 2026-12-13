@@ -102,6 +102,7 @@ BEN,Benim,populacao_urbana,População a viver em cidades (%),53.362,2025,contex
 BEN,Benim,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.462,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 BEN,Benim,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),411.27,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 BEN,Benim,salario_minimo,Salário mínimo nacional (dólares PPP por mês),260.94,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+BEN,Benim,spi,Qualidade das estatísticas oficiais (pontos em 100),71.0275,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 BEN,Benim,renovaveis,Energia renovável (% do consumo final),54.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 BEN,Benim,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",92.578,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 BEN,Benim,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),39.954,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

@@ -1,12 +1,12 @@
-# Kiribati — Análise de país (método v7.9)
+# Kiribati — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 55,3/100 · Fit share: 60% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 55,7/100 · Fit share: 60% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 60% < 65%)
-- Limites extremos: mínimo 37,7 · máximo 71,0 (informativos)
+- Limites extremos: mínimo 38,1 · máximo 71,3 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 70,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 70,7 | 75% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 18,5 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 18,5 | 34% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 42,4 | ×1,00 — série de 5 anos em 10/26 indicadores — ×1,00 declarado | 42,4 | 71% | `████████░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 37,5 | ×1,05 — melhorando (+13,3 pontos) | 39,4 | 62% | `████████░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 44,5 | ×1,05 — melhorando (+15,1 pontos) | 46,7 | 62% | `█████████░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 75,2 | ×1,00 — estável (-2,3 pontos) | 75,2 | 90% | `███████████████░░░░░` |
 | G Demografia e Migração | 10,0% | 74,3 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 74,3 | 85% | `███████████████░░░░░` |
 | H Liberdades e direitos | 12,0% | 32,5 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 32,5 | 90% | `███████░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 50,04 | 2024 | Derivado (substituição) | 0,1 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 34,31 | 2025 | Derivado (método) | 30,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 34,31 | 2025 | Derivado (método) | 30,4 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 79,07 | 2024 | Observado | 83,1 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 45,17 | 2024 | Observado | 14,8 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

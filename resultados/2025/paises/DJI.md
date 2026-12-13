@@ -1,12 +1,12 @@
-# Djibouti — Análise de país (método v7.9)
+# Djibouti — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Frágil (1 veto macro) · Score: 49,4/100 · Fit share: 74% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Frágil (1 veto macro) · Score: 49,9/100 · Fit share: 75% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 40,5 · máximo 59,7 (informativos)
+- Limites extremos: mínimo 40,9 · máximo 60,2 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 69,4 | ×1,00 — estável (+4,2 pontos) | 69,4 | 75% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 56,5 | ×0,95 — deteriorando (-9,0 pontos) | 53,6 | 91% | `███████████░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 23,1 | ×1,00 — estável (-2,7 pontos) | 23,1 | 73% | `█████░░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 45,2 | ×1,00 — estável (+4,5 pontos) | 45,2 | 77% | `█████████░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 49,9 | ×1,05 — melhorando (+5,2 pontos) | 52,4 | 77% | `██████████░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 15,5 | ×1,00 — estável (+1,1 pontos) | 15,5 | 100% | `███░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 95,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 95,1 | 85% | `███████████████████░` |
 | H Liberdades e direitos | 12,0% | 3,3 | ×1,00 — estável (+0,0 pontos) | 3,3 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 38,11 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 29,90 | 2025 | Derivado (método) | 24,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 29,90 | 2025 | Derivado (método) | 24,9 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 79,66 | 2024 | Observado | 84,7 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 67,02 | 2023 | Observado | 77,2 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

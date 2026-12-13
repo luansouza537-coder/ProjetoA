@@ -65,6 +65,7 @@ AND,Andorra,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a 
 AND,Andorra,ied_entradas,Investimento estrangeiro que entra (% do PIB),5.9933,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 AND,Andorra,populacao_urbana,População a viver em cidades (%),88.9493,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 AND,Andorra,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1754.85,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+AND,Andorra,spi,Qualidade das estatísticas oficiais (pontos em 100),49.8675,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 AND,Andorra,renovaveis,Energia renovável (% do consumo final),18.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 AND,Andorra,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",4.5854,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 AND,Andorra,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.7,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

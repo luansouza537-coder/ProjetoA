@@ -101,6 +101,7 @@ DEU,Alemanha,populacao_urbana,População a viver em cidades (%),82.1382,2025,co
 DEU,Alemanha,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),79.994,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 DEU,Alemanha,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),6134.911,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 DEU,Alemanha,salario_minimo,Salário mínimo nacional (dólares PPP por mês),3006.052,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+DEU,Alemanha,spi,Qualidade das estatísticas oficiais (pontos em 100),90.0554,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 DEU,Alemanha,renovaveis,Energia renovável (% do consumo final),17.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 DEU,Alemanha,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",10.2123,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 DEU,Alemanha,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),63.107,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

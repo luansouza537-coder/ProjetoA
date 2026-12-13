@@ -101,6 +101,7 @@ BDI,Burundi,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.0437,20
 BDI,Burundi,populacao_urbana,População a viver em cidades (%),25.687,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 BDI,Burundi,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),79.072,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 BDI,Burundi,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),152.778,2020,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+BDI,Burundi,spi,Qualidade das estatísticas oficiais (pontos em 100),45.2429,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 BDI,Burundi,renovaveis,Energia renovável (% do consumo final),83.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 BDI,Burundi,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",48.4555,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 BDI,Burundi,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),38.405,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

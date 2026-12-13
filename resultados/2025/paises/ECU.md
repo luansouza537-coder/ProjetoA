@@ -1,12 +1,12 @@
-# Ecuador — Análise de país (método v7.9)
+# Ecuador — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 68,2/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v8.0 · Classificação: Moderado · Score: 67,5/100 · Fit share: 83% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (governação: F2 < 35)
-- Limites extremos: mínimo 59,9 · máximo 71,9 (informativos)
+- Limites extremos: mínimo 59,3 · máximo 71,3 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 84,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,3 | 83% | `█████████████████░░░` |
 | D Setor Externo | 16,0% | 69,1 | ×1,05 — melhorando (+5,3 pontos) | 72,6 | 100% | `███████████████░░░░░` |
 | E Trabalho e Social | 16,0% | 56,0 | ×1,00 — estável (+3,3 pontos) | 56,0 | 81% | `███████████░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 79,8 | ×1,05 — melhorando (+18,6 pontos) | 83,8 | 87% | `█████████████████░░░` |
+| F1 Capacidade Estatal | 7,0% | 70,8 | ×1,05 — melhorando (+17,3 pontos) | 74,3 | 87% | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 16,4 | ×0,95 — deteriorando (-12,5 pontos) | 15,6 | 100% | `███░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 90,6 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,6 | 85% | `██████████████████░░` |
 | H Liberdades e direitos | 12,0% | 49,1 | ×0,95 — deteriorando (-14,0 pontos) | 46,7 | 90% | `█████████░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 79,86 | 2024 | Derivado (substituição) | 99,5 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 46,57 | 2025 | Derivado (método) | 45,7 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 46,57 | 2025 | Derivado (método) | 45,7 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 92,07 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 91,20 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

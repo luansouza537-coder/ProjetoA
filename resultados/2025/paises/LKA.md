@@ -1,12 +1,12 @@
-# Sri Lanka — Análise de país (método v7.9)
+# Sri Lanka — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 58,2/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 57,7/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 49,2 · máximo 65,2 (informativos)
+- Limites extremos: mínimo 48,8 · máximo 64,7 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 34,0 | ×1,05 — melhorando (+29,4 pontos) | 35,7 | 75% | `███████░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 43,3 | ×1,05 — melhorando (+10,3 pontos) | 45,5 | 100% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 51,5 | ×1,00 — estável (+2,9 pontos) | 51,5 | 81% | `██████████░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 76,9 | ×1,05 — melhorando (+29,8 pontos) | 80,7 | 77% | `████████████████░░░░` |
+| F1 Capacidade Estatal | 7,0% | 69,2 | ×1,05 — melhorando (+37,4 pontos) | 72,6 | 77% | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 41,4 | ×1,00 — estável (-4,8 pontos) | 41,4 | 100% | `████████░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 67,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 67,8 | 85% | `██████████████░░░░░░` |
 | H Liberdades e direitos | 12,0% | 65,8 | ×1,05 — melhorando (+25,4 pontos) | 69,1 | 90% | `██████████████░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 74,58 | 2024 | Derivado (substituição) | 81,9 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 42,65 | 2025 | Derivado (método) | 40,8 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 42,65 | 2025 | Derivado (método) | 40,8 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 90,21 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 95,35 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

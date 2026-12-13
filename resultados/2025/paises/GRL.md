@@ -1,11 +1,11 @@
-# Greenland — Análise de país (método v7.9)
+# Greenland — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 75,2/100 · Fit share: 30% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 76,4/100 · Fit share: 32% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G, H)). Cenário central: 75,2. Cenário pessimista: 32,1. Cenário optimista: 91,9.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G, H)). Cenário central: 76,4. Cenário pessimista: 33,2. Cenário optimista: 91,9.
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F
 | C Fiscal | 13,0% | 100,0 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 61,1 | 11% ⚠ Parcial | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 0,0 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 0,0 | 5% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 82,2 | ×1,00 — série de 5 anos em 1/26 indicadores — ×1,00 declarado | 70,0 | 31% ⚠ Parcial | `██████████████░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 95,2 | ×1,00 — série de 5 anos em 5/13 indicadores — ×1,00 declarado | 80,2 | 33% ⚠ Parcial | `████████████████░░░░` |
+| F1 Capacidade Estatal | 7,0% | 95,2 | ×1,00 — série de 5 anos em 5/12 indicadores — ×1,00 declarado | 93,8 | 48% ⚠ Parcial | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 93,7 | ×0,95 — deteriorando (-5,3 pontos) | 89,0 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 63,7 | ×0,95 — deteriorando (-18,8 pontos) | 60,5 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 92,6 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 92,6 | 90% | `███████████████████░` |
@@ -130,8 +130,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 88,73 | 2025 | Derivado (método) | 98,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 88,73 | 2025 | Derivado (método) | 98,4 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 62,50 | 2022 | Observado | 64,3 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

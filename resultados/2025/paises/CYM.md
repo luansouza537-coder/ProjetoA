@@ -1,11 +1,11 @@
-# Cayman Islands — Análise de país (método v7.9)
+# Cayman Islands — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 72,0/100 · Fit share: 31% · Vetos: 1 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 72,6/100 · Fit share: 32% · Vetos: 1 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 72,0. Cenário pessimista: 30,2. Cenário optimista: 88,3.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F1, F2, G, H)). Cenário central: 72,6. Cenário pessimista: 31,2. Cenário optimista: 88,2.
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, 
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | 25,1 | ×1,00 — série de 5 anos em 2/11 indicadores — ×1,00 declarado | 25,1 | 28% ⚠ Parcial | `█████░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 75,4 | ×1,00 — série de 5 anos em 2/26 indicadores — ×1,00 declarado | 66,9 | 33% ⚠ Parcial | `█████████████░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 90,9 | ×1,00 — série de 5 anos em 6/13 indicadores — ×1,00 declarado | 89,6 | 48% ⚠ Parcial | `██████████████████░░` |
+| F1 Capacidade Estatal | 7,0% | 90,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,9 | 63% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 90,0 | ×1,00 — estável (-0,3 pontos) | 90,0 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 56,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 56,9 | 85% | `███████████░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 93,7 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 93,7 | 90% | `███████████████████░` |
@@ -130,8 +130,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 82,35 | 2025 | Derivado (método) | 90,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 82,35 | 2025 | Derivado (método) | 90,4 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 95,46 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 83,24 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

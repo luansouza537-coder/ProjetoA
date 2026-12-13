@@ -110,6 +110,7 @@ HND,Honduras,populacao_urbana,População a viver em cidades (%),59.2517,2025,co
 HND,Honduras,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),58.723,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 HND,Honduras,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),891.501,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 HND,Honduras,salario_minimo,Salário mínimo nacional (dólares PPP por mês),928.944,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+HND,Honduras,spi,Qualidade das estatísticas oficiais (pontos em 100),65.6825,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 HND,Honduras,renovaveis,Energia renovável (% do consumo final),45.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 HND,Honduras,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",57.4241,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 HND,Honduras,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),57.363,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

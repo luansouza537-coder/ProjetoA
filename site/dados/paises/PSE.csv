@@ -82,6 +82,7 @@ PSE,Territórios palestinianos,exportacoes,Exportações de bens e serviços (% 
 PSE,Territórios palestinianos,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.9213,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 PSE,Territórios palestinianos,populacao_urbana,População a viver em cidades (%),87.3819,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 PSE,Territórios palestinianos,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),47.313,2022,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+PSE,Territórios palestinianos,spi,Qualidade das estatísticas oficiais (pontos em 100),74.4004,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 PSE,Territórios palestinianos,renovaveis,Energia renovável (% do consumo final),15.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 PSE,Territórios palestinianos,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",36.5907,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 PSE,Territórios palestinianos,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),42.667,2022,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

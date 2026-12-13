@@ -101,6 +101,7 @@ GAB,Gabão,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.7679,202
 GAB,Gabão,populacao_urbana,População a viver em cidades (%),92.0877,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 GAB,Gabão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),53.053,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 GAB,Gabão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),529.254,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+GAB,Gabão,spi,Qualidade das estatísticas oficiais (pontos em 100),45.4821,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 GAB,Gabão,renovaveis,Energia renovável (% do consumo final),91.3,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 GAB,Gabão,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",28.1142,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 GAB,Gabão,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),28.871,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

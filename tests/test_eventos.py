@@ -8,7 +8,10 @@ PIB = 10_000e6          # 10 mil milhões USD; valores dos credores em milhões 
 
 
 def test_atrasados_ao_fmi_sao_default():
-    assert avaliar_default({"IMF": 1}, PIB)[0] == "default"
+    assert avaliar_default({"IMF": 5}, PIB)[0] == "default"             # 0,05% do PIB
+    assert avaliar_default({"IMF": 5}, None)[0] == "default"            # sem PIB: prudência
+    estado, nota = avaliar_default({"IMF": 1}, PIB)                     # 0,01%: atraso de calendário (Brasil 2006)
+    assert estado is None and nota.startswith("A REVER: atrasos ao FMI")
 
 
 def test_credores_privados_externos_acima_do_limiar():

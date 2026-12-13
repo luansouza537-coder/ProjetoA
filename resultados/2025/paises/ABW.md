@@ -1,12 +1,12 @@
-# Aruba — Análise de país (método v7.9)
+# Aruba — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 77,8/100 · Fit share: 50% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Alta**
+**Método: v8.0 · Classificação: Moderado · Score: 78,5/100 · Fit share: 51% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 50% < 65%)
-- Limites extremos: mínimo 49,4 · máximo 87,2 (informativos; obrigatórios porque o fit share < 50%)
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 51% < 65%)
+- Limites extremos: mínimo 50,3 · máximo 87,1 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 71,5 | ×1,05 — melhorando (+44,0 pontos) | 75,1 | 83% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 98,4 | ×1,05 — melhorando (+82,6 pontos) | 100,0 | 52% | `████████████████████` |
 | E Trabalho e Social | 16,0% | 60,5 | ×1,00 — série de 5 anos em 1/26 indicadores — ×1,00 declarado | 57,6 | 36% ⚠ Parcial | `████████████░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 93,9 | ×1,00 — série de 5 anos em 3/13 indicadores — ×1,00 declarado | 79,3 | 33% ⚠ Parcial | `████████████████░░░░` |
+| F1 Capacidade Estatal | 7,0% | 93,9 | ×1,00 — série de 5 anos em 3/12 indicadores — ×1,00 declarado | 92,5 | 48% ⚠ Parcial | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 94,8 | ×1,00 — estável (-2,2 pontos) | 94,8 | 90% | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 38,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 38,9 | 85% | `████████░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 93,7 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 93,7 | 90% | `███████████████████░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 79,41 | 2025 | Derivado (método) | 86,8 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 79,41 | 2025 | Derivado (método) | 86,8 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 96,74 | 2016 | Excluído | — | 20% × 25% | Fora da janela de idade (9 anos > 3) |
 | Infraestrutura básica › Acesso a saneamento (%) | 98,84 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

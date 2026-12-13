@@ -94,6 +94,7 @@ BHR,Barém,populacao_urbana,População a viver em cidades (%),100.0,2025,contex
 BHR,Barém,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),72.928,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 BHR,Barém,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1780.188,2020,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 BHR,Barém,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1590.067,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+BHR,Barém,spi,Qualidade das estatísticas oficiais (pontos em 100),51.9612,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 BHR,Barém,renovaveis,Energia renovável (% do consumo final),0.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 BHR,Barém,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",73.5712,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 BHR,Barém,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),27.479,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

@@ -103,6 +103,7 @@ USA,Estados Unidos,populacao_urbana,População a viver em cidades (%),80.1922,2
 USA,Estados Unidos,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),73.716,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 USA,Estados Unidos,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),6272.925,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 USA,Estados Unidos,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1257.0,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+USA,Estados Unidos,spi,Qualidade das estatísticas oficiais (pontos em 100),90.0588,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 USA,Estados Unidos,renovaveis,Energia renovável (% do consumo final),10.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 USA,Estados Unidos,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",13.4639,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 USA,Estados Unidos,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),55.807,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

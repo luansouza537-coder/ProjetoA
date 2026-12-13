@@ -1,12 +1,12 @@
-# Puerto Rico (US) — Análise de país (método v7.9)
+# Puerto Rico (US) — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 67,4/100 · Fit share: 53% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 67,2/100 · Fit share: 55% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 53% < 65%)
-- Limites extremos: mínimo 42,8 · máximo 80,3 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 55% < 65%)
+- Limites extremos: mínimo 43,2 · máximo 79,6 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 88,0 | ×1,00 — estável (+4,6 pontos) | 88,0 | 94% | `██████████████████░░` |
 | D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 55,0 | 5% ⚠ Parcial | `███████████░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 79,3 | ×1,00 — série de 5 anos em 8/26 indicadores — ×1,00 declarado | 79,3 | 52% | `████████████████░░░░` |
-| F1 Capacidade Estatal | 7,0% | 52,0 | ×1,05 — melhorando (+5,7 pontos) | 54,6 | 67% | `███████████░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 52,0 | ×1,05 — melhorando (+5,7 pontos) | 54,6 | 82% | `███████████░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 68,5 | ×1,00 — estável (-2,0 pontos) | 68,5 | 90% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 90,4 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 90,4 | 90% | `██████████████████░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 32,35 | 2025 | Derivado (método) | 27,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 32,35 | 2025 | Derivado (método) | 27,9 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

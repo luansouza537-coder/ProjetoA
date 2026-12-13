@@ -1,12 +1,12 @@
-# Cote d'Ivoire — Análise de país (método v7.9)
+# Cote d'Ivoire — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Intermédio · Score: 54,5/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Intermédio · Score: 54,1/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 35)
-- Limites extremos: mínimo 46,6 · máximo 62,0 (informativos)
+- Limites extremos: mínimo 46,3 · máximo 61,7 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | C Fiscal | 13,0% | 50,4 | ×1,00 — estável (+3,0 pontos) | 50,4 | 85% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 77,2 | ×1,05 — melhorando (+22,4 pontos) | 81,0 | 92% | `████████████████░░░░` |
 | E Trabalho e Social | 16,0% | 41,1 | ×1,05 — melhorando (+11,9 pontos) | 43,1 | 88% | `█████████░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 56,9 | ×1,05 — melhorando (+23,0 pontos) | 59,8 | 77% | `████████████░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 50,6 | ×1,05 — melhorando (+17,6 pontos) | 53,1 | 77% | `███████████░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 33,3 | ×1,05 — melhorando (+10,3 pontos) | 35,0 | 100% | `███████░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 29,0 | ×1,05 — melhorando (+8,2 pontos) | 30,5 | 90% | `██████░░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 70,20 | 2024 | Derivado (substituição) | 67,3 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 36,76 | 2025 | Derivado (método) | 33,5 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 36,76 | 2025 | Derivado (método) | 33,5 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 77,25 | 2024 | Observado | 77,8 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 40,41 | 2024 | Observado | 1,2 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

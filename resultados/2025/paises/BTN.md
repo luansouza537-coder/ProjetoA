@@ -1,12 +1,12 @@
-# Bhutan — Análise de país (método v7.9)
+# Bhutan — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 65,8/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 66,5/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 56,1 · máximo 70,6 (informativos)
+- Limites extremos: mínimo 56,7 · máximo 71,1 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 68,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 68,7 | 75% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 46,1 | ×0,95 — deteriorando (-7,5 pontos) | 43,8 | 91% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 65,5 | ×1,00 — estável (+4,1 pontos) | 65,5 | 80% | `█████████████░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 83,1 | ×1,05 — melhorando (+23,0 pontos) | 87,2 | 87% | `█████████████████░░░` |
+| F1 Capacidade Estatal | 7,0% | 91,8 | ×1,05 — melhorando (+23,6 pontos) | 96,4 | 87% | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 82,7 | ×1,00 — estável (+2,7 pontos) | 82,7 | 100% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 63,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 63,9 | 85% | `█████████████░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 55,0 | ×0,95 — deteriorando (-5,5 pontos) | 52,2 | 90% | `██████████░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 57,97 | 2024 | Derivado (substituição) | 26,6 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 73,04 | 2025 | Derivado (método) | 78,8 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 73,04 | 2025 | Derivado (método) | 78,8 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 99,55 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 86,84 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

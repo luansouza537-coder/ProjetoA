@@ -77,6 +77,7 @@ KNA,São Cristóvão e Neves,stress_hidrico,Água doce retirada face à disponí
 KNA,São Cristóvão e Neves,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.3955,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 KNA,São Cristóvão e Neves,populacao_urbana,População a viver em cidades (%),31.8988,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 KNA,São Cristóvão e Neves,salario_minimo,Salário mínimo nacional (dólares PPP por mês),740.226,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+KNA,São Cristóvão e Neves,spi,Qualidade das estatísticas oficiais (pontos em 100),42.6592,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 KNA,São Cristóvão e Neves,renovaveis,Energia renovável (% do consumo final),1.5,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 KNA,São Cristóvão e Neves,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),21.1,2020,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 KNA,São Cristóvão e Neves,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.9,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

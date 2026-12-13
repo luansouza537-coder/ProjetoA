@@ -63,6 +63,7 @@ NRU,Nauru,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OM
 NRU,Nauru,exportacoes,Exportações de bens e serviços (% do PIB),61.7647,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
 NRU,Nauru,ied_entradas,Investimento estrangeiro que entra (% do PIB),-0.0107,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 NRU,Nauru,populacao_urbana,População a viver em cidades (%),100.0,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+NRU,Nauru,spi,Qualidade das estatísticas oficiais (pontos em 100),47.9396,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 NRU,Nauru,renovaveis,Energia renovável (% do consumo final),1.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 NRU,Nauru,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),29.9,2022,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 NRU,Nauru,inflacao_dezembro,Inflação de dezembro a dezembro (%),4.1,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

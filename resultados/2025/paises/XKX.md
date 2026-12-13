@@ -1,11 +1,11 @@
-# Kosovo — Análise de país (método v7.9)
+# Kosovo — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 56,6/100 · Fit share: 47% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 56,3/100 · Fit share: 48% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G, H)). Cenário central: 56,6. Cenário pessimista: 30,7. Cenário optimista: 78,0.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G, H)). Cenário central: 56,3. Cenário pessimista: 31,1. Cenário optimista: 77,4.
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F
 | C Fiscal | 13,0% | 61,6 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 52,3 | 10% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 48,5 | ×1,00 — estável (+0,1 pontos) | 48,5 | 48% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 57,9 | ×1,00 — série de 5 anos em 6/26 indicadores — ×1,00 declarado | 56,6 | 42% ⚠ Parcial | `███████████░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 44,9 | ×1,00 — série de 5 anos em 2/13 indicadores — ×1,00 declarado | 44,9 | 28% ⚠ Parcial | `█████████░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 44,9 | ×1,00 — série de 5 anos em 2/12 indicadores — ×1,00 declarado | 44,9 | 43% ⚠ Parcial | `█████████░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 47,6 | ×1,05 — melhorando (+6,7 pontos) | 50,0 | 100% | `██████████░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 44,6 | ×0,95 — deteriorando (-26,4 pontos) | 42,3 | 85% | `████████░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 56,4 | ×1,00 — estável (+1,9 pontos) | 56,4 | 90% | `███████████░░░░░░░░░` |
@@ -130,8 +130,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 43,14 | 2025 | Derivado (método) | 41,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 43,14 | 2025 | Derivado (método) | 41,4 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | — | — | Excluído | — | 20% × 25% | Sem dados |
 | Infraestrutura básica › Acesso a saneamento (%) | — | — | Excluído | — | 20% × 25% | Sem dados |

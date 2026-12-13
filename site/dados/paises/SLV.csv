@@ -108,6 +108,7 @@ SLV,Salvador,populacao_urbana,População a viver em cidades (%),75.5237,2025,co
 SLV,Salvador,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.21,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 SLV,Salvador,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1081.453,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 SLV,Salvador,salario_minimo,Salário mínimo nacional (dólares PPP por mês),760.005,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+SLV,Salvador,spi,Qualidade das estatísticas oficiais (pontos em 100),73.74,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 SLV,Salvador,renovaveis,Energia renovável (% do consumo final),21.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 SLV,Salvador,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",25.8126,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 SLV,Salvador,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),50.748,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

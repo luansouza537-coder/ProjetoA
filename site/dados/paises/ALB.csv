@@ -109,6 +109,7 @@ ALB,Albânia,populacao_urbana,População a viver em cidades (%),58.8715,2025,co
 ALB,Albânia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.003,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 ALB,Albânia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1266.603,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 ALB,Albânia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),848.937,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+ALB,Albânia,spi,Qualidade das estatísticas oficiais (pontos em 100),83.6538,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 ALB,Albânia,renovaveis,Energia renovável (% do consumo final),41.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 ALB,Albânia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",19.481,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 ALB,Albânia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),44.539,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

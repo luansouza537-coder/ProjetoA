@@ -1,12 +1,12 @@
-# Micronesia, Fed. Sts. — Análise de país (método v7.9)
+# Micronesia, Fed. Sts. — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 65,2/100 · Fit share: 54% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 65,8/100 · Fit share: 55% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 54% < 65%)
-- Limites extremos: mínimo 42,2 · máximo 77,9 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 55% < 65%)
+- Limites extremos: mínimo 42,7 · máximo 78,4 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 75% | `████████████████████` |
 | D Setor Externo | 16,0% | 45,5 | ×1,00 — série de 5 anos em 2/10 indicadores — ×1,00 declarado | 45,5 | 28% ⚠ Parcial | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 40,7 | ×1,00 — série de 5 anos em 10/26 indicadores — ×1,00 declarado | 40,7 | 62% | `████████░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 30,3 | ×1,00 — série de 5 anos em 6/13 indicadores — ×1,00 declarado | 30,3 | 52% | `██████░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 40,4 | ×1,00 — série de 5 anos em 5/12 indicadores — ×1,00 declarado | 40,4 | 52% | `████████░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 74,1 | ×1,05 — melhorando (+7,0 pontos) | 77,8 | 90% | `████████████████░░░░` |
 | G Demografia e Migração | 10,0% | 84,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,2 | 85% | `█████████████████░░░` |
 | H Liberdades e direitos | 12,0% | 41,9 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 41,9 | 90% | `████████░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 37,10 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 45,10 | 2025 | Derivado (método) | 43,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 45,10 | 2025 | Derivado (método) | 43,9 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 89,88 | 2020 | Excluído | — | 20% × 25% | Fora da janela de idade (5 anos > 3) |
 | Infraestrutura básica › Acesso a saneamento (%) | 90,45 | 2020 | Excluído | — | 20% × 25% | Fora da janela de idade (5 anos > 3) |

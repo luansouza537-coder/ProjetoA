@@ -1,12 +1,12 @@
-# Latvia — Análise de país (método v7.9)
+# Latvia — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Forte · Score: 77,4/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Forte · Score: 77,3/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 67,0 · máximo 80,4 (informativos)
+- Limites extremos: mínimo 66,8 · máximo 80,2 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 | C Fiscal | 13,0% | 84,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,2 | 94% | `█████████████████░░░` |
 | D Setor Externo | 16,0% | 51,9 | ×0,95 — deteriorando (-46,6 pontos) | 49,3 | 76% | `██████████░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 86,1 | ×1,05 — melhorando (+8,8 pontos) | 90,4 | 81% | `██████████████████░░` |
-| F1 Capacidade Estatal | 7,0% | 95,8 | ×1,05 — melhorando (+32,9 pontos) | 100,0 | 87% | `████████████████████` |
+| F1 Capacidade Estatal | 7,0% | 92,9 | ×1,05 — melhorando (+32,9 pontos) | 97,5 | 87% | `████████████████████` |
 | F2 Governação e Estado de direito | 7,0% | 87,8 | ×1,00 — estável (+4,0 pontos) | 87,8 | 100% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 99,6 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,6 | 90% | `████████████████████` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 88,08 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 75,98 | 2025 | Derivado (método) | 82,5 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 75,98 | 2025 | Derivado (método) | 82,5 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 98,77 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 92,53 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

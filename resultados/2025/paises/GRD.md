@@ -1,12 +1,12 @@
-# Grenada — Análise de país (método v7.9)
+# Grenada — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 60,3/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v8.0 · Classificação: Moderado · Score: 60,9/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 47,4 · máximo 68,7 (informativos)
+- Limites extremos: mínimo 47,8 · máximo 69,2 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 62,2 | ×1,05 — melhorando (+5,6 pontos) | 65,3 | 85% | `█████████████░░░░░░░` |
 | D Setor Externo | 16,0% | 47,1 | ×0,95 — deteriorando (-20,1 pontos) | 44,7 | 85% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 54,3 | ×1,00 — série de 5 anos em 11/26 indicadores — ×1,00 declarado | 54,3 | 65% | `███████████░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 56,6 | ×1,00 — estável (+0,8 pontos) | 56,6 | 67% | `███████████░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 65,6 | ×1,00 — estável (+0,8 pontos) | 65,6 | 67% | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 75,7 | ×1,05 — melhorando (+6,0 pontos) | 79,5 | 100% | `████████████████░░░░` |
 | G Demografia e Migração | 10,0% | 33,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 33,1 | 85% | `███████░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 55,1 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 55,1 | 90% | `███████████░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 50,81 | 2024 | Derivado (substituição) | 2,7 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 48,04 | 2025 | Derivado (método) | 47,5 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 48,04 | 2025 | Derivado (método) | 47,5 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 95,63 | 2017 | Excluído | — | 20% × 25% | Fora da janela de idade (8 anos > 3) |
 | Infraestrutura básica › Acesso a saneamento (%) | 92,62 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

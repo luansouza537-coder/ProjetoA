@@ -23,7 +23,7 @@ BIH,Bosnia and Herzegovina,2005,60.28,Moderado,78.3,medio_alto,,80.5,85.4,100.0,
 BLR,Belarus,2005,53.87,Frágil,78.8,medio_alto,reservas,89.8,40.0,70.7,71.2,74.9,47.2,25.5,17.6,12.1,,0,0,0,0
 BLZ,Belize,2005,47.18,Frágil,71.3,medio_alto,reservas,33.0,71.7,36.5,36.2,39.8,38.1,59.0,72.3,60.3,17.0,1,0,0,1
 BOL,Bolivia,2005,64.06,Intermédio,79.6,medio_baixo,divida,50.2,81.9,77.0,86.5,44.3,51.7,27.1,58.8,70.0,0.0,0,0,0,0
-BRA,Brazil,2005,71.87,Intermédio,81.1,medio_alto,servico_divida,62.7,73.4,62.1,84.1,51.9,52.1,43.7,100.0,93.2,14.7,1,0,0,1
+BRA,Brazil,2005,71.87,Intermédio,81.1,medio_alto,servico_divida,62.7,73.4,62.1,84.1,51.9,52.1,43.7,100.0,93.2,14.7,0,0,0,0
 BRB,Barbados,2005,71.88,Moderado,67.9,alto,credito_rapido,84.4,81.4,69.1,24.5,59.7,87.9,97.0,71.6,94.9,70.3,0,0,0,0
 BRN,Brunei Darussalam,2005,67.44,Moderado,67.0,alto,,30.0,60.0,100.0,50.8,80.6,68.6,77.9,100.0,33.5,,0,0,0,0
 BTN,Bhutan,2005,50.32,Frágil,69.3,medio_baixo,divida,63.4,63.3,44.0,31.1,33.1,63.0,77.1,90.7,8.5,19.1,0,0,0,0
@@ -209,7 +209,7 @@ BIH,Bosnia and Herzegovina,2006,62.01,Moderado,79.5,medio_alto,risco_bancario,81
 BLR,Belarus,2006,51.02,Frágil,78.8,medio_alto,reservas,90.8,72.5,70.7,46.6,77.2,49.4,18.7,17.6,12.1,,0,0,1,1
 BLZ,Belize,2006,55.85,Crítico,71.3,medio_alto,divida;reservas,56.1,71.7,41.7,60.5,45.7,39.0,51.8,78.5,59.1,16.8,,0,0,
 BOL,Bolivia,2006,64.63,Moderado,79.6,medio_baixo,,52.0,86.4,86.0,87.2,44.6,53.1,19.1,58.8,63.4,0.0,0,0,0,0
-BRA,Brazil,2006,76.72,Forte,82.0,medio_alto,,69.8,89.2,68.6,90.3,53.9,60.7,44.5,100.0,92.8,24.5,,0,0,
+BRA,Brazil,2006,76.72,Forte,82.0,medio_alto,,69.8,89.2,68.6,90.3,53.9,60.7,44.5,100.0,92.8,24.5,0,0,0,0
 BRB,Barbados,2006,68.45,Moderado,67.9,alto,,70.8,64.6,61.3,24.9,67.3,89.5,92.6,64.4,94.9,49.2,0,0,0,0
 BRN,Brunei Darussalam,2006,73.32,Moderado,68.0,alto,,71.8,60.9,100.0,50.8,76.6,90.6,79.1,100.0,33.3,,0,0,0,0
 BTN,Bhutan,2006,56.58,Intermédio,75.7,medio_baixo,divida,63.7,66.0,73.3,60.1,33.0,61.0,61.4,93.4,9.8,28.6,0,0,0,0
@@ -395,7 +395,7 @@ BIH,Bosnia and Herzegovina,2007,63.24,Moderado,79.5,medio_alto,risco_bancario,83
 BLR,Belarus,2007,49.77,Frágil,79.7,medio_alto,reservas,96.2,46.2,70.7,41.9,79.1,53.1,18.8,20.6,12.1,,0,0,1,1
 BLZ,Belize,2007,57.94,Crítico,71.0,medio_alto,divida;reservas;servico_divida,61.8,71.7,59.3,54.0,47.8,32.5,49.6,84.1,60.1,22.8,,0,0,
 BOL,Bolivia,2007,66.26,Moderado,79.6,medio_baixo,,51.5,66.4,100.0,93.1,44.7,55.1,17.2,61.0,62.4,0.0,0,0,0,0
-BRA,Brazil,2007,78.72,Forte,82.0,medio_alto,risco_bancario,77.8,91.9,74.5,90.3,56.2,63.1,40.7,100.0,92.7,33.9,,0,0,
+BRA,Brazil,2007,78.72,Forte,82.0,medio_alto,risco_bancario,77.8,91.9,74.5,90.3,56.2,63.1,40.7,100.0,92.7,33.9,0,0,0,0
 BRB,Barbados,2007,71.66,Moderado,68.4,alto,,53.2,89.0,59.6,48.5,71.7,76.8,97.5,69.6,94.9,23.3,0,0,0,0
 BRN,Brunei Darussalam,2007,69.94,Moderado,68.0,alto,,41.0,81.5,100.0,50.8,75.6,78.3,81.3,100.0,32.8,,0,0,0,0
 BTN,Bhutan,2007,61.33,Intermédio,75.7,medio_baixo,divida,64.3,63.0,73.3,80.4,39.4,62.1,57.4,96.3,13.8,30.0,0,0,0,0
@@ -581,7 +581,7 @@ BIH,Bosnia and Herzegovina,2008,56.4,Moderado,81.6,medio_alto,risco_bancario,83.
 BLR,Belarus,2008,50.15,Frágil,79.7,medio_alto,reservas,92.5,40.7,70.7,41.4,80.2,56.1,22.1,26.7,12.5,,0,0,1,1
 BLZ,Belize,2008,57.78,Intermédio,72.0,medio_alto,reservas,40.6,71.2,66.4,55.9,50.0,30.2,51.0,88.5,60.4,29.3,,0,0,
 BOL,Bolivia,2008,67.34,Moderado,80.7,medio_baixo,,57.7,64.8,100.0,95.0,46.1,56.8,15.0,64.4,60.2,0.0,0,0,0,0
-BRA,Brazil,2008,80.2,Forte,83.0,medio_alto,risco_bancario,84.3,79.2,76.2,88.9,61.0,70.4,46.3,100.0,98.3,42.3,,0,0,
+BRA,Brazil,2008,80.2,Forte,83.0,medio_alto,risco_bancario,84.3,79.2,76.2,88.9,61.0,70.4,46.3,100.0,98.3,42.3,0,0,0,0
 BRB,Barbados,2008,68.27,Moderado,68.4,alto,,50.1,50.2,54.2,39.0,72.3,87.0,100.0,69.1,95.6,35.1,0,0,0,0
 BRN,Brunei Darussalam,2008,69.92,Intermédio,68.0,alto,reservas,44.6,61.0,100.0,50.8,81.9,78.1,80.5,100.0,31.6,4.8,0,0,0,0
 BTN,Bhutan,2008,60.36,Moderado,75.7,medio_baixo,,64.5,64.2,77.0,50.9,41.6,59.5,56.3,100.0,38.6,51.4,0,0,0,0

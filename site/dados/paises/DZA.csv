@@ -105,6 +105,7 @@ DZA,Argélia,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.5371,2
 DZA,Argélia,populacao_urbana,População a viver em cidades (%),75.8187,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 DZA,Argélia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),44.788,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 DZA,Argélia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),473.228,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+DZA,Argélia,spi,Qualidade das estatísticas oficiais (pontos em 100),55.2375,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 DZA,Argélia,renovaveis,Energia renovável (% do consumo final),0.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 DZA,Argélia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",1.0481,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 DZA,Argélia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),30.511,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

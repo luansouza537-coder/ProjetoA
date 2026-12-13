@@ -1,12 +1,12 @@
-# Macao SAR, China — Análise de país (método v7.9)
+# Macao SAR, China — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 70,7/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v8.0 · Classificação: Moderado · Score: 71,1/100 · Fit share: 59% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 58% < 65%)
-- Limites extremos: mínimo 49,1 · máximo 80,0 (informativos)
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 59% < 65%)
+- Limites extremos: mínimo 50,1 · máximo 79,9 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 98,1 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 98,1 | 56% | `████████████████████` |
 | D Setor Externo | 16,0% | 100,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 52% | `████████████████████` |
 | E Trabalho e Social | 16,0% | 96,4 | ×1,00 — série de 5 anos em 6/26 indicadores — ×1,00 declarado | 93,5 | 47% ⚠ Parcial | `███████████████████░` |
-| F1 Capacidade Estatal | 7,0% | 97,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 97,6 | 67% | `████████████████████` |
+| F1 Capacidade Estatal | 7,0% | 97,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 97,6 | 82% | `████████████████████` |
 | F2 Governação e Estado de direito | 7,0% | 89,1 | ×1,00 — estável (-1,7 pontos) | 89,1 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 28,7 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 28,7 | 90% | `██████░░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 84,31 | 2025 | Derivado (método) | 92,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 84,31 | 2025 | Derivado (método) | 92,9 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

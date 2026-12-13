@@ -111,6 +111,7 @@ BRA,Brasil,populacao_urbana,População a viver em cidades (%),88.1773,2025,cont
 BRA,Brasil,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),71.049,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 BRA,Brasil,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1314.417,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 BRA,Brasil,salario_minimo,Salário mínimo nacional (dólares PPP por mês),559.319,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+BRA,Brasil,spi,Qualidade das estatísticas oficiais (pontos em 100),82.3083,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 BRA,Brasil,renovaveis,Energia renovável (% do consumo final),46.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 BRA,Brasil,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",58.1464,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 BRA,Brasil,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),59.5,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

@@ -12,18 +12,18 @@ AUC = probabilidade de um país-ano sem crise ter score mais alto do que um com 
 
 | Crise nos 3 anos seguintes | Anos *t* | Obs. | Com crise | Taxa base | AUC do score | IC 95% |
 |---|---|---|---|---|---|---|
-| Default soberano | 2005–2021 | 2832 | 109 | 3,8% | **0,75** | 0,69–0,80 |
+| Default soberano | 2005–2021 | 2835 | 108 | 3,8% | **0,75** | 0,70–0,80 |
 | Crise cambial | 2005–2021 | 3054 | 142 | 4,6% | **0,71** | 0,66–0,76 |
-| Default ou cambial | 2005–2021 | 2733 | 185 | 6,8% | **0,71** | 0,67–0,76 |
+| Default ou cambial | 2005–2021 | 2736 | 184 | 6,7% | **0,72** | 0,67–0,76 |
 | Crise bancária | 2005–2014 | 1794 | 85 | 4,7% | **0,24** | 0,20–0,29 |
 
 **Por período** (calibrar com o 1.º, confirmar com o 2.º):
 
 | Crise | AUC 2005–2014 | AUC 2015–2021 |
 |---|---|---|
-| Default soberano | 0,77 (52 crises) | 0,72 (57 crises) |
+| Default soberano | 0,78 (51 crises) | 0,72 (57 crises) |
 | Crise cambial | 0,62 (81 crises) | 0,83 (61 crises) |
-| Default ou cambial | 0,66 (101 crises) | 0,77 (84 crises) |
+| Default ou cambial | 0,67 (100 crises) | 0,77 (84 crises) |
 
 ## 2. Taxa de crise por classe
 
@@ -31,9 +31,9 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 
 | Classe | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|
-| Forte | 0,0% (0/502) | 0,8% (4/506) | 0,8% (4/502) | 15,5% (40/258) |
+| Forte | 0,0% (0/505) | 0,8% (4/506) | 0,8% (4/505) | 15,5% (40/258) |
 | Moderado | 2,6% (29/1113) | 2,9% (34/1162) | 5,5% (60/1097) | 4,8% (34/712) |
-| Intermédio | 3,7% (32/860) | 4,0% (38/939) | 6,4% (53/822) | 1,3% (8/594) |
+| Intermédio | 3,6% (31/860) | 4,0% (38/939) | 6,3% (52/822) | 1,3% (8/594) |
 | Frágil | 11,4% (32/280) | 11,7% (42/360) | 18,8% (48/255) | 1,5% (3/196) |
 | Crítico | 20,8% (16/77) | 27,6% (24/87) | 35,1% (20/57) | 0,0% (0/34) |
 
@@ -54,13 +54,13 @@ A nota não antecipa as crises bancárias. O índice de risco bancário (`pipeli
 
 | Veto | País-anos acionado | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|---|
-| credito_rapido | 262 | 2,8% vs 4,0% | 2,3% vs 4,9% | 5,2% vs 6,9% | 18,0% vs 3,6% |
-| divida | 511 | 8,8% vs 3,0% | 7,5% vs 4,2% | 11,0% vs 6,1% | 0,0% vs 5,2% |
-| emp | 49 | 5,6% vs 3,8% | 10,0% vs 4,6% | 7,1% vs 6,8% | 0,0% vs 4,8% |
-| inflacao | 87 | 12,5% vs 3,7% | 41,5% vs 4,1% | 43,5% vs 6,5% | 0,0% vs 4,8% |
-| reservas | 207 | 9,2% vs 3,6% | 23,3% vs 3,5% | 23,0% vs 6,0% | 0,8% vs 5,0% |
-| risco_bancario | 264 | 3,2% vs 3,9% | 3,8% vs 4,7% | 7,2% vs 6,7% | 18,8% vs 3,2% |
-| servico_divida | 84 | 10,8% vs 3,7% | 7,2% vs 4,6% | 16,1% vs 6,6% | 11,5% vs 4,6% |
+| credito_rapido | 262 | 2,8% vs 3,9% | 2,3% vs 4,9% | 5,2% vs 6,9% | 18,0% vs 3,6% |
+| divida | 511 | 8,8% vs 3,0% | 7,5% vs 4,2% | 11,0% vs 6,0% | 0,0% vs 5,2% |
+| emp | 49 | 5,6% vs 3,8% | 10,0% vs 4,6% | 7,1% vs 6,7% | 0,0% vs 4,8% |
+| inflacao | 87 | 12,5% vs 3,7% | 41,5% vs 4,1% | 43,5% vs 6,4% | 0,0% vs 4,8% |
+| reservas | 207 | 9,2% vs 3,5% | 23,3% vs 3,5% | 23,0% vs 5,9% | 0,8% vs 5,0% |
+| risco_bancario | 264 | 3,1% vs 3,9% | 3,8% vs 4,7% | 7,1% vs 6,7% | 18,8% vs 3,2% |
+| servico_divida | 84 | 9,2% vs 3,7% | 7,2% vs 4,6% | 14,3% vs 6,6% | 11,5% vs 4,6% |
 
 *Taxa com o veto acionado vs taxa sem ele.*
 
@@ -73,12 +73,12 @@ AUC de cada bloco sozinho (só país-anos com o bloco calculado). Um bloco perto
 | A | 0,68 | 0,60 | 0,63 | 0,31 |
 | B | 0,66 | 0,75 | 0,68 | 0,40 |
 | C | 0,68 | 0,63 | 0,61 | 0,30 |
-| D | 0,67 | 0,56 | 0,59 | 0,55 |
+| D | 0,67 | 0,56 | 0,60 | 0,55 |
 | E | 0,61 | 0,63 | 0,61 | 0,17 |
 | F1 | 0,66 | 0,65 | 0,65 | 0,25 |
-| F2 | 0,71 | 0,75 | 0,74 | 0,27 |
-| G | 0,47 | 0,42 | 0,44 | 0,75 |
-| H | 0,61 | 0,68 | 0,65 | 0,20 |
+| F2 | 0,72 | 0,75 | 0,74 | 0,27 |
+| G | 0,48 | 0,42 | 0,44 | 0,75 |
+| H | 0,61 | 0,68 | 0,66 | 0,20 |
 | Fit share | 0,47 | 0,42 | 0,45 | 0,49 |
 
 ## 4. Por grupo de rendimento (default ou cambial)
@@ -86,7 +86,7 @@ AUC de cada bloco sozinho (só país-anos com o bloco calculado). Um bloco perto
 | Grupo | Obs. | Com crise | AUC |
 |---|---|---|---|
 | alto | 1033 | 23 | 0,81 |
-| medio alto | 802 | 79 | 0,61 |
+| medio alto | 805 | 78 | 0,62 |
 | medio baixo | 635 | 42 | 0,69 |
 | baixo | 263 | 41 | 0,58 |
 

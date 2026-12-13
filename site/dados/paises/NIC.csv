@@ -104,6 +104,7 @@ NIC,Nicarágua,ied_entradas,Investimento estrangeiro que entra (% do PIB),6.7567
 NIC,Nicarágua,populacao_urbana,População a viver em cidades (%),59.4436,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 NIC,Nicarágua,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),69.044,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 NIC,Nicarágua,salario_minimo,Salário mínimo nacional (dólares PPP por mês),564.997,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+NIC,Nicarágua,spi,Qualidade das estatísticas oficiais (pontos em 100),55.8038,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 NIC,Nicarágua,renovaveis,Energia renovável (% do consumo final),50.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 NIC,Nicarágua,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",44.2883,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 NIC,Nicarágua,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),47.154,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

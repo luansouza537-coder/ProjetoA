@@ -100,6 +100,7 @@ NAM,Namíbia,exportacoes,Exportações de bens e serviços (% do PIB),44.6768,20
 NAM,Namíbia,ied_entradas,Investimento estrangeiro que entra (% do PIB),9.5957,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 NAM,Namíbia,populacao_urbana,População a viver em cidades (%),50.8667,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 NAM,Namíbia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),60.057,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+NAM,Namíbia,spi,Qualidade das estatísticas oficiais (pontos em 100),55.6642,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 NAM,Namíbia,renovaveis,Energia renovável (% do consumo final),30.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 NAM,Namíbia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",62.1226,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 NAM,Namíbia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),47.101,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

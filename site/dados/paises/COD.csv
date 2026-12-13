@@ -107,6 +107,7 @@ COD,Congo (Rep. Dem.),ied_entradas,Investimento estrangeiro que entra (% do PIB)
 COD,Congo (Rep. Dem.),populacao_urbana,População a viver em cidades (%),45.1136,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 COD,Congo (Rep. Dem.),participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),64.587,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 COD,Congo (Rep. Dem.),salario_minimo,Salário mínimo nacional (dólares PPP por mês),198.093,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+COD,Congo (Rep. Dem.),spi,Qualidade das estatísticas oficiais (pontos em 100),46.2812,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 COD,Congo (Rep. Dem.),renovaveis,Energia renovável (% do consumo final),96.3,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 COD,Congo (Rep. Dem.),materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",78.0111,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 COD,Congo (Rep. Dem.),parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),37.744,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

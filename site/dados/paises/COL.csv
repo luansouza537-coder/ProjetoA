@@ -111,6 +111,7 @@ COL,Colômbia,populacao_urbana,População a viver em cidades (%),78.7828,2025,c
 COL,Colômbia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),69.096,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 COL,Colômbia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1214.377,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 COL,Colômbia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),842.955,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+COL,Colômbia,spi,Qualidade das estatísticas oficiais (pontos em 100),83.4383,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 COL,Colômbia,renovaveis,Energia renovável (% do consumo final),29.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 COL,Colômbia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",33.7507,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 COL,Colômbia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),50.537,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

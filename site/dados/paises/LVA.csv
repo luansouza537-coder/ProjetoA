@@ -101,6 +101,7 @@ LVA,Letónia,populacao_urbana,População a viver em cidades (%),68.6326,2025,co
 LVA,Letónia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),76.585,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 LVA,Letónia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4206.382,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 LVA,Letónia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1340.276,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+LVA,Letónia,spi,Qualidade das estatísticas oficiais (pontos em 100),88.0812,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 LVA,Letónia,renovaveis,Energia renovável (% do consumo final),44.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 LVA,Letónia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",33.6532,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 LVA,Letónia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),66.504,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

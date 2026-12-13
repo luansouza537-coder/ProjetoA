@@ -104,6 +104,7 @@ KHM,Camboja,ied_entradas,Investimento estrangeiro que entra (% do PIB),9.9478,20
 KHM,Camboja,populacao_urbana,População a viver em cidades (%),41.1056,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 KHM,Camboja,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),86.142,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 KHM,Camboja,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),804.866,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+KHM,Camboja,spi,Qualidade das estatísticas oficiais (pontos em 100),63.0138,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 KHM,Camboja,renovaveis,Energia renovável (% do consumo final),52.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 KHM,Camboja,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",20.1974,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 KHM,Camboja,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),46.225,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

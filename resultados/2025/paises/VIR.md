@@ -1,11 +1,11 @@
-# Virgin Islands (U.S.) — Análise de país (método v7.9)
+# Virgin Islands (U.S.) — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 73,5/100 · Fit share: 27% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
+**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 74,2/100 · Fit share: 28% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 73,5. Cenário pessimista: 27,8. Cenário optimista: 90,7.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 74,2. Cenário pessimista: 28,5. Cenário optimista: 90,4.
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, 
 | C Fiscal | 13,0% | 73,4 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 55,2 | 11% ⚠ Parcial | `███████████░░░░░░░░░` |
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/10 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | E Trabalho e Social | 16,0% | 67,2 | ×1,00 — série de 5 anos em 4/26 indicadores — ×1,00 declarado | 63,6 | 39% ⚠ Parcial | `█████████████░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 78,8 | ×1,00 — série de 5 anos em 4/13 indicadores — ×1,00 declarado | 69,3 | 33% ⚠ Parcial | `██████████████░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 78,8 | ×1,00 — série de 5 anos em 4/12 indicadores — ×1,00 declarado | 77,9 | 48% ⚠ Parcial | `████████████████░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 80,6 | ×1,00 — estável (-2,3 pontos) | 80,6 | 90% | `████████████████░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 91,2 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 91,2 | 90% | `██████████████████░░` |
@@ -130,8 +130,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 63,73 | 2025 | Derivado (método) | 67,2 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 63,73 | 2025 | Derivado (método) | 67,2 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 99,47 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 99,26 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

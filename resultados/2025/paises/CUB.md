@@ -1,11 +1,11 @@
-# Cuba — Análise de país (método v7.9)
+# Cuba — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 31,7/100 · Fit share: 43% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 32,3/100 · Fit share: 44% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F2, G, H)). Cenário central: 31,7. Cenário pessimista: 16,3. Cenário optimista: 67,5.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 32,3. Cenário pessimista: 16,6. Cenário optimista: 66,8.
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E
 | C Fiscal | 13,0% | 67,8 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 54,0 | 11% ⚠ Parcial | `███████████░░░░░░░░░` |
 | D Setor Externo | 16,0% | 0,0 | ×1,00 — série de 5 anos em 2/11 indicadores — ×1,00 declarado | 0,0 | 13% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 72,0 | ×1,00 — estável (-4,6 pontos) | 72,0 | 76% | `██████████████░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 60,3 | ×1,00 — estável (+1,5 pontos) | 59,6 | 47% ⚠ Parcial | `████████████░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 60,3 | ×1,00 — estável (+1,5 pontos) | 60,3 | 62% | `████████████░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 22,1 | ×0,95 — deteriorando (-14,2 pontos) | 21,0 | 100% | `████░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 5,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 5,6 | 70% | `█░░░░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 6,7 | ×1,00 — estável (-0,4 pontos) | 6,7 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -130,8 +130,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 33,33 | 2025 | Derivado (método) | 29,2 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 33,33 | 2025 | Derivado (método) | 29,2 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 95,15 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 94,77 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

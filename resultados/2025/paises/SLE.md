@@ -1,12 +1,12 @@
-# Sierra Leone — Análise de país (método v7.9)
+# Sierra Leone — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Crítico (2+ vetos) · Score: 42,1/100 · Fit share: 76% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v8.0 · Classificação: Crítico (2+ vetos) · Score: 41,7/100 · Fit share: 77% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 35)
-- Limites extremos: mínimo 35,2 · máximo 51,3 (informativos)
+- Limites extremos: mínimo 34,9 · máximo 51,0 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 34,1 | ×0,95 — deteriorando (-10,1 pontos) | 32,4 | 75% | `██████░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 32,7 | ×1,00 — estável (-3,4 pontos) | 32,7 | 83% | `███████░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 38,2 | ×1,05 — melhorando (+8,2 pontos) | 40,2 | 78% | `████████░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 47,5 | ×1,05 — melhorando (+16,9 pontos) | 49,9 | 87% | `██████████░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 42,6 | ×1,05 — melhorando (+16,3 pontos) | 44,7 | 87% | `█████████░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 18,5 | ×1,00 — estável (-4,1 pontos) | 18,5 | 100% | `████░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 50,7 | ×1,00 — estável (-4,1 pontos) | 50,7 | 90% | `██████████░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 59,94 | 2024 | Derivado (substituição) | 33,1 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 12,75 | 2025 | Derivado (método) | 3,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 12,75 | 2025 | Derivado (método) | 3,4 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 68,08 | 2024 | Observado | 51,7 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 24,91 | 2024 | Observado | 0,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

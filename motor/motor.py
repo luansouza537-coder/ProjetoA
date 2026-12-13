@@ -319,6 +319,8 @@ def fit_share(blocos: list[Bloco], cfg: dict, grupo: str) -> tuple[float, bool]:
                     continue
                 tot += f.peso_global
                 p = pen["excluido"] if f.estado == "excluido" else pen[f.tipo]
+                if f.tipo == "substituicao" and f.id in (cfg.get("substitutos_equivalentes") or []):
+                    p = pen.get("equivalente", 0.0)     # v8.0: substituto que mede o mesmo (só muda a unidade ou a fonte)
                 perda += f.peso_global * p
                 if f.estado == "ok" and f.tipo in cfg["fit_share"]["bonus_incerteza_tipos"]:
                     bonus = True

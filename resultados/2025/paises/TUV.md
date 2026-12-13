@@ -1,12 +1,12 @@
-# Tuvalu — Análise de país (método v7.9)
+# Tuvalu — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 68,8/100 · Fit share: 52% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 69,3/100 · Fit share: 53% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 52% < 65%)
-- Limites extremos: mínimo 43,1 · máximo 82,9 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 53% < 65%)
+- Limites extremos: mínimo 43,4 · máximo 83,3 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 75% | `████████████████████` |
 | D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 2/10 indicadores — ×1,00 declarado | 68,8 | 19% ⚠ Parcial | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 64,6 | ×1,00 — série de 5 anos em 9/26 indicadores — ×1,00 declarado | 64,6 | 68% | `█████████████░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 56,1 | ×1,00 — série de 5 anos em 6/13 indicadores — ×1,00 declarado | 56,1 | 58% | `███████████░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 60,9 | ×1,05 — melhorando (+32,4 pontos) | 63,9 | 58% | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 80,8 | ×1,05 — melhorando (+10,1 pontos) | 84,9 | 90% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 54,3 | ×1,05 — melhorando (+5,0 pontos) | 57,1 | 85% | `███████████░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 43,4 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 43,4 | 90% | `█████████░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 43,02 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 26,47 | 2025 | Derivado (método) | 20,6 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 26,47 | 2025 | Derivado (método) | 20,6 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 98,74 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 89,67 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

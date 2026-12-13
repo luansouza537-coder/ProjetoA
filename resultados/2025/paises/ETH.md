@@ -1,12 +1,12 @@
-# Ethiopia — Análise de país (método v7.9)
+# Ethiopia — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Crítico (2+ vetos) · Score: 42,5/100 · Fit share: 77% · Vetos: 2 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v8.0 · Classificação: Crítico (2+ vetos) · Score: 42,1/100 · Fit share: 78% · Vetos: 2 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 35,7 · máximo 52,2 (informativos)
+- Limites extremos: mínimo 35,4 · máximo 51,8 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 45,5 | ×1,05 — melhorando (+16,6 pontos) | 47,7 | 85% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 66,8 | ×1,05 — melhorando (+23,8 pontos) | 70,2 | 100% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 39,9 | ×1,00 — estável (+2,8 pontos) | 39,9 | 78% | `████████░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 37,0 | ×1,05 — melhorando (+5,9 pontos) | 38,8 | 77% | `████████░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 33,3 | ×1,00 — estável (+1,2 pontos) | 33,3 | 77% | `███████░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 17,8 | ×1,00 — estável (+1,1 pontos) | 17,8 | 100% | `████░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 12,0 | ×1,00 — estável (+3,1 pontos) | 12,0 | 90% | `██░░░░░░░░░░░░░░░░░░` |
@@ -133,8 +133,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 61,75 | 2024 | Derivado (substituição) | 39,2 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 25,49 | 2025 | Derivado (método) | 19,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 25,49 | 2025 | Derivado (método) | 19,4 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 55,60 | 2024 | Observado | 16,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 10,36 | 2024 | Observado | 0,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

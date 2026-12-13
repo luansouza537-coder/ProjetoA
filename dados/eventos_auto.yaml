@@ -2829,8 +2829,8 @@ BRA:
   2006:
     conflito: nenhum
     crise_bancaria: false
-    default: default
-    nota_default: atrasados ao FMI
+    default: nenhum
+    nota_default: 'A REVER: atrasos ao FMI de 0.004% do PIB (BoC–BoE), abaixo de 0.05%; sem veto automático'
   2007:
     conflito: nenhum
     crise_bancaria: false

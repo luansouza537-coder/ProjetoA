@@ -103,6 +103,7 @@ TUN,Tunísia,populacao_urbana,População a viver em cidades (%),70.7029,2025,co
 TUN,Tunísia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),51.067,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 TUN,Tunísia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),901.806,2019,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 TUN,Tunísia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),513.354,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+TUN,Tunísia,spi,Qualidade das estatísticas oficiais (pontos em 100),75.4575,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 TUN,Tunísia,renovaveis,Energia renovável (% do consumo final),11.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 TUN,Tunísia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",16.5037,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 TUN,Tunísia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),49.161,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

@@ -107,6 +107,7 @@ KGZ,Quirguistão,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.83
 KGZ,Quirguistão,populacao_urbana,População a viver em cidades (%),34.7464,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 KGZ,Quirguistão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),61.075,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 KGZ,Quirguistão,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1079.341,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+KGZ,Quirguistão,spi,Qualidade das estatísticas oficiais (pontos em 100),79.1479,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 KGZ,Quirguistão,renovaveis,Energia renovável (% do consumo final),27.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 KGZ,Quirguistão,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",31.1286,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 KGZ,Quirguistão,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),32.396,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

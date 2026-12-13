@@ -26,7 +26,7 @@ from .montar import calcular_finais, montar_ano
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CACHE = RAIZ / "cache"
-CONFIG_PADRAO = "v7.9.yaml"          # versão oficial do método usada por omissão
+CONFIG_PADRAO = "v8.0.yaml"          # versão oficial do método usada por omissão
 
 
 def carregar_fontes() -> dict:
@@ -247,9 +247,12 @@ def validar(ano: int) -> int:
     return 1 if novas else 0
 
 
-def backtest(de: int, ate: int, config: str, horizonte: int):
+def backtest(de: int, ate: int, config: str, horizonte: int, pesos: str | None = None):
     from . import backtest as bt
     cfg = carregar_config(config)
+    if pesos:                                            # sensibilidade: outro esquema de pesos das áreas
+        from .sensibilidade import aplicar
+        cfg = aplicar(cfg, pesos)
     cfg["monte_carlo"]["ativo"] = False                 # só o score central interessa aqui (e é muito mais rápido)
     fontes, paises, brutos = _carregar()
     isos = {p["iso3"] for p in paises}
@@ -284,6 +287,8 @@ def main(argv=None):
     t.add_argument("--ate", type=int, default=2021)
     t.add_argument("--horizonte", type=int, default=3)
     t.add_argument("--config", default=str(RAIZ / "config" / CONFIG_PADRAO))
+    t.add_argument("--pesos", choices=["iguais", "economico", "social", "institucional"],
+                   help="testar outro esquema de pesos das áreas (página «E se os pesos fossem outros?»)")
     k = sub.add_parser("cobertura", help="relatório de cobertura dos dados (depois de `correr`)")
     k.add_argument("--ano", type=int, required=True)
     k.add_argument("--config", default=str(RAIZ / "config" / CONFIG_PADRAO))
@@ -310,7 +315,7 @@ def main(argv=None):
             print(f"Histórico em {calcular_historico(RAIZ, range(2005, ano + 1), cfg_hist)}")
         print(f"Site em {gerar(RAIZ, ano)}")
     elif a.cmd == "backtest":
-        backtest(a.de, a.ate, a.config, a.horizonte)
+        backtest(a.de, a.ate, a.config, a.horizonte, a.pesos)
     elif a.cmd == "validar":
         return validar(a.ano)
     elif a.cmd == "eventos":

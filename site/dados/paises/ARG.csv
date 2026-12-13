@@ -110,6 +110,7 @@ ARG,Argentina,populacao_urbana,População a viver em cidades (%),92.3519,2025,c
 ARG,Argentina,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),70.691,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 ARG,Argentina,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1522.602,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 ARG,Argentina,salario_minimo,Salário mínimo nacional (dólares PPP por mês),567.883,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+ARG,Argentina,spi,Qualidade das estatísticas oficiais (pontos em 100),80.3908,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 ARG,Argentina,renovaveis,Energia renovável (% do consumo final),9.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 ARG,Argentina,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",50.791,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 ARG,Argentina,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),50.188,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

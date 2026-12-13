@@ -104,6 +104,7 @@ BOL,Bolívia,populacao_urbana,População a viver em cidades (%),71.5631,2025,co
 BOL,Bolívia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),80.465,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 BOL,Bolívia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1181.678,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 BOL,Bolívia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1077.87,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+BOL,Bolívia,spi,Qualidade das estatísticas oficiais (pontos em 100),70.2321,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 BOL,Bolívia,renovaveis,Energia renovável (% do consumo final),12.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 BOL,Bolívia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",67.759,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 BOL,Bolívia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),55.381,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

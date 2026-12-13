@@ -105,6 +105,7 @@ LBN,Líbano,populacao_urbana,População a viver em cidades (%),90.9602,2025,con
 LBN,Líbano,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),48.033,2023,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 LBN,Líbano,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1571.45,2019,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 LBN,Líbano,salario_minimo,Salário mínimo nacional (dólares PPP por mês),343.519,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+LBN,Líbano,spi,Qualidade das estatísticas oficiais (pontos em 100),57.8137,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 LBN,Líbano,renovaveis,Energia renovável (% do consumo final),6.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 LBN,Líbano,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",28.9039,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 LBN,Líbano,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),43.973,2023,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

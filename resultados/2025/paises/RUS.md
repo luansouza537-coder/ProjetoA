@@ -1,12 +1,12 @@
-# Russian Federation — Análise de país (método v7.9)
+# Russian Federation — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Crítico (2+ vetos) · Score: 57,7/100 · Fit share: 80% · Vetos: 0 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v8.0 · Classificação: Crítico (2+ vetos) · Score: 56,8/100 · Fit share: 82% · Vetos: 0 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 49,2 · máximo 63,5 (informativos)
+- Limites extremos: mínimo 48,4 · máximo 62,7 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 81,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,1 | 94% | `████████████████░░░░` |
 | D Setor Externo | 16,0% | 81,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,2 | 74% | `████████████████░░░░` |
 | E Trabalho e Social | 16,0% | 84,5 | ×1,00 — estável (+3,2 pontos) | 84,5 | 79% | `█████████████████░░░` |
-| F1 Capacidade Estatal | 7,0% | 78,3 | ×1,05 — melhorando (+24,4 pontos) | 82,2 | 87% | `████████████████░░░░` |
+| F1 Capacidade Estatal | 7,0% | 65,9 | ×1,05 — melhorando (+28,0 pontos) | 69,2 | 87% | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 3,6 | ×0,95 — deteriorando (-16,3 pontos) | 3,5 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 19,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 19,5 | 85% | `████░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 1,9 | ×0,95 — deteriorando (-8,4 pontos) | 1,8 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -133,8 +133,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 81,50 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 30,39 | 2025 | Derivado (método) | 25,5 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 30,39 | 2025 | Derivado (método) | 25,5 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 96,90 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 92,22 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

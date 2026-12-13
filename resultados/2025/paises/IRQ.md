@@ -1,12 +1,12 @@
-# Iraq — Análise de país (método v7.9)
+# Iraq — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Intermédio · Score: 46,5/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v8.0 · Classificação: Intermédio · Score: 46,4/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 40,8 · máximo 54,1 (informativos)
+- Limites extremos: mínimo 40,7 · máximo 54,0 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 61,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 61,8 | 94% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 70,0 | ×1,05 — melhorando (+6,6 pontos) | 73,4 | 100% | `███████████████░░░░░` |
 | E Trabalho e Social | 16,0% | 45,0 | ×1,05 — melhorando (+6,4 pontos) | 47,2 | 76% | `█████████░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 46,8 | ×1,05 — melhorando (+22,5 pontos) | 49,1 | 77% | `██████████░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 44,8 | ×1,05 — melhorando (+24,8 pontos) | 47,0 | 77% | `█████████░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 2,8 | ×1,00 — estável (+3,2 pontos) | 2,8 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 70,3 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 70,3 | 85% | `██████████████░░░░░░` |
 | H Liberdades e direitos | 12,0% | 8,0 | ×1,00 — estável (+3,8 pontos) | 8,0 | 90% | `██░░░░░░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 53,98 | 2024 | Derivado (substituição) | 13,3 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 12,25 | 2025 | Derivado (método) | 2,8 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 12,25 | 2025 | Derivado (método) | 2,8 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 98,41 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 98,50 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

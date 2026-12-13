@@ -103,6 +103,7 @@ URY,Uruguai,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.2789,20
 URY,Uruguai,populacao_urbana,População a viver em cidades (%),95.6537,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 URY,Uruguai,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.511,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 URY,Uruguai,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1636.238,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+URY,Uruguai,spi,Qualidade das estatísticas oficiais (pontos em 100),80.1467,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 URY,Uruguai,renovaveis,Energia renovável (% do consumo final),57.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 URY,Uruguai,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",79.7581,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 URY,Uruguai,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),56.263,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

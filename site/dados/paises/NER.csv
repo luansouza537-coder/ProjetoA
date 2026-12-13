@@ -101,6 +101,7 @@ NER,Níger,populacao_urbana,População a viver em cidades (%),18.3741,2025,cont
 NER,Níger,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),80.446,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 NER,Níger,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),369.316,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 NER,Níger,salario_minimo,Salário mínimo nacional (dólares PPP por mês),195.785,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+NER,Níger,spi,Qualidade das estatísticas oficiais (pontos em 100),70.4654,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 NER,Níger,renovaveis,Energia renovável (% do consumo final),79.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 NER,Níger,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",4.3433,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 NER,Níger,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),27.758,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

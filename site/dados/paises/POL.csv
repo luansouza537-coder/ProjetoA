@@ -103,6 +103,7 @@ POL,Polónia,populacao_urbana,População a viver em cidades (%),60.0853,2025,co
 POL,Polónia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),75.019,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 POL,Polónia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4195.725,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 POL,Polónia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2261.581,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+POL,Polónia,spi,Qualidade das estatísticas oficiais (pontos em 100),91.1063,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 POL,Polónia,renovaveis,Energia renovável (% do consumo final),15.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 POL,Polónia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",19.7093,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 POL,Polónia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),49.592,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

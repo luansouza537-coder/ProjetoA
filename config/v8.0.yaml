@@ -1,0 +1,22 @@
+# v8.0 — auditoria dos substitutos e dos pesos (ver docs/alteracoes_v8.0.md).
+herda: v7.9.yaml
+versao: "8.0"
+
+# Substitutos «equivalentes»: medem o mesmo que o indicador do método, só mudam a unidade ou a fonte.
+# Deixam de baixar a cobertura dos dados. Os «aproximados» (medem uma coisa parecida) mantêm a penalização
+# de 0,25; os «não comparáveis» saem da nota.
+substitutos_equivalentes: [divida_externa, ituc, rsf]
+fit_share:
+  penalizacao:
+    equivalente: 0.0
+
+blocos:
+  F1:
+    indicadores:
+      capacidade_impl:
+        nome: "Eficácia do governo (WGI GE)"
+        sub:
+          # Não comparável: a qualidade das estatísticas (SPI) estava no lugar da avaliação das finanças
+          # públicas (PEFA). Retirada piora nada e melhora a previsão de crises (backtest v8.0); passa a contexto.
+          pefa: null
+          wgi_ge: {peso: 100}

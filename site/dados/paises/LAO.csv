@@ -99,6 +99,7 @@ LAO,Laos,populacao_urbana,População a viver em cidades (%),40.313,2025,context
 LAO,Laos,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),68.699,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 LAO,Laos,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),674.632,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 LAO,Laos,salario_minimo,Salário mínimo nacional (dólares PPP por mês),285.954,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+LAO,Laos,spi,Qualidade das estatísticas oficiais (pontos em 100),60.8413,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 LAO,Laos,renovaveis,Energia renovável (% do consumo final),49.2,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 LAO,Laos,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",53.7567,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 LAO,Laos,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),48.703,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

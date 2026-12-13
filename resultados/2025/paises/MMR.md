@@ -1,16 +1,16 @@
-# Myanmar — Análise de país (método v7.9)
+# Myanmar — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.9 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 43,7/100 · Fit share: 66% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
-- Não funcional: **Método: v7.9 · Classificação: Frágil (Estado não funcional) · Score: 43,7/100 · Fit share: 66% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+- Funcional: **Método: v8.0 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 43,1/100 · Fit share: 67% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+- Não funcional: **Método: v8.0 · Classificação: Frágil (Estado não funcional) · Score: 43,1/100 · Fit share: 67% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 32,0 · máximo 58,4 (informativos)
+- Limites extremos: mínimo 31,5 · máximo 57,9 (informativos)
 
 ## Scores por bloco
 
@@ -21,7 +21,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | C Fiscal | 13,0% | 46,9 | ×1,05 — melhorando (+22,4 pontos) | 49,2 | 75% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 99,5 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,5 | 68% | `████████████████████` |
 | E Trabalho e Social | 16,0% | 36,3 | ×0,95 — deteriorando (-6,4 pontos) | 34,5 | 76% | `███████░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 46,2 | ×1,00 — estável (+4,2 pontos) | 46,2 | 83% | `█████████░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 38,1 | ×1,00 — estável (+4,4 pontos) | 38,1 | 83% | `████████░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,2 | ×0,95 — deteriorando (-13,0 pontos) | 0,2 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 96,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,9 | 85% | `███████████████████░` |
 | H Liberdades e direitos | 12,0% | 0,0 | ×0,95 — deteriorando (-17,6 pontos) | 0,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -137,8 +137,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 64,52 | 2024 | Derivado (substituição) | 48,4 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 3,43 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 3,43 | 2025 | Derivado (método) | 0,0 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 85,69 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 74,18 | 2024 | Observado | 97,7 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

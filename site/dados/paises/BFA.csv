@@ -103,6 +103,7 @@ BFA,Burquina Faso,populacao_urbana,População a viver em cidades (%),28.9226,20
 BFA,Burquina Faso,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),71.219,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 BFA,Burquina Faso,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),639.375,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 BFA,Burquina Faso,salario_minimo,Salário mínimo nacional (dólares PPP por mês),225.578,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+BFA,Burquina Faso,spi,Qualidade das estatísticas oficiais (pontos em 100),76.3679,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 BFA,Burquina Faso,renovaveis,Energia renovável (% do consumo final),71.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 BFA,Burquina Faso,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",13.37,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 BFA,Burquina Faso,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),43.474,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

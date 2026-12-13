@@ -1,12 +1,12 @@
-# Marshall Islands — Análise de país (método v7.9)
+# Marshall Islands — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 66,9/100 · Fit share: 57% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 67,3/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 57% < 65%)
-- Limites extremos: mínimo 45,0 · máximo 79,5 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 58% < 65%)
+- Limites extremos: mínimo 45,3 · máximo 79,8 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 75% | `████████████████████` |
 | D Setor Externo | 16,0% | 68,5 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 62,5 | 34% ⚠ Parcial | `█████████████░░░░░░░` |
 | E Trabalho e Social | 16,0% | 61,4 | ×1,00 — série de 5 anos em 10/26 indicadores — ×1,00 declarado | 61,4 | 63% | `████████████░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 49,9 | ×1,05 — melhorando (+9,0 pontos) | 52,3 | 62% | `██████████░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 57,0 | ×1,05 — melhorando (+11,2 pontos) | 59,9 | 62% | `████████████░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 72,5 | ×1,05 — melhorando (+8,0 pontos) | 76,1 | 90% | `███████████████░░░░░` |
 | G Demografia e Migração | 10,0% | 67,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 67,4 | 85% | `█████████████░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 42,0 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 42,0 | 90% | `████████░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 43,54 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 34,80 | 2025 | Derivado (método) | 31,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 34,80 | 2025 | Derivado (método) | 31,0 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 87,44 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 78,96 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

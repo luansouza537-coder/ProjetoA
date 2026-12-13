@@ -101,6 +101,7 @@ TLS,Timor-Leste,populacao_urbana,População a viver em cidades (%),28.7864,2025
 TLS,Timor-Leste,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),67.375,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 TLS,Timor-Leste,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),578.152,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 TLS,Timor-Leste,salario_minimo,Salário mínimo nacional (dólares PPP por mês),252.348,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+TLS,Timor-Leste,spi,Qualidade das estatísticas oficiais (pontos em 100),60.5167,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 TLS,Timor-Leste,renovaveis,Energia renovável (% do consumo final),11.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 TLS,Timor-Leste,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",10.7682,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 TLS,Timor-Leste,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),31.095,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

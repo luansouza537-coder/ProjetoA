@@ -105,6 +105,7 @@ NOR,Noruega,ied_entradas,Investimento estrangeiro que entra (% do PIB),-1.3338,2
 NOR,Noruega,populacao_urbana,População a viver em cidades (%),83.5706,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 NOR,Noruega,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),80.278,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 NOR,Noruega,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),6693.801,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+NOR,Noruega,spi,Qualidade das estatísticas oficiais (pontos em 100),94.1433,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 NOR,Noruega,renovaveis,Energia renovável (% do consumo final),61.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 NOR,Noruega,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",17.0098,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 NOR,Noruega,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),45.928,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

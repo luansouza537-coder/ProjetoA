@@ -109,6 +109,7 @@ DOM,República Dominicana,populacao_urbana,População a viver em cidades (%),72
 DOM,República Dominicana,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),69.699,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 DOM,República Dominicana,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1263.086,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 DOM,República Dominicana,salario_minimo,Salário mínimo nacional (dólares PPP por mês),826.282,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+DOM,República Dominicana,spi,Qualidade das estatísticas oficiais (pontos em 100),75.2158,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 DOM,República Dominicana,renovaveis,Energia renovável (% do consumo final),14.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 DOM,República Dominicana,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",27.7073,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 DOM,República Dominicana,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),48.396,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

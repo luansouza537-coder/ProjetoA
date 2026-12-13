@@ -100,6 +100,7 @@ PNG,Papua-Nova Guiné,ied_entradas,Investimento estrangeiro que entra (% do PIB)
 PNG,Papua-Nova Guiné,populacao_urbana,População a viver em cidades (%),15.7797,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 PNG,Papua-Nova Guiné,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),52.892,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 PNG,Papua-Nova Guiné,salario_minimo,Salário mínimo nacional (dólares PPP por mês),268.009,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+PNG,Papua-Nova Guiné,spi,Qualidade das estatísticas oficiais (pontos em 100),43.6275,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 PNG,Papua-Nova Guiné,renovaveis,Energia renovável (% do consumo final),54.6,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 PNG,Papua-Nova Guiné,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",52.1619,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 PNG,Papua-Nova Guiné,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),32.566,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

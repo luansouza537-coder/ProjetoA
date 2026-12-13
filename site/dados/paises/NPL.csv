@@ -105,6 +105,7 @@ NPL,Nepal,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.0957,2025
 NPL,Nepal,populacao_urbana,População a viver em cidades (%),66.9994,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 NPL,Nepal,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),41.892,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 NPL,Nepal,salario_minimo,Salário mínimo nacional (dólares PPP por mês),490.283,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+NPL,Nepal,spi,Qualidade das estatísticas oficiais (pontos em 100),60.3679,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 NPL,Nepal,renovaveis,Energia renovável (% do consumo final),73.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 NPL,Nepal,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",52.4593,2022,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 NPL,Nepal,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),48.943,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

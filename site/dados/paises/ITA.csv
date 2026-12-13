@@ -100,6 +100,7 @@ ITA,Itália,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.0346,20
 ITA,Itália,populacao_urbana,População a viver em cidades (%),69.6809,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 ITA,Itália,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.604,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 ITA,Itália,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),5481.102,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+ITA,Itália,spi,Qualidade das estatísticas oficiais (pontos em 100),90.9313,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 ITA,Itália,renovaveis,Energia renovável (% do consumo final),17.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 ITA,Itália,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",14.3174,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 ITA,Itália,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),58.452,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

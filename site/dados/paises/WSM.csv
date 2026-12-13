@@ -100,6 +100,7 @@ WSM,Samoa,populacao_urbana,População a viver em cidades (%),17.5064,2025,conte
 WSM,Samoa,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),45.629,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 WSM,Samoa,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),896.934,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 WSM,Samoa,salario_minimo,Salário mínimo nacional (dólares PPP por mês),440.06,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+WSM,Samoa,spi,Qualidade das estatísticas oficiais (pontos em 100),62.8296,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 WSM,Samoa,renovaveis,Energia renovável (% do consumo final),35.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 WSM,Samoa,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",26.4586,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 WSM,Samoa,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),42.11,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

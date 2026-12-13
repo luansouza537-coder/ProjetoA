@@ -101,6 +101,7 @@ MDV,Maldivas,populacao_urbana,População a viver em cidades (%),42.5062,2025,co
 MDV,Maldivas,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.427,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 MDV,Maldivas,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1485.647,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 MDV,Maldivas,salario_minimo,Salário mínimo nacional (dólares PPP por mês),586.998,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+MDV,Maldivas,spi,Qualidade das estatísticas oficiais (pontos em 100),64.3742,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 MDV,Maldivas,renovaveis,Energia renovável (% do consumo final),1.2,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 MDV,Maldivas,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",99.712,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 MDV,Maldivas,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),42.682,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

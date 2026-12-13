@@ -57,7 +57,7 @@ def _serie_txt(s: dict) -> str:
     return f"{html.escape(nome)} <code>{html.escape(str(s.get('codigo', '')))}</code>"
 
 
-def fonte_txt(fid: str, fontes: dict, alternativas: list) -> str:
+def fonte_txt(fid: str, fontes: dict, alternativas: list, equivalentes: list = ()) -> str:
     spec = (fontes.get("indicadores") or {}).get(fid)
     if not spec:
         return '<span class="menor">ainda sem fonte automática — fica em falta em todos os países</span>'
@@ -67,7 +67,11 @@ def fonte_txt(fid: str, fontes: dict, alternativas: list) -> str:
     else:
         txt = _serie_txt(spec)
     if spec.get("tipo") in TIPO_TXT:
-        txt += f'<br><span class="menor">{TIPO_TXT[spec["tipo"]]}'
+        rot = TIPO_TXT[spec["tipo"]]
+        if spec["tipo"] == "substituicao":
+            rot = ("substituto equivalente (mede o mesmo; não baixa a cobertura)" if fid in equivalentes
+                   else "substituto aproximado (mede algo parecido; conta como dado menos fiável)")
+        txt += f'<br><span class="menor">{rot}'
         txt += f": {html.escape(spec['nota'])}</span>" if spec.get("nota") else "</span>"
     if "alternativa" in spec and fid in alternativas:
         txt += f'<br><span class="menor">recurso onde falta: {_serie_txt(spec["alternativa"])}</span>'
@@ -80,8 +84,23 @@ def _nome(fid: str, tecnico: str) -> str:
     return f"{html.escape(tecnico)}<br><span class=\"menor\"><code>{fid}</code></span>"
 
 
+def cobertura_maxima(cfg: dict, fontes: dict) -> float:
+    """Cobertura máxima possível (%): o peso total dos indicadores que têm fonte automática."""
+    tem = falta = 0.0
+    for bl in cfg["blocos"].values():
+        for lid, ln in bl["indicadores"].items():
+            for fid, f in (ln["sub"] if "sub" in ln else {lid: {**ln, "peso": 100}}).items():
+                w = bl["peso"] * ln["peso"] * f["peso"] / 1e4
+                if fid in (fontes.get("indicadores") or {}):
+                    tem += w
+                else:
+                    falta += w
+    return 100 * tem / (tem + falta)
+
+
 def tabela_indicadores(cfg: dict, fontes: dict) -> str:
     alternativas = cfg.get("usar_alternativas") or []
+    equivalentes = cfg.get("substitutos_equivalentes") or []
     janelas = cfg["janelas"]
     blocos = []
     total = 0
@@ -102,7 +121,7 @@ def tabela_indicadores(cfg: dict, fontes: dict) -> str:
                     f'<td class="num">{_x(round(p_area, 2))}%<br><span class="menor">{_x(round(p_total, 2))}% do total</span></td>'
                     f'<td>{escala_txt(f["escala"])}</td>'
                     f'<td class="num">{janelas.get(jan, "?")} anos<br><span class="menor">{JANELA_TXT.get(jan, jan)}</span></td>'
-                    f'<td>{fonte_txt(fid, fontes, alternativas)}</td></tr>')
+                    f'<td>{fonte_txt(fid, fontes, alternativas, equivalentes)}</td></tr>')
         nome = AREAS.get(bid, (bl["nome"],))[0]
         blocos.append(
             f'<h3 id="area-{bid}">{html.escape(nome)} — {_x(bl["peso"])}% da nota</h3>'
@@ -331,7 +350,7 @@ refazer a nota de qualquer país.</p>
 
 <h2>1. Áreas e pesos</h2>
 <p>{n_ind} indicadores em 9 áreas ({sem_fonte} ainda sem fonte automática, que ficam em falta em todos os países — é por
-isso que nenhum país tem dados para mais de 85% do que o método avalia). A nota geral é a média das áreas com estes pesos (uma área com poucos dados pesa
+isso que nenhum país tem dados para mais de {_x(int(cobertura_maxima(cfg, fontes)))}% do que o método avalia). A nota geral é a média das áreas com estes pesos (uma área com poucos dados pesa
 menos, em proporção aos dados que tem).</p>
 <div class="tabela"><table class="cmp"><thead><tr><th>Área</th><th class="num">Peso</th></tr></thead><tbody>{pesos}</tbody></table></div>
 

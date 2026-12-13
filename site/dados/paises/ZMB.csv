@@ -109,6 +109,7 @@ ZMB,Zâmbia,populacao_urbana,População a viver em cidades (%),45.9172,2025,con
 ZMB,Zâmbia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),62.247,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 ZMB,Zâmbia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),589.198,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 ZMB,Zâmbia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),171.81,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+ZMB,Zâmbia,spi,Qualidade das estatísticas oficiais (pontos em 100),64.1683,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 ZMB,Zâmbia,renovaveis,Energia renovável (% do consumo final),83.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 ZMB,Zâmbia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",82.162,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 ZMB,Zâmbia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),25.929,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

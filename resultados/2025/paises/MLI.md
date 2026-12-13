@@ -1,16 +1,16 @@
-# Mali — Análise de país (método v7.9)
+# Mali — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.9 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 50,3/100 · Fit share: 78% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
-- Não funcional: **Método: v7.9 · Classificação: Frágil (Estado não funcional) · Score: 50,3/100 · Fit share: 78% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+- Funcional: **Método: v8.0 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 49,6/100 · Fit share: 79% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+- Não funcional: **Método: v8.0 · Classificação: Frágil (Estado não funcional) · Score: 49,6/100 · Fit share: 79% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 42,3 · máximo 59,4 (informativos)
+- Limites extremos: mínimo 41,7 · máximo 58,8 (informativos)
 
 ## Scores por bloco
 
@@ -21,7 +21,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | C Fiscal | 13,0% | 73,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,0 | 85% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 94,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,4 | 82% | `███████████████████░` |
 | E Trabalho e Social | 16,0% | 31,0 | ×0,95 — deteriorando (-5,1 pontos) | 29,4 | 84% | `██████░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 49,6 | ×1,05 — melhorando (+20,6 pontos) | 52,1 | 77% | `██████████░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 39,3 | ×1,05 — melhorando (+17,4 pontos) | 41,3 | 77% | `████████░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 7,9 | ×0,95 — deteriorando (-5,1 pontos) | 7,5 | 100% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 12,8 | ×0,95 — deteriorando (-11,5 pontos) | 12,2 | 90% | `██░░░░░░░░░░░░░░░░░░` |
@@ -137,8 +137,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 66,51 | 2024 | Derivado (substituição) | 55,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 6,86 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 6,86 | 2025 | Derivado (método) | 0,0 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 86,36 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 47,76 | 2024 | Observado | 22,2 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

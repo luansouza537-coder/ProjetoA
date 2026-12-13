@@ -102,6 +102,7 @@ SLE,Serra Leoa,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.3719
 SLE,Serra Leoa,populacao_urbana,População a viver em cidades (%),45.9268,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 SLE,Serra Leoa,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),54.575,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 SLE,Serra Leoa,salario_minimo,Salário mínimo nacional (dólares PPP por mês),120.9,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+SLE,Serra Leoa,spi,Qualidade das estatísticas oficiais (pontos em 100),59.9417,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 SLE,Serra Leoa,renovaveis,Energia renovável (% do consumo final),71.6,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 SLE,Serra Leoa,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),36.842,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 SLE,Serra Leoa,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),88.1,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),

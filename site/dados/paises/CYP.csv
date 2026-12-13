@@ -101,6 +101,7 @@ CYP,Chipre,populacao_urbana,População a viver em cidades (%),66.695,2025,conte
 CYP,Chipre,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),79.264,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 CYP,Chipre,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4911.465,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 CYP,Chipre,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1688.474,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+CYP,Chipre,spi,Qualidade das estatísticas oficiais (pontos em 100),85.0571,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 CYP,Chipre,renovaveis,Energia renovável (% do consumo final),15.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 CYP,Chipre,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",19.3504,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 CYP,Chipre,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),48.85,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

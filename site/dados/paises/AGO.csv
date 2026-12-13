@@ -103,6 +103,7 @@ AGO,Angola,populacao_urbana,População a viver em cidades (%),71.4616,2025,cont
 AGO,Angola,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),75.71,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 AGO,Angola,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),359.487,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 AGO,Angola,salario_minimo,Salário mínimo nacional (dólares PPP por mês),224.946,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+AGO,Angola,spi,Qualidade das estatísticas oficiais (pontos em 100),58.1521,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 AGO,Angola,renovaveis,Energia renovável (% do consumo final),52.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 AGO,Angola,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",6.488,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 AGO,Angola,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),43.971,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

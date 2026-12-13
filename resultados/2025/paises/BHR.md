@@ -1,12 +1,12 @@
-# Bahrain — Análise de país (método v7.9)
+# Bahrain — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Crítico (2+ vetos) · Score: 60,4/100 · Fit share: 68% · Vetos: 2 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v8.0 · Classificação: Crítico (2+ vetos) · Score: 61,0/100 · Fit share: 69% · Vetos: 2 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 46,9 · máximo 70,8 (informativos)
+- Limites extremos: mínimo 47,3 · máximo 71,2 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 11,9 | ×0,95 — deteriorando (-5,6 pontos) | 11,3 | 94% | `██░░░░░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 69,8 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 68,3 | 46% ⚠ Parcial | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 83,2 | ×1,00 — estável (+3,7 pontos) | 83,2 | 77% | `█████████████████░░░` |
-| F1 Capacidade Estatal | 7,0% | 79,5 | ×1,05 — melhorando (+35,9 pontos) | 83,4 | 87% | `█████████████████░░░` |
+| F1 Capacidade Estatal | 7,0% | 90,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,1 | 87% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 60,1 | ×1,05 — melhorando (+12,8 pontos) | 63,1 | 100% | `█████████████░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 85% | `████████████████████` |
 | H Liberdades e direitos | 12,0% | 2,4 | ×1,00 — estável (+3,5 pontos) | 2,4 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 51,96 | 2024 | Derivado (substituição) | 6,5 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 66,18 | 2025 | Derivado (método) | 70,2 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 66,18 | 2025 | Derivado (método) | 70,2 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 99,92 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

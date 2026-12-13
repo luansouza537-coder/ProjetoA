@@ -109,6 +109,7 @@ TJK,Tajiquistão,populacao_urbana,População a viver em cidades (%),26.1648,202
 TJK,Tajiquistão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),40.392,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 TJK,Tajiquistão,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),459.982,2019,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 TJK,Tajiquistão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),251.823,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+TJK,Tajiquistão,spi,Qualidade das estatísticas oficiais (pontos em 100),63.8687,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 TJK,Tajiquistão,renovaveis,Energia renovável (% do consumo final),34.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 TJK,Tajiquistão,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",74.1723,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 TJK,Tajiquistão,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),18.995,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

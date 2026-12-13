@@ -1,12 +1,12 @@
-# Papua New Guinea — Análise de país (método v7.9)
+# Papua New Guinea — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Intermédio · Score: 52,2/100 · Fit share: 76% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Intermédio · Score: 52,4/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 35)
-- Limites extremos: mínimo 44,5 · máximo 60,8 (informativos)
+- Limites extremos: mínimo 44,7 · máximo 61,0 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 43,1 | ×1,05 — melhorando (+34,8 pontos) | 45,2 | 85% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 56,1 | ×1,05 — melhorando (+24,4 pontos) | 58,9 | 87% | `████████████░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 42,0 | ×1,00 — estável (+4,5 pontos) | 42,0 | 78% | `████████░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 28,6 | ×1,05 — melhorando (+12,2 pontos) | 30,1 | 77% | `██████░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 31,7 | ×1,05 — melhorando (+13,8 pontos) | 33,3 | 77% | `███████░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 24,6 | ×1,00 — estável (+0,9 pontos) | 24,6 | 100% | `█████░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 76,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 76,4 | 85% | `███████████████░░░░░` |
 | H Liberdades e direitos | 12,0% | 47,3 | ×1,00 — estável (+1,2 pontos) | 47,3 | 90% | `█████████░░░░░░░░░░░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 43,63 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 23,04 | 2025 | Derivado (método) | 16,3 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 23,04 | 2025 | Derivado (método) | 16,3 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 53,30 | 2024 | Observado | 9,4 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 23,57 | 2024 | Observado | 0,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |

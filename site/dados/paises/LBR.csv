@@ -97,6 +97,7 @@ LBR,Libéria,ied_entradas,Investimento estrangeiro que entra (% do PIB),9.5312,2
 LBR,Libéria,populacao_urbana,População a viver em cidades (%),56.082,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 LBR,Libéria,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.596,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 LBR,Libéria,salario_minimo,Salário mínimo nacional (dólares PPP por mês),179.909,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+LBR,Libéria,spi,Qualidade das estatísticas oficiais (pontos em 100),59.1217,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 LBR,Libéria,renovaveis,Energia renovável (% do consumo final),92.8,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 LBR,Libéria,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",88.2269,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 LBR,Libéria,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),35.706,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

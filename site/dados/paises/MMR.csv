@@ -102,6 +102,7 @@ MMR,Mianmar (Birmânia),populacao_urbana,População a viver em cidades (%),30.5
 MMR,Mianmar (Birmânia),participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),59.778,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 MMR,Mianmar (Birmânia),salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),431.386,2020,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 MMR,Mianmar (Birmânia),salario_minimo,Salário mínimo nacional (dólares PPP por mês),249.751,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+MMR,Mianmar (Birmânia),spi,Qualidade das estatísticas oficiais (pontos em 100),64.5212,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 MMR,Mianmar (Birmânia),renovaveis,Energia renovável (% do consumo final),62.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 MMR,Mianmar (Birmânia),materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",38.519,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 MMR,Mianmar (Birmânia),parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),48.667,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

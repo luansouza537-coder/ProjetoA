@@ -111,6 +111,7 @@ PHL,Filipinas,populacao_urbana,População a viver em cidades (%),55.7733,2025,c
 PHL,Filipinas,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),63.667,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 PHL,Filipinas,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),971.02,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 PHL,Filipinas,salario_minimo,Salário mínimo nacional (dólares PPP por mês),400.222,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+PHL,Filipinas,spi,Qualidade das estatísticas oficiais (pontos em 100),83.835,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 PHL,Filipinas,renovaveis,Energia renovável (% do consumo final),28.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 PHL,Filipinas,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",19.3334,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 PHL,Filipinas,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),45.646,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

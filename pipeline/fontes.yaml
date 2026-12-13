@@ -152,6 +152,7 @@ outros:
   # pobres o põe acima do PIB por pessoa — não é comparável entre países para entrar na nota.
   salario_medio:        {fonte: ilo, codigo: EAR_EMTA_SEX_CUR_NB_A, filtro: {sex: SEX_T, classif1: CUR_TYPE_PPP}, nome_fonte: "OIT (ILOSTAT)", nome: "Salário médio dos trabalhadores por conta de outrem", unidade: "dólares PPP por mês", casas: 0}
   salario_minimo:       {fonte: ilo, codigo: EAR_INEE_CUR_NB_A, filtro: {classif1: CUR_TYPE_PPP}, nome_fonte: "OIT (ILOSTAT)", nome: "Salário mínimo nacional", unidade: "dólares PPP por mês", casas: 0, minimo: 100}
+  spi:                  {fonte: wb, codigo: IQ.SPI.OVRL, nome_fonte: "Banco Mundial (Statistical Performance Indicators)", nome: "Qualidade das estatísticas oficiais", unidade: "pontos em 100", casas: 0}   # v8.0 (saiu da nota)
   renovaveis:           {fonte: wb, codigo: EG.FEC.RNEW.ZS, nome: "Energia renovável", unidade: "% do consumo final", casas: 0}
   materias_primas:      {derivado: soma, series: {metais: {fonte: wb, codigo: TX.VAL.MMTL.ZS.UN}, agricolas: {fonte: wb, codigo: TX.VAL.AGRI.ZS.UN}, alimentos: {fonte: wb, codigo: TX.VAL.FOOD.ZS.UN}}, nome: "Minérios, metais, alimentos e matérias-primas agrícolas", unidade: "% das exportações de bens", casas: 0}   # v7.9 (testado na nota e posto de parte)
   parte_salarios:       {fonte: ilo, codigo: LAP_2GDP_NOC_RT_A, nome_fonte: "OIT (ILOSTAT)", nome: "Parte do rendimento do país que vai para quem trabalha", unidade: "% do PIB", casas: 0}   # v7.9

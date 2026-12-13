@@ -1,12 +1,12 @@
-# San Marino — Análise de país (método v7.9)
+# San Marino — Análise de país (método v8.0)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.9 · Classificação: Moderado · Score: 71,9/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v8.0 · Classificação: Moderado · Score: 72,6/100 · Fit share: 60% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 58% < 65%)
-- Limites extremos: mínimo 50,6 · máximo 81,5 (informativos)
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 60% < 65%)
+- Limites extremos: mínimo 51,5 · máximo 81,4 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 80,5 | ×1,05 — melhorando (+50,1 pontos) | 84,5 | 94% | `█████████████████░░░` |
 | D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 3/10 indicadores — ×1,00 declarado | 83,8 | 34% ⚠ Parcial | `█████████████████░░░` |
 | E Trabalho e Social | 16,0% | 88,8 | ×1,00 — série de 5 anos em 9/26 indicadores — ×1,00 declarado | 88,8 | 61% | `██████████████████░░` |
-| F1 Capacidade Estatal | 7,0% | 92,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 85,4 | 42% ⚠ Parcial | `█████████████████░░░` |
+| F1 Capacidade Estatal | 7,0% | 92,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 92,5 | 57% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 96,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,3 | 90% | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 92,5 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 92,5 | 90% | `███████████████████░` |
@@ -131,8 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 77,94 | 2025 | Derivado (método) | 84,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| WGI Government Effectiveness (percentil) | 77,94 | 2025 | Derivado (método) | 84,9 | 30% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
