@@ -245,7 +245,7 @@ def pagina(titulo: str, corpo: str, raiz: str = "", ativo: str = "", descricao: 
 <body>
 <header class="topo"><div class="faixa topo-in">
 <a class="marca" href="{raiz}index.html"><span class="marca-icone" aria-hidden="true">◎</span>{NOME_SITE}</a>
-<nav aria-label="Principal">{nav("index.html", "Início", "inicio")}{nav("explorar.html", "Explorar", "explorar")}{nav("comparar.html", "Comparar", "comparar")}{nav("metodo.html", "Como funciona", "metodo")}</nav>
+<nav aria-label="Principal">{nav("index.html", "Início", "inicio")}{nav("explorar.html", "Explorar", "explorar")}{nav("comparar.html", "Comparar", "comparar")}{nav("metodo.html", "Como funciona", "metodo")}{nav("mudou.html", "O que mudou", "mudou")}</nav>
 </div></header>
 <main>
 {corpo}
@@ -254,6 +254,7 @@ def pagina(titulo: str, corpo: str, raiz: str = "", ativo: str = "", descricao: 
 <p><strong>{NOME_SITE}</strong> — um retrato de cada país com dados públicos. Resultados automáticos e provisórios;
 não é aconselhamento de investimento.</p>
 <p><a href="{raiz}metodo.html">Como funciona</a> · <a href="{raiz}validacao.html">O método é fiável?</a> ·
+<a href="{raiz}mudou.html">O que mudou</a> · <a href="{raiz}explorar.html#descargas">Descarregar os dados</a> ·
 Dados: Banco Mundial, FMI, UCDP (Uppsala), Bank of Canada / Bank of England.</p>
 </div></footer>
 <script src="{raiz}app.js" defer></script>
@@ -450,7 +451,7 @@ def dados_json(linhas) -> str:
     return json.dumps(out, ensure_ascii=False)
 
 
-def pagina_explorar(linhas, ano) -> str:
+def pagina_explorar(linhas, ano, descargas: str = "") -> str:
     opc = lambda xs: "".join(f'<option value="{html.escape(x)}">{html.escape(x)}</option>' for x in xs)
     ordens = '<option value="s">Nota geral</option>' + "".join(
         f'<option value="{b}">{AREAS[b][0]}</option>' for b in AREAS)
@@ -469,6 +470,7 @@ classe ou rendimento.</p>
 <p class="menor" id="contagem" aria-live="polite"></p>
 <ol class="ranking" id="ranking"></ol>
 <p class="menor">Rendimento: grupos do Banco Mundial pelo rendimento médio por pessoa.</p>
+{descargas}
 </section>
 <script type="application/json" id="dados-paises">{dados_json(linhas)}</script>
 <script type="application/json" id="dados-areas">{json.dumps({b: AREAS[b][0] for b in AREAS}, ensure_ascii=False)}</script>
@@ -680,6 +682,22 @@ def notas_dados(entrada: dict | None) -> str:
             'Ver <a href="../metodo.html#revisao">como revemos os dados</a>.</p></div>')
 
 
+def margem_txt(r, classe: str) -> str:
+    """Margem provável da nota (Monte Carlo sobre os valores estimados) e, se for o caso, a probabilidade da classe."""
+    mc = r.get("monte_carlo")
+    if not mc:
+        return ""
+    lo, hi = round(mc["p05"]), round(mc["p95"])
+    txt = (f"provavelmente entre {lo} e {hi}" if hi > lo else "margem inferior a 1 ponto")
+    partes = [p for p in classe.split(" / ") if p in CLASSES]
+    if len(partes) == 1 and not mc.get("nota"):
+        p = mc["probabilidades"].get(partes[0], 0)
+        if p < 0.9:
+            txt += f" · {round(p * 100)}% de probabilidade de ser {partes[0]}"
+    return (f'<p class="menor margem" title="Variação da nota quando os valores estimados (projeções e substitutos) '
+            f'mudam dentro do seu erro provável. Ver «Como funciona».">{txt}</p>')
+
+
 def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None) -> str:
     nome = l["nome_pt"]
     res = {**r["central"]["blocos"], **(r.get("coesao") or {}).get("blocos", {})}
@@ -711,7 +729,9 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None) ->
                  + alerta + notas_dados(entrada)
                  + '<h2>O que se sabe</h2><div class="areas-ficha">'
                  + "".join(cartao_area(b, None, res.get(b), folhas.get(b, [])) for b in AREAS if b in res)
-                 + "</div>")
+                 + "</div>"
+                 + f'<p><a class="botao sec" href="../dados/paises/{l["iso3"]}.csv" download>Descarregar os dados de '
+                   f'{html.escape(nome)} (CSV)</a></p>')
         return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao">{corpo}</section>', raiz="../")
 
     score = float(l["score"])
@@ -724,7 +744,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None) ->
     limite = (fronteira(score, l["classe_final"], pode_subir=not c0.get("teto"))
               if c0.get("base") == c0.get("final") else "")
     topo = (f'<div class="pais-topo"><div class="pais-nota"><div class="nota-grande">{_n(score, 0)}</div>'
-            f'<div class="menor">nota em 100</div></div><div class="pais-classe">{selo(l["classe_final"], True)}'
+            f'<div class="menor">nota em 100</div>{margem_txt(r, l["classe_final"])}</div><div class="pais-classe">{selo(l["classe_final"], True)}'
             f'<p class="menor">{l["pos"]}.º de {l["_total"]} países</p></div></div>'
             + (f'<p class="fronteira">↔ {limite}</p>' if limite else ""))
     resumo = f'<p class="resumo">{resumo_texto(l, r, hist)}</p>'
@@ -765,8 +785,10 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None) ->
                     if (est := faltas_importantes(r)[1]) else ""))
     tecnico = (f'<details class="tecnico"><summary>Ver detalhes técnicos (todos os indicadores, fontes e anos)</summary>'
                f'{md_para_html(md, saltar_titulo=True)}</details>')
+    csv_link = (f'<p><a class="botao sec" href="../dados/paises/{l["iso3"]}.csv" download>Descarregar os dados de '
+                f'{html.escape(nome)} (CSV)</a></p>')
     corpo = (cab + topo + resumo + avisos + notas_dados(entrada) + f'<h2>As áreas, uma a uma</h2><div class="areas-ficha">{areas}</div>'
-             + evol + comparacao + qualidade + tecnico)
+             + evol + comparacao + qualidade + tecnico + csv_link)
     return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao pais">{corpo}</section>', raiz="../",
                   descricao=f"{nome}: nota {_n(score, 0)} em 100, classe {l['classe_final']}. Retrato do país em dados.")
 
@@ -856,6 +878,16 @@ já resolvidos são corrigidos à mão; os restantes aparecem como «por confirm
 <li><strong>Conflitos no sítio certo.</strong> Um país que combate fora do seu território (por exemplo, numa
 coligação) não fica com «conflito no país».</li>
 </ul>
+<h2 id="margem">A margem da nota</h2>
+<p>Alguns valores não são medições: são projeções ou indicadores parecidos usados em vez do que falta. Para ver
+quanto isso pesa, recalculamos a nota 500 vezes, mudando esses valores ao acaso dentro do seu erro provável. A ficha
+de cada país mostra o intervalo onde caem 90% dessas notas («provavelmente entre…») e, quando a classe não é
+segura, a probabilidade de o país estar nela. A margem não inclui os indicadores que faltam por completo — esses
+contam na percentagem de dados disponíveis.</p>
+<h2>O que mudou e dados abertos</h2>
+<p>A página <a href="mudou.html">O que mudou</a> lista os países que mudaram de classe desde a atualização anterior
+e de um ano para o outro, com as razões. Todos os resultados e indicadores podem ser
+<a href="explorar.html#descargas">descarregados em CSV</a>.</p>
 <h2>Limites</h2>
 <p>Os resultados são automáticos. Alguns indicadores do método completo (por exemplo, liberdade religiosa,
 a avaliação das finanças públicas PEFA ou a análise de risco de dívida do FMI) ainda não estão incluídos. A nota não é uma previsão nem um conselho de
@@ -942,17 +974,19 @@ def calcular_historico(raiz: pathlib.Path, anos, config) -> pathlib.Path:
     destino = raiz / "resultados" / "historico.csv"
     with open(destino, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["iso3", "ano", "score", "classe"])
+        w.writerow(["iso3", "ano", "score", "classe", "vetos"])
         for t in anos:
             for meta, entrada in zip(paises, montar_ano(paises, t, finais, fontes, eventos, cfg)):
                 r = analisar(entrada, cfg)
                 insuf = r["score"] is None or (r["motivo_condicional"] and "dados insuficientes" in r["motivo_condicional"])
                 if insuf:
-                    w.writerow([meta["iso3"], t, "", ""])
+                    w.writerow([meta["iso3"], t, "", "", ""])
                     continue
                 cls = (" / ".join(dict.fromkeys(c["final"] for c in r["classificacao"])) if r["classificacao"]
                        else "Indeterminada")
-                w.writerow([meta["iso3"], t, round(r["score"], 1), cls])
+                vetos = "; ".join(v["nome"] for v in r["vetos"]
+                                  if v["estado"] == "acionado" and v["categoria"] in ("macro", "existencial"))
+                w.writerow([meta["iso3"], t, round(r["score"], 1), cls, vetos])
     return destino
 
 
@@ -968,6 +1002,8 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     primeiro = (res / str(ano) / "paises" / f"{linhas[0]['iso3']}.md").read_text(encoding="utf-8")
     versao = re.search(r"método v([\w.\-]+)\)", primeiro).group(1)
     cfg = carregar_config(config or raiz / "config" / f"v{versao}.yaml")
+    # margem provável da nota: só a incerteza dos valores estimados (os dados em falta ficam em falta, como na nota)
+    cfg["monte_carlo"].update({"ativo": True, "simulacoes": 500, "excluidos": "ignorar"})
     med_reg, med_rend = medias(linhas, "regiao_pt"), medias(linhas, "rend_pt")
     p_of = res / "backtest" / f"v{versao}" / "painel.csv"
     if not p_of.exists():
@@ -983,20 +1019,44 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     for f in estaticos.iterdir():
         shutil.copy(f, saida / f.name)
     (saida / "index.html").write_text(pagina_inicio(raiz, linhas, ok, ano, taxas), encoding="utf-8")
-    (saida / "explorar.html").write_text(pagina_explorar(linhas, ano), encoding="utf-8")
+    from . import paginas_extra as px
+    from .__main__ import carregar_eventos
+    from .validar import eventos_por_confirmar, fontes_desatualizadas
+
     (saida / "comparar.html").write_text(pagina_comparar(linhas), encoding="utf-8")
     docs = sorted((raiz / "docs").glob("Sistema_de_Analise_de_Pais_v*.pdf"))
     versao_doc = re.search(r"_v([\d.]+)\.pdf$", docs[-1].name).group(1) if docs else versao
     (saida / "metodo.html").write_text(pagina_metodo(cfg, versao, versao_doc), encoding="utf-8")
     (saida / "validacao.html").write_text(pagina_validacao(raiz, taxas), encoding="utf-8")
     auto = raiz / "dados" / "auto" / str(ano)
+    entradas, margens = {}, {}
     for l in linhas:
         md = (res / str(ano) / "paises" / f"{l['iso3']}.md").read_text(encoding="utf-8")
         entrada = yaml.safe_load((auto / f"{l['iso3']}.yaml").read_text(encoding="utf-8"))
         r = analisar(entrada, cfg)
+        entradas[l["iso3"]] = entrada
+        if l["classificado"] and r.get("monte_carlo"):
+            margens[l["iso3"]] = (r["monte_carlo"]["p05"], r["monte_carlo"]["p95"])
         (saida / "paises" / f"{l['iso3']}.html").write_text(
             pagina_pais(l, r, md, hist.get(l["iso3"], []), med_reg.get(l["regiao_pt"], {}),
                         med_rend.get(l["rend_pt"], {}), regime_de(entrada), entrada), encoding="utf-8")
+    links = px.escrever_csvs(saida, linhas, hist, entradas, margens, ano)
+    (saida / "explorar.html").write_text(pagina_explorar(linhas, ano, px.secao_descargas(links, ano)), encoding="utf-8")
+    nomes = {l["iso3"]: l["nome_pt"] for l in linhas}
+    anterior = res / str(ano) / "resumo_anterior.csv"
+    meta = (yaml.safe_load((res / str(ano) / "resumo_anterior.yaml").read_text(encoding="utf-8"))
+            if (res / str(ano) / "resumo_anterior.yaml").exists() else None)
+    rot = px.rotulos_vetos(cfg)
+    ms_atual = (px.mudancas(px.ler_resumo(anterior), px.ler_resumo(res / str(ano) / "resumo.csv"), rot)
+                if meta else [])
+    (saida / "mudou.html").write_text(px.pagina_mudou(ms_atual, meta, px.mudancas_ano(res / "historico.csv", ano, rot),
+                                                      ano, nomes),
+                                      encoding="utf-8")
+    eventos = carregar_eventos()
+    hoje = dt.date.today().year
+    filas = [(a, eventos_por_confirmar(eventos, a), fontes_desatualizadas(eventos, a))
+             for a in range(ano, min(ano + 1, hoje) + 1)]
+    (saida / "revisao.html").write_text(px.pagina_revisao(filas, nomes), encoding="utf-8")
     bt = res / "backtest"
     if bt.exists():
         for v in sorted(bt.iterdir()):

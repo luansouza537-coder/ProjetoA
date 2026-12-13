@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  issues: write        # abrir uma issue quando a validação encontra anomalias novas
 
 jobs:
   atualizar:
@@ -25,6 +26,7 @@ jobs:
       - name: Base de eventos
         run: python -m pipeline eventos --forcar
       - name: Validar os dados
+        id: validar
         # Para a atualização se aparecer um dado impossível, uma quebra de série ou fontes contraditórias que
         # ainda não foram revistas (corrigir em dados/correcoes.yaml ou explicar em dados/validacao_revista.yaml).
         run: python -m pipeline validar --ano $(( $(date +%Y) - 1 ))
@@ -34,6 +36,31 @@ jobs:
         with:
           name: validacao
           path: resultados/*/validacao.md
+      - name: Aviso no GitHub (issue)
+        # Abre uma issue com as anomalias por rever (ou comenta a que já estiver aberta), para não ser preciso
+        # ir ao separador Actions descobrir porque é que o site não foi atualizado.
+        if: failure() && steps.validar.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          ano=$(( $(date +%Y) - 1 ))
+          titulo="Validação dos dados: anomalias por rever ($ano)"
+          {
+            echo "A atualização automática de $(date +%Y-%m-%d) parou porque a validação encontrou anomalias novas."
+            echo "O site não foi atualizado. Execução: $RUN_URL"
+            echo
+            echo "Para cada anomalia: corrigir em \`dados/correcoes.yaml\` ou explicar em \`dados/validacao_revista.yaml\`,"
+            echo "e voltar a correr o workflow (botão «Run workflow»)."
+            echo
+            sed '/^## Eventos por confirmar/,$d' "resultados/$ano/validacao.md" | head -c 60000
+          } > corpo.md
+          n=$(gh issue list --state open --search "in:title \"$titulo\"" --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --body-file corpo.md
+          else
+            gh issue create --title "$titulo" --body-file corpo.md
+          fi
       - name: Ranking do ano anterior
         run: |
           python -m pipeline correr --ano $(( $(date +%Y) - 1 ))

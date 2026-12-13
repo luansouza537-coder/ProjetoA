@@ -1,0 +1,67 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+SAU,Arábia Saudita,crescimento_pib,Crescimento da economia,4.6,2025,medido,FMI WEO (NGDP_RPCH),
+SAU,Arábia Saudita,pib_pc_ppp,Rendimento médio por pessoa,73783.5614,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+SAU,Arábia Saudita,fbkf,Investimento,30.1137,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+SAU,Arábia Saudita,producao_industrial,Crescimento da indústria,3.0319,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+SAU,Arábia Saudita,emprego_agricultura,Emprego na agricultura,2.4987,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+SAU,Arábia Saudita,va_manufatura,Peso da indústria transformadora,15.8167,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+SAU,Arábia Saudita,inflacao_ipc,Inflação,2.0,2025,medido,FMI WEO (PCPIPCH),
+SAU,Arábia Saudita,reer_desvio,Desvio da taxa de câmbio real face à média,2.8195,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+SAU,Arábia Saudita,credito_privado,Crédito a famílias e empresas,50.1376,2017,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+SAU,Arábia Saudita,npl,Crédito malparado,1.0378,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+SAU,Arábia Saudita,credit_gap,Crédito acima da tendência (credit gap),0.9673,2017,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SAU,Arábia Saudita,capital_bancario,capital_bancario,13.8606,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+SAU,Arábia Saudita,saldo_fiscal,Saldo do orçamento antes de juros,-5.58,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+SAU,Arábia Saudita,receita,Receita do Estado,23.2727,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+SAU,Arábia Saudita,juros_receita,Juros da dívida pública,0.9424,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+SAU,Arábia Saudita,divida_publica,Dívida pública,31.8,2025,medido,FMI WEO (GGXWDG_NGDP),
+SAU,Arábia Saudita,balanca_comercial,Exportações menos importações,1.5715,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+SAU,Arábia Saudita,conta_corrente,Saldo com o exterior,-2.6,2025,medido,FMI WEO (BCA_NGDPD),
+SAU,Arábia Saudita,reservas_meses,Reservas em moeda estrangeira,15.5945,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+SAU,Arábia Saudita,ied_liquido,Investimento estrangeiro líquido,0.4383,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+SAU,Arábia Saudita,remessas,Dinheiro enviado por emigrantes,0.0275,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+SAU,Arábia Saudita,dep_energia,Energia importada,-151.436,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+SAU,Arábia Saudita,desemprego,Desemprego,3.038,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+SAU,Arábia Saudita,informalidade,Emprego precário (por conta própria ou familiar),1.6617,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+SAU,Arábia Saudita,neet,Jovens sem estudar nem trabalhar,16.39,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+SAU,Arábia Saudita,mortalidade_infantil,Mortalidade infantil,4.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+SAU,Arábia Saudita,oop_saude,Saúde paga do próprio bolso,14.116,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+SAU,Arábia Saudita,matricula_superior,Acesso ao ensino superior,83.8841,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+SAU,Arábia Saudita,lays,Anos de escola com aprendizagem efetiva,7.8882,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+SAU,Arábia Saudita,suicidio,Taxa de suicídio,0.95,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+SAU,Arábia Saudita,casamento_infantil,Casamento antes dos 18 anos,3.4,2024,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+SAU,Arábia Saudita,wgi_ge,Eficácia do governo,73.5294,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+SAU,Arábia Saudita,agua,Acesso a água potável,99.0408,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+SAU,Arábia Saudita,saneamento,Acesso a saneamento,97.6075,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+SAU,Arábia Saudita,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+SAU,Arábia Saudita,movel,Telemóveis,159.5414,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+SAU,Arábia Saudita,internet,Utilizadores de internet,100.0,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+SAU,Arábia Saudita,produtividade,Crescimento da produtividade,-0.8207,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+SAU,Arábia Saudita,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),6.4356,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+SAU,Arábia Saudita,wgi_pv,Estabilidade política,44.1748,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+SAU,Arábia Saudita,wgi_rq,Qualidade das regras para empresas,77.9412,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+SAU,Arábia Saudita,wgi_cc,Controlo da corrupção,78.1553,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+SAU,Arábia Saudita,estado_direito,Estado de direito,60.1942,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+SAU,Arábia Saudita,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,78.7316,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+SAU,Arábia Saudita,participacao_feminina,Mulheres no mercado de trabalho,40.2887,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+SAU,Arábia Saudita,divida_familias,Dívida das famílias,35.3284,2024,medido,FMI Global Debt Database (HH_LS),
+SAU,Arábia Saudita,protecao_social,Pessoas com alguma proteção social,64.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+SAU,Arábia Saudita,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),6.64,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+SAU,Arábia Saudita,esperanca_vida,Esperança de vida,78.982,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+SAU,Arábia Saudita,homicidios,Homicídios,0.9353,2019,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+SAU,Arábia Saudita,anos_escolaridade,Anos de escola esperados para uma criança,17.0232,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+SAU,Arábia Saudita,spar,"Preparação para epidemias (OMS, 0 a 100)",95.6154,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+SAU,Arábia Saudita,cpi,Perceção da corrupção (TI; 100 = muito limpo),59.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+SAU,Arábia Saudita,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+SAU,Arábia Saudita,dep_cereais,Cereais importados,96.2083,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+SAU,Arábia Saudita,democracia,"Democracia (V-Dem, 0 a 100)",4.7,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+SAU,Arábia Saudita,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",9.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+SAU,Arábia Saudita,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",9.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+SAU,Arábia Saudita,rsf,Liberdade de imprensa (RSF; 0 = mais livre),62.73,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+SAU,Arábia Saudita,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",34.7,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+SAU,Arábia Saudita,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+SAU,Arábia Saudita,tfr,Filhos por mulher,2.308,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+SAU,Arábia Saudita,dependencia_idosos,População com 65 ou mais anos,3.0568,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+SAU,Arábia Saudita,saldo_migratorio,Saldo migratório,0.3238,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+SAU,Arábia Saudita,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+SAU,Arábia Saudita,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos

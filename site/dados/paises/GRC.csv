@@ -1,0 +1,68 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+GRC,Grécia,crescimento_pib,Crescimento da economia,2.1,2025,medido,FMI WEO (NGDP_RPCH),
+GRC,Grécia,pib_pc_ppp,Rendimento médio por pessoa,45263.6499,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+GRC,Grécia,fbkf,Investimento,16.8812,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+GRC,Grécia,producao_industrial,Crescimento da indústria,3.8869,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+GRC,Grécia,emprego_agricultura,Emprego na agricultura,10.6778,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+GRC,Grécia,va_manufatura,Peso da indústria transformadora,9.0761,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+GRC,Grécia,inflacao_ipc,Inflação,2.9,2025,medido,FMI WEO (PCPIPCH),
+GRC,Grécia,reer_desvio,Desvio da taxa de câmbio real face à média,0.581,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+GRC,Grécia,credito_privado,Crédito a famílias e empresas,48.541,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+GRC,Grécia,npl,Crédito malparado,2.951,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+GRC,Grécia,credit_gap,Crédito acima da tendência (credit gap),-24.8012,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GRC,Grécia,capital_bancario,capital_bancario,7.6073,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+GRC,Grécia,saldo_fiscal,Saldo do orçamento antes de juros,4.8846,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+GRC,Grécia,receita,Receita do Estado,49.9952,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+GRC,Grécia,juros_receita,Juros da dívida pública,6.315,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+GRC,Grécia,divida_publica,Dívida pública,146.6,2025,medido,FMI WEO (GGXWDG_NGDP),
+GRC,Grécia,balanca_comercial,Exportações menos importações,-4.5281,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+GRC,Grécia,conta_corrente,Saldo com o exterior,-5.7,2025,medido,FMI WEO (BCA_NGDPD),
+GRC,Grécia,reservas_meses,Reservas em moeda estrangeira,2.0386,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+GRC,Grécia,ied_liquido,Investimento estrangeiro líquido,2.7144,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+GRC,Grécia,remessas,Dinheiro enviado por emigrantes,0.2077,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+GRC,Grécia,dep_energia,Energia importada,93.5433,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+GRC,Grécia,desemprego,Desemprego,8.54,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+GRC,Grécia,informalidade,Emprego precário (por conta própria ou familiar),23.0617,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+GRC,Grécia,neet,Jovens sem estudar nem trabalhar,10.364,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+GRC,Grécia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.334,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+GRC,Grécia,pobreza_monetaria,Pobreza extrema,0.6,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+GRC,Grécia,mortalidade_infantil,Mortalidade infantil,3.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+GRC,Grécia,oop_saude,Saúde paga do próprio bolso,34.3031,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+GRC,Grécia,matricula_superior,Acesso ao ensino superior,165.1134,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+GRC,Grécia,lays,Anos de escola com aprendizagem efetiva,9.9643,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+GRC,Grécia,suicidio,Taxa de suicídio,4.68,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+GRC,Grécia,wgi_ge,Eficácia do governo,62.7451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+GRC,Grécia,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+GRC,Grécia,saneamento,Acesso a saneamento,99.0073,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+GRC,Grécia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+GRC,Grécia,movel,Telemóveis,113.5976,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+GRC,Grécia,internet,Utilizadores de internet,86.2697,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+GRC,Grécia,produtividade,Crescimento da produtividade,0.6327,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+GRC,Grécia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),76.7327,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+GRC,Grécia,wgi_pv,Estabilidade política,55.3398,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+GRC,Grécia,wgi_rq,Qualidade das regras para empresas,70.5882,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+GRC,Grécia,wgi_cc,Controlo da corrupção,61.6505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+GRC,Grécia,estado_direito,Estado de direito,61.165,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+GRC,Grécia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,26.4832,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+GRC,Grécia,participacao_feminina,Mulheres no mercado de trabalho,74.6224,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+GRC,Grécia,emp,Pressão sobre a moeda,-2.2307,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+GRC,Grécia,divida_familias,Dívida das famílias,38.8326,2024,medido,FMI Global Debt Database (HH_LS),
+GRC,Grécia,protecao_social,Pessoas com alguma proteção social,84.6,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+GRC,Grécia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.827,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+GRC,Grécia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.85,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+GRC,Grécia,esperanca_vida,Esperança de vida,81.839,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+GRC,Grécia,homicidios,Homicídios,0.8396,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+GRC,Grécia,anos_escolaridade,Anos de escola esperados para uma criança,20.9047,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+GRC,Grécia,spar,"Preparação para epidemias (OMS, 0 a 100)",61.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+GRC,Grécia,cpi,Perceção da corrupção (TI; 100 = muito limpo),49.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+GRC,Grécia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+GRC,Grécia,dep_cereais,Cereais importados,66.3379,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+GRC,Grécia,democracia,"Democracia (V-Dem, 0 a 100)",56.8,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+GRC,Grécia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",85.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+GRC,Grécia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",81.0,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+GRC,Grécia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),29.01,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+GRC,Grécia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.6,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+GRC,Grécia,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+GRC,Grécia,tfr,Filhos por mulher,1.24,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+GRC,Grécia,dependencia_idosos,População com 65 ou mais anos,24.3999,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+GRC,Grécia,saldo_migratorio,Saldo migratório,0.1597,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

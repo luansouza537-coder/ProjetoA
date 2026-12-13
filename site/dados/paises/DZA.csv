@@ -1,0 +1,72 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+DZA,Argélia,crescimento_pib,Crescimento da economia,3.9,2025,medido,FMI WEO (NGDP_RPCH),
+DZA,Argélia,pib_pc_ppp,Rendimento médio por pessoa,18586.2607,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+DZA,Argélia,fbkf,Investimento,39.3983,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+DZA,Argélia,producao_industrial,Crescimento da indústria,3.5905,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+DZA,Argélia,emprego_agricultura,Emprego na agricultura,9.4846,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+DZA,Argélia,va_manufatura,Peso da indústria transformadora,9.4546,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+DZA,Argélia,inflacao_ipc,Inflação,1.4,2025,medido,FMI WEO (PCPIPCH),
+DZA,Argélia,reer_desvio,Desvio da taxa de câmbio real face à média,9.25,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+DZA,Argélia,juros_reais,Juros reais,7.1596,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+DZA,Argélia,credito_privado,Crédito a famílias e empresas,19.5914,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+DZA,Argélia,npl,Crédito malparado,20.6808,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+DZA,Argélia,credit_gap,Crédito acima da tendência (credit gap),-2.9485,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+DZA,Argélia,capital_bancario,capital_bancario,9.1059,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+DZA,Argélia,saldo_fiscal,Saldo do orçamento antes de juros,-8.6779,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+DZA,Argélia,receita,Receita do Estado,26.3085,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+DZA,Argélia,juros_receita,Juros da dívida pública,6.8534,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+DZA,Argélia,divida_publica,Dívida pública,52.1,2025,medido,FMI WEO (GGXWDG_NGDP),
+DZA,Argélia,balanca_comercial,Exportações menos importações,-5.3094,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+DZA,Argélia,conta_corrente,Saldo com o exterior,-8.9,2025,medido,FMI WEO (BCA_NGDPD),
+DZA,Argélia,reservas_meses,Reservas em moeda estrangeira,11.6331,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+DZA,Argélia,divida_externa,Dívida externa,2.7429,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+DZA,Argélia,servico_divida,Pagamento da dívida externa,0.8008,2024,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+DZA,Argélia,ied_liquido,Investimento estrangeiro líquido,0.5205,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+DZA,Argélia,remessas,Dinheiro enviado por emigrantes,0.5891,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+DZA,Argélia,dep_energia,Energia importada,-119.3127,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+DZA,Argélia,desemprego,Desemprego,11.633,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+DZA,Argélia,informalidade,Emprego precário (por conta própria ou familiar),25.5565,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+DZA,Argélia,neet,Jovens sem estudar nem trabalhar,36.932,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+DZA,Argélia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
+DZA,Argélia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
+DZA,Argélia,mortalidade_infantil,Mortalidade infantil,19.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+DZA,Argélia,oop_saude,Saúde paga do próprio bolso,45.0022,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+DZA,Argélia,matricula_superior,Acesso ao ensino superior,54.4283,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+DZA,Argélia,lays,Anos de escola com aprendizagem efetiva,7.0916,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+DZA,Argélia,suicidio,Taxa de suicídio,2.18,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+DZA,Argélia,casamento_infantil,Casamento antes dos 18 anos,3.8,2019,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+DZA,Argélia,wgi_ge,Eficácia do governo,40.1961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+DZA,Argélia,agua,Acesso a água potável,92.42,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+DZA,Argélia,saneamento,Acesso a saneamento,85.9065,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+DZA,Argélia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+DZA,Argélia,movel,Telemóveis,115.4573,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+DZA,Argélia,internet,Utilizadores de internet,77.4178,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+DZA,Argélia,produtividade,Crescimento da produtividade,2.7823,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+DZA,Argélia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),23.7624,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+DZA,Argélia,wgi_pv,Estabilidade política,19.9029,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+DZA,Argélia,wgi_rq,Qualidade das regras para empresas,20.5882,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+DZA,Argélia,wgi_cc,Controlo da corrupção,34.466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+DZA,Argélia,estado_direito,Estado de direito,30.0971,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+DZA,Argélia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,93.1359,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+DZA,Argélia,participacao_feminina,Mulheres no mercado de trabalho,21.2953,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+DZA,Argélia,emp,Pressão sobre a moeda,-0.0765,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+DZA,Argélia,divida_curto_prazo,Dívida externa a pagar num ano,2.1155,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+DZA,Argélia,protecao_social,Pessoas com alguma proteção social,60.2,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+DZA,Argélia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.623,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+DZA,Argélia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),4.44,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+DZA,Argélia,esperanca_vida,Esperança de vida,76.475,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+DZA,Argélia,homicidios,Homicídios,1.1611,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+DZA,Argélia,anos_escolaridade,Anos de escola esperados para uma criança,15.6207,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+DZA,Argélia,spar,"Preparação para epidemias (OMS, 0 a 100)",79.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+DZA,Argélia,cpi,Perceção da corrupção (TI; 100 = muito limpo),34.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+DZA,Argélia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+DZA,Argélia,dep_cereais,Cereais importados,76.5333,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+DZA,Argélia,democracia,"Democracia (V-Dem, 0 a 100)",12.6,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+DZA,Argélia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",31.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+DZA,Argélia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",36.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+DZA,Argélia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),47.26,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+DZA,Argélia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",62.5,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+DZA,Argélia,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+DZA,Argélia,tfr,Filhos por mulher,2.723,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+DZA,Argélia,dependencia_idosos,População com 65 ou mais anos,6.8059,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+DZA,Argélia,saldo_migratorio,Saldo migratório,-0.058,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

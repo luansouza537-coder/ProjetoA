@@ -1,0 +1,69 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+ISL,Islândia,crescimento_pib,Crescimento da economia,1.1,2025,medido,FMI WEO (NGDP_RPCH),
+ISL,Islândia,pib_pc_ppp,Rendimento médio por pessoa,83431.2131,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+ISL,Islândia,fbkf,Investimento,26.6612,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+ISL,Islândia,producao_industrial,Crescimento da indústria,-1.2253,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+ISL,Islândia,emprego_agricultura,Emprego na agricultura,3.6066,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+ISL,Islândia,va_manufatura,Peso da indústria transformadora,8.5294,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+ISL,Islândia,inflacao_ipc,Inflação,4.1,2025,medido,FMI WEO (PCPIPCH),
+ISL,Islândia,reer_desvio,Desvio da taxa de câmbio real face à média,12.2385,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+ISL,Islândia,juros_reais,Juros reais,3.8699,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ISL,Islândia,credito_privado,Crédito a famílias e empresas,88.6474,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+ISL,Islândia,npl,Crédito malparado,1.5613,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+ISL,Islândia,credit_gap,Crédito acima da tendência (credit gap),4.9745,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ISL,Islândia,capital_bancario,capital_bancario,12.9833,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+ISL,Islândia,saldo_fiscal,Saldo do orçamento antes de juros,0.6552,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+ISL,Islândia,receita,Receita do Estado,43.0061,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+ISL,Islândia,juros_receita,Juros da dívida pública,7.6802,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+ISL,Islândia,divida_publica,Dívida pública,56.7,2025,medido,FMI WEO (GGXWDG_NGDP),
+ISL,Islândia,balanca_comercial,Exportações menos importações,-2.2601,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+ISL,Islândia,conta_corrente,Saldo com o exterior,-4.0,2025,medido,FMI WEO (BCA_NGDPD),
+ISL,Islândia,reservas_meses,Reservas em moeda estrangeira,5.3023,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+ISL,Islândia,ied_liquido,Investimento estrangeiro líquido,-0.4573,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+ISL,Islândia,remessas,Dinheiro enviado por emigrantes,0.6859,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+ISL,Islândia,dep_energia,Energia importada,20.4889,2009,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+ISL,Islândia,desemprego,Desemprego,3.625,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+ISL,Islândia,informalidade,Emprego precário (por conta própria ou familiar),8.3973,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+ISL,Islândia,neet,Jovens sem estudar nem trabalhar,3.998,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+ISL,Islândia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+ISL,Islândia,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+ISL,Islândia,mortalidade_infantil,Mortalidade infantil,2.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+ISL,Islândia,oop_saude,Saúde paga do próprio bolso,14.8799,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+ISL,Islândia,matricula_superior,Acesso ao ensino superior,76.5201,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+ISL,Islândia,lays,Anos de escola com aprendizagem efetiva,10.7183,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+ISL,Islândia,suicidio,Taxa de suicídio,11.91,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+ISL,Islândia,wgi_ge,Eficácia do governo,92.6471,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+ISL,Islândia,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+ISL,Islândia,saneamento,Acesso a saneamento,98.778,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+ISL,Islândia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+ISL,Islândia,movel,Telemóveis,120.9275,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+ISL,Islândia,internet,Utilizadores de internet,98.2092,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+ISL,Islândia,produtividade,Crescimento da produtividade,-0.2117,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+ISL,Islândia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),92.5743,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+ISL,Islândia,wgi_pv,Estabilidade política,94.1748,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+ISL,Islândia,wgi_rq,Qualidade das regras para empresas,86.2745,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+ISL,Islândia,wgi_cc,Controlo da corrupção,95.1456,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+ISL,Islândia,estado_direito,Estado de direito,94.6602,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+ISL,Islândia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,1.4601,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+ISL,Islândia,participacao_feminina,Mulheres no mercado de trabalho,87.9426,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+ISL,Islândia,emp,Pressão sobre a moeda,-0.7566,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+ISL,Islândia,divida_familias,Dívida das famílias,72.6556,2023,medido,FMI Global Debt Database (HH_LS),
+ISL,Islândia,protecao_social,Pessoas com alguma proteção social,81.9,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+ISL,Islândia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.92,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+ISL,Islândia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+ISL,Islândia,esperanca_vida,Esperança de vida,82.8098,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+ISL,Islândia,homicidios,Homicídios,1.2901,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+ISL,Islândia,anos_escolaridade,Anos de escola esperados para uma criança,18.1349,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+ISL,Islândia,spar,"Preparação para epidemias (OMS, 0 a 100)",78.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+ISL,Islândia,cpi,Perceção da corrupção (TI; 100 = muito limpo),77.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+ISL,Islândia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+ISL,Islândia,dep_cereais,Cereais importados,96.922,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+ISL,Islândia,democracia,"Democracia (V-Dem, 0 a 100)",72.0,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+ISL,Islândia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",95.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+ISL,Islândia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",84.6,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+ISL,Islândia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),15.37,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+ISL,Islândia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",88.3,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+ISL,Islândia,regime,regime,3.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+ISL,Islândia,tfr,Filhos por mulher,1.56,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+ISL,Islândia,dependencia_idosos,População com 65 ou mais anos,15.977,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+ISL,Islândia,saldo_migratorio,Saldo migratório,0.6904,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

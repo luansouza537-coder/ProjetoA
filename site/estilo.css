@@ -236,3 +236,18 @@ code { font-size: .88em; background: var(--superficie); padding: 1px 4px; border
 /* v6.9: valor estimado (imputação prudente) */
 .estimado { display: inline-block; margin-left: .35em; padding: 0 .4em; border-radius: .6em; font-size: .75em;
   border: 1px dashed currentColor; opacity: .75; vertical-align: middle; }
+
+/* o que mudou e margem da nota */
+.sobe { color: var(--bom); font-weight: 700; }
+.desce { color: var(--fraco); font-weight: 700; }
+.margem { margin: 6px 0 0; max-width: 22ch; }
+table.mudancas td.menor { min-width: 18ch; }
+table.mudancas td.num { white-space: nowrap; }
+@media (max-width: 640px) {
+  table.mudancas thead { display: none; }
+  table.mudancas tr { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "p n" "c c" "r r";
+    gap: 6px 12px; padding: 12px 0; border-bottom: 1px solid var(--linha); }
+  table.mudancas th, table.mudancas td { border: 0; padding: 0; }
+  table.mudancas th { grid-area: p; } table.mudancas td.num { grid-area: n; }
+  table.mudancas td:nth-child(2) { grid-area: c; } table.mudancas td.menor { grid-area: r; min-width: 0; }
+}

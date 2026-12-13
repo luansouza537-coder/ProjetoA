@@ -1,0 +1,72 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+PHL,Filipinas,crescimento_pib,Crescimento da economia,4.4,2025,medido,FMI WEO (NGDP_RPCH),
+PHL,Filipinas,pib_pc_ppp,Rendimento médio por pessoa,12576.9867,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+PHL,Filipinas,fbkf,Investimento,22.7365,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+PHL,Filipinas,producao_industrial,Crescimento da indústria,1.7063,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+PHL,Filipinas,emprego_agricultura,Emprego na agricultura,20.4879,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+PHL,Filipinas,va_manufatura,Peso da indústria transformadora,15.3303,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+PHL,Filipinas,inflacao_ipc,Inflação,1.7,2025,medido,FMI WEO (PCPIPCH),
+PHL,Filipinas,reer_desvio,Desvio da taxa de câmbio real face à média,3.388,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+PHL,Filipinas,juros_reais,Juros reais,6.3545,2019,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+PHL,Filipinas,credito_privado,Crédito a famílias e empresas,52.1343,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+PHL,Filipinas,npl,Crédito malparado,3.0186,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+PHL,Filipinas,credit_gap,Crédito acima da tendência (credit gap),0.2123,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+PHL,Filipinas,capital_bancario,capital_bancario,9.222,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+PHL,Filipinas,saldo_fiscal,Saldo do orçamento antes de juros,-1.6877,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+PHL,Filipinas,receita,Receita do Estado,20.1138,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+PHL,Filipinas,juros_receita,Juros da dívida pública,13.763,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+PHL,Filipinas,divida_publica,Dívida pública,59.1,2025,medido,FMI WEO (GGXWDG_NGDP),
+PHL,Filipinas,balanca_comercial,Exportações menos importações,-13.6929,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+PHL,Filipinas,conta_corrente,Saldo com o exterior,-3.3,2025,medido,FMI WEO (BCA_NGDPD),
+PHL,Filipinas,reservas_meses,Reservas em moeda estrangeira,7.3065,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+PHL,Filipinas,divida_externa,Dívida externa,26.2845,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+PHL,Filipinas,servico_divida,Pagamento da dívida externa,11.1496,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+PHL,Filipinas,ied_liquido,Investimento estrangeiro líquido,1.3386,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+PHL,Filipinas,remessas,Dinheiro enviado por emigrantes,8.5323,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+PHL,Filipinas,dep_energia,Energia importada,57.748,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+PHL,Filipinas,desemprego,Desemprego,2.235,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+PHL,Filipinas,informalidade,Emprego precário (por conta própria ou familiar),33.6221,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+PHL,Filipinas,neet,Jovens sem estudar nem trabalhar,16.459,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+PHL,Filipinas,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.393,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+PHL,Filipinas,pobreza_monetaria,Pobreza extrema,5.3,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+PHL,Filipinas,mortalidade_infantil,Mortalidade infantil,21.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+PHL,Filipinas,oop_saude,Saúde paga do próprio bolso,44.3601,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+PHL,Filipinas,matricula_superior,Acesso ao ensino superior,47.4135,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+PHL,Filipinas,lays,Anos de escola com aprendizagem efetiva,7.4923,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+PHL,Filipinas,suicidio,Taxa de suicídio,3.49,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+PHL,Filipinas,casamento_infantil,Casamento antes dos 18 anos,9.4,2022,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+PHL,Filipinas,wgi_ge,Eficácia do governo,56.3725,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+PHL,Filipinas,agua,Acesso a água potável,95.8592,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+PHL,Filipinas,saneamento,Acesso a saneamento,87.1527,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+PHL,Filipinas,eletricidade,Acesso a eletricidade,94.8,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+PHL,Filipinas,movel,Telemóveis,115.2987,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+PHL,Filipinas,internet,Utilizadores de internet,67.263,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+PHL,Filipinas,produtividade,Crescimento da produtividade,2.6441,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+PHL,Filipinas,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),43.5644,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+PHL,Filipinas,wgi_pv,Estabilidade política,17.4757,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+PHL,Filipinas,wgi_rq,Qualidade das regras para empresas,60.7843,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+PHL,Filipinas,wgi_cc,Controlo da corrupção,32.5243,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+PHL,Filipinas,estado_direito,Estado de direito,36.4078,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+PHL,Filipinas,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.9614,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+PHL,Filipinas,participacao_feminina,Mulheres no mercado de trabalho,69.6746,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+PHL,Filipinas,emp,Pressão sobre a moeda,0.2408,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+PHL,Filipinas,divida_curto_prazo,Dívida externa a pagar num ano,19.7235,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+PHL,Filipinas,protecao_social,Pessoas com alguma proteção social,34.9,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+PHL,Filipinas,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.604,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+PHL,Filipinas,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),5.01,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+PHL,Filipinas,esperanca_vida,Esperança de vida,69.946,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+PHL,Filipinas,homicidios,Homicídios,4.3476,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+PHL,Filipinas,anos_escolaridade,Anos de escola esperados para uma criança,13.5557,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+PHL,Filipinas,spar,"Preparação para epidemias (OMS, 0 a 100)",60.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+PHL,Filipinas,cpi,Perceção da corrupção (TI; 100 = muito limpo),33.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+PHL,Filipinas,subnutricao,Pessoas subnutridas,3.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+PHL,Filipinas,dep_cereais,Cereais importados,39.4116,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+PHL,Filipinas,democracia,"Democracia (V-Dem, 0 a 100)",29.1,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+PHL,Filipinas,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",58.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+PHL,Filipinas,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",67.6,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+PHL,Filipinas,rsf,Liberdade de imprensa (RSF; 0 = mais livre),45.64,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+PHL,Filipinas,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",81.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+PHL,Filipinas,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+PHL,Filipinas,tfr,Filhos por mulher,1.894,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+PHL,Filipinas,dependencia_idosos,População com 65 ou mais anos,5.724,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+PHL,Filipinas,saldo_migratorio,Saldo migratório,-0.1279,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

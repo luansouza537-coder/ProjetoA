@@ -1,0 +1,68 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+NAM,Namíbia,crescimento_pib,Crescimento da economia,1.7,2025,medido,FMI WEO (NGDP_RPCH),
+NAM,Namíbia,pib_pc_ppp,Rendimento médio por pessoa,11985.72,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+NAM,Namíbia,fbkf,Investimento,21.5177,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+NAM,Namíbia,producao_industrial,Crescimento da indústria,-3.0678,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+NAM,Namíbia,emprego_agricultura,Emprego na agricultura,22.3382,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+NAM,Namíbia,va_manufatura,Peso da indústria transformadora,10.0163,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+NAM,Namíbia,inflacao_ipc,Inflação,3.5,2025,medido,FMI WEO (PCPIPCH),
+NAM,Namíbia,juros_reais,Juros reais,6.3803,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+NAM,Namíbia,credito_privado,Crédito a famílias e empresas,55.0558,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+NAM,Namíbia,npl,Crédito malparado,4.3239,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+NAM,Namíbia,credit_gap,Crédito acima da tendência (credit gap),-11.1361,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+NAM,Namíbia,capital_bancario,capital_bancario,11.0554,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+NAM,Namíbia,saldo_fiscal,Saldo do orçamento antes de juros,-0.7014,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+NAM,Namíbia,receita,Receita do Estado,32.8432,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+NAM,Namíbia,juros_receita,Juros da dívida pública,15.8692,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+NAM,Namíbia,divida_publica,Dívida pública,67.5,2025,medido,FMI WEO (GGXWDG_NGDP),
+NAM,Namíbia,balanca_comercial,Exportações menos importações,-19.227,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+NAM,Namíbia,conta_corrente,Saldo com o exterior,-13.1,2025,medido,FMI WEO (BCA_NGDPD),
+NAM,Namíbia,reservas_meses,Reservas em moeda estrangeira,3.9576,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+NAM,Namíbia,ied_liquido,Investimento estrangeiro líquido,13.859,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+NAM,Namíbia,remessas,Dinheiro enviado por emigrantes,0.7074,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+NAM,Namíbia,dep_energia,Energia importada,61.8353,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+NAM,Namíbia,desemprego,Desemprego,19.291,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+NAM,Namíbia,informalidade,Emprego precário (por conta própria ou familiar),29.9362,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+NAM,Namíbia,neet,Jovens sem estudar nem trabalhar,31.61,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+NAM,Namíbia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+NAM,Namíbia,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+NAM,Namíbia,mortalidade_infantil,Mortalidade infantil,36.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+NAM,Namíbia,oop_saude,Saúde paga do próprio bolso,7.4917,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+NAM,Namíbia,matricula_superior,Acesso ao ensino superior,26.1093,2022,medido,Banco Mundial WDI (SE.TER.ENRR),
+NAM,Namíbia,lays,Anos de escola com aprendizagem efetiva,6.1061,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+NAM,Namíbia,suicidio,Taxa de suicídio,8.59,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+NAM,Namíbia,casamento_infantil,Casamento antes dos 18 anos,6.9,2013,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+NAM,Namíbia,wgi_ge,Eficácia do governo,50.4902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+NAM,Namíbia,agua,Acesso a água potável,86.5087,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+NAM,Namíbia,saneamento,Acesso a saneamento,38.7229,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+NAM,Namíbia,eletricidade,Acesso a eletricidade,59.3,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+NAM,Namíbia,movel,Telemóveis,85.1649,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+NAM,Namíbia,internet,Utilizadores de internet,64.8746,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+NAM,Namíbia,produtividade,Crescimento da produtividade,-0.6302,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+NAM,Namíbia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),61.3861,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+NAM,Namíbia,wgi_pv,Estabilidade política,69.4175,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+NAM,Namíbia,wgi_rq,Qualidade das regras para empresas,58.3333,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+NAM,Namíbia,wgi_cc,Controlo da corrupção,60.1942,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+NAM,Namíbia,estado_direito,Estado de direito,62.1359,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+NAM,Namíbia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,1.2829,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+NAM,Namíbia,participacao_feminina,Mulheres no mercado de trabalho,87.1147,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+NAM,Namíbia,emp,Pressão sobre a moeda,-0.0627,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+NAM,Namíbia,protecao_social,Pessoas com alguma proteção social,52.1,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+NAM,Namíbia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.491,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+NAM,Namíbia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.88,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+NAM,Namíbia,esperanca_vida,Esperança de vida,67.516,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+NAM,Namíbia,homicidios,Homicídios,11.2078,2021,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+NAM,Namíbia,anos_escolaridade,Anos de escola esperados para uma criança,15.3778,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+NAM,Namíbia,spar,"Preparação para epidemias (OMS, 0 a 100)",64.6154,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+NAM,Namíbia,cpi,Perceção da corrupção (TI; 100 = muito limpo),49.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+NAM,Namíbia,subnutricao,Pessoas subnutridas,20.1,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+NAM,Namíbia,dep_cereais,Cereais importados,96.5444,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+NAM,Namíbia,democracia,"Democracia (V-Dem, 0 a 100)",51.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+NAM,Namíbia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",73.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+NAM,Namíbia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",85.9,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+NAM,Namíbia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),19.72,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+NAM,Namíbia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",85.5,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+NAM,Namíbia,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+NAM,Namíbia,tfr,Filhos por mulher,3.211,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+NAM,Namíbia,dependencia_idosos,População com 65 ou mais anos,3.793,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+NAM,Namíbia,saldo_migratorio,Saldo migratório,0.0603,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

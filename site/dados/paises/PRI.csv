@@ -1,0 +1,44 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+PRI,Porto Rico,crescimento_pib,Crescimento da economia,0.3,2025,medido,FMI WEO (NGDP_RPCH),
+PRI,Porto Rico,pib_pc_ppp,Rendimento médio por pessoa,52195.5534,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+PRI,Porto Rico,fbkf,Investimento,13.8939,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+PRI,Porto Rico,emprego_agricultura,Emprego na agricultura,1.139,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+PRI,Porto Rico,va_manufatura,Peso da indústria transformadora,43.9742,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+PRI,Porto Rico,inflacao_ipc,Inflação,1.5,2025,medido,FMI WEO (PCPIPCH),
+PRI,Porto Rico,saldo_fiscal,Saldo do orçamento antes de juros,0.3672,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+PRI,Porto Rico,receita,Receita do Estado,22.0178,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+PRI,Porto Rico,juros_receita,Juros da dívida pública,3.5248,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+PRI,Porto Rico,divida_publica,Dívida pública,17.6,2025,medido,FMI WEO (GGXWDG_NGDP),
+PRI,Porto Rico,balanca_comercial,Exportações menos importações,3.3082,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+PRI,Porto Rico,desemprego,Desemprego,5.991,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+PRI,Porto Rico,informalidade,Emprego precário (por conta própria ou familiar),10.3114,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+PRI,Porto Rico,neet,Jovens sem estudar nem trabalhar,19.487,2020,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+PRI,Porto Rico,matricula_superior,Acesso ao ensino superior,77.9264,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+PRI,Porto Rico,suicidio,Taxa de suicídio,5.42,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+PRI,Porto Rico,wgi_ge,Eficácia do governo,32.3529,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+PRI,Porto Rico,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+PRI,Porto Rico,saneamento,Acesso a saneamento,100.0,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+PRI,Porto Rico,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+PRI,Porto Rico,movel,Telemóveis,126.4264,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+PRI,Porto Rico,internet,Utilizadores de internet,87.2918,2022,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+PRI,Porto Rico,produtividade,Crescimento da produtividade,0.4227,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+PRI,Porto Rico,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),62.3762,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+PRI,Porto Rico,wgi_pv,Estabilidade política,58.2524,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+PRI,Porto Rico,wgi_rq,Qualidade das regras para empresas,64.7059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+PRI,Porto Rico,wgi_cc,Controlo da corrupção,69.4175,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+PRI,Porto Rico,estado_direito,Estado de direito,67.4757,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+PRI,Porto Rico,participacao_feminina,Mulheres no mercado de trabalho,74.3064,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+PRI,Porto Rico,protecao_social,Pessoas com alguma proteção social,58.9,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+PRI,Porto Rico,esperanca_vida,Esperança de vida,81.902,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+PRI,Porto Rico,homicidios,Homicídios,14.5897,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+PRI,Porto Rico,cpi,Perceção da corrupção (TI; 100 = muito limpo),63.0,2014,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+PRI,Porto Rico,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",90.0,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+PRI,Porto Rico,tfr,Filhos por mulher,0.92,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+PRI,Porto Rico,dependencia_idosos,População com 65 ou mais anos,25.2729,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+PRI,Porto Rico,saldo_migratorio,Saldo migratório,0.1725,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+PRI,Porto Rico,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+PRI,Porto Rico,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+PRI,Porto Rico,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+PRI,Porto Rico,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+PRI,Porto Rico,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+PRI,Porto Rico,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

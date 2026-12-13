@@ -1,0 +1,65 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+YEM,Iémen,crescimento_pib,Crescimento da economia,-0.5,2025,medido,FMI WEO (NGDP_RPCH),
+YEM,Iémen,pib_pc_ppp,Rendimento médio por pessoa,3164.3215,2013,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+YEM,Iémen,fbkf,Investimento,6.1767,2018,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+YEM,Iémen,producao_industrial,Crescimento da indústria,-1.1171,2018,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+YEM,Iémen,emprego_agricultura,Emprego na agricultura,31.6169,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+YEM,Iémen,inflacao_ipc,Inflação,20.2,2025,medido,FMI WEO (PCPIPCH),
+YEM,Iémen,juros_reais,Juros reais,11.7888,2013,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+YEM,Iémen,credito_privado,Crédito a famílias e empresas,5.6367,2013,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+YEM,Iémen,credit_gap,Crédito acima da tendência (credit gap),-0.9523,2013,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+YEM,Iémen,saldo_fiscal,Saldo do orçamento antes de juros,0.8951,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+YEM,Iémen,receita,Receita do Estado,13.4205,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+YEM,Iémen,juros_receita,Juros da dívida pública,35.7819,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+YEM,Iémen,balanca_comercial,Exportações menos importações,-38.5656,2018,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+YEM,Iémen,conta_corrente,Saldo com o exterior,-6.8,2025,medido,FMI WEO (BCA_NGDPD),
+YEM,Iémen,reservas_meses,Reservas em moeda estrangeira,1.2191,2016,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+YEM,Iémen,divida_externa,Dívida externa,33.5893,2018,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+YEM,Iémen,servico_divida,Pagamento da dívida externa,10.9914,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+YEM,Iémen,ied_liquido,Investimento estrangeiro líquido,-0.0364,2015,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+YEM,Iémen,remessas,Dinheiro enviado por emigrantes,12.0397,2016,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+YEM,Iémen,dep_energia,Energia importada,71.6556,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+YEM,Iémen,desemprego,Desemprego,17.322,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+YEM,Iémen,informalidade,Emprego precário (por conta própria ou familiar),45.5904,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+YEM,Iémen,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+YEM,Iémen,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+YEM,Iémen,pobreza_monetaria,Pobreza extrema,38.6,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+YEM,Iémen,mortalidade_infantil,Mortalidade infantil,33.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+YEM,Iémen,oop_saude,Saúde paga do próprio bolso,69.1257,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+YEM,Iémen,matricula_superior,Acesso ao ensino superior,8.8069,2011,medido,Banco Mundial WDI (SE.TER.ENRR),
+YEM,Iémen,lays,Anos de escola com aprendizagem efetiva,4.1788,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+YEM,Iémen,suicidio,Taxa de suicídio,4.21,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+YEM,Iémen,casamento_infantil,Casamento antes dos 18 anos,29.6,2023,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+YEM,Iémen,wgi_ge,Eficácia do governo,2.451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+YEM,Iémen,agua,Acesso a água potável,75.0358,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+YEM,Iémen,saneamento,Acesso a saneamento,63.0827,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+YEM,Iémen,eletricidade,Acesso a eletricidade,86.3,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+YEM,Iémen,movel,Telemóveis,50.8938,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+YEM,Iémen,internet,Utilizadores de internet,17.491,2019,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+YEM,Iémen,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),5.4455,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+YEM,Iémen,wgi_pv,Estabilidade política,0.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+YEM,Iémen,wgi_rq,Qualidade das regras para empresas,5.8824,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+YEM,Iémen,wgi_cc,Controlo da corrupção,0.9709,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+YEM,Iémen,estado_direito,Estado de direito,1.4563,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+YEM,Iémen,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0153,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+YEM,Iémen,participacao_feminina,Mulheres no mercado de trabalho,7.6157,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+YEM,Iémen,emp,Pressão sobre a moeda,0.2643,2022,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+YEM,Iémen,divida_curto_prazo,Dívida externa a pagar num ano,39.9036,2022,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+YEM,Iémen,protecao_social,Pessoas com alguma proteção social,7.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+YEM,Iémen,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.338,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+YEM,Iémen,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.08,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+YEM,Iémen,esperanca_vida,Esperança de vida,69.439,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+YEM,Iémen,homicidios,Homicídios,5.8097,2013,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+YEM,Iémen,anos_escolaridade,Anos de escola esperados para uma criança,9.5493,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+YEM,Iémen,spar,"Preparação para epidemias (OMS, 0 a 100)",35.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+YEM,Iémen,cpi,Perceção da corrupção (TI; 100 = muito limpo),13.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+YEM,Iémen,dep_cereais,Cereais importados,91.325,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+YEM,Iémen,democracia,"Democracia (V-Dem, 0 a 100)",4.3,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+YEM,Iémen,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",10.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+YEM,Iémen,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",21.9,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+YEM,Iémen,rsf,Liberdade de imprensa (RSF; 0 = mais livre),62.35,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+YEM,Iémen,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",16.1,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+YEM,Iémen,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+YEM,Iémen,tfr,Filhos por mulher,4.499,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+YEM,Iémen,dependencia_idosos,População com 65 ou mais anos,2.5453,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+YEM,Iémen,saldo_migratorio,Saldo migratório,-0.039,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

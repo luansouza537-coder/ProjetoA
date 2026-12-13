@@ -1,0 +1,73 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+ZAF,África do Sul,crescimento_pib,Crescimento da economia,1.1,2025,medido,FMI WEO (NGDP_RPCH),
+ZAF,África do Sul,pib_pc_ppp,Rendimento médio por pessoa,15905.6794,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+ZAF,África do Sul,fbkf,Investimento,13.8789,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+ZAF,África do Sul,producao_industrial,Crescimento da indústria,-1.5703,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+ZAF,África do Sul,emprego_agricultura,Emprego na agricultura,5.4071,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+ZAF,África do Sul,va_manufatura,Peso da indústria transformadora,12.2545,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+ZAF,África do Sul,inflacao_ipc,Inflação,3.2,2025,medido,FMI WEO (PCPIPCH),
+ZAF,África do Sul,reer_desvio,Desvio da taxa de câmbio real face à média,1.8709,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+ZAF,África do Sul,juros_reais,Juros reais,7.6835,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ZAF,África do Sul,credito_privado,Crédito a famílias e empresas,89.4476,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+ZAF,África do Sul,npl,Crédito malparado,4.5356,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+ZAF,África do Sul,credit_gap,Crédito acima da tendência (credit gap),-11.811,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ZAF,África do Sul,capital_bancario,capital_bancario,7.8138,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+ZAF,África do Sul,saldo_fiscal,Saldo do orçamento antes de juros,-0.1604,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+ZAF,África do Sul,receita,Receita do Estado,28.5495,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+ZAF,África do Sul,juros_receita,Juros da dívida pública,18.9601,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+ZAF,África do Sul,divida_publica,Dívida pública,78.4,2025,medido,FMI WEO (GGXWDG_NGDP),
+ZAF,África do Sul,balanca_comercial,Exportações menos importações,1.9093,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+ZAF,África do Sul,conta_corrente,Saldo com o exterior,-0.5,2025,medido,FMI WEO (BCA_NGDPD),
+ZAF,África do Sul,reservas_meses,Reservas em moeda estrangeira,6.2247,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+ZAF,África do Sul,divida_externa,Dívida externa,49.2473,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+ZAF,África do Sul,servico_divida,Pagamento da dívida externa,17.0376,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+ZAF,África do Sul,ied_liquido,Investimento estrangeiro líquido,0.4331,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+ZAF,África do Sul,remessas,Dinheiro enviado por emigrantes,0.2352,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+ZAF,África do Sul,dep_energia,Energia importada,-13.6384,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+ZAF,África do Sul,desemprego,Desemprego,32.391,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+ZAF,África do Sul,informalidade,Emprego precário (por conta própria ou familiar),11.6617,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+ZAF,África do Sul,neet,Jovens sem estudar nem trabalhar,34.61,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+ZAF,África do Sul,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.541,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+ZAF,África do Sul,pobreza_monetaria,Pobreza extrema,17.4,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
+ZAF,África do Sul,mortalidade_infantil,Mortalidade infantil,24.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+ZAF,África do Sul,oop_saude,Saúde paga do próprio bolso,6.6926,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+ZAF,África do Sul,matricula_superior,Acesso ao ensino superior,23.4938,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+ZAF,África do Sul,lays,Anos de escola com aprendizagem efetiva,5.6034,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+ZAF,África do Sul,suicidio,Taxa de suicídio,22.3,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+ZAF,África do Sul,casamento_infantil,Casamento antes dos 18 anos,3.6,2016,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+ZAF,África do Sul,wgi_ge,Eficácia do governo,47.0588,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+ZAF,África do Sul,agua,Acesso a água potável,90.1917,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+ZAF,África do Sul,saneamento,Acesso a saneamento,77.3845,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+ZAF,África do Sul,eletricidade,Acesso a eletricidade,90.2,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+ZAF,África do Sul,movel,Telemóveis,179.3363,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+ZAF,África do Sul,internet,Utilizadores de internet,78.3576,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+ZAF,África do Sul,produtividade,Crescimento da produtividade,-0.119,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+ZAF,África do Sul,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),73.2673,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+ZAF,África do Sul,wgi_pv,Estabilidade política,31.5534,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+ZAF,África do Sul,wgi_rq,Qualidade das regras para empresas,51.9608,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+ZAF,África do Sul,wgi_cc,Controlo da corrupção,52.9126,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+ZAF,África do Sul,estado_direito,Estado de direito,53.8835,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+ZAF,África do Sul,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,8.1756,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+ZAF,África do Sul,participacao_feminina,Mulheres no mercado de trabalho,80.7933,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+ZAF,África do Sul,emp,Pressão sobre a moeda,-0.9584,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+ZAF,África do Sul,divida_familias,Dívida das famílias,33.7213,2024,medido,FMI Global Debt Database (HH_LS),
+ZAF,África do Sul,divida_curto_prazo,Dívida externa a pagar num ano,71.5649,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+ZAF,África do Sul,protecao_social,Pessoas com alguma proteção social,61.84,2024,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+ZAF,África do Sul,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.481,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+ZAF,África do Sul,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.98,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+ZAF,África do Sul,esperanca_vida,Esperança de vida,66.312,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+ZAF,África do Sul,homicidios,Homicídios,43.7203,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+ZAF,África do Sul,anos_escolaridade,Anos de escola esperados para uma criança,13.8665,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+ZAF,África do Sul,spar,"Preparação para epidemias (OMS, 0 a 100)",63.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+ZAF,África do Sul,cpi,Perceção da corrupção (TI; 100 = muito limpo),41.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+ZAF,África do Sul,subnutricao,Pessoas subnutridas,11.2,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+ZAF,África do Sul,dep_cereais,Cereais importados,40.5842,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+ZAF,África do Sul,democracia,"Democracia (V-Dem, 0 a 100)",63.3,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+ZAF,África do Sul,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",81.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+ZAF,África do Sul,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",83.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+ZAF,África do Sul,rsf,Liberdade de imprensa (RSF; 0 = mais livre),21.59,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+ZAF,África do Sul,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",83.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+ZAF,África do Sul,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+ZAF,África do Sul,tfr,Filhos por mulher,2.205,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+ZAF,África do Sul,dependencia_idosos,População com 65 ou mais anos,6.885,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+ZAF,África do Sul,saldo_migratorio,Saldo migratório,0.2261,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

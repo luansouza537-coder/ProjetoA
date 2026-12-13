@@ -1,0 +1,63 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+VEN,Venezuela,crescimento_pib,Crescimento da economia,9.0,2025,medido,FMI WEO (NGDP_RPCH),
+VEN,Venezuela,pib_pc_ppp,Rendimento médio por pessoa,21282.64,2011,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+VEN,Venezuela,fbkf,Investimento,4.575,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+VEN,Venezuela,producao_industrial,Crescimento da indústria,-5.8425,2014,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+VEN,Venezuela,emprego_agricultura,Emprego na agricultura,8.8747,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+VEN,Venezuela,va_manufatura,Peso da indústria transformadora,0.0,2011,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+VEN,Venezuela,inflacao_ipc,Inflação,252.0,2025,medido,FMI WEO (PCPIPCH),
+VEN,Venezuela,reer_desvio,Desvio da taxa de câmbio real face à média,590.4981,2016,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+VEN,Venezuela,juros_reais,Juros reais,-89.472,2017,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+VEN,Venezuela,credito_privado,Crédito a famílias e empresas,27.4728,2013,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+VEN,Venezuela,credit_gap,Crédito acima da tendência (credit gap),5.9395,2013,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+VEN,Venezuela,saldo_fiscal,Saldo do orçamento antes de juros,-4.5285,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+VEN,Venezuela,receita,Receita do Estado,16.5285,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+VEN,Venezuela,juros_receita,Juros da dívida pública,0.0223,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+VEN,Venezuela,balanca_comercial,Exportações menos importações,4.7948,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+VEN,Venezuela,conta_corrente,Saldo com o exterior,0.6,2025,medido,FMI WEO (BCA_NGDPD),
+VEN,Venezuela,reservas_meses,Reservas em moeda estrangeira,3.6538,2016,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+VEN,Venezuela,ied_liquido,Investimento estrangeiro líquido,-0.8017,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+VEN,Venezuela,remessas,Dinheiro enviado por emigrantes,4.3196,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+VEN,Venezuela,dep_energia,Energia importada,-100.5863,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+VEN,Venezuela,desemprego,Desemprego,5.307,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+VEN,Venezuela,informalidade,Emprego precário (por conta própria ou familiar),37.2977,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+VEN,Venezuela,neet,Jovens sem estudar nem trabalhar,37.13,2020,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+VEN,Venezuela,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2006)
+VEN,Venezuela,pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2006)
+VEN,Venezuela,mortalidade_infantil,Mortalidade infantil,21.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+VEN,Venezuela,oop_saude,Saúde paga do próprio bolso,29.6867,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+VEN,Venezuela,matricula_superior,Acesso ao ensino superior,78.2699,2009,medido,Banco Mundial WDI (SE.TER.ENRR),
+VEN,Venezuela,suicidio,Taxa de suicídio,8.63,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+VEN,Venezuela,wgi_ge,Eficácia do governo,6.3725,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+VEN,Venezuela,agua,Acesso a água potável,93.3316,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+VEN,Venezuela,saneamento,Acesso a saneamento,98.3956,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+VEN,Venezuela,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+VEN,Venezuela,movel,Telemóveis,71.0076,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+VEN,Venezuela,internet,Utilizadores de internet,76.6789,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+VEN,Venezuela,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),4.9505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+VEN,Venezuela,wgi_pv,Estabilidade política,10.6796,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+VEN,Venezuela,wgi_rq,Qualidade das regras para empresas,0.9804,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+VEN,Venezuela,wgi_cc,Controlo da corrupção,3.3981,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+VEN,Venezuela,estado_direito,Estado de direito,0.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+VEN,Venezuela,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,97.6778,2013,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+VEN,Venezuela,participacao_feminina,Mulheres no mercado de trabalho,54.9413,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+VEN,Venezuela,emp,Pressão sobre a moeda,-0.2452,2017,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+VEN,Venezuela,protecao_social,Pessoas com alguma proteção social,30.8,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+VEN,Venezuela,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.615,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+VEN,Venezuela,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),8.91,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+VEN,Venezuela,esperanca_vida,Esperança de vida,72.673,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+VEN,Venezuela,homicidios,Homicídios,12.6466,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),Aviso: números oficiais com quedas muito rápidas que fontes independentes não confirmam
+VEN,Venezuela,anos_escolaridade,Anos de escola esperados para uma criança,13.6475,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+VEN,Venezuela,spar,"Preparação para epidemias (OMS, 0 a 100)",73.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+VEN,Venezuela,cpi,Perceção da corrupção (TI; 100 = muito limpo),10.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+VEN,Venezuela,subnutricao,Pessoas subnutridas,5.3,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5; Aviso: números oficiais com quedas muito rápidas que fontes independentes não confirmam"
+VEN,Venezuela,dep_cereais,Cereais importados,44.2613,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+VEN,Venezuela,democracia,"Democracia (V-Dem, 0 a 100)",4.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+VEN,Venezuela,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",13.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+VEN,Venezuela,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",14.8,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+VEN,Venezuela,rsf,Liberdade de imprensa (RSF; 0 = mais livre),47.6,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+VEN,Venezuela,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",74.8,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+VEN,Venezuela,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+VEN,Venezuela,tfr,Filhos por mulher,2.077,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+VEN,Venezuela,dependencia_idosos,População com 65 ou mais anos,10.0183,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+VEN,Venezuela,saldo_migratorio,Saldo migratório,-0.3523,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

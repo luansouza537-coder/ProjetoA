@@ -1,0 +1,72 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+MDA,Moldávia,crescimento_pib,Crescimento da economia,2.4,2025,medido,FMI WEO (NGDP_RPCH),
+MDA,Moldávia,pib_pc_ppp,Rendimento médio por pessoa,19995.7591,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+MDA,Moldávia,fbkf,Investimento,22.0382,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+MDA,Moldávia,producao_industrial,Crescimento da indústria,4.229,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+MDA,Moldávia,emprego_agricultura,Emprego na agricultura,50.502,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+MDA,Moldávia,va_manufatura,Peso da indústria transformadora,7.409,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+MDA,Moldávia,inflacao_ipc,Inflação,7.8,2025,medido,FMI WEO (PCPIPCH),
+MDA,Moldávia,reer_desvio,Desvio da taxa de câmbio real face à média,38.9382,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+MDA,Moldávia,juros_reais,Juros reais,2.2768,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MDA,Moldávia,credito_privado,Crédito a famílias e empresas,33.5939,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+MDA,Moldávia,npl,Crédito malparado,4.1738,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+MDA,Moldávia,credit_gap,Crédito acima da tendência (credit gap),3.6184,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MDA,Moldávia,capital_bancario,capital_bancario,11.6405,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+MDA,Moldávia,saldo_fiscal,Saldo do orçamento antes de juros,-2.6066,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+MDA,Moldávia,receita,Receita do Estado,35.5347,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+MDA,Moldávia,juros_receita,Juros da dívida pública,3.5057,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+MDA,Moldávia,divida_publica,Dívida pública,39.2,2025,medido,FMI WEO (GGXWDG_NGDP),
+MDA,Moldávia,balanca_comercial,Exportações menos importações,-29.1623,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+MDA,Moldávia,conta_corrente,Saldo com o exterior,-19.7,2025,medido,FMI WEO (BCA_NGDPD),
+MDA,Moldávia,reservas_meses,Reservas em moeda estrangeira,5.3971,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+MDA,Moldávia,divida_externa,Dívida externa,60.9422,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+MDA,Moldávia,servico_divida,Pagamento da dívida externa,17.7255,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+MDA,Moldávia,ied_liquido,Investimento estrangeiro líquido,1.7685,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+MDA,Moldávia,remessas,Dinheiro enviado por emigrantes,9.4064,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+MDA,Moldávia,dep_energia,Energia importada,85.1226,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+MDA,Moldávia,desemprego,Desemprego,1.505,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+MDA,Moldávia,informalidade,Emprego precário (por conta própria ou familiar),58.6194,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+MDA,Moldávia,neet,Jovens sem estudar nem trabalhar,9.052,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+MDA,Moldávia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.268,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+MDA,Moldávia,pobreza_monetaria,Pobreza extrema,0.0,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
+MDA,Moldávia,mortalidade_infantil,Mortalidade infantil,15.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+MDA,Moldávia,oop_saude,Saúde paga do próprio bolso,27.4689,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+MDA,Moldávia,matricula_superior,Acesso ao ensino superior,74.7109,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+MDA,Moldávia,lays,Anos de escola com aprendizagem efetiva,8.2888,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+MDA,Moldávia,suicidio,Taxa de suicídio,14.14,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+MDA,Moldávia,casamento_infantil,Casamento antes dos 18 anos,12.2,2012,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+MDA,Moldávia,wgi_ge,Eficácia do governo,57.8431,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+MDA,Moldávia,agua,Acesso a água potável,92.7079,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+MDA,Moldávia,saneamento,Acesso a saneamento,86.8829,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+MDA,Moldávia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+MDA,Moldávia,movel,Telemóveis,120.0835,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+MDA,Moldávia,internet,Utilizadores de internet,77.3688,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+MDA,Moldávia,produtividade,Crescimento da produtividade,3.7945,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+MDA,Moldávia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),59.4059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+MDA,Moldávia,wgi_pv,Estabilidade política,40.2913,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+MDA,Moldávia,wgi_rq,Qualidade das regras para empresas,52.451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+MDA,Moldávia,wgi_cc,Controlo da corrupção,48.5437,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+MDA,Moldávia,estado_direito,Estado de direito,47.5728,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+MDA,Moldávia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,1.7865,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+MDA,Moldávia,participacao_feminina,Mulheres no mercado de trabalho,100.1232,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+MDA,Moldávia,emp,Pressão sobre a moeda,-0.1155,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+MDA,Moldávia,divida_curto_prazo,Dívida externa a pagar num ano,40.7499,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+MDA,Moldávia,protecao_social,Pessoas com alguma proteção social,47.5,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+MDA,Moldávia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.731,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+MDA,Moldávia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.46,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+MDA,Moldávia,esperanca_vida,Esperança de vida,71.332,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+MDA,Moldávia,homicidios,Homicídios,2.5431,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+MDA,Moldávia,anos_escolaridade,Anos de escola esperados para uma criança,16.5136,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+MDA,Moldávia,spar,"Preparação para epidemias (OMS, 0 a 100)",61.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+MDA,Moldávia,cpi,Perceção da corrupção (TI; 100 = muito limpo),43.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+MDA,Moldávia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+MDA,Moldávia,dep_cereais,Cereais importados,6.1678,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+MDA,Moldávia,democracia,"Democracia (V-Dem, 0 a 100)",44.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+MDA,Moldávia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",60.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+MDA,Moldávia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",65.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+MDA,Moldávia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),31.61,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+MDA,Moldávia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.8,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+MDA,Moldávia,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+MDA,Moldávia,tfr,Filhos por mulher,1.726,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+MDA,Moldávia,dependencia_idosos,População com 65 ou mais anos,16.8577,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+MDA,Moldávia,saldo_migratorio,Saldo migratório,-1.261,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

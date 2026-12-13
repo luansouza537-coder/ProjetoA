@@ -1,0 +1,72 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+CMR,Camarões,crescimento_pib,Crescimento da economia,3.5,2025,medido,FMI WEO (NGDP_RPCH),
+CMR,Camarões,pib_pc_ppp,Rendimento médio por pessoa,5787.8544,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+CMR,Camarões,fbkf,Investimento,19.3426,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+CMR,Camarões,producao_industrial,Crescimento da indústria,3.0297,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+CMR,Camarões,emprego_agricultura,Emprego na agricultura,41.854,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+CMR,Camarões,va_manufatura,Peso da indústria transformadora,14.5674,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+CMR,Camarões,inflacao_ipc,Inflação,3.5,2025,medido,FMI WEO (PCPIPCH),
+CMR,Camarões,reer_desvio,Desvio da taxa de câmbio real face à média,14.1064,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+CMR,Camarões,credito_privado,Crédito a famílias e empresas,14.0911,2019,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+CMR,Camarões,npl,Crédito malparado,12.886,2023,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+CMR,Camarões,credit_gap,Crédito acima da tendência (credit gap),0.0192,2019,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+CMR,Camarões,capital_bancario,capital_bancario,6.6466,2023,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+CMR,Camarões,saldo_fiscal,Saldo do orçamento antes de juros,-1.008,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+CMR,Camarões,receita,Receita do Estado,14.6633,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+CMR,Camarões,juros_receita,Juros da dívida pública,7.3011,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+CMR,Camarões,divida_publica,Dívida pública,40.5,2025,medido,FMI WEO (GGXWDG_NGDP),
+CMR,Camarões,balanca_comercial,Exportações menos importações,-7.206,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+CMR,Camarões,conta_corrente,Saldo com o exterior,-3.8,2025,medido,FMI WEO (BCA_NGDPD),
+CMR,Camarões,reservas_meses,Reservas em moeda estrangeira,5.2751,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+CMR,Camarões,divida_externa,Dívida externa,30.2961,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+CMR,Camarões,servico_divida,Pagamento da dívida externa,22.1342,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+CMR,Camarões,ied_liquido,Investimento estrangeiro líquido,1.5476,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+CMR,Camarões,remessas,Dinheiro enviado por emigrantes,1.2949,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+CMR,Camarões,dep_energia,Energia importada,-26.4509,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+CMR,Camarões,desemprego,Desemprego,3.602,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+CMR,Camarões,informalidade,Emprego precário (por conta própria ou familiar),67.5592,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+CMR,Camarões,neet,Jovens sem estudar nem trabalhar,23.223,2021,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+CMR,Camarões,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.422,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+CMR,Camarões,pobreza_monetaria,Pobreza extrema,26.7,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
+CMR,Camarões,mortalidade_infantil,Mortalidade infantil,40.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+CMR,Camarões,oop_saude,Saúde paga do próprio bolso,67.6512,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+CMR,Camarões,matricula_superior,Acesso ao ensino superior,16.6614,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+CMR,Camarões,lays,Anos de escola com aprendizagem efetiva,5.2869,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+CMR,Camarões,suicidio,Taxa de suicídio,8.5,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+CMR,Camarões,casamento_infantil,Casamento antes dos 18 anos,29.8,2018,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+CMR,Camarões,wgi_ge,Eficácia do governo,19.6078,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+CMR,Camarões,agua,Acesso a água potável,71.4102,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+CMR,Camarões,saneamento,Acesso a saneamento,47.0729,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+CMR,Camarões,eletricidade,Acesso a eletricidade,72.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+CMR,Camarões,movel,Telemóveis,108.2131,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+CMR,Camarões,internet,Utilizadores de internet,46.2588,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+CMR,Camarões,produtividade,Crescimento da produtividade,0.5847,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+CMR,Camarões,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),17.8218,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+CMR,Camarões,wgi_pv,Estabilidade política,8.2524,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+CMR,Camarões,wgi_rq,Qualidade das regras para empresas,21.0784,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+CMR,Camarões,wgi_cc,Controlo da corrupção,13.1068,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+CMR,Camarões,estado_direito,Estado de direito,14.0777,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+CMR,Camarões,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,54.0712,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+CMR,Camarões,participacao_feminina,Mulheres no mercado de trabalho,76.5408,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+CMR,Camarões,emp,Pressão sobre a moeda,0.2003,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+CMR,Camarões,divida_familias,Dívida das famílias,4.4462,2019,medido,FMI Global Debt Database (HH_LS),
+CMR,Camarões,divida_curto_prazo,Dívida externa a pagar num ano,18.7868,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+CMR,Camarões,protecao_social,Pessoas com alguma proteção social,10.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+CMR,Camarões,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.386,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+CMR,Camarões,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.48,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+CMR,Camarões,esperanca_vida,Esperança de vida,63.968,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+CMR,Camarões,homicidios,Homicídios,6.7601,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+CMR,Camarões,anos_escolaridade,Anos de escola esperados para uma criança,10.9455,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+CMR,Camarões,spar,"Preparação para epidemias (OMS, 0 a 100)",43.0,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+CMR,Camarões,cpi,Perceção da corrupção (TI; 100 = muito limpo),26.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+CMR,Camarões,subnutricao,Pessoas subnutridas,4.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+CMR,Camarões,dep_cereais,Cereais importados,41.999,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+CMR,Camarões,democracia,"Democracia (V-Dem, 0 a 100)",11.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+CMR,Camarões,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",15.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+CMR,Camarões,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",53.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+CMR,Camarões,rsf,Liberdade de imprensa (RSF; 0 = mais livre),43.78,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+CMR,Camarões,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",76.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+CMR,Camarões,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+CMR,Camarões,tfr,Filhos por mulher,4.261,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+CMR,Camarões,dependencia_idosos,População com 65 ou mais anos,2.8176,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+CMR,Camarões,saldo_migratorio,Saldo migratório,-0.0515,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

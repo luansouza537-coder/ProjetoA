@@ -1,0 +1,69 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+GIN,Guiné,crescimento_pib,Crescimento da economia,6.9,2025,medido,FMI WEO (NGDP_RPCH),
+GIN,Guiné,pib_pc_ppp,Rendimento médio por pessoa,4934.6513,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+GIN,Guiné,fbkf,Investimento,38.0746,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+GIN,Guiné,producao_industrial,Crescimento da indústria,10.7676,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+GIN,Guiné,emprego_agricultura,Emprego na agricultura,47.3584,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+GIN,Guiné,va_manufatura,Peso da indústria transformadora,12.7454,2022,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+GIN,Guiné,inflacao_ipc,Inflação,3.1,2025,medido,FMI WEO (PCPIPCH),
+GIN,Guiné,juros_reais,Juros reais,10.931,2001,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+GIN,Guiné,credito_privado,Crédito a famílias e empresas,10.574,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+GIN,Guiné,npl,Crédito malparado,6.6901,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+GIN,Guiné,credit_gap,Crédito acima da tendência (credit gap),-0.9006,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GIN,Guiné,capital_bancario,capital_bancario,11.3531,2021,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+GIN,Guiné,saldo_fiscal,Saldo do orçamento antes de juros,-5.4333,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+GIN,Guiné,receita,Receita do Estado,12.5489,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+GIN,Guiné,juros_receita,Juros da dívida pública,7.5895,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+GIN,Guiné,divida_publica,Dívida pública,36.3,2025,medido,FMI WEO (GGXWDG_NGDP),
+GIN,Guiné,balanca_comercial,Exportações menos importações,-20.8541,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+GIN,Guiné,conta_corrente,Saldo com o exterior,-14.7,2025,medido,FMI WEO (BCA_NGDPD),
+GIN,Guiné,reservas_meses,Reservas em moeda estrangeira,1.2772,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+GIN,Guiné,divida_externa,Dívida externa,24.0953,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+GIN,Guiné,servico_divida,Pagamento da dívida externa,3.6747,2024,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+GIN,Guiné,ied_liquido,Investimento estrangeiro líquido,5.6053,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+GIN,Guiné,remessas,Dinheiro enviado por emigrantes,2.4648,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+GIN,Guiné,desemprego,Desemprego,5.163,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+GIN,Guiné,informalidade,Emprego precário (por conta própria ou familiar),79.1688,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+GIN,Guiné,neet,Jovens sem estudar nem trabalhar,26.694,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+GIN,Guiné,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+GIN,Guiné,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+GIN,Guiné,mortalidade_infantil,Mortalidade infantil,59.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+GIN,Guiné,oop_saude,Saúde paga do próprio bolso,54.4157,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+GIN,Guiné,matricula_superior,Acesso ao ensino superior,10.8547,2014,medido,Banco Mundial WDI (SE.TER.ENRR),
+GIN,Guiné,lays,Anos de escola com aprendizagem efetiva,4.5682,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+GIN,Guiné,suicidio,Taxa de suicídio,4.82,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+GIN,Guiné,casamento_infantil,Casamento antes dos 18 anos,46.5,2018,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+GIN,Guiné,wgi_ge,Eficácia do governo,13.7255,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+GIN,Guiné,agua,Acesso a água potável,74.1925,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+GIN,Guiné,saneamento,Acesso a saneamento,32.6496,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+GIN,Guiné,eletricidade,Acesso a eletricidade,53.8,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+GIN,Guiné,movel,Telemóveis,97.8795,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+GIN,Guiné,internet,Utilizadores de internet,33.3047,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+GIN,Guiné,produtividade,Crescimento da produtividade,4.7649,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+GIN,Guiné,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),21.2871,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+GIN,Guiné,wgi_pv,Estabilidade política,18.4466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+GIN,Guiné,wgi_rq,Qualidade das regras para empresas,13.7255,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+GIN,Guiné,wgi_cc,Controlo da corrupção,16.9903,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+GIN,Guiné,estado_direito,Estado de direito,13.5922,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+GIN,Guiné,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.4661,2016,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+GIN,Guiné,participacao_feminina,Mulheres no mercado de trabalho,67.5794,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+GIN,Guiné,emp,Pressão sobre a moeda,-0.1238,2020,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+GIN,Guiné,divida_curto_prazo,Dívida externa a pagar num ano,28.0738,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+GIN,Guiné,protecao_social,Pessoas com alguma proteção social,3.7,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+GIN,Guiné,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.313,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+GIN,Guiné,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.02,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+GIN,Guiné,esperanca_vida,Esperança de vida,60.904,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+GIN,Guiné,anos_escolaridade,Anos de escola esperados para uma criança,10.6457,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+GIN,Guiné,spar,"Preparação para epidemias (OMS, 0 a 100)",52.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+GIN,Guiné,cpi,Perceção da corrupção (TI; 100 = muito limpo),28.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+GIN,Guiné,subnutricao,Pessoas subnutridas,8.7,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+GIN,Guiné,dep_cereais,Cereais importados,29.6852,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+GIN,Guiné,democracia,"Democracia (V-Dem, 0 a 100)",9.5,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+GIN,Guiné,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",28.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+GIN,Guiné,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",56.0,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+GIN,Guiné,rsf,Liberdade de imprensa (RSF; 0 = mais livre),35.42,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+GIN,Guiné,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",53.2,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+GIN,Guiné,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+GIN,Guiné,tfr,Filhos por mulher,4.131,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+GIN,Guiné,dependencia_idosos,População com 65 ou mais anos,3.473,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+GIN,Guiné,saldo_migratorio,Saldo migratório,-0.1078,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

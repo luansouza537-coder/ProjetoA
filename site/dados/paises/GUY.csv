@@ -1,0 +1,68 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+GUY,Guiana,crescimento_pib,Crescimento da economia,19.3,2025,medido,FMI WEO (NGDP_RPCH),
+GUY,Guiana,pib_pc_ppp,Rendimento médio por pessoa,97899.0116,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+GUY,Guiana,fbkf,Investimento,32.334,2005,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+GUY,Guiana,producao_industrial,Crescimento da indústria,21.342,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+GUY,Guiana,emprego_agricultura,Emprego na agricultura,12.2137,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+GUY,Guiana,va_manufatura,Peso da indústria transformadora,1.8987,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+GUY,Guiana,inflacao_ipc,Inflação,3.3,2025,medido,FMI WEO (PCPIPCH),
+GUY,Guiana,reer_desvio,Desvio da taxa de câmbio real face à média,6.2324,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+GUY,Guiana,juros_reais,Juros reais,17.5552,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+GUY,Guiana,credito_privado,Crédito a famílias e empresas,15.6083,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+GUY,Guiana,credit_gap,Crédito acima da tendência (credit gap),-6.072,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GUY,Guiana,saldo_fiscal,Saldo do orçamento antes de juros,-5.1174,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+GUY,Guiana,receita,Receita do Estado,17.9806,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+GUY,Guiana,juros_receita,Juros da dívida pública,2.3294,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+GUY,Guiana,divida_publica,Dívida pública,28.9,2025,medido,FMI WEO (GGXWDG_NGDP),
+GUY,Guiana,balanca_comercial,Exportações menos importações,-25.105,2005,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+GUY,Guiana,conta_corrente,Saldo com o exterior,21.4,2025,medido,FMI WEO (BCA_NGDPD),
+GUY,Guiana,reservas_meses,Reservas em moeda estrangeira,0.8499,2023,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+GUY,Guiana,divida_externa,Dívida externa,19.2449,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+GUY,Guiana,servico_divida,Pagamento da dívida externa,3.2066,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+GUY,Guiana,ied_liquido,Investimento estrangeiro líquido,-6.7493,2023,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+GUY,Guiana,remessas,Dinheiro enviado por emigrantes,3.2248,2023,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+GUY,Guiana,desemprego,Desemprego,11.962,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+GUY,Guiana,informalidade,Emprego precário (por conta própria ou familiar),25.3394,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+GUY,Guiana,neet,Jovens sem estudar nem trabalhar,31.311,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+GUY,Guiana,mortalidade_infantil,Mortalidade infantil,23.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+GUY,Guiana,oop_saude,Saúde paga do próprio bolso,26.3274,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+GUY,Guiana,matricula_superior,Acesso ao ensino superior,26.4316,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+GUY,Guiana,lays,Anos de escola com aprendizagem efetiva,6.7632,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+GUY,Guiana,suicidio,Taxa de suicídio,24.78,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+GUY,Guiana,casamento_infantil,Casamento antes dos 18 anos,32.3,2020,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+GUY,Guiana,wgi_ge,Eficácia do governo,53.9216,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+GUY,Guiana,agua,Acesso a água potável,95.6443,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+GUY,Guiana,saneamento,Acesso a saneamento,91.3087,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+GUY,Guiana,eletricidade,Acesso a eletricidade,93.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+GUY,Guiana,movel,Telemóveis,112.565,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+GUY,Guiana,internet,Utilizadores de internet,83.0008,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+GUY,Guiana,produtividade,Crescimento da produtividade,18.7016,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+GUY,Guiana,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),52.4752,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+GUY,Guiana,wgi_pv,Estabilidade política,52.4272,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+GUY,Guiana,wgi_rq,Qualidade das regras para empresas,37.7451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+GUY,Guiana,wgi_cc,Controlo da corrupção,41.2621,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+GUY,Guiana,estado_direito,Estado de direito,43.2039,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+GUY,Guiana,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,88.934,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+GUY,Guiana,participacao_feminina,Mulheres no mercado de trabalho,74.7777,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+GUY,Guiana,emp,Pressão sobre a moeda,-1.3684,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+GUY,Guiana,divida_curto_prazo,Dívida externa a pagar num ano,6.3113,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+GUY,Guiana,protecao_social,Pessoas com alguma proteção social,100.0,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+GUY,Guiana,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.53,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+GUY,Guiana,esperanca_vida,Esperança de vida,70.319,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+GUY,Guiana,homicidios,Homicídios,19.1202,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+GUY,Guiana,anos_escolaridade,Anos de escola esperados para uma criança,11.7835,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+GUY,Guiana,spar,"Preparação para epidemias (OMS, 0 a 100)",37.0,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+GUY,Guiana,cpi,Perceção da corrupção (TI; 100 = muito limpo),39.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+GUY,Guiana,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+GUY,Guiana,dep_cereais,Cereais importados,11.4643,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+GUY,Guiana,democracia,"Democracia (V-Dem, 0 a 100)",32.8,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+GUY,Guiana,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",74.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+GUY,Guiana,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",77.1,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+GUY,Guiana,rsf,Liberdade de imprensa (RSF; 0 = mais livre),25.61,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+GUY,Guiana,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",81.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+GUY,Guiana,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+GUY,Guiana,tfr,Filhos por mulher,2.395,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+GUY,Guiana,dependencia_idosos,População com 65 ou mais anos,6.9807,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+GUY,Guiana,saldo_migratorio,Saldo migratório,-0.6091,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+GUY,Guiana,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+GUY,Guiana,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

@@ -1,0 +1,72 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+LKA,Sri Lanca,crescimento_pib,Crescimento da economia,5.0,2025,medido,FMI WEO (NGDP_RPCH),
+LKA,Sri Lanca,pib_pc_ppp,Rendimento médio por pessoa,17065.0299,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+LKA,Sri Lanca,fbkf,Investimento,20.7726,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+LKA,Sri Lanca,producao_industrial,Crescimento da indústria,7.7937,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+LKA,Sri Lanca,emprego_agricultura,Emprego na agricultura,25.8568,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+LKA,Sri Lanca,va_manufatura,Peso da indústria transformadora,17.1159,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+LKA,Sri Lanca,inflacao_ipc,Inflação,-0.5,2025,medido,FMI WEO (PCPIPCH),
+LKA,Sri Lanca,juros_reais,Juros reais,7.0989,2019,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+LKA,Sri Lanca,credito_privado,Crédito a famílias e empresas,47.0085,2019,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+LKA,Sri Lanca,npl,Crédito malparado,9.8722,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+LKA,Sri Lanca,credit_gap,Crédito acima da tendência (credit gap),3.6225,2019,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+LKA,Sri Lanca,capital_bancario,capital_bancario,6.9197,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+LKA,Sri Lanca,saldo_fiscal,Saldo do orçamento antes de juros,5.3611,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+LKA,Sri Lanca,receita,Receita do Estado,16.7493,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+LKA,Sri Lanca,juros_receita,Juros da dívida pública,45.5866,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+LKA,Sri Lanca,divida_publica,Dívida pública,96.8,2025,medido,FMI WEO (GGXWDG_NGDP),
+LKA,Sri Lanca,balanca_comercial,Exportações menos importações,-3.8742,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+LKA,Sri Lanca,conta_corrente,Saldo com o exterior,1.6,2025,medido,FMI WEO (BCA_NGDPD),
+LKA,Sri Lanca,reservas_meses,Reservas em moeda estrangeira,2.8651,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+LKA,Sri Lanca,divida_externa,Dívida externa,53.9855,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+LKA,Sri Lanca,servico_divida,Pagamento da dívida externa,26.3458,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+LKA,Sri Lanca,ied_liquido,Investimento estrangeiro líquido,0.869,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+LKA,Sri Lanca,remessas,Dinheiro enviado por emigrantes,7.6321,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+LKA,Sri Lanca,dep_energia,Energia importada,59.5178,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+LKA,Sri Lanca,desemprego,Desemprego,4.005,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+LKA,Sri Lanca,informalidade,Emprego precário (por conta própria ou familiar),39.2438,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+LKA,Sri Lanca,neet,Jovens sem estudar nem trabalhar,17.234,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+LKA,Sri Lanca,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+LKA,Sri Lanca,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+LKA,Sri Lanca,mortalidade_infantil,Mortalidade infantil,5.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+LKA,Sri Lanca,oop_saude,Saúde paga do próprio bolso,54.8107,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+LKA,Sri Lanca,matricula_superior,Acesso ao ensino superior,20.7413,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+LKA,Sri Lanca,lays,Anos de escola com aprendizagem efetiva,8.4622,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+LKA,Sri Lanca,suicidio,Taxa de suicídio,14.74,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+LKA,Sri Lanca,casamento_infantil,Casamento antes dos 18 anos,9.8,2016,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+LKA,Sri Lanca,wgi_ge,Eficácia do governo,42.6471,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+LKA,Sri Lanca,agua,Acesso a água potável,90.2138,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+LKA,Sri Lanca,saneamento,Acesso a saneamento,95.353,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+LKA,Sri Lanca,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+LKA,Sri Lanca,movel,Telemóveis,132.5487,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+LKA,Sri Lanca,internet,Utilizadores de internet,54.59,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+LKA,Sri Lanca,produtividade,Crescimento da produtividade,5.2036,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+LKA,Sri Lanca,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),50.9901,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+LKA,Sri Lanca,wgi_pv,Estabilidade política,42.233,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+LKA,Sri Lanca,wgi_rq,Qualidade das regras para empresas,41.6667,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+LKA,Sri Lanca,wgi_cc,Controlo da corrupção,45.6311,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+LKA,Sri Lanca,estado_direito,Estado de direito,46.1165,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+LKA,Sri Lanca,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,3.6307,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+LKA,Sri Lanca,participacao_feminina,Mulheres no mercado de trabalho,45.7298,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+LKA,Sri Lanca,emp,Pressão sobre a moeda,-1.1078,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+LKA,Sri Lanca,divida_familias,Dívida das famílias,12.0181,2019,medido,FMI Global Debt Database (HH_LS),
+LKA,Sri Lanca,divida_curto_prazo,Dívida externa a pagar num ano,95.4718,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+LKA,Sri Lanca,protecao_social,Pessoas com alguma proteção social,41.3,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+LKA,Sri Lanca,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.654,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+LKA,Sri Lanca,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.13,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+LKA,Sri Lanca,esperanca_vida,Esperança de vida,77.672,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+LKA,Sri Lanca,homicidios,Homicídios,3.3109,2019,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+LKA,Sri Lanca,anos_escolaridade,Anos de escola esperados para uma criança,12.6565,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+LKA,Sri Lanca,spar,"Preparação para epidemias (OMS, 0 a 100)",65.3846,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+LKA,Sri Lanca,cpi,Perceção da corrupção (TI; 100 = muito limpo),32.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+LKA,Sri Lanca,subnutricao,Pessoas subnutridas,4.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+LKA,Sri Lanca,dep_cereais,Cereais importados,26.6665,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+LKA,Sri Lanca,democracia,"Democracia (V-Dem, 0 a 100)",61.3,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+LKA,Sri Lanca,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",63.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+LKA,Sri Lanca,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",87.1,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+LKA,Sri Lanca,rsf,Liberdade de imprensa (RSF; 0 = mais livre),42.2,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+LKA,Sri Lanca,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",74.2,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+LKA,Sri Lanca,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+LKA,Sri Lanca,tfr,Filhos por mulher,1.952,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+LKA,Sri Lanca,dependencia_idosos,População com 65 ou mais anos,12.4747,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+LKA,Sri Lanca,saldo_migratorio,Saldo migratório,-0.1412,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

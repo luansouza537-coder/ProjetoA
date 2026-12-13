@@ -1,0 +1,70 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+BOL,Bolívia,crescimento_pib,Crescimento da economia,-1.6,2025,medido,FMI WEO (NGDP_RPCH),
+BOL,Bolívia,pib_pc_ppp,Rendimento médio por pessoa,12873.0395,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+BOL,Bolívia,fbkf,Investimento,16.6088,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+BOL,Bolívia,producao_industrial,Crescimento da indústria,-2.7543,2024,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+BOL,Bolívia,emprego_agricultura,Emprego na agricultura,24.7144,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+BOL,Bolívia,va_manufatura,Peso da indústria transformadora,13.0662,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+BOL,Bolívia,inflacao_ipc,Inflação,19.5,2025,medido,FMI WEO (PCPIPCH),
+BOL,Bolívia,reer_desvio,Desvio da taxa de câmbio real face à média,21.9452,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+BOL,Bolívia,juros_reais,Juros reais,-8.1115,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BOL,Bolívia,credito_privado,Crédito a famílias e empresas,51.7524,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+BOL,Bolívia,npl,Crédito malparado,3.1442,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+BOL,Bolívia,credit_gap,Crédito acima da tendência (credit gap),-7.8498,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BOL,Bolívia,capital_bancario,capital_bancario,7.0424,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+BOL,Bolívia,saldo_fiscal,Saldo do orçamento antes de juros,-8.8452,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+BOL,Bolívia,receita,Receita do Estado,16.7846,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+BOL,Bolívia,juros_receita,Juros da dívida pública,15.0215,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+BOL,Bolívia,divida_publica,Dívida pública,83.3,2025,medido,FMI WEO (GGXWDG_NGDP),
+BOL,Bolívia,balanca_comercial,Exportações menos importações,-4.1077,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+BOL,Bolívia,conta_corrente,Saldo com o exterior,-1.9,2025,medido,FMI WEO (BCA_NGDPD),
+BOL,Bolívia,reservas_meses,Reservas em moeda estrangeira,0.5137,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+BOL,Bolívia,divida_externa,Dívida externa,26.3706,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+BOL,Bolívia,servico_divida,Pagamento da dívida externa,13.8795,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+BOL,Bolívia,ied_liquido,Investimento estrangeiro líquido,0.519,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+BOL,Bolívia,remessas,Dinheiro enviado por emigrantes,1.9245,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+BOL,Bolívia,dep_energia,Energia importada,-25.5742,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+BOL,Bolívia,desemprego,Desemprego,2.967,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+BOL,Bolívia,informalidade,Emprego precário (por conta própria ou familiar),62.6904,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+BOL,Bolívia,neet,Jovens sem estudar nem trabalhar,7.957,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+BOL,Bolívia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.409,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+BOL,Bolívia,pobreza_monetaria,Pobreza extrema,2.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
+BOL,Bolívia,mortalidade_infantil,Mortalidade infantil,14.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+BOL,Bolívia,oop_saude,Saúde paga do próprio bolso,27.3155,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+BOL,Bolívia,suicidio,Taxa de suicídio,4.2,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+BOL,Bolívia,casamento_infantil,Casamento antes dos 18 anos,14.5,2023,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+BOL,Bolívia,wgi_ge,Eficácia do governo,25.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+BOL,Bolívia,agua,Acesso a água potável,93.3877,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+BOL,Bolívia,saneamento,Acesso a saneamento,71.5839,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+BOL,Bolívia,eletricidade,Acesso a eletricidade,96.6,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+BOL,Bolívia,movel,Telemóveis,98.0288,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+BOL,Bolívia,internet,Utilizadores de internet,79.7047,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+BOL,Bolívia,produtividade,Crescimento da produtividade,-4.0458,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+BOL,Bolívia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),45.0495,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+BOL,Bolívia,wgi_pv,Estabilidade política,38.835,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+BOL,Bolívia,wgi_rq,Qualidade das regras para empresas,10.2941,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+BOL,Bolívia,wgi_cc,Controlo da corrupção,13.5922,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+BOL,Bolívia,estado_direito,Estado de direito,9.7087,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+BOL,Bolívia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,11.6668,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+BOL,Bolívia,participacao_feminina,Mulheres no mercado de trabalho,86.2966,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+BOL,Bolívia,emp,Pressão sobre a moeda,1.6998,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+BOL,Bolívia,divida_curto_prazo,Dívida externa a pagar num ano,32.1371,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+BOL,Bolívia,protecao_social,Pessoas com alguma proteção social,38.4,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+BOL,Bolívia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.588,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+BOL,Bolívia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.3,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+BOL,Bolívia,esperanca_vida,Esperança de vida,68.739,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+BOL,Bolívia,homicidios,Homicídios,4.4184,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+BOL,Bolívia,anos_escolaridade,Anos de escola esperados para uma criança,15.6106,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+BOL,Bolívia,spar,"Preparação para epidemias (OMS, 0 a 100)",41.6154,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+BOL,Bolívia,cpi,Perceção da corrupção (TI; 100 = muito limpo),28.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+BOL,Bolívia,subnutricao,Pessoas subnutridas,19.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+BOL,Bolívia,dep_cereais,Cereais importados,8.306,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+BOL,Bolívia,democracia,"Democracia (V-Dem, 0 a 100)",35.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+BOL,Bolívia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",69.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+BOL,Bolívia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",68.0,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+BOL,Bolívia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),35.47,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+BOL,Bolívia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",84.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+BOL,Bolívia,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+BOL,Bolívia,tfr,Filhos por mulher,2.523,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+BOL,Bolívia,dependencia_idosos,População com 65 ou mais anos,5.74,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+BOL,Bolívia,saldo_migratorio,Saldo migratório,-0.0253,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

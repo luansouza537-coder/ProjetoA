@@ -1,0 +1,72 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+THA,Tailândia,crescimento_pib,Crescimento da economia,2.4,2025,medido,FMI WEO (NGDP_RPCH),
+THA,Tailândia,pib_pc_ppp,Rendimento médio por pessoa,26250.0724,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+THA,Tailândia,fbkf,Investimento,22.6636,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+THA,Tailândia,producao_industrial,Crescimento da indústria,0.807,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+THA,Tailândia,emprego_agricultura,Emprego na agricultura,28.5567,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+THA,Tailândia,va_manufatura,Peso da indústria transformadora,23.7436,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+THA,Tailândia,inflacao_ipc,Inflação,-0.1,2025,medido,FMI WEO (PCPIPCH),
+THA,Tailândia,juros_reais,Juros reais,5.909,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+THA,Tailândia,credito_privado,Crédito a famílias e empresas,143.0801,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+THA,Tailândia,npl,Crédito malparado,2.8154,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+THA,Tailândia,credit_gap,Crédito acima da tendência (credit gap),-14.2732,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+THA,Tailândia,capital_bancario,capital_bancario,11.1256,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+THA,Tailândia,saldo_fiscal,Saldo do orçamento antes de juros,-0.5715,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+THA,Tailândia,receita,Receita do Estado,21.0592,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+THA,Tailândia,juros_receita,Juros da dívida pública,5.4711,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+THA,Tailândia,divida_publica,Dívida pública,64.7,2025,medido,FMI WEO (GGXWDG_NGDP),
+THA,Tailândia,balanca_comercial,Exportações menos importações,3.8825,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+THA,Tailândia,conta_corrente,Saldo com o exterior,3.0,2025,medido,FMI WEO (BCA_NGDPD),
+THA,Tailândia,reservas_meses,Reservas em moeda estrangeira,8.0511,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+THA,Tailândia,divida_externa,Dívida externa,37.1605,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+THA,Tailândia,servico_divida,Pagamento da dívida externa,2.6578,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+THA,Tailândia,ied_liquido,Investimento estrangeiro líquido,1.5511,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+THA,Tailândia,remessas,Dinheiro enviado por emigrantes,2.0622,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+THA,Tailândia,dep_energia,Energia importada,57.2705,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+THA,Tailândia,desemprego,Desemprego,0.781,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+THA,Tailândia,informalidade,Emprego precário (por conta própria ou familiar),47.9825,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+THA,Tailândia,neet,Jovens sem estudar nem trabalhar,12.409,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+THA,Tailândia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.333,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+THA,Tailândia,pobreza_monetaria,Pobreza extrema,0.0,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
+THA,Tailândia,mortalidade_infantil,Mortalidade infantil,7.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+THA,Tailândia,oop_saude,Saúde paga do próprio bolso,9.934,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+THA,Tailândia,matricula_superior,Acesso ao ensino superior,49.0776,2025,medido,Banco Mundial WDI (SE.TER.ENRR),
+THA,Tailândia,lays,Anos de escola com aprendizagem efetiva,8.6831,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+THA,Tailândia,suicidio,Taxa de suicídio,16.59,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+THA,Tailândia,casamento_infantil,Casamento antes dos 18 anos,17.0,2022,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+THA,Tailândia,wgi_ge,Eficácia do governo,61.2745,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+THA,Tailândia,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+THA,Tailândia,saneamento,Acesso a saneamento,99.3505,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+THA,Tailândia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+THA,Tailândia,movel,Telemóveis,160.6393,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+THA,Tailândia,internet,Utilizadores de internet,90.8672,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+THA,Tailândia,produtividade,Crescimento da produtividade,2.7997,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+THA,Tailândia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),37.6238,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+THA,Tailândia,wgi_pv,Estabilidade política,23.301,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+THA,Tailândia,wgi_rq,Qualidade das regras para empresas,59.8039,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+THA,Tailândia,wgi_cc,Controlo da corrupção,36.8932,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+THA,Tailândia,estado_direito,Estado de direito,50.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+THA,Tailândia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,2.3688,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+THA,Tailândia,participacao_feminina,Mulheres no mercado de trabalho,78.6373,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+THA,Tailândia,emp,Pressão sobre a moeda,-1.1941,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+THA,Tailândia,divida_familias,Dívida das famílias,86.7161,2023,medido,FMI Global Debt Database (HH_LS),
+THA,Tailândia,divida_curto_prazo,Dívida externa a pagar num ano,29.2875,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+THA,Tailândia,protecao_social,Pessoas com alguma proteção social,70.1,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+THA,Tailândia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.68,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+THA,Tailândia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),6.7,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+THA,Tailândia,esperanca_vida,Esperança de vida,76.564,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+THA,Tailândia,homicidios,Homicídios,4.7923,2011,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+THA,Tailândia,anos_escolaridade,Anos de escola esperados para uma criança,14.5646,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+THA,Tailândia,spar,"Preparação para epidemias (OMS, 0 a 100)",88.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+THA,Tailândia,cpi,Perceção da corrupção (TI; 100 = muito limpo),34.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+THA,Tailândia,subnutricao,Pessoas subnutridas,5.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+THA,Tailândia,dep_cereais,Cereais importados,16.6488,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+THA,Tailândia,democracia,"Democracia (V-Dem, 0 a 100)",31.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+THA,Tailândia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",33.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+THA,Tailândia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",58.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+THA,Tailândia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),45.22,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+THA,Tailândia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",68.8,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+THA,Tailândia,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+THA,Tailândia,tfr,Filhos por mulher,1.204,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+THA,Tailândia,dependencia_idosos,População com 65 ou mais anos,16.0174,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+THA,Tailândia,saldo_migratorio,Saldo migratório,0.0384,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

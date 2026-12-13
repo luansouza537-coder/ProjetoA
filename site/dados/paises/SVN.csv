@@ -1,0 +1,67 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+SVN,Eslovénia,crescimento_pib,Crescimento da economia,1.5,2025,medido,FMI WEO (NGDP_RPCH),
+SVN,Eslovénia,pib_pc_ppp,Rendimento médio por pessoa,59244.7106,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+SVN,Eslovénia,fbkf,Investimento,21.1255,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+SVN,Eslovénia,producao_industrial,Crescimento da indústria,0.3743,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+SVN,Eslovénia,emprego_agricultura,Emprego na agricultura,3.6572,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+SVN,Eslovénia,va_manufatura,Peso da indústria transformadora,18.6047,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+SVN,Eslovénia,inflacao_ipc,Inflação,2.5,2025,medido,FMI WEO (PCPIPCH),
+SVN,Eslovénia,credito_privado,Crédito a famílias e empresas,35.4165,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+SVN,Eslovénia,npl,Crédito malparado,2.3749,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+SVN,Eslovénia,credit_gap,Crédito acima da tendência (credit gap),-6.6626,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SVN,Eslovénia,capital_bancario,capital_bancario,10.3204,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+SVN,Eslovénia,saldo_fiscal,Saldo do orçamento antes de juros,-1.6934,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+SVN,Eslovénia,receita,Receita do Estado,46.6235,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+SVN,Eslovénia,juros_receita,Juros da dívida pública,1.7515,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+SVN,Eslovénia,divida_publica,Dívida pública,65.1,2025,medido,FMI WEO (GGXWDG_NGDP),
+SVN,Eslovénia,balanca_comercial,Exportações menos importações,5.3636,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+SVN,Eslovénia,conta_corrente,Saldo com o exterior,4.1,2025,medido,FMI WEO (BCA_NGDPD),
+SVN,Eslovénia,reservas_meses,Reservas em moeda estrangeira,0.6783,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+SVN,Eslovénia,ied_liquido,Investimento estrangeiro líquido,0.9268,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+SVN,Eslovénia,remessas,Dinheiro enviado por emigrantes,1.3657,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+SVN,Eslovénia,dep_energia,Energia importada,45.9949,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+SVN,Eslovénia,desemprego,Desemprego,3.175,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+SVN,Eslovénia,informalidade,Emprego precário (por conta própria ou familiar),10.6054,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+SVN,Eslovénia,neet,Jovens sem estudar nem trabalhar,6.825,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+SVN,Eslovénia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.247,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+SVN,Eslovénia,pobreza_monetaria,Pobreza extrema,0.0,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+SVN,Eslovénia,mortalidade_infantil,Mortalidade infantil,1.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+SVN,Eslovénia,oop_saude,Saúde paga do próprio bolso,11.745,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+SVN,Eslovénia,matricula_superior,Acesso ao ensino superior,80.0807,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+SVN,Eslovénia,lays,Anos de escola com aprendizagem efetiva,11.3709,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+SVN,Eslovénia,suicidio,Taxa de suicídio,18.85,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+SVN,Eslovénia,wgi_ge,Eficácia do governo,82.8431,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+SVN,Eslovénia,agua,Acesso a água potável,99.5746,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+SVN,Eslovénia,saneamento,Acesso a saneamento,98.3112,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+SVN,Eslovénia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+SVN,Eslovénia,movel,Telemóveis,130.8609,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+SVN,Eslovénia,internet,Utilizadores de internet,90.7636,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+SVN,Eslovénia,produtividade,Crescimento da produtividade,0.7454,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+SVN,Eslovénia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),84.6535,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+SVN,Eslovénia,wgi_pv,Estabilidade política,75.7282,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+SVN,Eslovénia,wgi_rq,Qualidade das regras para empresas,77.451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+SVN,Eslovénia,wgi_cc,Controlo da corrupção,73.301,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+SVN,Eslovénia,estado_direito,Estado de direito,80.0971,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+SVN,Eslovénia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,3.608,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+SVN,Eslovénia,participacao_feminina,Mulheres no mercado de trabalho,83.2609,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+SVN,Eslovénia,emp,Pressão sobre a moeda,-1.0524,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+SVN,Eslovénia,divida_familias,Dívida das famílias,24.3071,2024,medido,FMI Global Debt Database (HH_LS),
+SVN,Eslovénia,protecao_social,Pessoas com alguma proteção social,97.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+SVN,Eslovénia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.889,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+SVN,Eslovénia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.18,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+SVN,Eslovénia,esperanca_vida,Esperança de vida,82.2854,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+SVN,Eslovénia,homicidios,Homicídios,0.5665,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+SVN,Eslovénia,anos_escolaridade,Anos de escola esperados para uma criança,17.4151,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+SVN,Eslovénia,spar,"Preparação para epidemias (OMS, 0 a 100)",80.8462,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+SVN,Eslovénia,cpi,Perceção da corrupção (TI; 100 = muito limpo),60.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+SVN,Eslovénia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+SVN,Eslovénia,dep_cereais,Cereais importados,100.0,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+SVN,Eslovénia,democracia,"Democracia (V-Dem, 0 a 100)",58.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+SVN,Eslovénia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",97.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+SVN,Eslovénia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",69.1,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+SVN,Eslovénia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),23.1,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+SVN,Eslovénia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",94.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+SVN,Eslovénia,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+SVN,Eslovénia,tfr,Filhos por mulher,1.52,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+SVN,Eslovénia,dependencia_idosos,População com 65 ou mais anos,22.2111,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+SVN,Eslovénia,saldo_migratorio,Saldo migratório,0.1272,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

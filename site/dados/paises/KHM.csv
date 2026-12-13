@@ -1,0 +1,70 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+KHM,Camboja,crescimento_pib,Crescimento da economia,5.3,2025,medido,FMI WEO (NGDP_RPCH),
+KHM,Camboja,pib_pc_ppp,Rendimento médio por pessoa,8542.6965,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+KHM,Camboja,fbkf,Investimento,30.9107,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+KHM,Camboja,producao_industrial,Crescimento da indústria,8.7105,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+KHM,Camboja,emprego_agricultura,Emprego na agricultura,33.4047,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+KHM,Camboja,va_manufatura,Peso da indústria transformadora,29.0235,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+KHM,Camboja,inflacao_ipc,Inflação,2.5,2025,medido,FMI WEO (PCPIPCH),
+KHM,Camboja,credito_privado,Crédito a famílias e empresas,120.6835,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+KHM,Camboja,npl,Crédito malparado,6.5632,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+KHM,Camboja,credit_gap,Crédito acima da tendência (credit gap),-7.3513,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+KHM,Camboja,capital_bancario,capital_bancario,14.3604,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+KHM,Camboja,saldo_fiscal,Saldo do orçamento antes de juros,-0.7247,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+KHM,Camboja,receita,Receita do Estado,15.042,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+KHM,Camboja,juros_receita,Juros da dívida pública,1.7162,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+KHM,Camboja,divida_publica,Dívida pública,25.5,2025,medido,FMI WEO (GGXWDG_NGDP),
+KHM,Camboja,balanca_comercial,Exportações menos importações,1.2033,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+KHM,Camboja,conta_corrente,Saldo com o exterior,-3.7,2025,medido,FMI WEO (BCA_NGDPD),
+KHM,Camboja,reservas_meses,Reservas em moeda estrangeira,7.9137,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+KHM,Camboja,divida_externa,Dívida externa,38.9224,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+KHM,Camboja,servico_divida,Pagamento da dívida externa,7.9613,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+KHM,Camboja,ied_liquido,Investimento estrangeiro líquido,9.6776,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+KHM,Camboja,remessas,Dinheiro enviado por emigrantes,4.2877,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+KHM,Camboja,dep_energia,Energia importada,66.6293,2023,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+KHM,Camboja,desemprego,Desemprego,0.263,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+KHM,Camboja,informalidade,Emprego precário (por conta própria ou familiar),52.3207,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+KHM,Camboja,neet,Jovens sem estudar nem trabalhar,9.727,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+KHM,Camboja,mortalidade_infantil,Mortalidade infantil,16.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+KHM,Camboja,oop_saude,Saúde paga do próprio bolso,60.6012,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+KHM,Camboja,matricula_superior,Acesso ao ensino superior,21.4437,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+KHM,Camboja,lays,Anos de escola com aprendizagem efetiva,6.844,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+KHM,Camboja,suicidio,Taxa de suicídio,4.5,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+KHM,Camboja,casamento_infantil,Casamento antes dos 18 anos,17.9,2022,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+KHM,Camboja,wgi_ge,Eficácia do governo,32.8431,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+KHM,Camboja,agua,Acesso a água potável,82.8498,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+KHM,Camboja,saneamento,Acesso a saneamento,83.3359,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+KHM,Camboja,eletricidade,Acesso a eletricidade,99.2,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+KHM,Camboja,movel,Telemóveis,116.092,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+KHM,Camboja,internet,Utilizadores de internet,68.4753,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+KHM,Camboja,produtividade,Crescimento da produtividade,3.6651,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+KHM,Camboja,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),7.4257,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+KHM,Camboja,wgi_pv,Estabilidade política,57.2816,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+KHM,Camboja,wgi_rq,Qualidade das regras para empresas,31.3725,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+KHM,Camboja,wgi_cc,Controlo da corrupção,10.6796,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+KHM,Camboja,estado_direito,Estado de direito,18.932,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+KHM,Camboja,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+KHM,Camboja,participacao_feminina,Mulheres no mercado de trabalho,88.083,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+KHM,Camboja,emp,Pressão sobre a moeda,-1.256,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+KHM,Camboja,divida_curto_prazo,Dívida externa a pagar num ano,19.091,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+KHM,Camboja,protecao_social,Pessoas com alguma proteção social,20.8,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+KHM,Camboja,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.462,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+KHM,Camboja,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),6.42,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+KHM,Camboja,esperanca_vida,Esperança de vida,70.817,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+KHM,Camboja,homicidios,Homicídios,1.8203,2011,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+KHM,Camboja,anos_escolaridade,Anos de escola esperados para uma criança,10.9321,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+KHM,Camboja,spar,"Preparação para epidemias (OMS, 0 a 100)",63.5385,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+KHM,Camboja,cpi,Perceção da corrupção (TI; 100 = muito limpo),21.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+KHM,Camboja,subnutricao,Pessoas subnutridas,4.7,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+KHM,Camboja,dep_cereais,Cereais importados,6.7568,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+KHM,Camboja,democracia,"Democracia (V-Dem, 0 a 100)",5.1,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+KHM,Camboja,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",22.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+KHM,Camboja,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",15.3,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+KHM,Camboja,rsf,Liberdade de imprensa (RSF; 0 = mais livre),46.84,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+KHM,Camboja,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",53.4,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+KHM,Camboja,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+KHM,Camboja,tfr,Filhos por mulher,2.548,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+KHM,Camboja,dependencia_idosos,População com 65 ou mais anos,6.3771,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+KHM,Camboja,saldo_migratorio,Saldo migratório,-0.1763,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+KHM,Camboja,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KHM,Camboja,pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos

@@ -1,0 +1,69 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+AUS,Austrália,crescimento_pib,Crescimento da economia,2.0,2025,medido,FMI WEO (NGDP_RPCH),
+AUS,Austrália,pib_pc_ppp,Rendimento médio por pessoa,71934.4034,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+AUS,Austrália,fbkf,Investimento,24.3287,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+AUS,Austrália,producao_industrial,Crescimento da indústria,-0.5843,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+AUS,Austrália,emprego_agricultura,Emprego na agricultura,2.1761,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+AUS,Austrália,va_manufatura,Peso da indústria transformadora,5.3171,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+AUS,Austrália,inflacao_ipc,Inflação,2.8,2025,medido,FMI WEO (PCPIPCH),
+AUS,Austrália,reer_desvio,Desvio da taxa de câmbio real face à média,0.0896,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+AUS,Austrália,juros_reais,Juros reais,1.5698,2019,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+AUS,Austrália,credito_privado,Crédito a famílias e empresas,133.7926,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+AUS,Austrália,npl,Crédito malparado,1.0018,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+AUS,Austrália,credit_gap,Crédito acima da tendência (credit gap),-7.3277,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+AUS,Austrália,capital_bancario,capital_bancario,5.5709,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+AUS,Austrália,saldo_fiscal,Saldo do orçamento antes de juros,-1.9385,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+AUS,Austrália,receita,Receita do Estado,36.6737,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+AUS,Austrália,juros_receita,Juros da dívida pública,2.59,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+AUS,Austrália,divida_publica,Dívida pública,51.9,2025,medido,FMI WEO (GGXWDG_NGDP),
+AUS,Austrália,balanca_comercial,Exportações menos importações,0.5874,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+AUS,Austrália,conta_corrente,Saldo com o exterior,-2.6,2025,medido,FMI WEO (BCA_NGDPD),
+AUS,Austrália,reservas_meses,Reservas em moeda estrangeira,1.5829,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+AUS,Austrália,ied_liquido,Investimento estrangeiro líquido,2.457,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+AUS,Austrália,remessas,Dinheiro enviado por emigrantes,0.1117,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+AUS,Austrália,dep_energia,Energia importada,-211.1594,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+AUS,Austrália,desemprego,Desemprego,4.09,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+AUS,Austrália,informalidade,Emprego precário (por conta própria ou familiar),9.1249,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+AUS,Austrália,neet,Jovens sem estudar nem trabalhar,8.397,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+AUS,Austrália,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.338,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+AUS,Austrália,pobreza_monetaria,Pobreza extrema,0.9,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
+AUS,Austrália,mortalidade_infantil,Mortalidade infantil,3.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+AUS,Austrália,oop_saude,Saúde paga do próprio bolso,15.849,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+AUS,Austrália,matricula_superior,Acesso ao ensino superior,108.422,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+AUS,Austrália,lays,Anos de escola com aprendizagem efetiva,11.2225,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+AUS,Austrália,suicidio,Taxa de suicídio,13.08,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+AUS,Austrália,wgi_ge,Eficácia do governo,95.098,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+AUS,Austrália,agua,Acesso a água potável,99.9696,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+AUS,Austrália,saneamento,Acesso a saneamento,100.0,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+AUS,Austrália,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+AUS,Austrália,movel,Telemóveis,112.581,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+AUS,Austrália,internet,Utilizadores de internet,96.1314,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+AUS,Austrália,produtividade,Crescimento da produtividade,0.0379,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+AUS,Austrália,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),93.0693,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+AUS,Austrália,wgi_pv,Estabilidade política,71.3592,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+AUS,Austrália,wgi_rq,Qualidade das regras para empresas,98.0392,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+AUS,Austrália,wgi_cc,Controlo da corrupção,95.6311,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+AUS,Austrália,estado_direito,Estado de direito,90.7767,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+AUS,Austrália,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,26.8944,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+AUS,Austrália,participacao_feminina,Mulheres no mercado de trabalho,88.4388,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+AUS,Austrália,emp,Pressão sobre a moeda,-0.3877,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+AUS,Austrália,divida_familias,Dívida das famílias,112.1495,2024,medido,FMI Global Debt Database (HH_LS),
+AUS,Austrália,protecao_social,Pessoas com alguma proteção social,94.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+AUS,Austrália,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.88,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+AUS,Austrália,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.69,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+AUS,Austrália,esperanca_vida,Esperança de vida,83.0512,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+AUS,Austrália,homicidios,Homicídios,0.8544,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+AUS,Austrália,anos_escolaridade,Anos de escola esperados para uma criança,20.6299,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+AUS,Austrália,spar,"Preparação para epidemias (OMS, 0 a 100)",90.5385,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+AUS,Austrália,cpi,Perceção da corrupção (TI; 100 = muito limpo),77.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+AUS,Austrália,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+AUS,Austrália,dep_cereais,Cereais importados,3.308,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+AUS,Austrália,democracia,"Democracia (V-Dem, 0 a 100)",79.3,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+AUS,Austrália,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",94.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+AUS,Austrália,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.5,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+AUS,Austrália,rsf,Liberdade de imprensa (RSF; 0 = mais livre),19.79,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+AUS,Austrália,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",90.6,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+AUS,Austrália,regime,regime,3.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+AUS,Austrália,tfr,Filhos por mulher,1.481,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+AUS,Austrália,dependencia_idosos,População com 65 ou mais anos,18.093,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+AUS,Austrália,saldo_migratorio,Saldo migratório,0.4965,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

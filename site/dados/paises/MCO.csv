@@ -1,0 +1,36 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+MCO,Mónaco,producao_industrial,Crescimento da indústria,-3.1607,2014,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+MCO,Mónaco,npl,Crédito malparado,0.2397,2019,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+MCO,Mónaco,capital_bancario,capital_bancario,4.6021,2019,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+MCO,Mónaco,mortalidade_infantil,Mortalidade infantil,2.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+MCO,Mónaco,oop_saude,Saúde paga do próprio bolso,8.4536,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+MCO,Mónaco,matricula_superior,Acesso ao ensino superior,77.4807,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+MCO,Mónaco,wgi_ge,Eficácia do governo,94.1176,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+MCO,Mónaco,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+MCO,Mónaco,saneamento,Acesso a saneamento,100.0,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+MCO,Mónaco,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+MCO,Mónaco,movel,Telemóveis,107.4008,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+MCO,Mónaco,internet,Utilizadores de internet,99.0449,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+MCO,Mónaco,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),80.6931,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+MCO,Mónaco,wgi_pv,Estabilidade política,90.7767,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+MCO,Mónaco,wgi_rq,Qualidade das regras para empresas,94.6078,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+MCO,Mónaco,wgi_cc,Controlo da corrupção,84.466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+MCO,Mónaco,estado_direito,Estado de direito,95.1456,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+MCO,Mónaco,protecao_social,Pessoas com alguma proteção social,54.6,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+MCO,Mónaco,esperanca_vida,Esperança de vida,86.497,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+MCO,Mónaco,homicidios,Homicídios,3.0819,2001,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+MCO,Mónaco,anos_escolaridade,Anos de escola esperados para uma criança,21.0068,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+MCO,Mónaco,spar,"Preparação para epidemias (OMS, 0 a 100)",77.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+MCO,Mónaco,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",82.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+MCO,Mónaco,tfr,Filhos por mulher,2.102,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+MCO,Mónaco,dependencia_idosos,População com 65 ou mais anos,36.0111,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+MCO,Mónaco,saldo_migratorio,Saldo migratório,0.2608,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+MCO,Mónaco,democracia,"Democracia (V-Dem, 0 a 100)",64.2,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+MCO,Mónaco,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",81.0,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+MCO,Mónaco,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",85.6,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+MCO,Mónaco,rsf,Liberdade de imprensa (RSF; 0 = mais livre),23.38,2025,triangulado,Imputação prudente: percentil 25 de 33 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+MCO,Mónaco,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+MCO,Mónaco,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+MCO,Mónaco,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+MCO,Mónaco,informalidade,Emprego precário (por conta própria ou familiar),5.3952,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+MCO,Mónaco,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

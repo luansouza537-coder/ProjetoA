@@ -1,0 +1,67 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+JAM,Jamaica,crescimento_pib,Crescimento da economia,0.1,2025,medido,FMI WEO (NGDP_RPCH),
+JAM,Jamaica,pib_pc_ppp,Rendimento médio por pessoa,13291.2538,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+JAM,Jamaica,producao_industrial,Crescimento da indústria,0.1449,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+JAM,Jamaica,emprego_agricultura,Emprego na agricultura,13.9408,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+JAM,Jamaica,va_manufatura,Peso da indústria transformadora,7.6933,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+JAM,Jamaica,inflacao_ipc,Inflação,3.9,2025,medido,FMI WEO (PCPIPCH),
+JAM,Jamaica,juros_reais,Juros reais,7.0024,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+JAM,Jamaica,credito_privado,Crédito a famílias e empresas,45.8198,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+JAM,Jamaica,credit_gap,Crédito acima da tendência (credit gap),-2.775,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+JAM,Jamaica,saldo_fiscal,Saldo do orçamento antes de juros,2.3273,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+JAM,Jamaica,receita,Receita do Estado,29.7692,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+JAM,Jamaica,juros_receita,Juros da dívida pública,16.3266,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+JAM,Jamaica,divida_publica,Dívida pública,66.0,2025,medido,FMI WEO (GGXWDG_NGDP),
+JAM,Jamaica,conta_corrente,Saldo com o exterior,1.5,2025,medido,FMI WEO (BCA_NGDPD),
+JAM,Jamaica,reservas_meses,Reservas em moeda estrangeira,7.1045,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+JAM,Jamaica,divida_externa,Dívida externa,68.4343,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+JAM,Jamaica,servico_divida,Pagamento da dívida externa,53.948,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+JAM,Jamaica,ied_liquido,Investimento estrangeiro líquido,1.2524,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+JAM,Jamaica,remessas,Dinheiro enviado por emigrantes,16.2914,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+JAM,Jamaica,dep_energia,Energia importada,112.1594,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+JAM,Jamaica,desemprego,Desemprego,3.286,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+JAM,Jamaica,informalidade,Emprego precário (por conta própria ou familiar),31.5565,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+JAM,Jamaica,neet,Jovens sem estudar nem trabalhar,19.696,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+JAM,Jamaica,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.399,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+JAM,Jamaica,pobreza_monetaria,Pobreza extrema,1.4,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
+JAM,Jamaica,mortalidade_infantil,Mortalidade infantil,16.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+JAM,Jamaica,oop_saude,Saúde paga do próprio bolso,20.2454,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+JAM,Jamaica,matricula_superior,Acesso ao ensino superior,26.2334,2015,medido,Banco Mundial WDI (SE.TER.ENRR),
+JAM,Jamaica,lays,Anos de escola com aprendizagem efetiva,7.058,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+JAM,Jamaica,suicidio,Taxa de suicídio,1.69,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+JAM,Jamaica,casamento_infantil,Casamento antes dos 18 anos,26.9,2022,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+JAM,Jamaica,wgi_ge,Eficácia do governo,55.8824,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+JAM,Jamaica,agua,Acesso a água potável,87.5563,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+JAM,Jamaica,saneamento,Acesso a saneamento,91.6265,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+JAM,Jamaica,eletricidade,Acesso a eletricidade,97.7,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+JAM,Jamaica,movel,Telemóveis,117.6939,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+JAM,Jamaica,internet,Utilizadores de internet,90.1087,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+JAM,Jamaica,produtividade,Crescimento da produtividade,-0.3944,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+JAM,Jamaica,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),69.802,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+JAM,Jamaica,wgi_pv,Estabilidade política,63.1068,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+JAM,Jamaica,wgi_rq,Qualidade das regras para empresas,55.3922,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+JAM,Jamaica,wgi_cc,Controlo da corrupção,54.3689,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+JAM,Jamaica,estado_direito,Estado de direito,52.4272,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+JAM,Jamaica,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,23.9147,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+JAM,Jamaica,participacao_feminina,Mulheres no mercado de trabalho,82.572,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+JAM,Jamaica,emp,Pressão sobre a moeda,-0.8025,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+JAM,Jamaica,divida_curto_prazo,Dívida externa a pagar num ano,42.5975,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+JAM,Jamaica,protecao_social,Pessoas com alguma proteção social,32.6,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+JAM,Jamaica,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.591,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+JAM,Jamaica,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.38,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+JAM,Jamaica,esperanca_vida,Esperança de vida,71.606,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+JAM,Jamaica,homicidios,Homicídios,49.4403,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+JAM,Jamaica,anos_escolaridade,Anos de escola esperados para uma criança,12.7025,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+JAM,Jamaica,spar,"Preparação para epidemias (OMS, 0 a 100)",68.1538,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+JAM,Jamaica,cpi,Perceção da corrupção (TI; 100 = muito limpo),44.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+JAM,Jamaica,subnutricao,Pessoas subnutridas,8.0,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+JAM,Jamaica,dep_cereais,Cereais importados,100.0,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+JAM,Jamaica,democracia,"Democracia (V-Dem, 0 a 100)",67.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+JAM,Jamaica,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",81.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+JAM,Jamaica,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.9,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+JAM,Jamaica,rsf,Liberdade de imprensa (RSF; 0 = mais livre),9.96,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+JAM,Jamaica,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",92.9,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+JAM,Jamaica,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+JAM,Jamaica,tfr,Filhos por mulher,1.351,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+JAM,Jamaica,dependencia_idosos,População com 65 ou mais anos,8.5791,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+JAM,Jamaica,saldo_migratorio,Saldo migratório,-0.3896,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

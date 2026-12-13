@@ -1,0 +1,66 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+CPV,Cabo Verde,crescimento_pib,Crescimento da economia,6.3,2025,medido,FMI WEO (NGDP_RPCH),
+CPV,Cabo Verde,pib_pc_ppp,Rendimento médio por pessoa,12165.2989,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+CPV,Cabo Verde,producao_industrial,Crescimento da indústria,6.3845,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+CPV,Cabo Verde,emprego_agricultura,Emprego na agricultura,9.2452,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+CPV,Cabo Verde,va_manufatura,Peso da indústria transformadora,5.1906,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+CPV,Cabo Verde,inflacao_ipc,Inflação,2.3,2025,medido,FMI WEO (PCPIPCH),
+CPV,Cabo Verde,juros_reais,Juros reais,5.9005,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+CPV,Cabo Verde,credito_privado,Crédito a famílias e empresas,54.0427,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+CPV,Cabo Verde,credit_gap,Crédito acima da tendência (credit gap),-7.1761,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+CPV,Cabo Verde,saldo_fiscal,Saldo do orçamento antes de juros,3.0692,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+CPV,Cabo Verde,receita,Receita do Estado,28.264,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+CPV,Cabo Verde,juros_receita,Juros da dívida pública,7.0976,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+CPV,Cabo Verde,divida_publica,Dívida pública,115.4,2025,medido,FMI WEO (GGXWDG_NGDP),
+CPV,Cabo Verde,balanca_comercial,Exportações menos importações,-11.3763,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+CPV,Cabo Verde,conta_corrente,Saldo com o exterior,3.4,2025,medido,FMI WEO (BCA_NGDPD),
+CPV,Cabo Verde,reservas_meses,Reservas em moeda estrangeira,8.6901,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+CPV,Cabo Verde,divida_externa,Dívida externa,88.27,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+CPV,Cabo Verde,servico_divida,Pagamento da dívida externa,13.2173,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+CPV,Cabo Verde,ied_liquido,Investimento estrangeiro líquido,4.1921,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+CPV,Cabo Verde,remessas,Dinheiro enviado por emigrantes,11.6733,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+CPV,Cabo Verde,desemprego,Desemprego,11.939,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+CPV,Cabo Verde,informalidade,Emprego precário (por conta própria ou familiar),34.2567,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+CPV,Cabo Verde,neet,Jovens sem estudar nem trabalhar,34.61,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+CPV,Cabo Verde,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+CPV,Cabo Verde,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+CPV,Cabo Verde,mortalidade_infantil,Mortalidade infantil,10.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+CPV,Cabo Verde,oop_saude,Saúde paga do próprio bolso,25.7399,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+CPV,Cabo Verde,matricula_superior,Acesso ao ensino superior,24.2906,2018,medido,Banco Mundial WDI (SE.TER.ENRR),
+CPV,Cabo Verde,suicidio,Taxa de suicídio,14.9,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+CPV,Cabo Verde,casamento_infantil,Casamento antes dos 18 anos,8.4,2018,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+CPV,Cabo Verde,wgi_ge,Eficácia do governo,69.6078,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+CPV,Cabo Verde,agua,Acesso a água potável,92.2801,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+CPV,Cabo Verde,saneamento,Acesso a saneamento,83.1279,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+CPV,Cabo Verde,eletricidade,Acesso a eletricidade,98.4,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+CPV,Cabo Verde,movel,Telemóveis,111.8407,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+CPV,Cabo Verde,internet,Utilizadores de internet,74.7352,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+CPV,Cabo Verde,produtividade,Crescimento da produtividade,4.6872,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+CPV,Cabo Verde,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),78.2178,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+CPV,Cabo Verde,wgi_pv,Estabilidade política,75.2427,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+CPV,Cabo Verde,wgi_rq,Qualidade das regras para empresas,54.902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+CPV,Cabo Verde,wgi_cc,Controlo da corrupção,80.5825,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+CPV,Cabo Verde,estado_direito,Estado de direito,65.0485,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+CPV,Cabo Verde,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+CPV,Cabo Verde,participacao_feminina,Mulheres no mercado de trabalho,79.6094,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+CPV,Cabo Verde,emp,Pressão sobre a moeda,-2.5129,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+CPV,Cabo Verde,divida_curto_prazo,Dívida externa a pagar num ano,49.5578,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+CPV,Cabo Verde,protecao_social,Pessoas com alguma proteção social,60.3,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+CPV,Cabo Verde,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.504,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+CPV,Cabo Verde,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.47,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+CPV,Cabo Verde,esperanca_vida,Esperança de vida,76.224,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+CPV,Cabo Verde,homicidios,Homicídios,6.9946,2020,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+CPV,Cabo Verde,anos_escolaridade,Anos de escola esperados para uma criança,13.2201,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+CPV,Cabo Verde,spar,"Preparação para epidemias (OMS, 0 a 100)",58.3846,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+CPV,Cabo Verde,cpi,Perceção da corrupção (TI; 100 = muito limpo),62.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+CPV,Cabo Verde,subnutricao,Pessoas subnutridas,8.1,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+CPV,Cabo Verde,dep_cereais,Cereais importados,100.0,2023,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+CPV,Cabo Verde,democracia,"Democracia (V-Dem, 0 a 100)",63.1,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+CPV,Cabo Verde,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",92.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+CPV,Cabo Verde,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",85.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+CPV,Cabo Verde,rsf,Liberdade de imprensa (RSF; 0 = mais livre),20.09,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+CPV,Cabo Verde,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",85.5,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+CPV,Cabo Verde,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+CPV,Cabo Verde,tfr,Filhos por mulher,1.511,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+CPV,Cabo Verde,dependencia_idosos,População com 65 ou mais anos,7.1539,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+CPV,Cabo Verde,saldo_migratorio,Saldo migratório,-0.2435,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

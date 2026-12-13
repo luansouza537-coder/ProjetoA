@@ -1,0 +1,70 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+GMB,Gâmbia,crescimento_pib,Crescimento da economia,5.7,2025,medido,FMI WEO (NGDP_RPCH),
+GMB,Gâmbia,pib_pc_ppp,Rendimento médio por pessoa,3705.6418,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+GMB,Gâmbia,fbkf,Investimento,40.3863,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+GMB,Gâmbia,producao_industrial,Crescimento da indústria,6.0,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+GMB,Gâmbia,emprego_agricultura,Emprego na agricultura,27.5541,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+GMB,Gâmbia,va_manufatura,Peso da indústria transformadora,1.4543,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+GMB,Gâmbia,inflacao_ipc,Inflação,7.9,2025,medido,FMI WEO (PCPIPCH),
+GMB,Gâmbia,reer_desvio,Desvio da taxa de câmbio real face à média,9.247,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+GMB,Gâmbia,juros_reais,Juros reais,13.0799,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+GMB,Gâmbia,credito_privado,Crédito a famílias e empresas,9.404,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+GMB,Gâmbia,npl,Crédito malparado,4.5577,2022,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+GMB,Gâmbia,credit_gap,Crédito acima da tendência (credit gap),0.4378,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GMB,Gâmbia,capital_bancario,capital_bancario,12.1461,2022,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+GMB,Gâmbia,saldo_fiscal,Saldo do orçamento antes de juros,-1.6335,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+GMB,Gâmbia,receita,Receita do Estado,22.8502,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+GMB,Gâmbia,juros_receita,Juros da dívida pública,13.4842,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+GMB,Gâmbia,divida_publica,Dívida pública,73.7,2025,medido,FMI WEO (GGXWDG_NGDP),
+GMB,Gâmbia,balanca_comercial,Exportações menos importações,-36.7105,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+GMB,Gâmbia,conta_corrente,Saldo com o exterior,-4.1,2025,medido,FMI WEO (BCA_NGDPD),
+GMB,Gâmbia,reservas_meses,Reservas em moeda estrangeira,4.7896,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+GMB,Gâmbia,divida_externa,Dívida externa,70.0408,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+GMB,Gâmbia,servico_divida,Pagamento da dívida externa,13.3856,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+GMB,Gâmbia,ied_liquido,Investimento estrangeiro líquido,10.5535,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+GMB,Gâmbia,remessas,Dinheiro enviado por emigrantes,23.7881,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+GMB,Gâmbia,desemprego,Desemprego,6.521,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+GMB,Gâmbia,informalidade,Emprego precário (por conta própria ou familiar),63.5087,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+GMB,Gâmbia,neet,Jovens sem estudar nem trabalhar,36.465,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+GMB,Gâmbia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.388,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+GMB,Gâmbia,pobreza_monetaria,Pobreza extrema,22.0,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
+GMB,Gâmbia,mortalidade_infantil,Mortalidade infantil,32.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+GMB,Gâmbia,oop_saude,Saúde paga do próprio bolso,33.7827,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+GMB,Gâmbia,matricula_superior,Acesso ao ensino superior,13.4766,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+GMB,Gâmbia,lays,Anos de escola com aprendizagem efetiva,5.3754,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+GMB,Gâmbia,suicidio,Taxa de suicídio,4.81,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+GMB,Gâmbia,casamento_infantil,Casamento antes dos 18 anos,23.1,2020,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+GMB,Gâmbia,wgi_ge,Eficácia do governo,31.8627,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+GMB,Gâmbia,agua,Acesso a água potável,87.1035,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+GMB,Gâmbia,saneamento,Acesso a saneamento,48.1711,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+GMB,Gâmbia,eletricidade,Acesso a eletricidade,69.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+GMB,Gâmbia,movel,Telemóveis,126.2438,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+GMB,Gâmbia,internet,Utilizadores de internet,49.4943,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+GMB,Gâmbia,produtividade,Crescimento da produtividade,2.8138,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+GMB,Gâmbia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),44.5545,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+GMB,Gâmbia,wgi_pv,Estabilidade política,45.1456,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+GMB,Gâmbia,wgi_rq,Qualidade das regras para empresas,28.4314,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+GMB,Gâmbia,wgi_cc,Controlo da corrupção,35.9223,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+GMB,Gâmbia,estado_direito,Estado de direito,39.8058,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+GMB,Gâmbia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+GMB,Gâmbia,participacao_feminina,Mulheres no mercado de trabalho,91.8197,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+GMB,Gâmbia,emp,Pressão sobre a moeda,0.8431,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+GMB,Gâmbia,divida_curto_prazo,Dívida externa a pagar num ano,9.7884,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+GMB,Gâmbia,protecao_social,Pessoas com alguma proteção social,6.5,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+GMB,Gâmbia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.342,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+GMB,Gâmbia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.64,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+GMB,Gâmbia,esperanca_vida,Esperança de vida,66.057,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+GMB,Gâmbia,anos_escolaridade,Anos de escola esperados para uma criança,8.9216,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+GMB,Gâmbia,spar,"Preparação para epidemias (OMS, 0 a 100)",27.6154,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+GMB,Gâmbia,cpi,Perceção da corrupção (TI; 100 = muito limpo),38.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+GMB,Gâmbia,subnutricao,Pessoas subnutridas,17.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+GMB,Gâmbia,dep_cereais,Cereais importados,89.0379,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+GMB,Gâmbia,democracia,"Democracia (V-Dem, 0 a 100)",52.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+GMB,Gâmbia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",51.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+GMB,Gâmbia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",81.4,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+GMB,Gâmbia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.76,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+GMB,Gâmbia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",81.3,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+GMB,Gâmbia,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+GMB,Gâmbia,tfr,Filhos por mulher,3.907,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+GMB,Gâmbia,dependencia_idosos,População com 65 ou mais anos,3.185,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+GMB,Gâmbia,saldo_migratorio,Saldo migratório,-0.1057,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

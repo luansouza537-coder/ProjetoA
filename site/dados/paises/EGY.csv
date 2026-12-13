@@ -1,0 +1,69 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+EGY,Egito,crescimento_pib,Crescimento da economia,4.4,2025,medido,FMI WEO (NGDP_RPCH),
+EGY,Egito,pib_pc_ppp,Rendimento médio por pessoa,20204.0131,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+EGY,Egito,fbkf,Investimento,11.7053,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+EGY,Egito,producao_industrial,Crescimento da indústria,4.5972,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+EGY,Egito,emprego_agricultura,Emprego na agricultura,17.5246,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+EGY,Egito,va_manufatura,Peso da indústria transformadora,14.4989,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+EGY,Egito,inflacao_ipc,Inflação,20.4,2025,medido,FMI WEO (PCPIPCH),
+EGY,Egito,juros_reais,Juros reais,-7.031,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+EGY,Egito,credito_privado,Crédito a famílias e empresas,25.8412,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+EGY,Egito,credit_gap,Crédito acima da tendência (credit gap),1.8547,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+EGY,Egito,saldo_fiscal,Saldo do orçamento antes de juros,3.2648,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+EGY,Egito,receita,Receita do Estado,16.115,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+EGY,Egito,juros_receita,Juros da dívida pública,60.9354,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+EGY,Egito,divida_publica,Dívida pública,86.8,2025,medido,FMI WEO (GGXWDG_NGDP),
+EGY,Egito,balanca_comercial,Exportações menos importações,-11.6943,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+EGY,Egito,conta_corrente,Saldo com o exterior,-4.2,2025,medido,FMI WEO (BCA_NGDPD),
+EGY,Egito,reservas_meses,Reservas em moeda estrangeira,4.3596,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+EGY,Egito,divida_externa,Dívida externa,47.0126,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+EGY,Egito,servico_divida,Pagamento da dívida externa,29.8063,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+EGY,Egito,ied_liquido,Investimento estrangeiro líquido,4.0401,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+EGY,Egito,remessas,Dinheiro enviado por emigrantes,11.3667,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+EGY,Egito,dep_energia,Energia importada,26.3659,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+EGY,Egito,desemprego,Desemprego,6.781,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+EGY,Egito,informalidade,Emprego precário (por conta própria ou familiar),23.9436,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+EGY,Egito,neet,Jovens sem estudar nem trabalhar,23.776,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+EGY,Egito,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.285,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+EGY,Egito,pobreza_monetaria,Pobreza extrema,1.4,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
+EGY,Egito,mortalidade_infantil,Mortalidade infantil,20.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+EGY,Egito,oop_saude,Saúde paga do próprio bolso,57.1951,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+EGY,Egito,matricula_superior,Acesso ao ensino superior,38.0398,2025,medido,Banco Mundial WDI (SE.TER.ENRR),
+EGY,Egito,lays,Anos de escola com aprendizagem efetiva,6.5294,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+EGY,Egito,suicidio,Taxa de suicídio,0.63,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+EGY,Egito,casamento_infantil,Casamento antes dos 18 anos,15.8,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+EGY,Egito,wgi_ge,Eficácia do governo,43.6275,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+EGY,Egito,agua,Acesso a água potável,97.2982,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+EGY,Egito,saneamento,Acesso a saneamento,97.0861,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+EGY,Egito,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+EGY,Egito,movel,Telemóveis,97.1295,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+EGY,Egito,internet,Utilizadores de internet,74.6484,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+EGY,Egito,produtividade,Crescimento da produtividade,2.1463,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+EGY,Egito,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),8.4158,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+EGY,Egito,wgi_pv,Estabilidade política,15.0485,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+EGY,Egito,wgi_rq,Qualidade das regras para empresas,35.2941,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+EGY,Egito,wgi_cc,Controlo da corrupção,29.1262,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+EGY,Egito,estado_direito,Estado de direito,28.6408,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+EGY,Egito,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,9.7854,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+EGY,Egito,participacao_feminina,Mulheres no mercado de trabalho,26.1721,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+EGY,Egito,emp,Pressão sobre a moeda,-0.1616,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+EGY,Egito,divida_curto_prazo,Dívida externa a pagar num ano,68.999,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+EGY,Egito,protecao_social,Pessoas com alguma proteção social,36.6,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+EGY,Egito,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.58,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+EGY,Egito,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),6.05,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+EGY,Egito,esperanca_vida,Esperança de vida,71.806,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+EGY,Egito,homicidios,Homicídios,1.3115,2017,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+EGY,Egito,anos_escolaridade,Anos de escola esperados para uma criança,13.0048,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+EGY,Egito,spar,"Preparação para epidemias (OMS, 0 a 100)",90.0,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+EGY,Egito,cpi,Perceção da corrupção (TI; 100 = muito limpo),30.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+EGY,Egito,subnutricao,Pessoas subnutridas,8.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+EGY,Egito,dep_cereais,Cereais importados,52.2704,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+EGY,Egito,democracia,"Democracia (V-Dem, 0 a 100)",11.5,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+EGY,Egito,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",18.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+EGY,Egito,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",17.9,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+EGY,Egito,rsf,Liberdade de imprensa (RSF; 0 = mais livre),56.17,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+EGY,Egito,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",54.7,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+EGY,Egito,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+EGY,Egito,tfr,Filhos por mulher,2.735,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+EGY,Egito,dependencia_idosos,População com 65 ou mais anos,5.2712,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+EGY,Egito,saldo_migratorio,Saldo migratório,-0.0484,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

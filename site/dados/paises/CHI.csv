@@ -1,0 +1,22 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+CHI,Ilhas do Canal,producao_industrial,Crescimento da indústria,1.2574,2023,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+CHI,Ilhas do Canal,emprego_agricultura,Emprego na agricultura,2.061,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+CHI,Ilhas do Canal,va_manufatura,Peso da indústria transformadora,0.8073,2023,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+CHI,Ilhas do Canal,desemprego,Desemprego,6.169,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+CHI,Ilhas do Canal,informalidade,Emprego precário (por conta própria ou familiar),4.1726,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+CHI,Ilhas do Canal,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+CHI,Ilhas do Canal,participacao_feminina,Mulheres no mercado de trabalho,77.3723,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+CHI,Ilhas do Canal,esperanca_vida,Esperança de vida,81.2,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+CHI,Ilhas do Canal,homicidios,Homicídios,0.0,2010,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+CHI,Ilhas do Canal,tfr,Filhos por mulher,1.37,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+CHI,Ilhas do Canal,dependencia_idosos,População com 65 ou mais anos,20.4143,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+CHI,Ilhas do Canal,saldo_migratorio,Saldo migratório,0.4007,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+CHI,Ilhas do Canal,democracia,"Democracia (V-Dem, 0 a 100)",64.2,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CHI,Ilhas do Canal,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",95.0,2025,triangulado,Imputação prudente: percentil 25 de 35 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CHI,Ilhas do Canal,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",81.0,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CHI,Ilhas do Canal,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",85.6,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CHI,Ilhas do Canal,rsf,Liberdade de imprensa (RSF; 0 = mais livre),23.38,2025,triangulado,Imputação prudente: percentil 25 de 33 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CHI,Ilhas do Canal,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),78.7129,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CHI,Ilhas do Canal,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CHI,Ilhas do Canal,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CHI,Ilhas do Canal,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

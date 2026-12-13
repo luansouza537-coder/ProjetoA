@@ -1,0 +1,71 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+GTM,Guatemala,crescimento_pib,Crescimento da economia,4.3,2025,medido,FMI WEO (NGDP_RPCH),
+GTM,Guatemala,pib_pc_ppp,Rendimento médio por pessoa,15197.0831,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+GTM,Guatemala,fbkf,Investimento,16.7095,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+GTM,Guatemala,producao_industrial,Crescimento da indústria,4.2952,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+GTM,Guatemala,emprego_agricultura,Emprego na agricultura,29.0528,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+GTM,Guatemala,va_manufatura,Peso da indústria transformadora,13.1944,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+GTM,Guatemala,inflacao_ipc,Inflação,1.6,2025,medido,FMI WEO (PCPIPCH),
+GTM,Guatemala,juros_reais,Juros reais,9.1564,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+GTM,Guatemala,credito_privado,Crédito a famílias e empresas,37.2349,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+GTM,Guatemala,npl,Crédito malparado,2.3505,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+GTM,Guatemala,credit_gap,Crédito acima da tendência (credit gap),-1.4085,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GTM,Guatemala,capital_bancario,capital_bancario,6.9929,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+GTM,Guatemala,saldo_fiscal,Saldo do orçamento antes de juros,-0.2912,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+GTM,Guatemala,receita,Receita do Estado,12.5952,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+GTM,Guatemala,juros_receita,Juros da dívida pública,12.6033,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+GTM,Guatemala,divida_publica,Dívida pública,26.7,2025,medido,FMI WEO (GGXWDG_NGDP),
+GTM,Guatemala,balanca_comercial,Exportações menos importações,-15.4093,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+GTM,Guatemala,conta_corrente,Saldo com o exterior,4.7,2025,medido,FMI WEO (BCA_NGDPD),
+GTM,Guatemala,reservas_meses,Reservas em moeda estrangeira,9.2555,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+GTM,Guatemala,divida_externa,Dívida externa,26.2631,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+GTM,Guatemala,servico_divida,Pagamento da dívida externa,9.3421,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+GTM,Guatemala,ied_liquido,Investimento estrangeiro líquido,-0.5077,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+GTM,Guatemala,remessas,Dinheiro enviado por emigrantes,20.8226,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+GTM,Guatemala,dep_energia,Energia importada,39.9948,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+GTM,Guatemala,desemprego,Desemprego,2.604,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+GTM,Guatemala,informalidade,Emprego precário (por conta própria ou familiar),36.161,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+GTM,Guatemala,neet,Jovens sem estudar nem trabalhar,22.254,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+GTM,Guatemala,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.452,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+GTM,Guatemala,pobreza_monetaria,Pobreza extrema,9.7,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+GTM,Guatemala,mortalidade_infantil,Mortalidade infantil,17.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+GTM,Guatemala,oop_saude,Saúde paga do próprio bolso,57.1818,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+GTM,Guatemala,matricula_superior,Acesso ao ensino superior,27.2949,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+GTM,Guatemala,lays,Anos de escola com aprendizagem efetiva,6.2977,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+GTM,Guatemala,suicidio,Taxa de suicídio,4.94,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+GTM,Guatemala,casamento_infantil,Casamento antes dos 18 anos,29.5,2015,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+GTM,Guatemala,wgi_ge,Eficácia do governo,20.5882,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+GTM,Guatemala,agua,Acesso a água potável,93.1845,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+GTM,Guatemala,saneamento,Acesso a saneamento,71.1697,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+GTM,Guatemala,eletricidade,Acesso a eletricidade,90.9,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+GTM,Guatemala,movel,Telemóveis,112.5209,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+GTM,Guatemala,internet,Utilizadores de internet,60.2214,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+GTM,Guatemala,produtividade,Crescimento da produtividade,2.0252,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+GTM,Guatemala,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),41.0891,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+GTM,Guatemala,wgi_pv,Estabilidade política,35.9223,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+GTM,Guatemala,wgi_rq,Qualidade das regras para empresas,41.1765,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+GTM,Guatemala,wgi_cc,Controlo da corrupção,22.3301,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+GTM,Guatemala,estado_direito,Estado de direito,19.9029,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+GTM,Guatemala,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,2.4976,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+GTM,Guatemala,participacao_feminina,Mulheres no mercado de trabalho,46.9002,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+GTM,Guatemala,emp,Pressão sobre a moeda,-2.501,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+GTM,Guatemala,divida_curto_prazo,Dívida externa a pagar num ano,0.6992,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+GTM,Guatemala,protecao_social,Pessoas com alguma proteção social,12.1,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+GTM,Guatemala,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.507,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+GTM,Guatemala,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),6.88,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+GTM,Guatemala,esperanca_vida,Esperança de vida,72.746,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+GTM,Guatemala,homicidios,Homicídios,23.3657,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+GTM,Guatemala,anos_escolaridade,Anos de escola esperados para uma criança,10.6018,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+GTM,Guatemala,spar,"Preparação para epidemias (OMS, 0 a 100)",36.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+GTM,Guatemala,cpi,Perceção da corrupção (TI; 100 = muito limpo),25.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+GTM,Guatemala,subnutricao,Pessoas subnutridas,12.7,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+GTM,Guatemala,dep_cereais,Cereais importados,64.0626,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+GTM,Guatemala,democracia,"Democracia (V-Dem, 0 a 100)",52.3,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+GTM,Guatemala,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",48.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+GTM,Guatemala,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",83.9,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+GTM,Guatemala,rsf,Liberdade de imprensa (RSF; 0 = mais livre),38.45,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+GTM,Guatemala,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",72.2,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+GTM,Guatemala,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+GTM,Guatemala,tfr,Filhos por mulher,2.287,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+GTM,Guatemala,dependencia_idosos,População com 65 ou mais anos,4.9633,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+GTM,Guatemala,saldo_migratorio,Saldo migratório,-0.0426,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

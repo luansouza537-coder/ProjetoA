@@ -84,7 +84,8 @@ def eventos_por_confirmar(eventos: dict, ano: int) -> list[dict]:
             # inclui as declarações manuais de um ano anterior que se mantêm («declaração de …»): confirmar todos os anos
             if ev.get(chave) not in (None, "nenhum") and ("última edição" in str(ev.get(nota, ""))
                                                           or "declaração de" in str(ev.get(nota, ""))):
-                out.append({"pais": iso, "indicador": chave, "ano": ano, "verificacao": "evento", "detalhe": ev[nota]})
+                out.append({"pais": iso, "indicador": chave, "ano": ano, "verificacao": "evento", "detalhe": ev[nota],
+                            "valor": ev[chave]})
     return out
 
 

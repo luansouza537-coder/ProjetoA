@@ -1,0 +1,67 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+SVK,Eslováquia,crescimento_pib,Crescimento da economia,0.8,2025,medido,FMI WEO (NGDP_RPCH),
+SVK,Eslováquia,pib_pc_ppp,Rendimento médio por pessoa,49308.7048,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+SVK,Eslováquia,fbkf,Investimento,20.5315,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+SVK,Eslováquia,producao_industrial,Crescimento da indústria,0.9411,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+SVK,Eslováquia,emprego_agricultura,Emprego na agricultura,2.163,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+SVK,Eslováquia,va_manufatura,Peso da indústria transformadora,16.1944,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+SVK,Eslováquia,inflacao_ipc,Inflação,4.2,2025,medido,FMI WEO (PCPIPCH),
+SVK,Eslováquia,reer_desvio,Desvio da taxa de câmbio real face à média,12.4316,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+SVK,Eslováquia,credito_privado,Crédito a famílias e empresas,59.6509,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+SVK,Eslováquia,npl,Crédito malparado,1.9503,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+SVK,Eslováquia,credit_gap,Crédito acima da tendência (credit gap),-5.5958,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SVK,Eslováquia,capital_bancario,capital_bancario,7.4594,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+SVK,Eslováquia,saldo_fiscal,Saldo do orçamento antes de juros,-3.3404,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+SVK,Eslováquia,receita,Receita do Estado,43.4949,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+SVK,Eslováquia,juros_receita,Juros da dívida pública,2.5524,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+SVK,Eslováquia,divida_publica,Dívida pública,61.4,2025,medido,FMI WEO (GGXWDG_NGDP),
+SVK,Eslováquia,balanca_comercial,Exportações menos importações,-0.1532,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+SVK,Eslováquia,conta_corrente,Saldo com o exterior,-3.6,2025,medido,FMI WEO (BCA_NGDPD),
+SVK,Eslováquia,reservas_meses,Reservas em moeda estrangeira,1.5448,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+SVK,Eslováquia,ied_liquido,Investimento estrangeiro líquido,0.1282,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+SVK,Eslováquia,remessas,Dinheiro enviado por emigrantes,2.0684,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+SVK,Eslováquia,dep_energia,Energia importada,53.0501,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+SVK,Eslováquia,desemprego,Desemprego,5.359,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+SVK,Eslováquia,informalidade,Emprego precário (por conta própria ou familiar),11.7598,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+SVK,Eslováquia,neet,Jovens sem estudar nem trabalhar,8.017,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+SVK,Eslováquia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.238,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+SVK,Eslováquia,pobreza_monetaria,Pobreza extrema,0.5,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+SVK,Eslováquia,mortalidade_infantil,Mortalidade infantil,5.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+SVK,Eslováquia,oop_saude,Saúde paga do próprio bolso,20.1531,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+SVK,Eslováquia,matricula_superior,Acesso ao ensino superior,54.4743,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+SVK,Eslováquia,lays,Anos de escola com aprendizagem efetiva,9.7998,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+SVK,Eslováquia,suicidio,Taxa de suicídio,9.91,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+SVK,Eslováquia,wgi_ge,Eficácia do governo,70.5882,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+SVK,Eslováquia,agua,Acesso a água potável,99.7861,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+SVK,Eslováquia,saneamento,Acesso a saneamento,97.543,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+SVK,Eslováquia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+SVK,Eslováquia,movel,Telemóveis,139.9677,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+SVK,Eslováquia,internet,Utilizadores de internet,89.8251,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+SVK,Eslováquia,produtividade,Crescimento da produtividade,1.4231,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+SVK,Eslováquia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),76.2376,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+SVK,Eslováquia,wgi_pv,Estabilidade política,67.4757,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+SVK,Eslováquia,wgi_rq,Qualidade das regras para empresas,69.1176,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+SVK,Eslováquia,wgi_cc,Controlo da corrupção,56.7961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+SVK,Eslováquia,estado_direito,Estado de direito,64.5631,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+SVK,Eslováquia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,3.6192,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+SVK,Eslováquia,participacao_feminina,Mulheres no mercado de trabalho,83.4297,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+SVK,Eslováquia,emp,Pressão sobre a moeda,-0.7601,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+SVK,Eslováquia,divida_familias,Dívida das famílias,43.3992,2024,medido,FMI Global Debt Database (HH_LS),
+SVK,Eslováquia,protecao_social,Pessoas com alguma proteção social,93.1,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+SVK,Eslováquia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.84,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+SVK,Eslováquia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+SVK,Eslováquia,esperanca_vida,Esperança de vida,78.3707,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+SVK,Eslováquia,homicidios,Homicídios,1.1236,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+SVK,Eslováquia,anos_escolaridade,Anos de escola esperados para uma criança,15.236,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+SVK,Eslováquia,spar,"Preparação para epidemias (OMS, 0 a 100)",49.8462,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+SVK,Eslováquia,cpi,Perceção da corrupção (TI; 100 = muito limpo),49.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+SVK,Eslováquia,dep_cereais,Cereais importados,21.6858,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+SVK,Eslováquia,democracia,"Democracia (V-Dem, 0 a 100)",57.3,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+SVK,Eslováquia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",88.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+SVK,Eslováquia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",76.5,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+SVK,Eslováquia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),23.02,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+SVK,Eslováquia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",87.8,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+SVK,Eslováquia,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+SVK,Eslováquia,tfr,Filhos por mulher,1.46,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+SVK,Eslováquia,dependencia_idosos,População com 65 ou mais anos,19.0363,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+SVK,Eslováquia,saldo_migratorio,Saldo migratório,-0.5796,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

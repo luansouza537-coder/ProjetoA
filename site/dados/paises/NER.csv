@@ -1,0 +1,66 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+NER,Níger,crescimento_pib,Crescimento da economia,6.9,2025,medido,FMI WEO (NGDP_RPCH),
+NER,Níger,pib_pc_ppp,Rendimento médio por pessoa,2177.2501,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+NER,Níger,fbkf,Investimento,20.9413,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+NER,Níger,producao_industrial,Crescimento da indústria,8.5,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+NER,Níger,emprego_agricultura,Emprego na agricultura,72.9925,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+NER,Níger,va_manufatura,Peso da indústria transformadora,6.9873,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+NER,Níger,inflacao_ipc,Inflação,-4.7,2025,medido,FMI WEO (PCPIPCH),"Aviso: deflação de 4,7% (FMI WEO) a seguir a 9% em 2024; a confirmar com o instituto de estatística do Níger"
+NER,Níger,juros_reais,Juros reais,2.5834,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+NER,Níger,credito_privado,Crédito a famílias e empresas,9.5659,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+NER,Níger,credit_gap,Crédito acima da tendência (credit gap),-2.6862,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+NER,Níger,saldo_fiscal,Saldo do orçamento antes de juros,-1.1651,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+NER,Níger,receita,Receita do Estado,12.6512,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+NER,Níger,juros_receita,Juros da dívida pública,13.7932,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+NER,Níger,divida_publica,Dívida pública,45.5,2025,medido,FMI WEO (GGXWDG_NGDP),
+NER,Níger,balanca_comercial,Exportações menos importações,-2.382,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+NER,Níger,conta_corrente,Saldo com o exterior,-3.7,2025,medido,FMI WEO (BCA_NGDPD),
+NER,Níger,divida_externa,Dívida externa,30.1069,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+NER,Níger,servico_divida,Pagamento da dívida externa,10.8508,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+NER,Níger,ied_liquido,Investimento estrangeiro líquido,1.7099,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+NER,Níger,remessas,Dinheiro enviado por emigrantes,3.2965,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+NER,Níger,dep_energia,Energia importada,-26.8547,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+NER,Níger,desemprego,Desemprego,0.394,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+NER,Níger,informalidade,Emprego precário (por conta própria ou familiar),83.7302,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+NER,Níger,neet,Jovens sem estudar nem trabalhar,15.657,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+NER,Níger,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.329,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+NER,Níger,pobreza_monetaria,Pobreza extrema,60.5,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
+NER,Níger,mortalidade_infantil,Mortalidade infantil,65.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+NER,Níger,oop_saude,Saúde paga do próprio bolso,51.4802,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+NER,Níger,matricula_superior,Acesso ao ensino superior,4.1517,2019,medido,Banco Mundial WDI (SE.TER.ENRR),
+NER,Níger,lays,Anos de escola com aprendizagem efetiva,2.6825,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+NER,Níger,suicidio,Taxa de suicídio,4.48,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+NER,Níger,casamento_infantil,Casamento antes dos 18 anos,76.3,2012,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+NER,Níger,wgi_ge,Eficácia do governo,15.6863,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+NER,Níger,agua,Acesso a água potável,53.4275,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+NER,Níger,saneamento,Acesso a saneamento,16.336,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+NER,Níger,eletricidade,Acesso a eletricidade,21.3,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+NER,Níger,movel,Telemóveis,60.594,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+NER,Níger,internet,Utilizadores de internet,15.5576,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+NER,Níger,produtividade,Crescimento da produtividade,2.6784,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+NER,Níger,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),21.7822,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+NER,Níger,wgi_pv,Estabilidade política,6.7961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+NER,Níger,wgi_rq,Qualidade das regras para empresas,22.0588,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+NER,Níger,wgi_cc,Controlo da corrupção,27.1845,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+NER,Níger,estado_direito,Estado de direito,16.5049,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+NER,Níger,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,87.9927,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),"Aviso: 88% em 2024 contra 18–33% antes; coincide com o início da exportação de crude pelo oleoduto do Benim, mas o salto está por confirmar"
+NER,Níger,participacao_feminina,Mulheres no mercado de trabalho,84.1302,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+NER,Níger,protecao_social,Pessoas com alguma proteção social,20.6,2015,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+NER,Níger,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.304,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+NER,Níger,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.65,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+NER,Níger,esperanca_vida,Esperança de vida,61.433,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+NER,Níger,homicidios,Homicídios,4.4178,2012,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+NER,Níger,anos_escolaridade,Anos de escola esperados para uma criança,9.2506,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+NER,Níger,spar,"Preparação para epidemias (OMS, 0 a 100)",53.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+NER,Níger,cpi,Perceção da corrupção (TI; 100 = muito limpo),34.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+NER,Níger,subnutricao,Pessoas subnutridas,12.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+NER,Níger,dep_cereais,Cereais importados,16.151,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+NER,Níger,democracia,"Democracia (V-Dem, 0 a 100)",17.7,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+NER,Níger,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",27.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+NER,Níger,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",75.6,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+NER,Níger,rsf,Liberdade de imprensa (RSF; 0 = mais livre),28.44,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+NER,Níger,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",70.9,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+NER,Níger,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+NER,Níger,tfr,Filhos por mulher,5.935,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+NER,Níger,dependencia_idosos,População com 65 ou mais anos,2.618,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+NER,Níger,saldo_migratorio,Saldo migratório,-0.0276,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

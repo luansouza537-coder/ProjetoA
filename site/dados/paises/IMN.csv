@@ -1,0 +1,23 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+IMN,Ilha de Man,producao_industrial,Crescimento da indústria,5.3993,2023,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+IMN,Ilha de Man,va_manufatura,Peso da indústria transformadora,2.0214,2023,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+IMN,Ilha de Man,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+IMN,Ilha de Man,saneamento,Acesso a saneamento,100.0,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+IMN,Ilha de Man,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+IMN,Ilha de Man,protecao_social,Pessoas com alguma proteção social,100.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+IMN,Ilha de Man,esperanca_vida,Esperança de vida,81.091,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+IMN,Ilha de Man,homicidios,Homicídios,1.1963,2015,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+IMN,Ilha de Man,tfr,Filhos por mulher,1.544,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+IMN,Ilha de Man,dependencia_idosos,População com 65 ou mais anos,23.6096,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+IMN,Ilha de Man,saldo_migratorio,Saldo migratório,0.1973,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+IMN,Ilha de Man,democracia,"Democracia (V-Dem, 0 a 100)",64.2,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+IMN,Ilha de Man,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",95.0,2025,triangulado,Imputação prudente: percentil 25 de 35 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+IMN,Ilha de Man,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",81.0,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+IMN,Ilha de Man,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",85.6,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+IMN,Ilha de Man,rsf,Liberdade de imprensa (RSF; 0 = mais livre),23.38,2025,triangulado,Imputação prudente: percentil 25 de 33 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+IMN,Ilha de Man,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),78.7129,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+IMN,Ilha de Man,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+IMN,Ilha de Man,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+IMN,Ilha de Man,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+IMN,Ilha de Man,informalidade,Emprego precário (por conta própria ou familiar),5.3952,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+IMN,Ilha de Man,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

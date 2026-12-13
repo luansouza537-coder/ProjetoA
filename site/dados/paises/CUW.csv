@@ -1,0 +1,33 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+CUW,Curaçau,pib_pc_ppp,Rendimento médio por pessoa,32740.7737,2024,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+CUW,Curaçau,fbkf,Investimento,34.0474,2018,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+CUW,Curaçau,va_manufatura,Peso da indústria transformadora,2.9197,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+CUW,Curaçau,npl,Crédito malparado,3.4508,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+CUW,Curaçau,capital_bancario,capital_bancario,11.2672,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+CUW,Curaçau,balanca_comercial,Exportações menos importações,-28.7769,2018,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+CUW,Curaçau,ied_liquido,Investimento estrangeiro líquido,3.9415,2023,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+CUW,Curaçau,remessas,Dinheiro enviado por emigrantes,5.3821,2023,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+CUW,Curaçau,dep_energia,Energia importada,270.5131,2018,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+CUW,Curaçau,neet,Jovens sem estudar nem trabalhar,17.46,2020,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+CUW,Curaçau,matricula_superior,Acesso ao ensino superior,23.0842,2013,medido,Banco Mundial WDI (SE.TER.ENRR),
+CUW,Curaçau,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+CUW,Curaçau,saneamento,Acesso a saneamento,99.1691,2017,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+CUW,Curaçau,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+CUW,Curaçau,movel,Telemóveis,93.7976,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+CUW,Curaçau,internet,Utilizadores de internet,68.1272,2017,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+CUW,Curaçau,protecao_social,Pessoas com alguma proteção social,47.9,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+CUW,Curaçau,esperanca_vida,Esperança de vida,76.989,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+CUW,Curaçau,homicidios,Homicídios,16.9198,2007,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+CUW,Curaçau,tfr,Filhos por mulher,1.4,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+CUW,Curaçau,dependencia_idosos,População com 65 ou mais anos,17.3007,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+CUW,Curaçau,saldo_migratorio,Saldo migratório,0.3008,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+CUW,Curaçau,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CUW,Curaçau,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",90.0,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CUW,Curaçau,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CUW,Curaçau,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CUW,Curaçau,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CUW,Curaçau,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),67.8218,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CUW,Curaçau,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CUW,Curaçau,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CUW,Curaçau,informalidade,Emprego precário (por conta própria ou familiar),18.8021,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CUW,Curaçau,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

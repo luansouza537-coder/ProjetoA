@@ -1,0 +1,72 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+ALB,Albânia,crescimento_pib,Crescimento da economia,3.7,2025,medido,FMI WEO (NGDP_RPCH),
+ALB,Albânia,pib_pc_ppp,Rendimento médio por pessoa,28220.7951,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+ALB,Albânia,fbkf,Investimento,24.2664,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+ALB,Albânia,producao_industrial,Crescimento da indústria,0.9665,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+ALB,Albânia,emprego_agricultura,Emprego na agricultura,30.7723,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+ALB,Albânia,va_manufatura,Peso da indústria transformadora,6.0341,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+ALB,Albânia,inflacao_ipc,Inflação,2.2,2025,medido,FMI WEO (PCPIPCH),
+ALB,Albânia,juros_reais,Juros reais,3.9961,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ALB,Albânia,credito_privado,Crédito a famílias e empresas,36.3963,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+ALB,Albânia,npl,Crédito malparado,3.647,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+ALB,Albânia,credit_gap,Crédito acima da tendência (credit gap),-2.6702,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ALB,Albânia,capital_bancario,capital_bancario,9.1941,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+ALB,Albânia,saldo_fiscal,Saldo do orçamento antes de juros,0.287,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+ALB,Albânia,receita,Receita do Estado,28.4918,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+ALB,Albânia,juros_receita,Juros da dívida pública,7.2477,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+ALB,Albânia,divida_publica,Dívida pública,53.8,2025,medido,FMI WEO (GGXWDG_NGDP),
+ALB,Albânia,balanca_comercial,Exportações menos importações,-5.5046,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+ALB,Albânia,conta_corrente,Saldo com o exterior,-0.7,2025,medido,FMI WEO (BCA_NGDPD),
+ALB,Albânia,reservas_meses,Reservas em moeda estrangeira,7.2085,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+ALB,Albânia,divida_externa,Dívida externa,39.9053,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+ALB,Albânia,servico_divida,Pagamento da dívida externa,12.5534,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+ALB,Albânia,ied_liquido,Investimento estrangeiro líquido,4.9445,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+ALB,Albânia,remessas,Dinheiro enviado por emigrantes,8.3908,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+ALB,Albânia,dep_energia,Energia importada,29.0625,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+ALB,Albânia,desemprego,Desemprego,10.926,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+ALB,Albânia,informalidade,Emprego precário (por conta própria ou familiar),46.0319,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+ALB,Albânia,neet,Jovens sem estudar nem trabalhar,21.029,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+ALB,Albânia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.294,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+ALB,Albânia,pobreza_monetaria,Pobreza extrema,0.3,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
+ALB,Albânia,mortalidade_infantil,Mortalidade infantil,8.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+ALB,Albânia,oop_saude,Saúde paga do próprio bolso,48.2746,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+ALB,Albânia,matricula_superior,Acesso ao ensino superior,84.1496,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+ALB,Albânia,lays,Anos de escola com aprendizagem efetiva,8.953,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+ALB,Albânia,suicidio,Taxa de suicídio,2.75,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+ALB,Albânia,casamento_infantil,Casamento antes dos 18 anos,11.8,2018,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+ALB,Albânia,wgi_ge,Eficácia do governo,68.1373,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+ALB,Albânia,agua,Acesso a água potável,95.1194,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+ALB,Albânia,saneamento,Acesso a saneamento,99.2997,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+ALB,Albânia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+ALB,Albânia,movel,Telemóveis,89.1329,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+ALB,Albânia,internet,Utilizadores de internet,85.8639,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+ALB,Albânia,produtividade,Crescimento da produtividade,4.5678,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+ALB,Albânia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),54.9505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+ALB,Albânia,wgi_pv,Estabilidade política,47.0874,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+ALB,Albânia,wgi_rq,Qualidade das regras para empresas,65.1961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+ALB,Albânia,wgi_cc,Controlo da corrupção,44.1748,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+ALB,Albânia,estado_direito,Estado de direito,51.9417,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+ALB,Albânia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,3.2577,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+ALB,Albânia,participacao_feminina,Mulheres no mercado de trabalho,83.4074,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+ALB,Albânia,emp,Pressão sobre a moeda,-1.9998,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+ALB,Albânia,divida_familias,Dívida das famílias,12.7535,2024,medido,FMI Global Debt Database (HH_LS),
+ALB,Albânia,divida_curto_prazo,Dívida externa a pagar num ano,19.044,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+ALB,Albânia,protecao_social,Pessoas com alguma proteção social,78.1,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+ALB,Albânia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.764,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+ALB,Albânia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.88,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+ALB,Albânia,esperanca_vida,Esperança de vida,79.776,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+ALB,Albânia,homicidios,Homicídios,1.3871,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+ALB,Albânia,anos_escolaridade,Anos de escola esperados para uma criança,17.3002,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+ALB,Albânia,spar,"Preparação para epidemias (OMS, 0 a 100)",86.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+ALB,Albânia,cpi,Perceção da corrupção (TI; 100 = muito limpo),42.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+ALB,Albânia,subnutricao,Pessoas subnutridas,5.6,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+ALB,Albânia,dep_cereais,Cereais importados,49.2145,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+ALB,Albânia,democracia,"Democracia (V-Dem, 0 a 100)",38.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+ALB,Albânia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",69.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+ALB,Albânia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",67.3,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+ALB,Albânia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.59,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+ALB,Albânia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.3,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+ALB,Albânia,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+ALB,Albânia,tfr,Filhos por mulher,1.341,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+ALB,Albânia,dependencia_idosos,População com 65 ou mais anos,17.6221,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+ALB,Albânia,saldo_migratorio,Saldo migratório,-1.0312,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

@@ -1,0 +1,71 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+RWA,Ruanda,crescimento_pib,Crescimento da economia,9.4,2025,medido,FMI WEO (NGDP_RPCH),
+RWA,Ruanda,pib_pc_ppp,Rendimento médio por pessoa,4164.4366,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+RWA,Ruanda,fbkf,Investimento,32.1923,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+RWA,Ruanda,producao_industrial,Crescimento da indústria,11.1511,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+RWA,Ruanda,emprego_agricultura,Emprego na agricultura,35.0514,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+RWA,Ruanda,va_manufatura,Peso da indústria transformadora,8.3162,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+RWA,Ruanda,inflacao_ipc,Inflação,7.0,2025,medido,FMI WEO (PCPIPCH),
+RWA,Ruanda,juros_reais,Juros reais,7.2803,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+RWA,Ruanda,credito_privado,Crédito a famílias e empresas,22.0867,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+RWA,Ruanda,npl,Crédito malparado,4.1843,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+RWA,Ruanda,credit_gap,Crédito acima da tendência (credit gap),-2.1969,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+RWA,Ruanda,capital_bancario,capital_bancario,12.3846,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+RWA,Ruanda,saldo_fiscal,Saldo do orçamento antes de juros,-2.1174,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+RWA,Ruanda,receita,Receita do Estado,18.908,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+RWA,Ruanda,juros_receita,Juros da dívida pública,11.8159,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+RWA,Ruanda,divida_publica,Dívida pública,64.7,2025,medido,FMI WEO (GGXWDG_NGDP),
+RWA,Ruanda,balanca_comercial,Exportações menos importações,-13.5639,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+RWA,Ruanda,conta_corrente,Saldo com o exterior,-9.8,2025,medido,FMI WEO (BCA_NGDPD),
+RWA,Ruanda,reservas_meses,Reservas em moeda estrangeira,4.1847,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+RWA,Ruanda,divida_externa,Dívida externa,90.8578,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+RWA,Ruanda,servico_divida,Pagamento da dívida externa,12.4096,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+RWA,Ruanda,ied_liquido,Investimento estrangeiro líquido,3.7044,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+RWA,Ruanda,remessas,Dinheiro enviado por emigrantes,3.4216,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+RWA,Ruanda,dep_energia,Energia importada,12.0077,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+RWA,Ruanda,desemprego,Desemprego,11.363,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+RWA,Ruanda,informalidade,Emprego precário (por conta própria ou familiar),39.3559,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+RWA,Ruanda,neet,Jovens sem estudar nem trabalhar,15.286,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+RWA,Ruanda,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.394,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+RWA,Ruanda,pobreza_monetaria,Pobreza extrema,38.6,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+RWA,Ruanda,mortalidade_infantil,Mortalidade infantil,29.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+RWA,Ruanda,oop_saude,Saúde paga do próprio bolso,4.1,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+RWA,Ruanda,matricula_superior,Acesso ao ensino superior,9.4117,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+RWA,Ruanda,lays,Anos de escola com aprendizagem efetiva,3.9258,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+RWA,Ruanda,suicidio,Taxa de suicídio,8.68,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+RWA,Ruanda,casamento_infantil,Casamento antes dos 18 anos,5.5,2020,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+RWA,Ruanda,wgi_ge,Eficácia do governo,64.2157,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+RWA,Ruanda,agua,Acesso a água potável,61.3922,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+RWA,Ruanda,saneamento,Acesso a saneamento,81.3307,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+RWA,Ruanda,eletricidade,Acesso a eletricidade,72.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+RWA,Ruanda,movel,Telemóveis,93.2015,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+RWA,Ruanda,internet,Utilizadores de internet,31.7033,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+RWA,Ruanda,produtividade,Crescimento da produtividade,6.2157,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+RWA,Ruanda,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),31.6832,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+RWA,Ruanda,wgi_pv,Estabilidade política,49.5146,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+RWA,Ruanda,wgi_rq,Qualidade das regras para empresas,63.2353,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+RWA,Ruanda,wgi_cc,Controlo da corrupção,73.7864,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+RWA,Ruanda,estado_direito,Estado de direito,54.8544,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+RWA,Ruanda,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0625,2022,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+RWA,Ruanda,participacao_feminina,Mulheres no mercado de trabalho,81.1602,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+RWA,Ruanda,emp,Pressão sobre a moeda,1.4701,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+RWA,Ruanda,divida_curto_prazo,Dívida externa a pagar num ano,20.8121,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+RWA,Ruanda,protecao_social,Pessoas com alguma proteção social,7.7,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+RWA,Ruanda,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.423,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+RWA,Ruanda,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.28,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+RWA,Ruanda,esperanca_vida,Esperança de vida,68.017,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+RWA,Ruanda,homicidios,Homicídios,3.6125,2020,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+RWA,Ruanda,anos_escolaridade,Anos de escola esperados para uma criança,12.9324,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+RWA,Ruanda,spar,"Preparação para epidemias (OMS, 0 a 100)",54.0,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+RWA,Ruanda,cpi,Perceção da corrupção (TI; 100 = muito limpo),57.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+RWA,Ruanda,subnutricao,Pessoas subnutridas,22.6,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+RWA,Ruanda,dep_cereais,Cereais importados,33.8719,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+RWA,Ruanda,democracia,"Democracia (V-Dem, 0 a 100)",9.0,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+RWA,Ruanda,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",21.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+RWA,Ruanda,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",17.0,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+RWA,Ruanda,rsf,Liberdade de imprensa (RSF; 0 = mais livre),50.66,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+RWA,Ruanda,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",62.6,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+RWA,Ruanda,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+RWA,Ruanda,tfr,Filhos por mulher,3.645,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+RWA,Ruanda,dependencia_idosos,População com 65 ou mais anos,4.0242,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+RWA,Ruanda,saldo_migratorio,Saldo migratório,0.0431,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

@@ -1,0 +1,63 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+QAT,Catar,crescimento_pib,Crescimento da economia,1.8,2025,medido,FMI WEO (NGDP_RPCH),
+QAT,Catar,pib_pc_ppp,Rendimento médio por pessoa,128882.9342,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+QAT,Catar,producao_industrial,Crescimento da indústria,1.988,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+QAT,Catar,emprego_agricultura,Emprego na agricultura,1.6204,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+QAT,Catar,va_manufatura,Peso da indústria transformadora,7.8789,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+QAT,Catar,inflacao_ipc,Inflação,0.6,2025,medido,FMI WEO (PCPIPCH),
+QAT,Catar,juros_reais,Juros reais,8.161,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+QAT,Catar,credito_privado,Crédito a famílias e empresas,126.7546,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+QAT,Catar,credit_gap,Crédito acima da tendência (credit gap),2.3694,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+QAT,Catar,saldo_fiscal,Saldo do orçamento antes de juros,0.3502,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+QAT,Catar,receita,Receita do Estado,26.8314,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+QAT,Catar,juros_receita,Juros da dívida pública,4.8667,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+QAT,Catar,divida_publica,Dívida pública,42.5,2025,medido,FMI WEO (GGXWDG_NGDP),
+QAT,Catar,balanca_comercial,Exportações menos importações,36.9832,2022,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+QAT,Catar,conta_corrente,Saldo com o exterior,16.4,2025,medido,FMI WEO (BCA_NGDPD),
+QAT,Catar,reservas_meses,Reservas em moeda estrangeira,7.4526,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+QAT,Catar,ied_liquido,Investimento estrangeiro líquido,-0.1443,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+QAT,Catar,remessas,Dinheiro enviado por emigrantes,0.5836,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+QAT,Catar,dep_energia,Energia importada,-395.4524,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+QAT,Catar,desemprego,Desemprego,0.13,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+QAT,Catar,informalidade,Emprego precário (por conta própria ou familiar),0.456,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+QAT,Catar,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+QAT,Catar,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+QAT,Catar,mortalidade_infantil,Mortalidade infantil,4.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+QAT,Catar,oop_saude,Saúde paga do próprio bolso,7.4295,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+QAT,Catar,matricula_superior,Acesso ao ensino superior,43.0179,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+QAT,Catar,lays,Anos de escola com aprendizagem efetiva,8.7782,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+QAT,Catar,suicidio,Taxa de suicídio,4.7,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+QAT,Catar,casamento_infantil,Casamento antes dos 18 anos,1.7,2023,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+QAT,Catar,wgi_ge,Eficácia do governo,80.8824,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+QAT,Catar,agua,Acesso a água potável,99.989,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+QAT,Catar,saneamento,Acesso a saneamento,99.9365,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+QAT,Catar,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+QAT,Catar,movel,Telemóveis,153.6125,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+QAT,Catar,internet,Utilizadores de internet,98.0854,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+QAT,Catar,produtividade,Crescimento da produtividade,-0.9064,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+QAT,Catar,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),15.3465,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+QAT,Catar,wgi_pv,Estabilidade política,82.0388,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+QAT,Catar,wgi_rq,Qualidade das regras para empresas,83.8235,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+QAT,Catar,wgi_cc,Controlo da corrupção,80.0971,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+QAT,Catar,estado_direito,Estado de direito,66.9903,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+QAT,Catar,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,83.7598,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+QAT,Catar,participacao_feminina,Mulheres no mercado de trabalho,64.7271,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+QAT,Catar,protecao_social,Pessoas com alguma proteção social,4.1,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+QAT,Catar,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.795,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+QAT,Catar,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),8.72,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+QAT,Catar,esperanca_vida,Esperança de vida,82.522,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+QAT,Catar,homicidios,Homicídios,0.0691,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+QAT,Catar,anos_escolaridade,Anos de escola esperados para uma criança,13.2987,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+QAT,Catar,spar,"Preparação para epidemias (OMS, 0 a 100)",88.6154,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+QAT,Catar,cpi,Perceção da corrupção (TI; 100 = muito limpo),59.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+QAT,Catar,dep_cereais,Cereais importados,99.9349,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+QAT,Catar,democracia,"Democracia (V-Dem, 0 a 100)",9.1,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+QAT,Catar,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",25.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+QAT,Catar,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",5.5,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+QAT,Catar,rsf,Liberdade de imprensa (RSF; 0 = mais livre),42.6,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+QAT,Catar,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",38.8,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+QAT,Catar,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+QAT,Catar,tfr,Filhos por mulher,1.717,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+QAT,Catar,dependencia_idosos,População com 65 ou mais anos,1.7008,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+QAT,Catar,saldo_migratorio,Saldo migratório,1.2209,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+QAT,Catar,neet,Jovens sem estudar nem trabalhar,16.39,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

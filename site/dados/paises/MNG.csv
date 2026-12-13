@@ -1,0 +1,71 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+MNG,Mongólia,crescimento_pib,Crescimento da economia,6.8,2025,medido,FMI WEO (NGDP_RPCH),
+MNG,Mongólia,pib_pc_ppp,Rendimento médio por pessoa,20797.7653,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+MNG,Mongólia,fbkf,Investimento,28.019,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+MNG,Mongólia,producao_industrial,Crescimento da indústria,10.9766,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+MNG,Mongólia,emprego_agricultura,Emprego na agricultura,27.0039,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+MNG,Mongólia,va_manufatura,Peso da indústria transformadora,5.8752,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+MNG,Mongólia,inflacao_ipc,Inflação,8.6,2025,medido,FMI WEO (PCPIPCH),
+MNG,Mongólia,juros_reais,Juros reais,1.3867,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MNG,Mongólia,credito_privado,Crédito a famílias e empresas,44.9059,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+MNG,Mongólia,npl,Crédito malparado,3.4515,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+MNG,Mongólia,credit_gap,Crédito acima da tendência (credit gap),-7.0351,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MNG,Mongólia,capital_bancario,capital_bancario,9.0909,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+MNG,Mongólia,saldo_fiscal,Saldo do orçamento antes de juros,3.7768,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+MNG,Mongólia,receita,Receita do Estado,36.892,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+MNG,Mongólia,juros_receita,Juros da dívida pública,4.1578,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+MNG,Mongólia,divida_publica,Dívida pública,45.0,2025,medido,FMI WEO (GGXWDG_NGDP),
+MNG,Mongólia,balanca_comercial,Exportações menos importações,5.4307,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+MNG,Mongólia,conta_corrente,Saldo com o exterior,-8.4,2025,medido,FMI WEO (BCA_NGDPD),
+MNG,Mongólia,reservas_meses,Reservas em moeda estrangeira,4.1513,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+MNG,Mongólia,divida_externa,Dívida externa,183.4016,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+MNG,Mongólia,servico_divida,Pagamento da dívida externa,25.3271,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+MNG,Mongólia,ied_liquido,Investimento estrangeiro líquido,10.7993,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+MNG,Mongólia,remessas,Dinheiro enviado por emigrantes,2.1983,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+MNG,Mongólia,dep_energia,Energia importada,-498.28,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+MNG,Mongólia,desemprego,Desemprego,5.233,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+MNG,Mongólia,informalidade,Emprego precário (por conta própria ou familiar),38.3697,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+MNG,Mongólia,neet,Jovens sem estudar nem trabalhar,9.025,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+MNG,Mongólia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.314,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+MNG,Mongólia,pobreza_monetaria,Pobreza extrema,0.4,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
+MNG,Mongólia,mortalidade_infantil,Mortalidade infantil,11.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+MNG,Mongólia,oop_saude,Saúde paga do próprio bolso,48.7992,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+MNG,Mongólia,matricula_superior,Acesso ao ensino superior,69.0441,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+MNG,Mongólia,lays,Anos de escola com aprendizagem efetiva,9.1533,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+MNG,Mongólia,suicidio,Taxa de suicídio,18.5,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+MNG,Mongólia,casamento_infantil,Casamento antes dos 18 anos,8.1,2023,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+MNG,Mongólia,wgi_ge,Eficácia do governo,39.2157,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+MNG,Mongólia,agua,Acesso a água potável,86.0927,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+MNG,Mongólia,saneamento,Acesso a saneamento,74.2807,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+MNG,Mongólia,eletricidade,Acesso a eletricidade,99.1,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+MNG,Mongólia,movel,Telemóveis,140.67,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+MNG,Mongólia,internet,Utilizadores de internet,85.1235,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+MNG,Mongólia,produtividade,Crescimento da produtividade,5.7204,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+MNG,Mongólia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),58.4158,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+MNG,Mongólia,wgi_pv,Estabilidade política,64.5631,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+MNG,Mongólia,wgi_rq,Qualidade das regras para empresas,52.9412,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+MNG,Mongólia,wgi_cc,Controlo da corrupção,38.3495,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+MNG,Mongólia,estado_direito,Estado de direito,50.4854,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+MNG,Mongólia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,61.1123,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+MNG,Mongólia,participacao_feminina,Mulheres no mercado de trabalho,75.4328,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+MNG,Mongólia,emp,Pressão sobre a moeda,-0.1003,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+MNG,Mongólia,divida_curto_prazo,Dívida externa a pagar num ano,42.6315,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+MNG,Mongólia,protecao_social,Pessoas com alguma proteção social,93.5,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+MNG,Mongólia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.674,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+MNG,Mongólia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.15,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+MNG,Mongólia,esperanca_vida,Esperança de vida,72.398,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+MNG,Mongólia,homicidios,Homicídios,5.915,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+MNG,Mongólia,anos_escolaridade,Anos de escola esperados para uma criança,14.8262,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+MNG,Mongólia,spar,"Preparação para epidemias (OMS, 0 a 100)",57.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+MNG,Mongólia,cpi,Perceção da corrupção (TI; 100 = muito limpo),33.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+MNG,Mongólia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+MNG,Mongólia,dep_cereais,Cereais importados,63.1634,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+MNG,Mongólia,democracia,"Democracia (V-Dem, 0 a 100)",42.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+MNG,Mongólia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",84.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+MNG,Mongólia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",77.1,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+MNG,Mongólia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),28.97,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+MNG,Mongólia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.6,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+MNG,Mongólia,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+MNG,Mongólia,tfr,Filhos por mulher,2.5,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+MNG,Mongólia,dependencia_idosos,População com 65 ou mais anos,5.4311,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+MNG,Mongólia,saldo_migratorio,Saldo migratório,0.0022,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

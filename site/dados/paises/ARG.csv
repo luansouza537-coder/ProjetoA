@@ -1,0 +1,72 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+ARG,Argentina,crescimento_pib,Crescimento da economia,4.5,2025,medido,FMI WEO (NGDP_RPCH),
+ARG,Argentina,pib_pc_ppp,Rendimento médio por pessoa,32586.6312,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+ARG,Argentina,fbkf,Investimento,16.0,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+ARG,Argentina,producao_industrial,Crescimento da indústria,2.4093,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+ARG,Argentina,emprego_agricultura,Emprego na agricultura,7.0009,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+ARG,Argentina,va_manufatura,Peso da indústria transformadora,13.5837,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+ARG,Argentina,inflacao_ipc,Inflação,41.9,2025,medido,FMI WEO (PCPIPCH),
+ARG,Argentina,juros_reais,Juros reais,4.9826,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ARG,Argentina,credito_privado,Crédito a famílias e empresas,17.5983,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+ARG,Argentina,npl,Crédito malparado,5.2931,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+ARG,Argentina,credit_gap,Crédito acima da tendência (credit gap),2.6503,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ARG,Argentina,capital_bancario,capital_bancario,19.7112,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+ARG,Argentina,saldo_fiscal,Saldo do orçamento antes de juros,1.3204,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+ARG,Argentina,receita,Receita do Estado,30.9757,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+ARG,Argentina,juros_receita,Juros da dívida pública,4.7665,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+ARG,Argentina,divida_publica,Dívida pública,80.1,2025,medido,FMI WEO (GGXWDG_NGDP),
+ARG,Argentina,balanca_comercial,Exportações menos importações,0.7467,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+ARG,Argentina,conta_corrente,Saldo com o exterior,-1.1,2025,medido,FMI WEO (BCA_NGDPD),
+ARG,Argentina,reservas_meses,Reservas em moeda estrangeira,4.026,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+ARG,Argentina,divida_externa,Dívida externa,39.0995,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+ARG,Argentina,servico_divida,Pagamento da dívida externa,29.5562,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+ARG,Argentina,ied_liquido,Investimento estrangeiro líquido,0.2369,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+ARG,Argentina,remessas,Dinheiro enviado por emigrantes,0.1351,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+ARG,Argentina,dep_energia,Energia importada,-13.9151,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+ARG,Argentina,desemprego,Desemprego,7.145,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+ARG,Argentina,informalidade,Emprego precário (por conta própria ou familiar),22.2689,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+ARG,Argentina,neet,Jovens sem estudar nem trabalhar,15.215,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+ARG,Argentina,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.424,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+ARG,Argentina,pobreza_monetaria,Pobreza extrema,1.0,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
+ARG,Argentina,mortalidade_infantil,Mortalidade infantil,8.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+ARG,Argentina,oop_saude,Saúde paga do próprio bolso,24.4696,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+ARG,Argentina,matricula_superior,Acesso ao ensino superior,107.8226,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+ARG,Argentina,lays,Anos de escola com aprendizagem efetiva,8.4113,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+ARG,Argentina,suicidio,Taxa de suicídio,7.94,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+ARG,Argentina,casamento_infantil,Casamento antes dos 18 anos,15.5,2020,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+ARG,Argentina,wgi_ge,Eficácia do governo,61.7647,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+ARG,Argentina,agua,Acesso a água potável,99.0414,2016,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+ARG,Argentina,saneamento,Acesso a saneamento,94.821,2016,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+ARG,Argentina,eletricidade,Acesso a eletricidade,98.4,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+ARG,Argentina,movel,Telemóveis,140.235,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+ARG,Argentina,internet,Utilizadores de internet,89.6672,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+ARG,Argentina,produtividade,Crescimento da produtividade,3.1496,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+ARG,Argentina,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),65.3465,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+ARG,Argentina,wgi_pv,Estabilidade política,50.4854,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+ARG,Argentina,wgi_rq,Qualidade das regras para empresas,50.4902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+ARG,Argentina,wgi_cc,Controlo da corrupção,39.8058,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+ARG,Argentina,estado_direito,Estado de direito,50.9709,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+ARG,Argentina,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,9.0985,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+ARG,Argentina,participacao_feminina,Mulheres no mercado de trabalho,73.2163,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+ARG,Argentina,emp,Pressão sobre a moeda,-0.8886,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+ARG,Argentina,divida_familias,Dívida das famílias,4.6902,2024,medido,FMI Global Debt Database (HH_LS),
+ARG,Argentina,divida_curto_prazo,Dívida externa a pagar num ano,164.3561,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+ARG,Argentina,protecao_social,Pessoas com alguma proteção social,65.9,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+ARG,Argentina,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.76,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+ARG,Argentina,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.98,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+ARG,Argentina,esperanca_vida,Esperança de vida,77.543,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+ARG,Argentina,homicidios,Homicídios,4.4929,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+ARG,Argentina,anos_escolaridade,Anos de escola esperados para uma criança,18.6319,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+ARG,Argentina,spar,"Preparação para epidemias (OMS, 0 a 100)",59.1538,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+ARG,Argentina,cpi,Perceção da corrupção (TI; 100 = muito limpo),37.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+ARG,Argentina,subnutricao,Pessoas subnutridas,2.8,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+ARG,Argentina,dep_cereais,Cereais importados,0.3325,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+ARG,Argentina,democracia,"Democracia (V-Dem, 0 a 100)",52.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+ARG,Argentina,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",85.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+ARG,Argentina,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",73.6,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+ARG,Argentina,rsf,Liberdade de imprensa (RSF; 0 = mais livre),28.99,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+ARG,Argentina,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",83.2,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+ARG,Argentina,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+ARG,Argentina,tfr,Filhos por mulher,1.504,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+ARG,Argentina,dependencia_idosos,População com 65 ou mais anos,12.6344,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+ARG,Argentina,saldo_migratorio,Saldo migratório,0.0062,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

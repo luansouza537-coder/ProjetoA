@@ -1,0 +1,64 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+SYR,Síria,crescimento_pib,Crescimento da economia,3.4,2010,medido,FMI WEO (NGDP_RPCH),
+SYR,Síria,pib_pc_ppp,Rendimento médio por pessoa,4905.1525,2022,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+SYR,Síria,fbkf,Investimento,4.4444,2022,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+SYR,Síria,producao_industrial,Crescimento da indústria,-13.3864,2022,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+SYR,Síria,emprego_agricultura,Emprego na agricultura,16.2968,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+SYR,Síria,inflacao_ipc,Inflação,4.4,2010,medido,FMI WEO (PCPIPCH),
+SYR,Síria,credito_privado,Crédito a famílias e empresas,20.7425,2011,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+SYR,Síria,credit_gap,Crédito acima da tendência (credit gap),2.1837,2011,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SYR,Síria,saldo_fiscal,Saldo do orçamento antes de juros,-7.2554,2010,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+SYR,Síria,receita,Receita do Estado,20.8478,2010,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+SYR,Síria,juros_receita,Juros da dívida pública,2.5646,2010,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+SYR,Síria,divida_publica,Dívida pública,30.0,2010,medido,FMI WEO (GGXWDG_NGDP),
+SYR,Síria,balanca_comercial,Exportações menos importações,-21.8829,2022,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+SYR,Síria,conta_corrente,Saldo com o exterior,-2.8,2010,medido,FMI WEO (BCA_NGDPD),
+SYR,Síria,reservas_meses,Reservas em moeda estrangeira,11.659,2010,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+SYR,Síria,divida_externa,Dívida externa,24.9074,2022,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+SYR,Síria,servico_divida,Pagamento da dívida externa,3.234,2010,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+SYR,Síria,ied_liquido,Investimento estrangeiro líquido,2.3932,2010,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+SYR,Síria,remessas,Dinheiro enviado por emigrantes,2.643,2010,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+SYR,Síria,dep_energia,Energia importada,42.3304,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+SYR,Síria,desemprego,Desemprego,13.569,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+SYR,Síria,informalidade,Emprego precário (por conta própria ou familiar),38.8641,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+SYR,Síria,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.264,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+SYR,Síria,pobreza_monetaria,Pobreza extrema,18.0,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
+SYR,Síria,mortalidade_infantil,Mortalidade infantil,17.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+SYR,Síria,oop_saude,Saúde paga do próprio bolso,72.4008,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+SYR,Síria,matricula_superior,Acesso ao ensino superior,43.7607,2016,medido,Banco Mundial WDI (SE.TER.ENRR),
+SYR,Síria,suicidio,Taxa de suicídio,0.59,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+SYR,Síria,casamento_infantil,Casamento antes dos 18 anos,13.3,2006,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+SYR,Síria,wgi_ge,Eficácia do governo,4.4118,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+SYR,Síria,agua,Acesso a água potável,94.126,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+SYR,Síria,saneamento,Acesso a saneamento,95.6484,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+SYR,Síria,eletricidade,Acesso a eletricidade,89.3,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+SYR,Síria,movel,Telemóveis,71.2231,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+SYR,Síria,internet,Utilizadores de internet,33.77,2018,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+SYR,Síria,produtividade,Crescimento da produtividade,-10.1495,2022,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+SYR,Síria,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),9.4059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+SYR,Síria,wgi_pv,Estabilidade política,0.9709,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+SYR,Síria,wgi_rq,Qualidade das regras para empresas,2.451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+SYR,Síria,wgi_cc,Controlo da corrupção,1.4563,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+SYR,Síria,estado_direito,Estado de direito,2.9126,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+SYR,Síria,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,49.8859,2010,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+SYR,Síria,participacao_feminina,Mulheres no mercado de trabalho,20.7125,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+SYR,Síria,divida_curto_prazo,Dívida externa a pagar num ano,2.725,2010,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+SYR,Síria,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.405,2015,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+SYR,Síria,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),6.47,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+SYR,Síria,esperanca_vida,Esperança de vida,72.56,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+SYR,Síria,homicidios,Homicídios,2.0594,2010,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+SYR,Síria,anos_escolaridade,Anos de escola esperados para uma criança,7.4188,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+SYR,Síria,spar,"Preparação para epidemias (OMS, 0 a 100)",43.0,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+SYR,Síria,cpi,Perceção da corrupção (TI; 100 = muito limpo),12.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+SYR,Síria,subnutricao,Pessoas subnutridas,40.8,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+SYR,Síria,dep_cereais,Cereais importados,35.1534,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+SYR,Síria,democracia,"Democracia (V-Dem, 0 a 100)",5.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+SYR,Síria,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",10.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+SYR,Síria,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",35.8,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+SYR,Síria,rsf,Liberdade de imprensa (RSF; 0 = mais livre),70.63,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+SYR,Síria,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",29.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+SYR,Síria,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+SYR,Síria,tfr,Filhos por mulher,2.7,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+SYR,Síria,dependencia_idosos,População com 65 ou mais anos,4.8392,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+SYR,Síria,saldo_migratorio,Saldo migratório,1.6459,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+SYR,Síria,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos

@@ -1,0 +1,71 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+NPL,Nepal,crescimento_pib,Crescimento da economia,4.4,2025,medido,FMI WEO (NGDP_RPCH),
+NPL,Nepal,pib_pc_ppp,Rendimento médio por pessoa,6175.159,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+NPL,Nepal,fbkf,Investimento,23.5722,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+NPL,Nepal,producao_industrial,Crescimento da indústria,3.3068,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+NPL,Nepal,emprego_agricultura,Emprego na agricultura,22.912,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+NPL,Nepal,va_manufatura,Peso da indústria transformadora,4.9822,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+NPL,Nepal,inflacao_ipc,Inflação,4.1,2025,medido,FMI WEO (PCPIPCH),
+NPL,Nepal,credito_privado,Crédito a famílias e empresas,90.5448,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+NPL,Nepal,npl,Crédito malparado,5.1535,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+NPL,Nepal,credit_gap,Crédito acima da tendência (credit gap),-7.2022,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+NPL,Nepal,capital_bancario,capital_bancario,6.0145,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+NPL,Nepal,saldo_fiscal,Saldo do orçamento antes de juros,-0.7287,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+NPL,Nepal,receita,Receita do Estado,19.6754,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+NPL,Nepal,juros_receita,Juros da dívida pública,5.5847,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+NPL,Nepal,divida_publica,Dívida pública,47.4,2025,medido,FMI WEO (GGXWDG_NGDP),
+NPL,Nepal,balanca_comercial,Exportações menos importações,-24.8968,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+NPL,Nepal,conta_corrente,Saldo com o exterior,6.6,2025,medido,FMI WEO (BCA_NGDPD),
+NPL,Nepal,reservas_meses,Reservas em moeda estrangeira,15.5193,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+NPL,Nepal,divida_externa,Dívida externa,25.7663,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+NPL,Nepal,servico_divida,Pagamento da dívida externa,10.9659,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+NPL,Nepal,ied_liquido,Investimento estrangeiro líquido,0.0957,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+NPL,Nepal,remessas,Dinheiro enviado por emigrantes,32.3122,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+NPL,Nepal,dep_energia,Energia importada,27.8495,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+NPL,Nepal,desemprego,Desemprego,10.465,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+NPL,Nepal,informalidade,Emprego precário (por conta própria ou familiar),76.9782,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+NPL,Nepal,neet,Jovens sem estudar nem trabalhar,25.554,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+NPL,Nepal,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.3,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+NPL,Nepal,pobreza_monetaria,Pobreza extrema,2.4,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
+NPL,Nepal,mortalidade_infantil,Mortalidade infantil,22.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+NPL,Nepal,oop_saude,Saúde paga do próprio bolso,59.3883,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+NPL,Nepal,matricula_superior,Acesso ao ensino superior,21.2916,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+NPL,Nepal,lays,Anos de escola com aprendizagem efetiva,7.2267,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+NPL,Nepal,suicidio,Taxa de suicídio,10.14,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+NPL,Nepal,casamento_infantil,Casamento antes dos 18 anos,34.9,2022,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+NPL,Nepal,wgi_ge,Eficácia do governo,21.0784,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+NPL,Nepal,agua,Acesso a água potável,93.6401,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+NPL,Nepal,saneamento,Acesso a saneamento,86.026,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+NPL,Nepal,eletricidade,Acesso a eletricidade,97.9,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+NPL,Nepal,movel,Telemóveis,99.8471,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+NPL,Nepal,internet,Utilizadores de internet,46.3219,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+NPL,Nepal,produtividade,Crescimento da produtividade,4.1408,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+NPL,Nepal,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),46.0396,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+NPL,Nepal,wgi_pv,Estabilidade política,28.1553,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+NPL,Nepal,wgi_rq,Qualidade das regras para empresas,27.451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+NPL,Nepal,wgi_cc,Controlo da corrupção,26.2136,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+NPL,Nepal,estado_direito,Estado de direito,43.6893,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+NPL,Nepal,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0004,2022,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+NPL,Nepal,participacao_feminina,Mulheres no mercado de trabalho,51.9319,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+NPL,Nepal,emp,Pressão sobre a moeda,-1.1047,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+NPL,Nepal,divida_familias,Dívida das famílias,32.5446,2024,medido,FMI Global Debt Database (HH_LS),
+NPL,Nepal,divida_curto_prazo,Dívida externa a pagar num ano,2.6686,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+NPL,Nepal,protecao_social,Pessoas com alguma proteção social,21.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+NPL,Nepal,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.45,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+NPL,Nepal,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),4.3,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+NPL,Nepal,esperanca_vida,Esperança de vida,70.636,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+NPL,Nepal,homicidios,Homicídios,2.13,2020,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+NPL,Nepal,anos_escolaridade,Anos de escola esperados para uma criança,13.5732,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+NPL,Nepal,spar,"Preparação para epidemias (OMS, 0 a 100)",46.4615,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+NPL,Nepal,cpi,Perceção da corrupção (TI; 100 = muito limpo),34.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+NPL,Nepal,subnutricao,Pessoas subnutridas,5.2,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+NPL,Nepal,dep_cereais,Cereais importados,9.8014,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+NPL,Nepal,democracia,"Democracia (V-Dem, 0 a 100)",50.5,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+NPL,Nepal,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",59.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+NPL,Nepal,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",81.3,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+NPL,Nepal,rsf,Liberdade de imprensa (RSF; 0 = mais livre),34.62,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+NPL,Nepal,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",79.2,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+NPL,Nepal,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+NPL,Nepal,tfr,Filhos por mulher,1.961,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+NPL,Nepal,dependencia_idosos,População com 65 ou mais anos,6.6242,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+NPL,Nepal,saldo_migratorio,Saldo migratório,-1.2313,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

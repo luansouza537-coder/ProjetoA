@@ -1,0 +1,73 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+MKD,Macedónia do Norte,crescimento_pib,Crescimento da economia,3.5,2025,medido,FMI WEO (NGDP_RPCH),
+MKD,Macedónia do Norte,pib_pc_ppp,Rendimento médio por pessoa,28028.5664,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+MKD,Macedónia do Norte,fbkf,Investimento,23.4919,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+MKD,Macedónia do Norte,producao_industrial,Crescimento da indústria,5.3881,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+MKD,Macedónia do Norte,emprego_agricultura,Emprego na agricultura,8.5027,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+MKD,Macedónia do Norte,va_manufatura,Peso da indústria transformadora,14.326,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+MKD,Macedónia do Norte,inflacao_ipc,Inflação,4.1,2025,medido,FMI WEO (PCPIPCH),
+MKD,Macedónia do Norte,reer_desvio,Desvio da taxa de câmbio real face à média,11.0478,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+MKD,Macedónia do Norte,juros_reais,Juros reais,0.7529,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MKD,Macedónia do Norte,credito_privado,Crédito a famílias e empresas,56.3426,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+MKD,Macedónia do Norte,npl,Crédito malparado,1.9399,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+MKD,Macedónia do Norte,credit_gap,Crédito acima da tendência (credit gap),-2.2917,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MKD,Macedónia do Norte,capital_bancario,capital_bancario,12.3055,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+MKD,Macedónia do Norte,saldo_fiscal,Saldo do orçamento antes de juros,-2.1043,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+MKD,Macedónia do Norte,receita,Receita do Estado,32.1659,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+MKD,Macedónia do Norte,juros_receita,Juros da dívida pública,5.9186,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+MKD,Macedónia do Norte,divida_publica,Dívida pública,52.6,2025,medido,FMI WEO (GGXWDG_NGDP),
+MKD,Macedónia do Norte,balanca_comercial,Exportações menos importações,-13.7444,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+MKD,Macedónia do Norte,conta_corrente,Saldo com o exterior,-4.4,2025,medido,FMI WEO (BCA_NGDPD),
+MKD,Macedónia do Norte,reservas_meses,Reservas em moeda estrangeira,4.5658,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+MKD,Macedónia do Norte,divida_externa,Dívida externa,78.8184,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+MKD,Macedónia do Norte,servico_divida,Pagamento da dívida externa,20.3214,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+MKD,Macedónia do Norte,ied_liquido,Investimento estrangeiro líquido,1.4434,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+MKD,Macedónia do Norte,remessas,Dinheiro enviado por emigrantes,2.4488,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+MKD,Macedónia do Norte,dep_energia,Energia importada,65.6709,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+MKD,Macedónia do Norte,desemprego,Desemprego,12.256,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+MKD,Macedónia do Norte,informalidade,Emprego precário (por conta própria ou familiar),12.3359,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+MKD,Macedónia do Norte,neet,Jovens sem estudar nem trabalhar,19.482,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+MKD,Macedónia do Norte,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.274,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MKD,Macedónia do Norte,pobreza_monetaria,Pobreza extrema,0.3,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MKD,Macedónia do Norte,mortalidade_infantil,Mortalidade infantil,2.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+MKD,Macedónia do Norte,oop_saude,Saúde paga do próprio bolso,39.5721,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+MKD,Macedónia do Norte,matricula_superior,Acesso ao ensino superior,55.0082,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+MKD,Macedónia do Norte,lays,Anos de escola com aprendizagem efetiva,7.2964,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+MKD,Macedónia do Norte,suicidio,Taxa de suicídio,5.78,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+MKD,Macedónia do Norte,casamento_infantil,Casamento antes dos 18 anos,7.5,2019,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+MKD,Macedónia do Norte,wgi_ge,Eficácia do governo,56.8627,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+MKD,Macedónia do Norte,agua,Acesso a água potável,98.1873,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+MKD,Macedónia do Norte,saneamento,Acesso a saneamento,98.9976,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+MKD,Macedónia do Norte,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+MKD,Macedónia do Norte,movel,Telemóveis,108.3871,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+MKD,Macedónia do Norte,internet,Utilizadores de internet,93.1,2025,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+MKD,Macedónia do Norte,produtividade,Crescimento da produtividade,3.8385,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+MKD,Macedónia do Norte,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),55.9406,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+MKD,Macedónia do Norte,wgi_pv,Estabilidade política,58.7379,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+MKD,Macedónia do Norte,wgi_rq,Qualidade das regras para empresas,72.549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+MKD,Macedónia do Norte,wgi_cc,Controlo da corrupção,44.6602,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+MKD,Macedónia do Norte,estado_direito,Estado de direito,48.0583,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+MKD,Macedónia do Norte,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,2.7558,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+MKD,Macedónia do Norte,participacao_feminina,Mulheres no mercado de trabalho,69.1193,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+MKD,Macedónia do Norte,emp,Pressão sobre a moeda,-0.4789,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+MKD,Macedónia do Norte,divida_familias,Dívida das famílias,27.0848,2024,medido,FMI Global Debt Database (HH_LS),
+MKD,Macedónia do Norte,divida_curto_prazo,Dívida externa a pagar num ano,60.5391,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+MKD,Macedónia do Norte,protecao_social,Pessoas com alguma proteção social,50.5,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+MKD,Macedónia do Norte,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.742,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+MKD,Macedónia do Norte,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.39,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+MKD,Macedónia do Norte,esperanca_vida,Esperança de vida,76.6166,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+MKD,Macedónia do Norte,homicidios,Homicídios,1.5285,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+MKD,Macedónia do Norte,anos_escolaridade,Anos de escola esperados para uma criança,14.7164,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+MKD,Macedónia do Norte,spar,"Preparação para epidemias (OMS, 0 a 100)",60.3846,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+MKD,Macedónia do Norte,cpi,Perceção da corrupção (TI; 100 = muito limpo),40.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+MKD,Macedónia do Norte,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+MKD,Macedónia do Norte,dep_cereais,Cereais importados,43.9867,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+MKD,Macedónia do Norte,democracia,"Democracia (V-Dem, 0 a 100)",37.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+MKD,Macedónia do Norte,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",67.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+MKD,Macedónia do Norte,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",66.4,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+MKD,Macedónia do Norte,rsf,Liberdade de imprensa (RSF; 0 = mais livre),31.67,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+MKD,Macedónia do Norte,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",82.4,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+MKD,Macedónia do Norte,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+MKD,Macedónia do Norte,tfr,Filhos por mulher,1.4,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+MKD,Macedónia do Norte,dependencia_idosos,População com 65 ou mais anos,18.5237,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+MKD,Macedónia do Norte,saldo_migratorio,Saldo migratório,-0.31,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

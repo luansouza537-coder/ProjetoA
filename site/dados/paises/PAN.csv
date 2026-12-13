@@ -1,0 +1,67 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+PAN,Panamá,crescimento_pib,Crescimento da economia,4.4,2025,medido,FMI WEO (NGDP_RPCH),
+PAN,Panamá,pib_pc_ppp,Rendimento médio por pessoa,43902.1632,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+PAN,Panamá,fbkf,Investimento,31.3963,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+PAN,Panamá,producao_industrial,Crescimento da indústria,2.4838,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+PAN,Panamá,emprego_agricultura,Emprego na agricultura,16.0402,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+PAN,Panamá,va_manufatura,Peso da indústria transformadora,4.7965,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+PAN,Panamá,inflacao_ipc,Inflação,-0.1,2025,medido,FMI WEO (PCPIPCH),
+PAN,Panamá,juros_reais,Juros reais,4.6104,2022,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+PAN,Panamá,credito_privado,Crédito a famílias e empresas,75.4712,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+PAN,Panamá,npl,Crédito malparado,2.388,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+PAN,Panamá,credit_gap,Crédito acima da tendência (credit gap),-6.5919,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+PAN,Panamá,capital_bancario,capital_bancario,12.923,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+PAN,Panamá,saldo_fiscal,Saldo do orçamento antes de juros,-0.6813,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+PAN,Panamá,receita,Receita do Estado,17.2606,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+PAN,Panamá,juros_receita,Juros da dívida pública,17.3206,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+PAN,Panamá,divida_publica,Dívida pública,56.6,2025,medido,FMI WEO (GGXWDG_NGDP),
+PAN,Panamá,balanca_comercial,Exportações menos importações,5.0419,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+PAN,Panamá,conta_corrente,Saldo com o exterior,-0.2,2025,medido,FMI WEO (BCA_NGDPD),
+PAN,Panamá,reservas_meses,Reservas em moeda estrangeira,1.7434,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+PAN,Panamá,ied_liquido,Investimento estrangeiro líquido,2.0,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+PAN,Panamá,remessas,Dinheiro enviado por emigrantes,0.7013,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+PAN,Panamá,dep_energia,Energia importada,203.6579,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+PAN,Panamá,desemprego,Desemprego,8.36,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+PAN,Panamá,informalidade,Emprego precário (por conta própria ou familiar),37.8732,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+PAN,Panamá,neet,Jovens sem estudar nem trabalhar,15.089,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+PAN,Panamá,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+PAN,Panamá,pobreza_monetaria,Pobreza extrema,3.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
+PAN,Panamá,mortalidade_infantil,Mortalidade infantil,12.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+PAN,Panamá,oop_saude,Saúde paga do próprio bolso,40.455,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+PAN,Panamá,matricula_superior,Acesso ao ensino superior,53.695,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+PAN,Panamá,lays,Anos de escola com aprendizagem efetiva,6.4809,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+PAN,Panamá,suicidio,Taxa de suicídio,3.29,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+PAN,Panamá,casamento_infantil,Casamento antes dos 18 anos,26.4,2013,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+PAN,Panamá,wgi_ge,Eficácia do governo,58.3333,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+PAN,Panamá,agua,Acesso a água potável,95.2628,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+PAN,Panamá,saneamento,Acesso a saneamento,89.054,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+PAN,Panamá,eletricidade,Acesso a eletricidade,96.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+PAN,Panamá,movel,Telemóveis,156.5865,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+PAN,Panamá,internet,Utilizadores de internet,72.7715,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+PAN,Panamá,produtividade,Crescimento da produtividade,2.4995,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+PAN,Panamá,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),65.8416,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+PAN,Panamá,wgi_pv,Estabilidade política,54.3689,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+PAN,Panamá,wgi_rq,Qualidade das regras para empresas,49.0196,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+PAN,Panamá,wgi_cc,Controlo da corrupção,33.4951,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+PAN,Panamá,estado_direito,Estado de direito,44.1748,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+PAN,Panamá,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.8759,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+PAN,Panamá,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+PAN,Panamá,protecao_social,Pessoas com alguma proteção social,66.1,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+PAN,Panamá,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.686,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+PAN,Panamá,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),4.32,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+PAN,Panamá,esperanca_vida,Esperança de vida,79.775,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+PAN,Panamá,homicidios,Homicídios,11.7073,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+PAN,Panamá,anos_escolaridade,Anos de escola esperados para uma criança,13.4024,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+PAN,Panamá,spar,"Preparação para epidemias (OMS, 0 a 100)",67.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+PAN,Panamá,cpi,Perceção da corrupção (TI; 100 = muito limpo),33.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+PAN,Panamá,subnutricao,Pessoas subnutridas,4.7,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+PAN,Panamá,dep_cereais,Cereais importados,69.5251,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+PAN,Panamá,democracia,"Democracia (V-Dem, 0 a 100)",57.5,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+PAN,Panamá,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",82.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+PAN,Panamá,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",81.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+PAN,Panamá,rsf,Liberdade de imprensa (RSF; 0 = mais livre),29.94,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+PAN,Panamá,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",74.2,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+PAN,Panamá,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+PAN,Panamá,tfr,Filhos por mulher,2.106,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+PAN,Panamá,dependencia_idosos,População com 65 ou mais anos,9.657,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+PAN,Panamá,saldo_migratorio,Saldo migratório,0.1346,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

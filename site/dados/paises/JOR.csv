@@ -1,0 +1,72 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+JOR,Jordânia,crescimento_pib,Crescimento da economia,2.8,2025,medido,FMI WEO (NGDP_RPCH),
+JOR,Jordânia,pib_pc_ppp,Rendimento médio por pessoa,12631.6299,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+JOR,Jordânia,fbkf,Investimento,27.4835,2007,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+JOR,Jordânia,producao_industrial,Crescimento da indústria,4.2953,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+JOR,Jordânia,emprego_agricultura,Emprego na agricultura,3.1157,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+JOR,Jordânia,va_manufatura,Peso da indústria transformadora,17.3719,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+JOR,Jordânia,inflacao_ipc,Inflação,1.8,2025,medido,FMI WEO (PCPIPCH),
+JOR,Jordânia,juros_reais,Juros reais,5.754,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+JOR,Jordânia,credito_privado,Crédito a famílias e empresas,71.3096,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+JOR,Jordânia,npl,Crédito malparado,6.8718,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+JOR,Jordânia,credit_gap,Crédito acima da tendência (credit gap),-0.4864,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+JOR,Jordânia,capital_bancario,capital_bancario,10.494,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+JOR,Jordânia,saldo_fiscal,Saldo do orçamento antes de juros,-0.5664,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+JOR,Jordânia,receita,Receita do Estado,27.3817,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+JOR,Jordânia,juros_receita,Juros da dívida pública,20.4726,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+JOR,Jordânia,divida_publica,Dívida pública,83.6,2025,medido,FMI WEO (GGXWDG_NGDP),
+JOR,Jordânia,balanca_comercial,Exportações menos importações,-37.5244,2007,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+JOR,Jordânia,conta_corrente,Saldo com o exterior,-5.6,2025,medido,FMI WEO (BCA_NGDPD),
+JOR,Jordânia,reservas_meses,Reservas em moeda estrangeira,7.7931,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+JOR,Jordânia,divida_externa,Dívida externa,83.2848,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+JOR,Jordânia,servico_divida,Pagamento da dívida externa,23.0876,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+JOR,Jordânia,ied_liquido,Investimento estrangeiro líquido,2.6964,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+JOR,Jordânia,remessas,Dinheiro enviado por emigrantes,7.5593,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+JOR,Jordânia,dep_energia,Energia importada,81.7178,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+JOR,Jordânia,desemprego,Desemprego,16.535,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+JOR,Jordânia,informalidade,Emprego precário (por conta própria ou familiar),7.8571,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+JOR,Jordânia,neet,Jovens sem estudar nem trabalhar,29.39,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+JOR,Jordânia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
+JOR,Jordânia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
+JOR,Jordânia,mortalidade_infantil,Mortalidade infantil,12.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+JOR,Jordânia,oop_saude,Saúde paga do próprio bolso,34.4679,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+JOR,Jordânia,matricula_superior,Acesso ao ensino superior,35.9184,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+JOR,Jordânia,lays,Anos de escola com aprendizagem efetiva,7.6661,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+JOR,Jordânia,suicidio,Taxa de suicídio,0.6,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+JOR,Jordânia,casamento_infantil,Casamento antes dos 18 anos,9.9,2023,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+JOR,Jordânia,wgi_ge,Eficácia do governo,51.9608,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+JOR,Jordânia,agua,Acesso a água potável,99.2861,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+JOR,Jordânia,saneamento,Acesso a saneamento,96.4148,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+JOR,Jordânia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+JOR,Jordânia,movel,Telemóveis,69.6426,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+JOR,Jordânia,internet,Utilizadores de internet,95.6224,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+JOR,Jordânia,produtividade,Crescimento da produtividade,2.1039,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+JOR,Jordânia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),32.6733,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+JOR,Jordânia,wgi_pv,Estabilidade política,33.9806,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+JOR,Jordânia,wgi_rq,Qualidade das regras para empresas,66.1765,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+JOR,Jordânia,wgi_cc,Controlo da corrupção,63.5922,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+JOR,Jordânia,estado_direito,Estado de direito,56.7961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+JOR,Jordânia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.2649,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+JOR,Jordânia,participacao_feminina,Mulheres no mercado de trabalho,25.6575,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+JOR,Jordânia,emp,Pressão sobre a moeda,-0.822,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+JOR,Jordânia,divida_familias,Dívida das famílias,36.9,2023,medido,FMI Global Debt Database (HH_LS),
+JOR,Jordânia,divida_curto_prazo,Dívida externa a pagar num ano,81.5821,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+JOR,Jordânia,protecao_social,Pessoas com alguma proteção social,28.8,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+JOR,Jordânia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.642,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+JOR,Jordânia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.48,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+JOR,Jordânia,esperanca_vida,Esperança de vida,77.981,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+JOR,Jordânia,homicidios,Homicídios,0.9878,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+JOR,Jordânia,anos_escolaridade,Anos de escola esperados para uma criança,13.2738,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+JOR,Jordânia,spar,"Preparação para epidemias (OMS, 0 a 100)",72.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+JOR,Jordânia,cpi,Perceção da corrupção (TI; 100 = muito limpo),49.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+JOR,Jordânia,subnutricao,Pessoas subnutridas,12.2,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+JOR,Jordânia,dep_cereais,Cereais importados,98.3991,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+JOR,Jordânia,democracia,"Democracia (V-Dem, 0 a 100)",27.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+JOR,Jordânia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",34.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+JOR,Jordânia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",55.6,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+JOR,Jordânia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),42.89,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+JOR,Jordânia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",66.9,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+JOR,Jordânia,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+JOR,Jordânia,tfr,Filhos por mulher,2.604,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+JOR,Jordânia,dependencia_idosos,População com 65 ou mais anos,4.7536,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+JOR,Jordânia,saldo_migratorio,Saldo migratório,-2.6324,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

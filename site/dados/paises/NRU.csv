@@ -1,0 +1,42 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+NRU,Nauru,crescimento_pib,Crescimento da economia,2.2,2025,medido,FMI WEO (NGDP_RPCH),
+NRU,Nauru,pib_pc_ppp,Rendimento médio por pessoa,14200.4868,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+NRU,Nauru,inflacao_ipc,Inflação,6.1,2025,medido,FMI WEO (PCPIPCH),
+NRU,Nauru,receita,Receita do Estado,132.2348,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+NRU,Nauru,divida_publica,Dívida pública,12.2,2025,medido,FMI WEO (GGXWDG_NGDP),
+NRU,Nauru,balanca_comercial,Exportações menos importações,-41.9118,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+NRU,Nauru,conta_corrente,Saldo com o exterior,2.7,2025,medido,FMI WEO (BCA_NGDPD),
+NRU,Nauru,ied_liquido,Investimento estrangeiro líquido,-2.687,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+NRU,Nauru,remessas,Dinheiro enviado por emigrantes,1.3317,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+NRU,Nauru,neet,Jovens sem estudar nem trabalhar,50.41,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+NRU,Nauru,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
+NRU,Nauru,pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
+NRU,Nauru,mortalidade_infantil,Mortalidade infantil,7.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+NRU,Nauru,oop_saude,Saúde paga do próprio bolso,0.7317,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+NRU,Nauru,casamento_infantil,Casamento antes dos 18 anos,18.2,2023,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+NRU,Nauru,wgi_ge,Eficácia do governo,50.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+NRU,Nauru,agua,Acesso a água potável,97.843,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+NRU,Nauru,saneamento,Acesso a saneamento,71.3211,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+NRU,Nauru,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+NRU,Nauru,movel,Telemóveis,87.1706,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+NRU,Nauru,internet,Utilizadores de internet,83.0117,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+NRU,Nauru,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),67.3267,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+NRU,Nauru,wgi_pv,Estabilidade política,88.3495,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+NRU,Nauru,wgi_rq,Qualidade das regras para empresas,31.8627,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+NRU,Nauru,wgi_cc,Controlo da corrupção,65.534,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+NRU,Nauru,estado_direito,Estado de direito,59.7087,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+NRU,Nauru,protecao_social,Pessoas com alguma proteção social,65.8,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+NRU,Nauru,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.592,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+NRU,Nauru,esperanca_vida,Esperança de vida,62.279,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+NRU,Nauru,anos_escolaridade,Anos de escola esperados para uma criança,10.2061,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+NRU,Nauru,spar,"Preparação para epidemias (OMS, 0 a 100)",46.8462,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+NRU,Nauru,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",75.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+NRU,Nauru,tfr,Filhos por mulher,3.29,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+NRU,Nauru,dependencia_idosos,População com 65 ou mais anos,3.0103,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+NRU,Nauru,saldo_migratorio,Saldo migratório,-1.0146,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+NRU,Nauru,democracia,"Democracia (V-Dem, 0 a 100)",36.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+NRU,Nauru,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",40.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+NRU,Nauru,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.1,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+NRU,Nauru,rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.44,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+NRU,Nauru,informalidade,Emprego precário (por conta própria ou familiar),11.7523,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+NRU,Nauru,participacao_feminina,Mulheres no mercado de trabalho,78.8617,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

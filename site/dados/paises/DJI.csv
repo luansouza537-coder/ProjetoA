@@ -1,0 +1,66 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+DJI,Jibuti,crescimento_pib,Crescimento da economia,4.9,2025,medido,FMI WEO (NGDP_RPCH),
+DJI,Jibuti,pib_pc_ppp,Rendimento médio por pessoa,8451.9684,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+DJI,Jibuti,fbkf,Investimento,25.4629,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+DJI,Jibuti,producao_industrial,Crescimento da indústria,15.2704,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+DJI,Jibuti,emprego_agricultura,Emprego na agricultura,1.1511,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+DJI,Jibuti,va_manufatura,Peso da indústria transformadora,5.2843,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+DJI,Jibuti,inflacao_ipc,Inflação,-0.3,2025,medido,FMI WEO (PCPIPCH),
+DJI,Jibuti,credito_privado,Crédito a famílias e empresas,25.1647,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+DJI,Jibuti,npl,Crédito malparado,3.0695,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+DJI,Jibuti,credit_gap,Crédito acima da tendência (credit gap),4.4689,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+DJI,Jibuti,capital_bancario,capital_bancario,7.9216,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+DJI,Jibuti,saldo_fiscal,Saldo do orçamento antes de juros,-1.1573,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+DJI,Jibuti,receita,Receita do Estado,18.6033,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+DJI,Jibuti,juros_receita,Juros da dívida pública,1.3199,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+DJI,Jibuti,divida_publica,Dívida pública,31.3,2025,medido,FMI WEO (GGXWDG_NGDP),
+DJI,Jibuti,balanca_comercial,Exportações menos importações,14.6911,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+DJI,Jibuti,conta_corrente,Saldo com o exterior,14.5,2025,medido,FMI WEO (BCA_NGDPD),
+DJI,Jibuti,reservas_meses,Reservas em moeda estrangeira,0.85,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+DJI,Jibuti,divida_externa,Dívida externa,79.2554,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+DJI,Jibuti,servico_divida,Pagamento da dívida externa,3.6185,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+DJI,Jibuti,ied_liquido,Investimento estrangeiro líquido,1.6334,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+DJI,Jibuti,remessas,Dinheiro enviado por emigrantes,1.3486,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+DJI,Jibuti,desemprego,Desemprego,26.015,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+DJI,Jibuti,informalidade,Emprego precário (por conta própria ou familiar),30.2894,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+DJI,Jibuti,neet,Jovens sem estudar nem trabalhar,44.025,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+DJI,Jibuti,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.355,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+DJI,Jibuti,pobreza_monetaria,Pobreza extrema,5.8,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+DJI,Jibuti,mortalidade_infantil,Mortalidade infantil,43.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+DJI,Jibuti,oop_saude,Saúde paga do próprio bolso,28.8415,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+DJI,Jibuti,matricula_superior,Acesso ao ensino superior,5.1601,2011,medido,Banco Mundial WDI (SE.TER.ENRR),
+DJI,Jibuti,suicidio,Taxa de suicídio,7.96,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+DJI,Jibuti,casamento_infantil,Casamento antes dos 18 anos,6.5,2019,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+DJI,Jibuti,wgi_ge,Eficácia do governo,29.902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+DJI,Jibuti,agua,Acesso a água potável,79.6615,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+DJI,Jibuti,saneamento,Acesso a saneamento,67.0235,2023,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+DJI,Jibuti,eletricidade,Acesso a eletricidade,69.2,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+DJI,Jibuti,movel,Telemóveis,48.4505,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+DJI,Jibuti,internet,Utilizadores de internet,65.2989,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+DJI,Jibuti,produtividade,Crescimento da produtividade,4.6753,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+DJI,Jibuti,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),14.3564,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+DJI,Jibuti,wgi_pv,Estabilidade política,27.1845,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+DJI,Jibuti,wgi_rq,Qualidade das regras para empresas,16.6667,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+DJI,Jibuti,wgi_cc,Controlo da corrupção,21.8447,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+DJI,Jibuti,estado_direito,Estado de direito,20.8738,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+DJI,Jibuti,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.9952,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+DJI,Jibuti,participacao_feminina,Mulheres no mercado de trabalho,43.4631,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+DJI,Jibuti,divida_curto_prazo,Dívida externa a pagar num ano,148.5734,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+DJI,Jibuti,protecao_social,Pessoas com alguma proteção social,12.3,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+DJI,Jibuti,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.339,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+DJI,Jibuti,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),5.76,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+DJI,Jibuti,esperanca_vida,Esperança de vida,66.202,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+DJI,Jibuti,anos_escolaridade,Anos de escola esperados para uma criança,6.1062,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+DJI,Jibuti,spar,"Preparação para epidemias (OMS, 0 a 100)",29.1538,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+DJI,Jibuti,cpi,Perceção da corrupção (TI; 100 = muito limpo),31.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+DJI,Jibuti,subnutricao,Pessoas subnutridas,14.7,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+DJI,Jibuti,dep_cereais,Cereais importados,100.0,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+DJI,Jibuti,democracia,"Democracia (V-Dem, 0 a 100)",11.8,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+DJI,Jibuti,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",24.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+DJI,Jibuti,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",33.6,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+DJI,Jibuti,rsf,Liberdade de imprensa (RSF; 0 = mais livre),78.62,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+DJI,Jibuti,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",58.4,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+DJI,Jibuti,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+DJI,Jibuti,tfr,Filhos por mulher,2.618,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+DJI,Jibuti,dependencia_idosos,População com 65 ou mais anos,4.9721,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+DJI,Jibuti,saldo_migratorio,Saldo migratório,-0.0491,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

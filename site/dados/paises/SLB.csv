@@ -1,0 +1,71 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+SLB,Ilhas Salomão,crescimento_pib,Crescimento da economia,3.6,2025,medido,FMI WEO (NGDP_RPCH),
+SLB,Ilhas Salomão,pib_pc_ppp,Rendimento médio por pessoa,2787.6166,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+SLB,Ilhas Salomão,fbkf,Investimento,19.4606,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+SLB,Ilhas Salomão,producao_industrial,Crescimento da indústria,8.3308,2024,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+SLB,Ilhas Salomão,emprego_agricultura,Emprego na agricultura,42.4666,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+SLB,Ilhas Salomão,va_manufatura,Peso da indústria transformadora,10.0914,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+SLB,Ilhas Salomão,inflacao_ipc,Inflação,2.7,2025,medido,FMI WEO (PCPIPCH),
+SLB,Ilhas Salomão,reer_desvio,Desvio da taxa de câmbio real face à média,10.0475,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+SLB,Ilhas Salomão,juros_reais,Juros reais,5.8045,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+SLB,Ilhas Salomão,credito_privado,Crédito a famílias e empresas,31.5234,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+SLB,Ilhas Salomão,npl,Crédito malparado,11.5563,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+SLB,Ilhas Salomão,credit_gap,Crédito acima da tendência (credit gap),-4.2034,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SLB,Ilhas Salomão,capital_bancario,capital_bancario,14.4557,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+SLB,Ilhas Salomão,saldo_fiscal,Saldo do orçamento antes de juros,-3.2997,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+SLB,Ilhas Salomão,receita,Receita do Estado,38.1582,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+SLB,Ilhas Salomão,juros_receita,Juros da dívida pública,1.5905,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+SLB,Ilhas Salomão,divida_publica,Dívida pública,29.6,2025,medido,FMI WEO (GGXWDG_NGDP),
+SLB,Ilhas Salomão,balanca_comercial,Exportações menos importações,-30.216,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+SLB,Ilhas Salomão,conta_corrente,Saldo com o exterior,5.6,2025,medido,FMI WEO (BCA_NGDPD),
+SLB,Ilhas Salomão,reservas_meses,Reservas em moeda estrangeira,8.9036,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+SLB,Ilhas Salomão,divida_externa,Dívida externa,40.0264,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+SLB,Ilhas Salomão,servico_divida,Pagamento da dívida externa,2.4305,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+SLB,Ilhas Salomão,ied_liquido,Investimento estrangeiro líquido,-1.257,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+SLB,Ilhas Salomão,remessas,Dinheiro enviado por emigrantes,6.0089,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+SLB,Ilhas Salomão,desemprego,Desemprego,1.431,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+SLB,Ilhas Salomão,informalidade,Emprego precário (por conta própria ou familiar),68.6533,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+SLB,Ilhas Salomão,neet,Jovens sem estudar nem trabalhar,29.122,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+SLB,Ilhas Salomão,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
+SLB,Ilhas Salomão,pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
+SLB,Ilhas Salomão,mortalidade_infantil,Mortalidade infantil,16.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+SLB,Ilhas Salomão,oop_saude,Saúde paga do próprio bolso,3.1605,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+SLB,Ilhas Salomão,lays,Anos de escola com aprendizagem efetiva,4.6751,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+SLB,Ilhas Salomão,suicidio,Taxa de suicídio,19.6,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+SLB,Ilhas Salomão,casamento_infantil,Casamento antes dos 18 anos,21.3,2015,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+SLB,Ilhas Salomão,wgi_ge,Eficácia do governo,17.1569,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+SLB,Ilhas Salomão,agua,Acesso a água potável,71.609,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+SLB,Ilhas Salomão,saneamento,Acesso a saneamento,34.6491,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+SLB,Ilhas Salomão,eletricidade,Acesso a eletricidade,81.5,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+SLB,Ilhas Salomão,movel,Telemóveis,62.0735,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+SLB,Ilhas Salomão,internet,Utilizadores de internet,29.0407,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+SLB,Ilhas Salomão,produtividade,Crescimento da produtividade,0.5195,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+SLB,Ilhas Salomão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),71.2871,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+SLB,Ilhas Salomão,wgi_pv,Estabilidade política,69.9029,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+SLB,Ilhas Salomão,wgi_rq,Qualidade das regras para empresas,14.2157,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+SLB,Ilhas Salomão,wgi_cc,Controlo da corrupção,51.4563,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+SLB,Ilhas Salomão,estado_direito,Estado de direito,55.8252,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+SLB,Ilhas Salomão,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0,2017,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+SLB,Ilhas Salomão,participacao_feminina,Mulheres no mercado de trabalho,95.5319,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+SLB,Ilhas Salomão,emp,Pressão sobre a moeda,0.4755,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+SLB,Ilhas Salomão,divida_familias,Dívida das famílias,8.6442,2024,medido,FMI Global Debt Database (HH_LS),
+SLB,Ilhas Salomão,divida_curto_prazo,Dívida externa a pagar num ano,4.2567,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+SLB,Ilhas Salomão,protecao_social,Pessoas com alguma proteção social,17.2,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+SLB,Ilhas Salomão,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.487,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+SLB,Ilhas Salomão,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.76,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+SLB,Ilhas Salomão,esperanca_vida,Esperança de vida,70.694,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+SLB,Ilhas Salomão,homicidios,Homicídios,3.7344,2008,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+SLB,Ilhas Salomão,anos_escolaridade,Anos de escola esperados para uma criança,11.313,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+SLB,Ilhas Salomão,spar,"Preparação para epidemias (OMS, 0 a 100)",48.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+SLB,Ilhas Salomão,cpi,Perceção da corrupção (TI; 100 = muito limpo),43.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+SLB,Ilhas Salomão,subnutricao,Pessoas subnutridas,27.0,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+SLB,Ilhas Salomão,dep_cereais,Cereais importados,97.5558,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+SLB,Ilhas Salomão,democracia,"Democracia (V-Dem, 0 a 100)",53.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+SLB,Ilhas Salomão,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",74.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+SLB,Ilhas Salomão,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",84.0,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+SLB,Ilhas Salomão,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",67.5,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+SLB,Ilhas Salomão,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+SLB,Ilhas Salomão,tfr,Filhos por mulher,3.513,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+SLB,Ilhas Salomão,dependencia_idosos,População com 65 ou mais anos,3.6687,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+SLB,Ilhas Salomão,saldo_migratorio,Saldo migratório,0.1945,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+SLB,Ilhas Salomão,rsf,Liberdade de imprensa (RSF; 0 = mais livre),70.56,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

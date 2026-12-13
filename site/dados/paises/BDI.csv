@@ -1,0 +1,68 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+BDI,Burundi,crescimento_pib,Crescimento da economia,4.2,2025,medido,FMI WEO (NGDP_RPCH),
+BDI,Burundi,pib_pc_ppp,Rendimento médio por pessoa,1248.0543,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+BDI,Burundi,producao_industrial,Crescimento da indústria,3.0104,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+BDI,Burundi,emprego_agricultura,Emprego na agricultura,85.3411,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+BDI,Burundi,va_manufatura,Peso da indústria transformadora,13.099,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+BDI,Burundi,inflacao_ipc,Inflação,34.0,2025,medido,FMI WEO (PCPIPCH),
+BDI,Burundi,reer_desvio,Desvio da taxa de câmbio real face à média,42.8502,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+BDI,Burundi,juros_reais,Juros reais,-4.9485,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BDI,Burundi,credito_privado,Crédito a famílias e empresas,38.5432,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+BDI,Burundi,npl,Crédito malparado,3.848,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+BDI,Burundi,credit_gap,Crédito acima da tendência (credit gap),5.8244,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BDI,Burundi,capital_bancario,capital_bancario,10.0338,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+BDI,Burundi,saldo_fiscal,Saldo do orçamento antes de juros,-1.8457,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+BDI,Burundi,receita,Receita do Estado,16.5474,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+BDI,Burundi,juros_receita,Juros da dívida pública,8.1775,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+BDI,Burundi,divida_publica,Dívida pública,42.0,2025,medido,FMI WEO (GGXWDG_NGDP),
+BDI,Burundi,conta_corrente,Saldo com o exterior,-6.4,2025,medido,FMI WEO (BCA_NGDPD),
+BDI,Burundi,reservas_meses,Reservas em moeda estrangeira,0.7342,2023,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+BDI,Burundi,divida_externa,Dívida externa,31.2169,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+BDI,Burundi,servico_divida,Pagamento da dívida externa,6.7724,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+BDI,Burundi,ied_liquido,Investimento estrangeiro líquido,0.9277,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+BDI,Burundi,remessas,Dinheiro enviado por emigrantes,8.1153,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+BDI,Burundi,desemprego,Desemprego,0.922,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+BDI,Burundi,informalidade,Emprego precário (por conta própria ou familiar),83.6641,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+BDI,Burundi,neet,Jovens sem estudar nem trabalhar,11.167,2020,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+BDI,Burundi,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.375,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+BDI,Burundi,pobreza_monetaria,Pobreza extrema,74.2,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
+BDI,Burundi,mortalidade_infantil,Mortalidade infantil,30.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+BDI,Burundi,oop_saude,Saúde paga do próprio bolso,24.4898,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+BDI,Burundi,matricula_superior,Acesso ao ensino superior,6.3845,2025,medido,Banco Mundial WDI (SE.TER.ENRR),
+BDI,Burundi,lays,Anos de escola com aprendizagem efetiva,5.1647,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+BDI,Burundi,suicidio,Taxa de suicídio,7.65,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+BDI,Burundi,casamento_infantil,Casamento antes dos 18 anos,19.0,2017,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+BDI,Burundi,wgi_ge,Eficácia do governo,8.3333,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+BDI,Burundi,agua,Acesso a água potável,65.9191,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+BDI,Burundi,saneamento,Acesso a saneamento,44.634,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+BDI,Burundi,eletricidade,Acesso a eletricidade,20.1,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+BDI,Burundi,movel,Telemóveis,63.1631,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+BDI,Burundi,internet,Utilizadores de internet,8.596,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+BDI,Burundi,produtividade,Crescimento da produtividade,0.7697,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+BDI,Burundi,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),10.8911,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+BDI,Burundi,wgi_pv,Estabilidade política,12.1359,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+BDI,Burundi,wgi_rq,Qualidade das regras para empresas,17.1569,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+BDI,Burundi,wgi_cc,Controlo da corrupção,4.3689,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+BDI,Burundi,estado_direito,Estado de direito,7.767,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+BDI,Burundi,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,1.887,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+BDI,Burundi,participacao_feminina,Mulheres no mercado de trabalho,103.2831,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+BDI,Burundi,emp,Pressão sobre a moeda,4.0359,2023,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+BDI,Burundi,divida_curto_prazo,Dívida externa a pagar num ano,0.3254,2023,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+BDI,Burundi,protecao_social,Pessoas com alguma proteção social,16.1,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+BDI,Burundi,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.291,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+BDI,Burundi,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.02,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+BDI,Burundi,esperanca_vida,Esperança de vida,63.818,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+BDI,Burundi,homicidios,Homicídios,5.6497,2016,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+BDI,Burundi,anos_escolaridade,Anos de escola esperados para uma criança,8.2739,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+BDI,Burundi,spar,"Preparação para epidemias (OMS, 0 a 100)",34.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+BDI,Burundi,cpi,Perceção da corrupção (TI; 100 = muito limpo),17.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+BDI,Burundi,dep_cereais,Cereais importados,14.5859,2022,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+BDI,Burundi,democracia,"Democracia (V-Dem, 0 a 100)",6.0,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+BDI,Burundi,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",13.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+BDI,Burundi,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",16.4,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+BDI,Burundi,rsf,Liberdade de imprensa (RSF; 0 = mais livre),47.57,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+BDI,Burundi,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",65.3,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+BDI,Burundi,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+BDI,Burundi,tfr,Filhos por mulher,4.789,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+BDI,Burundi,dependencia_idosos,População com 65 ou mais anos,2.5481,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+BDI,Burundi,saldo_migratorio,Saldo migratório,-0.2413,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

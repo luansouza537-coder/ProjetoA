@@ -1,0 +1,73 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+MEX,México,crescimento_pib,Crescimento da economia,0.5,2025,medido,FMI WEO (NGDP_RPCH),
+MEX,México,pib_pc_ppp,Rendimento médio por pessoa,25868.4788,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+MEX,México,fbkf,Investimento,22.4058,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+MEX,México,producao_industrial,Crescimento da indústria,-1.2654,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+MEX,México,emprego_agricultura,Emprego na agricultura,11.4004,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+MEX,México,va_manufatura,Peso da indústria transformadora,19.9757,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+MEX,México,inflacao_ipc,Inflação,3.8,2025,medido,FMI WEO (PCPIPCH),
+MEX,México,reer_desvio,Desvio da taxa de câmbio real face à média,11.4714,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+MEX,México,juros_reais,Juros reais,3.971,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MEX,México,credito_privado,Crédito a famílias e empresas,35.5021,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+MEX,México,npl,Crédito malparado,2.1706,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+MEX,México,credit_gap,Crédito acima da tendência (credit gap),-2.0954,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MEX,México,capital_bancario,capital_bancario,10.4993,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+MEX,México,saldo_fiscal,Saldo do orçamento antes de juros,1.2422,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+MEX,México,receita,Receita do Estado,24.9787,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+MEX,México,juros_receita,Juros da dívida pública,24.4284,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+MEX,México,divida_publica,Dívida pública,61.7,2025,medido,FMI WEO (GGXWDG_NGDP),
+MEX,México,balanca_comercial,Exportações menos importações,-0.6333,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+MEX,México,conta_corrente,Saldo com o exterior,-0.5,2025,medido,FMI WEO (BCA_NGDPD),
+MEX,México,reservas_meses,Reservas em moeda estrangeira,3.7302,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+MEX,México,divida_externa,Dívida externa,36.3137,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+MEX,México,servico_divida,Pagamento da dívida externa,9.5617,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+MEX,México,ied_liquido,Investimento estrangeiro líquido,1.7245,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+MEX,México,remessas,Dinheiro enviado por emigrantes,3.5515,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+MEX,México,dep_energia,Energia importada,27.4386,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+MEX,México,desemprego,Desemprego,2.673,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+MEX,México,informalidade,Emprego precário (por conta própria ou familiar),25.31,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+MEX,México,neet,Jovens sem estudar nem trabalhar,16.175,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+MEX,México,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.426,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+MEX,México,pobreza_monetaria,Pobreza extrema,1.6,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
+MEX,México,mortalidade_infantil,Mortalidade infantil,12.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+MEX,México,oop_saude,Saúde paga do próprio bolso,41.2357,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+MEX,México,matricula_superior,Acesso ao ensino superior,48.2034,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+MEX,México,lays,Anos de escola com aprendizagem efetiva,8.8243,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+MEX,México,suicidio,Taxa de suicídio,6.95,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+MEX,México,casamento_infantil,Casamento antes dos 18 anos,18.2,2023,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+MEX,México,wgi_ge,Eficácia do governo,41.1765,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+MEX,México,agua,Acesso a água potável,99.5414,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+MEX,México,saneamento,Acesso a saneamento,92.9913,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+MEX,México,eletricidade,Acesso a eletricidade,99.8,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+MEX,México,movel,Telemóveis,116.4867,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+MEX,México,internet,Utilizadores de internet,83.1223,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+MEX,México,produtividade,Crescimento da produtividade,-0.7776,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+MEX,México,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),42.5743,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+MEX,México,wgi_pv,Estabilidade política,21.3592,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+MEX,México,wgi_rq,Qualidade das regras para empresas,44.1176,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+MEX,México,wgi_cc,Controlo da corrupção,20.8738,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+MEX,México,estado_direito,Estado de direito,15.534,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+MEX,México,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,2.9925,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+MEX,México,participacao_feminina,Mulheres no mercado de trabalho,61.5331,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+MEX,México,emp,Pressão sobre a moeda,-0.1056,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+MEX,México,divida_familias,Dívida das famílias,16.7128,2024,medido,FMI Global Debt Database (HH_LS),
+MEX,México,divida_curto_prazo,Dívida externa a pagar num ano,26.3643,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+MEX,México,protecao_social,Pessoas com alguma proteção social,80.8,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+MEX,México,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.66,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+MEX,México,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.2,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+MEX,México,esperanca_vida,Esperança de vida,75.264,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+MEX,México,homicidios,Homicídios,24.859,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+MEX,México,anos_escolaridade,Anos de escola esperados para uma criança,14.8694,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+MEX,México,spar,"Preparação para epidemias (OMS, 0 a 100)",77.6923,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+MEX,México,cpi,Perceção da corrupção (TI; 100 = muito limpo),26.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+MEX,México,subnutricao,Pessoas subnutridas,3.1,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+MEX,México,dep_cereais,Cereais importados,50.4239,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+MEX,México,democracia,"Democracia (V-Dem, 0 a 100)",22.1,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+MEX,México,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",58.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+MEX,México,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",61.9,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+MEX,México,rsf,Liberdade de imprensa (RSF; 0 = mais livre),46.71,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+MEX,México,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.1,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+MEX,México,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+MEX,México,tfr,Filhos por mulher,1.892,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+MEX,México,dependencia_idosos,População com 65 ou mais anos,8.5214,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+MEX,México,saldo_migratorio,Saldo migratório,-0.0819,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

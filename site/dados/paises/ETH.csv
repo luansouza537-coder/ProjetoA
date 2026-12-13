@@ -1,0 +1,71 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+ETH,Etiópia,crescimento_pib,Crescimento da economia,9.2,2025,medido,FMI WEO (NGDP_RPCH),
+ETH,Etiópia,pib_pc_ppp,Rendimento médio por pessoa,3621.6749,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+ETH,Etiópia,fbkf,Investimento,20.12,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+ETH,Etiópia,producao_industrial,Crescimento da indústria,13.0126,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+ETH,Etiópia,emprego_agricultura,Emprego na agricultura,60.1432,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+ETH,Etiópia,va_manufatura,Peso da indústria transformadora,4.2025,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+ETH,Etiópia,inflacao_ipc,Inflação,16.0,2025,medido,FMI WEO (PCPIPCH),
+ETH,Etiópia,juros_reais,Juros reais,-17.1218,2008,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ETH,Etiópia,credito_privado,Crédito a famílias e empresas,17.7101,2008,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+ETH,Etiópia,npl,Crédito malparado,5.4149,2021,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+ETH,Etiópia,credit_gap,Crédito acima da tendência (credit gap),-3.4034,2008,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ETH,Etiópia,capital_bancario,capital_bancario,7.0575,2021,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+ETH,Etiópia,saldo_fiscal,Saldo do orçamento antes de juros,-0.3876,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+ETH,Etiópia,receita,Receita do Estado,10.8587,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+ETH,Etiópia,juros_receita,Juros da dívida pública,7.3682,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+ETH,Etiópia,divida_publica,Dívida pública,43.3,2025,medido,FMI WEO (GGXWDG_NGDP),
+ETH,Etiópia,balanca_comercial,Exportações menos importações,-6.8923,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+ETH,Etiópia,conta_corrente,Saldo com o exterior,-0.8,2025,medido,FMI WEO (BCA_NGDPD),
+ETH,Etiópia,reservas_meses,Reservas em moeda estrangeira,1.7806,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+ETH,Etiópia,divida_externa,Dívida externa,31.6884,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+ETH,Etiópia,servico_divida,Pagamento da dívida externa,7.2573,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),"Aviso: o serviço da dívida é baixo porque o país deixou de pagar parte da dívida, não porque a dívida pese pouco"
+ETH,Etiópia,ied_liquido,Investimento estrangeiro líquido,2.6858,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+ETH,Etiópia,remessas,Dinheiro enviado por emigrantes,4.7667,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+ETH,Etiópia,dep_energia,Energia importada,10.2589,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+ETH,Etiópia,desemprego,Desemprego,3.323,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+ETH,Etiópia,informalidade,Emprego precário (por conta própria ou familiar),84.1466,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+ETH,Etiópia,neet,Jovens sem estudar nem trabalhar,17.529,2021,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+ETH,Etiópia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.311,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+ETH,Etiópia,pobreza_monetaria,Pobreza extrema,38.6,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
+ETH,Etiópia,mortalidade_infantil,Mortalidade infantil,34.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+ETH,Etiópia,oop_saude,Saúde paga do próprio bolso,46.2686,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+ETH,Etiópia,matricula_superior,Acesso ao ensino superior,5.9193,2014,medido,Banco Mundial WDI (SE.TER.ENRR),
+ETH,Etiópia,lays,Anos de escola com aprendizagem efetiva,4.3491,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+ETH,Etiópia,suicidio,Taxa de suicídio,6.07,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+ETH,Etiópia,casamento_infantil,Casamento antes dos 18 anos,40.3,2016,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+ETH,Etiópia,wgi_ge,Eficácia do governo,25.4902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+ETH,Etiópia,agua,Acesso a água potável,55.5961,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+ETH,Etiópia,saneamento,Acesso a saneamento,10.3577,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+ETH,Etiópia,eletricidade,Acesso a eletricidade,56.6,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+ETH,Etiópia,movel,Telemóveis,65.0825,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+ETH,Etiópia,internet,Utilizadores de internet,21.9413,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+ETH,Etiópia,produtividade,Crescimento da produtividade,6.4895,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+ETH,Etiópia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),16.3366,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+ETH,Etiópia,wgi_pv,Estabilidade política,5.3398,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+ETH,Etiópia,wgi_rq,Qualidade das regras para empresas,24.5098,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+ETH,Etiópia,wgi_cc,Controlo da corrupção,41.7476,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+ETH,Etiópia,estado_direito,Estado de direito,23.301,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+ETH,Etiópia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0318,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+ETH,Etiópia,participacao_feminina,Mulheres no mercado de trabalho,74.3299,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+ETH,Etiópia,emp,Pressão sobre a moeda,2.3557,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+ETH,Etiópia,divida_curto_prazo,Dívida externa a pagar num ano,9.2926,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+ETH,Etiópia,protecao_social,Pessoas com alguma proteção social,11.53,2024,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+ETH,Etiópia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.36,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+ETH,Etiópia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.54,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+ETH,Etiópia,esperanca_vida,Esperança de vida,67.603,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+ETH,Etiópia,homicidios,Homicídios,8.5105,2012,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+ETH,Etiópia,anos_escolaridade,Anos de escola esperados para uma criança,9.2121,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+ETH,Etiópia,spar,"Preparação para epidemias (OMS, 0 a 100)",67.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+ETH,Etiópia,cpi,Perceção da corrupção (TI; 100 = muito limpo),37.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+ETH,Etiópia,subnutricao,Pessoas subnutridas,19.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+ETH,Etiópia,dep_cereais,Cereais importados,7.9998,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+ETH,Etiópia,democracia,"Democracia (V-Dem, 0 a 100)",10.0,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+ETH,Etiópia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",18.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+ETH,Etiópia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",28.5,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+ETH,Etiópia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),33.63,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+ETH,Etiópia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",69.1,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+ETH,Etiópia,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+ETH,Etiópia,tfr,Filhos por mulher,3.909,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+ETH,Etiópia,dependencia_idosos,População com 65 ou mais anos,3.2957,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+ETH,Etiópia,saldo_migratorio,Saldo migratório,0.0178,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

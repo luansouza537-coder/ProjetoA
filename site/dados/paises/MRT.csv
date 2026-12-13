@@ -1,0 +1,68 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+MRT,Mauritânia,crescimento_pib,Crescimento da economia,3.6,2025,medido,FMI WEO (NGDP_RPCH),
+MRT,Mauritânia,pib_pc_ppp,Rendimento médio por pessoa,7675.52,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+MRT,Mauritânia,fbkf,Investimento,26.9756,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+MRT,Mauritânia,producao_industrial,Crescimento da indústria,2.8021,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+MRT,Mauritânia,emprego_agricultura,Emprego na agricultura,32.1227,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+MRT,Mauritânia,va_manufatura,Peso da indústria transformadora,4.6281,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+MRT,Mauritânia,inflacao_ipc,Inflação,1.6,2025,medido,FMI WEO (PCPIPCH),
+MRT,Mauritânia,juros_reais,Juros reais,15.1757,2017,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MRT,Mauritânia,credito_privado,Crédito a famílias e empresas,22.7235,2019,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+MRT,Mauritânia,credit_gap,Crédito acima da tendência (credit gap),0.883,2019,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MRT,Mauritânia,saldo_fiscal,Saldo do orçamento antes de juros,0.4376,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+MRT,Mauritânia,receita,Receita do Estado,22.5284,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+MRT,Mauritânia,juros_receita,Juros da dívida pública,3.2375,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+MRT,Mauritânia,divida_publica,Dívida pública,40.4,2025,medido,FMI WEO (GGXWDG_NGDP),
+MRT,Mauritânia,balanca_comercial,Exportações menos importações,-14.3184,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+MRT,Mauritânia,conta_corrente,Saldo com o exterior,-5.8,2025,medido,FMI WEO (BCA_NGDPD),
+MRT,Mauritânia,reservas_meses,Reservas em moeda estrangeira,5.4138,2021,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+MRT,Mauritânia,divida_externa,Dívida externa,39.6392,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+MRT,Mauritânia,servico_divida,Pagamento da dívida externa,7.9195,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+MRT,Mauritânia,ied_liquido,Investimento estrangeiro líquido,13.2389,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+MRT,Mauritânia,remessas,Dinheiro enviado por emigrantes,0.869,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+MRT,Mauritânia,desemprego,Desemprego,10.319,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+MRT,Mauritânia,informalidade,Emprego precário (por conta própria ou familiar),53.3486,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+MRT,Mauritânia,neet,Jovens sem estudar nem trabalhar,26.694,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MRT,Mauritânia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MRT,Mauritânia,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MRT,Mauritânia,mortalidade_infantil,Mortalidade infantil,30.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+MRT,Mauritânia,oop_saude,Saúde paga do próprio bolso,43.7737,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+MRT,Mauritânia,matricula_superior,Acesso ao ensino superior,5.9719,2020,medido,Banco Mundial WDI (SE.TER.ENRR),
+MRT,Mauritânia,lays,Anos de escola com aprendizagem efetiva,4.2314,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+MRT,Mauritânia,suicidio,Taxa de suicídio,2.71,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+MRT,Mauritânia,casamento_infantil,Casamento antes dos 18 anos,36.6,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+MRT,Mauritânia,wgi_ge,Eficácia do governo,22.0588,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+MRT,Mauritânia,agua,Acesso a água potável,77.2846,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+MRT,Mauritânia,saneamento,Acesso a saneamento,58.6769,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+MRT,Mauritânia,eletricidade,Acesso a eletricidade,52.2,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+MRT,Mauritânia,movel,Telemóveis,92.0749,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+MRT,Mauritânia,internet,Utilizadores de internet,45.7794,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+MRT,Mauritânia,produtividade,Crescimento da produtividade,0.9812,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+MRT,Mauritânia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),28.7129,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+MRT,Mauritânia,wgi_pv,Estabilidade política,20.3883,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+MRT,Mauritânia,wgi_rq,Qualidade das regras para empresas,25.4902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+MRT,Mauritânia,wgi_cc,Controlo da corrupção,20.3883,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+MRT,Mauritânia,estado_direito,Estado de direito,26.699,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+MRT,Mauritânia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.5203,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+MRT,Mauritânia,participacao_feminina,Mulheres no mercado de trabalho,46.2438,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+MRT,Mauritânia,emp,Pressão sobre a moeda,-1.1511,2021,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+MRT,Mauritânia,divida_curto_prazo,Dívida externa a pagar num ano,8.8455,2021,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+MRT,Mauritânia,protecao_social,Pessoas com alguma proteção social,23.12,2024,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+MRT,Mauritânia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.391,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+MRT,Mauritânia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.63,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+MRT,Mauritânia,esperanca_vida,Esperança de vida,68.713,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+MRT,Mauritânia,homicidios,Homicídios,1.0,2020,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+MRT,Mauritânia,anos_escolaridade,Anos de escola esperados para uma criança,8.7185,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+MRT,Mauritânia,spar,"Preparação para epidemias (OMS, 0 a 100)",30.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+MRT,Mauritânia,cpi,Perceção da corrupção (TI; 100 = muito limpo),30.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+MRT,Mauritânia,subnutricao,Pessoas subnutridas,11.0,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+MRT,Mauritânia,dep_cereais,Cereais importados,70.5404,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+MRT,Mauritânia,democracia,"Democracia (V-Dem, 0 a 100)",12.7,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+MRT,Mauritânia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",38.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+MRT,Mauritânia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",62.8,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+MRT,Mauritânia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),32.25,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+MRT,Mauritânia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",54.1,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+MRT,Mauritânia,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+MRT,Mauritânia,tfr,Filhos por mulher,4.625,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+MRT,Mauritânia,dependencia_idosos,População com 65 ou mais anos,3.2467,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+MRT,Mauritânia,saldo_migratorio,Saldo migratório,-0.0949,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

@@ -172,12 +172,45 @@ def correr(ano: int, config: str, apenas: list[str] | None, forcar: bool):
         (pasta_res / "paises" / f"{meta['iso3']}.md").write_text(gerar_markdown(r, cfg), encoding="utf-8")
         linhas.append(_linha_resumo(meta, entrada, r, cfg))
 
+    guardar_anterior(pasta_res, linhas)
     with open(pasta_res / "resumo.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(linhas[0]))
         w.writeheader()
         w.writerows(sorted(linhas, key=lambda l: (l["score"] is None, -(l["score"] or 0))))
     (pasta_res / "ranking.md").write_text(_ranking_md(linhas, ano, cfg), encoding="utf-8")
     print(f"{len(linhas)} países · resultados em {pasta_res}")
+
+
+def guardar_anterior(pasta_res: pathlib.Path, linhas: list[dict]):
+    """Antes de reescrever resumo.csv, guarda a versão publicada em resumo_anterior.csv (para a página «O que mudou»),
+    mas só se os resultados mudaram — uma atualização mensal sem novidades não apaga a comparação."""
+    import datetime as dt
+    import io
+    import re
+    atual = pasta_res / "resumo.csv"
+    if not atual.exists() or not apenas_paises_todos(pasta_res, linhas):
+        return
+    novo = io.StringIO()
+    w = csv.DictWriter(novo, fieldnames=list(linhas[0]), lineterminator="\r\n")
+    w.writeheader()
+    w.writerows(sorted(linhas, key=lambda l: (l["score"] is None, -(l["score"] or 0))))
+    antigo = atual.read_text(encoding="utf-8")
+    if antigo.replace("\r\n", "\n") == novo.getvalue().replace("\r\n", "\n"):
+        return
+    rk = pasta_res / "ranking.md"
+    versao = (m.group(1) if rk.exists() and (m := re.search(r"método v([\w.\-]+)\)", rk.read_text(encoding="utf-8")))
+              else "?")
+    gerado = RAIZ / "site" / "gerado.txt"         # data da última publicação (a data do ficheiro muda com o checkout)
+    m = re.search(r"gerado em ([\d-]+)", gerado.read_text(encoding="utf-8")) if gerado.exists() else None
+    data = m.group(1) if m else dt.date.fromtimestamp(atual.stat().st_mtime).isoformat()
+    (pasta_res / "resumo_anterior.csv").write_text(antigo, encoding="utf-8")
+    (pasta_res / "resumo_anterior.yaml").write_text(yaml.safe_dump({"data": data, "versao": versao}), encoding="utf-8")
+
+
+def apenas_paises_todos(pasta_res: pathlib.Path, linhas: list[dict]) -> bool:
+    """Só se compara uma corrida completa (com --paises fica um resumo parcial que não serve de referência)."""
+    with open(pasta_res / "resumo.csv", encoding="utf-8") as f:
+        return len(linhas) >= sum(1 for _ in csv.DictReader(f))
 
 
 def validar(ano: int) -> int:

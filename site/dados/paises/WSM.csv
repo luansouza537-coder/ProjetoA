@@ -1,0 +1,67 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+WSM,Samoa,crescimento_pib,Crescimento da economia,4.2,2025,medido,FMI WEO (NGDP_RPCH),
+WSM,Samoa,pib_pc_ppp,Rendimento médio por pessoa,9318.9578,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+WSM,Samoa,fbkf,Investimento,28.7797,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+WSM,Samoa,producao_industrial,Crescimento da indústria,6.068,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+WSM,Samoa,emprego_agricultura,Emprego na agricultura,26.8774,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+WSM,Samoa,va_manufatura,Peso da indústria transformadora,4.9248,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+WSM,Samoa,inflacao_ipc,Inflação,1.8,2025,medido,FMI WEO (PCPIPCH),
+WSM,Samoa,reer_desvio,Desvio da taxa de câmbio real face à média,7.7987,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+WSM,Samoa,juros_reais,Juros reais,2.0879,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+WSM,Samoa,credito_privado,Crédito a famílias e empresas,65.4823,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+WSM,Samoa,npl,Crédito malparado,4.2023,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+WSM,Samoa,credit_gap,Crédito acima da tendência (credit gap),-19.9501,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+WSM,Samoa,capital_bancario,capital_bancario,9.8075,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+WSM,Samoa,receita,Receita do Estado,31.0773,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+WSM,Samoa,divida_publica,Dívida pública,21.2,2025,medido,FMI WEO (GGXWDG_NGDP),
+WSM,Samoa,balanca_comercial,Exportações menos importações,-15.3917,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+WSM,Samoa,conta_corrente,Saldo com o exterior,5.7,2025,medido,FMI WEO (BCA_NGDPD),
+WSM,Samoa,reservas_meses,Reservas em moeda estrangeira,12.3674,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+WSM,Samoa,divida_externa,Dívida externa,30.936,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+WSM,Samoa,servico_divida,Pagamento da dívida externa,8.8643,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+WSM,Samoa,ied_liquido,Investimento estrangeiro líquido,0.1418,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+WSM,Samoa,remessas,Dinheiro enviado por emigrantes,22.37,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+WSM,Samoa,desemprego,Desemprego,4.996,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+WSM,Samoa,informalidade,Emprego precário (por conta própria ou familiar),41.6433,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+WSM,Samoa,neet,Jovens sem estudar nem trabalhar,30.09,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+WSM,Samoa,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+WSM,Samoa,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+WSM,Samoa,mortalidade_infantil,Mortalidade infantil,12.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+WSM,Samoa,oop_saude,Saúde paga do próprio bolso,13.4197,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+WSM,Samoa,matricula_superior,Acesso ao ensino superior,16.0264,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+WSM,Samoa,lays,Anos de escola com aprendizagem efetiva,7.2452,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+WSM,Samoa,suicidio,Taxa de suicídio,12.0,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+WSM,Samoa,casamento_infantil,Casamento antes dos 18 anos,7.4,2020,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+WSM,Samoa,wgi_ge,Eficácia do governo,57.3529,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+WSM,Samoa,agua,Acesso a água potável,99.4409,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+WSM,Samoa,saneamento,Acesso a saneamento,97.0991,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+WSM,Samoa,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+WSM,Samoa,movel,Telemóveis,62.3987,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+WSM,Samoa,internet,Utilizadores de internet,21.2,2014,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+WSM,Samoa,produtividade,Crescimento da produtividade,4.4018,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+WSM,Samoa,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),79.703,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+WSM,Samoa,wgi_pv,Estabilidade política,95.1456,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+WSM,Samoa,wgi_rq,Qualidade das regras para empresas,51.4706,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+WSM,Samoa,wgi_cc,Controlo da corrupção,74.7573,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+WSM,Samoa,estado_direito,Estado de direito,84.466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+WSM,Samoa,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,33.2644,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+WSM,Samoa,participacao_feminina,Mulheres no mercado de trabalho,56.3998,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+WSM,Samoa,emp,Pressão sobre a moeda,0.0751,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+WSM,Samoa,divida_familias,Dívida das famílias,20.0176,2024,medido,FMI Global Debt Database (HH_LS),
+WSM,Samoa,divida_curto_prazo,Dívida externa a pagar num ano,13.4984,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+WSM,Samoa,protecao_social,Pessoas com alguma proteção social,20.2,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+WSM,Samoa,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.622,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+WSM,Samoa,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.67,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+WSM,Samoa,esperanca_vida,Esperança de vida,71.826,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+WSM,Samoa,homicidios,Homicídios,6.2626,2018,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+WSM,Samoa,anos_escolaridade,Anos de escola esperados para uma criança,12.514,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+WSM,Samoa,spar,"Preparação para epidemias (OMS, 0 a 100)",47.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+WSM,Samoa,subnutricao,Pessoas subnutridas,3.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+WSM,Samoa,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",84.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+WSM,Samoa,rsf,Liberdade de imprensa (RSF; 0 = mais livre),19.24,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+WSM,Samoa,tfr,Filhos por mulher,3.801,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+WSM,Samoa,dependencia_idosos,População com 65 ou mais anos,6.0689,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+WSM,Samoa,saldo_migratorio,Saldo migratório,-1.2836,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+WSM,Samoa,democracia,"Democracia (V-Dem, 0 a 100)",29.1,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+WSM,Samoa,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",58.6,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+WSM,Samoa,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",68.8,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

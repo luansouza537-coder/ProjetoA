@@ -1,0 +1,55 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+KNA,São Cristóvão e Neves,crescimento_pib,Crescimento da economia,1.5,2025,medido,FMI WEO (NGDP_RPCH),
+KNA,São Cristóvão e Neves,pib_pc_ppp,Rendimento médio por pessoa,36777.2627,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+KNA,São Cristóvão e Neves,producao_industrial,Crescimento da indústria,2.502,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+KNA,São Cristóvão e Neves,va_manufatura,Peso da indústria transformadora,3.9587,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+KNA,São Cristóvão e Neves,inflacao_ipc,Inflação,0.8,2025,medido,FMI WEO (PCPIPCH),
+KNA,São Cristóvão e Neves,reer_desvio,Desvio da taxa de câmbio real face à média,6.8269,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+KNA,São Cristóvão e Neves,juros_reais,Juros reais,3.7379,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+KNA,São Cristóvão e Neves,credito_privado,Crédito a famílias e empresas,65.0318,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+KNA,São Cristóvão e Neves,npl,Crédito malparado,15.8318,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+KNA,São Cristóvão e Neves,credit_gap,Crédito acima da tendência (credit gap),3.3514,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+KNA,São Cristóvão e Neves,capital_bancario,capital_bancario,13.0708,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+KNA,São Cristóvão e Neves,saldo_fiscal,Saldo do orçamento antes de juros,-10.4597,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+KNA,São Cristóvão e Neves,receita,Receita do Estado,30.8658,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+KNA,São Cristóvão e Neves,juros_receita,Juros da dívida pública,4.2481,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+KNA,São Cristóvão e Neves,divida_publica,Dívida pública,58.7,2025,medido,FMI WEO (GGXWDG_NGDP),
+KNA,São Cristóvão e Neves,conta_corrente,Saldo com o exterior,-14.4,2025,medido,FMI WEO (BCA_NGDPD),
+KNA,São Cristóvão e Neves,reservas_meses,Reservas em moeda estrangeira,4.4435,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+KNA,São Cristóvão e Neves,ied_liquido,Investimento estrangeiro líquido,1.5595,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+KNA,São Cristóvão e Neves,remessas,Dinheiro enviado por emigrantes,3.3558,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+KNA,São Cristóvão e Neves,mortalidade_infantil,Mortalidade infantil,13.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+KNA,São Cristóvão e Neves,oop_saude,Saúde paga do próprio bolso,41.8002,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+KNA,São Cristóvão e Neves,matricula_superior,Acesso ao ensino superior,93.9224,2015,medido,Banco Mundial WDI (SE.TER.ENRR),
+KNA,São Cristóvão e Neves,lays,Anos de escola com aprendizagem efetiva,8.4778,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+KNA,São Cristóvão e Neves,wgi_ge,Eficácia do governo,72.549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+KNA,São Cristóvão e Neves,agua,Acesso a água potável,98.6119,2017,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+KNA,São Cristóvão e Neves,saneamento,Acesso a saneamento,94.9536,2017,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+KNA,São Cristóvão e Neves,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+KNA,São Cristóvão e Neves,movel,Telemóveis,118.893,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+KNA,São Cristóvão e Neves,internet,Utilizadores de internet,76.884,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+KNA,São Cristóvão e Neves,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),69.3069,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+KNA,São Cristóvão e Neves,wgi_pv,Estabilidade política,84.9515,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+KNA,São Cristóvão e Neves,wgi_rq,Qualidade das regras para empresas,74.5098,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+KNA,São Cristóvão e Neves,wgi_cc,Controlo da corrupção,64.0777,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+KNA,São Cristóvão e Neves,estado_direito,Estado de direito,70.8738,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+KNA,São Cristóvão e Neves,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0269,2017,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+KNA,São Cristóvão e Neves,protecao_social,Pessoas com alguma proteção social,90.2,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+KNA,São Cristóvão e Neves,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.68,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+KNA,São Cristóvão e Neves,esperanca_vida,Esperança de vida,72.281,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+KNA,São Cristóvão e Neves,homicidios,Homicídios,64.1601,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+KNA,São Cristóvão e Neves,anos_escolaridade,Anos de escola esperados para uma criança,19.0577,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+KNA,São Cristóvão e Neves,spar,"Preparação para epidemias (OMS, 0 a 100)",66.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+KNA,São Cristóvão e Neves,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",89.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+KNA,São Cristóvão e Neves,tfr,Filhos por mulher,1.526,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+KNA,São Cristóvão e Neves,dependencia_idosos,População com 65 ou mais anos,11.7206,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+KNA,São Cristóvão e Neves,saldo_migratorio,Saldo migratório,0.0384,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+KNA,São Cristóvão e Neves,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KNA,São Cristóvão e Neves,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KNA,São Cristóvão e Neves,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KNA,São Cristóvão e Neves,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KNA,São Cristóvão e Neves,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KNA,São Cristóvão e Neves,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KNA,São Cristóvão e Neves,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KNA,São Cristóvão e Neves,informalidade,Emprego precário (por conta própria ou familiar),18.8021,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KNA,São Cristóvão e Neves,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

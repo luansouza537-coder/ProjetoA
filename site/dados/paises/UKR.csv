@@ -1,0 +1,73 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+UKR,Ucrânia,crescimento_pib,Crescimento da economia,1.8,2025,medido,FMI WEO (NGDP_RPCH),
+UKR,Ucrânia,pib_pc_ppp,Rendimento médio por pessoa,18904.9805,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+UKR,Ucrânia,fbkf,Investimento,19.3649,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+UKR,Ucrânia,producao_industrial,Crescimento da indústria,-0.478,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+UKR,Ucrânia,emprego_agricultura,Emprego na agricultura,14.1162,2021,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+UKR,Ucrânia,va_manufatura,Peso da indústria transformadora,8.3187,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+UKR,Ucrânia,inflacao_ipc,Inflação,12.7,2025,medido,FMI WEO (PCPIPCH),
+UKR,Ucrânia,reer_desvio,Desvio da taxa de câmbio real face à média,3.8489,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+UKR,Ucrânia,juros_reais,Juros reais,4.5655,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+UKR,Ucrânia,credito_privado,Crédito a famílias e empresas,16.421,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+UKR,Ucrânia,npl,Crédito malparado,13.9225,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+UKR,Ucrânia,credit_gap,Crédito acima da tendência (credit gap),-9.21,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+UKR,Ucrânia,capital_bancario,capital_bancario,6.8953,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+UKR,Ucrânia,saldo_fiscal,Saldo do orçamento antes de juros,-13.593,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+UKR,Ucrânia,receita,Receita do Estado,56.5977,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+UKR,Ucrânia,juros_receita,Juros da dívida pública,7.0573,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+UKR,Ucrânia,divida_publica,Dívida pública,107.1,2025,medido,FMI WEO (GGXWDG_NGDP),
+UKR,Ucrânia,balanca_comercial,Exportações menos importações,-26.5132,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+UKR,Ucrânia,conta_corrente,Saldo com o exterior,-16.0,2025,medido,FMI WEO (BCA_NGDPD),
+UKR,Ucrânia,reservas_meses,Reservas em moeda estrangeira,5.7896,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+UKR,Ucrânia,divida_externa,Dívida externa,117.8082,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+UKR,Ucrânia,servico_divida,Pagamento da dívida externa,16.5208,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+UKR,Ucrânia,ied_liquido,Investimento estrangeiro líquido,0.8085,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+UKR,Ucrânia,remessas,Dinheiro enviado por emigrantes,4.6104,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+UKR,Ucrânia,dep_energia,Energia importada,23.2256,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+UKR,Ucrânia,desemprego,Desemprego,9.834,2021,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+UKR,Ucrânia,informalidade,Emprego precário (por conta própria ou familiar),19.0172,2021,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+UKR,Ucrânia,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+UKR,Ucrânia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.256,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+UKR,Ucrânia,pobreza_monetaria,Pobreza extrema,0.0,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
+UKR,Ucrânia,mortalidade_infantil,Mortalidade infantil,7.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+UKR,Ucrânia,oop_saude,Saúde paga do próprio bolso,45.2937,2021,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+UKR,Ucrânia,matricula_superior,Acesso ao ensino superior,87.192,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+UKR,Ucrânia,lays,Anos de escola com aprendizagem efetiva,9.8745,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+UKR,Ucrânia,suicidio,Taxa de suicídio,21.21,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+UKR,Ucrânia,casamento_infantil,Casamento antes dos 18 anos,9.1,2012,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+UKR,Ucrânia,wgi_ge,Eficácia do governo,27.451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+UKR,Ucrânia,agua,Acesso a água potável,93.4791,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+UKR,Ucrânia,saneamento,Acesso a saneamento,97.7258,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+UKR,Ucrânia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+UKR,Ucrânia,movel,Telemóveis,133.3801,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+UKR,Ucrânia,internet,Utilizadores de internet,82.4749,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+UKR,Ucrânia,produtividade,Crescimento da produtividade,5.4361,2021,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+UKR,Ucrânia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),48.5149,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+UKR,Ucrânia,wgi_pv,Estabilidade política,32.5243,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+UKR,Ucrânia,wgi_rq,Qualidade das regras para empresas,42.6471,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+UKR,Ucrânia,wgi_cc,Controlo da corrupção,30.0971,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+UKR,Ucrânia,estado_direito,Estado de direito,27.1845,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+UKR,Ucrânia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.4828,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+UKR,Ucrânia,participacao_feminina,Mulheres no mercado de trabalho,73.4401,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2021)
+UKR,Ucrânia,emp,Pressão sobre a moeda,-0.6224,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+UKR,Ucrânia,divida_familias,Dívida das famílias,3.6231,2023,medido,FMI Global Debt Database (HH_LS),
+UKR,Ucrânia,divida_curto_prazo,Dívida externa a pagar num ano,41.8579,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+UKR,Ucrânia,protecao_social,Pessoas com alguma proteção social,73.0,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+UKR,Ucrânia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.735,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+UKR,Ucrânia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.43,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+UKR,Ucrânia,esperanca_vida,Esperança de vida,74.692,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+UKR,Ucrânia,homicidios,Homicídios,3.7766,2021,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+UKR,Ucrânia,anos_escolaridade,Anos de escola esperados para uma criança,13.9873,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+UKR,Ucrânia,spar,"Preparação para epidemias (OMS, 0 a 100)",74.3077,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+UKR,Ucrânia,cpi,Perceção da corrupção (TI; 100 = muito limpo),35.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+UKR,Ucrânia,subnutricao,Pessoas subnutridas,10.8,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+UKR,Ucrânia,dep_cereais,Cereais importados,0.6427,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+UKR,Ucrânia,democracia,"Democracia (V-Dem, 0 a 100)",24.0,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+UKR,Ucrânia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",51.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+UKR,Ucrânia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",41.8,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+UKR,Ucrânia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),32.96,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+UKR,Ucrânia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",88.8,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+UKR,Ucrânia,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+UKR,Ucrânia,tfr,Filhos por mulher,0.988,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+UKR,Ucrânia,dependencia_idosos,População com 65 ou mais anos,18.9717,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+UKR,Ucrânia,saldo_migratorio,Saldo migratório,-0.795,2023,calculado pelo método,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024); Valores de 2024–2025 anulados na revisão de dados: projeção da ONU (WPP 2024) de regresso maciço de refugiados (+3 a +4% da população por ano) que não aconteceu

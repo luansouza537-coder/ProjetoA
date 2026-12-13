@@ -1,0 +1,71 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+KEN,Quénia,crescimento_pib,Crescimento da economia,4.6,2025,medido,FMI WEO (NGDP_RPCH),
+KEN,Quénia,pib_pc_ppp,Rendimento médio por pessoa,7015.9358,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+KEN,Quénia,fbkf,Investimento,17.9169,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+KEN,Quénia,producao_industrial,Crescimento da indústria,4.7003,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+KEN,Quénia,emprego_agricultura,Emprego na agricultura,45.7884,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+KEN,Quénia,va_manufatura,Peso da indústria transformadora,7.1226,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+KEN,Quénia,inflacao_ipc,Inflação,4.1,2025,medido,FMI WEO (PCPIPCH),
+KEN,Quénia,juros_reais,Juros reais,13.0154,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+KEN,Quénia,credito_privado,Crédito a famílias e empresas,29.3642,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+KEN,Quénia,npl,Crédito malparado,13.573,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+KEN,Quénia,credit_gap,Crédito acima da tendência (credit gap),-3.0466,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+KEN,Quénia,capital_bancario,capital_bancario,11.6896,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+KEN,Quénia,saldo_fiscal,Saldo do orçamento antes de juros,-1.0434,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+KEN,Quénia,receita,Receita do Estado,17.482,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+KEN,Quénia,juros_receita,Juros da dívida pública,31.1576,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+KEN,Quénia,divida_publica,Dívida pública,71.3,2025,medido,FMI WEO (GGXWDG_NGDP),
+KEN,Quénia,balanca_comercial,Exportações menos importações,-5.9929,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+KEN,Quénia,conta_corrente,Saldo com o exterior,-2.8,2025,medido,FMI WEO (BCA_NGDPD),
+KEN,Quénia,reservas_meses,Reservas em moeda estrangeira,4.6315,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+KEN,Quénia,divida_externa,Dívida externa,34.612,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+KEN,Quénia,servico_divida,Pagamento da dívida externa,22.6346,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+KEN,Quénia,ied_liquido,Investimento estrangeiro líquido,0.5006,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+KEN,Quénia,remessas,Dinheiro enviado por emigrantes,3.7617,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+KEN,Quénia,dep_energia,Energia importada,22.3933,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+KEN,Quénia,desemprego,Desemprego,5.449,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+KEN,Quénia,informalidade,Emprego precário (por conta própria ou familiar),63.8262,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+KEN,Quénia,neet,Jovens sem estudar nem trabalhar,18.503,2021,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+KEN,Quénia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+KEN,Quénia,pobreza_monetaria,Pobreza extrema,45.5,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
+KEN,Quénia,mortalidade_infantil,Mortalidade infantil,34.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+KEN,Quénia,oop_saude,Saúde paga do próprio bolso,24.2457,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+KEN,Quénia,matricula_superior,Acesso ao ensino superior,10.4186,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+KEN,Quénia,lays,Anos de escola com aprendizagem efetiva,8.4692,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+KEN,Quénia,suicidio,Taxa de suicídio,4.58,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+KEN,Quénia,casamento_infantil,Casamento antes dos 18 anos,12.5,2022,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+KEN,Quénia,wgi_ge,Eficácia do governo,44.6078,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+KEN,Quénia,agua,Acesso a água potável,65.5966,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+KEN,Quénia,saneamento,Acesso a saneamento,40.885,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+KEN,Quénia,eletricidade,Acesso a eletricidade,77.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+KEN,Quénia,movel,Telemóveis,126.4777,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+KEN,Quénia,internet,Utilizadores de internet,34.9762,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+KEN,Quénia,produtividade,Crescimento da produtividade,1.7114,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+KEN,Quénia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),41.5842,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+KEN,Quénia,wgi_pv,Estabilidade política,12.6214,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+KEN,Quénia,wgi_rq,Qualidade das regras para empresas,40.1961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+KEN,Quénia,wgi_cc,Controlo da corrupção,23.301,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+KEN,Quénia,estado_direito,Estado de direito,35.9223,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+KEN,Quénia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,1.7921,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+KEN,Quénia,participacao_feminina,Mulheres no mercado de trabalho,87.7328,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+KEN,Quénia,emp,Pressão sobre a moeda,-0.9837,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+KEN,Quénia,divida_curto_prazo,Dívida externa a pagar num ano,19.9449,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+KEN,Quénia,protecao_social,Pessoas com alguma proteção social,9.0,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+KEN,Quénia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.465,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+KEN,Quénia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),4.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+KEN,Quénia,esperanca_vida,Esperança de vida,63.834,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+KEN,Quénia,homicidios,Homicídios,4.8717,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+KEN,Quénia,anos_escolaridade,Anos de escola esperados para uma criança,11.7124,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+KEN,Quénia,spar,"Preparação para epidemias (OMS, 0 a 100)",56.0,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+KEN,Quénia,cpi,Perceção da corrupção (TI; 100 = muito limpo),32.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+KEN,Quénia,subnutricao,Pessoas subnutridas,34.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+KEN,Quénia,dep_cereais,Cereais importados,51.049,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+KEN,Quénia,democracia,"Democracia (V-Dem, 0 a 100)",44.6,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+KEN,Quénia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",49.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+KEN,Quénia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",90.0,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+KEN,Quénia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),33.65,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+KEN,Quénia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.4,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+KEN,Quénia,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+KEN,Quénia,tfr,Filhos por mulher,3.167,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+KEN,Quénia,dependencia_idosos,População com 65 ou mais anos,3.021,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+KEN,Quénia,saldo_migratorio,Saldo migratório,-0.0475,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

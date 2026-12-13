@@ -1,0 +1,69 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+SRB,Sérvia,crescimento_pib,Crescimento da economia,2.0,2025,medido,FMI WEO (NGDP_RPCH),
+SRB,Sérvia,pib_pc_ppp,Rendimento médio por pessoa,33909.7606,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+SRB,Sérvia,fbkf,Investimento,22.8393,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+SRB,Sérvia,producao_industrial,Crescimento da indústria,-0.3499,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+SRB,Sérvia,emprego_agricultura,Emprego na agricultura,18.0274,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+SRB,Sérvia,va_manufatura,Peso da indústria transformadora,12.6868,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+SRB,Sérvia,inflacao_ipc,Inflação,3.9,2025,medido,FMI WEO (PCPIPCH),
+SRB,Sérvia,juros_reais,Juros reais,-0.1824,2010,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+SRB,Sérvia,credito_privado,Crédito a famílias e empresas,35.3619,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+SRB,Sérvia,credit_gap,Crédito acima da tendência (credit gap),-4.1527,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SRB,Sérvia,saldo_fiscal,Saldo do orçamento antes de juros,-0.3963,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+SRB,Sérvia,receita,Receita do Estado,40.9557,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+SRB,Sérvia,juros_receita,Juros da dívida pública,4.4396,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+SRB,Sérvia,divida_publica,Dívida pública,42.2,2025,medido,FMI WEO (GGXWDG_NGDP),
+SRB,Sérvia,balanca_comercial,Exportações menos importações,-4.2973,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+SRB,Sérvia,conta_corrente,Saldo com o exterior,-4.9,2025,medido,FMI WEO (BCA_NGDPD),
+SRB,Sérvia,reservas_meses,Reservas em moeda estrangeira,6.161,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+SRB,Sérvia,divida_externa,Dívida externa,63.6641,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+SRB,Sérvia,servico_divida,Pagamento da dívida externa,15.9875,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+SRB,Sérvia,ied_liquido,Investimento estrangeiro líquido,2.6052,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+SRB,Sérvia,remessas,Dinheiro enviado por emigrantes,6.5607,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+SRB,Sérvia,dep_energia,Energia importada,41.1567,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+SRB,Sérvia,desemprego,Desemprego,7.123,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+SRB,Sérvia,informalidade,Emprego precário (por conta própria ou familiar),23.8944,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+SRB,Sérvia,neet,Jovens sem estudar nem trabalhar,12.725,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+SRB,Sérvia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.328,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+SRB,Sérvia,pobreza_monetaria,Pobreza extrema,1.1,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+SRB,Sérvia,mortalidade_infantil,Mortalidade infantil,4.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+SRB,Sérvia,oop_saude,Saúde paga do próprio bolso,32.1385,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+SRB,Sérvia,matricula_superior,Acesso ao ensino superior,70.5826,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+SRB,Sérvia,lays,Anos de escola com aprendizagem efetiva,9.7526,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+SRB,Sérvia,suicidio,Taxa de suicídio,15.14,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+SRB,Sérvia,casamento_infantil,Casamento antes dos 18 anos,5.5,2019,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+SRB,Sérvia,wgi_ge,Eficácia do governo,49.0196,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+SRB,Sérvia,agua,Acesso a água potável,95.3984,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+SRB,Sérvia,saneamento,Acesso a saneamento,97.9423,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+SRB,Sérvia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+SRB,Sérvia,movel,Telemóveis,123.8222,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+SRB,Sérvia,internet,Utilizadores de internet,87.6907,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+SRB,Sérvia,produtividade,Crescimento da produtividade,2.4551,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+SRB,Sérvia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),39.604,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+SRB,Sérvia,wgi_pv,Estabilidade política,33.4951,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+SRB,Sérvia,wgi_rq,Qualidade das regras para empresas,57.3529,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+SRB,Sérvia,wgi_cc,Controlo da corrupção,31.5534,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+SRB,Sérvia,estado_direito,Estado de direito,42.7184,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+SRB,Sérvia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,2.6211,2007,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+SRB,Sérvia,participacao_feminina,Mulheres no mercado de trabalho,79.1116,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+SRB,Sérvia,emp,Pressão sobre a moeda,-0.6748,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+SRB,Sérvia,divida_curto_prazo,Dívida externa a pagar num ano,3.2825,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+SRB,Sérvia,protecao_social,Pessoas com alguma proteção social,65.4,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+SRB,Sérvia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.77,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+SRB,Sérvia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.41,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+SRB,Sérvia,esperanca_vida,Esperança de vida,75.9683,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+SRB,Sérvia,homicidios,Homicídios,1.314,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+SRB,Sérvia,anos_escolaridade,Anos de escola esperados para uma criança,14.4898,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+SRB,Sérvia,spar,"Preparação para epidemias (OMS, 0 a 100)",72.0,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+SRB,Sérvia,cpi,Perceção da corrupção (TI; 100 = muito limpo),35.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+SRB,Sérvia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+SRB,Sérvia,dep_cereais,Cereais importados,3.1525,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+SRB,Sérvia,democracia,"Democracia (V-Dem, 0 a 100)",20.8,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+SRB,Sérvia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",53.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+SRB,Sérvia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",42.4,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+SRB,Sérvia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),32.03,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+SRB,Sérvia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",86.4,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+SRB,Sérvia,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+SRB,Sérvia,tfr,Filhos por mulher,1.64,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+SRB,Sérvia,dependencia_idosos,População com 65 ou mais anos,23.0504,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+SRB,Sérvia,saldo_migratorio,Saldo migratório,-0.1998,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

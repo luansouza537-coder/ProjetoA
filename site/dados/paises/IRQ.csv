@@ -1,0 +1,71 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+IRQ,Iraque,crescimento_pib,Crescimento da economia,-0.4,2025,medido,FMI WEO (NGDP_RPCH),
+IRQ,Iraque,pib_pc_ppp,Rendimento médio por pessoa,14266.7965,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+IRQ,Iraque,fbkf,Investimento,14.356,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+IRQ,Iraque,producao_industrial,Crescimento da indústria,-6.4789,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+IRQ,Iraque,emprego_agricultura,Emprego na agricultura,8.1687,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+IRQ,Iraque,va_manufatura,Peso da indústria transformadora,3.9965,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+IRQ,Iraque,inflacao_ipc,Inflação,0.3,2025,medido,FMI WEO (PCPIPCH),
+IRQ,Iraque,juros_reais,Juros reais,57.6259,2015,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+IRQ,Iraque,credito_privado,Crédito a famílias e empresas,13.9914,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+IRQ,Iraque,npl,Crédito malparado,16.5398,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+IRQ,Iraque,credit_gap,Crédito acima da tendência (credit gap),0.7378,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+IRQ,Iraque,capital_bancario,capital_bancario,13.8615,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+IRQ,Iraque,saldo_fiscal,Saldo do orçamento antes de juros,-5.7162,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+IRQ,Iraque,receita,Receita do Estado,36.3247,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+IRQ,Iraque,juros_receita,Juros da dívida pública,1.4254,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+IRQ,Iraque,divida_publica,Dívida pública,52.8,2025,medido,FMI WEO (GGXWDG_NGDP),
+IRQ,Iraque,balanca_comercial,Exportações menos importações,2.3881,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+IRQ,Iraque,conta_corrente,Saldo com o exterior,-3.8,2025,medido,FMI WEO (BCA_NGDPD),
+IRQ,Iraque,reservas_meses,Reservas em moeda estrangeira,11.6,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+IRQ,Iraque,divida_externa,Dívida externa,7.348,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+IRQ,Iraque,servico_divida,Pagamento da dívida externa,2.5691,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+IRQ,Iraque,ied_liquido,Investimento estrangeiro líquido,-3.1608,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+IRQ,Iraque,remessas,Dinheiro enviado por emigrantes,0.2976,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+IRQ,Iraque,dep_energia,Energia importada,-223.3306,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+IRQ,Iraque,desemprego,Desemprego,15.485,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+IRQ,Iraque,informalidade,Emprego precário (por conta própria ou familiar),27.1406,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+IRQ,Iraque,neet,Jovens sem estudar nem trabalhar,36.932,2021,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+IRQ,Iraque,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.298,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+IRQ,Iraque,pobreza_monetaria,Pobreza extrema,0.5,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+IRQ,Iraque,mortalidade_infantil,Mortalidade infantil,20.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+IRQ,Iraque,oop_saude,Saúde paga do próprio bolso,53.9824,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+IRQ,Iraque,matricula_superior,Acesso ao ensino superior,15.5581,2005,medido,Banco Mundial WDI (SE.TER.ENRR),
+IRQ,Iraque,lays,Anos de escola com aprendizagem efetiva,4.0309,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+IRQ,Iraque,suicidio,Taxa de suicídio,2.97,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+IRQ,Iraque,casamento_infantil,Casamento antes dos 18 anos,27.9,2018,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+IRQ,Iraque,wgi_ge,Eficácia do governo,12.2549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+IRQ,Iraque,agua,Acesso a água potável,98.4077,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+IRQ,Iraque,saneamento,Acesso a saneamento,98.5048,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+IRQ,Iraque,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+IRQ,Iraque,movel,Telemóveis,100.0803,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+IRQ,Iraque,internet,Utilizadores de internet,81.4745,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+IRQ,Iraque,produtividade,Crescimento da produtividade,-4.7548,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+IRQ,Iraque,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),30.6931,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+IRQ,Iraque,wgi_pv,Estabilidade política,4.8544,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+IRQ,Iraque,wgi_rq,Qualidade das regras para empresas,13.2353,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+IRQ,Iraque,wgi_cc,Controlo da corrupção,11.6505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+IRQ,Iraque,estado_direito,Estado de direito,9.2233,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+IRQ,Iraque,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,99.0278,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+IRQ,Iraque,participacao_feminina,Mulheres no mercado de trabalho,15.0691,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+IRQ,Iraque,emp,Pressão sobre a moeda,0.4828,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+IRQ,Iraque,divida_curto_prazo,Dívida externa a pagar num ano,0.7212,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+IRQ,Iraque,protecao_social,Pessoas com alguma proteção social,41.7,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+IRQ,Iraque,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.535,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+IRQ,Iraque,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),6.85,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+IRQ,Iraque,esperanca_vida,Esperança de vida,72.424,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+IRQ,Iraque,homicidios,Homicídios,9.4638,2013,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+IRQ,Iraque,anos_escolaridade,Anos de escola esperados para uma criança,12.6373,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+IRQ,Iraque,spar,"Preparação para epidemias (OMS, 0 a 100)",55.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+IRQ,Iraque,cpi,Perceção da corrupção (TI; 100 = muito limpo),26.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+IRQ,Iraque,subnutricao,Pessoas subnutridas,13.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+IRQ,Iraque,dep_cereais,Cereais importados,52.2912,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+IRQ,Iraque,democracia,"Democracia (V-Dem, 0 a 100)",22.0,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+IRQ,Iraque,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",31.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+IRQ,Iraque,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",57.1,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+IRQ,Iraque,rsf,Liberdade de imprensa (RSF; 0 = mais livre),55.57,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+IRQ,Iraque,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",55.5,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+IRQ,Iraque,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+IRQ,Iraque,tfr,Filhos por mulher,3.221,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+IRQ,Iraque,dependencia_idosos,População com 65 ou mais anos,3.4492,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+IRQ,Iraque,saldo_migratorio,Saldo migratório,-0.0023,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

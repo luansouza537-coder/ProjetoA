@@ -1,0 +1,218 @@
+iso3,pais,regiao,perfis,rendimento,score,classe_provisoria,classe_final,fit_share,vetos_macro,vetos_existenciais,alertas,indicadores_automaticos,bloco_A,bloco_B,bloco_C,bloco_D,bloco_E,bloco_F1,bloco_F2,bloco_G,bloco_H
+DNK,Denmark,Europe & Central Asia,P4,alto,88.5,Forte,Forte,78.0,,,,68,100.0,89.1,100.0,82.2,98.9,100.0,95.3,24.9,100.0
+MCO,Monaco,Europe & Central Asia,P2,alto,86.6,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),31.0,,,,35,,,49.2,,99.1,100.0,99.9,58.8,91.7
+CZE,Czechia,Europe & Central Asia,P1,alto,86.4,Forte,Forte,78.0,,,,68,94.7,93.7,92.1,89.6,98.8,100.0,93.8,10.8,98.5
+LTU,Lithuania,Europe & Central Asia,P1+P2,alto,86.4,Forte,Forte,79.0,,,,67,97.9,96.1,92.4,84.3,96.3,100.0,95.1,12.8,99.9
+IRL,Ireland,Europe & Central Asia,P1+P2+P3,alto,86.2,Forte,Forte,78.0,,,,67,100.0,85.4,98.0,72.1,100.0,100.0,94.6,24.9,100.0
+AND,Andorra,Europe & Central Asia,P2,alto,85.5,Forte,Forte,56.0,,,,46,87.5,100.0,100.0,100.0,92.7,98.7,97.9,17.6,90.5
+SWE,Sweden,Europe & Central Asia,P1,alto,84.5,Forte,Forte,78.0,,,,68,68.1,89.6,93.6,96.0,92.1,95.8,96.2,20.7,100.0
+AUS,Australia,East Asia & Pacific,P1,alto,83.6,Forte,Forte,78.0,,,,68,68.9,87.8,90.0,87.6,100.0,83.6,94.9,26.0,100.0
+SYC,Seychelles,Sub-Saharan Africa,P4,alto,83.6,Forte,Forte,67.0,,,,61,71.2,84.1,94.2,52.3,81.7,83.7,86.5,89.7,98.3
+FRO,Faroe Islands,Europe & Central Asia,P2,alto,83.1,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),19.0,,,,25,68.4,,,100.0,99.9,100.0,,58.8,91.3
+CHE,Switzerland,Europe & Central Asia,P1,alto,82.9,Forte,Forte,77.0,,,,68,74.6,83.0,100.0,73.2,99.6,94.6,99.8,17.6,100.0
+GIB,Gibraltar,Europe & Central Asia,P4,alto,82.9,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),14.0,,,,21,,,,,99.9,96.6,,58.8,91.3
+NOR,Norway,Europe & Central Asia,P1,alto,81.8,Forte,Forte,79.0,,,,69,51.3,92.9,100.0,68.6,100.0,92.4,99.4,22.8,100.0
+EST,Estonia,Europe & Central Asia,P1+P2,alto,81.6,Forte,Forte,78.0,,,,66,72.1,100.0,90.8,80.1,85.0,98.7,96.7,11.4,100.0
+CAN,Canada,North America,P1,alto,80.9,Forte,Forte,76.0,,,Dívida pública/PIB acima do limiar e crescente,68,80.5,75.0,66.6,98.1,94.8,94.9,95.8,17.6,100.0
+DEU,Germany,Europe & Central Asia,P1+P2,alto,80.2,Forte,Forte,78.0,,,,67,56.1,100.0,87.2,73.3,100.0,92.9,88.3,17.6,100.0
+ISL,Iceland,Europe & Central Asia,P4,alto,80.2,Forte,Forte,75.0,,,,68,57.5,96.6,92.1,48.4,99.4,83.3,100.0,34.1,99.8
+GRL,Greenland,Europe & Central Asia,P2,alto,80.0,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),31.0,,,,33,63.6,,100.0,0.0,82.2,96.4,94.2,60.5,92.6
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",P4,alto,80.0,Forte,Moderado / Intermédio,76.0,,Conflito armado ativo,Dívida pública/PIB acima do limiar e crescente,69,83.0,100.0,68.3,85.7,95.4,93.8,73.6,51.3,73.6
+LIE,Liechtenstein,Europe & Central Asia,P2,alto,79.9,Forte,Forte,41.0,,,,38,28.6,100.0,100.0,100.0,99.8,93.3,100.0,17.6,94.1
+ABW,Aruba,Latin America & Caribbean,P4,alto,79.5,Forte,Forte,50.0,,,Dívida pública/PIB acima do limiar e crescente,46,71.4,100.0,75.1,100.0,58.8,95.3,97.9,38.9,94.3
+NLD,Netherlands,Europe & Central Asia,P1+P2,alto,79.5,Forte,Forte,78.0,,,,68,66.5,89.9,93.5,56.2,100.0,97.1,91.7,20.7,100.0
+HRV,Croatia,Europe & Central Asia,P1+P2,alto,79.0,Forte,Forte,78.0,,,,68,95.8,100.0,89.8,61.4,100.0,93.9,62.9,23.8,81.8
+SVN,Slovenia,Europe & Central Asia,P1+P2,alto,78.9,Forte,Forte,78.0,,,,66,69.8,95.9,87.2,70.7,100.0,88.2,85.7,30.0,79.1
+FIN,Finland,Europe & Central Asia,P1+P2,alto,78.6,Forte,Forte,78.0,,,Dívida pública/PIB acima do limiar e crescente,68,67.0,99.0,59.5,88.5,90.5,90.0,97.6,17.6,100.0
+ESP,Spain,Europe & Central Asia,P1+P2,alto,78.4,Forte,Forte,78.0,,,Dívida pública/PIB acima do limiar e crescente,67,85.5,100.0,73.3,73.9,92.2,91.1,69.4,17.6,99.5
+PRT,Portugal,Europe & Central Asia,P1+P2,alto,78.4,Forte,Forte,78.0,,,Dívida pública/PIB acima do limiar e crescente,67,71.0,100.0,76.7,72.1,95.9,88.2,80.5,18.7,98.8
+POL,Poland,Europe & Central Asia,P4,alto,77.9,Forte,Forte,77.0,,,,67,80.8,88.5,64.0,87.9,100.0,94.2,74.7,12.2,94.9
+KOR,"Korea, Rep.",East Asia & Pacific,P1,alto,77.7,Forte,Forte,77.0,,,,68,67.7,81.1,89.5,68.6,87.4,90.0,99.4,17.6,96.9
+URY,Uruguay,Latin America & Caribbean,P4,alto,77.6,Forte,Forte,76.0,,,Dívida pública/PIB acima do limiar e crescente,68,53.9,92.0,71.7,92.6,88.9,78.8,92.7,17.6,100.0
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",P1+P2+P3,alto,77.3,Forte,Forte,77.0,,,,68,66.0,100.0,94.2,68.6,96.8,92.8,70.9,17.6,83.7
+LVA,Latvia,Europe & Central Asia,P1+P2,alto,77.2,Forte,Forte,78.0,,,,67,82.8,90.4,84.2,49.3,87.6,98.3,95.8,17.6,100.0
+FRA,France,Europe & Central Asia,P1+P2,alto,76.8,Forte,Forte,77.0,,,Dívida pública/PIB acima do limiar e crescente,67,54.3,98.1,55.8,80.4,94.2,91.5,76.6,39.3,98.8
+CYP,Cyprus,Europe & Central Asia,P1+P2+P3,alto,76.5,Forte,Forte,78.0,,,,67,84.7,100.0,100.0,31.7,98.0,94.8,76.8,17.6,89.7
+CPV,Cabo Verde,Sub-Saharan Africa,P4,medio_alto,76.3,Forte,Forte,72.0,,,Dívida pública/PIB acima do limiar e crescente,65,82.2,92.7,75.4,75.1,56.9,88.2,68.3,65.9,93.8
+AUT,Austria,Europe & Central Asia,P1+P2,alto,76.1,Forte,Forte,78.0,,,Dívida pública/PIB acima do limiar e crescente,67,63.2,100.0,68.4,68.6,88.6,93.7,90.8,17.6,100.0
+ITA,Italy,Europe & Central Asia,P1+P2,alto,75.9,Forte,Forte,78.0,,,Dívida pública/PIB acima do limiar e crescente,68,67.8,100.0,76.5,68.6,94.9,91.3,75.0,17.6,89.7
+CHL,Chile,Latin America & Caribbean,P4,alto,75.7,Forte,Forte,78.0,,,,69,76.2,100.0,89.3,59.8,80.6,85.0,71.7,17.6,96.0
+PLW,Palau,East Asia & Pacific,P2,alto,75.6,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),51.0,,,,48,86.5,100.0,93.0,48.1,84.0,71.9,90.6,71.6,52.9
+VIR,Virgin Islands (U.S.),Latin America & Caribbean,P2,alto,75.5,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),28.0,,,,32,100.0,,73.4,,67.2,75.6,75.4,58.8,90.8
+NZL,New Zealand,East Asia & Pacific,P1,alto,75.2,Forte,Forte,75.0,,,,66,49.4,64.7,84.4,52.8,98.7,84.7,100.0,35.1,100.0
+ATG,Antigua and Barbuda,Latin America & Caribbean,P2,alto,74.9,Moderado,Moderado,59.0,,,Dívida pública/PIB acima do limiar e crescente,57,83.0,96.1,69.7,56.5,74.7,76.5,85.6,46.2,91.0
+JPN,Japan,East Asia & Pacific,P1,alto,74.9,Moderado,Moderado,75.0,,,Dívida pública/PIB acima do limiar e crescente,68,67.9,64.3,70.3,67.2,96.4,93.1,100.0,17.6,95.7
+CYM,Cayman Islands,Latin America & Caribbean,P4,alto,74.2,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),31.0,Reservas < 2 meses de importações,,,36,62.2,,,25.1,75.9,92.8,92.3,56.9,94.3
+WSM,Samoa,East Asia & Pacific,P4,medio_alto,74.1,Moderado,Moderado,69.0,,,,66,76.6,99.2,80.0,89.7,67.8,65.5,83.0,49.6,53.4
+IMN,Isle of Man,Europe & Central Asia,P2,alto,74.0,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),18.0,,,,22,50.0,,100.0,,99.9,100.0,,32.5,91.3
+SMR,San Marino,Europe & Central Asia,P2,alto,73.9,Moderado,Moderado,58.0,,,,52,37.1,57.1,84.5,100.0,89.7,94.1,97.9,17.6,92.6
+IDN,Indonesia,East Asia & Pacific,P4,medio_alto,73.8,Moderado,Moderado,80.0,,,Conflito armado ativo,71,89.9,91.7,60.9,98.4,75.8,89.3,22.9,96.8,30.1
+BRB,Barbados,Latin America & Caribbean,P4,alto,73.5,Moderado,Moderado,61.0,,,Dívida pública/PIB acima do limiar e crescente,62,80.6,100.0,58.9,30.8,73.3,88.9,91.6,49.4,94.9
+BGR,Bulgaria,Europe & Central Asia,P4,alto,73.0,Moderado,Moderado,79.0,,,,70,81.2,82.5,86.4,64.1,91.6,84.6,44.0,50.6,65.4
+USA,United States,North America,P1,alto,73.0,Moderado,Moderado,76.0,,,Dívida pública/PIB acima do limiar e crescente,66,89.1,86.5,58.2,64.4,92.6,93.5,70.0,41.0,76.3
+GBR,United Kingdom,Europe & Central Asia,P1,alto,72.8,Moderado,Moderado,79.0,,,Dívida pública/PIB acima do limiar e crescente,69,45.0,93.6,62.7,50.3,98.2,96.1,89.2,33.2,97.3
+PRY,Paraguay,Latin America & Caribbean,P4,medio_alto,72.4,Moderado,Moderado,79.0,,,,72,95.5,100.0,85.0,73.0,64.5,68.7,17.3,100.0,44.0
+BEL,Belgium,Europe & Central Asia,P1+P2,alto,72.3,Moderado,Moderado,79.0,,,Dívida pública/PIB acima do limiar e crescente,68,64.1,100.0,58.9,47.3,91.8,88.7,87.3,21.8,100.0
+PER,Peru,Latin America & Caribbean,P4,medio_alto,72.2,Moderado,Moderado,80.0,,,,71,81.3,99.8,72.4,93.3,65.3,64.2,10.3,85.5,56.9
+LUX,Luxembourg,Europe & Central Asia,P1+P2+P3,alto,71.9,Moderado,Moderado,77.0,,,,67,31.6,99.4,85.9,50.3,83.0,83.3,100.0,17.6,100.0
+MAC,"Macao SAR, China",East Asia & Pacific,P4,alto,71.1,Moderado,Moderado,58.0,,,,54,55.0,95.5,98.1,100.0,96.6,99.6,91.1,17.6,26.5
+SVK,Slovak Republic,Europe & Central Asia,P1+P2,alto,71.1,Moderado,Moderado,78.0,,,,66,61.7,100.0,81.6,55.0,91.6,86.5,59.5,21.7,79.8
+ALB,Albania,Europe & Central Asia,P4,medio_alto,70.8,Moderado,Moderado,80.0,,,,71,71.2,100.0,94.9,86.4,75.7,91.1,42.5,10.8,52.6
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",P4,alto,70.7,Moderado,Moderado,69.0,,,,62,65.3,66.6,88.2,77.0,88.8,80.8,81.8,91.5,1.1
+MNG,Mongolia,East Asia & Pacific,P4,medio_alto,70.3,Moderado,Moderado,79.0,,,,70,79.6,79.4,100.0,35.7,82.0,69.3,38.2,100.0,63.0
+CRI,Costa Rica,Latin America & Caribbean,P4,alto,70.2,Moderado,Moderado,77.0,,,,69,76.8,90.4,46.4,69.2,71.7,77.2,81.9,25.0,99.6
+VGB,British Virgin Islands,Latin America & Caribbean,P2,alto,70.2,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),17.0,,,,24,,,96.6,,65.0,90.2,,40.5,90.8
+TON,Tonga,East Asia & Pacific,P4,medio_alto,70.1,Moderado,Moderado,72.0,,,,65,78.1,70.5,88.2,71.9,78.0,59.9,66.4,57.6,49.9
+PAN,Panama,Latin America & Caribbean,P2,alto,70.0,Moderado,Moderado,76.0,,,,66,86.7,100.0,58.8,68.6,57.2,78.3,26.2,84.4,77.8
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",P4,alto,69.7,Moderado,Moderado,69.0,,,,65,93.6,99.0,88.2,67.3,83.8,82.3,81.9,58.8,4.5
+MAF,St. Martin (French part),Latin America & Caribbean,P2,alto,69.7,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),15.0,,,,20,,,,,75.9,100.0,,34.1,90.8
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",P4,alto,69.6,Moderado,Moderado,73.0,,,,66,100.0,100.0,66.3,62.3,87.9,73.4,63.4,100.0,0.0
+MUS,Mauritius,Sub-Saharan Africa,P4,medio_alto,69.2,Moderado,Moderado,77.0,,,Dívida pública/PIB acima do limiar e crescente,69,77.5,100.0,69.8,39.5,74.2,99.4,79.9,21.8,92.2
+MYS,Malaysia,East Asia & Pacific,P4,medio_alto,69.2,Moderado,Moderado,78.0,,,Dívida pública/PIB acima do limiar e crescente,68,99.8,92.6,46.9,75.8,73.9,97.2,63.8,67.5,31.4
+TUV,Tuvalu,East Asia & Pacific,P2,medio_alto,69.1,Moderado,Moderado,50.0,,,,48,79.1,100.0,100.0,100.0,53.1,53.0,80.0,57.1,43.4
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",P4,alto,68.9,Moderado,Moderado,71.0,,,,64,80.5,100.0,88.2,62.7,74.9,71.3,73.1,99.7,0.7
+SGP,Singapore,East Asia & Pacific,P3,alto,68.7,Intermédio,Intermédio,67.0,Dívida pública/PIB acima do limiar e crescente,,,64,100.0,98.8,38.7,70.6,96.1,100.0,100.0,18.5,20.8
+BWA,Botswana,Sub-Saharan Africa,P4,medio_alto,67.6,Moderado,Moderado,79.0,,,,69,43.7,89.5,63.1,80.0,41.7,57.3,69.7,91.6,71.5
+PRI,Puerto Rico (US),Latin America & Caribbean,P2,alto,67.5,Moderado,Moderado,53.0,,,,43,45.6,100.0,88.0,100.0,80.7,46.3,63.3,17.6,89.7
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,P2,medio_alto,67.4,Moderado,Moderado,52.0,,,,55,50.8,100.0,100.0,45.5,46.3,36.8,76.5,84.2,42.2
+BRN,Brunei Darussalam,East Asia & Pacific,P4,alto,67.3,Moderado,Moderado,65.0,,,,63,62.2,84.6,44.5,84.3,86.5,78.7,90.1,91.5,13.7
+CHI,Channel Islands,Europe & Central Asia,P2,alto,67.3,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),19.0,,,,21,54.8,,,,95.8,100.0,,17.6,91.3
+BRA,Brazil,Latin America & Caribbean,P4,medio_alto,66.8,Moderado,Moderado,82.0,,,Dívida pública/PIB acima do limiar e crescente; Serviço da dívida/exportações > 40%,72,57.9,93.3,63.8,75.3,73.9,53.8,9.1,54.5,87.8
+MHL,Marshall Islands,East Asia & Pacific,P2,medio_alto,66.6,Moderado,Moderado,56.0,,,,49,62.5,100.0,100.0,68.5,52.6,47.3,72.9,67.4,42.4
+ASM,American Samoa,East Asia & Pacific,P2,alto,66.4,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),23.0,,,,25,,,,,80.1,85.6,92.7,73.3,35.4
+GUM,Guam,East Asia & Pacific,P2,alto,66.4,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),27.0,,,,29,100.0,,,,89.6,100.0,91.6,53.9,35.5
+VNM,Viet Nam,East Asia & Pacific,P4,medio_alto,66.2,Moderado,Moderado,79.0,,,Reservas < 2 meses de importações,70,91.2,83.5,80.6,68.9,70.8,79.5,34.6,85.3,10.3
+CUW,Curacao,Latin America & Caribbean,P2,alto,66.0,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),20.0,,,,32,48.5,100.0,,100.0,72.0,91.1,,17.6,90.8
+FJI,Fiji,East Asia & Pacific,P4,medio_alto,65.9,Intermédio,Intermédio,77.0,Dívida pública/PIB acima do limiar e crescente,,,70,59.0,88.8,71.7,31.8,65.6,95.4,68.3,100.0,55.7
+BTN,Bhutan,South Asia,P4,medio_baixo,65.8,Moderado,Moderado,77.0,,,Dívida pública/PIB acima do limiar e crescente,67,72.2,87.5,68.7,43.8,65.3,96.4,81.0,63.9,51.3
+ECU,Ecuador,Latin America & Caribbean,P2,medio_alto,65.8,Moderado,Moderado,79.0,,,,69,70.3,96.6,84.3,72.6,56.2,68.9,0.5,90.6,45.2
+ZAF,South Africa,Sub-Saharan Africa,P4,medio_alto,65.8,Intermédio,Intermédio,82.0,Dívida pública/PIB acima do limiar e crescente,,,72,33.6,83.2,60.5,83.6,38.7,45.1,31.1,100.0,91.0
+DOM,Dominican Republic,Latin America & Caribbean,P4,medio_alto,65.7,Moderado,Moderado,81.0,,,,71,74.3,87.1,49.7,48.6,70.7,55.9,47.6,93.0,74.5
+TTO,Trinidad and Tobago,Latin America & Caribbean,P4,alto,65.7,Moderado,Moderado,76.0,,,Dívida pública/PIB acima do limiar e crescente,66,54.0,96.1,59.2,82.8,64.5,53.8,30.4,38.0,93.6
+BLZ,Belize,Latin America & Caribbean,P4,medio_alto,65.4,Moderado,Moderado,71.0,,,Dívida pública/PIB acima do limiar e crescente,66,67.3,88.1,81.0,66.0,49.2,35.1,34.5,100.0,57.5
+VUT,Vanuatu,East Asia & Pacific,P4,medio_baixo,65.4,Moderado,Moderado,69.0,,,,70,66.6,91.8,98.4,47.6,47.1,38.7,56.6,58.8,75.8
+TCA,Turks and Caicos Islands,Latin America & Caribbean,P2,alto,65.3,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),21.0,,,,30,64.7,,,,60.9,66.7,,36.7,90.8
+BMU,Bermuda,North America,P4,alto,65.1,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),31.0,,,,36,45.5,,,72.1,80.5,90.3,90.4,18.2,77.9
+MNE,Montenegro,Europe & Central Asia,P2,medio_alto,65.1,Moderado,Moderado,80.0,,,Dívida pública/PIB acima do limiar e crescente,70,75.9,100.0,70.5,28.1,80.9,94.6,54.4,47.2,72.1
+NRU,Naoero,East Asia & Pacific,P2,alto,65.0,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),47.0,,,,41,60.5,78.0,100.0,85.2,60.0,64.6,54.5,61.4,47.2
+PHL,Philippines,East Asia & Pacific,P4,medio_alto,64.9,Moderado,Moderado,81.0,,,Conflito armado ativo,71,87.6,100.0,50.1,67.7,64.2,81.6,16.9,100.0,32.5
+MEX,Mexico,Latin America & Caribbean,P4,medio_alto,64.7,Moderado,Moderado,83.0,,,,72,61.5,96.9,70.9,77.5,77.3,45.7,5.1,91.1,26.4
+GRC,Greece,Europe & Central Asia,P1+P2,alto,64.6,Moderado,Moderado,78.0,,,Dívida pública/PIB acima do limiar e crescente,67,58.8,100.0,80.3,23.7,86.0,75.1,57.1,17.6,83.3
+NPL,Nepal,South Asia,P4,medio_baixo,64.5,Moderado,Moderado,78.0,,,,70,77.2,93.8,60.2,91.3,30.8,64.6,10.9,91.4,56.8
+KNA,St. Kitts and Nevis,Latin America & Caribbean,P2,alto,64.4,Moderado,Moderado,55.0,,,,54,47.4,70.0,59.1,21.7,67.1,77.6,84.6,44.0,91.1
+HKG,"Hong Kong SAR, China",East Asia & Pacific,P3,alto,64.2,Moderado,Moderado,71.0,,,,61,60.8,87.3,55.4,83.3,100.0,100.0,91.9,17.6,17.1
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean,P2,alto,64.2,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),17.0,,,,27,93.4,,,100.0,58.9,100.0,,21.8,90.8
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",P4,alto,64.0,Moderado,Moderado,73.0,,,,65,63.7,84.6,62.4,75.0,86.0,85.3,56.8,75.3,6.3
+GUY,Guyana,Latin America & Caribbean,P4,alto,63.8,Intermédio,Intermédio,74.0,Reservas < 2 meses de importações,,,67,89.5,66.7,51.9,77.8,45.4,72.8,25.0,98.7,53.9
+BIH,Bosnia and Herzegovina,Europe & Central Asia,P4,medio_alto,63.7,Moderado,Moderado,79.0,,,,70,73.2,100.0,90.9,70.4,75.3,70.6,14.9,28.5,38.0
+BHS,"Bahamas, The",Latin America & Caribbean,P4,alto,63.4,Moderado,Moderado,63.0,,,Dívida pública/PIB acima do limiar e crescente,59,91.7,100.0,46.3,30.9,63.6,84.1,65.4,28.9,91.6
+IND,India,South Asia,P4,medio_baixo,63.1,Moderado,Moderado,81.0,,,Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo,71,78.9,100.0,38.0,86.6,51.3,87.2,24.9,97.8,20.7
+ARG,Argentina,Latin America & Caribbean,P4,medio_alto,62.8,Intermédio,Intermédio,80.0,Inflação > 25% ou deflação persistente com recessão,,Dívida pública/PIB acima do limiar e crescente,71,75.3,57.3,73.3,58.7,74.4,85.4,33.7,36.4,70.1
+GEO,Georgia,Europe & Central Asia,P4,medio_alto,62.8,Moderado,Moderado,82.0,,,,71,58.7,82.5,100.0,43.3,71.8,89.4,41.9,58.8,32.6
+MKD,North Macedonia,Europe & Central Asia,P4,medio_alto,62.8,Moderado,Moderado,81.0,,,,72,100.0,99.4,79.1,36.3,72.4,82.9,46.4,18.5,49.4
+ROU,Romania,Europe & Central Asia,P4,alto,62.7,Moderado,Moderado,79.0,,,,69,66.9,74.1,61.8,58.1,78.2,83.9,52.4,17.6,70.2
+SRB,Serbia,Europe & Central Asia,P4,medio_alto,62.5,Moderado,Moderado,77.0,,,,68,69.0,93.7,94.5,52.5,90.5,78.2,20.8,42.4,24.7
+HUN,Hungary,Europe & Central Asia,P4,alto,62.4,Moderado,Moderado,77.0,,,Dívida pública/PIB acima do limiar e crescente,68,61.4,96.2,69.5,55.4,93.9,82.1,49.3,18.7,33.2
+THA,Thailand,East Asia & Pacific,P4,medio_alto,62.2,Moderado,Moderado,80.0,,,Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo,71,74.3,78.8,66.5,91.9,84.3,88.0,27.5,17.6,13.3
+CHN,China,East Asia & Pacific,P1,medio_alto,62.1,Intermédio,Intermédio,80.0,Dívida pública/PIB acima do limiar e crescente,,,72,94.9,78.6,44.0,97.4,87.3,91.9,27.1,17.6,2.8
+SUR,Suriname,Latin America & Caribbean,P4,medio_alto,61.9,Intermédio,Intermédio,74.0,Serviço da dívida/exportações > 40%,,Dívida pública/PIB acima do limiar e crescente,68,95.8,63.5,43.7,38.7,57.5,63.7,29.0,93.0,89.6
+JAM,Jamaica,Latin America & Caribbean,P4,medio_alto,61.7,Intermédio,Intermédio,76.0,Serviço da dívida/exportações > 40%,,Dívida pública/PIB acima do limiar e crescente,66,30.0,88.5,60.3,54.3,68.9,51.8,45.6,49.5,95.5
+MDV,Maldives,South Asia,P4,medio_alto,61.7,Intermédio,Intermédio,74.0,Reservas < 2 meses de importações,,Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações,67,89.5,80.0,73.2,54.3,68.4,67.4,30.1,75.3,27.7
+SLB,Solomon Islands,East Asia & Pacific,P4,medio_baixo,61.3,Moderado,Moderado,74.0,,,,70,56.8,76.5,80.6,77.9,43.0,13.4,40.7,58.8,68.9
+MDA,Moldova,Europe & Central Asia,P4,medio_alto,61.1,Moderado,Moderado,81.0,,,,71,64.0,70.4,78.9,49.4,80.5,86.7,32.8,42.3,49.1
+KAZ,Kazakhstan,Europe & Central Asia,P4,medio_alto,61.0,Intermédio,Intermédio,81.0,Serviço da dívida/exportações > 40%,,,70,98.6,66.7,73.8,50.5,87.2,82.3,25.3,68.3,5.5
+GTM,Guatemala,Latin America & Caribbean,P4,medio_alto,60.8,Moderado,Moderado,80.0,,,,70,63.4,84.9,62.2,81.4,31.0,53.8,6.2,100.0,50.7
+LSO,Lesotho,Sub-Saharan Africa,P4,medio_baixo,60.8,Moderado,Moderado,77.0,,,,70,44.3,92.9,80.8,70.9,35.8,21.7,16.2,93.2,61.2
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",P4,medio_baixo,60.8,Moderado,Moderado,80.0,,,Dívida pública/PIB acima do limiar e crescente,71,87.7,81.2,61.9,64.4,59.9,82.1,20.2,91.5,11.7
+NIC,Nicaragua,Latin America & Caribbean,P4,medio_baixo,60.8,Moderado,Moderado,78.0,,,,70,81.9,96.2,100.0,65.1,41.5,51.3,5.1,100.0,3.1
+GRD,Grenada,Latin America & Caribbean,P2,medio_alto,60.7,Moderado,Moderado,64.0,,,Dívida pública/PIB acima do limiar e crescente,61,79.9,99.3,65.3,44.7,58.3,59.2,75.8,33.1,54.6
+TJK,Tajikistan,Europe & Central Asia,P4,medio_baixo,60.5,Moderado,Moderado,78.0,,,,71,72.3,83.6,93.7,84.1,57.3,57.0,1.8,77.9,0.0
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",P4,alto,60.1,Crítico,Crítico,66.0,Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações,,,61,100.0,100.0,11.3,69.8,83.4,88.6,53.8,100.0,2.2
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean,P2,medio_alto,60.1,Intermédio,Intermédio,68.0,Dívida pública/PIB acima do limiar e crescente,,,64,60.7,91.3,40.1,49.4,58.5,76.7,76.8,59.4,55.5
+TLS,Timor-Leste,East Asia & Pacific,P2,medio_baixo,59.6,Moderado,Moderado,74.0,,,,66,53.1,98.2,62.4,44.9,43.5,64.8,20.6,94.8,77.9
+KHM,Cambodia,East Asia & Pacific,P4,medio_baixo,59.5,Moderado,Moderado,78.0,,,Conflito armado ativo,69,83.7,80.7,61.1,84.5,47.6,66.7,11.1,98.0,1.0
+RUS,Russian Federation,Europe & Central Asia,P4,alto,59.2,Moderado,Crítico,78.0,,Conflito armado ativo; Default / debt distress,,72,66.6,80.2,81.1,100.0,90.9,60.5,0.0,19.5,1.4
+GHA,Ghana,Sub-Saharan Africa,P4,medio_baixo,58.9,Moderado,Moderado,79.0,,,,70,50.7,29.6,36.5,89.7,45.1,76.0,36.0,65.2,81.1
+NAM,Namibia,Sub-Saharan Africa,P4,medio_baixo,58.6,Intermédio,Intermédio,75.0,Dívida pública/PIB acima do limiar e crescente,,,67,52.1,91.0,60.2,37.3,45.0,33.5,58.4,70.7,78.8
+COL,Colombia,Latin America & Caribbean,P4,medio_alto,58.2,Intermédio,Intermédio,82.0,Serviço da dívida/exportações > 40%,,Conflito armado ativo,72,51.4,92.8,65.4,56.4,53.2,47.4,11.4,64.1,65.5
+NCL,New Caledonia,East Asia & Pacific,P4,alto,58.0,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),29.0,,,,35,100.0,,85.2,0.0,75.2,88.1,51.2,71.9,29.3
+AZE,Azerbaijan,Europe & Central Asia,P4,medio_alto,57.8,Moderado,Moderado,80.0,,,,70,19.2,70.3,89.5,89.3,71.1,75.2,20.0,49.2,4.7
+HND,Honduras,Latin America & Caribbean,P4,medio_baixo,57.7,Moderado,Moderado,80.0,,,,71,85.4,87.5,82.4,51.2,30.5,43.8,0.0,100.0,38.2
+LCA,St. Lucia,Latin America & Caribbean,P2,medio_alto,57.5,Moderado,Moderado,66.0,,,Dívida pública/PIB acima do limiar e crescente,64,41.2,70.0,66.4,64.6,49.6,54.8,73.4,41.4,56.1
+ARM,Armenia,Europe & Central Asia,P4,medio_alto,57.0,Moderado,Moderado,80.0,,,,71,82.5,73.9,97.2,20.5,69.5,74.5,31.6,41.2,44.6
+TKM,Turkmenistan,Europe & Central Asia,P4,medio_alto,57.0,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),57.0,,,,55,64.2,100.0,50.0,100.0,78.1,53.8,8.9,93.4,0.0
+LKA,Sri Lanka,South Asia,P4,medio_alto,56.5,Moderado,Moderado,75.0,,,Dívida pública/PIB acima do limiar e crescente,71,85.1,72.7,35.7,45.5,56.7,70.9,22.6,67.8,67.6
+TUR,Turkiye,Europe & Central Asia,P4,medio_alto,56.5,Intermédio,Intermédio,80.0,Inflação > 25% ou deflação persistente com recessão,,Conflito armado ativo,70,97.2,71.4,95.5,51.1,63.7,75.3,7.5,46.1,1.8
+KGZ,Kyrgyz Republic,Europe & Central Asia,P4,medio_baixo,56.2,Moderado,Moderado,80.0,,,,70,91.9,34.3,86.1,31.6,80.4,70.0,8.6,95.9,13.2
+KIR,Kiribati,East Asia & Pacific,P2,medio_baixo,56.2,Moderado,Moderado,57.0,,,,53,78.4,82.0,70.7,18.5,44.7,37.1,70.8,74.3,33.0
+UZB,Uzbekistan,Europe & Central Asia,P4,medio_baixo,56.1,Moderado,Moderado,80.0,,,,70,90.0,60.4,89.6,46.4,74.8,72.5,9.1,59.4,4.5
+PYF,French Polynesia,East Asia & Pacific,P4,alto,55.9,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),26.0,,,,33,98.9,,,0.0,81.3,100.0,64.1,37.1,34.3
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",P4,medio_baixo,55.7,Intermédio,Intermédio,79.0,Dívida pública/PIB acima do limiar e crescente,,,68,70.4,97.0,62.3,38.8,70.0,64.8,13.7,82.7,24.9
+BLR,Belarus,Europe & Central Asia,P4,medio_alto,55.6,Moderado,Intermédio,76.0,,Default / debt distress,,70,68.3,90.2,100.0,58.8,84.1,62.5,3.8,17.6,5.0
+XKX,Kosovo,Europe & Central Asia,P2,medio_alto,55.1,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),47.0,,,,45,81.7,100.0,61.6,48.5,59.8,31.2,34.6,42.3,55.1
+DMA,Dominica,Latin America & Caribbean,P2,medio_alto,54.8,Intermédio,Frágil,63.0,,Default / debt distress,Dívida pública/PIB acima do limiar e crescente,59,80.2,67.1,73.3,33.1,54.6,56.4,67.8,30.6,54.7
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",P4,medio_alto,54.7,Intermédio,Intermédio,79.0,,,,71,90.9,57.9,67.9,59.1,52.6,72.8,1.9,90.8,3.8
+MNP,Northern Mariana Islands,East Asia & Pacific,P2,alto,54.0,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),15.0,,,,20,,,,,91.0,100.0,,57.1,27.8
+SLV,El Salvador,Latin America & Caribbean,P2,medio_alto,53.8,Frágil,Frágil,81.0,Serviço da dívida/exportações > 40%,,Dívida pública/PIB acima do limiar e crescente,70,92.8,100.0,63.9,18.3,63.4,67.0,13.9,89.0,10.2
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",P4,medio_alto,52.3,Frágil,Frágil,78.0,Dívida pública/PIB acima do limiar e crescente,,,71,92.8,81.1,46.5,33.8,55.3,75.1,44.8,78.1,9.5
+LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",P4,medio_alto,51.7,Intermédio,Intermédio,67.0,,,Dívida pública/PIB acima do limiar e crescente,62,73.8,72.7,44.0,88.5,47.7,58.0,0.0,100.0,1.7
+SEN,Senegal,Sub-Saharan Africa,P2,medio_baixo,51.5,Frágil,Frágil,77.0,Dívida pública/PIB acima do limiar e crescente,,,65,81.3,80.5,32.3,42.7,31.1,76.2,29.0,58.8,69.7
+COM,Comoros,Sub-Saharan Africa,P4,medio_baixo,50.9,Intermédio,Intermédio,75.0,,,,68,47.8,72.7,71.5,85.0,49.4,38.4,2.0,58.8,8.3
+SWZ,Eswatini,Sub-Saharan Africa,P4,medio_baixo,50.7,Frágil,Frágil,79.0,Reservas < 2 meses de importações,,Reservas < 2 meses de importações,70,70.4,55.9,50.2,79.5,41.8,51.7,0.0,91.0,0.0
+LAO,Lao PDR,East Asia & Pacific,P4,medio_baixo,50.4,Frágil,Frágil,71.0,Dívida pública/PIB acima do limiar e crescente,,,67,62.6,73.0,59.6,71.8,34.2,54.6,14.5,100.0,0.3
+PNG,Papua New Guinea,East Asia & Pacific,P4,medio_baixo,50.4,Intermédio,Intermédio,74.0,,,Dívida pública/PIB acima do limiar e crescente,69,59.2,78.8,45.2,58.9,44.3,20.5,2.8,76.4,45.4
+BOL,Bolivia,Latin America & Caribbean,P4,medio_baixo,49.8,Crítico,Crítico,80.0,Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações,,,69,23.8,42.3,12.7,76.4,66.4,46.5,3.3,99.1,48.7
+STP,Sao Tome and Principe,Sub-Saharan Africa,P4,medio_baixo,49.7,Intermédio,Intermédio,73.0,,,Dívida pública/PIB acima do limiar e crescente,69,23.2,85.3,37.7,56.8,49.7,15.8,27.6,58.8,66.5
+CIV,Cote d'Ivoire,Sub-Saharan Africa,P2,medio_baixo,49.5,Frágil,Frágil,77.0,Dívida pública/PIB acima do limiar e crescente,,,65,67.0,62.9,35.2,81.0,40.1,44.3,17.2,58.8,28.0
+DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",P4,medio_baixo,49.5,Frágil,Frágil,72.0,Reservas < 2 meses de importações,,,65,85.6,77.7,76.2,53.6,26.5,40.5,0.2,95.1,2.7
+BGD,Bangladesh,South Asia,P4,medio_baixo,48.9,Intermédio,Intermédio,78.0,,,,71,76.9,50.5,41.5,68.0,38.8,60.8,0.0,100.0,5.3
+GMB,"Gambia, The",Sub-Saharan Africa,P4,baixo,48.8,Intermédio,Intermédio,77.0,,,Dívida pública/PIB acima do limiar e crescente,69,72.7,48.6,49.4,57.0,27.5,46.7,15.0,58.8,58.5
+MLI,Mali,Sub-Saharan Africa,P2,baixo,48.5,Intermédio,Frágil,75.0,,Conflito armado ativo,,63,55.4,58.0,70.1,94.4,26.5,42.2,0.0,58.8,11.1
+TZA,Tanzania,Sub-Saharan Africa,P4,medio_baixo,47.7,Intermédio,Intermédio,72.0,,,Dívida pública/PIB acima do limiar e crescente,70,67.2,70.0,49.1,79.9,37.6,42.2,9.3,58.8,14.5
+BFA,Burkina Faso,Sub-Saharan Africa,P2,baixo,47.1,Intermédio,Frágil,74.0,,Conflito armado ativo,Dívida pública/PIB acima do limiar e crescente,64,40.9,63.0,75.5,89.7,29.7,28.3,6.2,58.8,12.3
+KEN,Kenya,Sub-Saharan Africa,P4,medio_baixo,46.7,Frágil,Frágil,79.0,Dívida pública/PIB acima do limiar e crescente,,Conflito armado ativo,70,50.2,58.8,31.3,58.0,37.5,44.8,8.5,72.5,48.8
+RWA,Rwanda,Sub-Saharan Africa,P4,baixo,46.2,Intermédio,Intermédio,79.0,,,Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo,70,69.5,47.8,36.6,54.5,45.5,65.3,51.9,58.8,4.1
+ZMB,Zambia,Sub-Saharan Africa,P4,medio_baixo,46.2,Intermédio,Intermédio,78.0,,,Dívida pública/PIB acima do limiar e crescente,71,65.9,59.1,58.8,52.7,27.9,19.3,14.3,58.8,42.4
+TCD,Chad,Sub-Saharan Africa,P2,baixo,46.1,Intermédio,Intermédio,73.0,,,,65,42.8,57.1,72.7,100.0,27.6,21.2,0.0,57.8,6.1
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",P4,medio_alto,45.5,Frágil,Crítico,69.0,Inflação > 25% ou deflação persistente com recessão,Conflito armado ativo,,65,53.5,0.0,41.9,84.3,61.5,43.8,0.0,78.8,0.0
+VEN,"Venezuela, RB",Latin America & Caribbean,P4,medio_baixo,45.4,Frágil,Crítico,57.0,Inflação > 25% ou deflação persistente com recessão,Default / debt distress,,62,66.7,0.0,34.6,93.7,57.6,40.3,0.0,82.2,7.9
+MRT,Mauritania,Sub-Saharan Africa,P4,medio_baixo,45.3,Intermédio,Intermédio,69.0,,,,67,72.2,100.0,79.9,62.3,17.4,40.5,0.0,58.8,12.4
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",P4,medio_alto,45.0,Intermédio,Intermédio,78.0,,,Conflito armado ativo,70,24.2,57.1,61.8,73.4,41.7,45.9,0.0,70.3,5.3
+NER,Niger,Sub-Saharan Africa,P2,baixo,44.6,Intermédio,Intermédio,74.0,,,Conflito armado ativo,65,59.1,57.1,45.9,71.5,35.7,20.6,1.0,58.8,24.9
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",P4,medio_baixo,44.0,Intermédio,Frágil,76.0,,Default / debt distress,Dívida pública/PIB acima do limiar e crescente,70,60.0,48.6,52.5,40.5,50.6,40.1,0.0,79.7,21.3
+ETH,Ethiopia,Sub-Saharan Africa,P4,baixo,43.8,Crítico,Crítico,75.0,Reservas < 2 meses de importações; EMP > 2 dp,Conflito armado ativo; Default / debt distress,,70,52.0,0.0,55.6,84.9,36.7,20.1,3.9,58.8,11.1
+LBR,Liberia,Sub-Saharan Africa,P4,baixo,43.6,Intermédio,Intermédio,70.0,,,Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações,65,60.4,41.2,59.8,44.7,27.8,27.6,3.6,58.8,57.8
+NGA,Nigeria,Sub-Saharan Africa,P4,medio_baixo,43.5,Intermédio,Frágil,78.0,,Conflito armado ativo,Inflação > 25% ou deflação persistente com recessão,69,65.0,31.6,50.5,71.1,33.5,21.5,0.0,58.8,30.2
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",P4,medio_baixo,43.4,Intermédio,Intermédio,79.0,,,Dívida pública/PIB acima do limiar e crescente,68,72.9,37.5,28.6,41.9,59.4,74.4,1.9,90.3,1.5
+MMR,Myanmar,East Asia & Pacific,P4,medio_baixo,43.4,Intermédio,Frágil,64.0,,Conflito armado ativo,Dívida pública/PIB acima do limiar e crescente,67,21.6,0.0,49.2,99.5,32.4,45.6,0.0,96.9,0.0
+UKR,Ukraine,Europe & Central Asia,P4,medio_alto,42.9,Frágil,Crítico,77.0,Dívida pública/PIB acima do limiar e crescente,Conflito armado ativo; Default / debt distress,,72,39.5,47.1,44.0,57.4,79.2,56.1,6.7,13.5,25.0
+PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",P4,medio_baixo,42.6,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),43.0,,,,52,77.0,100.0,0.0,43.3,62.0,49.5,3.8,69.1,2.3
+UGA,Uganda,Sub-Saharan Africa,P4,baixo,42.5,Intermédio,Intermédio,79.0,,,Dívida pública/PIB acima do limiar e crescente,71,75.2,73.3,14.8,69.2,40.8,31.2,0.1,58.8,5.7
+GAB,Gabon,Sub-Saharan Africa,P2,medio_alto,42.2,Intermédio,Intermédio,72.0,,,Dívida pública/PIB acima do limiar e crescente,68,82.1,61.7,11.1,44.5,54.7,44.3,6.9,58.8,24.2
+HTI,Haiti,Latin America & Caribbean,P4,medio_baixo,42.1,Frágil,Crítico,73.0,Inflação > 25% ou deflação persistente com recessão,Conflito armado ativo,,66,14.7,30.8,64.7,81.4,22.0,8.7,0.0,94.9,20.4
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,P4,baixo,41.9,Frágil,Crítico,80.0,Reservas < 2 meses de importações,Conflito armado ativo,,70,63.3,57.8,53.6,68.8,21.5,19.7,0.0,58.8,6.3
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",P4,medio_baixo,41.6,Intermédio,Frágil,80.0,,Conflito armado ativo,Dívida pública/PIB acima do limiar e crescente,72,55.9,86.5,29.2,67.3,21.7,48.7,0.0,58.8,3.6
+MDG,Madagascar,Sub-Saharan Africa,P4,baixo,41.3,Intermédio,Intermédio,78.0,,,,69,67.2,34.9,44.6,68.9,30.3,3.0,0.0,58.8,25.6
+GNQ,Equatorial Guinea,Sub-Saharan Africa,P2,medio_alto,41.2,Intermédio,Intermédio,70.0,,,,60,20.7,40.0,76.7,97.0,37.9,7.7,3.5,58.8,0.0
+SLE,Sierra Leone,Sub-Saharan Africa,P4,baixo,40.9,Crítico,Crítico,74.0,Reservas < 2 meses de importações; EMP > 2 dp,Default / debt distress,Dívida pública/PIB acima do limiar e crescente,69,65.5,32.4,32.4,49.5,29.0,41.7,0.9,58.8,48.4
+CMR,Cameroon,Sub-Saharan Africa,P2,medio_baixo,40.5,Intermédio,Intermédio,78.0,,,Conflito armado ativo,71,66.2,57.1,55.7,50.5,29.5,28.7,0.0,58.8,9.8
+BEN,Benin,Sub-Saharan Africa,P2,medio_baixo,40.4,Frágil,Frágil,76.0,Dívida pública/PIB acima do limiar e crescente,,Conflito armado ativo,65,70.2,57.1,40.7,23.8,36.1,44.0,17.4,58.8,36.0
+MWI,Malawi,Sub-Saharan Africa,P4,baixo,39.6,Crítico,Crítico,71.0,Dívida pública/PIB acima do limiar e crescente; Inflação > 25% ou deflação persistente com recessão,Default / debt distress,,69,44.6,20.7,21.1,66.7,32.3,7.8,18.1,58.8,58.3
+CAF,Central African Republic,Sub-Saharan Africa,P2,baixo,38.6,Frágil,Frágil,70.0,,,Conflito armado ativo,67,50.8,57.1,42.9,88.2,22.2,4.2,0.0,58.8,8.1
+TGO,Togo,Sub-Saharan Africa,P2,medio_baixo,38.5,Frágil,Frágil,72.0,Dívida pública/PIB acima do limiar e crescente,,Conflito armado ativo,65,54.6,63.6,36.8,44.4,42.6,29.4,4.4,58.8,15.9
+BDI,Burundi,Sub-Saharan Africa,P4,baixo,38.4,Crítico,Crítico,75.0,Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão; EMP > 2 dp,,,67,60.3,30.5,53.1,61.0,38.9,12.8,0.0,58.8,4.9
+GIN,Guinea,Sub-Saharan Africa,P4,medio_baixo,38.0,Frágil,Frágil,69.0,Reservas < 2 meses de importações,,,68,74.8,49.8,40.2,51.8,27.7,35.9,0.0,58.8,8.1
+ZWE,Zimbabwe,Sub-Saharan Africa,P4,medio_baixo,37.7,Crítico,Crítico,74.0,Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão,Default / debt distress,,68,56.8,0.0,69.3,57.4,19.5,35.9,0.0,58.8,7.6
+COG,"Congo, Rep.",Sub-Saharan Africa,P2,medio_baixo,37.0,Frágil,Frágil,73.0,,Default / debt distress,Dívida pública/PIB acima do limiar e crescente,68,64.3,52.0,65.6,37.1,29.9,12.1,0.0,58.8,2.7
+AGO,Angola,Sub-Saharan Africa,P4,medio_baixo,33.6,Frágil,Frágil,80.0,,,Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo,70,43.4,31.9,25.2,65.5,22.5,9.7,0.6,58.8,13.4
+SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",P4,baixo,31.7,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),38.0,,,Conflito armado ativo,63,79.0,,,54.2,25.9,28.8,0.0,91.8,0.0
+GNB,Guinea-Bissau,Sub-Saharan Africa,P2,baixo,31.0,Frágil,Frágil,71.0,,,Dívida pública/PIB acima do limiar e crescente,63,66.3,57.1,11.4,29.5,31.5,32.7,0.0,58.8,7.6
+AFG,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",P4,baixo,30.9,Frágil,Frágil,62.0,,,Conflito armado ativo,69,16.9,100.0,84.8,44.9,7.6,20.6,0.0,58.8,2.0
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa,P4,baixo,30.8,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),57.0,,Conflito armado ativo,,54,72.4,70.0,0.0,51.1,17.6,7.6,0.0,58.8,5.7
+SSD,South Sudan,Sub-Saharan Africa,P4,baixo,30.3,Crítico,Crítico,60.0,Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão,,Conflito armado ativo,62,62.5,30.8,59.0,41.0,18.9,0.0,0.0,58.8,0.0
+PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,P4,baixo,30.2,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),35.0,,,,38,0.0,,,100.0,49.8,20.6,6.0,64.8,0.0
+MOZ,Mozambique,Sub-Saharan Africa,P4,baixo,29.8,Frágil,Crítico,77.0,Serviço da dívida/exportações > 40%,Default / debt distress,Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo,69,2.5,52.5,47.5,37.9,25.4,4.0,0.0,58.8,12.7
+CUB,Cuba,Latin America & Caribbean,P4,medio_alto,28.3,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),42.0,,Default / debt distress,,47,27.7,,67.8,0.0,68.4,46.1,11.9,5.6,6.7
+SDN,Sudan,Sub-Saharan Africa,P4,baixo,27.4,Frágil,Crítico,61.0,Inflação > 25% ou deflação persistente com recessão,Conflito armado ativo; Default / debt distress,Dívida pública/PIB acima do limiar e crescente,67,14.3,0.0,31.2,67.2,17.8,12.1,0.0,58.8,0.0
+YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",P4,baixo,23.4,Crítico,Crítico,56.0,,,Conflito armado ativo,64,10.5,0.0,33.8,44.7,20.0,19.9,0.0,58.8,0.0
+ERI,Eritrea,Sub-Saharan Africa,P4,baixo,21.7,Indeterminada — dados insuficientes,Indeterminada — dados insuficientes (sem dados económicos centrais),33.0,,Default / debt distress,,62,0.0,,,,35.5,0.0,0.0,58.8,0.0

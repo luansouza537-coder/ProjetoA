@@ -1,0 +1,61 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+GNQ,Guiné Equatorial,crescimento_pib,Crescimento da economia,-5.8,2025,medido,FMI WEO (NGDP_RPCH),
+GNQ,Guiné Equatorial,pib_pc_ppp,Rendimento médio por pessoa,16133.1056,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+GNQ,Guiné Equatorial,fbkf,Investimento,6.3715,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+GNQ,Guiné Equatorial,producao_industrial,Crescimento da indústria,-13.6217,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+GNQ,Guiné Equatorial,emprego_agricultura,Emprego na agricultura,55.3235,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+GNQ,Guiné Equatorial,va_manufatura,Peso da indústria transformadora,22.3056,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+GNQ,Guiné Equatorial,inflacao_ipc,Inflação,2.3,2025,medido,FMI WEO (PCPIPCH),
+GNQ,Guiné Equatorial,reer_desvio,Desvio da taxa de câmbio real face à média,2.1043,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+GNQ,Guiné Equatorial,credito_privado,Crédito a famílias e empresas,5.8122,2023,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+GNQ,Guiné Equatorial,npl,Crédito malparado,31.1481,2023,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+GNQ,Guiné Equatorial,credit_gap,Crédito acima da tendência (credit gap),-5.7398,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GNQ,Guiné Equatorial,capital_bancario,capital_bancario,-6.4025,2023,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),"Aviso: capital bancário negativo em 2023: possível, se houver bancos insolventes, mas por confirmar"
+GNQ,Guiné Equatorial,saldo_fiscal,Saldo do orçamento antes de juros,0.1917,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+GNQ,Guiné Equatorial,receita,Receita do Estado,16.2554,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+GNQ,Guiné Equatorial,juros_receita,Juros da dívida pública,4.9661,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+GNQ,Guiné Equatorial,divida_publica,Dívida pública,35.4,2025,medido,FMI WEO (GGXWDG_NGDP),
+GNQ,Guiné Equatorial,balanca_comercial,Exportações menos importações,18.1078,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+GNQ,Guiné Equatorial,conta_corrente,Saldo com o exterior,-2.4,2025,medido,FMI WEO (BCA_NGDPD),
+GNQ,Guiné Equatorial,divida_externa,Dívida externa,9.5,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+GNQ,Guiné Equatorial,servico_divida,Pagamento da dívida externa,5.0023,2023,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+GNQ,Guiné Equatorial,dep_energia,Energia importada,-319.6201,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+GNQ,Guiné Equatorial,desemprego,Desemprego,8.337,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+GNQ,Guiné Equatorial,informalidade,Emprego precário (por conta própria ou familiar),23.0817,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+GNQ,Guiné Equatorial,neet,Jovens sem estudar nem trabalhar,17.455,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+GNQ,Guiné Equatorial,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+GNQ,Guiné Equatorial,pobreza_monetaria,Pobreza extrema,8.8,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
+GNQ,Guiné Equatorial,mortalidade_infantil,Mortalidade infantil,47.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+GNQ,Guiné Equatorial,oop_saude,Saúde paga do próprio bolso,65.9832,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+GNQ,Guiné Equatorial,matricula_superior,Acesso ao ensino superior,1.8445,2000,medido,Banco Mundial WDI (SE.TER.ENRR),
+GNQ,Guiné Equatorial,suicidio,Taxa de suicídio,7.03,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+GNQ,Guiné Equatorial,casamento_infantil,Casamento antes dos 18 anos,29.5,2011,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+GNQ,Guiné Equatorial,wgi_ge,Eficácia do governo,8.8235,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+GNQ,Guiné Equatorial,agua,Acesso a água potável,64.6658,2017,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+GNQ,Guiné Equatorial,saneamento,Acesso a saneamento,66.3128,2017,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+GNQ,Guiné Equatorial,eletricidade,Acesso a eletricidade,65.1,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+GNQ,Guiné Equatorial,movel,Telemóveis,49.538,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+GNQ,Guiné Equatorial,internet,Utilizadores de internet,63.2993,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+GNQ,Guiné Equatorial,produtividade,Crescimento da produtividade,-7.7283,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+GNQ,Guiné Equatorial,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),3.4653,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+GNQ,Guiné Equatorial,wgi_pv,Estabilidade política,39.3204,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+GNQ,Guiné Equatorial,wgi_rq,Qualidade das regras para empresas,7.3529,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+GNQ,Guiné Equatorial,wgi_cc,Controlo da corrupção,5.8252,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+GNQ,Guiné Equatorial,estado_direito,Estado de direito,6.7961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+GNQ,Guiné Equatorial,participacao_feminina,Mulheres no mercado de trabalho,78.2475,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+GNQ,Guiné Equatorial,emp,Pressão sobre a moeda,0.1973,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+GNQ,Guiné Equatorial,protecao_social,Pessoas com alguma proteção social,5.2,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+GNQ,Guiné Equatorial,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),4.8,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+GNQ,Guiné Equatorial,esperanca_vida,Esperança de vida,63.906,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+GNQ,Guiné Equatorial,anos_escolaridade,Anos de escola esperados para uma criança,12.4146,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+GNQ,Guiné Equatorial,spar,"Preparação para epidemias (OMS, 0 a 100)",46.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+GNQ,Guiné Equatorial,cpi,Perceção da corrupção (TI; 100 = muito limpo),13.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+GNQ,Guiné Equatorial,democracia,"Democracia (V-Dem, 0 a 100)",4.7,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+GNQ,Guiné Equatorial,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",5.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+GNQ,Guiné Equatorial,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",11.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+GNQ,Guiné Equatorial,rsf,Liberdade de imprensa (RSF; 0 = mais livre),55.67,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+GNQ,Guiné Equatorial,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",44.9,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+GNQ,Guiné Equatorial,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+GNQ,Guiné Equatorial,tfr,Filhos por mulher,4.116,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+GNQ,Guiné Equatorial,dependencia_idosos,População com 65 ou mais anos,3.7641,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+GNQ,Guiné Equatorial,saldo_migratorio,Saldo migratório,0.1967,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

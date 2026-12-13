@@ -541,10 +541,13 @@ def monte_carlo(blocos, cfg, pais, mult, pen, n_macro, n_exist, estado) -> dict:
         s = {}
         for f in folhas:
             if f.estado == "excluido":
-                s[f.id] = rng.uniform(0, 100)
+                # «uniforme» (método): o dado em falta pode ser qualquer valor; «ignorar»: fica em falta, como na
+                # nota central — a margem mede só a incerteza dos valores estimados (usada no site)
+                if mc.get("excluidos", "uniforme") == "uniforme":
+                    s[f.id] = rng.uniform(0, 100)
             elif f.tipo in sd:
                 s[f.id] = min(100.0, max(0.0, rng.gauss(f.score, sd[f.tipo])))
-            else:
+            elif f.estado == "ok":
                 s[f.id] = f.score
         r = agregar(blocos, cfg, pais, mult, "robustez", scores=s)
         sc = max(0.0, r["composto"] - pen)

@@ -1,0 +1,68 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+LAO,Laos,crescimento_pib,Crescimento da economia,4.8,2025,medido,FMI WEO (NGDP_RPCH),
+LAO,Laos,pib_pc_ppp,Rendimento médio por pessoa,10382.9991,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+LAO,Laos,fbkf,Investimento,29.0077,2016,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+LAO,Laos,producao_industrial,Crescimento da indústria,4.8299,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+LAO,Laos,emprego_agricultura,Emprego na agricultura,68.597,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+LAO,Laos,va_manufatura,Peso da indústria transformadora,9.1141,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+LAO,Laos,inflacao_ipc,Inflação,7.7,2025,medido,FMI WEO (PCPIPCH),
+LAO,Laos,juros_reais,Juros reais,12.286,2010,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+LAO,Laos,credito_privado,Crédito a famílias e empresas,20.9193,2010,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+LAO,Laos,credit_gap,Crédito acima da tendência (credit gap),7.8286,2010,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+LAO,Laos,saldo_fiscal,Saldo do orçamento antes de juros,5.0511,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+LAO,Laos,receita,Receita do Estado,21.6568,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+LAO,Laos,juros_receita,Juros da dívida pública,14.4334,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+LAO,Laos,divida_publica,Dívida pública,88.8,2025,medido,FMI WEO (GGXWDG_NGDP),
+LAO,Laos,balanca_comercial,Exportações menos importações,-8.673,2016,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+LAO,Laos,conta_corrente,Saldo com o exterior,12.0,2025,medido,FMI WEO (BCA_NGDPD),
+LAO,Laos,reservas_meses,Reservas em moeda estrangeira,3.4274,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+LAO,Laos,divida_externa,Dívida externa,112.3366,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+LAO,Laos,servico_divida,Pagamento da dívida externa,14.7407,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+LAO,Laos,ied_liquido,Investimento estrangeiro líquido,7.4657,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+LAO,Laos,remessas,Dinheiro enviado por emigrantes,2.5842,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+LAO,Laos,dep_energia,Energia importada,-59.1495,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+LAO,Laos,desemprego,Desemprego,1.187,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+LAO,Laos,informalidade,Emprego precário (por conta própria ou familiar),76.3798,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+LAO,Laos,neet,Jovens sem estudar nem trabalhar,22.509,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+LAO,Laos,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.347,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+LAO,Laos,pobreza_monetaria,Pobreza extrema,7.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
+LAO,Laos,mortalidade_infantil,Mortalidade infantil,27.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+LAO,Laos,oop_saude,Saúde paga do próprio bolso,44.8408,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+LAO,Laos,matricula_superior,Acesso ao ensino superior,14.8842,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+LAO,Laos,lays,Anos de escola com aprendizagem efetiva,6.2523,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+LAO,Laos,suicidio,Taxa de suicídio,4.58,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+LAO,Laos,casamento_infantil,Casamento antes dos 18 anos,30.5,2023,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+LAO,Laos,wgi_ge,Eficácia do governo,27.9412,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+LAO,Laos,agua,Acesso a água potável,95.8636,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+LAO,Laos,saneamento,Acesso a saneamento,88.7314,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+LAO,Laos,eletricidade,Acesso a eletricidade,96.5,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+LAO,Laos,movel,Telemóveis,64.7588,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+LAO,Laos,internet,Utilizadores de internet,65.5927,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+LAO,Laos,produtividade,Crescimento da produtividade,2.5027,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+LAO,Laos,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),7.9208,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+LAO,Laos,wgi_pv,Estabilidade política,64.0777,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+LAO,Laos,wgi_rq,Qualidade das regras para empresas,26.9608,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+LAO,Laos,wgi_cc,Controlo da corrupção,18.4466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+LAO,Laos,estado_direito,Estado de direito,31.5534,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+LAO,Laos,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,24.9509,2022,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),"Valores de 2023 anulados na revisão de dados: 1,8% em 2023 contra ~25% nos anos anteriores: quebra de série da fonte"
+LAO,Laos,participacao_feminina,Mulheres no mercado de trabalho,87.1597,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+LAO,Laos,emp,Pressão sobre a moeda,-1.6182,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+LAO,Laos,divida_curto_prazo,Dívida externa a pagar num ano,49.5705,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+LAO,Laos,protecao_social,Pessoas com alguma proteção social,15.5,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+LAO,Laos,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.471,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+LAO,Laos,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),6.02,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+LAO,Laos,esperanca_vida,Esperança de vida,69.225,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+LAO,Laos,anos_escolaridade,Anos de escola esperados para uma criança,9.0486,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+LAO,Laos,spar,"Preparação para epidemias (OMS, 0 a 100)",53.6154,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+LAO,Laos,cpi,Perceção da corrupção (TI; 100 = muito limpo),33.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+LAO,Laos,subnutricao,Pessoas subnutridas,10.0,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+LAO,Laos,dep_cereais,Cereais importados,6.6316,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+LAO,Laos,democracia,"Democracia (V-Dem, 0 a 100)",11.0,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+LAO,Laos,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",13.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+LAO,Laos,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",3.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+LAO,Laos,rsf,Liberdade de imprensa (RSF; 0 = mais livre),70.56,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+LAO,Laos,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",50.8,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+LAO,Laos,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+LAO,Laos,tfr,Filhos por mulher,2.397,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+LAO,Laos,dependencia_idosos,População com 65 ou mais anos,4.8081,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+LAO,Laos,saldo_migratorio,Saldo migratório,-0.1352,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

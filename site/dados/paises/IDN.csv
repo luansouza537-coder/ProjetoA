@@ -1,0 +1,72 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+IDN,Indonésia,crescimento_pib,Crescimento da economia,5.1,2025,medido,FMI WEO (NGDP_RPCH),
+IDN,Indonésia,pib_pc_ppp,Rendimento médio por pessoa,17659.7921,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+IDN,Indonésia,fbkf,Investimento,28.767,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+IDN,Indonésia,producao_industrial,Crescimento da indústria,3.7104,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+IDN,Indonésia,emprego_agricultura,Emprego na agricultura,27.2969,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+IDN,Indonésia,va_manufatura,Peso da indústria transformadora,19.0651,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+IDN,Indonésia,inflacao_ipc,Inflação,1.9,2025,medido,FMI WEO (PCPIPCH),
+IDN,Indonésia,juros_reais,Juros reais,5.9908,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+IDN,Indonésia,credito_privado,Crédito a famílias e empresas,36.2833,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+IDN,Indonésia,npl,Crédito malparado,1.9158,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+IDN,Indonésia,credit_gap,Crédito acima da tendência (credit gap),-1.013,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+IDN,Indonésia,capital_bancario,capital_bancario,13.0098,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+IDN,Indonésia,saldo_fiscal,Saldo do orçamento antes de juros,-0.7573,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+IDN,Indonésia,receita,Receita do Estado,13.2778,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+IDN,Indonésia,juros_receita,Juros da dívida pública,16.2633,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+IDN,Indonésia,divida_publica,Dívida pública,40.9,2025,medido,FMI WEO (GGXWDG_NGDP),
+IDN,Indonésia,balanca_comercial,Exportações menos importações,2.3019,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+IDN,Indonésia,conta_corrente,Saldo com o exterior,-0.1,2025,medido,FMI WEO (BCA_NGDPD),
+IDN,Indonésia,reservas_meses,Reservas em moeda estrangeira,5.5142,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+IDN,Indonésia,divida_externa,Dívida externa,31.1322,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+IDN,Indonésia,servico_divida,Pagamento da dívida externa,16.6386,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+IDN,Indonésia,ied_liquido,Investimento estrangeiro líquido,1.0064,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+IDN,Indonésia,remessas,Dinheiro enviado por emigrantes,1.2175,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+IDN,Indonésia,dep_energia,Energia importada,-92.8486,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+IDN,Indonésia,desemprego,Desemprego,3.237,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+IDN,Indonésia,informalidade,Emprego precário (por conta própria ou familiar),49.9564,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+IDN,Indonésia,neet,Jovens sem estudar nem trabalhar,21.569,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+IDN,Indonésia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.344,2025,medido,Banco Mundial WDI (SI.POV.GINI),
+IDN,Indonésia,pobreza_monetaria,Pobreza extrema,3.7,2025,medido,Banco Mundial WDI (SI.POV.DDAY),
+IDN,Indonésia,mortalidade_infantil,Mortalidade infantil,15.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+IDN,Indonésia,oop_saude,Saúde paga do próprio bolso,31.0837,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+IDN,Indonésia,matricula_superior,Acesso ao ensino superior,44.8813,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+IDN,Indonésia,lays,Anos de escola com aprendizagem efetiva,7.8278,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+IDN,Indonésia,suicidio,Taxa de suicídio,1.2,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+IDN,Indonésia,casamento_infantil,Casamento antes dos 18 anos,16.3,2017,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+IDN,Indonésia,wgi_ge,Eficácia do governo,60.2941,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+IDN,Indonésia,agua,Acesso a água potável,89.0088,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+IDN,Indonésia,saneamento,Acesso a saneamento,88.2032,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+IDN,Indonésia,eletricidade,Acesso a eletricidade,99.9,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+IDN,Indonésia,movel,Telemóveis,122.5149,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+IDN,Indonésia,internet,Utilizadores de internet,72.7808,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+IDN,Indonésia,produtividade,Crescimento da produtividade,3.6777,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+IDN,Indonésia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),46.5347,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+IDN,Indonésia,wgi_pv,Estabilidade política,17.9612,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+IDN,Indonésia,wgi_rq,Qualidade das regras para empresas,58.8235,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+IDN,Indonésia,wgi_cc,Controlo da corrupção,35.4369,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+IDN,Indonésia,estado_direito,Estado de direito,45.1456,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+IDN,Indonésia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,16.012,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+IDN,Indonésia,participacao_feminina,Mulheres no mercado de trabalho,65.2908,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+IDN,Indonésia,emp,Pressão sobre a moeda,0.3706,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+IDN,Indonésia,divida_familias,Dívida das famílias,16.1602,2024,medido,FMI Global Debt Database (HH_LS),
+IDN,Indonésia,divida_curto_prazo,Dívida externa a pagar num ano,41.8237,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+IDN,Indonésia,protecao_social,Pessoas com alguma proteção social,54.3,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+IDN,Indonésia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.643,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+IDN,Indonésia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.41,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+IDN,Indonésia,esperanca_vida,Esperança de vida,71.288,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+IDN,Indonésia,homicidios,Homicídios,0.3038,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+IDN,Indonésia,anos_escolaridade,Anos de escola esperados para uma criança,15.383,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+IDN,Indonésia,spar,"Preparação para epidemias (OMS, 0 a 100)",79.5385,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+IDN,Indonésia,cpi,Perceção da corrupção (TI; 100 = muito limpo),37.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+IDN,Indonésia,subnutricao,Pessoas subnutridas,6.3,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+IDN,Indonésia,dep_cereais,Cereais importados,24.8561,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+IDN,Indonésia,democracia,"Democracia (V-Dem, 0 a 100)",29.6,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+IDN,Indonésia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",56.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+IDN,Indonésia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",68.8,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+IDN,Indonésia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),37.4,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+IDN,Indonésia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",72.6,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+IDN,Indonésia,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+IDN,Indonésia,tfr,Filhos por mulher,2.115,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+IDN,Indonésia,dependencia_idosos,População com 65 ou mais anos,7.5428,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+IDN,Indonésia,saldo_migratorio,Saldo migratório,-0.0138,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

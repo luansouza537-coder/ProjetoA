@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fila de revisão — Raio-X dos Países</title>
+<meta name="description" content="Um retrato de cada país em dados: economia, contas públicas, sociedade, instituições e população, explicados em linguagem simples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo"><div class="faixa topo-in">
+<a class="marca" href="index.html"><span class="marca-icone" aria-hidden="true">◎</span>Raio-X dos Países</a>
+<nav aria-label="Principal"><a href="index.html">Início</a><a href="explorar.html">Explorar</a><a href="comparar.html">Comparar</a><a href="metodo.html">Como funciona</a><a href="mudou.html">O que mudou</a></nav>
+</div></header>
+<main>
+<section class="faixa secao"><h1>Fila de revisão</h1><p class="lead">Página de trabalho do analista. Eventos que o sistema herdou da última edição da fonte e que ainda não foram confirmados à mão. Para cada um: verificar na fonte, declarar em <code>dados/eventos.yaml</code> com uma nota «confirmado:» ou «revisto:», e voltar a correr o pipeline.</p><p class="menor">As anomalias nos dados (valores impossíveis, quebras de série, fontes contraditórias) estão no relatório <code>resultados/&lt;ano&gt;/validacao.md</code>; quando aparecem, a atualização automática abre uma issue no GitHub.</p><h2>Ano avaliado 2025 — 4 por confirmar</h2><div class="tabela"><table class="cmp"><thead><tr><th>País</th><th>Evento</th><th>Valor atual</th><th>De onde vem</th><th>Verificar em</th></tr></thead><tbody><tr><th scope="row"><a href="paises/COG.html">Congo (Rep.)</a> (COG)</th><td>default</td><td><code>default</code></td><td class="menor">credores privados externos: 1.3% do PIB; estado de 2024 (última edição BoC–BoE)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/DMA.html">Domínica</a> (DMA)</th><td>default</td><td><code>default</code></td><td class="menor">credores privados externos: 1.1% do PIB; estado de 2024 (última edição BoC–BoE)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/MOZ.html">Moçambique</a> (MOZ)</th><td>default</td><td><code>default</code></td><td class="menor">credores privados externos: 1.0% do PIB; estado de 2024 (última edição BoC–BoE)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/SLE.html">Serra Leoa</a> (SLE)</th><td>default</td><td><code>default</code></td><td class="menor">credores privados externos: 3.3% do PIB; estado de 2024 (última edição BoC–BoE)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr></tbody></table></div><details class="tecnico"><summary>Modelo para copiar para dados/eventos.yaml</summary><pre><code>COG:
+  2025: {default: default, nota_default: &quot;confirmado: …&quot;}
+DMA:
+  2025: {default: default, nota_default: &quot;confirmado: …&quot;}
+MOZ:
+  2025: {default: default, nota_default: &quot;confirmado: …&quot;}
+SLE:
+  2025: {default: default, nota_default: &quot;confirmado: …&quot;}</code></pre></details><h2>Ano avaliado 2026 — 50 por confirmar</h2><div class="avisos"><ul><li>ℹ️ Defaults soberanos (BoC–BoE): última edição cobre 2024, o ano avaliado é 2026. Procurar a edição nova e atualizar URL_BOC e o nome da folha em pipeline/eventos.py.</li></ul></div><div class="tabela"><table class="cmp"><thead><tr><th>País</th><th>Evento</th><th>Valor atual</th><th>De onde vem</th><th>Verificar em</th></tr></thead><tbody><tr><th scope="row"><a href="paises/AFG.html">Afeganistão</a> (AFG)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/AGO.html">Angola</a> (AGO)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/BEN.html">Benim</a> (BEN)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/BFA.html">Burquina Faso</a> (BFA)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/BLR.html">Bielorrússia</a> (BLR)</th><td>default</td><td><code>default</code></td><td class="menor">confirmado: incumprimento das obrigações externas desde 2022 (sanções) (declaração de 2025, mantida até haver dados novos)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/CAF.html">República Centro-Africana</a> (CAF)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/CMR.html">Camarões</a> (CMR)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/COD.html">Congo (Rep. Dem.)</a> (COD)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/COG.html">Congo (Rep.)</a> (COG)</th><td>default</td><td><code>default</code></td><td class="menor">credores privados externos: 1.3% do PIB; estado de 2024 (última edição BoC–BoE)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/COL.html">Colômbia</a> (COL)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/CUB.html">Cuba</a> (CUB)</th><td>default</td><td><code>default</code></td><td class="menor">confirmado: atrasados a credores privados (London Club) e oficiais (declaração de 2025, mantida até haver dados novos)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/DMA.html">Domínica</a> (DMA)</th><td>default</td><td><code>default</code></td><td class="menor">credores privados externos: 1.1% do PIB; estado de 2024 (última edição BoC–BoE)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/ERI.html">Eritreia</a> (ERI)</th><td>default</td><td><code>default</code></td><td class="menor">declarado: atrasados a credores privados de ~18% do PIB (BoC–BoE 2025; PIB de 2011) (declaração de 2025, mantida até haver dados novos)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/ETH.html">Etiópia</a> (ETH)</th><td>default</td><td><code>default</code></td><td class="menor">confirmado: eurobond em incumprimento desde dez. 2023, ainda por reestruturar (declaração de 2025, mantida até haver dados novos)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/ETH.html">Etiópia</a> (ETH)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/HTI.html">Haiti</a> (HTI)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/IDN.html">Indonésia</a> (IDN)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/IND.html">Índia</a> (IND)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/IRN.html">Irão</a> (IRN)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/IRQ.html">Iraque</a> (IRQ)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/ISR.html">Israel</a> (ISR)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/KEN.html">Quénia</a> (KEN)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/KHM.html">Camboja</a> (KHM)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/LBN.html">Líbano</a> (LBN)</th><td>default</td><td><code>default</code></td><td class="menor">confirmado: eurobonds em incumprimento desde 2020 (declaração de 2025, mantida até haver dados novos)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/MLI.html">Mali</a> (MLI)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/MMR.html">Mianmar (Birmânia)</a> (MMR)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/MOZ.html">Moçambique</a> (MOZ)</th><td>default</td><td><code>default</code></td><td class="menor">credores privados externos: 1.0% do PIB; estado de 2024 (última edição BoC–BoE)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/MOZ.html">Moçambique</a> (MOZ)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/MWI.html">Maláui</a> (MWI)</th><td>default</td><td><code>default</code></td><td class="menor">confirmado: reestruturação com credores comerciais ainda por concluir (declaração de 2025, mantida até haver dados novos)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/NER.html">Níger</a> (NER)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/NGA.html">Nigéria</a> (NGA)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/PAK.html">Paquistão</a> (PAK)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/PHL.html">Filipinas</a> (PHL)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/RUS.html">Rússia</a> (RUS)</th><td>default</td><td><code>default</code></td><td class="menor">confirmado: incumprimento declarado em 2022 (sanções); pagamentos bloqueados (declaração de 2025, mantida até haver dados novos)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/RUS.html">Rússia</a> (RUS)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/RWA.html">Ruanda</a> (RWA)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/SDN.html">Sudão</a> (SDN)</th><td>default</td><td><code>default</code></td><td class="menor">confirmado: atrasados antigos a credores privados; guerra civil (declaração de 2025, mantida até haver dados novos)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/SDN.html">Sudão</a> (SDN)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/SLE.html">Serra Leoa</a> (SLE)</th><td>default</td><td><code>default</code></td><td class="menor">credores privados externos: 3.3% do PIB; estado de 2024 (última edição BoC–BoE)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/SOM.html">Somália</a> (SOM)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/SSD.html">Sudão do Sul</a> (SSD)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/SYR.html">Síria</a> (SYR)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/TGO.html">Togo</a> (TGO)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/THA.html">Tailândia</a> (THA)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/TUR.html">Turquia</a> (TUR)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/UKR.html">Ucrânia</a> (UKR)</th><td>default</td><td><code>default</code></td><td class="menor">confirmado: pagamento dos GDP warrants suspenso em jun. 2025 (reestruturados só em dez. 2025) (declaração de 2025, mantida até haver dados novos)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/UKR.html">Ucrânia</a> (UKR)</th><td>conflito</td><td><code>guerra</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/VEN.html">Venezuela</a> (VEN)</th><td>default</td><td><code>default</code></td><td class="menor">confirmado: obrigações em incumprimento desde 2017 (declaração de 2025, mantida até haver dados novos)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr><tr><th scope="row"><a href="paises/YEM.html">Iémen</a> (YEM)</th><td>conflito</td><td><code>baixa_intensidade</code></td><td class="menor">estado de 2025 (última edição UCDP)</td><td class="menor"><a href="https://ucdp.uu.se/" rel="noopener">UCDP (Uppsala)</a></td></tr><tr><th scope="row"><a href="paises/ZWE.html">Zimbabué</a> (ZWE)</th><td>default</td><td><code>default</code></td><td class="menor">confirmado: atrasados a credores externos sem reestruturação (declaração de 2025, mantida até haver dados novos)</td><td class="menor"><a href="https://www.bankofcanada.ca/?s=sovereign+default+database" rel="noopener">BoC–BoE (Bank of Canada / Bank of England)</a></td></tr></tbody></table></div><details class="tecnico"><summary>Modelo para copiar para dados/eventos.yaml</summary><pre><code>AFG:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+AGO:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+BEN:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+BFA:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+BLR:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+CAF:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+CMR:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+COD:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+COG:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+COL:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+CUB:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+DMA:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+ERI:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+ETH:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+ETH:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+HTI:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+IDN:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+IND:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+IRN:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+IRQ:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+ISR:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+KEN:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+KHM:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+LBN:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+MLI:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+MMR:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+MOZ:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+MOZ:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+MWI:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+NER:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+NGA:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+PAK:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+PHL:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+RUS:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+RUS:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+RWA:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+SDN:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+SDN:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+SLE:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+SOM:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+SSD:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+SYR:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+TGO:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+THA:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+TUR:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+UKR:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+UKR:
+  2026: {conflito: guerra, nota_conflito: &quot;confirmado: …&quot;}
+VEN:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}
+YEM:
+  2026: {conflito: baixa_intensidade, nota_conflito: &quot;confirmado: …&quot;}
+ZWE:
+  2026: {default: default, nota_default: &quot;confirmado: …&quot;}</code></pre></details></section>
+</main>
+<footer class="rodape"><div class="faixa">
+<p><strong>Raio-X dos Países</strong> — um retrato de cada país com dados públicos. Resultados automáticos e provisórios;
+não é aconselhamento de investimento.</p>
+<p><a href="metodo.html">Como funciona</a> · <a href="validacao.html">O método é fiável?</a> ·
+<a href="mudou.html">O que mudou</a> · <a href="explorar.html#descargas">Descarregar os dados</a> ·
+Dados: Banco Mundial, FMI, UCDP (Uppsala), Bank of Canada / Bank of England.</p>
+</div></footer>
+<script src="app.js" defer></script>
+</body>
+</html>

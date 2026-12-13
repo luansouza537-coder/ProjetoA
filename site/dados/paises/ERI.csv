@@ -1,0 +1,63 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+ERI,Eritreia,crescimento_pib,Crescimento da economia,3.8,2019,medido,FMI WEO (NGDP_RPCH),
+ERI,Eritreia,pib_pc_ppp,Rendimento médio por pessoa,1742.3236,2011,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+ERI,Eritreia,fbkf,Investimento,12.6263,2011,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+ERI,Eritreia,producao_industrial,Crescimento da indústria,-0.2423,2009,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+ERI,Eritreia,emprego_agricultura,Emprego na agricultura,55.476,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+ERI,Eritreia,va_manufatura,Peso da indústria transformadora,5.4928,2009,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+ERI,Eritreia,inflacao_ipc,Inflação,1.3,2019,medido,FMI WEO (PCPIPCH),
+ERI,Eritreia,credito_privado,Crédito a famílias e empresas,53.2411,2014,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+ERI,Eritreia,credit_gap,Crédito acima da tendência (credit gap),26.1557,2014,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ERI,Eritreia,saldo_fiscal,Saldo do orçamento antes de juros,4.4788,2019,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+ERI,Eritreia,receita,Receita do Estado,33.9735,2019,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+ERI,Eritreia,juros_receita,Juros da dívida pública,5.1848,2019,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+ERI,Eritreia,divida_publica,Dívida pública,260.4,2019,medido,FMI WEO (GGXWDG_NGDP),
+ERI,Eritreia,balanca_comercial,Exportações menos importações,-11.0841,2011,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+ERI,Eritreia,conta_corrente,Saldo com o exterior,13.0,2019,medido,FMI WEO (BCA_NGDPD),
+ERI,Eritreia,reservas_meses,Reservas em moeda estrangeira,0.8497,2000,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+ERI,Eritreia,divida_externa,Dívida externa,51.4835,2011,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+ERI,Eritreia,servico_divida,Pagamento da dívida externa,4.2864,2000,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+ERI,Eritreia,ied_liquido,Investimento estrangeiro líquido,3.9463,2000,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+ERI,Eritreia,remessas,Dinheiro enviado por emigrantes,0.465,2000,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+ERI,Eritreia,dep_energia,Energia importada,34.7897,2004,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+ERI,Eritreia,desemprego,Desemprego,5.978,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+ERI,Eritreia,informalidade,Emprego precário (por conta própria ou familiar),47.893,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+ERI,Eritreia,mortalidade_infantil,Mortalidade infantil,24.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+ERI,Eritreia,oop_saude,Saúde paga do próprio bolso,48.4457,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+ERI,Eritreia,matricula_superior,Acesso ao ensino superior,3.2026,2016,medido,Banco Mundial WDI (SE.TER.ENRR),
+ERI,Eritreia,suicidio,Taxa de suicídio,13.23,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+ERI,Eritreia,casamento_infantil,Casamento antes dos 18 anos,40.7,2010,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+ERI,Eritreia,wgi_ge,Eficácia do governo,4.902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+ERI,Eritreia,agua,Acesso a água potável,51.8497,2016,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+ERI,Eritreia,saneamento,Acesso a saneamento,11.94,2016,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+ERI,Eritreia,eletricidade,Acesso a eletricidade,55.3,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+ERI,Eritreia,movel,Telemóveis,59.1248,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+ERI,Eritreia,internet,Utilizadores de internet,14.3494,2020,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+ERI,Eritreia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),0.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+ERI,Eritreia,wgi_pv,Estabilidade política,22.3301,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+ERI,Eritreia,wgi_rq,Qualidade das regras para empresas,0.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+ERI,Eritreia,wgi_cc,Controlo da corrupção,1.9417,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+ERI,Eritreia,estado_direito,Estado de direito,3.3981,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+ERI,Eritreia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0,2002,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+ERI,Eritreia,participacao_feminina,Mulheres no mercado de trabalho,86.5584,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+ERI,Eritreia,emp,Pressão sobre a moeda,-0.4843,2019,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+ERI,Eritreia,divida_curto_prazo,Dívida externa a pagar num ano,17.0705,2019,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+ERI,Eritreia,protecao_social,Pessoas com alguma proteção social,8.4,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+ERI,Eritreia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.74,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+ERI,Eritreia,esperanca_vida,Esperança de vida,68.893,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+ERI,Eritreia,homicidios,Homicídios,15.6076,2012,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+ERI,Eritreia,anos_escolaridade,Anos de escola esperados para uma criança,8.0286,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+ERI,Eritreia,spar,"Preparação para epidemias (OMS, 0 a 100)",57.8462,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+ERI,Eritreia,cpi,Perceção da corrupção (TI; 100 = muito limpo),13.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+ERI,Eritreia,democracia,"Democracia (V-Dem, 0 a 100)",0.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+ERI,Eritreia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",3.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+ERI,Eritreia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",2.4,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+ERI,Eritreia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),81.45,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+ERI,Eritreia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",15.1,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+ERI,Eritreia,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+ERI,Eritreia,tfr,Filhos por mulher,3.68,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+ERI,Eritreia,dependencia_idosos,População com 65 ou mais anos,4.2581,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+ERI,Eritreia,saldo_migratorio,Saldo migratório,-0.1857,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+ERI,Eritreia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+ERI,Eritreia,pobreza_monetaria,Pobreza extrema,85.3,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+ERI,Eritreia,neet,Jovens sem estudar nem trabalhar,46.529,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

@@ -1,0 +1,64 @@
+﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
+GNB,Guiné-Bissau,crescimento_pib,Crescimento da economia,5.8,2025,medido,FMI WEO (NGDP_RPCH),
+GNB,Guiné-Bissau,pib_pc_ppp,Rendimento médio por pessoa,3293.0953,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+GNB,Guiné-Bissau,fbkf,Investimento,22.2935,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+GNB,Guiné-Bissau,producao_industrial,Crescimento da indústria,6.5584,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+GNB,Guiné-Bissau,emprego_agricultura,Emprego na agricultura,61.0726,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+GNB,Guiné-Bissau,va_manufatura,Peso da indústria transformadora,8.5995,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+GNB,Guiné-Bissau,inflacao_ipc,Inflação,0.9,2025,medido,FMI WEO (PCPIPCH),
+GNB,Guiné-Bissau,juros_reais,Juros reais,2.5091,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+GNB,Guiné-Bissau,credito_privado,Crédito a famílias e empresas,9.9872,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+GNB,Guiné-Bissau,credit_gap,Crédito acima da tendência (credit gap),-3.7949,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GNB,Guiné-Bissau,saldo_fiscal,Saldo do orçamento antes de juros,-2.9479,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+GNB,Guiné-Bissau,receita,Receita do Estado,12.7681,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+GNB,Guiné-Bissau,juros_receita,Juros da dívida pública,29.188,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+GNB,Guiné-Bissau,divida_publica,Dívida pública,75.1,2025,medido,FMI WEO (GGXWDG_NGDP),
+GNB,Guiné-Bissau,balanca_comercial,Exportações menos importações,-13.1467,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+GNB,Guiné-Bissau,conta_corrente,Saldo com o exterior,-6.2,2025,medido,FMI WEO (BCA_NGDPD),
+GNB,Guiné-Bissau,divida_externa,Dívida externa,60.0701,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+GNB,Guiné-Bissau,servico_divida,Pagamento da dívida externa,13.7099,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+GNB,Guiné-Bissau,ied_liquido,Investimento estrangeiro líquido,1.1949,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+GNB,Guiné-Bissau,remessas,Dinheiro enviado por emigrantes,9.8818,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+GNB,Guiné-Bissau,desemprego,Desemprego,2.673,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+GNB,Guiné-Bissau,informalidade,Emprego precário (por conta própria ou familiar),74.944,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+GNB,Guiné-Bissau,neet,Jovens sem estudar nem trabalhar,13.201,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+GNB,Guiné-Bissau,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.334,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+GNB,Guiné-Bissau,pobreza_monetaria,Pobreza extrema,39.9,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
+GNB,Guiné-Bissau,mortalidade_infantil,Mortalidade infantil,42.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+GNB,Guiné-Bissau,oop_saude,Saúde paga do próprio bolso,61.5588,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+GNB,Guiné-Bissau,matricula_superior,Acesso ao ensino superior,2.6203,2006,medido,Banco Mundial WDI (SE.TER.ENRR),
+GNB,Guiné-Bissau,suicidio,Taxa de suicídio,7.67,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+GNB,Guiné-Bissau,casamento_infantil,Casamento antes dos 18 anos,25.7,2019,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+GNB,Guiné-Bissau,wgi_ge,Eficácia do governo,5.8824,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+GNB,Guiné-Bissau,agua,Acesso a água potável,61.8077,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+GNB,Guiné-Bissau,saneamento,Acesso a saneamento,28.9416,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+GNB,Guiné-Bissau,eletricidade,Acesso a eletricidade,43.7,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+GNB,Guiné-Bissau,movel,Telemóveis,147.1976,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+GNB,Guiné-Bissau,internet,Utilizadores de internet,29.7774,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+GNB,Guiné-Bissau,produtividade,Crescimento da produtividade,2.7073,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+GNB,Guiné-Bissau,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),24.7525,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+GNB,Guiné-Bissau,wgi_pv,Estabilidade política,24.7573,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+GNB,Guiné-Bissau,wgi_rq,Qualidade das regras para empresas,9.8039,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+GNB,Guiné-Bissau,wgi_cc,Controlo da corrupção,6.7961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+GNB,Guiné-Bissau,estado_direito,Estado de direito,10.6796,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+GNB,Guiné-Bissau,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0021,2015,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+GNB,Guiné-Bissau,participacao_feminina,Mulheres no mercado de trabalho,86.6417,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+GNB,Guiné-Bissau,protecao_social,Pessoas com alguma proteção social,2.5,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+GNB,Guiné-Bissau,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.344,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+GNB,Guiné-Bissau,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),4.5,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+GNB,Guiné-Bissau,esperanca_vida,Esperança de vida,64.254,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+GNB,Guiné-Bissau,homicidios,Homicídios,1.1188,2017,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+GNB,Guiné-Bissau,anos_escolaridade,Anos de escola esperados para uma criança,10.7236,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+GNB,Guiné-Bissau,spar,"Preparação para epidemias (OMS, 0 a 100)",47.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+GNB,Guiné-Bissau,cpi,Perceção da corrupção (TI; 100 = muito limpo),21.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+GNB,Guiné-Bissau,subnutricao,Pessoas subnutridas,20.0,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+GNB,Guiné-Bissau,dep_cereais,Cereais importados,62.6618,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+GNB,Guiné-Bissau,democracia,"Democracia (V-Dem, 0 a 100)",9.5,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+GNB,Guiné-Bissau,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",33.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+GNB,Guiné-Bissau,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",55.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+GNB,Guiné-Bissau,rsf,Liberdade de imprensa (RSF; 0 = mais livre),32.68,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+GNB,Guiné-Bissau,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",50.2,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+GNB,Guiné-Bissau,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+GNB,Guiné-Bissau,tfr,Filhos por mulher,3.757,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+GNB,Guiné-Bissau,dependencia_idosos,População com 65 ou mais anos,3.2372,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+GNB,Guiné-Bissau,saldo_migratorio,Saldo migratório,-0.061,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
