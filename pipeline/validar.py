@@ -76,17 +76,32 @@ def anomalias(finais: dict, isos: set[str], ano: int, regras: dict) -> list[dict
 
 
 def eventos_por_confirmar(eventos: dict, ano: int) -> list[dict]:
+    """Defaults e conflitos herdados da última edição da fonte (o ano ainda não está coberto) e não declarados."""
     out = []
-    for iso, anos in sorted(eventos.items()):
+    for iso, anos in sorted((k, v) for k, v in eventos.items() if not str(k).startswith("_")):
         ev = (anos or {}).get(ano) or {}
-        if ev.get("default") not in (None, "nenhum") and "última edição" in str(ev.get("nota_default", "")):
-            out.append({"pais": iso, "indicador": "default", "ano": ano, "verificacao": "evento",
-                        "detalhe": ev["nota_default"]})
+        for chave, nota in (("default", "nota_default"), ("conflito", "nota_conflito")):
+            # inclui as declarações manuais de um ano anterior que se mantêm («declaração de …»): confirmar todos os anos
+            if ev.get(chave) not in (None, "nenhum") and ("última edição" in str(ev.get(nota, ""))
+                                                          or "declaração de" in str(ev.get(nota, ""))):
+                out.append({"pais": iso, "indicador": chave, "ano": ano, "verificacao": "evento", "detalhe": ev[nota]})
     return out
 
 
+def fontes_desatualizadas(eventos: dict, ano: int) -> list[str]:
+    """Avisos quando a última edição de uma base de eventos tem mais de um ano de atraso face ao ano avaliado."""
+    cob = eventos.get("_cobertura") or {}
+    avisos = []
+    for chave, nome, onde in (("defaults_ate", "Defaults soberanos (BoC–BoE)", "URL_BOC e o nome da folha em pipeline/eventos.py"),
+                              ("conflitos_ate", "Conflitos armados (UCDP/PRIO)", "URL_UCDP em pipeline/eventos.py")):
+        if cob.get(chave) is not None and ano - int(cob[chave]) > 1:
+            avisos.append(f"{nome}: última edição cobre {cob[chave]}, o ano avaliado é {ano}. "
+                          f"Procurar a edição nova e atualizar {onde}.")
+    return avisos
+
+
 def _chave(a: dict) -> tuple:
-    return (a["pais"], a["indicador"], int(a["ano"]), a["verificacao"])
+    return (a["pais"], a["indicador"], None if a.get("ano") is None else int(a["ano"]), a["verificacao"])
 
 
 def validar(raiz: pathlib.Path, finais: dict, isos: set[str], ano: int, eventos: dict, nomes: dict) -> tuple[str, int]:
@@ -94,10 +109,18 @@ def validar(raiz: pathlib.Path, finais: dict, isos: set[str], ano: int, eventos:
     regras = _ler(raiz / "pipeline" / "validacao.yaml")
     revistas = {_chave(r): r for r in (_ler(raiz / "dados" / "validacao_revista.yaml").get("revistas") or [])}
     todas = anomalias(finais, isos, ano, regras)
-    novas = [a for a in todas if _chave(a) not in revistas]
-    vistas = [a for a in todas if _chave(a) in revistas]
-    obsoletas = sorted(set(revistas) - {_chave(a) for a in todas})
+
+    def revista(a):         # uma revisão sem `ano` vale para todos os anos (valor real e persistente)
+        return revistas.get(_chave(a)) or revistas.get((a["pais"], a["indicador"], None, a["verificacao"]))
+
+    for a in todas:
+        if revista(a):
+            revistas.setdefault(_chave(a), revista(a))
+    novas = [a for a in todas if not revista(a)]
+    vistas = [a for a in todas if revista(a)]
+    obsoletas = sorted(k for k in set(revistas) - {_chave(a) for a in todas} if k[2] is not None)
     confirmar = eventos_por_confirmar(eventos, ano)
+    desatualizadas = fontes_desatualizadas(eventos, ano)
 
     def tabela(lista, com_nota=False):
         if not lista:
@@ -113,10 +136,13 @@ def validar(raiz: pathlib.Path, finais: dict, isos: set[str], ano: int, eventos:
     md = [f"# Validação dos dados — ano de referência {ano}", "",
           "Gerado por `python -m pipeline validar`. Regras em `pipeline/validacao.yaml`; correções em "
           "`dados/correcoes.yaml`; anomalias revistas em `dados/validacao_revista.yaml`.", "",
-          f"**Por rever: {len(novas)}** · já revistas: {len(vistas)} · eventos por confirmar: {len(confirmar)}", "",
+          f"**Por rever: {len(novas)}** · já revistas: {len(vistas)} · eventos por confirmar: {len(confirmar)} · "
+          f"fontes desatualizadas: {len(desatualizadas)}", "",
           "## Anomalias por rever", ""] + tabela(novas)
+    if desatualizadas:
+        md += ["## Fontes desatualizadas", ""] + [f"- {a}" for a in desatualizadas] + [""]
     md += ["## Eventos por confirmar", "",
-           "Defaults herdados da última edição da base BoC–BoE. Confirmar e declarar em `dados/eventos.yaml`.", ""]
+           "Defaults e conflitos herdados da última edição da fonte. Confirmar e declarar em `dados/eventos.yaml`.", ""]
     md += tabela(confirmar)
     md += ["## Anomalias já revistas", ""] + tabela(vistas, com_nota=True)
     if obsoletas:

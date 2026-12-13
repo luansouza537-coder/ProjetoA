@@ -13,7 +13,7 @@ AUC = probabilidade de um país-ano sem crise ter score mais alto do que um com 
 | Crise nos 3 anos seguintes | Anos *t* | Obs. | Com crise | Taxa base | AUC do score | IC 95% |
 |---|---|---|---|---|---|---|
 | Default soberano | 2005–2021 | 2821 | 109 | 3,9% | **0,75** | 0,70–0,80 |
-| Crise cambial | 2005–2021 | 3043 | 142 | 4,7% | **0,72** | 0,67–0,77 |
+| Crise cambial | 2005–2021 | 3043 | 142 | 4,7% | **0,72** | 0,67–0,76 |
 | Default ou cambial | 2005–2021 | 2722 | 185 | 6,8% | **0,72** | 0,68–0,76 |
 | Crise bancária | 2005–2014 | 1787 | 85 | 4,8% | **0,24** | 0,20–0,28 |
 
@@ -31,10 +31,10 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 
 | Classe | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|
-| Forte | 0,0% (0/526) | 0,7% (4/537) | 0,8% (4/526) | 14,4% (40/278) |
-| Moderado | 2,5% (26/1036) | 3,1% (33/1080) | 5,5% (56/1023) | 5,2% (34/654) |
-| Intermédio | 4,0% (34/860) | 3,9% (36/928) | 6,6% (54/821) | 1,3% (8/598) |
-| Frágil | 10,2% (33/322) | 10,9% (45/411) | 17,3% (51/295) | 1,3% (3/223) |
+| Forte | 0,0% (0/525) | 0,7% (4/536) | 0,8% (4/525) | 14,4% (40/278) |
+| Moderado | 2,5% (26/1037) | 3,1% (33/1081) | 5,5% (56/1024) | 5,2% (34/654) |
+| Intermédio | 4,0% (34/860) | 3,9% (36/931) | 6,6% (54/821) | 1,3% (8/600) |
+| Frágil | 10,2% (33/322) | 11,0% (45/408) | 17,3% (51/295) | 1,4% (3/221) |
 | Crítico | 20,8% (16/77) | 27,6% (24/87) | 35,1% (20/57) | 0,0% (0/34) |
 
 - **Default soberano:** os países Frágeis/Críticos tiveram 7,4 vezes mais crises do que os Fortes/Moderados (12,3% contra 1,7%).
@@ -62,7 +62,7 @@ AUC de cada bloco sozinho (só país-anos com o bloco calculado). Um bloco perto
 | A | 0,68 | 0,60 | 0,63 | 0,31 |
 | B | 0,66 | 0,75 | 0,68 | 0,41 |
 | C | 0,68 | 0,62 | 0,60 | 0,30 |
-| D | 0,66 | 0,58 | 0,59 | 0,56 |
+| D | 0,66 | 0,57 | 0,59 | 0,56 |
 | E | 0,61 | 0,64 | 0,61 | 0,18 |
 | F1 | 0,69 | 0,67 | 0,68 | 0,26 |
 | F2 | 0,71 | 0,74 | 0,74 | 0,27 |

@@ -3,10 +3,10 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Crítico · Score: 23,2/100 · Fit share: 61% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.2 · Classificação: Crítico · Score: 23,9/100 · Fit share: 61% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 15,8 · máximo 47,9 (informativos)
+- Limites extremos: mínimo 16,3 · máximo 48,9 (informativos)
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | A Atividade e Transformação Produtiva | 9,0% | 13,6 | ×1,05 — melhorando (+14,5 pontos) | 14,3 | 70% | `███░░░░░░░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 1/9 indicadores — ×1,00 declarado | 0,0 | 20% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 29,7 | ×1,05 — melhorando (+14,1 pontos) | 31,2 | 75% | `██████░░░░░░░░░░░░░░` |
-| D Setor Externo | 16,0% | 44,3 | ×0,95 — deteriorando (-9,3 pontos) | 42,1 | 71% | `████████░░░░░░░░░░░░` |
+| D Setor Externo | 16,0% | 44,3 | ×1,05 — melhorando (+7,4 pontos) | 46,5 | 71% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 17,8 | ×1,00 — série de 5 anos em 9/22 indicadores — ×1,00 declarado | 17,8 | 59% | `████░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 12,1 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 12,1 | 40% ⚠ Parcial | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |

@@ -17,7 +17,7 @@ BEL,2005,79.4,Forte
 BEN,2005,52.0,Intermédio
 BFA,2005,44.0,Intermédio
 BGD,2005,51.1,Intermédio
-BGR,2005,68.1,Moderado
+BGR,2005,67.1,Moderado
 BHR,2005,69.1,Intermédio
 BHS,2005,77.2,Moderado
 BIH,2005,58.2,Moderado
@@ -37,9 +37,9 @@ CHI,2005,,
 CHL,2005,84.6,Forte
 CHN,2005,63.2,Moderado
 CIV,2005,36.7,Frágil
-CMR,2005,42.5,Frágil
+CMR,2005,43.1,Frágil
 COD,2005,34.6,Crítico
-COG,2005,39.6,Frágil
+COG,2005,40.1,Frágil
 COL,2005,66.9,Crítico
 COM,2005,39.8,Frágil
 CPV,2005,63.3,Moderado
@@ -51,7 +51,7 @@ CYP,2005,76.8,Forte
 CZE,2005,83.7,Forte
 DEU,2005,76.9,Forte
 DJI,2005,36.5,Frágil
-DMA,2005,55.7,Crítico
+DMA,2005,55.9,Crítico
 DNK,2005,86.5,Forte
 DOM,2005,60.3,Intermédio
 DZA,2005,60.9,Moderado
@@ -78,7 +78,7 @@ GNQ,2005,47.2,Intermédio
 GRC,2005,63.3,Moderado
 GRD,2005,63.4,Crítico
 GRL,2005,,
-GTM,2005,42.9,Frágil
+GTM,2005,43.2,Frágil
 GUM,2005,,
 GUY,2005,41.1,Frágil
 HKG,2005,72.8,Moderado
@@ -170,7 +170,7 @@ SAU,2005,64.7,Moderado
 SDN,2005,28.3,Frágil
 SEN,2005,52.2,Intermédio
 SGP,2005,68.7,Intermédio
-SLB,2005,46.0,Frágil
+SLB,2005,46.4,Frágil
 SLE,2005,36.6,Frágil
 SLV,2005,51.6,Intermédio
 SMR,2005,,
@@ -204,7 +204,7 @@ UKR,2005,60.6,Moderado
 URY,2005,73.0,Moderado
 USA,2005,80.2,Forte
 UZB,2005,53.4,Intermédio
-VCT,2005,66.7,Intermédio
+VCT,2005,67.2,Intermédio
 VEN,2005,56.4,Moderado
 VGB,2005,,
 VIR,2005,,
@@ -234,7 +234,7 @@ BEL,2006,83.2,Forte
 BEN,2006,54.4,Intermédio
 BFA,2006,52.3,Intermédio
 BGD,2006,53.8,Intermédio
-BGR,2006,69.7,Moderado
+BGR,2006,68.4,Moderado
 BHR,2006,71.4,Intermédio
 BHS,2006,73.0,Intermédio
 BIH,2006,60.9,Moderado
@@ -256,7 +256,7 @@ CHN,2006,64.0,Moderado
 CIV,2006,36.4,Frágil
 CMR,2006,49.6,Frágil
 COD,2006,33.6,Crítico
-COG,2006,41.1,Frágil
+COG,2006,42.1,Frágil
 COL,2006,68.1,Moderado
 COM,2006,36.8,Frágil
 CPV,2006,67.0,Intermédio
@@ -268,7 +268,7 @@ CYP,2006,79.3,Forte
 CZE,2006,85.7,Forte
 DEU,2006,84.4,Forte
 DJI,2006,41.5,Intermédio
-DMA,2006,63.3,Intermédio
+DMA,2006,63.8,Intermédio
 DNK,2006,89.8,Forte
 DOM,2006,61.6,Intermédio
 DZA,2006,59.2,Moderado
@@ -293,7 +293,7 @@ GMB,2006,31.9,Frágil
 GNB,2006,35.1,Frágil
 GNQ,2006,48.0,Intermédio
 GRC,2006,69.9,Moderado
-GRD,2006,55.8,Crítico
+GRD,2006,56.4,Crítico
 GRL,2006,,
 GTM,2006,48.7,Intermédio
 GUM,2006,,
@@ -313,7 +313,7 @@ ISL,2006,78.5,Forte
 ISR,2006,81.3,Moderado / Intermédio
 ITA,2006,73.4,Moderado
 JAM,2006,54.9,Crítico
-JOR,2006,54.0,Frágil
+JOR,2006,54.4,Frágil
 JPN,2006,73.5,Intermédio
 KAZ,2006,62.7,Moderado
 KEN,2006,51.5,Intermédio
@@ -451,7 +451,7 @@ BEL,2007,85.0,Forte
 BEN,2007,53.1,Intermédio
 BFA,2007,47.5,Intermédio
 BGD,2007,51.7,Intermédio
-BGR,2007,71.0,Moderado
+BGR,2007,69.1,Moderado
 BHR,2007,71.8,Moderado
 BHS,2007,70.7,Intermédio
 BIH,2007,61.3,Moderado
@@ -485,7 +485,7 @@ CYP,2007,77.3,Forte
 CZE,2007,86.4,Forte
 DEU,2007,85.8,Forte
 DJI,2007,32.0,Frágil
-DMA,2007,63.6,Intermédio
+DMA,2007,64.1,Intermédio
 DNK,2007,84.5,Forte
 DOM,2007,61.1,Moderado
 DZA,2007,64.0,Moderado
@@ -510,7 +510,7 @@ GMB,2007,35.3,Frágil
 GNB,2007,34.6,Frágil
 GNQ,2007,51.5,Intermédio
 GRC,2007,67.8,Moderado
-GRD,2007,57.6,Crítico
+GRD,2007,58.2,Crítico
 GRL,2007,,
 GTM,2007,48.4,Intermédio
 GUM,2007,,
@@ -576,7 +576,7 @@ NAM,2007,66.5,Moderado
 NCL,2007,,
 NER,2007,47.9,Intermédio
 NGA,2007,49.5,Intermédio
-NIC,2007,48.6,Frágil
+NIC,2007,48.8,Frágil
 NLD,2007,87.7,Forte
 NOR,2007,88.9,Forte
 NPL,2007,54.0,Intermédio
@@ -601,10 +601,10 @@ ROU,2007,70.7,Moderado
 RUS,2007,62.2,Moderado
 RWA,2007,48.2,Intermédio
 SAU,2007,65.1,Moderado
-SDN,2007,29.7,Crítico
+SDN,2007,30.0,Crítico
 SEN,2007,50.8,Intermédio
 SGP,2007,69.8,Moderado
-SLB,2007,48.3,Frágil
+SLB,2007,48.7,Frágil
 SLE,2007,44.9,Frágil
 SLV,2007,54.6,Intermédio
 SMR,2007,,
@@ -668,7 +668,7 @@ BEL,2008,77.4,Forte
 BEN,2008,50.7,Intermédio
 BFA,2008,40.5,Intermédio
 BGD,2008,50.9,Intermédio
-BGR,2008,70.8,Moderado
+BGR,2008,68.9,Moderado
 BHR,2008,71.1,Moderado
 BHS,2008,74.1,Intermédio
 BIH,2008,54.7,Intermédio
@@ -690,7 +690,7 @@ CHN,2008,66.8,Moderado
 CIV,2008,39.5,Frágil
 CMR,2008,53.3,Intermédio
 COD,2008,35.4,Crítico
-COG,2008,40.6,Frágil
+COG,2008,41.1,Frágil
 COL,2008,69.1,Moderado
 COM,2008,40.1,Intermédio
 CPV,2008,72.6,Moderado
@@ -702,7 +702,7 @@ CYP,2008,77.1,Forte
 CZE,2008,86.1,Forte
 DEU,2008,81.0,Forte
 DJI,2008,34.1,Frágil
-DMA,2008,62.3,Intermédio
+DMA,2008,62.6,Intermédio
 DNK,2008,82.9,Forte
 DOM,2008,56.5,Intermédio
 DZA,2008,60.4,Moderado
@@ -724,10 +724,10 @@ GHA,2008,51.0,Frágil
 GIB,2008,,
 GIN,2008,34.3,Crítico
 GMB,2008,40.2,Intermédio
-GNB,2008,31.3,Frágil
+GNB,2008,31.5,Frágil
 GNQ,2008,51.5,Intermédio
 GRC,2008,63.6,Intermédio
-GRD,2008,53.2,Crítico
+GRD,2008,53.7,Crítico
 GRL,2008,,
 GTM,2008,47.9,Intermédio
 GUM,2008,,
@@ -793,7 +793,7 @@ NAM,2008,63.9,Moderado
 NCL,2008,,
 NER,2008,48.6,Intermédio
 NGA,2008,49.2,Intermédio
-NIC,2008,47.2,Frágil
+NIC,2008,47.4,Frágil
 NLD,2008,84.2,Forte
 NOR,2008,85.6,Forte
 NPL,2008,56.2,Moderado
@@ -818,11 +818,11 @@ ROU,2008,72.0,Moderado
 RUS,2008,63.9,Moderado
 RWA,2008,49.6,Intermédio
 SAU,2008,68.4,Moderado
-SDN,2008,30.4,Crítico
+SDN,2008,30.7,Crítico
 SEN,2008,49.5,Intermédio
 SGP,2008,64.3,Moderado
 SLB,2008,47.9,Frágil
-SLE,2008,38.5,Frágil
+SLE,2008,38.9,Frágil
 SLV,2008,54.9,Intermédio
 SMR,2008,,
 SOM,2008,,
@@ -885,7 +885,7 @@ BEL,2009,77.5,Forte
 BEN,2009,47.9,Intermédio
 BFA,2009,44.3,Intermédio
 BGD,2009,57.1,Moderado
-BGR,2009,65.9,Moderado
+BGR,2009,65.6,Moderado
 BHR,2009,62.9,Moderado
 BHS,2009,67.2,Moderado
 BIH,2009,50.1,Intermédio
@@ -919,7 +919,7 @@ CYP,2009,71.6,Moderado
 CZE,2009,77.0,Forte
 DEU,2009,78.0,Forte
 DJI,2009,45.4,Intermédio
-DMA,2009,59.2,Intermédio
+DMA,2009,59.5,Intermédio
 DNK,2009,83.1,Forte
 DOM,2009,56.6,Moderado
 DZA,2009,53.7,Intermédio
@@ -944,11 +944,11 @@ GMB,2009,39.3,Frágil
 GNB,2009,37.3,Frágil
 GNQ,2009,38.5,Frágil
 GRC,2009,61.3,Intermédio
-GRD,2009,57.0,Intermédio
+GRD,2009,57.6,Intermédio
 GRL,2009,,
 GTM,2009,47.1,Intermédio
 GUM,2009,,
-GUY,2009,53.2,Frágil
+GUY,2009,53.6,Frágil
 HKG,2009,71.5,Moderado
 HND,2009,46.4,Intermédio
 HRV,2009,63.2,Moderado
@@ -976,7 +976,7 @@ KOR,2009,73.2,Moderado
 KWT,2009,66.8,Intermédio
 LAO,2009,44.3,Intermédio
 LBN,2009,54.8,Frágil
-LBR,2009,41.8,Frágil
+LBR,2009,42.0,Frágil
 LBY,2009,53.6,Intermédio
 LCA,2009,72.9,Moderado
 LIE,2009,,
@@ -1102,7 +1102,7 @@ BEL,2010,83.4,Moderado
 BEN,2010,48.0,Intermédio
 BFA,2010,47.7,Intermédio
 BGD,2010,57.1,Moderado
-BGR,2010,67.5,Moderado
+BGR,2010,67.3,Moderado
 BHR,2010,65.1,Moderado
 BHS,2010,69.4,Moderado
 BIH,2010,50.7,Intermédio
@@ -1121,7 +1121,7 @@ CHE,2010,86.0,Forte
 CHI,2010,,
 CHL,2010,82.9,Forte
 CHN,2010,69.3,Moderado
-CIV,2010,40.4,Frágil
+CIV,2010,41.0,Frágil
 CMR,2010,47.8,Intermédio
 COD,2010,42.7,Frágil
 COG,2010,49.4,Frágil
@@ -1136,7 +1136,7 @@ CYP,2010,70.1,Moderado
 CZE,2010,80.3,Forte
 DEU,2010,82.3,Forte
 DJI,2010,52.1,Intermédio
-DMA,2010,58.6,Intermédio
+DMA,2010,58.9,Intermédio
 DNK,2010,83.7,Forte
 DOM,2010,59.5,Moderado
 DZA,2010,62.2,Moderado
@@ -1161,7 +1161,7 @@ GMB,2010,38.8,Frágil
 GNB,2010,38.8,Frágil
 GNQ,2010,39.8,Frágil
 GRC,2010,56.6,Intermédio
-GRD,2010,57.9,Crítico
+GRD,2010,58.1,Crítico
 GRL,2010,,
 GTM,2010,51.5,Intermédio
 GUM,2010,,
@@ -1255,8 +1255,8 @@ SAU,2010,72.3,Moderado
 SDN,2010,34.4,Crítico
 SEN,2010,50.5,Intermédio
 SGP,2010,72.9,Intermédio
-SLB,2010,52.9,Frágil
-SLE,2010,46.0,Frágil
+SLB,2010,53.4,Frágil
+SLE,2010,46.4,Frágil
 SLV,2010,56.3,Moderado
 SMR,2010,72.8,Moderado
 SOM,2010,,
@@ -1319,7 +1319,7 @@ BEL,2011,81.2,Moderado
 BEN,2011,47.9,Intermédio
 BFA,2011,50.1,Intermédio
 BGD,2011,53.5,Intermédio
-BGR,2011,71.7,Moderado
+BGR,2011,70.5,Moderado
 BHR,2011,65.0,Moderado
 BHS,2011,66.1,Moderado
 BIH,2011,49.8,Intermédio
@@ -1338,7 +1338,7 @@ CHE,2011,82.5,Forte
 CHI,2011,,
 CHL,2011,83.5,Forte
 CHN,2011,69.2,Moderado
-CIV,2011,33.5,Frágil
+CIV,2011,34.0,Frágil
 CMR,2011,49.9,Intermédio
 COD,2011,44.3,Frágil
 COG,2011,45.7,Frágil
@@ -1353,7 +1353,7 @@ CYP,2011,65.7,Moderado
 CZE,2011,80.8,Forte
 DEU,2011,84.7,Forte
 DJI,2011,50.4,Intermédio
-DMA,2011,58.6,Intermédio
+DMA,2011,59.0,Intermédio
 DNK,2011,83.8,Forte
 DOM,2011,56.0,Moderado
 DZA,2011,63.9,Moderado
@@ -1378,11 +1378,11 @@ GMB,2011,33.7,Frágil
 GNB,2011,44.4,Intermédio
 GNQ,2011,49.5,Intermédio
 GRC,2011,52.6,Frágil
-GRD,2011,58.2,Crítico
+GRD,2011,58.5,Crítico
 GRL,2011,,
 GTM,2011,50.3,Intermédio
 GUM,2011,,
-GUY,2011,52.0,Frágil
+GUY,2011,52.2,Frágil
 HKG,2011,79.6,Forte
 HND,2011,49.3,Intermédio
 HRV,2011,68.3,Moderado
@@ -1516,7 +1516,7 @@ WSM,2011,58.8,Moderado
 XKX,2011,,
 YEM,2011,29.6,Frágil
 ZAF,2011,77.8,Forte
-ZMB,2011,50.0,Frágil
+ZMB,2011,51.4,Frágil
 ZWE,2011,31.7,Crítico
 ABW,2012,67.5,Moderado
 AFG,2012,50.1,Frágil
@@ -1524,7 +1524,7 @@ AGO,2012,52.9,Intermédio
 ALB,2012,57.0,Moderado
 AND,2012,75.8,Forte
 ARE,2012,71.5,Moderado
-ARG,2012,64.9,Intermédio
+ARG,2012,65.6,Intermédio
 ARM,2012,53.8,Intermédio
 ASM,2012,,
 ATG,2012,77.2,Moderado
@@ -1536,7 +1536,7 @@ BEL,2012,75.6,Moderado
 BEN,2012,50.4,Intermédio
 BFA,2012,48.9,Intermédio
 BGD,2012,55.6,Moderado
-BGR,2012,69.9,Moderado
+BGR,2012,68.9,Moderado
 BHR,2012,68.6,Moderado
 BHS,2012,71.5,Intermédio
 BIH,2012,50.6,Intermédio
@@ -1555,7 +1555,7 @@ CHE,2012,81.0,Forte
 CHI,2012,,
 CHL,2012,83.9,Forte
 CHN,2012,70.9,Moderado
-CIV,2012,39.6,Frágil
+CIV,2012,40.9,Frágil
 CMR,2012,48.9,Intermédio
 COD,2012,47.9,Frágil
 COG,2012,49.6,Frágil
@@ -1570,7 +1570,7 @@ CYP,2012,61.2,Moderado
 CZE,2012,78.7,Forte
 DEU,2012,79.6,Forte
 DJI,2012,41.7,Intermédio
-DMA,2012,56.1,Intermédio
+DMA,2012,56.4,Intermédio
 DNK,2012,81.8,Forte
 DOM,2012,53.8,Frágil
 DZA,2012,58.5,Moderado
@@ -1733,7 +1733,7 @@ WSM,2012,48.8,Frágil
 XKX,2012,,
 YEM,2012,29.2,Frágil
 ZAF,2012,70.3,Moderado
-ZMB,2012,51.4,Frágil
+ZMB,2012,52.8,Frágil
 ZWE,2012,34.2,Crítico
 ABW,2013,69.4,Moderado
 AFG,2013,47.8,Frágil
@@ -1753,7 +1753,7 @@ BEL,2013,76.4,Moderado
 BEN,2013,52.3,Intermédio
 BFA,2013,46.0,Intermédio
 BGD,2013,57.9,Moderado
-BGR,2013,66.6,Moderado
+BGR,2013,66.0,Moderado
 BHR,2013,67.4,Moderado
 BHS,2013,62.7,Intermédio
 BIH,2013,55.4,Moderado
@@ -1775,7 +1775,7 @@ CHN,2013,70.0,Moderado
 CIV,2013,48.0,Frágil
 CMR,2013,46.0,Intermédio
 COD,2013,43.9,Crítico
-COG,2013,42.5,Frágil
+COG,2013,43.1,Frágil
 COL,2013,73.0,Moderado
 COM,2013,47.3,Intermédio
 CPV,2013,58.1,Intermédio
@@ -1812,7 +1812,7 @@ GMB,2013,31.9,Frágil
 GNB,2013,39.3,Frágil
 GNQ,2013,38.3,Frágil
 GRC,2013,62.6,Intermédio
-GRD,2013,58.8,Crítico
+GRD,2013,59.3,Crítico
 GRL,2013,,
 GTM,2013,51.4,Intermédio
 GUM,2013,,
@@ -1831,7 +1831,7 @@ IRQ,2013,51.5,Frágil
 ISL,2013,87.2,Moderado
 ISR,2013,83.6,Forte
 ITA,2013,66.6,Intermédio
-JAM,2013,47.5,Crítico
+JAM,2013,47.6,Crítico
 JOR,2013,53.8,Intermédio
 JPN,2013,70.5,Intermédio
 KAZ,2013,63.6,Moderado
@@ -1950,7 +1950,7 @@ WSM,2013,51.8,Frágil
 XKX,2013,,
 YEM,2013,28.9,Frágil
 ZAF,2013,71.1,Moderado
-ZMB,2013,50.2,Frágil
+ZMB,2013,50.9,Frágil
 ZWE,2013,33.2,Crítico
 ABW,2014,65.9,Intermédio
 AFG,2014,46.0,Frágil
@@ -1970,7 +1970,7 @@ BEL,2014,78.5,Moderado
 BEN,2014,51.8,Intermédio
 BFA,2014,44.5,Intermédio
 BGD,2014,55.9,Moderado
-BGR,2014,68.6,Moderado
+BGR,2014,67.0,Moderado
 BHR,2014,69.2,Moderado
 BHS,2014,65.1,Intermédio
 BIH,2014,57.2,Moderado
@@ -2120,7 +2120,7 @@ ROU,2014,80.1,Forte
 RUS,2014,63.7,Moderado
 RWA,2014,49.9,Intermédio
 SAU,2014,67.4,Moderado
-SDN,2014,25.7,Crítico
+SDN,2014,26.0,Crítico
 SEN,2014,54.4,Intermédio
 SGP,2014,69.3,Moderado
 SLB,2014,54.9,Intermédio
@@ -2168,7 +2168,7 @@ XKX,2014,,
 YEM,2014,29.3,Frágil
 ZAF,2014,68.5,Moderado
 ZMB,2014,47.7,Frágil
-ZWE,2014,31.5,Crítico
+ZWE,2014,31.8,Crítico
 ABW,2015,80.4,Moderado
 AFG,2015,43.1,Frágil
 AGO,2015,31.6,Frágil
@@ -2187,7 +2187,7 @@ BEL,2015,77.5,Moderado
 BEN,2015,47.1,Intermédio
 BFA,2015,43.8,Frágil
 BGD,2015,55.7,Moderado
-BGR,2015,73.1,Moderado
+BGR,2015,70.6,Moderado
 BHR,2015,53.5,Crítico
 BHS,2015,62.2,Moderado
 BIH,2015,56.1,Intermédio
@@ -2246,7 +2246,7 @@ GMB,2015,31.6,Frágil
 GNB,2015,40.5,Intermédio
 GNQ,2015,34.4,Frágil
 GRC,2015,62.4,Crítico
-GRD,2015,60.5,Intermédio
+GRD,2015,60.8,Intermédio
 GRL,2015,,
 GTM,2015,55.2,Moderado
 GUM,2015,,
@@ -2385,7 +2385,7 @@ XKX,2015,,
 YEM,2015,23.2,Crítico
 ZAF,2015,65.6,Moderado
 ZMB,2015,37.8,Crítico
-ZWE,2015,27.7,Crítico
+ZWE,2015,27.9,Crítico
 ABW,2016,76.5,Moderado
 AFG,2016,44.2,Frágil
 AGO,2016,27.7,Crítico
@@ -2404,7 +2404,7 @@ BEL,2016,79.0,Forte
 BEN,2016,52.0,Intermédio
 BFA,2016,47.5,Intermédio
 BGD,2016,55.1,Moderado
-BGR,2016,75.1,Forte
+BGR,2016,72.2,Moderado
 BHR,2016,54.3,Crítico
 BHS,2016,64.9,Moderado
 BIH,2016,62.1,Moderado
@@ -2463,7 +2463,7 @@ GMB,2016,29.5,Frágil
 GNB,2016,38.0,Frágil
 GNQ,2016,28.9,Frágil
 GRC,2016,64.9,Intermédio
-GRD,2016,63.1,Intermédio
+GRD,2016,63.5,Intermédio
 GRL,2016,,
 GTM,2016,54.5,Intermédio
 GUM,2016,,
@@ -2558,7 +2558,7 @@ SDN,2016,25.5,Crítico
 SEN,2016,56.8,Moderado
 SGP,2016,71.4,Moderado
 SLB,2016,57.3,Moderado
-SLE,2016,39.1,Frágil
+SLE,2016,39.5,Frágil
 SLV,2016,59.5,Intermédio
 SMR,2016,78.5,Forte
 SOM,2016,,
@@ -2621,7 +2621,7 @@ BEL,2017,78.6,Forte
 BEN,2017,50.9,Intermédio
 BFA,2017,46.7,Frágil
 BGD,2017,56.1,Moderado
-BGR,2017,74.4,Moderado
+BGR,2017,71.8,Moderado
 BHR,2017,54.5,Crítico
 BHS,2017,60.2,Moderado
 BIH,2017,58.9,Moderado
@@ -2680,7 +2680,7 @@ GMB,2017,37.5,Frágil
 GNB,2017,45.1,Intermédio
 GNQ,2017,32.0,Frágil
 GRC,2017,64.9,Intermédio
-GRD,2017,62.6,Intermédio
+GRD,2017,63.4,Intermédio
 GRL,2017,,
 GTM,2017,53.9,Intermédio
 GUM,2017,,
@@ -2771,11 +2771,11 @@ ROU,2017,81.8,Forte
 RUS,2017,62.4,Moderado
 RWA,2017,45.4,Intermédio
 SAU,2017,60.5,Moderado
-SDN,2017,20.6,Crítico
+SDN,2017,20.9,Crítico
 SEN,2017,55.0,Moderado
 SGP,2017,72.6,Moderado
 SLB,2017,56.6,Moderado
-SLE,2017,36.5,Frágil
+SLE,2017,36.8,Frágil
 SLV,2017,59.9,Crítico
 SMR,2017,71.6,Moderado
 SOM,2017,,
@@ -2838,7 +2838,7 @@ BEL,2018,78.7,Forte
 BEN,2018,49.1,Intermédio
 BFA,2018,46.9,Frágil
 BGD,2018,51.7,Intermédio
-BGR,2018,77.5,Forte
+BGR,2018,75.8,Forte
 BHR,2018,51.4,Crítico
 BHS,2018,60.5,Moderado
 BIH,2018,64.1,Moderado
@@ -2872,7 +2872,7 @@ CYP,2018,67.6,Moderado
 CZE,2018,92.3,Forte
 DEU,2018,85.1,Forte
 DJI,2018,44.6,Frágil
-DMA,2018,50.0,Crítico
+DMA,2018,50.2,Crítico
 DNK,2018,88.3,Forte
 DOM,2018,65.5,Moderado
 DZA,2018,51.9,Intermédio
@@ -2954,7 +2954,7 @@ MMR,2018,53.4,Intermédio
 MNE,2018,60.3,Intermédio
 MNG,2018,63.9,Crítico
 MNP,2018,,
-MOZ,2018,32.6,Crítico
+MOZ,2018,32.8,Crítico
 MRT,2018,37.2,Frágil
 MUS,2018,70.6,Moderado
 MWI,2018,44.3,Intermédio
@@ -2988,11 +2988,11 @@ ROU,2018,77.0,Forte
 RUS,2018,65.8,Moderado
 RWA,2018,46.3,Intermédio
 SAU,2018,66.0,Moderado
-SDN,2018,20.4,Crítico
+SDN,2018,20.7,Crítico
 SEN,2018,52.3,Intermédio
 SGP,2018,71.5,Intermédio
 SLB,2018,59.1,Moderado
-SLE,2018,39.3,Frágil
+SLE,2018,39.7,Frágil
 SLV,2018,56.6,Crítico
 SMR,2018,76.5,Forte
 SOM,2018,,
@@ -3055,7 +3055,7 @@ BEL,2019,83.8,Forte
 BEN,2019,46.9,Intermédio
 BFA,2019,48.0,Frágil
 BGD,2019,52.3,Intermédio
-BGR,2019,78.9,Forte
+BGR,2019,77.7,Forte
 BHR,2019,58.3,Crítico
 BHS,2019,65.5,Moderado
 BIH,2019,62.6,Moderado
@@ -3089,7 +3089,7 @@ CYP,2019,72.8,Moderado
 CZE,2019,91.9,Forte
 DEU,2019,84.0,Forte
 DJI,2019,45.5,Frágil
-DMA,2019,47.8,Crítico
+DMA,2019,47.9,Crítico
 DNK,2019,86.7,Forte
 DOM,2019,63.3,Moderado
 DZA,2019,50.1,Intermédio
@@ -3171,7 +3171,7 @@ MMR,2019,53.9,Intermédio
 MNE,2019,62.5,Intermédio
 MNG,2019,64.5,Crítico
 MNP,2019,,
-MOZ,2019,34.5,Crítico
+MOZ,2019,34.9,Crítico
 MRT,2019,36.2,Frágil
 MUS,2019,65.8,Intermédio
 MWI,2019,44.6,Intermédio
@@ -3205,11 +3205,11 @@ ROU,2019,75.8,Forte
 RUS,2019,64.9,Moderado
 RWA,2019,45.3,Frágil
 SAU,2019,65.8,Moderado
-SDN,2019,19.9,Crítico
+SDN,2019,20.2,Crítico
 SEN,2019,47.7,Frágil
 SGP,2019,66.4,Intermédio
 SLB,2019,54.7,Intermédio
-SLE,2019,41.2,Frágil
+SLE,2019,41.6,Frágil
 SLV,2019,57.7,Crítico
 SMR,2019,77.5,Forte
 SOM,2019,,
@@ -3272,7 +3272,7 @@ BEL,2020,74.7,Intermédio
 BEN,2020,48.1,Intermédio
 BFA,2020,47.6,Intermédio
 BGD,2020,53.0,Intermédio
-BGR,2020,72.8,Moderado
+BGR,2020,71.6,Moderado
 BHR,2020,50.1,Crítico
 BHS,2020,53.9,Frágil
 BIH,2020,57.8,Moderado
@@ -3306,7 +3306,7 @@ CYP,2020,65.0,Moderado
 CZE,2020,82.7,Forte
 DEU,2020,80.4,Forte
 DJI,2020,41.9,Intermédio
-DMA,2020,45.0,Crítico
+DMA,2020,45.2,Crítico
 DNK,2020,84.8,Forte
 DOM,2020,55.4,Crítico
 DZA,2020,52.0,Intermédio
@@ -3324,7 +3324,7 @@ FSM,2020,58.0,Moderado
 GAB,2020,38.8,Frágil
 GBR,2020,74.2,Intermédio
 GEO,2020,52.9,Frágil
-GHA,2020,42.8,Crítico
+GHA,2020,43.2,Crítico
 GIB,2020,,
 GIN,2020,37.5,Frágil
 GMB,2020,44.6,Frágil
@@ -3422,11 +3422,11 @@ ROU,2020,73.0,Moderado
 RUS,2020,59.4,Moderado
 RWA,2020,41.0,Frágil
 SAU,2020,58.8,Moderado
-SDN,2020,18.8,Crítico
+SDN,2020,19.5,Crítico
 SEN,2020,43.7,Frágil
 SGP,2020,63.2,Intermédio
 SLB,2020,54.1,Intermédio
-SLE,2020,39.0,Frágil
+SLE,2020,39.4,Frágil
 SLV,2020,49.4,Crítico
 SMR,2020,65.5,Moderado
 SOM,2020,,
@@ -3469,7 +3469,7 @@ WSM,2020,60.9,Moderado
 XKX,2020,,
 YEM,2020,18.9,Crítico
 ZAF,2020,63.3,Moderado
-ZMB,2020,28.7,Crítico
+ZMB,2020,29.7,Crítico
 ZWE,2020,27.7,Crítico
 ABW,2021,69.6,Intermédio
 AFG,2021,36.9,Frágil
@@ -3489,12 +3489,12 @@ BEL,2021,77.5,Moderado
 BEN,2021,45.2,Intermédio
 BFA,2021,50.9,Intermédio
 BGD,2021,52.6,Intermédio
-BGR,2021,76.7,Forte
+BGR,2021,76.5,Forte
 BHR,2021,62.1,Crítico
 BHS,2021,57.7,Intermédio
 BIH,2021,64.5,Moderado
 BLR,2021,55.5,Moderado
-BLZ,2021,56.6,Crítico
+BLZ,2021,57.0,Crítico
 BMU,2021,,
 BOL,2021,62.9,Intermédio
 BRA,2021,63.3,Crítico
@@ -3523,7 +3523,7 @@ CYP,2021,68.0,Moderado
 CZE,2021,86.5,Forte
 DEU,2021,87.4,Forte
 DJI,2021,37.2,Frágil
-DMA,2021,48.3,Crítico
+DMA,2021,48.7,Crítico
 DNK,2021,90.8,Forte
 DOM,2021,65.1,Moderado
 DZA,2021,56.8,Moderado
@@ -3595,7 +3595,7 @@ MAR,2021,57.7,Intermédio
 MCO,2021,,
 MDA,2021,64.5,Moderado
 MDG,2021,42.5,Intermédio
-MDV,2021,54.8,Crítico
+MDV,2021,55.1,Crítico
 MEX,2021,69.9,Moderado
 MHL,2021,61.3,Moderado
 MKD,2021,63.6,Intermédio
@@ -3639,11 +3639,11 @@ ROU,2021,75.1,Forte
 RUS,2021,67.4,Moderado
 RWA,2021,44.9,Frágil
 SAU,2021,71.8,Moderado
-SDN,2021,21.8,Crítico
+SDN,2021,22.1,Crítico
 SEN,2021,46.9,Frágil
 SGP,2021,68.5,Intermédio
 SLB,2021,55.1,Moderado
-SLE,2021,41.5,Frágil
+SLE,2021,42.3,Frágil
 SLV,2021,51.6,Crítico
 SMR,2021,68.8,Intermédio
 SOM,2021,,
@@ -3706,11 +3706,11 @@ BEL,2022,74.5,Moderado
 BEN,2022,42.7,Intermédio
 BFA,2022,33.4,Frágil
 BGD,2022,46.0,Frágil
-BGR,2022,77.6,Forte
+BGR,2022,77.7,Forte
 BHR,2022,66.6,Crítico
 BHS,2022,61.1,Intermédio
 BIH,2022,59.1,Moderado
-BLR,2022,45.7,Frágil
+BLR,2022,46.1,Frágil
 BLZ,2022,60.9,Moderado
 BMU,2022,,
 BOL,2022,62.3,Intermédio
@@ -3740,7 +3740,7 @@ CYP,2022,68.8,Moderado
 CZE,2022,77.6,Forte
 DEU,2022,80.3,Forte
 DJI,2022,45.6,Frágil
-DMA,2022,46.5,Crítico
+DMA,2022,46.7,Crítico
 DNK,2022,82.5,Forte
 DOM,2022,63.3,Moderado
 DZA,2022,60.6,Moderado
@@ -3816,7 +3816,7 @@ MDV,2022,57.0,Crítico
 MEX,2022,68.9,Moderado
 MHL,2022,61.9,Moderado
 MKD,2022,55.8,Intermédio
-MLI,2022,35.1,Crítico
+MLI,2022,35.5,Crítico
 MLT,2022,72.5,Moderado
 MMR,2022,47.7,Crítico
 MNE,2022,58.7,Moderado
@@ -3853,14 +3853,14 @@ PSE,2022,,
 PYF,2022,,
 QAT,2022,72.0,Moderado
 ROU,2022,69.2,Moderado
-RUS,2022,55.1,Crítico
+RUS,2022,56.5,Crítico
 RWA,2022,46.2,Frágil
 SAU,2022,74.7,Moderado
-SDN,2022,22.8,Crítico
+SDN,2022,23.1,Crítico
 SEN,2022,44.3,Frágil
 SGP,2022,61.7,Crítico
 SLB,2022,54.4,Intermédio
-SLE,2022,34.8,Crítico
+SLE,2022,35.1,Crítico
 SLV,2022,48.4,Crítico
 SMR,2022,75.2,Moderado
 SOM,2022,,
@@ -3904,7 +3904,7 @@ XKX,2022,,
 YEM,2022,27.2,Crítico
 ZAF,2022,67.8,Intermédio
 ZMB,2022,41.9,Crítico
-ZWE,2022,31.8,Crítico
+ZWE,2022,32.4,Crítico
 ABW,2023,79.0,Moderado
 AFG,2023,29.8,Frágil
 AGO,2023,31.6,Frágil
@@ -3927,7 +3927,7 @@ BGR,2023,74.3,Moderado
 BHR,2023,61.1,Crítico
 BHS,2023,63.0,Intermédio
 BIH,2023,61.1,Moderado
-BLR,2023,56.6,Crítico
+BLR,2023,56.9,Crítico
 BLZ,2023,63.8,Moderado
 BMU,2023,,
 BOL,2023,54.7,Crítico
@@ -3975,7 +3975,7 @@ FSM,2023,56.8,Moderado
 GAB,2023,51.3,Frágil
 GBR,2023,71.6,Intermédio
 GEO,2023,64.7,Moderado
-GHA,2023,47.6,Crítico
+GHA,2023,48.1,Crítico
 GIB,2023,,
 GIN,2023,42.2,Intermédio
 GMB,2023,49.9,Intermédio
@@ -4042,11 +4042,11 @@ MNP,2023,,
 MOZ,2023,35.7,Crítico
 MRT,2023,45.5,Intermédio
 MUS,2023,62.1,Intermédio
-MWI,2023,37.8,Crítico
+MWI,2023,38.1,Crítico
 MYS,2023,65.7,Moderado
 NAM,2023,61.5,Intermédio
 NCL,2023,,
-NER,2023,39.0,Frágil
+NER,2023,39.5,Frágil
 NGA,2023,45.2,Crítico
 NIC,2023,54.0,Intermédio
 NLD,2023,79.6,Forte
@@ -4070,10 +4070,10 @@ PSE,2023,,
 PYF,2023,,
 QAT,2023,70.0,Moderado
 ROU,2023,66.5,Moderado
-RUS,2023,62.7,Crítico
+RUS,2023,64.2,Crítico
 RWA,2023,43.2,Frágil
 SAU,2023,69.0,Moderado
-SDN,2023,19.4,Crítico
+SDN,2023,19.7,Crítico
 SEN,2023,44.3,Frágil
 SGP,2023,62.5,Intermédio
 SLB,2023,56.8,Moderado
@@ -4121,7 +4121,7 @@ XKX,2023,,
 YEM,2023,23.1,Crítico
 ZAF,2023,63.8,Intermédio
 ZMB,2023,42.4,Crítico
-ZWE,2023,27.2,Crítico
+ZWE,2023,27.7,Crítico
 ABW,2024,77.2,Forte
 AFG,2024,31.6,Frágil
 AGO,2024,34.5,Frágil
@@ -4140,7 +4140,7 @@ BEL,2024,71.6,Intermédio
 BEN,2024,41.3,Intermédio
 BFA,2024,39.9,Frágil
 BGD,2024,46.9,Intermédio
-BGR,2024,76.2,Forte
+BGR,2024,76.7,Forte
 BHR,2024,61.5,Crítico
 BHS,2024,63.4,Intermédio
 BIH,2024,64.7,Moderado
@@ -4174,7 +4174,7 @@ CYP,2024,76.6,Forte
 CZE,2024,83.0,Forte
 DEU,2024,79.8,Forte
 DJI,2024,47.4,Frágil
-DMA,2024,49.7,Crítico
+DMA,2024,49.8,Crítico
 DNK,2024,87.7,Forte
 DOM,2024,66.7,Moderado
 DZA,2024,60.4,Moderado
@@ -4259,7 +4259,7 @@ MNP,2024,,
 MOZ,2024,31.5,Crítico
 MRT,2024,44.6,Intermédio
 MUS,2024,64.1,Intermédio
-MWI,2024,34.7,Crítico
+MWI,2024,35.0,Crítico
 MYS,2024,68.7,Moderado
 NAM,2024,61.5,Intermédio
 NCL,2024,,
@@ -4323,7 +4323,7 @@ TUR,2024,54.3,Frágil
 TUV,2024,65.6,Moderado
 TZA,2024,45.5,Intermédio
 UGA,2024,42.7,Intermédio
-UKR,2024,43.5,Crítico
+UKR,2024,43.9,Crítico
 URY,2024,77.0,Forte
 USA,2024,73.3,Intermédio
 UZB,2024,52.5,Intermédio
@@ -4357,11 +4357,11 @@ BEL,2025,72.3,Moderado
 BEN,2025,42.1,Intermédio
 BFA,2025,49.7,Frágil
 BGD,2025,48.9,Intermédio
-BGR,2025,72.3,Moderado
+BGR,2025,73.7,Moderado
 BHR,2025,60.1,Crítico
 BHS,2025,63.4,Moderado
 BIH,2025,63.2,Moderado
-BLR,2025,52.5,Frágil
+BLR,2025,52.9,Frágil
 BLZ,2025,64.9,Moderado
 BMU,2025,,
 BOL,2025,49.8,Crítico
@@ -4476,7 +4476,7 @@ MNP,2025,,
 MOZ,2025,29.8,Crítico
 MRT,2025,44.0,Intermédio
 MUS,2025,69.2,Moderado
-MWI,2025,36.5,Crítico
+MWI,2025,36.8,Crítico
 MYS,2025,69.2,Moderado
 NAM,2025,58.6,Intermédio
 NCL,2025,,
@@ -4507,11 +4507,11 @@ ROU,2025,62.7,Moderado
 RUS,2025,56.5,Crítico
 RWA,2025,46.2,Intermédio
 SAU,2025,69.6,Moderado
-SDN,2025,23.2,Crítico
+SDN,2025,23.9,Crítico
 SEN,2025,51.5,Frágil
 SGP,2025,68.7,Intermédio
 SLB,2025,60.7,Moderado
-SLE,2025,37.9,Crítico
+SLE,2025,38.2,Crítico
 SLV,2025,53.8,Frágil
 SMR,2025,73.9,Moderado
 SOM,2025,,

@@ -667,6 +667,9 @@ def notas_dados(entrada: dict | None) -> str:
     if entrada.get("grupo_divida") == "uniao_monetaria":
         itens.append("<li><strong>Dívida pública</strong>: avaliada com o critério da união monetária (UEMOA ou "
                      "CEMAC): preocupante a partir de 70% do PIB.</li>")
+    if ev.get("conflito") not in (None, "nenhum") and "última edição" in str(ev.get("nota_conflito", "")):
+        itens.append("<li><strong>Conflito armado</strong>: registado na última base disponível da UCDP (ano anterior) "
+                     "e ainda não confirmado para o ano atual.</li>")
     if ev.get("conflito_externo"):
         itens.append("<li><strong>Conflito armado</strong>: o país participa num conflito fora do seu território "
                      "(UCDP). Não conta como conflito no país.</li>")
@@ -780,7 +783,8 @@ def pagina_metodo(cfg, versao, versao_doc=None) -> str:
 <h1>Como funciona</h1>
 <p class="lead">Em quatro passos, com as mesmas regras para todos os países.</p>
 <ol class="passos">
-<li><strong>Recolher dados públicos.</strong> Cerca de 50 indicadores do Banco Mundial e do FMI, mais as bases de
+<li><strong>Recolher dados públicos.</strong> Cerca de 70 indicadores do Banco Mundial, do FMI e do Our World in Data
+(V-Dem, Freedom House, FAO, OMS, entre outros), mais as bases de
 conflitos armados (Universidade de Uppsala) e de incumprimentos de dívida (Bank of Canada / Bank of England).
 Atualizados todos os meses.</li>
 <li><strong>Dar uma nota a cada indicador.</strong> Cada indicador tem um nível bom e um nível preocupante. Por
@@ -792,8 +796,8 @@ com estes pesos:</li>
 <tbody>{pesos}</tbody></table></div>
 <ol class="passos" start="4">
 <li><strong>Aplicar os alertas graves.</strong> Algumas situações baixam a classe seja qual for a nota: guerra,
-dívida em incumprimento, inflação acima de 25%, reservas abaixo de 2 meses de importações, dívida pública acima do
-nível seguro e a subir, ou pagamento da dívida externa acima de 40% das exportações.</li>
+dívida em incumprimento, inflação acima de 25%, reservas abaixo de 2 meses de importações, forte pressão sobre a
+moeda, dívida pública acima do nível seguro e a subir, ou pagamento da dívida externa acima de 40% das exportações.</li>
 </ol>
 <h2>As classes</h2>
 <div class="tabela"><table><thead><tr><th>Classe</th><th>Nota</th><th>O que quer dizer</th></tr></thead><tbody>

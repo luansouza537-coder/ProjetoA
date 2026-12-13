@@ -99,6 +99,11 @@ ABW:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 AFG:
   2000:
     conflito: guerra
@@ -215,6 +220,11 @@ AFG:
     conflito: baixa_intensidade
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 14.5% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 14.5% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 AGO:
   2000:
     conflito: guerra
@@ -324,6 +334,11 @@ AGO:
     conflito: baixa_intensidade
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 ALB:
   2000:
     conflito: nenhum
@@ -425,6 +440,11 @@ ALB:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 AND:
   2000:
     conflito: nenhum
@@ -523,6 +543,11 @@ AND:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 ARE:
   2000:
     conflito: nenhum
@@ -620,6 +645,11 @@ ARE:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 ARG:
   2000:
@@ -742,6 +772,11 @@ ARG:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 ARM:
   2000:
     conflito: nenhum
@@ -842,6 +877,11 @@ ARM:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 ASM:
   2000:
     conflito: nenhum
@@ -939,6 +979,11 @@ ASM:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 ATG:
   2000:
@@ -1058,6 +1103,11 @@ ATG:
     conflito: nenhum
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 9.1% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 9.1% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 AUS:
   2000:
     conflito: nenhum
@@ -1157,6 +1207,11 @@ AUS:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 AUT:
   2000:
     conflito: nenhum
@@ -1255,6 +1310,11 @@ AUT:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 AZE:
   2000:
     conflito: nenhum
@@ -1352,6 +1412,11 @@ AZE:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 BDI:
   2000:
@@ -1463,6 +1528,11 @@ BDI:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 BEL:
   2000:
     conflito: nenhum
@@ -1560,6 +1630,11 @@ BEL:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 BEN:
   2000:
@@ -1661,6 +1736,11 @@ BEN:
   2025:
     conflito: baixa_intensidade
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 BFA:
   2000:
@@ -1767,6 +1847,11 @@ BFA:
     conflito: guerra
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: guerra
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 BGD:
   2000:
     conflito: nenhum
@@ -1864,6 +1949,11 @@ BGD:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 BGR:
   2000:
@@ -1964,6 +2054,11 @@ BGR:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 BHR:
   2000:
     conflito: nenhum
@@ -2061,6 +2156,11 @@ BHR:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 BHS:
   2000:
@@ -2160,6 +2260,11 @@ BHS:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 BIH:
   2000:
     conflito: nenhum
@@ -2258,6 +2363,11 @@ BIH:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 BLR:
   2000:
@@ -2363,6 +2473,11 @@ BLR:
   2025:
     conflito: nenhum
     default: default
+    nota_default: 'credores privados externos: 5.0% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: 'credores privados externos: 5.0% do PIB; estado de 2024 (última edição BoC–BoE)'
 BLZ:
   2000:
@@ -2471,6 +2586,11 @@ BLZ:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 BMU:
   2000:
     conflito: nenhum
@@ -2568,6 +2688,11 @@ BMU:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 BOL:
   2000:
@@ -2670,6 +2795,11 @@ BOL:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 BRA:
   2000:
     conflito: nenhum
@@ -2770,6 +2900,11 @@ BRA:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 BRB:
   2000:
@@ -2872,6 +3007,11 @@ BRB:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 BRN:
   2000:
     conflito: nenhum
@@ -2969,6 +3109,11 @@ BRN:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 BTN:
   2000:
@@ -3069,6 +3214,11 @@ BTN:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 BWA:
   2000:
     conflito: nenhum
@@ -3166,6 +3316,11 @@ BWA:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 CAF:
   2000:
@@ -3290,6 +3445,11 @@ CAF:
     conflito: baixa_intensidade
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 8.6% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 8.6% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 CAN:
   2000:
     conflito: nenhum
@@ -3387,6 +3547,11 @@ CAN:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 CHE:
   2000:
@@ -3486,6 +3651,11 @@ CHE:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 CHI:
   2000:
     conflito: nenhum
@@ -3583,6 +3753,11 @@ CHI:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 CHL:
   2000:
@@ -3682,6 +3857,11 @@ CHL:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 CHN:
   2000:
     conflito: nenhum
@@ -3779,6 +3959,11 @@ CHN:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 CIV:
   2000:
@@ -3894,6 +4079,11 @@ CIV:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 CMR:
   2000:
     conflito: nenhum
@@ -3999,6 +4189,11 @@ CMR:
   2025:
     conflito: baixa_intensidade
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 COD:
   2000:
@@ -4116,6 +4311,11 @@ COD:
   2025:
     conflito: guerra
     default: nenhum
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 1.3% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: guerra
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: 'A REVER: incumprimento oficial/moeda local de 1.3% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 COG:
   2000:
@@ -4240,6 +4440,11 @@ COG:
     conflito: nenhum
     default: default
     nota_default: 'credores privados externos: 1.3% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 1.3% do PIB; estado de 2024 (última edição BoC–BoE)'
 COL:
   2000:
     conflito: guerra
@@ -4337,6 +4542,11 @@ COL:
   2025:
     conflito: baixa_intensidade
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 COM:
   2000:
@@ -4452,6 +4662,11 @@ COM:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 CPV:
   2000:
     conflito: nenhum
@@ -4559,6 +4774,11 @@ CPV:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 CRI:
   2000:
     conflito: nenhum
@@ -4656,6 +4876,11 @@ CRI:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 CUB:
   2000:
@@ -4780,6 +5005,11 @@ CUB:
     conflito: nenhum
     default: default
     nota_default: 'credores privados externos: 2.8% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 2.8% do PIB; estado de 2024 (última edição BoC–BoE)'
 CUW:
   2000:
     conflito: nenhum
@@ -4880,6 +5110,11 @@ CUW:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 CYM:
   2000:
     conflito: nenhum
@@ -4977,6 +5212,11 @@ CYM:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 CYP:
   2000:
@@ -5077,6 +5317,11 @@ CYP:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 CZE:
   2000:
     conflito: nenhum
@@ -5175,6 +5420,11 @@ CZE:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 DEU:
   2000:
     conflito: nenhum
@@ -5272,6 +5522,11 @@ DEU:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 DJI:
   2000:
@@ -5389,6 +5644,11 @@ DJI:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 19.0% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: 'A REVER: incumprimento oficial/moeda local de 19.0% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 DMA:
   2000:
@@ -5511,6 +5771,11 @@ DMA:
     conflito: nenhum
     default: default
     nota_default: 'credores privados externos: 1.1% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 1.1% do PIB; estado de 2024 (última edição BoC–BoE)'
 DNK:
   2000:
     conflito: nenhum
@@ -5608,6 +5873,11 @@ DNK:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 DOM:
   2000:
@@ -5714,6 +5984,11 @@ DOM:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 DZA:
   2000:
     conflito: baixa_intensidade
@@ -5811,6 +6086,11 @@ DZA:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 ECU:
   2000:
@@ -5916,6 +6196,11 @@ ECU:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 EGY:
   2000:
     conflito: nenhum
@@ -6018,6 +6303,11 @@ EGY:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 ERI:
   2000:
@@ -6132,6 +6422,11 @@ ERI:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 ESP:
   2000:
     conflito: nenhum
@@ -6230,6 +6525,11 @@ ESP:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 EST:
   2000:
     conflito: nenhum
@@ -6327,6 +6627,11 @@ EST:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 ETH:
   2000:
@@ -6441,6 +6746,11 @@ ETH:
     conflito: guerra
     default: default
     nota_default: 'credores privados externos: 2.2% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: guerra
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 2.2% do PIB; estado de 2024 (última edição BoC–BoE)'
 FIN:
   2000:
     conflito: nenhum
@@ -6538,6 +6848,11 @@ FIN:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 FJI:
   2000:
@@ -6638,6 +6953,11 @@ FJI:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 FRA:
   2000:
     conflito: nenhum
@@ -6735,6 +7055,11 @@ FRA:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 FRO:
   2000:
@@ -6834,6 +7159,11 @@ FRO:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 FSM:
   2000:
     conflito: nenhum
@@ -6931,6 +7261,11 @@ FSM:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 GAB:
   2000:
@@ -7043,6 +7378,11 @@ GAB:
     conflito: nenhum
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 1.2% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 1.2% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 GBR:
   2000:
     conflito: nenhum
@@ -7144,6 +7484,12 @@ GBR:
     conflito: nenhum
     conflito_externo: baixa_intensidade
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    conflito_externo: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 GEO:
   2000:
@@ -7249,6 +7595,11 @@ GEO:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 GHA:
   2000:
@@ -7365,6 +7716,11 @@ GHA:
     conflito: nenhum
     default: default
     nota_default: 'credores privados externos: 2.3% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 2.3% do PIB; estado de 2024 (última edição BoC–BoE)'
 GIB:
   2000:
     conflito: nenhum
@@ -7462,6 +7818,11 @@ GIB:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 GIN:
   2000:
@@ -7577,6 +7938,11 @@ GIN:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 GMB:
   2000:
@@ -7695,6 +8061,11 @@ GMB:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 1.5% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: 'A REVER: incumprimento oficial/moeda local de 1.5% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 GNB:
   2000:
@@ -7817,6 +8188,11 @@ GNB:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 GNQ:
   2000:
     conflito: nenhum
@@ -7923,6 +8299,11 @@ GNQ:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 GRC:
   2000:
     conflito: nenhum
@@ -8024,6 +8405,11 @@ GRC:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 GRD:
   2000:
@@ -8148,6 +8534,11 @@ GRD:
     conflito: nenhum
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 2.6% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 2.6% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 GRL:
   2000:
     conflito: nenhum
@@ -8245,6 +8636,11 @@ GRL:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 GTM:
   2000:
@@ -8350,6 +8746,11 @@ GTM:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 GUM:
   2000:
     conflito: nenhum
@@ -8447,6 +8848,11 @@ GUM:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 GUY:
   2000:
@@ -8568,6 +8974,11 @@ GUY:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 HKG:
   2000:
     conflito: nenhum
@@ -8665,6 +9076,11 @@ HKG:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 HND:
   2000:
@@ -8772,6 +9188,11 @@ HND:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 HRV:
   2000:
     conflito: nenhum
@@ -8869,6 +9290,11 @@ HRV:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 HTI:
   2000:
@@ -8986,6 +9412,11 @@ HTI:
     conflito: guerra
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 6.7% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: guerra
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 6.7% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 HUN:
   2000:
     conflito: nenhum
@@ -9083,6 +9514,11 @@ HUN:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 IDN:
   2000:
@@ -9186,6 +9622,11 @@ IDN:
     conflito: baixa_intensidade
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 IMN:
   2000:
     conflito: nenhum
@@ -9284,6 +9725,11 @@ IMN:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 IND:
   2000:
     conflito: guerra
@@ -9381,6 +9827,11 @@ IND:
   2025:
     conflito: baixa_intensidade
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 IRL:
   2000:
@@ -9481,6 +9932,11 @@ IRL:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 IRN:
   2000:
     conflito: baixa_intensidade
@@ -9578,6 +10034,11 @@ IRN:
   2025:
     conflito: guerra
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: guerra
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 IRQ:
   2000:
@@ -9702,6 +10163,11 @@ IRQ:
     conflito: baixa_intensidade
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 15.5% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 15.5% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 ISL:
   2000:
     conflito: nenhum
@@ -9799,6 +10265,11 @@ ISL:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 ISR:
   2000:
@@ -9898,6 +10369,11 @@ ISR:
     conflito: guerra
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: guerra
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 ITA:
   2000:
     conflito: nenhum
@@ -9995,6 +10471,11 @@ ITA:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 JAM:
   2000:
@@ -10109,6 +10590,11 @@ JAM:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 JOR:
   2000:
     conflito: nenhum
@@ -10216,6 +10702,11 @@ JOR:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 JPN:
   2000:
     conflito: nenhum
@@ -10314,6 +10805,11 @@ JPN:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 KAZ:
   2000:
     conflito: nenhum
@@ -10411,6 +10907,11 @@ KAZ:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 KEN:
   2000:
@@ -10513,6 +11014,11 @@ KEN:
   2025:
     conflito: baixa_intensidade
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 KGZ:
   2000:
@@ -10620,6 +11126,11 @@ KGZ:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 KHM:
   2000:
@@ -10744,6 +11255,11 @@ KHM:
     conflito: baixa_intensidade
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 1.4% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 1.4% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 KIR:
   2000:
     conflito: nenhum
@@ -10841,6 +11357,11 @@ KIR:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 KNA:
   2000:
@@ -10951,6 +11472,11 @@ KNA:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 KOR:
   2000:
     conflito: nenhum
@@ -11049,6 +11575,11 @@ KOR:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 KWT:
   2000:
     conflito: nenhum
@@ -11146,6 +11677,11 @@ KWT:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 LAO:
   2000:
@@ -11251,6 +11787,11 @@ LAO:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 LBN:
   2000:
     conflito: nenhum
@@ -11353,6 +11894,11 @@ LBN:
   2025:
     conflito: nenhum
     default: default
+    nota_default: 'credores privados externos: 165.1% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: 'credores privados externos: 165.1% do PIB; estado de 2024 (última edição BoC–BoE)'
 LBR:
   2000:
@@ -11473,6 +12019,11 @@ LBR:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 LBY:
   2000:
     conflito: nenhum
@@ -11580,6 +12131,11 @@ LBY:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 LCA:
   2000:
     conflito: nenhum
@@ -11679,6 +12235,11 @@ LCA:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 LIE:
   2000:
     conflito: nenhum
@@ -11776,6 +12337,11 @@ LIE:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 LKA:
   2000:
@@ -11881,6 +12447,11 @@ LKA:
     conflito: nenhum
     default: default
     nota_default: 'credores privados externos: 15.6% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 15.6% do PIB; estado de 2024 (última edição BoC–BoE)'
 LSO:
   2000:
     conflito: nenhum
@@ -11980,6 +12551,11 @@ LSO:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 LTU:
   2000:
     conflito: nenhum
@@ -12077,6 +12653,11 @@ LTU:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 LUX:
   2000:
@@ -12176,6 +12757,11 @@ LUX:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 LVA:
   2000:
     conflito: nenhum
@@ -12273,6 +12859,11 @@ LVA:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 MAC:
   2000:
@@ -12372,6 +12963,11 @@ MAC:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 MAF:
   2000:
     conflito: nenhum
@@ -12469,6 +13065,11 @@ MAF:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 MAR:
   2000:
@@ -12571,6 +13172,11 @@ MAR:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 MCO:
   2000:
     conflito: nenhum
@@ -12668,6 +13274,11 @@ MCO:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 MDA:
   2000:
@@ -12773,6 +13384,11 @@ MDA:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 MDG:
   2000:
@@ -12889,6 +13505,11 @@ MDG:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 MDV:
   2000:
     conflito: nenhum
@@ -12989,6 +13610,11 @@ MDV:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 MEX:
   2000:
     conflito: nenhum
@@ -13087,6 +13713,11 @@ MEX:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 MHL:
   2000:
     conflito: nenhum
@@ -13184,6 +13815,11 @@ MHL:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 MKD:
   2000:
@@ -13287,6 +13923,11 @@ MKD:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 MLI:
   2000:
@@ -13398,6 +14039,11 @@ MLI:
     conflito: guerra
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: guerra
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 MLT:
   2000:
     conflito: nenhum
@@ -13495,6 +14141,11 @@ MLT:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 MMR:
   2000:
@@ -13616,6 +14267,11 @@ MMR:
     conflito: guerra
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: guerra
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 MNE:
   2000:
     conflito: nenhum
@@ -13715,6 +14371,11 @@ MNE:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 MNG:
   2000:
@@ -13822,6 +14483,11 @@ MNG:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 MNP:
   2000:
     conflito: nenhum
@@ -13919,6 +14585,11 @@ MNP:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 MOZ:
   2000:
@@ -14043,6 +14714,11 @@ MOZ:
     conflito: baixa_intensidade
     default: default
     nota_default: 'credores privados externos: 1.0% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: baixa_intensidade
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 1.0% do PIB; estado de 2024 (última edição BoC–BoE)'
 MRT:
   2000:
     conflito: nenhum
@@ -14166,6 +14842,11 @@ MRT:
     conflito: nenhum
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 3.0% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 3.0% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 MUS:
   2000:
     conflito: nenhum
@@ -14263,6 +14944,11 @@ MUS:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 MWI:
   2000:
@@ -14372,6 +15058,11 @@ MWI:
     conflito: nenhum
     default: default
     nota_default: 'credores privados externos: 6.3% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 6.3% do PIB; estado de 2024 (última edição BoC–BoE)'
 MYS:
   2000:
     conflito: nenhum
@@ -14469,6 +15160,11 @@ MYS:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 NAM:
   2000:
@@ -14568,6 +15264,11 @@ NAM:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 NCL:
   2000:
     conflito: nenhum
@@ -14665,6 +15366,11 @@ NCL:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 NER:
   2000:
@@ -14783,6 +15489,11 @@ NER:
     conflito: baixa_intensidade
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 NGA:
   2000:
     conflito: nenhum
@@ -14887,6 +15598,11 @@ NGA:
   2025:
     conflito: guerra
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: guerra
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 NIC:
   2000:
@@ -15011,6 +15727,11 @@ NIC:
     conflito: nenhum
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 6.2% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 6.2% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 NLD:
   2000:
     conflito: nenhum
@@ -15108,6 +15829,11 @@ NLD:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 NOR:
   2000:
@@ -15207,6 +15933,11 @@ NOR:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 NPL:
   2000:
     conflito: baixa_intensidade
@@ -15304,6 +16035,11 @@ NPL:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 NRU:
   2000:
@@ -15425,6 +16161,11 @@ NRU:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 NZL:
   2000:
     conflito: nenhum
@@ -15523,6 +16264,11 @@ NZL:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 OMN:
   2000:
     conflito: nenhum
@@ -15620,6 +16366,11 @@ OMN:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 PAK:
   2000:
@@ -15723,6 +16474,11 @@ PAK:
     conflito: guerra
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 4.9% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: guerra
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 4.9% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 PAN:
   2000:
     conflito: nenhum
@@ -15825,6 +16581,11 @@ PAN:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 PER:
   2000:
@@ -15932,6 +16693,11 @@ PER:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 PHL:
   2000:
     conflito: guerra
@@ -16029,6 +16795,11 @@ PHL:
   2025:
     conflito: baixa_intensidade
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 PLW:
   2000:
@@ -16128,6 +16899,11 @@ PLW:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 PNG:
   2000:
     conflito: nenhum
@@ -16226,6 +17002,11 @@ PNG:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 POL:
   2000:
     conflito: nenhum
@@ -16323,6 +17104,11 @@ POL:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 PRI:
   2000:
@@ -16430,6 +17216,11 @@ PRI:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 PRK:
   2000:
     conflito: nenhum
@@ -16527,6 +17318,11 @@ PRK:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 PRT:
   2000:
@@ -16626,6 +17422,11 @@ PRT:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 PRY:
   2000:
@@ -16729,6 +17530,11 @@ PRY:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 PSE:
   2000:
     conflito: nenhum
@@ -16826,6 +17632,11 @@ PSE:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 PYF:
   2000:
@@ -16925,6 +17736,11 @@ PYF:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 QAT:
   2000:
     conflito: nenhum
@@ -17023,6 +17839,11 @@ QAT:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 ROU:
   2000:
     conflito: nenhum
@@ -17120,6 +17941,11 @@ ROU:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 RUS:
   2000:
@@ -17227,6 +18053,11 @@ RUS:
     conflito: guerra
     default: default
     nota_default: 'credores privados externos: 2.3% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: guerra
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 2.3% do PIB; estado de 2024 (última edição BoC–BoE)'
 RWA:
   2000:
     conflito: baixa_intensidade
@@ -17333,6 +18164,11 @@ RWA:
     conflito: baixa_intensidade
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 SAU:
   2000:
     conflito: nenhum
@@ -17430,6 +18266,11 @@ SAU:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 SDN:
   2000:
@@ -17554,6 +18395,11 @@ SDN:
     conflito: guerra
     default: default
     nota_default: 'credores privados externos: 11.5% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: guerra
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 11.5% do PIB; estado de 2024 (última edição BoC–BoE)'
 SEN:
   2000:
     conflito: baixa_intensidade
@@ -17656,6 +18502,11 @@ SEN:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 SGP:
   2000:
     conflito: nenhum
@@ -17753,6 +18604,11 @@ SGP:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 SLB:
   2000:
@@ -17863,6 +18719,11 @@ SLB:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 SLE:
   2000:
@@ -17987,6 +18848,11 @@ SLE:
     conflito: nenhum
     default: default
     nota_default: 'credores privados externos: 3.3% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 3.3% do PIB; estado de 2024 (última edição BoC–BoE)'
 SLV:
   2000:
     conflito: nenhum
@@ -18088,6 +18954,11 @@ SLV:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 SMR:
   2000:
     conflito: nenhum
@@ -18185,6 +19056,11 @@ SMR:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 SOM:
   2000:
@@ -18308,6 +19184,11 @@ SOM:
     conflito: guerra
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: guerra
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 SRB:
   2000:
     conflito: nenhum
@@ -18415,6 +19296,11 @@ SRB:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 SSD:
   2000:
     conflito: nenhum
@@ -18520,6 +19406,11 @@ SSD:
   2025:
     conflito: baixa_intensidade
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 STP:
   2000:
@@ -18644,6 +19535,11 @@ STP:
     conflito: nenhum
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 13.5% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 13.5% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 SUR:
   2000:
     conflito: nenhum
@@ -18758,6 +19654,11 @@ SUR:
     conflito: nenhum
     default: default
     nota_default: 'credores privados externos: 2.0% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 2.0% do PIB; estado de 2024 (última edição BoC–BoE)'
 SVK:
   2000:
     conflito: nenhum
@@ -18855,6 +19756,11 @@ SVK:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 SVN:
   2000:
@@ -18955,6 +19861,11 @@ SVN:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 SWE:
   2000:
     conflito: nenhum
@@ -19052,6 +19963,11 @@ SWE:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 SWZ:
   2000:
@@ -19151,6 +20067,11 @@ SWZ:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 SXM:
   2000:
     conflito: nenhum
@@ -19249,6 +20170,11 @@ SXM:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 SYC:
   2000:
@@ -19362,6 +20288,11 @@ SYC:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 SYR:
   2000:
@@ -19478,6 +20409,11 @@ SYR:
     conflito: baixa_intensidade
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 17.7% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 17.7% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 TCA:
   2000:
     conflito: nenhum
@@ -19575,6 +20511,11 @@ TCA:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 TCD:
   2000:
@@ -19687,6 +20628,11 @@ TCD:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 TGO:
   2000:
     conflito: nenhum
@@ -19797,6 +20743,11 @@ TGO:
     conflito: baixa_intensidade
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 THA:
   2000:
     conflito: nenhum
@@ -19894,6 +20845,11 @@ THA:
   2025:
     conflito: baixa_intensidade
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 TJK:
   2000:
@@ -20002,6 +20958,11 @@ TJK:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 TKM:
   2000:
     conflito: nenhum
@@ -20103,6 +21064,11 @@ TKM:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 TLS:
   2000:
     conflito: nenhum
@@ -20200,6 +21166,11 @@ TLS:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 TON:
   2000:
@@ -20303,6 +21274,11 @@ TON:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 TTO:
   2000:
     conflito: nenhum
@@ -20400,6 +21376,11 @@ TTO:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 TUN:
   2000:
@@ -20499,6 +21480,11 @@ TUN:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 TUR:
   2000:
     conflito: baixa_intensidade
@@ -20597,6 +21583,11 @@ TUR:
     conflito: baixa_intensidade
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 TUV:
   2000:
     conflito: nenhum
@@ -20694,6 +21685,11 @@ TUV:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 TZA:
   2000:
@@ -20818,6 +21814,11 @@ TZA:
     conflito: nenhum
     default: nenhum
     nota_default: 'A REVER: incumprimento oficial/moeda local de 1.8% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'A REVER: incumprimento oficial/moeda local de 1.8% do PIB (BoC–BoE); sem veto automático; estado de 2024 (última edição BoC–BoE)'
 UGA:
   2000:
     conflito: baixa_intensidade
@@ -20922,6 +21923,11 @@ UGA:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 UKR:
   2000:
@@ -21030,6 +22036,11 @@ UKR:
     conflito: guerra
     default: default
     nota_default: 'credores privados externos: 14.8% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: guerra
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 14.8% do PIB; estado de 2024 (última edição BoC–BoE)'
 URY:
   2000:
     conflito: nenhum
@@ -21128,6 +22139,11 @@ URY:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 USA:
   2000:
@@ -21231,6 +22247,12 @@ USA:
     conflito_externo: baixa_intensidade
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    conflito_externo: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 UZB:
   2000:
     conflito: baixa_intensidade
@@ -21329,6 +22351,11 @@ UZB:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 VCT:
   2000:
@@ -21435,6 +22462,11 @@ VCT:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 VEN:
   2000:
@@ -21545,6 +22577,11 @@ VEN:
     conflito: nenhum
     default: default
     nota_default: 'credores privados externos: 57.7% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 57.7% do PIB; estado de 2024 (última edição BoC–BoE)'
 VGB:
   2000:
     conflito: nenhum
@@ -21643,6 +22680,11 @@ VGB:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 VIR:
   2000:
     conflito: nenhum
@@ -21740,6 +22782,11 @@ VIR:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 VNM:
   2000:
@@ -21845,6 +22892,11 @@ VNM:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 VUT:
   2000:
     conflito: nenhum
@@ -21945,6 +22997,11 @@ VUT:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 WSM:
   2000:
@@ -22048,6 +23105,11 @@ WSM:
     conflito: nenhum
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 XKX:
   2000:
     conflito: nenhum
@@ -22145,6 +23207,11 @@ XKX:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 YEM:
   2000:
@@ -22263,6 +23330,11 @@ YEM:
     conflito: baixa_intensidade
     default: nenhum
     nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: baixa_intensidade
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: estado de 2024 (última edição BoC–BoE)
 ZAF:
   2000:
     conflito: nenhum
@@ -22360,6 +23432,11 @@ ZAF:
   2025:
     conflito: nenhum
     default: nenhum
+    nota_default: estado de 2024 (última edição BoC–BoE)
+  2026:
+    conflito: nenhum
+    default: nenhum
+    nota_conflito: estado de 2025 (última edição UCDP)
     nota_default: estado de 2024 (última edição BoC–BoE)
 ZMB:
   2000:
@@ -22484,6 +23561,11 @@ ZMB:
     conflito: nenhum
     default: default
     nota_default: 'credores privados externos: 14.2% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 14.2% do PIB; estado de 2024 (última edição BoC–BoE)'
 ZWE:
   2000:
     conflito: nenhum
@@ -22607,3 +23689,12 @@ ZWE:
     conflito: nenhum
     default: default
     nota_default: 'credores privados externos: 9.9% do PIB; estado de 2024 (última edição BoC–BoE)'
+  2026:
+    conflito: nenhum
+    default: default
+    nota_conflito: estado de 2025 (última edição UCDP)
+    nota_default: 'credores privados externos: 9.9% do PIB; estado de 2024 (última edição BoC–BoE)'
+_cobertura:
+  bancarias_ate: 2017
+  conflitos_ate: 2025
+  defaults_ate: 2024

@@ -23,7 +23,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `dados/correcoes.yaml` | Correções manuais aos dados das fontes (anular, substituir ou assinalar), com o motivo |
 | `dados/validacao_revista.yaml` | Anomalias da validação automática já revistas à mão |
 | `pipeline/validacao.yaml` | Regras da validação automática (limites, quebras de série, cruzamento de fontes) |
-| `tests/` | 88 testes (motor, pipeline, correções da auditoria e da revisão de dados, países âncora sintéticos) |
+| `tests/` | 95 testes (motor, pipeline, correções da auditoria e da revisão de dados, mudança de ano, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
 
 ## Instalação
@@ -74,6 +74,12 @@ Limites atuais:
 - Controlo territorial e capacidade do Estado (funcional / não funcional) não são automáticos: declare-os em `dados/eventos.yaml`.
 - Perfis (P1–P3) e acesso a mercado vêm de listas em `pipeline/fontes.yaml` (revistas em dezembro de 2026; um teste garante que as uniões monetárias estão no P2). A dívida predominantemente em moeda estrangeira ainda não é detetada automaticamente: declare-a em `dados/eventos.yaml`.
 - Antes de publicar, `python -m pipeline validar` tem de passar (a atualização mensal para se não passar). Erros comprovados das fontes vão para `dados/correcoes.yaml`; valores estranhos mas reais vão para `dados/validacao_revista.yaml`. Ver `docs/revisao_dados_2025.md`.
+
+## Manutenção anual
+
+- **Edições novas das bases de eventos.** A base de defaults (BoC–BoE, edição 2025, cobre 2024) e a de conflitos (UCDP/PRIO 26.1, cobre 2025) saem uma vez por ano. Quando sair a edição nova, atualizar `URL_BOC`, o nome da folha e `URL_UCDP` em `pipeline/eventos.py`. A validação avisa em «Fontes desatualizadas» quando a última edição tem mais de um ano de atraso.
+- **Anos sem edição nova.** Repete-se o último estado conhecido, e as declarações de `dados/eventos.yaml` continuam válidas («declaração de AAAA, mantida até haver dados novos»). A validação lista-os em «Eventos por confirmar».
+- **Anos-limite.** Os dados descarregam-se até ao ano atual e os valores do FMI desse ano em diante contam como Projeção: os limites acompanham a data (`carregar_fontes` em `pipeline/__main__.py`).
 
 ## Base de eventos
 

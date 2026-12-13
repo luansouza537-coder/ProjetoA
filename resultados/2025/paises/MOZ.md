@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | A Atividade e Transformação Produtiva | 9,0% | 2,5 | ×1,00 — estável (-0,1 pontos) | 2,5 | 75% | `░░░░░░░░░░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 52,5 | ×1,00 — estável (-2,0 pontos) | 52,5 | 74% | `██████████░░░░░░░░░░` |
 | C Fiscal | 13,0% | 50,0 | ×0,95 — deteriorando (-7,1 pontos) | 47,5 | 85% | `█████████░░░░░░░░░░░` |
-| D Setor Externo | 16,0% | 36,1 | ×1,05 — melhorando (+7,7 pontos) | 37,9 | 100% | `████████░░░░░░░░░░░░` |
+| D Setor Externo | 16,0% | 36,1 | ×1,05 — melhorando (+10,1 pontos) | 37,9 | 100% | `████████░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 25,4 | ×1,00 — estável (-2,6 pontos) | 25,4 | 76% | `█████░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 4,0 | ×1,00 — estável (+4,2 pontos) | 4,0 | 60% | `█░░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |

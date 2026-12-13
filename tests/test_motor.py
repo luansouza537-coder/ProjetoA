@@ -406,8 +406,10 @@ def test_v72_servico_da_divida_com_nota_minima_em_default():
     p = copy.deepcopy(BASE)
     assert _folha(analisar(p, v72), "servico_divida").score > 0
     p["eventos"]["default"] = "default"
-    f = _folha(analisar(p, v72), "servico_divida")
+    r = analisar(p, v72)
+    f = _folha(r, "servico_divida")
     assert f.score == 0 and "incumprimento" in f.motivo
+    assert f.score_5a in (None, 0)                     # a nota mínima não conta como deterioração na trajetória
 
 
 def test_v72_grupo_da_uniao_monetaria_e_alerta_bancario_nao_muda_classe():

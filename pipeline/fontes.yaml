@@ -128,6 +128,7 @@ perfis:
        CMR, CAF, TCD, COG, GNQ, GAB,                    # CEMAC (franco CFA da África Central)
        ATG, DMA, GRD, KNA, LCA, VCT,                    # ECCU (dólar das Caraíbas Orientais)
        AND, MCO, SMR, MAF,                              # euro
+       BGR,                                             # conselho monetário desde 1997; euro desde 2026
        LIE,                                             # franco suíço
        KIR, TUV, NRU,                                   # dólar australiano
        TCA, VGB, PRI, GUM, ASM, VIR, MNP,               # dólar americano

@@ -29,8 +29,19 @@ CACHE = RAIZ / "cache"
 CONFIG_PADRAO = "v7.2.yaml"          # versão oficial do método usada por omissão
 
 
-def _carregar(forcar=False):
+def carregar_fontes() -> dict:
+    """pipeline/fontes.yaml com os anos-limite atualizados pela data de hoje (não ficam presos a um ano fixo):
+    descarrega até ao ano atual e trata como Projeção os valores do FMI do ano atual em diante."""
+    import datetime as dt
     fontes = yaml.safe_load((RAIZ / "pipeline" / "fontes.yaml").read_text(encoding="utf-8"))
+    hoje = dt.date.today().year
+    fontes["anos"] = [fontes["anos"][0], max(int(fontes["anos"][1]), hoje)]
+    fontes["projecao_desde"] = max(int(fontes["projecao_desde"]), hoje)
+    return fontes
+
+
+def _carregar(forcar=False):
+    fontes = carregar_fontes()
     anos = tuple(fontes["anos"])
     paises = baixar_paises(CACHE, forcar)
     brutos = {}
@@ -111,11 +122,8 @@ def carregar_eventos() -> dict:
     """Eventos automáticos (dados/eventos_auto.yaml) com as declarações manuais (dados/eventos.yaml) por cima."""
     def ler(f):
         return (yaml.safe_load(f.read_text(encoding="utf-8")) or {}) if f.exists() else {}
-    auto, manual = ler(RAIZ / "dados" / "eventos_auto.yaml"), ler(RAIZ / "dados" / "eventos.yaml")
-    for iso, anos in manual.items():
-        for ano, ev in (anos or {}).items():
-            auto.setdefault(iso, {}).setdefault(int(ano), {}).update(ev or {})
-    return auto
+    from .eventos import juntar_eventos
+    return juntar_eventos(ler(RAIZ / "dados" / "eventos_auto.yaml"), ler(RAIZ / "dados" / "eventos.yaml"))
 
 
 def gerar_eventos(forcar: bool):
@@ -126,8 +134,9 @@ def gerar_eventos(forcar: bool):
            "# Correções e casos de controlo territorial vão para dados/eventos.yaml, que tem prioridade.\n"
            f"# Cobertura: defaults até {base['cobertura']['defaults_ate']} (BoC–BoE), conflitos até "
            f"{base['cobertura']['conflitos_ate']} (UCDP 26.1), crises bancárias até 2017 (Laeven–Valencia).\n")
+    eventos = {"_cobertura": base["cobertura"], **base["eventos"]}    # lido pela validação (fontes desatualizadas)
     (RAIZ / "dados" / "eventos_auto.yaml").write_text(
-        cab + yaml.safe_dump(base["eventos"], allow_unicode=True, sort_keys=True, width=200), encoding="utf-8")
+        cab + yaml.safe_dump(eventos, allow_unicode=True, sort_keys=True, width=200), encoding="utf-8")
     (RAIZ / "resultados").mkdir(exist_ok=True)
     nomes = {p["iso3"]: p["nome"] for p in paises}
     with open(RAIZ / "resultados" / "crises.csv", "w", newline="", encoding="utf-8") as f:

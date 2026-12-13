@@ -3,10 +3,10 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 52,5/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 52,9/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 44,0 · máximo 60,8 (informativos)
+- Limites extremos: mínimo 44,3 · máximo 61,2 (informativos)
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | A Atividade e Transformação Produtiva | 9,0% | 65,1 | ×1,05 — melhorando (+8,2 pontos) | 68,3 | 95% | `██████████████░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 90,2 | ×1,00 — série de 5 anos em 4/9 indicadores — ×1,00 declarado | 90,2 | 65% | `██████████████████░░` |
 | C Fiscal | 13,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 83% | `████████████████████` |
-| D Setor Externo | 16,0% | 43,5 | ×0,95 — deteriorando (-15,6 pontos) | 41,3 | 91% | `████████░░░░░░░░░░░░` |
+| D Setor Externo | 16,0% | 43,5 | ×1,00 — estável (-1,3 pontos) | 43,5 | 91% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 88,5 | ×0,95 — deteriorando (-6,8 pontos) | 84,1 | 75% | `█████████████████░░░` |
 | F1 Capacidade Estatal | 7,0% | 62,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 62,5 | 60% | `████████████░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 4,0 | ×0,95 — deteriorando (-9,9 pontos) | 3,8 | 100% | `█░░░░░░░░░░░░░░░░░░░` |

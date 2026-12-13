@@ -13,7 +13,7 @@ AUC = probabilidade de um país-ano sem crise ter score mais alto do que um com 
 | Crise nos 3 anos seguintes | Anos *t* | Obs. | Com crise | Taxa base | AUC do score | IC 95% |
 |---|---|---|---|---|---|---|
 | Default soberano | 2005–2021 | 2884 | 111 | 3,8% | **0,73** | 0,68–0,79 |
-| Crise cambial | 2005–2021 | 3128 | 143 | 4,6% | **0,72** | 0,67–0,76 |
+| Crise cambial | 2005–2021 | 3128 | 143 | 4,6% | **0,71** | 0,67–0,76 |
 | Default ou cambial | 2005–2021 | 2777 | 188 | 6,8% | **0,72** | 0,67–0,76 |
 | Crise bancária | 2005–2014 | 1847 | 85 | 4,6% | **0,25** | 0,21–0,29 |
 
@@ -31,8 +31,8 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 
 | Classe | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|
-| Forte | 0,0% (0/515) | 0,8% (4/529) | 0,6% (3/515) | 15,1% (41/272) |
-| Moderado | 2,6% (28/1072) | 2,9% (32/1113) | 5,4% (57/1059) | 5,0% (33/664) |
+| Forte | 0,0% (0/514) | 0,8% (4/528) | 0,6% (3/514) | 15,1% (41/272) |
+| Moderado | 2,6% (28/1073) | 2,9% (32/1114) | 5,4% (57/1060) | 5,0% (33/664) |
 | Intermédio | 3,6% (31/856) | 3,8% (35/933) | 6,1% (50/816) | 1,3% (8/614) |
 | Frágil | 9,8% (37/378) | 10,9% (51/466) | 17,4% (59/340) | 1,2% (3/259) |
 | Crítico | 23,8% (15/63) | 24,1% (21/87) | 40,4% (19/47) | 0,0% (0/38) |
@@ -40,7 +40,7 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 - **Default soberano:** os países Frágeis/Críticos tiveram 6,7 vezes mais crises do que os Fortes/Moderados (11,8% contra 1,8%).
 - **Crise cambial:** os países Frágeis/Críticos tiveram 5,9 vezes mais crises do que os Fortes/Moderados (13,0% contra 2,2%).
 
-### Vetos macro: taxa de crise quando acionados
+### Vetos macro e alertas: taxa de crise quando acionados
 
 | Veto | País-anos acionado | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|---|
@@ -66,7 +66,7 @@ AUC de cada bloco sozinho (só país-anos com o bloco calculado). Um bloco perto
 | F2 | 0,70 | 0,74 | 0,73 | 0,27 |
 | G | 0,48 | 0,41 | 0,44 | 0,75 |
 | H | 0,60 | 0,67 | 0,64 | 0,19 |
-| Fit share | 0,47 | 0,48 | 0,47 | 0,39 |
+| Fit share | 0,47 | 0,48 | 0,48 | 0,39 |
 
 ## 4. Por grupo de rendimento (default ou cambial)
 

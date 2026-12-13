@@ -225,8 +225,9 @@ def aplicar_correcoes(finais: dict, correcoes: list[dict]) -> dict:
 def calcular_finais(fontes: dict, brutos: dict, isos: set[str], correcoes: list[dict] | None = None) -> dict:
     """Séries finais de todos os indicadores, com as correções manuais aplicadas."""
     finais = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in fontes["indicadores"].items()}
+    aplicar_correcoes(finais, correcoes or [])
     finais[CHAVE_QUOTA_FX] = quota_divida_externa(fontes, brutos, finais.get("divida_publica") or {})
-    return aplicar_correcoes(finais, correcoes or [])
+    return finais
 
 
 CHAVE_QUOTA_FX = "__quota_divida_externa__"
@@ -292,7 +293,7 @@ def _descricao_fonte(spec: dict) -> tuple[str, str]:
         nome = "Banco Mundial WGI" if s.get("source") == 3 else spec.get("nome_fonte") or NOMES_FONTE[s["fonte"]]
         partes.append(f"{nome} ({s['codigo']})")
         urls.append(f"https://ourworldindata.org/grapher/{s['codigo']}" if s["fonte"] == "owid"
-                    else url_serie(s, (2000, 2026)))
+                    else url_serie(s, (2000, dt.date.today().year)))
     return "; ".join(partes), urls[0]
 
 

@@ -56,12 +56,17 @@ def relatorio(raiz: pathlib.Path, ano: int, cfg: dict) -> str:
         linhas_pais.append((nomes.get(iso, iso), iso, proprios, r["fit_share"], len(com), insuf))
         if insuf:
             faltam = [b for b in blocos if b not in com]
-            motivo = f"só {len(com)} blocos com ≥ 50% dos dados (mínimo {cm['blocos']})"
+            partes = []
+            if len(com) < cm["blocos"]:
+                partes.append(f"só {len(com)} blocos com ≥ 50% dos dados (mínimo {cm['blocos']})")
+            if r["fit_share"] < cfg["fit_share"]["limiar_condicional"]:
+                partes.append(f"fit share de {r['fit_share']:.0f}% (mínimo {cfg['fit_share']['limiar_condicional']}%)")
+            motivo = "; ".join(partes)
             if not set(com) & set(cm["pelo_menos_um_de"]):
                 motivo += f"; nenhum de {', '.join(cm['pelo_menos_um_de'])}"
             if cm.get("pelo_menos_um_macro") and not set(com) & set(cm["pelo_menos_um_macro"]):
                 motivo += f"; nenhum bloco macro ({', '.join(cm['pelo_menos_um_macro'])})"
-            sem.append((nomes.get(iso, iso), proprios, motivo, ", ".join(faltam)))
+            sem.append((nomes.get(iso, iso), proprios, motivo.lstrip("; "), ", ".join(faltam)))
 
     ok = [l for l in linhas_pais if not l[5]]
     sem_fonte = peso_sem_fonte(cfg, fontes)

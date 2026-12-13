@@ -300,3 +300,46 @@ def test_v72_divida_fx_automatica_e_excecoes():
     ents2 = [dict(ents[0], divida_predominante_fx=False)]
     aplicar_regras_divida(metas[:1], ents2, finais, FONTES, {"GEO": {2025: {"divida_predominante_fx": False}}}, v72)
     assert ents2[0]["divida_predominante_fx"] is False      # declaração manual tem prioridade
+
+
+# ---------------------------------------------------------------- mudança de ano (revisão de bugs de dez. 2026)
+
+def test_declaracao_manual_mantem_se_enquanto_a_fonte_nao_tem_edicao_nova():
+    from pipeline.eventos import juntar_eventos
+    auto = {"GHA": {2025: {"default": "default", "nota_default": "estado de 2024 (última edição BoC–BoE)"},
+                    2026: {"default": "default", "nota_default": "estado de 2024 (última edição BoC–BoE)",
+                           "conflito": "nenhum", "nota_conflito": "estado de 2025 (última edição UCDP)"}},
+            "BRA": {2026: {"default": "nenhum", "nota_default": "estado de 2024 (última edição BoC–BoE)"}}}
+    manual = {"GHA": {2025: {"default": "nenhum", "nota_default": "revisto: reestruturação concluída"}}}
+    e = juntar_eventos(auto, manual)
+    assert e["GHA"][2025]["default"] == "nenhum"
+    assert e["GHA"][2026]["default"] == "nenhum" and "declaração de 2025" in e["GHA"][2026]["nota_default"]
+    assert e["GHA"][2026]["conflito"] == "nenhum" and e["BRA"][2026]["default"] == "nenhum"
+    # com uma edição nova da fonte (nota sem «última edição»), vale o dado automático
+    auto2 = {"GHA": {2026: {"default": "default", "nota_default": "credores privados externos: 2% do PIB"}}}
+    assert juntar_eventos(auto2, manual)["GHA"][2026]["default"] == "default"
+
+
+def test_base_de_eventos_cobre_o_ano_atual_para_todos_os_paises():
+    """Sem isto, na atualização de janeiro todos os países ficavam «eventos de veto por declarar»."""
+    import datetime as dt
+    eventos = yaml.safe_load((RAIZ / "dados" / "eventos_auto.yaml").read_text(encoding="utf-8"))
+    ano = dt.date.today().year - 1           # o ano que a atualização automática avalia
+    paises = [k for k in eventos if not str(k).startswith("_")]
+    assert paises and all({"conflito", "default"} <= set((eventos[i].get(ano) or {})) for i in paises)
+
+
+def test_anos_limite_acompanham_a_data_de_hoje():
+    import datetime as dt
+    from pipeline.__main__ import carregar_fontes
+    f = carregar_fontes()
+    assert f["anos"][1] >= dt.date.today().year and f["projecao_desde"] >= dt.date.today().year
+
+
+def test_validacao_avisa_fonte_de_eventos_desatualizada():
+    from pipeline.validar import eventos_por_confirmar, fontes_desatualizadas
+    ev = {"_cobertura": {"defaults_ate": 2024, "conflitos_ate": 2025},
+          "UKR": {2026: {"conflito": "guerra", "nota_conflito": "estado de 2025 (última edição UCDP)",
+                         "default": "default", "nota_default": "confirmado: x (declaração de 2025, mantida até haver dados novos)"}}}
+    assert len(fontes_desatualizadas(ev, 2026)) == 1 and not fontes_desatualizadas(ev, 2025)
+    assert {a["indicador"] for a in eventos_por_confirmar(ev, 2026)} == {"conflito", "default"}

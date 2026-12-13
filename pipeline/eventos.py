@@ -23,6 +23,7 @@ Regras de tradução para os vetos do método (provisórias, a rever pelo autor)
 from __future__ import annotations
 
 import csv
+import datetime as dt
 import io
 import pathlib
 import urllib.request
@@ -197,7 +198,8 @@ def crises_bancarias(csv_path: pathlib.Path) -> dict:
 
 # Ano de entrada no euro: a série PA.NUS.FCRF muda de unidade (moeda nacional → euro) e cria
 # um falso salto de «depreciação» (Chipre e Malta 2008, Letónia 2014).
-ADESAO_EURO = {"SVN": 2007, "CYP": 2008, "MLT": 2008, "SVK": 2009, "EST": 2011, "LVA": 2014, "LTU": 2015, "HRV": 2023}
+ADESAO_EURO = {"SVN": 2007, "CYP": 2008, "MLT": 2008, "SVK": 2009, "EST": 2011, "LVA": 2014, "LTU": 2015, "HRV": 2023,
+               "BGR": 2026}
 
 
 def crises_cambiais(cambio: dict) -> dict:
@@ -213,8 +215,11 @@ def crises_cambiais(cambio: dict) -> dict:
 
 # ---------------------------------------------------------------- base consolidada
 
-def construir(raiz: pathlib.Path, cache: pathlib.Path, paises: list[dict], baixar_serie, anos=(2000, 2026),
+def construir(raiz: pathlib.Path, cache: pathlib.Path, paises: list[dict], baixar_serie, anos=None,
               forcar=False) -> dict:
+    """Base de eventos até ao ano atual, inclusive. Nos anos depois da última edição de cada fonte repete-se o
+    último estado conhecido, com uma nota «estado de AAAA (última edição …)» para o analista confirmar."""
+    anos = anos or (2000, dt.date.today().year)
     nomes_wb = {p["nome"].lower(): p["iso3"] for p in paises}
     isos = {p["iso3"] for p in paises}
     boc = baixar(URL_BOC, cache / "eventos" / "boc-boe-2025.xlsx", forcar)
@@ -231,7 +236,7 @@ def construir(raiz: pathlib.Path, cache: pathlib.Path, paises: list[dict], baixa
 
     eventos, crises = {}, []
     for iso in sorted(isos):
-        for ano in range(max(anos[0], 2000), anos[1]):
+        for ano in range(max(anos[0], 2000), anos[1] + 1):
             e = {}
             # default: usa o último ano da edição BoC para os anos seguintes, declarado na nota
             ano_boc = min(ano, ultimo_boc)
@@ -244,15 +249,17 @@ def construir(raiz: pathlib.Path, cache: pathlib.Path, paises: list[dict], baixa
                 notas.append(f"estado de {ultimo_boc} (última edição BoC–BoE)")
             if notas:
                 e["nota_default"] = "; ".join(notas)
-            if ano <= ultimo_ucdp:
-                e["conflito"] = conflitos.get(iso, {}).get(ano, "nenhum")
-                if ano in externos.get(iso, {}):
-                    e["conflito_externo"] = externos[iso][ano]
+            ano_ucdp = min(ano, ultimo_ucdp)
+            e["conflito"] = conflitos.get(iso, {}).get(ano_ucdp, "nenhum")
+            if ano_ucdp in externos.get(iso, {}):
+                e["conflito_externo"] = externos[iso][ano_ucdp]
+            if ano > ultimo_ucdp:
+                e["nota_conflito"] = f"estado de {ultimo_ucdp} (última edição UCDP)"
             if ano <= 2017:
                 e["crise_bancaria"] = ano in bancarias.get(iso, set())
             eventos.setdefault(iso, {})[ano] = e
             if anos[0] < ano <= ultimo_boc and nova_crise_default(   # o 1.º ano é censurado à esquerda
-                    cred, defaults.get(iso, {}).get(ano - 1, {}), y.get(ano) or y.get(ano - 1), y.get(ano - 1) or y.get(ano - 2)):
+                    cred, defaults.get(iso, {}).get(ano - 1, {}), pib_recente(y, ano), pib_recente(y, ano - 1)):
                 # episódio novo: não conta agravamentos a menos de 3 anos do último início registado
                 if not any(c[0] == iso and c[2] == "default" and ano - c[1] < 3 for c in crises):
                     crises.append((iso, ano, "default"))
@@ -262,3 +269,34 @@ def construir(raiz: pathlib.Path, cache: pathlib.Path, paises: list[dict], baixa
                 crises.append((iso, ano, "cambial"))
     return {"eventos": eventos, "crises": crises, "sem_correspondencia": {"boc": sem_boc, "ucdp": sem_ucdp},
             "cobertura": {"defaults_ate": ultimo_boc, "conflitos_ate": ultimo_ucdp, "bancarias_ate": 2017}}
+
+
+# ---------------------------------------------------------------- declarações manuais
+
+# Famílias de eventos que uma declaração manual pode prolongar: (chave do evento, chave da nota)
+FAMILIAS = (("default", "nota_default"), ("conflito", "nota_conflito"))
+
+
+def juntar_eventos(auto: dict, manual: dict) -> dict:
+    """Eventos automáticos com as declarações manuais por cima.
+
+    A declaração de um ano vale para esse ano e, enquanto a fonte automática não tiver uma edição nova, também
+    para os anos seguintes (o automático repete o último estado conhecido, com «última edição» na nota). Sem isto,
+    um default resolvido e declarado em 2025 voltava a aparecer em 2026."""
+    for iso, anos in manual.items():
+        for ano, ev in (anos or {}).items():
+            auto.setdefault(iso, {}).setdefault(int(ano), {}).update(ev or {})
+    for iso, anos in manual.items():
+        declarados = sorted(int(a) for a in (anos or {}))
+        for ano, ev in (auto.get(iso) or {}).items():
+            if not isinstance(ano, int) or ano in declarados:
+                continue
+            for chave, nota in FAMILIAS:
+                if "última edição" not in str(ev.get(nota, "")):
+                    continue
+                anteriores = [a for a in declarados if a < ano and chave in (manual[iso].get(a) or manual[iso].get(str(a)) or {})]
+                if anteriores:
+                    d = manual[iso].get(anteriores[-1]) or manual[iso].get(str(anteriores[-1]))
+                    ev[chave] = d[chave]
+                    ev[nota] = f"{d.get(nota) or 'declarado'} (declaração de {anteriores[-1]}, mantida até haver dados novos)"
+    return auto

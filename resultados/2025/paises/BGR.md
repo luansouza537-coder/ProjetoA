@@ -1,21 +1,21 @@
 # Bulgaria — Análise de país (método v7.2)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
+Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 72,3/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Moderado · Score: 73,7/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 62,0 · máximo 76,9 (informativos)
+- Limites extremos: mínimo 62,4 · máximo 78,4 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 77,3 | ×1,05 — melhorando (+33,5 pontos) | 81,2 | 85% | `████████████████░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 86,9 | ×0,95 — deteriorando (-24,2 pontos) | 82,5 | 90% | `█████████████████░░░` |
-| C Fiscal | 13,0% | 81,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,8 | 94% | `████████████████░░░░` |
-| D Setor Externo | 16,0% | 67,5 | ×0,95 — deteriorando (-58,5 pontos) | 64,1 | 83% | `█████████████░░░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 83% | `████████████████████` |
+| C Fiscal | 13,0% | 86,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 86,4 | 94% | `█████████████████░░░` |
+| D Setor Externo | 16,0% | 60,9 | ×0,95 — deteriorando (-58,5 pontos) | 57,8 | 80% | `████████████░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 87,2 | ×1,05 — melhorando (+5,8 pontos) | 91,6 | 75% | `██████████████████░░` |
 | F1 Capacidade Estatal | 7,0% | 80,6 | ×1,05 — melhorando (+30,3 pontos) | 84,6 | 70% | `█████████████████░░░` |
 | F2 Governação e Estado de direito | 7,0% | 44,0 | ×1,00 — estável (-1,9 pontos) | 44,0 | 100% | `█████████░░░░░░░░░░░` |
@@ -28,10 +28,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 29,9 | 50,0 | Não |  | Limiar: threshold fixo (fx) |
-| Reservas < 2 meses de importações | macro | 7,2 | 2,0 | Não |  |  |
+| Dívida pública/PIB acima do limiar e crescente | macro | 29,9 | 70,0 | Não |  | Limiar: threshold fixo (emergente) |
+| Reservas < 2 meses de importações | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Inflação > 25% ou deflação persistente com recessão | macro | 3,5 | 25,0 | Não |  |  |
-| EMP > 2 dp | macro | -0,4 | 2,0 | Não |  |  |
+| EMP > 2 dp | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Serviço da dívida/exportações > 40% | macro | 11,1 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
@@ -58,10 +58,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação IPC (%) | 3,50 | 2025 | Observado | 100,0 | 20% | FMI WEO (PCPIPCH) |
 | Inflação núcleo e expectativas › Inflação núcleo (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Inflação núcleo e expectativas › Expectativas de inflação a 12 meses (%) | — | — | Excluído | — | 10% × 50% | Sem dados |
-| REER — desvio absoluto vs média de 10 anos (%) | 13,90 | 2025 | Derivado (método) | 80,5 | 10% | Banco Mundial WDI (PX.REX.REER); |REER / média dos 10 anos anteriores − 1| |
-| Taxa de juros real ex-post (p.p.) | -2,96 | 2025 | Derivado (substituição) | 1,4 | 10% | Banco Mundial WDI (FR.INR.RINR); Taxa de empréstimo real (deflator do PIB) em vez da taxa de política |
+| REER — desvio absoluto vs média de 10 anos (%) | — | — | Não aplicável | — | 10% | Não aplicável pelo perfil |
+| Taxa de juros real ex-post (p.p.) | — | — | Não aplicável | — | 10% | Não aplicável pelo perfil |
 | NPLs (% crédito) | 2,82 | 2025 | Observado | 100,0 | 15% | Banco Mundial WDI (FB.AST.NPER.ZS) |
-| EMP (dp) | -0,44 | 2025 | Derivado (método) | 100,0 | 20% | Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD); Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores |
+| EMP (dp) | — | — | Não aplicável | — | 20% | Não aplicável pelo perfil |
 | Endividamento privado › Crédito ao setor privado (% PIB) | 47,07 | 2024 | Observado | 100,0 | 15% × 60% | Banco Mundial WDI (FS.AST.PRVT.GD.ZS) |
 | Endividamento privado › Dívida das famílias (% PIB) | 25,90 | 2024 | Observado | 100,0 | 15% × 40% | FMI Global Debt Database (HH_LS) |
 
@@ -72,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | -2,63 | 2025 | Observado | 47,4 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 35,87 | 2025 | Observado | 100,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 1,05 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 29,90 | 2025 | Observado | 80,4 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 29,90 | 2025 | Observado | 100,0 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Não aplicável | — | 10% | Não aplicável pelo perfil |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 82,80 | 2022 | Derivado (substituição) | 100,0 | 10% | OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit); População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB |
@@ -83,7 +83,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 |---|---|---|---|---|---|---|
 | Balança comercial (% PIB) | -1,04 | 2025 | Observado | 79,3 | 4% | Banco Mundial WDI (NE.RSB.GNFS.ZS) |
 | Conta corrente (% PIB) | -6,10 | 2025 | Observado | 0,0 | 10% | FMI WEO (BCA_NGDPD) |
-| Reservas brutas (meses de importações) | 7,16 | 2025 | Observado | 100,0 | 13% | Banco Mundial WDI (FI.RES.TOTL.MO) |
+| Reservas brutas (meses de importações) | — | — | Não aplicável | — | 13% | Não aplicável pelo perfil |
 | Dívida externa (% PIB; líquida em P1/P3) | 55,14 | 2022 | Excluído | — | 10% | Fora da janela de idade (3 anos > 2) |
 | Serviço da dívida externa (% exportações) | 11,09 | 2024 | Observado | 100,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
 | Basic Balance (CC + IED líquido, % PIB) | -3,52 | 2025 | Derivado (método) | 0,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |

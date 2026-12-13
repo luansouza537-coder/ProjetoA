@@ -51,11 +51,11 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 | 38 | [Samoa](paises/WSM.md) | 74,1 | Moderado | 69% |  |  |
 | 39 | [San Marino](paises/SMR.md) | 73,9 | Moderado | 58% |  |  |
 | 40 | [Indonesia](paises/IDN.md) | 73,8 | Moderado | 80% |  | Conflito armado ativo |
-| 41 | [Barbados](paises/BRB.md) | 73,5 | Moderado | 61% |  | Dívida pública/PIB acima do limiar e crescente |
-| 42 | [United States](paises/USA.md) | 73,0 | Moderado | 76% |  | Dívida pública/PIB acima do limiar e crescente |
-| 43 | [United Kingdom](paises/GBR.md) | 72,8 | Moderado | 79% |  | Dívida pública/PIB acima do limiar e crescente |
-| 44 | [Belgium](paises/BEL.md) | 72,3 | Moderado | 79% |  | Dívida pública/PIB acima do limiar e crescente |
-| 45 | [Bulgaria](paises/BGR.md) | 72,3 | Moderado | 79% |  |  |
+| 41 | [Bulgaria](paises/BGR.md) | 73,7 | Moderado | 78% |  |  |
+| 42 | [Barbados](paises/BRB.md) | 73,5 | Moderado | 61% |  | Dívida pública/PIB acima do limiar e crescente |
+| 43 | [United States](paises/USA.md) | 73,0 | Moderado | 76% |  | Dívida pública/PIB acima do limiar e crescente |
+| 44 | [United Kingdom](paises/GBR.md) | 72,8 | Moderado | 79% |  | Dívida pública/PIB acima do limiar e crescente |
+| 45 | [Belgium](paises/BEL.md) | 72,3 | Moderado | 79% |  | Dívida pública/PIB acima do limiar e crescente |
 | 46 | [Peru](paises/PER.md) | 72,2 | Moderado | 80% |  |  |
 | 47 | [Luxembourg](paises/LUX.md) | 71,9 | Moderado | 77% |  |  |
 | 48 | [Macao SAR, China](paises/MAC.md) | 71,1 | Moderado | 58% |  |  |
@@ -141,7 +141,7 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 | 128 | [Tunisia](paises/TUN.md) | 55,7 | Intermédio | 79% | Dívida pública/PIB acima do limiar e crescente |  |
 | 129 | [Algeria](paises/DZA.md) | 54,7 | Intermédio | 79% |  |  |
 | 130 | [El Salvador](paises/SLV.md) | 53,8 | Frágil | 81% | Serviço da dívida/exportações > 40% | Dívida pública/PIB acima do limiar e crescente |
-| 131 | [Belarus](paises/BLR.md) | 52,5 | Frágil | 76% | Default / debt distress |  |
+| 131 | [Belarus](paises/BLR.md) | 52,9 | Frágil | 76% | Default / debt distress |  |
 | 132 | [Dominica](paises/DMA.md) | 52,3 | Frágil | 63% | Default / debt distress | Dívida pública/PIB acima do limiar e crescente |
 | 133 | [Jordan](paises/JOR.md) | 52,3 | Frágil | 78% | Dívida pública/PIB acima do limiar e crescente |  |
 | 134 | [Libya](paises/LBY.md) | 51,7 | Intermédio | 67% |  | Dívida pública/PIB acima do limiar e crescente |
@@ -187,9 +187,9 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 | 174 | [Ethiopia](paises/ETH.md) | 39,8 | Crítico | 75% | Conflito armado ativo; Default / debt distress; Reservas < 2 meses de importações; EMP > 2 dp |  |
 | 175 | [Togo](paises/TGO.md) | 39,4 | Frágil | 72% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
 | 176 | [Burundi](paises/BDI.md) | 38,4 | Crítico | 75% | Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão; EMP > 2 dp |  |
-| 177 | [Guinea](paises/GIN.md) | 38,0 | Frágil | 69% | Reservas < 2 meses de importações |  |
-| 178 | [Sierra Leone](paises/SLE.md) | 37,9 | Crítico | 74% | Default / debt distress; Reservas < 2 meses de importações; EMP > 2 dp | Dívida pública/PIB acima do limiar e crescente |
-| 179 | [Malawi](paises/MWI.md) | 36,5 | Crítico | 71% | Default / debt distress; Dívida pública/PIB acima do limiar e crescente; Inflação > 25% ou deflação persistente com recessão |  |
+| 177 | [Sierra Leone](paises/SLE.md) | 38,2 | Crítico | 74% | Default / debt distress; Reservas < 2 meses de importações; EMP > 2 dp | Dívida pública/PIB acima do limiar e crescente |
+| 178 | [Guinea](paises/GIN.md) | 38,0 | Frágil | 69% | Reservas < 2 meses de importações |  |
+| 179 | [Malawi](paises/MWI.md) | 36,8 | Crítico | 71% | Default / debt distress; Dívida pública/PIB acima do limiar e crescente; Inflação > 25% ou deflação persistente com recessão |  |
 | 180 | [Zimbabwe](paises/ZWE.md) | 36,1 | Crítico | 74% | Default / debt distress; Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão |  |
 | 181 | [Congo, Rep.](paises/COG.md) | 34,0 | Frágil | 73% | Default / debt distress | Dívida pública/PIB acima do limiar e crescente |
 | 182 | [Angola](paises/AGO.md) | 33,3 | Frágil | 80% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
@@ -197,8 +197,8 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 | 184 | [Afghanistan](paises/AFG.md) | 30,9 | Frágil | 62% |  | Conflito armado ativo |
 | 185 | [South Sudan](paises/SSD.md) | 30,3 | Crítico | 60% | Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão | Conflito armado ativo |
 | 186 | [Mozambique](paises/MOZ.md) | 29,8 | Crítico | 77% | Default / debt distress; Serviço da dívida/exportações > 40% | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
-| 187 | [Yemen, Rep.](paises/YEM.md) | 23,4 | Crítico | 56% |  | Conflito armado ativo |
-| 188 | [Sudan](paises/SDN.md) | 23,2 | Crítico | 61% | Conflito armado ativo; Default / debt distress; Inflação > 25% ou deflação persistente com recessão | Dívida pública/PIB acima do limiar e crescente |
+| 187 | [Sudan](paises/SDN.md) | 23,9 | Crítico | 61% | Conflito armado ativo; Default / debt distress; Inflação > 25% ou deflação persistente com recessão | Dívida pública/PIB acima do limiar e crescente |
+| 188 | [Yemen, Rep.](paises/YEM.md) | 23,4 | Crítico | 56% |  | Conflito armado ativo |
 
 ## Sem dados suficientes (29)
 

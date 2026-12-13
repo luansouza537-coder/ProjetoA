@@ -189,6 +189,8 @@ def _avaliar_folha(f: Folha, item: dict, cfg: dict, pais: dict, ctx: dict) -> No
             str((pais.get("eventos") or {}).get("default", "")).lower() in EVENTOS_DEFAULT:
         # v7.2: em incumprimento, o que o país paga já não mede o peso da dívida (deixou de pagar parte dela)
         f.score = 0.0
+        if f.score_5a is not None:   # tendência neutra: sem isto a nota mínima contava também como deterioração
+            f.score_5a = 0.0
         f.motivo = "País em incumprimento: o valor pago não reflete as obrigações; nota mínima (v7.2)"
 
 

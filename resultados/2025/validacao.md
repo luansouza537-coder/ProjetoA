@@ -2,7 +2,7 @@
 
 Gerado por `python -m pipeline validar`. Regras em `pipeline/validacao.yaml`; correções em `dados/correcoes.yaml`; anomalias revistas em `dados/validacao_revista.yaml`.
 
-**Por rever: 0** · já revistas: 70 · eventos por confirmar: 4
+**Por rever: 0** · já revistas: 70 · eventos por confirmar: 4 · fontes desatualizadas: 0
 
 ## Anomalias por rever
 
@@ -10,7 +10,7 @@ Nenhuma.
 
 ## Eventos por confirmar
 
-Defaults herdados da última edição da base BoC–BoE. Confirmar e declarar em `dados/eventos.yaml`.
+Defaults e conflitos herdados da última edição da fonte. Confirmar e declarar em `dados/eventos.yaml`.
 
 | País | Indicador | Ano | Verificação | Detalhe |
 |---|---|---|---|---|

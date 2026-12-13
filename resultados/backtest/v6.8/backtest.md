@@ -31,8 +31,8 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 
 | Classe | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|
-| Forte | 0,0% (0/651) | 1,4% (9/665) | 1,2% (8/651) | 10,0% (37/369) |
-| Moderado | 3,1% (33/1049) | 3,4% (37/1097) | 6,0% (61/1022) | 5,3% (36/682) |
+| Forte | 0,0% (0/648) | 1,4% (9/662) | 1,2% (8/648) | 10,0% (37/369) |
+| Moderado | 3,1% (33/1052) | 3,4% (37/1100) | 6,0% (61/1025) | 5,3% (36/682) |
 | Intermédio | 4,6% (34/737) | 4,0% (32/807) | 8,0% (56/698) | 2,0% (10/498) |
 | Frágil | 11,8% (27/228) | 14,3% (42/294) | 19,9% (42/211) | 1,4% (2/147) |
 | Crítico | 23,5% (12/51) | 27,0% (17/63) | 39,5% (15/38) | 0,0% (0/20) |
@@ -40,7 +40,7 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 - **Default soberano:** os países Frágeis/Críticos tiveram 7,2 vezes mais crises do que os Fortes/Moderados (14,0% contra 1,9%).
 - **Crise cambial:** os países Frágeis/Críticos tiveram 6,3 vezes mais crises do que os Fortes/Moderados (16,5% contra 2,6%).
 
-### Vetos macro: taxa de crise quando acionados
+### Vetos macro e alertas: taxa de crise quando acionados
 
 | Veto | País-anos acionado | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|---|

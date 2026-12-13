@@ -10,35 +10,35 @@ Dados usados (fit share) nos classificados: mínimo 41%, mediana 77%, máximo 83
 
 | País | Indicadores com dado | Motivo | Blocos em falta |
 |---|---|---|---|
-| Bermudas | 25 | só 5 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | B, C, D, E |
+| Bermudas | 25 | nenhum bloco macro (B, C, D) | B, C, D, E |
 | Coreia do Norte | 35 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
-| Cuba | 44 | só 5 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | B, C, D, F1 |
+| Cuba | 44 | nenhum bloco macro (B, C, D) | B, C, D, F1 |
 | Curaçau | 22 | só 2 blocos com ≥ 50% dos dados (mínimo 5); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | Eritreia | 59 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
-| Gibraltar | 10 | só 2 blocos com ≥ 50% dos dados (mínimo 5); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
+| Gibraltar | 10 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 14% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | Gronelândia | 23 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | B, C, D, E, F1 |
 | Guame | 21 | só 3 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E, F1 |
-| Ilha de Man | 11 | só 2 blocos com ≥ 50% dos dados (mínimo 5); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
+| Ilha de Man | 11 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 18% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | Ilhas Caimão | 26 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E |
-| Ilhas Faroé | 14 | só 2 blocos com ≥ 50% dos dados (mínimo 5); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
-| Ilhas Marianas do Norte | 9 | só 2 blocos com ≥ 50% dos dados (mínimo 5); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
+| Ilhas Faroé | 14 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 19% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
+| Ilhas Marianas do Norte | 9 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 15% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | Ilhas Turcas e Caicos | 19 | só 2 blocos com ≥ 50% dos dados (mínimo 5); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
-| Ilhas Virgens Britânicas | 13 | só 2 blocos com ≥ 50% dos dados (mínimo 5); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
+| Ilhas Virgens Britânicas | 13 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 17% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | Ilhas Virgens dos EUA | 23 | só 3 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E, F1 |
-| Ilhas do Canal | 12 | só 2 blocos com ≥ 50% dos dados (mínimo 5); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
+| Ilhas do Canal | 12 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 19% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | Kosovo | 43 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | B, C, D, E, F1 |
 | Mónaco | 26 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
 | Nauru | 33 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
 | Nova Caledónia | 28 | só 3 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E, F1 |
-| Palau | 40 | só 5 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | B, C, D, F1 |
+| Palau | 40 | nenhum bloco macro (B, C, D) | B, C, D, F1 |
 | Polinésia Francesa | 25 | só 3 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E, F1 |
 | Samoa Americana | 15 | só 3 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E, F1 |
-| Somália | 52 | só 6 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | B, C, D |
-| São Martinho (Saint-Martin) | 9 | só 2 blocos com ≥ 50% dos dados (mínimo 5); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
-| São Martinho (Sint Maarten) | 16 | só 2 blocos com ≥ 50% dos dados (mínimo 5); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
+| Somália | 52 | nenhum bloco macro (B, C, D) | B, C, D |
+| São Martinho (Saint-Martin) | 9 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 15% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
+| São Martinho (Sint Maarten) | 16 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 17% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | Síria | 62 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
-| Territórios palestinianos | 48 | só 6 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | B, C, D |
-| Turquemenistão | 52 | só 6 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | B, C, D |
+| Territórios palestinianos | 48 | nenhum bloco macro (B, C, D) | B, C, D |
+| Turquemenistão | 52 | nenhum bloco macro (B, C, D) | B, C, D |
 
 ## Países classificados com menos dados (fit share < 55%)
 

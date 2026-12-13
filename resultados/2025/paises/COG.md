@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | A Atividade e Transformação Produtiva | 9,0% | 61,2 | ×1,05 — melhorando (+35,4 pontos) | 64,3 | 85% | `█████████████░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 52,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 52,0 | 83% | `██████████░░░░░░░░░░` |
 | C Fiscal | 13,0% | 65,6 | ×1,00 — estável (-2,6 pontos) | 65,6 | 75% | `█████████████░░░░░░░` |
-| D Setor Externo | 16,0% | 19,6 | ×0,95 — deteriorando (-46,8 pontos) | 18,6 | 84% | `████░░░░░░░░░░░░░░░░` |
+| D Setor Externo | 16,0% | 19,6 | ×0,95 — deteriorando (-30,1 pontos) | 18,6 | 84% | `████░░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 28,5 | ×1,05 — melhorando (+12,0 pontos) | 29,9 | 75% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 12,1 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 12,1 | 47% ⚠ Parcial | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |

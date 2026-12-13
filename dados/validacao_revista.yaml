@@ -1,6 +1,7 @@
 # Anomalias da validação automática já revistas à mão (revisão de dados de dezembro de 2026).
 # Cada entrada diz porque é que o valor é real ou plausível. Erros comprovados vão para dados/correcoes.yaml.
 # Uma anomalia que não esteja aqui faz falhar `python -m pipeline validar`.
+# Sem `ano`, a revisão vale para todos os anos (valor real e persistente).
 revistas:
 - pais: GNQ
   indicador: capital_bancario
@@ -14,7 +15,6 @@ revistas:
   nota: aviso em correcoes.yaml
 - pais: NRU
   indicador: receita
-  ano: 2025
   verificacao: limite
   nota: 'real: receitas do centro de processamento de requerentes de asilo pago pela Austrália'
 - pais: NRU
@@ -29,27 +29,22 @@ revistas:
   nota: 'plausível: conflito e pouca escolarização'
 - pais: GRC
   indicador: matricula_superior
-  ano: 2023
   verificacao: limite
   nota: 'real: taxa bruta (inclui inscritos fora da idade e inativos)'
 - pais: HKG
   indicador: movel
-  ano: 2024
   verificacao: limite
   nota: 'real: muitos cartões por pessoa e visitantes'
 - pais: BDI
   indicador: participacao_feminina
-  ano: 2025
   verificacao: limite
   nota: 'real: rácio mulheres/homens, pode passar de 100'
 - pais: MDA
   indicador: participacao_feminina
-  ano: 2025
   verificacao: limite
   nota: 'real: rácio mulheres/homens, pode passar de 100'
 - pais: MAC
   indicador: tfr
-  ano: 2024
   verificacao: limite
   nota: 'real: das fecundidades mais baixas do mundo'
 - pais: HTI
@@ -69,12 +64,10 @@ revistas:
   nota: 'plausível: crédito cresce a partir de base baixa'
 - pais: HKG
   indicador: divida_publica
-  ano: 2025
   verificacao: quebra
   nota: 'real: emissão de obrigações desde 2023'
 - pais: KWT
   indicador: divida_publica
-  ano: 2025
   verificacao: quebra
   nota: 'real: nova lei da dívida de 2025'
 - pais: TKM
@@ -352,3 +345,11 @@ revistas:
   ano: 2021
   verificacao: quebra
   nota: 'plausível: reexportações de combustível pontuais num país sem petróleo'
+- pais: SDN
+  indicador: divida_publica
+  verificacao: limite
+  nota: 'plausível: guerra civil fez colapsar o PIB; projeção do FMI'
+- pais: NRU
+  indicador: divida_publica
+  verificacao: quebra
+  nota: 'plausível: microestado que amortizou dívida com receitas extraordinárias'
