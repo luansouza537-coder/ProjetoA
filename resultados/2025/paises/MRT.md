@@ -1,12 +1,12 @@
-# Mauritania — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+# Mauritania — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Intermédio · Score: 45,3/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.2 · Classificação: Intermédio · Score: 44,0/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 35,0 · máximo 59,2 (informativos)
+- Limites extremos: mínimo 34,1 · máximo 58,2 (informativos)
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 68,8 | ×1,05 — melhorando (+22,1 pontos) | 72,2 | 95% | `██████████████░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/9 indicadores — ×1,00 declarado | 100,0 | 20% ⚠ Parcial | `████████████████████` |
-| C Fiscal | 13,0% | 76,1 | ×1,05 — melhorando (+28,4 pontos) | 79,9 | 85% | `████████████████░░░░` |
+| C Fiscal | 13,0% | 67,9 | ×1,05 — melhorando (+16,8 pontos) | 71,3 | 85% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 59,4 | ×1,05 — melhorando (+26,2 pontos) | 62,3 | 71% | `████████████░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 17,4 | ×1,00 — estável (+1,0 pontos) | 17,4 | 76% | `███░░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 38,6 | ×1,05 — melhorando (+15,4 pontos) | 40,5 | 70% | `████████░░░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 40,4 | 55,0 | Não |  | Limiar: threshold fixo (fronteira) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 40,4 | 50,0 | Não |  | Limiar: threshold fixo (fx) |
 | Reservas < 2 meses de importações | macro | — | 2,0 | Não verificável |  | Sem dado válido |
 | Inflação > 25% ou deflação persistente com recessão | macro | 1,6 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | 2,0 | Não verificável |  | Sem dado válido |
 | Serviço da dívida/exportações > 40% | macro | 7,9 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | — | 10,0 | Não verificável |  | Sem dado válido |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -71,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | 0,44 | 2025 | Observado | 100,0 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 22,53 | 2025 | Observado | 75,3 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 3,24 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 40,40 | 2025 | Observado | 73,0 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 40,40 | 2025 | Observado | 38,4 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 23,12 | 2024 | Derivado (substituição) | 0,0 | 10% | OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit); População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB |

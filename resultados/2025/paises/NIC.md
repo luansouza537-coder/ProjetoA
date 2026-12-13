@@ -1,12 +1,12 @@
-# Nicaragua — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+# Nicaragua — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Moderado · Score: 60,8/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Moderado · Score: 59,6/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 52,2 · máximo 66,6 (informativos)
+- Limites extremos: mínimo 51,2 · máximo 65,6 (informativos)
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 78,0 | ×1,05 — melhorando (+44,6 pontos) | 81,9 | 95% | `████████████████░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 96,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,2 | 90% | `███████████████████░` |
-| C Fiscal | 13,0% | 100,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 75% | `████████████████████` |
+| C Fiscal | 13,0% | 89,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 89,8 | 75% | `██████████████████░░` |
 | D Setor Externo | 16,0% | 62,0 | ×1,05 — melhorando (+6,3 pontos) | 65,1 | 100% | `█████████████░░░░░░░` |
 | E Trabalho e Social | 16,0% | 43,7 | ×0,95 — deteriorando (-11,5 pontos) | 41,5 | 75% | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 48,8 | ×1,05 — melhorando (+31,1 pontos) | 51,3 | 57% | `██████████░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 34,6 | 55,0 | Não |  | Limiar: threshold fixo (fronteira) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 34,6 | 50,0 | Não |  | Limiar: threshold fixo (fx) |
 | Reservas < 2 meses de importações | macro | 5,7 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 2,1 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | -3,1 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 16,5 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -2,3 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -71,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | 4,72 | 2025 | Observado | 100,0 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 28,72 | 2025 | Observado | 100,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 4,23 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 34,60 | 2025 | Observado | 100,0 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 34,60 | 2025 | Observado | 61,6 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 15,30 | 2021 | Excluído | — | 10% | Fora da janela de idade (4 anos > 3) |

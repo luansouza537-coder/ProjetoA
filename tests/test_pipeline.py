@@ -284,3 +284,19 @@ def test_dados_do_repositorio_passam_a_validacao_das_correcoes():
     corr = carregar_correcoes()
     assert corr and all(c["acao"] in {"anular", "valor", "aviso"} and c.get("motivo") for c in corr)
     assert all(ind in FONTES["indicadores"] for c in corr for ind in (c.get("indicadores") or [c["indicador"]]))
+
+
+def test_v72_divida_fx_automatica_e_excecoes():
+    from pipeline.montar import CHAVE_QUOTA_FX, aplicar_regras_divida
+    v72 = carregar_config(RAIZ / "config" / "v7.2.yaml")
+    metas = [{"iso3": i} for i in ("GEO", "COL", "KAZ", "ARG", "BEN", "USA")]
+    ents = [{"ano_referencia": 2025, "perfis": ["P1"] if m["iso3"] == "USA" else ["P2"] if m["iso3"] == "BEN" else ["P4"],
+             "divida_predominante_fx": False} for m in metas]
+    finais = {CHAVE_QUOTA_FX: {"GEO": {2024: 78}, "COL": {2024: 56}, "KAZ": {2025: 60}, "BEN": {2025: 77}, "USA": {2025: 90}}}
+    aplicar_regras_divida(metas, ents, finais, FONTES, {}, v72)
+    fx = {m["iso3"] for m, e in zip(metas, ents) if e["divida_predominante_fx"]}
+    assert fx == {"GEO", "ARG"}                      # COL abaixo de 60; KAZ excluído; BEN (P2) e USA (P1) fora
+    assert ents[4]["grupo_divida"] == "uniao_monetaria"
+    ents2 = [dict(ents[0], divida_predominante_fx=False)]
+    aplicar_regras_divida(metas[:1], ents2, finais, FONTES, {"GEO": {2025: {"divida_predominante_fx": False}}}, v72)
+    assert ents2[0]["divida_predominante_fx"] is False      # declaração manual tem prioridade

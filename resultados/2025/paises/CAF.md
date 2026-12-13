@@ -1,12 +1,12 @@
-# Central African Republic — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
+# Central African Republic — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Frágil · Score: 38,6/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Intermédio · Score: 40,2/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 29,3 · máximo 53,3 (informativos)
+- Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
+- Limites extremos: mínimo 30,5 · máximo 54,7 (informativos)
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 48,4 | ×1,05 — melhorando (+19,7 pontos) | 50,8 | 95% | `██████████░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 57,1 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 57,1 | 58% | `███████████░░░░░░░░░` |
-| C Fiscal | 13,0% | 45,2 | ×0,95 — deteriorando (-19,5 pontos) | 42,9 | 75% | `█████████░░░░░░░░░░░` |
+| C Fiscal | 13,0% | 55,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 55,3 | 75% | `███████████░░░░░░░░░` |
 | D Setor Externo | 16,0% | 84,0 | ×1,05 — melhorando (+25,9 pontos) | 88,2 | 64% | `██████████████████░░` |
 | E Trabalho e Social | 16,0% | 22,2 | ×1,00 — estável (+0,8 pontos) | 22,2 | 71% | `████░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 4,2 | ×1,00 — estável (-1,4 pontos) | 4,2 | 60% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 42,6 | 55,0 | Não |  | Limiar: threshold fixo (fronteira) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 42,6 | 70,0 | Não |  | Limiar: threshold fixo (uniao_monetaria) |
 | Reservas < 2 meses de importações | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Inflação > 25% ou deflação persistente com recessão | macro | 1,0 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Serviço da dívida/exportações > 40% | macro | 13,2 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | baixa_intensidade | guerra (≥1.000 mortes/ano) ou controlo territorial | Não | ⚠ | Conflito de baixa intensidade (UCDP 25–999): alerta qualitativo |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | — | 10,0 | Não verificável |  | Sem dado válido |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -71,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | -3,07 | 2025 | Observado | 38,5 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 10,72 | 2025 | Observado | 0,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 6,61 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 42,60 | 2025 | Observado | 62,0 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 42,60 | 2025 | Observado | 100,0 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 3,50 | 2019 | Excluído | — | 10% | Fora da janela de idade (6 anos > 3) |

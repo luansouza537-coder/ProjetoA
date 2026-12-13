@@ -1,9 +1,9 @@
-# Singapore — Análise de país (método v7.1)
+# Singapore — Análise de país (método v7.2)
 Ano de referência: 2025 · Perfis: P3 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Intermédio (1 veto macro) · Score: 68,7/100 · Fit share: 67% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.2 · Classificação: Intermédio (1 veto macro) · Score: 68,7/100 · Fit share: 67% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 51,0 · máximo 77,0 (informativos)
@@ -35,6 +35,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Serviço da dívida/exportações > 40% | macro | — | 40,0 | Não verificável |  | Sem dado válido |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | — | 10,0 | Não verificável |  | Sem dado válido |
 
 ## Folha de cálculo por bloco (Passo 3)
 

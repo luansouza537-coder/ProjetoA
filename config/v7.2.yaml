@@ -1,0 +1,36 @@
+# v7.2 — dívida em moeda estrangeira, limiar das uniões monetárias africanas, serviço da dívida em default e
+# alerta de risco bancário. Ver docs/alteracoes_v7.2.md.
+herda: v7.1.yaml
+versao: "7.2"
+
+blocos:
+  C:
+    indicadores:
+      # 2. UEMOA e CEMAC: o critério de convergência das uniões é 70% do PIB (era o limiar «fronteira», 55%).
+      divida_publica:
+        escala:
+          grupos:
+            uniao_monetaria: {verde: 50, vermelho: 70}
+
+grupos_divida_paises:
+  uniao_monetaria: [BEN, BFA, CIV, GNB, MLI, NER, SEN, TGO,      # UEMOA
+                    CMR, CAF, TCD, COG, GNQ, GAB]                  # CEMAC
+
+# 1. Dívida predominantemente em moeda estrangeira (limiares «fx»: 25/50% do PIB), regra que existia desde a
+#    v6.7 mas que nunca era aplicada: dívida pública externa ≥ 60% da dívida pública, com dado até 3 anos.
+#    Não se aplica aos perfis P1 e P2. Ajustes manuais em pipeline/fontes.yaml (`divida_fx`) e dados/eventos.yaml.
+divida_fx_auto: {limiar: 60, idade_max: 3}
+
+# 3. Em incumprimento, o serviço da dívida cai porque o país deixou de pagar (Gana, Etiópia, Líbano pareciam
+#    saudáveis): o indicador fica com a nota mínima enquanto o default estiver ativo.
+pior_com_default: [servico_divida]
+
+vetos:
+  # 4. Risco bancário: crédito privado mais de 10 p.p. do PIB acima da tendência (limiar do BIS para ativar a
+  #    reserva contracíclica). É um alerta: não muda a classe. Backtest 2005–2014: crise bancária nos 3 anos
+  #    seguintes em 16% dos casos com o alerta, contra 2% sem ele.
+  risco_bancario:
+    nome: "Risco bancário: crédito > 10 p.p. do PIB acima da tendência"
+    categoria: alerta
+    indicador: credit_gap
+    limiar: 10

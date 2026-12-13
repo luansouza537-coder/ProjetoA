@@ -1,9 +1,9 @@
-# Rwanda — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+# Rwanda — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Intermédio · Score: 46,2/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v7.2 · Classificação: Intermédio · Score: 46,2/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 39,7 · máximo 54,2 (informativos)
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 64,7 | 55,0 | Não | ⚠ | Limiar: threshold fixo (fronteira); variação 5 anos -2.0 p.p. |
+| Dívida pública/PIB acima do limiar e crescente | macro | 64,7 | 50,0 | Não | ⚠ | Limiar: threshold fixo (fx); variação 5 anos -2.0 p.p. |
 | Reservas < 2 meses de importações | macro | 4,2 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 7,0 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | 1,5 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 12,4 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | baixa_intensidade | guerra (≥1.000 mortes/ano) ou controlo territorial | Não | ⚠ | Conflito de baixa intensidade (UCDP 25–999): alerta qualitativo |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -2,2 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

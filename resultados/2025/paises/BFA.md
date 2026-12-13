@@ -1,16 +1,16 @@
-# Burkina Faso — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
+# Burkina Faso — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.1 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 47,1/100 · Fit share: 74% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
-- Não funcional: **Método: v7.1 · Classificação: Frágil (Estado não funcional) · Score: 47,1/100 · Fit share: 74% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+- Funcional: **Método: v7.2 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 49,7/100 · Fit share: 74% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+- Não funcional: **Método: v7.2 · Classificação: Frágil (Estado não funcional) · Score: 49,7/100 · Fit share: 74% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 37,9 · máximo 58,4 (informativos)
+- Limites extremos: mínimo 39,9 · máximo 60,4 (informativos)
 
 ## Scores por bloco
 
@@ -18,7 +18,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 40,9 | ×1,00 — estável (+2,3 pontos) | 40,9 | 95% | `████████░░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 63,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 63,0 | 48% ⚠ Parcial | `█████████████░░░░░░░` |
-| C Fiscal | 13,0% | 71,9 | ×1,05 — melhorando (+25,9 pontos) | 75,5 | 75% | `███████████████░░░░░` |
+| C Fiscal | 13,0% | 91,9 | ×1,05 — melhorando (+34,2 pontos) | 96,5 | 75% | `███████████████████░` |
 | D Setor Externo | 16,0% | 89,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 89,7 | 82% | `██████████████████░░` |
 | E Trabalho e Social | 16,0% | 29,7 | ×1,00 — estável (-0,4 pontos) | 29,7 | 80% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 28,3 | ×1,00 — estável (+1,3 pontos) | 28,3 | 60% | `██████░░░░░░░░░░░░░░` |
@@ -32,13 +32,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 53,2 | 55,0 | Não | ⚠ | Limiar: threshold fixo (fronteira) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 53,2 | 70,0 | Não |  | Limiar: threshold fixo (uniao_monetaria) |
 | Reservas < 2 meses de importações | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Inflação > 25% ou deflação persistente com recessão | macro | -0,5 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Serviço da dívida/exportações > 40% | macro | 8,6 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | guerra | guerra (≥1.000 mortes/ano) ou controlo territorial | **Sim** |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -8,0 | 10,0 | Não |  |  |
 
 Teste de funcionalidade do Estado (5.2): **indeterminado**
 
@@ -77,7 +78,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Saldo primário do governo geral (% PIB) | 0,72 | 2025 | Observado | 100,0 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 23,56 | 2025 | Observado | 85,6 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 9,49 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 53,20 | 2025 | Observado | 9,0 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 53,20 | 2025 | Observado | 84,0 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 9,70 | 2021 | Excluído | — | 10% | Fora da janela de idade (4 anos > 3) |

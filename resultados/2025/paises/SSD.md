@@ -1,9 +1,9 @@
-# South Sudan — Análise de país (método v7.1)
+# South Sudan — Análise de país (método v7.2)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Crítico (2+ vetos) · Score: 30,3/100 · Fit share: 60% · Vetos: 3 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.2 · Classificação: Crítico (2+ vetos) · Score: 30,3/100 · Fit share: 60% · Vetos: 3 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 20,4 · máximo 52,9 (informativos)
@@ -35,6 +35,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Serviço da dívida/exportações > 40% | macro | — | 40,0 | Não verificável |  | Sem dado válido |
 | Conflito armado ativo | existencial | baixa_intensidade | guerra (≥1.000 mortes/ano) ou controlo territorial | Não | ⚠ | Conflito de baixa intensidade (UCDP 25–999): alerta qualitativo |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -0,6 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

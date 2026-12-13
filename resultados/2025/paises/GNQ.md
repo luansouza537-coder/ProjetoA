@@ -1,9 +1,9 @@
-# Equatorial Guinea — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
+# Equatorial Guinea — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Intermédio · Score: 41,2/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.2 · Classificação: Intermédio · Score: 41,2/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 31,4 · máximo 55,9 (informativos)
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 35,4 | 70,0 | Não |  | Limiar: threshold fixo (emergente) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 35,4 | 70,0 | Não |  | Limiar: threshold fixo (uniao_monetaria) |
 | Reservas < 2 meses de importações | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Inflação > 25% ou deflação persistente com recessão | macro | 2,3 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Serviço da dívida/exportações > 40% | macro | 5,0 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -5,7 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

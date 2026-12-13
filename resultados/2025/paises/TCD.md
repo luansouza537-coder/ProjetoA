@@ -1,9 +1,9 @@
-# Chad — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
+# Chad — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Intermédio · Score: 46,1/100 · Fit share: 73% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v7.2 · Classificação: Intermédio · Score: 46,1/100 · Fit share: 73% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 36,7 · máximo 57,9 (informativos)
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 40,7 | ×1,05 — melhorando (+27,7 pontos) | 42,8 | 95% | `█████████░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 57,1 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 57,1 | 58% | `███████████░░░░░░░░░` |
-| C Fiscal | 13,0% | 72,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 72,7 | 85% | `███████████████░░░░░` |
+| C Fiscal | 13,0% | 72,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 72,7 | 85% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 74% | `████████████████████` |
 | E Trabalho e Social | 16,0% | 27,6 | ×1,00 — estável (-0,7 pontos) | 27,6 | 71% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 20,2 | ×1,05 — melhorando (+16,4 pontos) | 21,2 | 60% | `████░░░░░░░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 33,3 | 55,0 | Não |  | Limiar: threshold fixo (fronteira) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 33,3 | 70,0 | Não |  | Limiar: threshold fixo (uniao_monetaria) |
 | Reservas < 2 meses de importações | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Inflação > 25% ou deflação persistente com recessão | macro | -2,6 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Serviço da dívida/exportações > 40% | macro | 4,8 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | — | 10,0 | Não verificável |  | Sem dado válido |
 
 ## Folha de cálculo por bloco (Passo 3)
 

@@ -1,12 +1,12 @@
-# Benin — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
+# Benin — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Frágil (1 veto macro) · Score: 40,4/100 · Fit share: 76% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.2 · Classificação: Intermédio · Score: 42,1/100 · Fit share: 76% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Frágil; faixa Frágil a Frágil
-- Limites extremos: mínimo 33,3 · máximo 52,1 (informativos)
+- Classe central: Intermédio; faixa Frágil a Intermédio
+- Limites extremos: mínimo 34,7 · máximo 53,5 (informativos)
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 66,9 | ×1,05 — melhorando (+5,3 pontos) | 70,2 | 95% | `██████████████░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 57,1 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 57,1 | 48% ⚠ Parcial | `███████████░░░░░░░░░` |
-| C Fiscal | 13,0% | 40,7 | ×1,00 — estável (+4,0 pontos) | 40,7 | 75% | `████████░░░░░░░░░░░░` |
+| C Fiscal | 13,0% | 55,0 | ×1,00 — estável (+3,5 pontos) | 55,0 | 75% | `███████████░░░░░░░░░` |
 | D Setor Externo | 16,0% | 25,0 | ×0,95 — deteriorando (-31,9 pontos) | 23,8 | 92% | `█████░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 36,1 | ×1,00 — estável (+0,4 pontos) | 36,1 | 80% | `███████░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 41,9 | ×1,05 — melhorando (+14,1 pontos) | 44,0 | 60% | `█████████░░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 59,3 | 55,0 | **Sim** |  | Limiar: threshold fixo (fronteira); variação 5 anos +13.2 p.p. |
+| Dívida pública/PIB acima do limiar e crescente | macro | 59,3 | 70,0 | Não |  | Limiar: threshold fixo (uniao_monetaria) |
 | Reservas < 2 meses de importações | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Inflação > 25% ou deflação persistente com recessão | macro | 1,1 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Serviço da dívida/exportações > 40% | macro | 29,2 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | baixa_intensidade | guerra (≥1.000 mortes/ano) ou controlo territorial | Não | ⚠ | Conflito de baixa intensidade (UCDP 25–999): alerta qualitativo |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | 0,3 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -71,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | -0,70 | 2025 | Observado | 86,1 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 15,95 | 2025 | Observado | 9,5 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 12,54 | 2025 | Derivado (método) | 74,6 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 59,30 | 2025 | Observado | 0,0 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 59,30 | 2025 | Observado | 53,5 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 8,40 | 2020 | Excluído | — | 10% | Fora da janela de idade (5 anos > 3) |

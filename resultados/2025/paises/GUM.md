@@ -1,9 +1,9 @@
-# Guam — Análise de país (método v7.1)
+# Guam — Análise de país (método v7.2)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 66,4/100 · Fit share: 27% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
+**Método: v7.2 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 66,4/100 · Fit share: 27% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 66,4. Cenário pessimista: 23,9. Cenário optimista: 88,0.
 
@@ -34,6 +34,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Serviço da dívida/exportações > 40% | macro | — | 40,0 | Não verificável |  | Sem dado válido |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | — | 10,0 | Não verificável |  | Sem dado válido |
 
 ## Folha de cálculo por bloco (Passo 3)
 

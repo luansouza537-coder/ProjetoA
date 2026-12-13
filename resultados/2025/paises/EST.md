@@ -1,9 +1,9 @@
-# Estonia — Análise de país (método v7.1)
+# Estonia — Análise de país (método v7.2)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Forte · Score: 81,6/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Forte · Score: 81,6/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
 - Limites extremos: mínimo 68,9 · máximo 83,9 (informativos)
@@ -35,6 +35,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Serviço da dívida/exportações > 40% | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -3,0 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

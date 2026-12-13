@@ -1,16 +1,16 @@
-# Mali — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
+# Mali — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.1 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 48,5/100 · Fit share: 75% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
-- Não funcional: **Método: v7.1 · Classificação: Frágil (Estado não funcional) · Score: 48,5/100 · Fit share: 75% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+- Funcional: **Método: v7.2 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 48,9/100 · Fit share: 75% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+- Não funcional: **Método: v7.2 · Classificação: Frágil (Estado não funcional) · Score: 48,9/100 · Fit share: 75% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 39,9 · máximo 59,7 (informativos)
+- Limites extremos: mínimo 40,2 · máximo 59,9 (informativos)
 
 ## Scores por bloco
 
@@ -18,7 +18,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 52,8 | ×1,05 — melhorando (+20,0 pontos) | 55,4 | 95% | `███████████░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 58,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 58,0 | 48% ⚠ Parcial | `████████████░░░░░░░░` |
-| C Fiscal | 13,0% | 66,8 | ×1,05 — melhorando (+26,4 pontos) | 70,1 | 85% | `██████████████░░░░░░` |
+| C Fiscal | 13,0% | 73,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,0 | 85% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 94,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,4 | 82% | `███████████████████░` |
 | E Trabalho e Social | 16,0% | 27,9 | ×0,95 — deteriorando (-9,5 pontos) | 26,5 | 76% | `█████░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 40,2 | ×1,05 — melhorando (+25,3 pontos) | 42,2 | 60% | `████████░░░░░░░░░░░░` |
@@ -32,13 +32,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 40,3 | 55,0 | Não |  | Limiar: threshold fixo (fronteira) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 40,3 | 70,0 | Não |  | Limiar: threshold fixo (uniao_monetaria) |
 | Reservas < 2 meses de importações | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Inflação > 25% ou deflação persistente com recessão | macro | 2,3 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Serviço da dívida/exportações > 40% | macro | 5,9 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | guerra | guerra (≥1.000 mortes/ano) ou controlo territorial | **Sim** |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -3,8 | 10,0 | Não |  |  |
 
 Teste de funcionalidade do Estado (5.2): **indeterminado**
 
@@ -77,7 +78,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Saldo primário do governo geral (% PIB) | -0,04 | 2025 | Observado | 99,3 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 18,61 | 2025 | Observado | 36,1 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 8,02 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 40,30 | 2025 | Observado | 73,5 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 40,30 | 2025 | Observado | 100,0 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 12,60 | 2022 | Derivado (substituição) | 0,0 | 10% | OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit); População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB |

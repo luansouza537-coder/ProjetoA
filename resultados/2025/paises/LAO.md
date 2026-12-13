@@ -1,9 +1,9 @@
-# Lao PDR — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+# Lao PDR — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Frágil (1 veto macro) · Score: 50,4/100 · Fit share: 71% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Frágil (1 veto macro) · Score: 50,4/100 · Fit share: 71% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 39,4 · máximo 62,1 (informativos)
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 88,8 | 55,0 | **Sim** |  | Limiar: threshold fixo (fronteira); variação 5 anos +13.4 p.p. |
+| Dívida pública/PIB acima do limiar e crescente | macro | 88,8 | 50,0 | **Sim** |  | Limiar: threshold fixo (fx); variação 5 anos +13.4 p.p. |
 | Reservas < 2 meses de importações | macro | 3,4 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 7,7 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | -1,6 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 14,7 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | — | 10,0 | Não verificável |  | Sem dado válido |
 
 ## Folha de cálculo por bloco (Passo 3)
 

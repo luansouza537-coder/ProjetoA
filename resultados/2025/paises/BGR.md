@@ -1,12 +1,12 @@
-# Bulgaria — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
+# Bulgaria — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Moderado · Score: 73,0/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Moderado · Score: 72,3/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 62,6 · máximo 77,4 (informativos)
+- Limites extremos: mínimo 62,0 · máximo 76,9 (informativos)
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 77,3 | ×1,05 — melhorando (+33,5 pontos) | 81,2 | 85% | `████████████████░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 86,9 | ×0,95 — deteriorando (-24,2 pontos) | 82,5 | 90% | `█████████████████░░░` |
-| C Fiscal | 13,0% | 86,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 86,4 | 94% | `█████████████████░░░` |
+| C Fiscal | 13,0% | 81,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,8 | 94% | `████████████████░░░░` |
 | D Setor Externo | 16,0% | 67,5 | ×0,95 — deteriorando (-58,5 pontos) | 64,1 | 83% | `█████████████░░░░░░░` |
 | E Trabalho e Social | 16,0% | 87,2 | ×1,05 — melhorando (+5,8 pontos) | 91,6 | 75% | `██████████████████░░` |
 | F1 Capacidade Estatal | 7,0% | 80,6 | ×1,05 — melhorando (+30,3 pontos) | 84,6 | 70% | `█████████████████░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 29,9 | 70,0 | Não |  | Limiar: threshold fixo (emergente) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 29,9 | 50,0 | Não |  | Limiar: threshold fixo (fx) |
 | Reservas < 2 meses de importações | macro | 7,2 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 3,5 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | -0,4 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 11,1 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -4,8 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -71,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | -2,63 | 2025 | Observado | 47,4 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 35,87 | 2025 | Observado | 100,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 1,05 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 29,90 | 2025 | Observado | 100,0 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 29,90 | 2025 | Observado | 80,4 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Não aplicável | — | 10% | Não aplicável pelo perfil |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 82,80 | 2022 | Derivado (substituição) | 100,0 | 10% | OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit); População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB |

@@ -1,12 +1,12 @@
-# Cote d'Ivoire — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
+# Cote d'Ivoire — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Frágil (1 veto macro) · Score: 49,5/100 · Fit share: 77% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Intermédio · Score: 51,6/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Frágil; faixa Frágil a Intermédio
-- Limites extremos: mínimo 41,3 · máximo 59,2 (informativos)
+- Classe central: Intermédio; faixa Intermédio a Moderado
+- Limites extremos: mínimo 43,0 · máximo 60,9 (informativos)
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 63,8 | ×1,05 — melhorando (+34,4 pontos) | 67,0 | 95% | `█████████████░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 62,9 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 62,9 | 48% ⚠ Parcial | `█████████████░░░░░░░` |
-| C Fiscal | 13,0% | 35,2 | ×1,00 — estável (+1,0 pontos) | 35,2 | 85% | `███████░░░░░░░░░░░░░` |
+| C Fiscal | 13,0% | 50,4 | ×1,00 — estável (+3,0 pontos) | 50,4 | 85% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 77,2 | ×1,05 — melhorando (+22,4 pontos) | 81,0 | 92% | `████████████████░░░░` |
 | E Trabalho e Social | 16,0% | 38,2 | ×1,05 — melhorando (+10,4 pontos) | 40,1 | 80% | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 42,2 | ×1,05 — melhorando (+20,8 pontos) | 44,3 | 60% | `█████████░░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 57,1 | 55,0 | **Sim** |  | Limiar: threshold fixo (fronteira); variação 5 anos +10.8 p.p. |
+| Dívida pública/PIB acima do limiar e crescente | macro | 57,1 | 70,0 | Não |  | Limiar: threshold fixo (uniao_monetaria) |
 | Reservas < 2 meses de importações | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Inflação > 25% ou deflação persistente com recessão | macro | 0,1 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Serviço da dívida/exportações > 40% | macro | 17,3 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | 0,1 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -71,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | -0,20 | 2025 | Observado | 95,9 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 17,01 | 2025 | Observado | 20,1 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 16,28 | 2025 | Derivado (método) | 37,2 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 57,10 | 2025 | Observado | 0,0 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 57,10 | 2025 | Observado | 64,5 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 12,10 | 2022 | Derivado (substituição) | 0,0 | 10% | OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit); População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB |

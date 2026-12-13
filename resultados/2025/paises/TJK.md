@@ -1,9 +1,9 @@
-# Tajikistan — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+# Tajikistan — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Moderado · Score: 60,5/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Moderado · Score: 60,5/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 52,3 · máximo 67,5 (informativos)
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 72,3 | ×1,00 — estável (+2,8 pontos) | 72,3 | 95% | `██████████████░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 83,6 | ×1,00 — série de 5 anos em 4/9 indicadores — ×1,00 declarado | 83,6 | 55% | `█████████████████░░░` |
-| C Fiscal | 13,0% | 89,2 | ×1,05 — melhorando (+49,9 pontos) | 93,7 | 85% | `███████████████████░` |
+| C Fiscal | 13,0% | 89,2 | ×1,05 — melhorando (+56,7 pontos) | 93,7 | 85% | `███████████████████░` |
 | D Setor Externo | 16,0% | 80,1 | ×1,05 — melhorando (+24,5 pontos) | 84,1 | 100% | `█████████████████░░░` |
 | E Trabalho e Social | 16,0% | 54,6 | ×1,05 — melhorando (+7,9 pontos) | 57,3 | 80% | `███████████░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 57,0 | ×1,00 — estável (-3,6 pontos) | 57,0 | 70% | `███████████░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 18,6 | 55,0 | Não |  | Limiar: threshold fixo (fronteira) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 18,6 | 50,0 | Não |  | Limiar: threshold fixo (fx) |
 | Reservas < 2 meses de importações | macro | 5,7 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 3,4 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | -1,2 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 8,5 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -0,6 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

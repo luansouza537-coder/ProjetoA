@@ -144,6 +144,7 @@ ALERTA_TXT = {
     "servico_divida": "O pagamento da dívida externa está perto do limite de alerta.",
     "conflito": "Há conflito armado de baixa intensidade no país.",
     "default": "A análise de dívida do FMI aponta risco alto.",
+    "risco_bancario": "O crédito cresceu muito acima da tendência: risco de crise bancária nos próximos anos.",
 }
 FAQ = [
     ("De onde vêm os dados?",
@@ -659,6 +660,13 @@ def notas_dados(entrada: dict | None) -> str:
                      "2024, Bank of Canada / Bank of England) e ainda não confirmado para o ano atual.</li>")
     elif nd.startswith("revisto"):
         itens.append(f"<li><strong>Incumprimento da dívida</strong>: {html.escape(nd[len('revisto: '):])}.</li>")
+    if entrada.get("divida_predominante_fx"):
+        porque = entrada.get("nota_divida_fx") or "declarado"
+        itens.append(f"<li><strong>Dívida em moeda estrangeira</strong>: {html.escape(porque)}. Por isso o limite de "
+                     "dívida pública é mais exigente (seguro até 25% do PIB, preocupante a partir de 50%).</li>")
+    if entrada.get("grupo_divida") == "uniao_monetaria":
+        itens.append("<li><strong>Dívida pública</strong>: avaliada com o critério da união monetária (UEMOA ou "
+                     "CEMAC): preocupante a partir de 70% do PIB.</li>")
     if ev.get("conflito_externo"):
         itens.append("<li><strong>Conflito armado</strong>: o país participa num conflito fora do seu território "
                      "(UCDP). Não conta como conflito no país.</li>")
@@ -692,7 +700,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None) ->
                        f"económica. Para {html.escape(nome)} só há dados suficientes em {len(com)}"
                        f"{': ' + _lista_pt(com) if com else ''}. "
                        "Isto acontece com microestados, territórios e países que deixaram de publicar estatísticas.</p>")
-        graves = [v for v in r["vetos"] if v["estado"] == "acionado"]
+        graves = [v for v in r["vetos"] if v["estado"] == "acionado" and v["categoria"] != "alerta"]
         alerta = ("" if not graves else '<div class="avisos grave"><h2>Alertas graves</h2><ul>'
                   + "".join(f'<li class="aviso-forte">⚠️ {VETO_TXT.get(v["id"], v["nome"])}</li>' for v in graves)
                   + "</ul></div>")
@@ -704,8 +712,9 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None) ->
         return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao">{corpo}</section>', raiz="../")
 
     score = float(l["score"])
-    vetos = [v for v in r["vetos"] if v["estado"] == "acionado"]
-    alertas = [v for v in r["vetos"] if v["alerta"] and v["estado"] != "acionado"]
+    vetos = [v for v in r["vetos"] if v["estado"] == "acionado" and v["categoria"] != "alerta"]
+    alertas = [v for v in r["vetos"] if (v["alerta"] and v["estado"] != "acionado")
+               or (v["estado"] == "acionado" and v["categoria"] == "alerta")]
     fs = r["fit_share"]
     qual = "boa" if fs >= 65 else "razoável" if fs >= 55 else "limitada"
     c0 = (r.get("classificacao") or [{}])[0]
@@ -807,6 +816,18 @@ abaixo de 25 (regimes sem eleições livres nem imprensa livre), ou a área «Go
 não passa de Moderado, por mais rico que seja.</li>
 <li><strong>Pressão sobre a moeda.</strong> Medimos se a moeda está a cair e as reservas a esvaziar mais do que é
 normal no próprio país. Acima de 2 desvios do normal, é um alerta grave.</li>
+<li><strong>Dívida em moeda estrangeira pesa mais.</strong> Quando mais de 60% da dívida do Estado é externa
+(quase sempre em dólares ou euros), o nível seguro de dívida desce para 25% do PIB e o preocupante para 50%:
+uma desvalorização faz a dívida crescer de um dia para o outro. Não se aplica a quem emite moeda de reserva nem a
+quem não tem moeda própria.</li>
+<li><strong>As uniões monetárias africanas têm o seu próprio limite.</strong> Na UEMOA e na CEMAC (franco CFA), o
+limite de dívida preocupante é 70% do PIB, o critério de convergência das próprias uniões.</li>
+<li><strong>Quem deixou de pagar não é premiado.</strong> Um país em incumprimento paga pouco da dívida porque
+deixou de pagar, não porque deva pouco. Enquanto o incumprimento durar, o pagamento da dívida externa fica com a nota
+mínima.</li>
+<li><strong>Alerta de risco bancário.</strong> Quando o crédito cresce mais de 10 pontos do PIB acima da sua
+tendência (o limite usado pelos bancos centrais), mostramos um alerta. Não muda a classe, mas nos últimos 20 anos,
+com este alerta, houve crise bancária nos 3 anos seguintes em 19% dos casos, contra 3% sem ele.</li>
 <li><strong>Depender do petróleo é um risco.</strong> Quando petróleo e gás pesam mais de 20% das exportações, a
 nota das relações com o exterior desce; acima de 60%, esse indicador vale zero.</li>
 <li><strong>Crédito a mais também conta como risco.</strong> Crédito a famílias e empresas até 100% do PIB é sinal

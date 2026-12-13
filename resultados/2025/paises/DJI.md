@@ -1,12 +1,12 @@
-# Djibouti — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+# Djibouti — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Frágil (1 veto macro) · Score: 49,5/100 · Fit share: 72% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Frágil (1 veto macro) · Score: 48,7/100 · Fit share: 72% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 40,0 · máximo 61,2 (informativos)
+- Limites extremos: mínimo 39,3 · máximo 60,5 (informativos)
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 81,5 | ×1,05 — melhorando (+33,3 pontos) | 85,6 | 95% | `█████████████████░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 77,7 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 77,7 | 44% ⚠ Parcial | `████████████████░░░░` |
-| C Fiscal | 13,0% | 76,2 | ×1,00 — estável (+1,7 pontos) | 76,2 | 75% | `███████████████░░░░░` |
+| C Fiscal | 13,0% | 69,4 | ×1,00 — estável (+4,2 pontos) | 69,4 | 75% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 56,5 | ×0,95 — deteriorando (-9,0 pontos) | 53,6 | 91% | `███████████░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 26,5 | ×1,00 — estável (-0,8 pontos) | 26,5 | 68% | `█████░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 40,5 | ×1,00 — estável (+4,3 pontos) | 40,5 | 60% | `████████░░░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 31,3 | 55,0 | Não |  | Limiar: threshold fixo (fronteira) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 31,3 | 50,0 | Não |  | Limiar: threshold fixo (fx) |
 | Reservas < 2 meses de importações | macro | 0,8 | 2,0 | **Sim** |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | -0,3 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | 2,0 | Não verificável |  | Sem dado válido |
 | Serviço da dívida/exportações > 40% | macro | 3,6 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | 4,5 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -71,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | -1,16 | 2025 | Observado | 76,9 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 18,60 | 2025 | Observado | 36,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 1,32 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 31,30 | 2025 | Observado | 100,0 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 31,30 | 2025 | Observado | 74,8 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 12,30 | 2019 | Excluído | — | 10% | Fora da janela de idade (6 anos > 3) |

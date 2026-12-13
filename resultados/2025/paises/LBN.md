@@ -1,12 +1,12 @@
-# Lebanon — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+# Lebanon — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 44,0/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.2 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 41,0/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 37,1 · máximo 54,0 (informativos)
+- Limites extremos: mínimo 34,6 · máximo 51,6 (informativos)
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | A Atividade e Transformação Produtiva | 9,0% | 57,2 | ×1,05 — melhorando (+21,5 pontos) | 60,0 | 85% | `████████████░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 48,6 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 48,6 | 40% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | C Fiscal | 13,0% | 50,0 | ×1,05 — melhorando (+50,5 pontos) | 52,5 | 94% | `███████████░░░░░░░░░` |
-| D Setor Externo | 16,0% | 40,5 | ×1,00 — estável (-2,3 pontos) | 40,5 | 100% | `████████░░░░░░░░░░░░` |
+| D Setor Externo | 16,0% | 26,5 | ×0,95 — deteriorando (-13,4 pontos) | 25,2 | 100% | `█████░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 50,6 | ×1,00 — estável (-2,2 pontos) | 50,6 | 75% | `██████████░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 42,2 | ×0,95 — deteriorando (-8,7 pontos) | 40,1 | 70% | `████████░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 139,4 | 55,0 | Não | ⚠ | Limiar: threshold fixo (fronteira); variação 5 anos -18.7 p.p. |
+| Dívida pública/PIB acima do limiar e crescente | macro | 139,4 | 50,0 | Não | ⚠ | Limiar: threshold fixo (fx); variação 5 anos -18.7 p.p. |
 | Reservas < 2 meses de importações | macro | 13,6 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 14,6 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | 1,0 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 13,8 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | default | incumprimento, atrasados, reestruturação ou DSA «em distress» | **Sim** |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | — | 10,0 | Não verificável |  | Sem dado válido |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -84,7 +85,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Conta corrente (% PIB) | -22,50 | 2025 | Observado | 0,0 | 10% | FMI WEO (BCA_NGDPD) |
 | Reservas brutas (meses de importações) | 13,60 | 2023 | Observado | 100,0 | 13% | Banco Mundial WDI (FI.RES.TOTL.MO) |
 | Dívida externa (% PIB; líquida em P1/P3) | 261,65 | 2024 | Derivado (substituição) | 0,0 | 10% | Banco Mundial WDI (DT.DOD.DECT.GN.ZS); Em % do RNB, não do PIB |
-| Serviço da dívida externa (% exportações) | 13,78 | 2025 | Observado | 100,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS); Aviso: o serviço da dívida é baixo porque o país deixou de pagar parte da dívida, não porque a dívida pese pouco |
+| Serviço da dívida externa (% exportações) | 13,78 | 2025 | Observado | 0,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS); Aviso: o serviço da dívida é baixo porque o país deixou de pagar parte da dívida, não porque a dívida pese pouco |
 | Basic Balance (CC + IED líquido, % PIB) | -19,60 | 2023 | Derivado (método) | 0,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
 | Remessas (% PIB) | 33,35 | 2023 | Observado | 0,0 | 5% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |

@@ -40,7 +40,7 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 - **Default soberano:** os países Frágeis/Críticos tiveram 5,6 vezes mais crises do que os Fortes/Moderados (11,0% contra 2,0%).
 - **Crise cambial:** os países Frágeis/Críticos tiveram 5,0 vezes mais crises do que os Fortes/Moderados (12,0% contra 2,4%).
 
-### Vetos macro: taxa de crise quando acionados
+### Vetos macro e alertas: taxa de crise quando acionados
 
 | Veto | País-anos acionado | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|---|

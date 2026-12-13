@@ -1,12 +1,12 @@
-# Sierra Leone — Análise de país (método v7.1)
+# Sierra Leone — Análise de país (método v7.2)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Crítico (2+ vetos) · Score: 40,9/100 · Fit share: 74% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.2 · Classificação: Crítico (2+ vetos) · Score: 37,9/100 · Fit share: 74% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15)
-- Limites extremos: mínimo 33,7 · máximo 52,0 (informativos)
+- Limites extremos: mínimo 31,2 · máximo 49,4 (informativos)
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | A Atividade e Transformação Produtiva | 9,0% | 62,3 | ×1,05 — melhorando (+50,7 pontos) | 65,5 | 95% | `█████████████░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 34,1 | ×0,95 — deteriorando (-37,3 pontos) | 32,4 | 75% | `██████░░░░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 34,1 | ×0,95 — deteriorando (-10,1 pontos) | 32,4 | 75% | `██████░░░░░░░░░░░░░░` |
-| D Setor Externo | 16,0% | 49,5 | ×1,00 — estável (-0,6 pontos) | 49,5 | 83% | `██████████░░░░░░░░░░` |
+| D Setor Externo | 16,0% | 32,7 | ×0,95 — deteriorando (-13,1 pontos) | 31,0 | 83% | `██████░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 29,0 | ×1,00 — estável (+0,0 pontos) | 29,0 | 71% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 39,7 | ×1,05 — melhorando (+18,4 pontos) | 41,7 | 70% | `████████░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,9 | ×1,00 — estável (-2,8 pontos) | 0,9 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -35,6 +35,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Serviço da dívida/exportações > 40% | macro | 7,6 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | default | incumprimento, atrasados, reestruturação ou DSA «em distress» | **Sim** |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | 1,2 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -84,7 +85,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Conta corrente (% PIB) | -5,20 | 2025 | Observado | 0,0 | 10% | FMI WEO (BCA_NGDPD) |
 | Reservas brutas (meses de importações) | 1,75 | 2024 | Observado | 0,0 | 13% | Banco Mundial WDI (FI.RES.TOTL.MO) |
 | Dívida externa (% PIB; líquida em P1/P3) | 31,93 | 2025 | Derivado (substituição) | 90,4 | 10% | Banco Mundial WDI (DT.DOD.DECT.GN.ZS); Em % do RNB, não do PIB |
-| Serviço da dívida externa (% exportações) | 7,57 | 2025 | Observado | 100,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
+| Serviço da dívida externa (% exportações) | 7,57 | 2025 | Observado | 0,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
 | Basic Balance (CC + IED líquido, % PIB) | -3,45 | 2024 | Derivado (método) | 0,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
 | Remessas (% PIB) | 4,60 | 2024 | Observado | 100,0 | 5% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |

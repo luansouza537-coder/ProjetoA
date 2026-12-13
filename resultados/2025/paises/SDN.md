@@ -1,12 +1,12 @@
-# Sudan — Análise de país (método v7.1)
+# Sudan — Análise de país (método v7.2)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Crítico (2+ vetos) · Score: 27,4/100 · Fit share: 61% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.2 · Classificação: Crítico · Score: 23,2/100 · Fit share: 61% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 18,7 · máximo 51,3 (informativos)
+- Limites extremos: mínimo 15,8 · máximo 47,9 (informativos)
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | A Atividade e Transformação Produtiva | 9,0% | 13,6 | ×1,05 — melhorando (+14,5 pontos) | 14,3 | 70% | `███░░░░░░░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 1/9 indicadores — ×1,00 declarado | 0,0 | 20% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 29,7 | ×1,05 — melhorando (+14,1 pontos) | 31,2 | 75% | `██████░░░░░░░░░░░░░░` |
-| D Setor Externo | 16,0% | 64,0 | ×1,05 — melhorando (+8,8 pontos) | 67,2 | 71% | `█████████████░░░░░░░` |
+| D Setor Externo | 16,0% | 44,3 | ×0,95 — deteriorando (-9,3 pontos) | 42,1 | 71% | `████████░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 17,8 | ×1,00 — série de 5 anos em 9/22 indicadores — ×1,00 declarado | 17,8 | 59% | `████░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 12,1 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 12,1 | 40% ⚠ Parcial | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -35,6 +35,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Serviço da dívida/exportações > 40% | macro | 3,6 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | guerra | guerra (≥1.000 mortes/ano) ou controlo territorial | **Sim** |  |  |
 | Default / debt distress | existencial | default | incumprimento, atrasados, reestruturação ou DSA «em distress» | **Sim** |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | — | 10,0 | Não verificável |  | Sem dado válido |
 
 Teste de funcionalidade do Estado (5.2): **indeterminado**
 
@@ -86,7 +87,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Conta corrente (% PIB) | -8,60 | 2025 | Observado | 0,0 | 10% | FMI WEO (BCA_NGDPD) |
 | Reservas brutas (meses de importações) | 0,19 | 2017 | Excluído | — | 13% | Fora da janela de idade (8 anos > 2) |
 | Dívida externa (% PIB; líquida em P1/P3) | 41,26 | 2025 | Derivado (substituição) | 43,7 | 10% | Banco Mundial WDI (DT.DOD.DECT.GN.ZS); Em % do RNB, não do PIB |
-| Serviço da dívida externa (% exportações) | 3,60 | 2025 | Observado | 100,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
+| Serviço da dívida externa (% exportações) | 3,60 | 2025 | Observado | 0,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
 | Basic Balance (CC + IED líquido, % PIB) | -8,60 | 2025 | Derivado (método) | 0,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
 | Remessas (% PIB) | 0,02 | 2025 | Observado | 100,0 | 5% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |

@@ -394,3 +394,35 @@ def test_v71_novos_indicadores_e_pesos():
     assert "cpi" in v71["blocos"]["F2"]["indicadores"]["governanca"]["sub"]
     assert v71["blocos"]["D"]["indicadores"]["dep_cereais"]["peso"] == 8
     assert v71["cobertura_minima"]["pelo_menos_um_macro"] == ["B", "C", "D"]      # herdado da v7.0
+
+
+def _folha(r, fid):
+    return next(f for b in r["blocos"] for l in b.linhas for f in l.folhas if f.id == fid)
+
+
+def test_v72_servico_da_divida_com_nota_minima_em_default():
+    v72 = carregar_config(RAIZ / "config" / "v7.2.yaml")
+    v72["monte_carlo"]["ativo"] = False
+    p = copy.deepcopy(BASE)
+    assert _folha(analisar(p, v72), "servico_divida").score > 0
+    p["eventos"]["default"] = "default"
+    f = _folha(analisar(p, v72), "servico_divida")
+    assert f.score == 0 and "incumprimento" in f.motivo
+
+
+def test_v72_grupo_da_uniao_monetaria_e_alerta_bancario_nao_muda_classe():
+    v72 = carregar_config(RAIZ / "config" / "v7.2.yaml")
+    v72["monte_carlo"]["ativo"] = False
+    p = copy.deepcopy(BASE)
+    p["grupo_rendimento"], p["acesso_mercado"] = "baixo", False
+    p["dados"]["divida_publica"] = {"valor": 62.0, "ano": 2024, "fonte": "x", "valor_5a": 50.0}
+    divida = lambda r: next(v for v in r["vetos"] if v["id"] == "divida")
+    assert divida(analisar(p, v72))["estado"] == "acionado"                     # fronteira: limiar 55
+    p["grupo_divida"] = "uniao_monetaria"
+    assert divida(analisar(p, v72))["estado"] == "nao"                          # UEMOA/CEMAC: limiar 70
+    sem = analisar(p, v72)
+    p["dados"]["credit_gap"] = {"valor": 14.0, "ano": 2024, "fonte": "x"}
+    com = analisar(p, v72)
+    alerta = next(v for v in com["vetos"] if v["id"] == "risco_bancario")
+    assert alerta["estado"] == "acionado" and alerta["categoria"] == "alerta"
+    assert com["classificacao"] == sem["classificacao"] and com["n_macro"] == sem["n_macro"]

@@ -26,7 +26,7 @@ from .montar import calcular_finais, montar_ano
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CACHE = RAIZ / "cache"
-CONFIG_PADRAO = "v7.1.yaml"          # versão oficial do método usada por omissão
+CONFIG_PADRAO = "v7.2.yaml"          # versão oficial do método usada por omissão
 
 
 def _carregar(forcar=False):
@@ -60,7 +60,8 @@ def _linha_resumo(meta, entrada, r, cfg):
         "vetos_macro": "; ".join(v["nome"] for v in r["vetos"] if v["estado"] == "acionado" and v["categoria"] == "macro"),
         "vetos_existenciais": "; ".join(v["nome"] for v in r["vetos"]
                                         if v["estado"] == "acionado" and v["categoria"] == "existencial"),
-        "alertas": "; ".join(v["nome"] for v in r["vetos"] if v["alerta"]),
+        "alertas": "; ".join(v["nome"] for v in r["vetos"]
+                             if v["alerta"] or (v["estado"] == "acionado" and v["categoria"] == "alerta")),
         "indicadores_automaticos": len(entrada["dados"]),
         **{f"bloco_{b}": (None if blocos.get(b, {}).get("ajustado") is None else round(blocos[b]["ajustado"], 1))
            for b in ["A", "B", "C", "D", "E", "F1", "F2", "G", "H"]},

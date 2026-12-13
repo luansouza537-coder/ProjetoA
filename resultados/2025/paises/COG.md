@@ -1,12 +1,12 @@
-# Congo, Rep. — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
+# Congo, Rep. — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 37,0/100 · Fit share: 73% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.2 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 34,0/100 · Fit share: 73% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 29,6 · máximo 49,1 (informativos)
+- Classe central: Frágil; faixa Crítico a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
+- Limites extremos: mínimo 27,2 · máximo 46,6 (informativos)
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 | A Atividade e Transformação Produtiva | 9,0% | 61,2 | ×1,05 — melhorando (+35,4 pontos) | 64,3 | 85% | `█████████████░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 52,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 52,0 | 83% | `██████████░░░░░░░░░░` |
 | C Fiscal | 13,0% | 65,6 | ×1,00 — estável (-2,6 pontos) | 65,6 | 75% | `█████████████░░░░░░░` |
-| D Setor Externo | 16,0% | 39,0 | ×0,95 — deteriorando (-36,2 pontos) | 37,1 | 84% | `███████░░░░░░░░░░░░░` |
+| D Setor Externo | 16,0% | 19,6 | ×0,95 — deteriorando (-46,8 pontos) | 18,6 | 84% | `████░░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 28,5 | ×1,05 — melhorando (+12,0 pontos) | 29,9 | 75% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 12,1 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 12,1 | 47% ⚠ Parcial | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 100,4 | 55,0 | Não | ⚠ | Limiar: threshold fixo (fronteira); variação 5 anos -9.6 p.p. |
+| Dívida pública/PIB acima do limiar e crescente | macro | 100,4 | 70,0 | Não | ⚠ | Limiar: threshold fixo (uniao_monetaria); variação 5 anos -9.6 p.p. |
 | Reservas < 2 meses de importações | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Inflação > 25% ou deflação persistente com recessão | macro | 2,6 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Serviço da dívida/exportações > 40% | macro | 7,5 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | default | incumprimento, atrasados, reestruturação ou DSA «em distress» | **Sim** |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -1,2 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -84,7 +85,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Conta corrente (% PIB) | -5,10 | 2025 | Observado | 0,0 | 10% | FMI WEO (BCA_NGDPD) |
 | Reservas brutas (meses de importações) | — | — | Não aplicável | — | 13% | Não aplicável pelo perfil |
 | Dívida externa (% PIB; líquida em P1/P3) | 52,81 | 2025 | Derivado (substituição) | 0,0 | 10% | Banco Mundial WDI (DT.DOD.DECT.GN.ZS); Em % do RNB, não do PIB |
-| Serviço da dívida externa (% exportações) | 7,50 | 2025 | Observado | 100,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
+| Serviço da dívida externa (% exportações) | 7,50 | 2025 | Observado | 0,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
 | Basic Balance (CC + IED líquido, % PIB) | -7,33 | 2021 | Excluído | — | 8% | Fora da janela de idade (4 anos > 2) |
 | Remessas (% PIB) | 0,30 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 2) |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |

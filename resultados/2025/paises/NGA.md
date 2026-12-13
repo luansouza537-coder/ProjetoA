@@ -1,12 +1,12 @@
-# Nigeria — Análise de país (método v7.1)
+# Nigeria — Análise de país (método v7.2)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.1 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 43,5/100 · Fit share: 78% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
-- Não funcional: **Método: v7.1 · Classificação: Frágil (Estado não funcional) · Score: 43,5/100 · Fit share: 78% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+- Funcional: **Método: v7.2 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 43,5/100 · Fit share: 78% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+- Não funcional: **Método: v7.2 · Classificação: Frágil (Estado não funcional) · Score: 43,5/100 · Fit share: 78% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15)
@@ -39,6 +39,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Serviço da dívida/exportações > 40% | macro | 19,3 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | guerra | guerra (≥1.000 mortes/ano) ou controlo territorial | **Sim** |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | 1,8 | 10,0 | Não |  |  |
 
 Teste de funcionalidade do Estado (5.2): **indeterminado**
 

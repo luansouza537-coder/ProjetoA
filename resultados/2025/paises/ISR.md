@@ -1,12 +1,12 @@
-# Israel — Análise de país (método v7.1)
+# Israel — Análise de país (método v7.2)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.1 · Classificação: Moderado (alerta geopolítico (Estado funcional)) · Score: 80,0/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
-- Não funcional: **Método: v7.1 · Classificação: Intermédio (Estado não funcional) · Score: 80,0/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+- Funcional: **Método: v7.2 · Classificação: Moderado (alerta geopolítico (Estado funcional)) · Score: 80,0/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+- Não funcional: **Método: v7.2 · Classificação: Intermédio (Estado não funcional) · Score: 80,0/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
 - Classe central: Intermédio; faixa Frágil a Intermédio
@@ -39,6 +39,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Serviço da dívida/exportações > 40% | macro | — | 40,0 | Não verificável |  | Sem dado válido |
 | Conflito armado ativo | existencial | guerra | guerra (≥1.000 mortes/ano) ou controlo territorial | **Sim** |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | 3,5 | 10,0 | Não |  |  |
 
 Teste de funcionalidade do Estado (5.2): **indeterminado**
 

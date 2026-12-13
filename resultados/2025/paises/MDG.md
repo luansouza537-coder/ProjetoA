@@ -1,12 +1,12 @@
-# Madagascar — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+# Madagascar — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Intermédio · Score: 41,3/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Intermédio · Score: 40,4/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15)
-- Limites extremos: mínimo 35,0 · máximo 50,1 (informativos)
+- Limites extremos: mínimo 34,3 · máximo 49,3 (informativos)
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 64,0 | ×1,05 — melhorando (+46,6 pontos) | 67,2 | 95% | `█████████████░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 36,7 | ×0,95 — deteriorando (-16,8 pontos) | 34,9 | 74% | `███████░░░░░░░░░░░░░` |
-| C Fiscal | 13,0% | 42,4 | ×1,05 — melhorando (+20,7 pontos) | 44,6 | 85% | `█████████░░░░░░░░░░░` |
+| C Fiscal | 13,0% | 36,0 | ×1,05 — melhorando (+15,1 pontos) | 37,8 | 85% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 65,6 | ×1,05 — melhorando (+9,3 pontos) | 68,9 | 91% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 30,3 | ×1,00 — estável (-0,1 pontos) | 30,3 | 80% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 3,0 | ×1,00 — estável (+4,2 pontos) | 3,0 | 60% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 47,7 | 55,0 | Não |  | Limiar: threshold fixo (fronteira) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 47,7 | 50,0 | Não | ⚠ | Limiar: threshold fixo (fx) |
 | Reservas < 2 meses de importações | macro | 5,5 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 8,0 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | -0,1 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 9,0 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -0,6 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -71,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | -1,41 | 2025 | Observado | 71,7 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 11,43 | 2025 | Observado | 0,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 5,96 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 47,70 | 2025 | Observado | 36,5 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 47,70 | 2025 | Observado | 9,2 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 15,40 | 2022 | Derivado (substituição) | 0,0 | 10% | OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit); População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB |

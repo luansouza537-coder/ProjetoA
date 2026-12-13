@@ -7,7 +7,7 @@ import statistics
 from dataclasses import dataclass, field
 
 from .escalas import pontuar
-from .vetos import CLASSES, aplicar_escada, avaliar_vetos, estado_funcional
+from .vetos import CLASSES, EVENTOS_DEFAULT, aplicar_escada, avaliar_vetos, estado_funcional
 
 TIPOS = {"observado", "metodo", "substituicao", "projecao", "triangulado", "excluido", "nao_aplicavel"}
 GRAVIDADE = {"observado": 0, "metodo": 1, "substituicao": 2, "projecao": 3, "triangulado": 3}
@@ -185,6 +185,11 @@ def _avaliar_folha(f: Folha, item: dict, cfg: dict, pais: dict, ctx: dict) -> No
         v5 = 5 if f.id == "ituc" and str(f.valor_5a).strip() == "5+" else f.valor_5a
         f.score_5a = pontuar(v5, f.escala, grupo)
     f.estado = "ok"
+    if f.id in (cfg.get("pior_com_default") or []) and \
+            str((pais.get("eventos") or {}).get("default", "")).lower() in EVENTOS_DEFAULT:
+        # v7.2: em incumprimento, o que o país paga já não mede o peso da dívida (deixou de pagar parte dela)
+        f.score = 0.0
+        f.motivo = "País em incumprimento: o valor pago não reflete as obrigações; nota mínima (v7.2)"
 
 
 def preparar(pais: dict, cfg: dict) -> tuple[list[Bloco], dict]:

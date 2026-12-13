@@ -1,12 +1,12 @@
-# Uzbekistan — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+# Uzbekistan — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Moderado · Score: 56,1/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Moderado · Score: 56,2/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 49,5 · máximo 62,6 (informativos)
+- Limites extremos: mínimo 49,6 · máximo 62,8 (informativos)
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 85,8 | ×1,05 — melhorando (+28,8 pontos) | 90,0 | 95% | `██████████████████░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 60,4 | ×1,00 — série de 5 anos em 4/9 indicadores — ×1,00 declarado | 60,4 | 74% | `████████████░░░░░░░░` |
-| C Fiscal | 13,0% | 89,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 89,6 | 85% | `██████████████████░░` |
+| C Fiscal | 13,0% | 86,2 | ×1,05 — melhorando (+27,4 pontos) | 90,5 | 85% | `██████████████████░░` |
 | D Setor Externo | 16,0% | 48,9 | ×0,95 — deteriorando (-13,3 pontos) | 46,4 | 100% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 71,2 | ×1,05 — melhorando (+23,6 pontos) | 74,8 | 80% | `███████████████░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 72,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 72,5 | 70% | `███████████████░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 28,6 | 55,0 | Não |  | Limiar: threshold fixo (fronteira) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 28,6 | 50,0 | Não |  | Limiar: threshold fixo (fx) |
 | Reservas < 2 meses de importações | macro | 13,6 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 8,8 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | -5,3 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 29,2 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -5,3 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -71,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | -0,92 | 2025 | Observado | 81,5 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 25,72 | 2025 | Observado | 100,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 2,81 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 28,60 | 2025 | Observado | 100,0 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 28,60 | 2025 | Observado | 85,6 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 56,00 | 2022 | Derivado (substituição) | 52,0 | 10% | OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit); População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB |

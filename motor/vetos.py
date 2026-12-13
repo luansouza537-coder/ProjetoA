@@ -145,7 +145,13 @@ def avaliar_vetos(pais: dict, folhas: dict, cfg: dict, ctx: dict) -> list[dict]:
                 linhas.append(_linha(vid, cv, bool(ev), "Sim", "acionado" if ev else "nao"))
 
         elif "indicador" in cv:          # veto genérico: indicador acima do limiar
-            v = _num(folhas.get(cv["indicador"]))
+            f = folhas.get(cv["indicador"])
+            v = _num(f)
+            if f is None:                # dado que não entra na nota (ex.: credit gap desde a v7.0): lê a entrada
+                e = (pais.get("dados") or {}).get(cv["indicador"]) or {}
+                janela = (cfg.get("janelas") or {}).get(cv.get("janela", "macro"), 3)
+                if e.get("valor") is not None and e.get("ano") is not None and ctx["ano_ref"] - int(e["ano"]) <= janela:
+                    v = float(e["valor"])
             lim = cv["limiar"]
             if v is None:
                 linhas.append(_linha(vid, cv, limiar=lim, estado="nao_verificavel", nota="Sem dado válido"))

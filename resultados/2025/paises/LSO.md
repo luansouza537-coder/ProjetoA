@@ -1,12 +1,12 @@
-# Lesotho — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+# Lesotho — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Moderado · Score: 60,8/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Moderado · Score: 60,0/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 51,4 · máximo 67,6 (informativos)
+- Limites extremos: mínimo 50,7 · máximo 66,9 (informativos)
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 44,3 | ×1,00 — estável (+1,0 pontos) | 44,3 | 95% | `█████████░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 88,5 | ×1,05 — melhorando (+18,4 pontos) | 92,9 | 90% | `███████████████████░` |
-| C Fiscal | 13,0% | 80,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 80,8 | 75% | `████████████████░░░░` |
+| C Fiscal | 13,0% | 74,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 74,0 | 75% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 67,5 | ×1,05 — melhorando (+34,7 pontos) | 70,9 | 91% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 35,8 | ×1,00 — estável (-1,1 pontos) | 35,8 | 73% | `███████░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 20,7 | ×1,05 — melhorando (+9,7 pontos) | 21,7 | 60% | `████░░░░░░░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 49,4 | 55,0 | Não |  | Limiar: threshold fixo (fronteira) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 49,4 | 50,0 | Não | ⚠ | Limiar: threshold fixo (fx) |
 | Reservas < 2 meses de importações | macro | 5,5 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 4,0 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | -0,8 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 5,2 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | 0,5 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -71,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | 6,43 | 2025 | Observado | 100,0 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 54,72 | 2025 | Observado | 100,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 2,81 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 49,40 | 2025 | Observado | 28,0 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 49,40 | 2025 | Observado | 2,4 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 11,70 | 2021 | Excluído | — | 10% | Fora da janela de idade (4 anos > 3) |

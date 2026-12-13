@@ -1,12 +1,12 @@
-# Tonga — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
+# Tonga — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Moderado · Score: 70,1/100 · Fit share: 72% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Moderado · Score: 69,8/100 · Fit share: 72% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 57,6 · máximo 75,9 (informativos)
+- Limites extremos: mínimo 57,4 · máximo 75,7 (informativos)
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 74,4 | ×1,05 — melhorando (+20,7 pontos) | 78,1 | 95% | `████████████████░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 74,3 | ×0,95 — deteriorando (-11,4 pontos) | 70,5 | 74% | `██████████████░░░░░░` |
-| C Fiscal | 13,0% | 88,2 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 88,2 | 85% | `██████████████████░░` |
+| C Fiscal | 13,0% | 86,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 86,4 | 85% | `█████████████████░░░` |
 | D Setor Externo | 16,0% | 68,5 | ×1,05 — melhorando (+11,5 pontos) | 71,9 | 83% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 78,0 | ×1,00 — série de 5 anos em 10/22 indicadores — ×1,00 declarado | 78,0 | 72% | `████████████████░░░░` |
 | F1 Capacidade Estatal | 7,0% | 63,0 | ×0,95 — deteriorando (-26,9 pontos) | 59,9 | 60% | `████████████░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 26,9 | 70,0 | Não |  | Limiar: threshold fixo (emergente) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 26,9 | 50,0 | Não |  | Limiar: threshold fixo (fx) |
 | Reservas < 2 meses de importações | macro | 11,0 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 3,1 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | 0,1 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 10,9 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -0,3 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -71,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | 1,60 | 2025 | Observado | 100,0 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 49,02 | 2025 | Observado | 100,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 0,86 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 26,90 | 2025 | Observado | 100,0 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 26,90 | 2025 | Observado | 92,4 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 28,20 | 2022 | Derivado (substituição) | 0,0 | 10% | OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit); População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB |

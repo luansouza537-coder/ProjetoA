@@ -1,9 +1,9 @@
-# Bhutan — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+# Bhutan — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Moderado · Score: 65,8/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Moderado · Score: 65,8/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
 - Limites extremos: mínimo 54,4 · máximo 71,4 (informativos)
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 102,6 | 55,0 | Não | ⚠ | Limiar: threshold fixo (fronteira); variação 5 anos -13.4 p.p. |
+| Dívida pública/PIB acima do limiar e crescente | macro | 102,6 | 50,0 | Não | ⚠ | Limiar: threshold fixo (fx); variação 5 anos -13.4 p.p. |
 | Reservas < 2 meses de importações | macro | 6,6 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 2,6 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | -0,6 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 19,5 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -2,0 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

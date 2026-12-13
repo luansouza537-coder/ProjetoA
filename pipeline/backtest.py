@@ -49,7 +49,7 @@ def painel(paises, anos, finais, fontes, eventos, cfg, montar_ano, crises, horiz
             l = {"iso3": iso, "pais": meta["nome"], "ano": t, "score": round(r["score"], 2), "classe": prov,
                  "fit_share": round(r["fit_share"], 1), "rendimento": entrada["grupo_rendimento"],
                  "vetos_macro": ";".join(v["id"] for v in r["vetos"]
-                                         if v["estado"] == "acionado" and v["categoria"] == "macro")}
+                                         if v["estado"] == "acionado" and v["categoria"] in ("macro", "alerta"))}
             todos = {**r["central"]["blocos"], **(r.get("coesao") or {}).get("blocos", {}),
                      **(r.get("longo_prazo") or {}).get("blocos", {})}
             for b in BLOCOS:
@@ -170,7 +170,7 @@ def relatorio(linhas, anos, cfg, horizonte=3) -> str:
             out.append(f"- **{NOMES[alvo]}:** nenhum país Forte/Moderado teve esta crise; "
                        f"{_n(100 * sum(l[alvo] for l in frageis) / len(frageis))}% dos Frágeis/Críticos tiveram.")
 
-    out += ["", "### Vetos macro: taxa de crise quando acionados", "",
+    out += ["", "### Vetos macro e alertas: taxa de crise quando acionados", "",
             "| Veto | País-anos acionado | " + " | ".join(NOMES[a] for a in alvos) + " |",
             "|---|---|" + "---|" * len(alvos)]
     ids = sorted({v for l in linhas for v in (l["vetos_macro"] or "").split(";") if v})

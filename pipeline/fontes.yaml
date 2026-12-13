@@ -104,6 +104,20 @@ indicadores:
   saldo_migratorio:     {derivado: migracao, series: {netm: {fonte: wb, codigo: SM.POP.NETM}, pop: {fonte: wb, codigo: SP.POP.TOTL}}, tipo: metodo, nota: "Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)", projecao_desde: 2024}
 
 # Perfis de aplicabilidade (provisórios). Os restantes países são P4.
+# Séries auxiliares: não são indicadores do método; servem regras do pipeline (v7.2).
+auxiliares:
+  divida_externa_publica_usd: {fonte: wb, codigo: DT.DOD.DPPG.CD}     # dívida pública e garantida externa (IDS)
+  pib_usd: {fonte: wb, codigo: NY.GDP.MKTP.CD}
+
+# Dívida predominantemente em moeda estrangeira (v7.2, `divida_fx_auto` na configuração): calculada com a
+# dívida pública externa ÷ dívida pública total. Ajustes revistos à mão:
+divida_fx:
+  incluir:      # sem dados no IDS, mas com dívida sobretudo em moeda estrangeira
+    ARG: "mais de metade da dívida do Estado em moeda estrangeira (boletim da dívida da Secretaria de Finanças)"
+  excluir:      # a dívida externa do IDS inclui a das empresas públicas; a do Estado é sobretudo em moeda local
+    KAZ: "dívida do Estado sobretudo em tenge; a externa é das empresas públicas (petróleo)"
+    TKM: "dados de dívida opacos e incoerentes (dívida externa maior do que a dívida pública total)"
+
 perfis:
   P1: [USA, GBR, JPN, CHN, CAN, AUS, NZL, CHE, SWE, NOR, KOR, CZE,
        AUT, BEL, HRV, CYP, EST, FIN, FRA, DEU, GRC, IRL, ITA, LVA, LTU, LUX, MLT, NLD, PRT, SVK, SVN, ESP]

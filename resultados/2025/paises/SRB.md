@@ -1,12 +1,12 @@
-# Serbia — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
+# Serbia — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Moderado · Score: 62,5/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Moderado · Score: 60,1/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 52,6 · máximo 69,1 (informativos)
+- Limites extremos: mínimo 50,6 · máximo 67,1 (informativos)
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 65,7 | ×1,05 — melhorando (+7,4 pontos) | 69,0 | 95% | `██████████████░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 93,7 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 93,7 | 49% ⚠ Parcial | `███████████████████░` |
-| C Fiscal | 13,0% | 94,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,5 | 94% | `███████████████████░` |
+| C Fiscal | 13,0% | 78,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,3 | 94% | `████████████████░░░░` |
 | D Setor Externo | 16,0% | 55,3 | ×0,95 — deteriorando (-17,5 pontos) | 52,5 | 91% | `██████████░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 86,2 | ×1,05 — melhorando (+14,6 pontos) | 90,5 | 75% | `██████████████████░░` |
 | F1 Capacidade Estatal | 7,0% | 78,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,2 | 70% | `████████████████░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 42,2 | 70,0 | Não |  | Limiar: threshold fixo (emergente) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 42,2 | 50,0 | Não |  | Limiar: threshold fixo (fx) |
 | Reservas < 2 meses de importações | macro | 6,2 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 3,9 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | -0,7 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 16,0 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -4,2 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -71,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | -0,40 | 2025 | Observado | 92,1 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 40,96 | 2025 | Observado | 100,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 4,44 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 42,20 | 2025 | Observado | 100,0 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 42,20 | 2025 | Observado | 31,2 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Não aplicável | — | 10% | Não aplicável pelo perfil |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 65,40 | 2022 | Derivado (substituição) | 70,8 | 10% | OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit); População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB |

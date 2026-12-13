@@ -1,12 +1,12 @@
-# Ukraine — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
+# Ukraine — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Crítico (2+ vetos) · Score: 42,9/100 · Fit share: 77% · Vetos: 1 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.2 · Classificação: Crítico (2+ vetos) · Score: 40,7/100 · Fit share: 77% · Vetos: 1 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 36,4 · máximo 52,5 (informativos)
+- Limites extremos: mínimo 34,5 · máximo 50,7 (informativos)
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | A Atividade e Transformação Produtiva | 9,0% | 37,7 | ×1,05 — melhorando (+13,3 pontos) | 39,5 | 80% | `████████░░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 49,5 | ×0,95 — deteriorando (-38,8 pontos) | 47,1 | 90% | `█████████░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 44,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 44,0 | 83% | `█████████░░░░░░░░░░░` |
-| D Setor Externo | 16,0% | 60,5 | ×0,95 — deteriorando (-6,6 pontos) | 57,4 | 100% | `███████████░░░░░░░░░` |
+| D Setor Externo | 16,0% | 48,6 | ×0,95 — deteriorando (-17,2 pontos) | 46,2 | 100% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 79,2 | ×1,00 — estável (-0,1 pontos) | 79,2 | 66% | `████████████████░░░░` |
 | F1 Capacidade Estatal | 7,0% | 56,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 56,1 | 55% | `███████████░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 6,7 | ×1,00 — estável (+2,7 pontos) | 6,7 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 107,1 | 70,0 | **Sim** |  | Limiar: threshold fixo (emergente); variação 5 anos +46.6 p.p. |
+| Dívida pública/PIB acima do limiar e crescente | macro | 107,1 | 50,0 | **Sim** |  | Limiar: threshold fixo (fx); variação 5 anos +46.6 p.p. |
 | Reservas < 2 meses de importações | macro | 5,8 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 12,7 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | -0,6 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 16,5 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | guerra | guerra (≥1.000 mortes/ano) ou controlo territorial | **Sim** |  |  |
 | Default / debt distress | existencial | default | incumprimento, atrasados, reestruturação ou DSA «em distress» | **Sim** |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -9,2 | 10,0 | Não |  |  |
 
 Teste de funcionalidade do Estado (5.2): **indeterminado**
 
@@ -86,7 +87,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Conta corrente (% PIB) | -16,00 | 2025 | Observado | 0,0 | 10% | FMI WEO (BCA_NGDPD) |
 | Reservas brutas (meses de importações) | 5,79 | 2025 | Observado | 93,0 | 13% | Banco Mundial WDI (FI.RES.TOTL.MO) |
 | Dívida externa (% PIB; líquida em P1/P3) | 117,81 | 2025 | Derivado (substituição) | 0,0 | 10% | Banco Mundial WDI (DT.DOD.DECT.GN.ZS); Em % do RNB, não do PIB |
-| Serviço da dívida externa (% exportações) | 16,52 | 2025 | Observado | 84,8 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
+| Serviço da dívida externa (% exportações) | 16,52 | 2025 | Observado | 0,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
 | Basic Balance (CC + IED líquido, % PIB) | -15,19 | 2025 | Derivado (método) | 0,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
 | Remessas (% PIB) | 4,61 | 2025 | Observado | 100,0 | 5% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |

@@ -1,11 +1,12 @@
-# Sistema de Análise de País — v7.1
+# Sistema de Análise de País — v7.2
 
 Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, fit share e classificação. Inclui um motor de cálculo em Python.
 
 | Pasta | Conteúdo |
 |---|---|
 | `docs/` | Documento do método v6.7 (`.md`, `.pdf`, `.html`) |
-| `config/v7.1.yaml` | Versão oficial: v7.0 + anos esperados de escolaridade, subnutrição, SPAR da OMS, Índice de Perceção da Corrupção e dependência de cereais (ver `docs/alteracoes_v7.1.md`) |
+| `config/v7.2.yaml` | Versão oficial: v7.1 + dívida em moeda estrangeira detetada, limiar de dívida de 70% na UEMOA e CEMAC, serviço da dívida com nota mínima em default e alerta de risco bancário (ver `docs/alteracoes_v7.2.md`) |
+| `config/v7.1.yaml` | v7.0 + anos esperados de escolaridade, subnutrição, SPAR da OMS, Índice de Perceção da Corrupção e dependência de cereais (ver `docs/alteracoes_v7.1.md`) |
 | `config/v7.0.yaml` | v6.9 + pressão cambial (EMP), dívida das famílias e de curto prazo, proteção social, IDH-D, esperança de vida, direitos laborais (OIT) e homicídios (ver `docs/alteracoes_v7.0.md`) |
 | `config/v6.9.yaml` | v6.8 + bloco «Liberdades e direitos», dois tetos, imputação prudente, percentis mais exigentes e dependência do petróleo (ver `docs/alteracoes_v6.9.md`) |
 | `config/v6.8.yaml` | v6.7 + teto institucional, crédito em U e informalidade (ver `docs/alteracoes_v6.8.md`) |
@@ -93,8 +94,10 @@ Num default, conta como novo episódio em `crises.csv` a entrada em default, um 
 só com dados até esse ano e verifica se começa uma crise nova nos 3 anos seguintes. Resultados em
 `resultados/backtest/v<versão>/` e conclusões em `docs/backtest_conclusoes.md`.
 
-Resumo (v7.1, versão oficial; a v7.0 dá o mesmo): AUC 0,75 para default e 0,72 para default ou crise cambial (0,69 na v6.8); só 0,7% dos
-país-anos Fortes tiveram default ou crise cambial nos 3 anos seguintes (1,2% na v6.8).
+Resumo (v7.2, versão oficial; a v7.0 e a v7.1 dão o mesmo): AUC 0,75 para default e 0,72 para default ou crise cambial (0,69 na v6.8); só 0,7% dos
+país-anos Fortes tiveram default ou crise cambial nos 3 anos seguintes (1,2% na v6.8). O alerta de risco
+bancário da v7.2 (credit gap > 10 p.p.) não muda a classe, mas quando está ligado houve crise bancária nos 3 anos
+seguintes em 18,8% dos casos, contra 3,2% sem ele.
 
 Resumo (v6.7): AUC 0,75 para default e 0,69 para crise cambial; taxa de default ou crise cambial em 3 anos de
 2,9% nos Fortes contra 40% nos Críticos. O score não antecipa crises bancárias; o veto de boom de crédito da

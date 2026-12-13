@@ -1,12 +1,12 @@
-# Solomon Islands — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+# Solomon Islands — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Moderado · Score: 61,3/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.2 · Classificação: Moderado · Score: 60,7/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 50,0 · máximo 68,9 (informativos)
+- Limites extremos: mínimo 49,5 · máximo 68,4 (informativos)
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 54,1 | ×1,05 — melhorando (+16,0 pontos) | 56,8 | 95% | `███████████░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 76,5 | ×1,00 — estável (-1,8 pontos) | 76,5 | 80% | `███████████████░░░░░` |
-| C Fiscal | 13,0% | 80,6 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 80,6 | 75% | `████████████████░░░░` |
+| C Fiscal | 13,0% | 75,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 75,7 | 75% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 77,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 77,9 | 83% | `████████████████░░░░` |
 | E Trabalho e Social | 16,0% | 43,0 | ×1,00 — série de 5 anos em 10/22 indicadores — ×1,00 declarado | 43,0 | 71% | `█████████░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 12,8 | ×1,05 — melhorando (+8,4 pontos) | 13,4 | 60% | `███░░░░░░░░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 29,6 | 55,0 | Não |  | Limiar: threshold fixo (fronteira) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 29,6 | 50,0 | Não |  | Limiar: threshold fixo (fx) |
 | Reservas < 2 meses de importações | macro | 8,9 | 2,0 | Não |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 2,7 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | 0,5 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 2,4 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -4,2 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -71,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Saldo primário do governo geral (% PIB) | -3,30 | 2025 | Observado | 34,0 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 38,16 | 2025 | Observado | 100,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 1,59 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 29,60 | 2025 | Observado | 100,0 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 29,60 | 2025 | Observado | 81,6 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 17,20 | 2019 | Excluído | — | 10% | Fora da janela de idade (6 anos > 3) |

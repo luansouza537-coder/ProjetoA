@@ -1,12 +1,12 @@
-# Ethiopia — Análise de país (método v7.1)
-Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
+# Ethiopia — Análise de país (método v7.2)
+Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Crítico (2+ vetos) · Score: 43,8/100 · Fit share: 75% · Vetos: 2 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.2 · Classificação: Crítico (2+ vetos) · Score: 39,8/100 · Fit share: 75% · Vetos: 2 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 35,9 · máximo 54,6 (informativos)
+- Limites extremos: mínimo 32,7 · máximo 51,4 (informativos)
 
 ## Scores por bloco
 
@@ -14,8 +14,8 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 54,7 | ×0,95 — deteriorando (-7,0 pontos) | 52,0 | 95% | `██████████░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 0,0 | 40% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
-| C Fiscal | 13,0% | 52,9 | ×1,05 — melhorando (+22,3 pontos) | 55,6 | 85% | `███████████░░░░░░░░░` |
-| D Setor Externo | 16,0% | 80,8 | ×1,05 — melhorando (+40,5 pontos) | 84,9 | 100% | `█████████████████░░░` |
+| C Fiscal | 13,0% | 45,5 | ×1,05 — melhorando (+16,6 pontos) | 47,7 | 85% | `██████████░░░░░░░░░░` |
+| D Setor Externo | 16,0% | 66,8 | ×1,05 — melhorando (+23,8 pontos) | 70,2 | 100% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 36,7 | ×1,00 — estável (+3,7 pontos) | 36,7 | 71% | `███████░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 20,1 | ×1,00 — estável (+2,2 pontos) | 20,1 | 60% | `████░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 3,9 | ×1,00 — estável (+0,7 pontos) | 3,9 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -28,13 +28,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Veto | Categoria | Valor | Limiar | Acionado? | Alerta? | Nota |
 |---|---|---|---|---|---|---|
-| Dívida pública/PIB acima do limiar e crescente | macro | 43,3 | 55,0 | Não |  | Limiar: threshold fixo (fronteira) |
+| Dívida pública/PIB acima do limiar e crescente | macro | 43,3 | 50,0 | Não |  | Limiar: threshold fixo (fx) |
 | Reservas < 2 meses de importações | macro | 1,8 | 2,0 | **Sim** |  |  |
 | Inflação > 25% ou deflação persistente com recessão | macro | 16,0 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | 2,4 | 2,0 | **Sim** |  |  |
 | Serviço da dívida/exportações > 40% | macro | 7,3 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | guerra | guerra (≥1.000 mortes/ano) ou controlo territorial | **Sim** |  |  |
 | Default / debt distress | existencial | default | incumprimento, atrasados, reestruturação ou DSA «em distress» | **Sim** |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | — | 10,0 | Não verificável |  | Sem dado válido |
 
 Teste de funcionalidade do Estado (5.2): **indeterminado**
 
@@ -73,7 +74,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Saldo primário do governo geral (% PIB) | -0,39 | 2025 | Observado | 92,2 | 22% | FMI Fiscal Monitor (GGXONLB_G01_GDP_PT) |
 | Receita (% PIB) | 10,86 | 2025 | Observado | 0,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
 | Juros (% receita) | 7,37 | 2025 | Derivado (método) | 100,0 | 13% | FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT); (saldo primário − saldo global) / receita |
-| Dívida pública (% PIB) | 43,30 | 2025 | Observado | 58,5 | 20% | FMI WEO (GGXWDG_NGDP) |
+| Dívida pública (% PIB) | 43,30 | 2025 | Observado | 26,8 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
 | Proteção social — população coberta por pelo menos uma prestação (%) | 11,53 | 2024 | Derivado (substituição) | 0,0 | 10% | OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit); População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB |
@@ -86,7 +87,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Conta corrente (% PIB) | -0,80 | 2025 | Observado | 100,0 | 10% | FMI WEO (BCA_NGDPD) |
 | Reservas brutas (meses de importações) | 1,78 | 2024 | Observado | 0,0 | 13% | Banco Mundial WDI (FI.RES.TOTL.MO) |
 | Dívida externa (% PIB; líquida em P1/P3) | 31,69 | 2025 | Derivado (substituição) | 91,6 | 10% | Banco Mundial WDI (DT.DOD.DECT.GN.ZS); Em % do RNB, não do PIB |
-| Serviço da dívida externa (% exportações) | 7,26 | 2025 | Observado | 100,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS); Aviso: o serviço da dívida é baixo porque o país deixou de pagar parte da dívida, não porque a dívida pese pouco |
+| Serviço da dívida externa (% exportações) | 7,26 | 2025 | Observado | 0,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS); Aviso: o serviço da dívida é baixo porque o país deixou de pagar parte da dívida, não porque a dívida pese pouco |
 | Basic Balance (CC + IED líquido, % PIB) | 1,89 | 2024 | Derivado (método) | 100,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
 | Remessas (% PIB) | 4,77 | 2024 | Observado | 100,0 | 5% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |

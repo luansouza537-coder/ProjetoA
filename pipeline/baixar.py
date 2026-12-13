@@ -139,7 +139,7 @@ def baixar_paises(cache: pathlib.Path, forcar: bool = False) -> list[dict]:
 
 def series_necessarias(fontes: dict) -> list[dict]:
     vistas, lista = set(), []
-    for spec in fontes["indicadores"].values():
+    for spec in [*fontes["indicadores"].values(), *(fontes.get("auxiliares") or {}).values()]:
         for s in (spec["series"].values() if "series" in spec else [spec]):
             k = chave(s)
             if k not in vistas:

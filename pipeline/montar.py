@@ -225,7 +225,64 @@ def aplicar_correcoes(finais: dict, correcoes: list[dict]) -> dict:
 def calcular_finais(fontes: dict, brutos: dict, isos: set[str], correcoes: list[dict] | None = None) -> dict:
     """Séries finais de todos os indicadores, com as correções manuais aplicadas."""
     finais = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in fontes["indicadores"].items()}
+    finais[CHAVE_QUOTA_FX] = quota_divida_externa(fontes, brutos, finais.get("divida_publica") or {})
     return aplicar_correcoes(finais, correcoes or [])
+
+
+CHAVE_QUOTA_FX = "__quota_divida_externa__"
+
+
+def quota_divida_externa(fontes: dict, brutos: dict, divida_publica: dict) -> dict:
+    """{ISO3: {ano: %}} da dívida pública que é externa (IDS ÷ PIB em USD ÷ dívida pública/PIB do FMI).
+    Aproximação da dívida em moeda estrangeira: nos países de rendimento baixo e médio quase toda a dívida
+    externa do Estado é em moeda estrangeira. Vazio se as séries auxiliares não estiverem na cache."""
+    aux = fontes.get("auxiliares") or {}
+    if "divida_externa_publica_usd" not in aux or chave(aux["divida_externa_publica_usd"]) not in brutos:
+        return {}
+    ext, pib = brutos[chave(aux["divida_externa_publica_usd"])], brutos[chave(aux["pib_usd"])]
+    out = {}
+    for iso, s in ext.items():
+        for t, v in s.items():
+            y, d = pib.get(iso, {}).get(t), divida_publica.get(iso, {}).get(t)
+            if v and y and d:
+                out.setdefault(iso, {})[t] = v / y * 100 / d * 100
+    return out
+
+
+def aplicar_regras_divida(paises: list[dict], entradas: list[dict], finais: dict, fontes: dict, eventos: dict,
+                          cfg: dict) -> None:
+    """Regras da v7.2 sobre o grupo de dívida pública de cada país.
+
+    - `grupos_divida_paises`: grupo de limiares próprio para uma lista de países (ex.: UEMOA e CEMAC, cujo
+      critério de convergência é 70% do PIB).
+    - `divida_fx_auto`: marca a dívida como predominantemente em moeda estrangeira quando a dívida pública
+      externa é ≥ `limiar`% da dívida pública (dado com até `idade_max` anos), salvo perfis com moeda de reserva
+      ou sem moeda própria (P1, P2), as exclusões de fontes.yaml e as declarações de dados/eventos.yaml."""
+    grupos = {iso: g for g, lista in (cfg.get("grupos_divida_paises") or {}).items() for iso in lista}
+    auto = cfg.get("divida_fx_auto") or {}
+    ajustes = fontes.get("divida_fx") or {}
+    quota = finais.get(CHAVE_QUOTA_FX) or {}
+    for m, ent in zip(paises, entradas):
+        iso, ano = m["iso3"], ent["ano_referencia"]
+        if iso in grupos:
+            ent["grupo_divida"] = grupos[iso]
+        if not auto:
+            continue
+        ev = (eventos.get(iso) or {}).get(ano) or {}
+        if "divida_predominante_fx" in ev or {"P1", "P2"} & set(ent["perfis"]):
+            continue
+        if iso in (ajustes.get("excluir") or {}):
+            continue
+        if iso in (ajustes.get("incluir") or {}):
+            ent["divida_predominante_fx"] = True
+            ent["nota_divida_fx"] = ajustes["incluir"][iso]
+            continue
+        s = quota.get(iso) or {}
+        anos = [a for a in s if ano - int(auto.get("idade_max", 3)) <= a <= ano]
+        if anos and s[max(anos)] >= float(auto["limiar"]):
+            ent["divida_predominante_fx"] = True
+            ent["nota_divida_fx"] = (f"dívida pública externa = {min(s[max(anos)], 100):.0f}% da dívida pública "
+                                     f"({max(anos)}; Banco Mundial IDS e FMI)")
 
 
 def _descricao_fonte(spec: dict) -> tuple[str, str]:
@@ -365,4 +422,5 @@ def montar_ano(paises: list[dict], ano_ref: int, finais: dict, fontes: dict, eve
         for ind in cfg.get("ignorar_dados") or []:
             ent["dados"].pop(ind, None)
     imputar(paises, entradas, cfg)
+    aplicar_regras_divida(paises, entradas, finais, fontes, eventos, cfg)
     return entradas

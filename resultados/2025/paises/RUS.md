@@ -1,12 +1,12 @@
-# Russian Federation — Análise de país (método v7.1)
+# Russian Federation — Análise de país (método v7.2)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Crítico (2+ vetos) · Score: 59,2/100 · Fit share: 78% · Vetos: 0 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.2 · Classificação: Crítico (2+ vetos) · Score: 56,5/100 · Fit share: 78% · Vetos: 0 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 49,9 · máximo 66,1 (informativos)
+- Limites extremos: mínimo 47,6 · máximo 63,8 (informativos)
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | A Atividade e Transformação Produtiva | 9,0% | 63,5 | ×1,05 — melhorando (+11,9 pontos) | 66,6 | 95% | `█████████████░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 76,4 | ×1,05 — melhorando (+5,3 pontos) | 80,2 | 81% | `████████████████░░░░` |
 | C Fiscal | 13,0% | 81,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,1 | 94% | `████████████████░░░░` |
-| D Setor Externo | 16,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 74% | `████████████████████` |
+| D Setor Externo | 16,0% | 81,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,2 | 74% | `████████████████░░░░` |
 | E Trabalho e Social | 16,0% | 90,9 | ×1,00 — estável (+4,2 pontos) | 90,9 | 75% | `██████████████████░░` |
 | F1 Capacidade Estatal | 7,0% | 57,6 | ×1,05 — melhorando (+24,9 pontos) | 60,5 | 70% | `████████████░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (-2,8 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -35,6 +35,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Serviço da dívida/exportações > 40% | macro | 11,4 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | guerra | guerra (≥1.000 mortes/ano) ou controlo territorial | **Sim** |  |  |
 | Default / debt distress | existencial | default | incumprimento, atrasados, reestruturação ou DSA «em distress» | **Sim** |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | — | 10,0 | Não verificável |  | Sem dado válido |
 
 Teste de funcionalidade do Estado (5.2): **indeterminado**
 
@@ -86,7 +87,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Conta corrente (% PIB) | 1,50 | 2025 | Observado | 100,0 | 10% | FMI WEO (BCA_NGDPD) |
 | Reservas brutas (meses de importações) | 16,78 | 2024 | Observado | 100,0 | 13% | Banco Mundial WDI (FI.RES.TOTL.MO) |
 | Dívida externa (% PIB; líquida em P1/P3) | 16,76 | 2022 | Excluído | — | 10% | Fora da janela de idade (3 anos > 2) |
-| Serviço da dívida externa (% exportações) | 11,35 | 2024 | Observado | 100,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
+| Serviço da dívida externa (% exportações) | 11,35 | 2024 | Observado | 0,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
 | Basic Balance (CC + IED líquido, % PIB) | 2,15 | 2025 | Derivado (método) | 100,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
 | Remessas (% PIB) | 0,06 | 2025 | Observado | 100,0 | 5% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |

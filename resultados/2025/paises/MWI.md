@@ -1,12 +1,12 @@
-# Malawi — Análise de país (método v7.1)
+# Malawi — Análise de país (método v7.2)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.1 · Classificação: Crítico (2+ vetos) · Score: 39,6/100 · Fit share: 71% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.2 · Classificação: Crítico (2+ vetos) · Score: 36,5/100 · Fit share: 71% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico
-- Limites extremos: mínimo 31,2 · máximo 52,4 (informativos)
+- Limites extremos: mínimo 28,7 · máximo 49,7 (informativos)
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | A Atividade e Transformação Produtiva | 9,0% | 42,5 | ×1,05 — melhorando (+7,8 pontos) | 44,6 | 75% | `█████████░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 21,7 | ×0,95 — deteriorando (-14,3 pontos) | 20,7 | 64% | `████░░░░░░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 20,1 | ×1,05 — melhorando (+18,1 pontos) | 21,1 | 85% | `████░░░░░░░░░░░░░░░░` |
-| D Setor Externo | 16,0% | 66,7 | ×1,00 — estável (+0,0 pontos) | 66,7 | 71% | `█████████████░░░░░░░` |
+| D Setor Externo | 16,0% | 47,0 | ×0,95 — deteriorando (-25,0 pontos) | 44,6 | 71% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 32,3 | ×1,00 — estável (+3,5 pontos) | 32,3 | 80% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 7,8 | ×1,00 — estável (+4,2 pontos) | 7,8 | 60% | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 18,1 | ×1,00 — estável (-1,8 pontos) | 18,1 | 100% | `████░░░░░░░░░░░░░░░░` |
@@ -35,6 +35,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Serviço da dívida/exportações > 40% | macro | 11,3 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | default | incumprimento, atrasados, reestruturação ou DSA «em distress» | **Sim** |  |  |
+| Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -0,8 | 10,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -84,7 +85,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Conta corrente (% PIB) | -13,80 | 2025 | Observado | 0,0 | 10% | FMI WEO (BCA_NGDPD) |
 | Reservas brutas (meses de importações) | 1,91 | 2020 | Excluído | — | 13% | Fora da janela de idade (5 anos > 2) |
 | Dívida externa (% PIB; líquida em P1/P3) | 27,43 | 2025 | Derivado (substituição) | 100,0 | 10% | Banco Mundial WDI (DT.DOD.DECT.GN.ZS); Em % do RNB, não do PIB |
-| Serviço da dívida externa (% exportações) | 11,33 | 2025 | Observado | 100,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
+| Serviço da dívida externa (% exportações) | 11,33 | 2025 | Observado | 0,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
 | Basic Balance (CC + IED líquido, % PIB) | -10,55 | 2025 | Derivado (método) | 0,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
 | Remessas (% PIB) | 2,05 | 2025 | Observado | 100,0 | 5% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |
