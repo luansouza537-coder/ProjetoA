@@ -1,12 +1,12 @@
-# Bahamas, The — Análise de país (método v7.2)
+# Bahamas, The — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 63,4/100 · Fit share: 63% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.3 · Classificação: Moderado · Score: 64,2/100 · Fit share: 64% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 46,1 · máximo 72,4 (informativos)
+- Limites extremos: mínimo 47,3 · máximo 73,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 100,0 | 40% ⚠ Parcial | `████████████████████` |
 | C Fiscal | 13,0% | 44,1 | ×1,05 — melhorando (+19,8 pontos) | 46,3 | 83% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 32,5 | ×0,95 — deteriorando (-14,0 pontos) | 30,9 | 60% | `██████░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 63,6 | ×1,00 — série de 5 anos em 10/22 indicadores — ×1,00 declarado | 63,6 | 65% | `█████████████░░░░░░░` |
+| E Trabalho e Social | 16,0% | 65,9 | ×1,05 — melhorando (+9,8 pontos) | 69,2 | 71% | `██████████████░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 80,1 | ×1,05 — melhorando (+22,7 pontos) | 84,1 | 57% | `█████████████████░░░` |
 | F2 Governação e Estado de direito | 7,0% | 65,4 | ×1,00 — estável (+3,1 pontos) | 65,4 | 100% | `█████████████░░░░░░░` |
 | G Demografia e Migração | 10,0% | 28,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 28,9 | 85% | `██████░░░░░░░░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 58,38 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 3,25 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 3,25 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 2,00 | 2024 | Derivado (substituição) | 75,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

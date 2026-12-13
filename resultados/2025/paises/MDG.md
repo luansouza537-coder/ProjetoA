@@ -1,12 +1,12 @@
-# Madagascar — Análise de país (método v7.2)
+# Madagascar — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Intermédio · Score: 40,4/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Intermédio · Score: 40,9/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15)
-- Limites extremos: mínimo 34,3 · máximo 49,3 (informativos)
+- Limites extremos: mínimo 35,1 · máximo 49,1 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | B Preços, Moeda e Financeiro | 10,0% | 36,7 | ×0,95 — deteriorando (-16,8 pontos) | 34,9 | 74% | `███████░░░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 36,0 | ×1,05 — melhorando (+15,1 pontos) | 37,8 | 85% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 65,6 | ×1,05 — melhorando (+9,3 pontos) | 68,9 | 91% | `██████████████░░░░░░` |
-| E Trabalho e Social | 16,0% | 30,3 | ×1,00 — estável (-0,1 pontos) | 30,3 | 80% | `██████░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 33,7 | ×1,00 — estável (-0,1 pontos) | 33,7 | 87% | `███████░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 3,0 | ×1,00 — estável (+4,2 pontos) | 3,0 | 60% | `█░░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -103,7 +103,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › NEET (%) | 24,33 | 2022 | Observado | 4,5 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,37 | 2021 | Observado | 82,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 69,20 | 2021 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 68,42 | 2021 | Observado | 0,0 | 15% × 10% | PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty); % da população em pobreza multidimensional (IPM global; só países em desenvolvimento) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,33 | 2025 | Observado | 0,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 43,00 | 2024 | Observado | 0,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 27,42 | 2023 | Observado | 62,9 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 58,38 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 6,09 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 6,09 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 38,80 | 2021 | Observado | 0,0 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 2,06 | 2024 | Derivado (substituição) | 73,5 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

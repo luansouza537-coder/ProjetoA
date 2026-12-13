@@ -28,7 +28,8 @@ TTO,Trindade e Tobago,mortalidade_infantil,Mortalidade infantil,17.0,2024,medido
 TTO,Trindade e Tobago,oop_saude,Saúde paga do próprio bolso,45.274,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 TTO,Trindade e Tobago,matricula_superior,Acesso ao ensino superior,23.8493,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 TTO,Trindade e Tobago,lays,Anos de escola com aprendizagem efetiva,9.1158,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-TTO,Trindade e Tobago,suicidio,Taxa de suicídio,13.34,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+TTO,Trindade e Tobago,suicidio,Taxa de suicídio,13.34,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+TTO,Trindade e Tobago,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",0.5343,2022,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 TTO,Trindade e Tobago,casamento_infantil,Casamento antes dos 18 anos,4.2,2022,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 TTO,Trindade e Tobago,wgi_ge,Eficácia do governo,59.3137,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 TTO,Trindade e Tobago,agua,Acesso a água potável,99.2503,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -65,3 +66,14 @@ TTO,Trindade e Tobago,dependencia_idosos,População com 65 ou mais anos,12.9255
 TTO,Trindade e Tobago,saldo_migratorio,Saldo migratório,0.0505,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 TTO,Trindade e Tobago,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 TTO,Trindade e Tobago,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+TTO,Trindade e Tobago,populacao,População (milhões de habitantes),1.3678,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+TTO,Trindade e Tobago,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),25.9427,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+TTO,Trindade e Tobago,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),16.7568,2019,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+TTO,Trindade e Tobago,despesa_saude,Despesa total em saúde (% do PIB),7.5257,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+TTO,Trindade e Tobago,despesa_educacao,Despesa pública em educação (% do PIB),3.2336,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+TTO,Trindade e Tobago,despesa_militar,Despesa militar (% do PIB),0.9393,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+TTO,Trindade e Tobago,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.0504,2022,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+TTO,Trindade e Tobago,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),8.216,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+TTO,Trindade e Tobago,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),27.0294,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+TTO,Trindade e Tobago,mulheres_parlamento,Mulheres no parlamento (% dos lugares),23.8095,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+TTO,Trindade e Tobago,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),19.5811,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

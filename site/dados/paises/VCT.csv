@@ -27,7 +27,7 @@ VCT,São Vicente e Granadinas,mortalidade_infantil,Mortalidade infantil,10.2,202
 VCT,São Vicente e Granadinas,oop_saude,Saúde paga do próprio bolso,26.5736,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 VCT,São Vicente e Granadinas,matricula_superior,Acesso ao ensino superior,41.4983,2022,medido,Banco Mundial WDI (SE.TER.ENRR),
 VCT,São Vicente e Granadinas,lays,Anos de escola com aprendizagem efetiva,7.7107,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-VCT,São Vicente e Granadinas,suicidio,Taxa de suicídio,0.41,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+VCT,São Vicente e Granadinas,suicidio,Taxa de suicídio,0.41,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 VCT,São Vicente e Granadinas,wgi_ge,Eficácia do governo,58.8235,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 VCT,São Vicente e Granadinas,agua,Acesso a água potável,97.7283,2018,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 VCT,São Vicente e Granadinas,saneamento,Acesso a saneamento,89.7011,2018,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
@@ -63,3 +63,11 @@ VCT,São Vicente e Granadinas,rsf,Liberdade de imprensa (RSF; 0 = mais livre),38
 VCT,São Vicente e Granadinas,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 VCT,São Vicente e Granadinas,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 VCT,São Vicente e Granadinas,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+VCT,São Vicente e Granadinas,populacao,População (milhões de habitantes),0.0999,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+VCT,São Vicente e Granadinas,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1.2552,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+VCT,São Vicente e Granadinas,despesa_saude,Despesa total em saúde (% do PIB),4.437,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+VCT,São Vicente e Granadinas,despesa_educacao,Despesa pública em educação (% do PIB),6.4583,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+VCT,São Vicente e Granadinas,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),41.947,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+VCT,São Vicente e Granadinas,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),29.4605,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+VCT,São Vicente e Granadinas,mulheres_parlamento,Mulheres no parlamento (% dos lugares),13.3333,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+VCT,São Vicente e Granadinas,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.3119,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

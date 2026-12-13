@@ -1,11 +1,11 @@
-# Naoero — Análise de país (método v7.2)
+# Naoero — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 65,0/100 · Fit share: 47% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.3 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 65,0/100 · Fit share: 47% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 65,0. Cenário pessimista: 36,9. Cenário optimista: 80,9.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 65,0. Cenário pessimista: 37,1. Cenário optimista: 80,9.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F
 | B Preços, Moeda e Financeiro | 10,0% | 78,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 78,0 | 33% ⚠ Parcial | `████████████████░░░░` |
 | C Fiscal | 13,0% | 100,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 100,0 | 44% ⚠ Parcial | `████████████████████` |
 | D Setor Externo | 16,0% | 85,2 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 85,2 | 34% ⚠ Parcial | `█████████████████░░░` |
-| E Trabalho e Social | 16,0% | 60,0 | ×1,00 — série de 5 anos em 4/22 indicadores — ×1,00 declarado | 60,0 | 57% | `████████████░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 59,9 | ×1,00 — série de 5 anos em 4/22 indicadores — ×1,00 declarado | 59,9 | 58% | `████████████░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 64,6 | ×1,00 — estável (+2,2 pontos) | 64,6 | 45% ⚠ Parcial | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 54,5 | ×1,00 — estável (+1,0 pontos) | 54,5 | 90% | `███████████░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 61,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 61,4 | 85% | `████████████░░░░░░░░` |
@@ -102,7 +102,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › NEET (%) | 50,41 | 2024 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 3 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,90 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 3 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 6,81 | 2023 | Observado | 91,0 | 15% × 10% | PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty); % da população em pobreza multidimensional (IPM global; só países em desenvolvimento) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,59 | 2025 | Observado | 46,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 7,70 | 2024 | Observado | 100,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 0,73 | 2023 | Observado | 100,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |

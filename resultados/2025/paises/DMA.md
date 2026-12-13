@@ -1,9 +1,9 @@
-# Dominica — Análise de país (método v7.2)
+# Dominica — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 52,3/100 · Fit share: 63% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.3 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 52,3/100 · Fit share: 63% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio
 - Limites extremos: mínimo 39,1 · máximo 63,7 (informativos)

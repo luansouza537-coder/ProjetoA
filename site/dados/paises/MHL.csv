@@ -48,3 +48,11 @@ MHL,Ilhas Marshall,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)
 MHL,Ilhas Marshall,rsf,Liberdade de imprensa (RSF; 0 = mais livre),45.22,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MHL,Ilhas Marshall,informalidade,Emprego precário (por conta própria ou familiar),47.9825,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MHL,Ilhas Marshall,participacao_feminina,Mulheres no mercado de trabalho,65.1968,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+MHL,Ilhas Marshall,populacao,População (milhões de habitantes),0.0363,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+MHL,Ilhas Marshall,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),0.308,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+MHL,Ilhas Marshall,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),17.1555,2020,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+MHL,Ilhas Marshall,despesa_saude,Despesa total em saúde (% do PIB),13.4053,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+MHL,Ilhas Marshall,despesa_educacao,Despesa pública em educação (% do PIB),7.7009,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+MHL,Ilhas Marshall,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),2.3505,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+MHL,Ilhas Marshall,mulheres_parlamento,Mulheres no parlamento (% dos lugares),12.1212,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+MHL,Ilhas Marshall,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0027,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

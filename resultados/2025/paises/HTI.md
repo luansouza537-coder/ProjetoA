@@ -1,12 +1,12 @@
-# Haiti — Análise de país (método v7.2)
+# Haiti — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Crítico (2+ vetos) · Score: 42,1/100 · Fit share: 73% · Vetos: 1 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.3 · Classificação: Crítico (2+ vetos) · Score: 42,6/100 · Fit share: 74% · Vetos: 1 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 34,1 · máximo 52,9 (informativos)
+- Limites extremos: mínimo 34,9 · máximo 52,9 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 30,8 | ×1,00 — série de 5 anos em 4/9 indicadores — ×1,00 declarado | 30,8 | 59% | `██████░░░░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 64,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 64,7 | 85% | `█████████████░░░░░░░` |
 | D Setor Externo | 16,0% | 81,4 | ×1,00 — estável (+3,1 pontos) | 81,4 | 83% | `████████████████░░░░` |
-| E Trabalho e Social | 16,0% | 22,0 | ×1,00 — série de 5 anos em 10/22 indicadores — ×1,00 declarado | 22,0 | 71% | `████░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 26,9 | ×1,00 — estável (-0,2 pontos) | 26,9 | 76% | `█████░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 8,7 | ×1,00 — estável (-0,1 pontos) | 8,7 | 70% | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 94,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,9 | 85% | `███████████████████░` |
@@ -105,7 +105,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Desemprego + Informalidade + NEET › NEET (%) | 29,02 | 2025 | Triangulado | 0,0 | 20% × 20% | Imputação prudente: percentil 25 de 3 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,36 | 2025 | Triangulado | 86,0 | 15% × 40% | Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 23,00 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 41,27 | 2016 | Excluído | — | 15% × 10% | Fora da janela de idade (9 anos > 5) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,34 | 2025 | Observado | 0,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 39,00 | 2024 | Observado | 4,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 52,40 | 2023 | Observado | 0,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
@@ -117,7 +117,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 52,92 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 7,81 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 7,81 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 14,90 | 2017 | Excluído | — | 5% | Fora da janela de idade (8 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 1,62 | 2024 | Derivado (substituição) | 84,5 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

@@ -32,3 +32,8 @@ PYF,Polinésia Francesa,rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.44,20
 PYF,Polinésia Francesa,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 PYF,Polinésia Francesa,pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 PYF,Polinésia Francesa,neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+PYF,Polinésia Francesa,populacao,População (milhões de habitantes),0.2825,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+PYF,Polinésia Francesa,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),6.3237,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+PYF,Polinésia Francesa,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),36.566,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+PYF,Polinésia Francesa,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),35.5534,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+PYF,Polinésia Francesa,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.4559,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

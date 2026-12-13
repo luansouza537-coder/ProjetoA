@@ -5,7 +5,7 @@ PRK,Coreia do Norte,desemprego,Desemprego,3.545,2025,medido,Banco Mundial WDI (S
 PRK,Coreia do Norte,informalidade,Emprego precário (por conta própria ou familiar),56.7656,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 PRK,Coreia do Norte,mortalidade_infantil,Mortalidade infantil,13.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 PRK,Coreia do Norte,matricula_superior,Acesso ao ensino superior,26.7206,2018,medido,Banco Mundial WDI (SE.TER.ENRR),
-PRK,Coreia do Norte,suicidio,Taxa de suicídio,9.31,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+PRK,Coreia do Norte,suicidio,Taxa de suicídio,9.31,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 PRK,Coreia do Norte,casamento_infantil,Casamento antes dos 18 anos,0.1,2017,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 PRK,Coreia do Norte,wgi_ge,Eficácia do governo,7.3529,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 PRK,Coreia do Norte,agua,Acesso a água potável,93.9109,2023,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -37,3 +37,7 @@ PRK,Coreia do Norte,saldo_migratorio,Saldo migratório,-0.0105,2025,projeção,B
 PRK,Coreia do Norte,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 PRK,Coreia do Norte,pobreza_monetaria,Pobreza extrema,38.6,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 PRK,Coreia do Norte,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+PRK,Coreia do Norte,populacao,População (milhões de habitantes),26.571,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+PRK,Coreia do Norte,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),7.899,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+PRK,Coreia do Norte,mulheres_parlamento,Mulheres no parlamento (% dos lugares),17.6128,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+PRK,Coreia do Norte,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.4997,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

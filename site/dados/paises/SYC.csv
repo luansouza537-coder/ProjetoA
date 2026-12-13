@@ -26,7 +26,8 @@ SYC,Seicheles,mortalidade_infantil,Mortalidade infantil,12.9,2024,medido,Banco M
 SYC,Seicheles,oop_saude,Saúde paga do próprio bolso,27.9594,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SYC,Seicheles,matricula_superior,Acesso ao ensino superior,14.5343,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 SYC,Seicheles,lays,Anos de escola com aprendizagem efetiva,9.7008,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-SYC,Seicheles,suicidio,Taxa de suicídio,4.27,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+SYC,Seicheles,suicidio,Taxa de suicídio,4.27,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+SYC,Seicheles,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",0.8658,2019,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 SYC,Seicheles,wgi_ge,Eficácia do governo,74.5098,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 SYC,Seicheles,agua,Acesso a água potável,97.7273,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 SYC,Seicheles,saneamento,Acesso a saneamento,99.7,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
@@ -60,3 +61,11 @@ SYC,Seicheles,dependencia_idosos,População com 65 ou mais anos,8.7454,2025,pro
 SYC,Seicheles,saldo_migratorio,Saldo migratório,1.2955,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 SYC,Seicheles,informalidade,Emprego precário (por conta própria ou familiar),13.4986,2025,triangulado,Imputação prudente: percentil 25 de 63 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SYC,Seicheles,participacao_feminina,Mulheres no mercado de trabalho,77.3723,2025,triangulado,Imputação prudente: percentil 25 de 63 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+SYC,Seicheles,populacao,População (milhões de habitantes),0.1227,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+SYC,Seicheles,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),2.387,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+SYC,Seicheles,despesa_saude,Despesa total em saúde (% do PIB),4.4824,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+SYC,Seicheles,despesa_educacao,Despesa pública em educação (% do PIB),4.4541,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+SYC,Seicheles,despesa_militar,Despesa militar (% do PIB),1.2443,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+SYC,Seicheles,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),31.5969,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+SYC,Seicheles,mulheres_parlamento,Mulheres no parlamento (% dos lugares),26.4706,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+SYC,Seicheles,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),7.2367,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

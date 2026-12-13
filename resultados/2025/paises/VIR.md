@@ -1,9 +1,9 @@
-# Virgin Islands (U.S.) — Análise de país (método v7.2)
+# Virgin Islands (U.S.) — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 75,5/100 · Fit share: 28% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
+**Método: v7.3 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 75,5/100 · Fit share: 28% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 75,5. Cenário pessimista: 28,0. Cenário optimista: 90,2.
 

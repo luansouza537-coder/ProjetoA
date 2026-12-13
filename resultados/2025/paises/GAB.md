@@ -1,12 +1,12 @@
-# Gabon — Análise de país (método v7.2)
+# Gabon — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Intermédio · Score: 42,2/100 · Fit share: 72% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Intermédio · Score: 42,8/100 · Fit share: 73% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 33,5 · máximo 54,7 (informativos)
+- Limites extremos: mínimo 34,3 · máximo 54,7 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | B Preços, Moeda e Financeiro | 10,0% | 61,7 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 61,7 | 58% | `████████████░░░░░░░░` |
 | C Fiscal | 13,0% | 11,7 | ×0,95 — deteriorando (-22,7 pontos) | 11,1 | 83% | `██░░░░░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 46,9 | ×0,95 — deteriorando (-10,0 pontos) | 44,5 | 68% | `█████████░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 52,1 | ×1,05 — melhorando (+6,1 pontos) | 54,7 | 76% | `███████████░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 54,9 | ×1,05 — melhorando (+6,1 pontos) | 57,6 | 81% | `████████████░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 44,3 | ×1,00 — estável (-2,0 pontos) | 44,3 | 60% | `█████████░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 6,9 | ×1,00 — estável (+2,5 pontos) | 6,9 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -103,7 +103,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › NEET (%) | 20,21 | 2024 | Observado | 32,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,41 | 2025 | Triangulado | 43,0 | 15% × 40% | Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 3,70 | 2025 | Triangulado | 78,8 | 15% × 40% | Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 8,65 | 2019 | Excluído | — | 15% × 10% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,58 | 2025 | Observado | 39,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 25,90 | 2024 | Observado | 56,4 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 17,27 | 2023 | Observado | 100,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 46,77 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 7,30 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 7,30 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 13,30 | 2021 | Observado | 83,5 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 0,71 | 2024 | Derivado (substituição) | 100,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

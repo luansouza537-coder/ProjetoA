@@ -1,16 +1,16 @@
-# Myanmar — Análise de país (método v7.2)
+# Myanmar — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.2 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 43,4/100 · Fit share: 64% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
-- Não funcional: **Método: v7.2 · Classificação: Frágil (Estado não funcional) · Score: 43,4/100 · Fit share: 64% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+- Funcional: **Método: v7.3 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 43,9/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+- Não funcional: **Método: v7.3 · Classificação: Frágil (Estado não funcional) · Score: 43,9/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 31,1 · máximo 59,6 (informativos)
+- Limites extremos: mínimo 31,9 · máximo 59,6 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 1/9 indicadores — ×1,00 declarado | 0,0 | 20% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 46,9 | ×1,05 — melhorando (+22,4 pontos) | 49,2 | 75% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 99,5 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,5 | 68% | `████████████████████` |
-| E Trabalho e Social | 16,0% | 34,1 | ×0,95 — deteriorando (-5,7 pontos) | 32,4 | 71% | `██████░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 38,2 | ×0,95 — deteriorando (-5,7 pontos) | 36,3 | 76% | `███████░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 43,4 | ×1,05 — melhorando (+7,1 pontos) | 45,6 | 65% | `█████████░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 96,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,9 | 85% | `███████████████████░` |
@@ -109,7 +109,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Desemprego + Informalidade + NEET › NEET (%) | 15,02 | 2020 | Observado | 66,5 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,36 | 2025 | Triangulado | 86,0 | 15% × 40% | Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 23,00 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 38,32 | 2015 | Excluído | — | 15% × 10% | Fora da janela de idade (10 anos > 5) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,48 | 2025 | Observado | 0,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 32,80 | 2024 | Observado | 28,8 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 71,13 | 2023 | Observado | 0,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
@@ -121,7 +121,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 62,54 | 2024 | Derivado (método) | 12,7 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 2,89 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 2,89 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 16,00 | 2016 | Excluído | — | 5% | Fora da janela de idade (9 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 10,00 | 2024 | Derivado (substituição) | 0,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

@@ -24,7 +24,7 @@ ATG,Antígua e Barbuda,mortalidade_infantil,Mortalidade infantil,7.0,2024,medido
 ATG,Antígua e Barbuda,oop_saude,Saúde paga do próprio bolso,20.8076,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 ATG,Antígua e Barbuda,matricula_superior,Acesso ao ensino superior,25.1156,2012,medido,Banco Mundial WDI (SE.TER.ENRR),
 ATG,Antígua e Barbuda,lays,Anos de escola com aprendizagem efetiva,8.4444,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-ATG,Antígua e Barbuda,suicidio,Taxa de suicídio,1.46,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+ATG,Antígua e Barbuda,suicidio,Taxa de suicídio,1.46,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 ATG,Antígua e Barbuda,wgi_ge,Eficácia do governo,67.1569,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 ATG,Antígua e Barbuda,agua,Acesso a água potável,98.9227,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 ATG,Antígua e Barbuda,saneamento,Acesso a saneamento,99.6057,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
@@ -56,3 +56,10 @@ ATG,Antígua e Barbuda,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,20
 ATG,Antígua e Barbuda,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ATG,Antígua e Barbuda,informalidade,Emprego precário (por conta própria ou familiar),18.8021,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ATG,Antígua e Barbuda,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+ATG,Antígua e Barbuda,populacao,População (milhões de habitantes),0.0942,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+ATG,Antígua e Barbuda,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),2.3382,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+ATG,Antígua e Barbuda,despesa_saude,Despesa total em saúde (% do PIB),3.9135,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+ATG,Antígua e Barbuda,despesa_educacao,Despesa pública em educação (% do PIB),3.1051,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+ATG,Antígua e Barbuda,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),10.6818,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+ATG,Antígua e Barbuda,mulheres_parlamento,Mulheres no parlamento (% dos lugares),5.5556,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+ATG,Antígua e Barbuda,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.7986,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

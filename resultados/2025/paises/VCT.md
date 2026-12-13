@@ -1,12 +1,12 @@
-# St. Vincent and the Grenadines — Análise de país (método v7.2)
+# St. Vincent and the Grenadines — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Intermédio (1 veto macro) · Score: 60,1/100 · Fit share: 68% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.3 · Classificação: Intermédio (1 veto macro) · Score: 60,6/100 · Fit share: 69% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 47,6 · máximo 68,6 (informativos)
+- Limites extremos: mínimo 48,5 · máximo 68,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 91,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,3 | 73% | `██████████████████░░` |
 | C Fiscal | 13,0% | 42,2 | ×0,95 — deteriorando (-9,0 pontos) | 40,1 | 75% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 47,1 | ×1,05 — melhorando (+15,0 pontos) | 49,4 | 85% | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 55,7 | ×1,05 — melhorando (+14,1 pontos) | 58,5 | 73% | `████████████░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 58,5 | ×1,05 — melhorando (+14,1 pontos) | 61,4 | 78% | `████████████░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 73,0 | ×1,05 — melhorando (+28,2 pontos) | 76,7 | 57% | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 76,8 | ×1,00 — estável (+0,2 pontos) | 76,8 | 100% | `███████████████░░░░░` |
 | G Demografia e Migração | 10,0% | 62,6 | ×0,95 — deteriorando (-15,0 pontos) | 59,4 | 85% | `████████████░░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 53,00 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 0,41 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 0,41 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 1,03 | 2024 | Derivado (substituição) | 99,2 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

@@ -32,7 +32,8 @@ BGD,Bangladeche,mortalidade_infantil,Mortalidade infantil,24.4,2024,medido,Banco
 BGD,Bangladeche,oop_saude,Saúde paga do próprio bolso,79.3071,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 BGD,Bangladeche,matricula_superior,Acesso ao ensino superior,23.7296,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 BGD,Bangladeche,lays,Anos de escola com aprendizagem efetiva,5.9894,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-BGD,Bangladeche,suicidio,Taxa de suicídio,2.81,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+BGD,Bangladeche,suicidio,Taxa de suicídio,2.81,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+BGD,Bangladeche,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",14.9393,2022,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 BGD,Bangladeche,casamento_infantil,Casamento antes dos 18 anos,47.2,2025,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 BGD,Bangladeche,wgi_ge,Eficácia do governo,31.3725,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 BGD,Bangladeche,agua,Acesso a água potável,98.7825,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -70,3 +71,13 @@ BGD,Bangladeche,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via O
 BGD,Bangladeche,tfr,Filhos por mulher,2.138,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 BGD,Bangladeche,dependencia_idosos,População com 65 ou mais anos,6.6684,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 BGD,Bangladeche,saldo_migratorio,Saldo migratório,-0.2289,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+BGD,Bangladeche,populacao,População (milhões de habitantes),175.6869,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+BGD,Bangladeche,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),456.3192,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+BGD,Bangladeche,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),7.6424,2021,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+BGD,Bangladeche,despesa_saude,Despesa total em saúde (% do PIB),2.1701,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+BGD,Bangladeche,despesa_educacao,Despesa pública em educação (% do PIB),2.0344,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+BGD,Bangladeche,despesa_militar,Despesa militar (% do PIB),0.8106,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+BGD,Bangladeche,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),9.385,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+BGD,Bangladeche,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),8.0893,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+BGD,Bangladeche,mulheres_parlamento,Mulheres no parlamento (% dos lugares),20.8571,2023,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+BGD,Bangladeche,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.7155,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

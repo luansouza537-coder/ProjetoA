@@ -32,7 +32,8 @@ IDN,Indonésia,mortalidade_infantil,Mortalidade infantil,15.2,2024,medido,Banco 
 IDN,Indonésia,oop_saude,Saúde paga do próprio bolso,31.0837,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 IDN,Indonésia,matricula_superior,Acesso ao ensino superior,44.8813,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
 IDN,Indonésia,lays,Anos de escola com aprendizagem efetiva,7.8278,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-IDN,Indonésia,suicidio,Taxa de suicídio,1.2,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+IDN,Indonésia,suicidio,Taxa de suicídio,1.2,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+IDN,Indonésia,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",3.619,2017,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 IDN,Indonésia,casamento_infantil,Casamento antes dos 18 anos,16.3,2017,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 IDN,Indonésia,wgi_ge,Eficácia do governo,60.2941,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 IDN,Indonésia,agua,Acesso a água potável,89.0088,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -70,3 +71,13 @@ IDN,Indonésia,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Ou
 IDN,Indonésia,tfr,Filhos por mulher,2.115,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 IDN,Indonésia,dependencia_idosos,População com 65 ou mais anos,7.5428,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 IDN,Indonésia,saldo_migratorio,Saldo migratório,-0.0138,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+IDN,Indonésia,populacao,População (milhões de habitantes),285.7212,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+IDN,Indonésia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1445.6426,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+IDN,Indonésia,despesa_saude,Despesa total em saúde (% do PIB),2.7024,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+IDN,Indonésia,despesa_educacao,Despesa pública em educação (% do PIB),1.2752,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+IDN,Indonésia,despesa_militar,Despesa militar (% do PIB),1.0447,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+IDN,Indonésia,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.2807,2020,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+IDN,Indonésia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),12.977,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+IDN,Indonésia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),4.922,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+IDN,Indonésia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),21.8966,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+IDN,Indonésia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.865,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

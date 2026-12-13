@@ -1,9 +1,9 @@
-# St. Kitts and Nevis — Análise de país (método v7.2)
+# St. Kitts and Nevis — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 64,4/100 · Fit share: 55% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.3 · Classificação: Moderado · Score: 64,4/100 · Fit share: 55% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
 - Limites extremos: mínimo 41,7 · máximo 76,0 (informativos)

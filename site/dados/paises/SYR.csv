@@ -26,7 +26,7 @@ SYR,Síria,pobreza_monetaria,Pobreza extrema,18.0,2022,medido,Banco Mundial WDI 
 SYR,Síria,mortalidade_infantil,Mortalidade infantil,17.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SYR,Síria,oop_saude,Saúde paga do próprio bolso,72.4008,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SYR,Síria,matricula_superior,Acesso ao ensino superior,43.7607,2016,medido,Banco Mundial WDI (SE.TER.ENRR),
-SYR,Síria,suicidio,Taxa de suicídio,0.59,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+SYR,Síria,suicidio,Taxa de suicídio,0.59,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 SYR,Síria,casamento_infantil,Casamento antes dos 18 anos,13.3,2006,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 SYR,Síria,wgi_ge,Eficácia do governo,4.4118,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 SYR,Síria,agua,Acesso a água potável,94.126,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -62,3 +62,11 @@ SYR,Síria,tfr,Filhos por mulher,2.7,2024,projeção,Banco Mundial WDI (SP.DYN.T
 SYR,Síria,dependencia_idosos,População com 65 ou mais anos,4.8392,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 SYR,Síria,saldo_migratorio,Saldo migratório,1.6459,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 SYR,Síria,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+SYR,Síria,populacao,População (milhões de habitantes),25.6204,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+SYR,Síria,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),23.7376,2022,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+SYR,Síria,despesa_saude,Despesa total em saúde (% do PIB),2.71,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+SYR,Síria,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.0422,2022,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+SYR,Síria,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),33.101,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+SYR,Síria,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),6.8612,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+SYR,Síria,mulheres_parlamento,Mulheres no parlamento (% dos lugares),4.918,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+SYR,Síria,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.2747,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

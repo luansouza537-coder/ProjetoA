@@ -51,3 +51,10 @@ SMR,São Marinho,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputaç
 SMR,São Marinho,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SMR,São Marinho,informalidade,Emprego precário (por conta própria ou familiar),5.3952,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SMR,São Marinho,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+SMR,São Marinho,populacao,População (milhões de habitantes),0.0341,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+SMR,São Marinho,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),2.0272,2023,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+SMR,São Marinho,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),17.2694,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+SMR,São Marinho,despesa_saude,Despesa total em saúde (% do PIB),6.6083,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+SMR,São Marinho,despesa_educacao,Despesa pública em educação (% do PIB),2.8975,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+SMR,São Marinho,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),35.7876,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+SMR,São Marinho,mulheres_parlamento,Mulheres no parlamento (% dos lugares),35.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

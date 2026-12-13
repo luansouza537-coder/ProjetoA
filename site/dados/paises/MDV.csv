@@ -30,7 +30,8 @@ MDV,Maldivas,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação 
 MDV,Maldivas,mortalidade_infantil,Mortalidade infantil,4.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MDV,Maldivas,oop_saude,Saúde paga do próprio bolso,18.0489,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MDV,Maldivas,matricula_superior,Acesso ao ensino superior,48.4969,2022,medido,Banco Mundial WDI (SE.TER.ENRR),
-MDV,Maldivas,suicidio,Taxa de suicídio,1.47,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+MDV,Maldivas,suicidio,Taxa de suicídio,1.47,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+MDV,Maldivas,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",0.772,2016,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 MDV,Maldivas,casamento_infantil,Casamento antes dos 18 anos,2.2,2017,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 MDV,Maldivas,wgi_ge,Eficácia do governo,37.2549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 MDV,Maldivas,agua,Acesso a água potável,99.7585,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -66,3 +67,12 @@ MDV,Maldivas,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our 
 MDV,Maldivas,tfr,Filhos por mulher,1.56,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 MDV,Maldivas,dependencia_idosos,População com 65 ou mais anos,4.9582,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 MDV,Maldivas,saldo_migratorio,Saldo migratório,-0.431,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+MDV,Maldivas,populacao,População (milhões de habitantes),0.5297,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+MDV,Maldivas,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),7.7411,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+MDV,Maldivas,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),19.4532,2021,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+MDV,Maldivas,despesa_saude,Despesa total em saúde (% do PIB),9.2497,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+MDV,Maldivas,despesa_educacao,Despesa pública em educação (% do PIB),5.1671,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+MDV,Maldivas,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),15.694,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+MDV,Maldivas,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),19.649,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+MDV,Maldivas,mulheres_parlamento,Mulheres no parlamento (% dos lugares),3.2258,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+MDV,Maldivas,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.5665,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

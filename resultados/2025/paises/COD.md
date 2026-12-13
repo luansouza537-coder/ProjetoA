@@ -1,12 +1,12 @@
-# Congo, Dem. Rep. — Análise de país (método v7.2)
+# Congo, Dem. Rep. — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Crítico (2+ vetos) · Score: 41,9/100 · Fit share: 80% · Vetos: 1 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.3 · Classificação: Crítico (2+ vetos) · Score: 42,4/100 · Fit share: 81% · Vetos: 1 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 36,7 · máximo 50,3 (informativos)
+- Limites extremos: mínimo 37,5 · máximo 50,1 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 55,0 | ×1,05 — melhorando (+22,2 pontos) | 57,8 | 84% | `████████████░░░░░░░░` |
 | C Fiscal | 13,0% | 53,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 53,6 | 85% | `███████████░░░░░░░░░` |
 | D Setor Externo | 16,0% | 72,4 | ×0,95 — deteriorando (-21,5 pontos) | 68,8 | 100% | `██████████████░░░░░░` |
-| E Trabalho e Social | 16,0% | 21,5 | ×1,00 — estável (+3,1 pontos) | 21,5 | 76% | `████░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 26,1 | ×1,00 — estável (+3,1 pontos) | 26,1 | 83% | `█████░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 18,8 | ×1,05 — melhorando (+14,3 pontos) | 19,7 | 60% | `████░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -105,7 +105,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Desemprego + Informalidade + NEET › NEET (%) | 31,37 | 2020 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,45 | 2020 | Observado | 3,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 85,30 | 2020 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 67,58 | 2023 | Observado | 0,0 | 15% × 10% | PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty); % da população em pobreza multidimensional (IPM global; só países em desenvolvimento) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,35 | 2025 | Observado | 0,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 56,40 | 2024 | Observado | 0,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 38,00 | 2023 | Observado | 10,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
@@ -117,7 +117,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 38,62 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 8,77 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 8,77 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 29,90 | 2024 | Observado | 0,5 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 3,16 | 2024 | Derivado (substituição) | 46,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

@@ -1,12 +1,12 @@
-# Vanuatu — Análise de país (método v7.2)
+# Vanuatu — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 64,1/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.3 · Classificação: Moderado · Score: 63,7/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 49,2 · máximo 72,8 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado
+- Limites extremos: mínimo 49,6 · máximo 72,1 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | B Preços, Moeda e Financeiro | 10,0% | 91,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,8 | 65% | `██████████████████░░` |
 | C Fiscal | 13,0% | 88,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 88,1 | 75% | `██████████████████░░` |
 | D Setor Externo | 16,0% | 47,6 | ×1,00 — estável (+1,0 pontos) | 47,6 | 55% | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 47,1 | ×1,00 — estável (+2,0 pontos) | 47,1 | 76% | `█████████░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 46,1 | ×1,00 — estável (+2,3 pontos) | 46,1 | 83% | `█████████░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 36,9 | ×1,05 — melhorando (+6,7 pontos) | 38,7 | 65% | `████████░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 56,6 | ×1,00 — estável (-0,8 pontos) | 56,6 | 100% | `███████████░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -103,7 +103,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › NEET (%) | 29,27 | 2025 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,36 | 2025 | Triangulado | 86,0 | 15% × 40% | Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 23,00 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 27,76 | 2023 | Observado | 0,0 | 15% × 10% | PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty); % da população em pobreza multidimensional (IPM global; só países em desenvolvimento) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,52 | 2025 | Observado | 8,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 14,40 | 2024 | Observado | 100,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 8,38 | 2023 | Observado | 100,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 52,92 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 15,73 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 15,73 | 2021 | Observado | 42,7 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 20,90 | 2023 | Observado | 45,5 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 2,83 | 2024 | Derivado (substituição) | 54,2 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

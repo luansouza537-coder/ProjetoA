@@ -32,7 +32,8 @@ GAB,Gabão,mortalidade_infantil,Mortalidade infantil,25.9,2024,medido,Banco Mund
 GAB,Gabão,oop_saude,Saúde paga do próprio bolso,17.2715,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 GAB,Gabão,matricula_superior,Acesso ao ensino superior,7.6553,2003,medido,Banco Mundial WDI (SE.TER.ENRR),
 GAB,Gabão,lays,Anos de escola com aprendizagem efetiva,6.0249,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-GAB,Gabão,suicidio,Taxa de suicídio,7.3,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+GAB,Gabão,suicidio,Taxa de suicídio,7.3,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+GAB,Gabão,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",8.6467,2019,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 GAB,Gabão,casamento_infantil,Casamento antes dos 18 anos,13.3,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 GAB,Gabão,wgi_ge,Eficácia do governo,28.9216,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 GAB,Gabão,agua,Acesso a água potável,88.5995,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -67,3 +68,13 @@ GAB,Gabão,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our Wo
 GAB,Gabão,tfr,Filhos por mulher,3.592,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 GAB,Gabão,dependencia_idosos,População com 65 ou mais anos,4.1301,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 GAB,Gabão,saldo_migratorio,Saldo migratório,0.043,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+GAB,Gabão,populacao,População (milhões de habitantes),2.5931,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+GAB,Gabão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),21.4271,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+GAB,Gabão,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),9.4903,2021,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+GAB,Gabão,despesa_saude,Despesa total em saúde (% do PIB),3.1343,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+GAB,Gabão,despesa_educacao,Despesa pública em educação (% do PIB),2.3159,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+GAB,Gabão,despesa_militar,Despesa militar (% do PIB),1.6619,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+GAB,Gabão,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),36.281,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+GAB,Gabão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),4.6941,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+GAB,Gabão,mulheres_parlamento,Mulheres no parlamento (% dos lugares),21.5827,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+GAB,Gabão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.0475,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

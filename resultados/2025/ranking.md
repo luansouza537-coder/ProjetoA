@@ -1,8 +1,8 @@
-# Ranking automático — ano de referência 2025 (método v7.2)
+# Ranking automático — ano de referência 2025 (método v7.3)
 
 Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultado provisório:**
 
-**Distribuição:** Forte 34 · Moderado 76 · Intermédio 40 · Frágil 21 · Crítico 17 (com duas saídas conta a pior)
+**Distribuição:** Forte 36 · Moderado 75 · Intermédio 40 · Frágil 20 · Crítico 17 (com duas saídas conta a pior)
 
 - Só entram os indicadores automáticos; os restantes contam como Excluídos e baixam o fit share.
 - **Classe** = classe final após a escada de vetos. Conflito armado (UCDP/PRIO) e default soberano (BoC–BoE) vêm da base de eventos (`python -m pipeline eventos`); correções manuais em `dados/eventos.yaml`.
@@ -11,194 +11,194 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 
 | # | País | Score | Classe | Fit share | Vetos | Alertas |
 |---|---|---|---|---|---|---|
-| 1 | [Denmark](paises/DNK.md) | 88,5 | Forte | 78% |  |  |
-| 2 | [Czechia](paises/CZE.md) | 86,4 | Forte | 78% |  |  |
-| 3 | [Lithuania](paises/LTU.md) | 86,4 | Forte | 79% |  |  |
-| 4 | [Ireland](paises/IRL.md) | 86,2 | Forte | 78% |  |  |
+| 1 | [Denmark](paises/DNK.md) | 88,5 | Forte | 79% |  |  |
+| 2 | [Ireland](paises/IRL.md) | 86,4 | Forte | 79% |  |  |
+| 3 | [Czechia](paises/CZE.md) | 86,2 | Forte | 79% |  |  |
+| 4 | [Lithuania](paises/LTU.md) | 85,6 | Forte | 80% |  |  |
 | 5 | [Andorra](paises/AND.md) | 85,5 | Forte | 56% |  |  |
-| 6 | [Sweden](paises/SWE.md) | 84,5 | Forte | 78% |  |  |
-| 7 | [Australia](paises/AUS.md) | 83,6 | Forte | 78% |  |  |
-| 8 | [Seychelles](paises/SYC.md) | 83,6 | Forte | 67% |  |  |
-| 9 | [Switzerland](paises/CHE.md) | 82,9 | Forte | 77% |  |  |
-| 10 | [Norway](paises/NOR.md) | 81,8 | Forte | 79% |  |  |
-| 11 | [Estonia](paises/EST.md) | 81,6 | Forte | 78% |  |  |
-| 12 | [Canada](paises/CAN.md) | 80,9 | Forte | 76% |  | Dívida pública/PIB acima do limiar e crescente |
-| 13 | [Germany](paises/DEU.md) | 80,2 | Forte | 78% |  |  |
-| 14 | [Iceland](paises/ISL.md) | 80,2 | Forte | 75% |  |  |
-| 15 | [Israel](paises/ISR.md) | 80,0 | Moderado / Intermédio | 76% | Conflito armado ativo | Dívida pública/PIB acima do limiar e crescente |
+| 6 | [Sweden](paises/SWE.md) | 84,3 | Forte | 79% |  |  |
+| 7 | [Australia](paises/AUS.md) | 83,7 | Forte | 79% |  |  |
+| 8 | [Seychelles](paises/SYC.md) | 83,7 | Forte | 68% |  |  |
+| 9 | [Switzerland](paises/CHE.md) | 82,7 | Forte | 78% |  |  |
+| 10 | [Canada](paises/CAN.md) | 81,9 | Forte | 77% |  | Dívida pública/PIB acima do limiar e crescente |
+| 11 | [Norway](paises/NOR.md) | 81,7 | Forte | 80% |  |  |
+| 12 | [Estonia](paises/EST.md) | 81,3 | Forte | 79% |  |  |
+| 13 | [Iceland](paises/ISL.md) | 80,2 | Forte | 76% |  |  |
+| 14 | [Israel](paises/ISR.md) | 80,2 | Moderado / Intermédio | 77% | Conflito armado ativo | Dívida pública/PIB acima do limiar e crescente |
+| 15 | [Germany](paises/DEU.md) | 80,1 | Forte | 79% |  |  |
 | 16 | [Liechtenstein](paises/LIE.md) | 79,9 | Forte | 41% |  |  |
-| 17 | [Aruba](paises/ABW.md) | 79,5 | Forte | 50% |  | Dívida pública/PIB acima do limiar e crescente |
-| 18 | [Netherlands](paises/NLD.md) | 79,5 | Forte | 78% |  |  |
-| 19 | [Croatia](paises/HRV.md) | 79,0 | Forte | 78% |  |  |
-| 20 | [Slovenia](paises/SVN.md) | 78,9 | Forte | 78% |  |  |
-| 21 | [Finland](paises/FIN.md) | 78,6 | Forte | 78% |  | Dívida pública/PIB acima do limiar e crescente |
-| 22 | [Spain](paises/ESP.md) | 78,4 | Forte | 78% |  | Dívida pública/PIB acima do limiar e crescente |
-| 23 | [Portugal](paises/PRT.md) | 78,4 | Forte | 78% |  | Dívida pública/PIB acima do limiar e crescente |
-| 24 | [Poland](paises/POL.md) | 77,9 | Forte | 77% |  |  |
-| 25 | [Korea, Rep.](paises/KOR.md) | 77,7 | Forte | 77% |  |  |
-| 26 | [Uruguay](paises/URY.md) | 77,6 | Forte | 76% |  | Dívida pública/PIB acima do limiar e crescente |
-| 27 | [Malta](paises/MLT.md) | 77,3 | Forte | 77% |  |  |
-| 28 | [Latvia](paises/LVA.md) | 77,2 | Forte | 78% |  |  |
-| 29 | [France](paises/FRA.md) | 76,8 | Forte | 77% |  | Dívida pública/PIB acima do limiar e crescente |
-| 30 | [Cyprus](paises/CYP.md) | 76,5 | Forte | 78% |  |  |
-| 31 | [Cabo Verde](paises/CPV.md) | 76,3 | Forte | 72% |  | Dívida pública/PIB acima do limiar e crescente |
-| 32 | [Austria](paises/AUT.md) | 76,1 | Forte | 78% |  | Dívida pública/PIB acima do limiar e crescente |
-| 33 | [Italy](paises/ITA.md) | 75,9 | Forte | 78% |  | Dívida pública/PIB acima do limiar e crescente |
-| 34 | [Chile](paises/CHL.md) | 75,7 | Forte | 78% |  |  |
-| 35 | [New Zealand](paises/NZL.md) | 75,2 | Forte | 75% |  |  |
-| 36 | [Antigua and Barbuda](paises/ATG.md) | 74,9 | Moderado | 59% |  | Dívida pública/PIB acima do limiar e crescente |
-| 37 | [Japan](paises/JPN.md) | 74,9 | Moderado | 75% |  | Dívida pública/PIB acima do limiar e crescente |
-| 38 | [Samoa](paises/WSM.md) | 74,1 | Moderado | 69% |  |  |
-| 39 | [San Marino](paises/SMR.md) | 73,9 | Moderado | 58% |  |  |
-| 40 | [Indonesia](paises/IDN.md) | 73,8 | Moderado | 80% |  | Conflito armado ativo |
-| 41 | [Bulgaria](paises/BGR.md) | 73,7 | Moderado | 78% |  |  |
-| 42 | [Barbados](paises/BRB.md) | 73,5 | Moderado | 61% |  | Dívida pública/PIB acima do limiar e crescente |
-| 43 | [United States](paises/USA.md) | 73,0 | Moderado | 76% |  | Dívida pública/PIB acima do limiar e crescente |
-| 44 | [United Kingdom](paises/GBR.md) | 72,8 | Moderado | 79% |  | Dívida pública/PIB acima do limiar e crescente |
-| 45 | [Belgium](paises/BEL.md) | 72,3 | Moderado | 79% |  | Dívida pública/PIB acima do limiar e crescente |
-| 46 | [Peru](paises/PER.md) | 72,2 | Moderado | 80% |  |  |
-| 47 | [Luxembourg](paises/LUX.md) | 71,9 | Moderado | 77% |  |  |
-| 48 | [Macao SAR, China](paises/MAC.md) | 71,1 | Moderado | 58% |  |  |
-| 49 | [Slovak Republic](paises/SVK.md) | 71,1 | Moderado | 78% |  |  |
-| 50 | [Albania](paises/ALB.md) | 70,8 | Moderado | 80% |  |  |
-| 51 | [Qatar](paises/QAT.md) | 70,7 | Moderado | 69% |  |  |
-| 52 | [Paraguay](paises/PRY.md) | 70,5 | Moderado | 79% |  |  |
-| 53 | [Costa Rica](paises/CRI.md) | 70,2 | Moderado | 77% |  |  |
-| 54 | [Panama](paises/PAN.md) | 70,0 | Moderado | 76% |  |  |
-| 55 | [Tonga](paises/TON.md) | 69,8 | Moderado | 72% |  |  |
-| 56 | [United Arab Emirates](paises/ARE.md) | 69,7 | Moderado | 69% |  |  |
-| 57 | [Saudi Arabia](paises/SAU.md) | 69,6 | Moderado | 73% |  |  |
-| 58 | [Mauritius](paises/MUS.md) | 69,2 | Moderado | 77% |  | Dívida pública/PIB acima do limiar e crescente |
-| 59 | [Malaysia](paises/MYS.md) | 69,2 | Moderado | 78% |  | Dívida pública/PIB acima do limiar e crescente |
-| 60 | [Tuvalu](paises/TUV.md) | 69,1 | Moderado | 50% |  |  |
-| 61 | [Oman](paises/OMN.md) | 68,9 | Moderado | 71% |  |  |
-| 62 | [Singapore](paises/SGP.md) | 68,7 | Intermédio | 67% | Dívida pública/PIB acima do limiar e crescente |  |
-| 63 | [Botswana](paises/BWA.md) | 67,6 | Moderado | 79% |  |  |
-| 64 | [Mongolia](paises/MNG.md) | 67,6 | Moderado | 79% |  | Dívida pública/PIB acima do limiar e crescente |
-| 65 | [Puerto Rico (US)](paises/PRI.md) | 67,5 | Moderado | 53% |  |  |
-| 66 | [Micronesia, Fed. Sts.](paises/FSM.md) | 67,4 | Moderado | 52% |  |  |
-| 67 | [Brunei Darussalam](paises/BRN.md) | 67,3 | Moderado | 65% |  |  |
-| 68 | [Brazil](paises/BRA.md) | 66,8 | Moderado | 82% |  | Dívida pública/PIB acima do limiar e crescente; Serviço da dívida/exportações > 40% |
+| 17 | [Netherlands](paises/NLD.md) | 79,6 | Forte | 79% |  |  |
+| 18 | [Aruba](paises/ABW.md) | 79,5 | Forte | 50% |  | Dívida pública/PIB acima do limiar e crescente |
+| 19 | [Portugal](paises/PRT.md) | 79,2 | Forte | 79% |  | Dívida pública/PIB acima do limiar e crescente |
+| 20 | [Croatia](paises/HRV.md) | 79,0 | Forte | 79% |  |  |
+| 21 | [Spain](paises/ESP.md) | 78,6 | Forte | 79% |  | Dívida pública/PIB acima do limiar e crescente |
+| 22 | [Finland](paises/FIN.md) | 78,4 | Forte | 79% |  | Dívida pública/PIB acima do limiar e crescente |
+| 23 | [Slovenia](paises/SVN.md) | 78,3 | Forte | 79% |  |  |
+| 24 | [Poland](paises/POL.md) | 78,1 | Forte | 78% |  |  |
+| 25 | [Latvia](paises/LVA.md) | 77,6 | Forte | 79% |  |  |
+| 26 | [Malta](paises/MLT.md) | 77,5 | Forte | 78% |  |  |
+| 27 | [Korea, Rep.](paises/KOR.md) | 77,0 | Forte | 78% |  |  |
+| 28 | [Cyprus](paises/CYP.md) | 76,8 | Forte | 79% |  |  |
+| 29 | [Uruguay](paises/URY.md) | 76,8 | Forte | 77% |  | Dívida pública/PIB acima do limiar e crescente |
+| 30 | [France](paises/FRA.md) | 76,4 | Forte | 78% |  | Dívida pública/PIB acima do limiar e crescente |
+| 31 | [Italy](paises/ITA.md) | 76,2 | Forte | 79% |  | Dívida pública/PIB acima do limiar e crescente |
+| 32 | [Cabo Verde](paises/CPV.md) | 76,0 | Forte | 73% |  | Dívida pública/PIB acima do limiar e crescente |
+| 33 | [Austria](paises/AUT.md) | 75,9 | Forte | 79% |  | Dívida pública/PIB acima do limiar e crescente |
+| 34 | [Chile](paises/CHL.md) | 75,9 | Forte | 79% |  |  |
+| 35 | [New Zealand](paises/NZL.md) | 75,3 | Forte | 76% |  |  |
+| 36 | [Antigua and Barbuda](paises/ATG.md) | 75,2 | Forte | 60% |  | Dívida pública/PIB acima do limiar e crescente |
+| 37 | [Japan](paises/JPN.md) | 75,1 | Forte | 75% |  | Dívida pública/PIB acima do limiar e crescente |
+| 38 | [Samoa](paises/WSM.md) | 74,2 | Moderado | 70% |  |  |
+| 39 | [Indonesia](paises/IDN.md) | 74,1 | Moderado | 81% |  | Conflito armado ativo |
+| 40 | [Bulgaria](paises/BGR.md) | 74,0 | Moderado | 79% |  |  |
+| 41 | [Barbados](paises/BRB.md) | 73,9 | Moderado | 61% |  | Dívida pública/PIB acima do limiar e crescente |
+| 42 | [San Marino](paises/SMR.md) | 73,9 | Moderado | 58% |  |  |
+| 43 | [United Kingdom](paises/GBR.md) | 73,1 | Moderado | 79% |  | Dívida pública/PIB acima do limiar e crescente |
+| 44 | [United States](paises/USA.md) | 72,8 | Moderado | 77% |  | Dívida pública/PIB acima do limiar e crescente |
+| 45 | [Peru](paises/PER.md) | 72,6 | Moderado | 81% |  |  |
+| 46 | [Luxembourg](paises/LUX.md) | 72,1 | Moderado | 78% |  |  |
+| 47 | [Belgium](paises/BEL.md) | 71,7 | Moderado | 80% |  | Dívida pública/PIB acima do limiar e crescente |
+| 48 | [Slovak Republic](paises/SVK.md) | 71,3 | Moderado | 79% |  |  |
+| 49 | [Albania](paises/ALB.md) | 71,1 | Moderado | 81% |  |  |
+| 50 | [Macao SAR, China](paises/MAC.md) | 71,1 | Moderado | 58% |  |  |
+| 51 | [Qatar](paises/QAT.md) | 71,1 | Moderado | 70% |  |  |
+| 52 | [Paraguay](paises/PRY.md) | 70,8 | Moderado | 80% |  |  |
+| 53 | [Tonga](paises/TON.md) | 70,7 | Moderado | 73% |  |  |
+| 54 | [Costa Rica](paises/CRI.md) | 70,5 | Moderado | 78% |  |  |
+| 55 | [Panama](paises/PAN.md) | 70,3 | Moderado | 77% |  |  |
+| 56 | [United Arab Emirates](paises/ARE.md) | 70,0 | Moderado | 70% |  |  |
+| 57 | [Saudi Arabia](paises/SAU.md) | 70,0 | Moderado | 74% |  |  |
+| 58 | [Mauritius](paises/MUS.md) | 69,5 | Moderado | 78% |  | Dívida pública/PIB acima do limiar e crescente |
+| 59 | [Malaysia](paises/MYS.md) | 69,5 | Moderado | 79% |  | Dívida pública/PIB acima do limiar e crescente |
+| 60 | [Oman](paises/OMN.md) | 69,2 | Moderado | 71% |  |  |
+| 61 | [Singapore](paises/SGP.md) | 69,1 | Intermédio | 68% | Dívida pública/PIB acima do limiar e crescente |  |
+| 62 | [Tuvalu](paises/TUV.md) | 69,1 | Moderado | 50% |  |  |
+| 63 | [Botswana](paises/BWA.md) | 67,9 | Moderado | 80% |  |  |
+| 64 | [Puerto Rico (US)](paises/PRI.md) | 67,8 | Moderado | 54% |  |  |
+| 65 | [Brunei Darussalam](paises/BRN.md) | 67,7 | Moderado | 66% |  |  |
+| 66 | [Brazil](paises/BRA.md) | 67,2 | Moderado | 83% |  | Dívida pública/PIB acima do limiar e crescente; Serviço da dívida/exportações > 40% |
+| 67 | [Mongolia](paises/MNG.md) | 67,1 | Moderado | 80% |  | Dívida pública/PIB acima do limiar e crescente |
+| 68 | [Micronesia, Fed. Sts.](paises/FSM.md) | 66,7 | Moderado | 53% |  |  |
 | 69 | [Marshall Islands](paises/MHL.md) | 66,6 | Moderado | 56% |  |  |
-| 70 | [Viet Nam](paises/VNM.md) | 66,2 | Moderado | 79% |  | Reservas < 2 meses de importações |
-| 71 | [Fiji](paises/FJI.md) | 65,9 | Intermédio | 77% | Dívida pública/PIB acima do limiar e crescente |  |
-| 72 | [Bhutan](paises/BTN.md) | 65,8 | Moderado | 77% |  | Dívida pública/PIB acima do limiar e crescente |
-| 73 | [Ecuador](paises/ECU.md) | 65,8 | Moderado | 79% |  |  |
-| 74 | [South Africa](paises/ZAF.md) | 65,8 | Intermédio | 82% | Dívida pública/PIB acima do limiar e crescente |  |
-| 75 | [Dominican Republic](paises/DOM.md) | 65,7 | Moderado | 81% |  |  |
-| 76 | [Trinidad and Tobago](paises/TTO.md) | 65,7 | Moderado | 76% |  | Dívida pública/PIB acima do limiar e crescente |
-| 77 | [Montenegro](paises/MNE.md) | 65,1 | Moderado | 80% |  | Dívida pública/PIB acima do limiar e crescente |
-| 78 | [Belize](paises/BLZ.md) | 64,9 | Moderado | 71% |  | Dívida pública/PIB acima do limiar e crescente |
-| 79 | [Philippines](paises/PHL.md) | 64,9 | Moderado | 81% |  | Conflito armado ativo |
-| 80 | [Mexico](paises/MEX.md) | 64,7 | Moderado | 83% |  |  |
-| 81 | [Greece](paises/GRC.md) | 64,6 | Moderado | 78% |  | Dívida pública/PIB acima do limiar e crescente |
-| 82 | [Nepal](paises/NPL.md) | 64,5 | Moderado | 78% |  |  |
+| 70 | [Viet Nam](paises/VNM.md) | 66,6 | Moderado | 80% |  | Reservas < 2 meses de importações |
+| 71 | [Fiji](paises/FJI.md) | 66,3 | Intermédio | 78% | Dívida pública/PIB acima do limiar e crescente |  |
+| 72 | [Ecuador](paises/ECU.md) | 66,2 | Moderado | 80% |  |  |
+| 73 | [Bhutan](paises/BTN.md) | 66,1 | Moderado | 78% |  | Dívida pública/PIB acima do limiar e crescente |
+| 74 | [Dominican Republic](paises/DOM.md) | 66,0 | Moderado | 82% |  |  |
+| 75 | [Trinidad and Tobago](paises/TTO.md) | 65,8 | Moderado | 77% |  | Dívida pública/PIB acima do limiar e crescente |
+| 76 | [Montenegro](paises/MNE.md) | 65,4 | Moderado | 81% |  | Dívida pública/PIB acima do limiar e crescente |
+| 77 | [Philippines](paises/PHL.md) | 65,4 | Moderado | 83% |  | Conflito armado ativo |
+| 78 | [Belize](paises/BLZ.md) | 65,2 | Moderado | 71% |  | Dívida pública/PIB acima do limiar e crescente |
+| 79 | [Mexico](paises/MEX.md) | 65,2 | Moderado | 84% |  |  |
+| 80 | [South Africa](paises/ZAF.md) | 65,2 | Intermédio | 83% | Dívida pública/PIB acima do limiar e crescente |  |
+| 81 | [Greece](paises/GRC.md) | 65,0 | Moderado | 79% |  | Dívida pública/PIB acima do limiar e crescente |
+| 82 | [Nepal](paises/NPL.md) | 64,6 | Moderado | 79% |  |  |
 | 83 | [St. Kitts and Nevis](paises/KNA.md) | 64,4 | Moderado | 55% |  |  |
-| 84 | [Hong Kong SAR, China](paises/HKG.md) | 64,2 | Moderado | 71% |  |  |
-| 85 | [Vanuatu](paises/VUT.md) | 64,1 | Moderado | 69% |  |  |
-| 86 | [Kuwait](paises/KWT.md) | 64,0 | Moderado | 73% |  |  |
-| 87 | [Guyana](paises/GUY.md) | 63,8 | Intermédio | 74% | Reservas < 2 meses de importações |  |
-| 88 | [Bahamas, The](paises/BHS.md) | 63,4 | Moderado | 63% |  | Dívida pública/PIB acima do limiar e crescente |
-| 89 | [Bosnia and Herzegovina](paises/BIH.md) | 63,2 | Moderado | 79% |  |  |
-| 90 | [India](paises/IND.md) | 63,1 | Moderado | 81% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
-| 91 | [Argentina](paises/ARG.md) | 62,8 | Intermédio | 80% | Inflação > 25% ou deflação persistente com recessão | Dívida pública/PIB acima do limiar e crescente |
-| 92 | [Romania](paises/ROU.md) | 62,7 | Moderado | 79% |  |  |
-| 93 | [Hungary](paises/HUN.md) | 62,4 | Moderado | 77% |  | Dívida pública/PIB acima do limiar e crescente |
-| 94 | [Georgia](paises/GEO.md) | 62,2 | Moderado | 82% |  |  |
-| 95 | [Thailand](paises/THA.md) | 62,2 | Moderado | 80% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
-| 96 | [China](paises/CHN.md) | 62,1 | Intermédio | 80% | Dívida pública/PIB acima do limiar e crescente |  |
-| 97 | [Suriname](paises/SUR.md) | 61,9 | Intermédio | 74% | Serviço da dívida/exportações > 40% | Dívida pública/PIB acima do limiar e crescente |
-| 98 | [Jamaica](paises/JAM.md) | 61,7 | Intermédio | 76% | Serviço da dívida/exportações > 40% | Dívida pública/PIB acima do limiar e crescente |
-| 99 | [Maldives](paises/MDV.md) | 61,7 | Intermédio | 74% | Reservas < 2 meses de importações | Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações |
-| 100 | [Moldova](paises/MDA.md) | 61,1 | Moderado | 81% |  |  |
-| 101 | [Kazakhstan](paises/KAZ.md) | 61,0 | Intermédio | 81% | Serviço da dívida/exportações > 40% |  |
-| 102 | [Guatemala](paises/GTM.md) | 60,8 | Moderado | 80% |  |  |
-| 103 | [Morocco](paises/MAR.md) | 60,8 | Moderado | 80% |  | Dívida pública/PIB acima do limiar e crescente |
-| 104 | [Grenada](paises/GRD.md) | 60,7 | Moderado | 64% |  | Dívida pública/PIB acima do limiar e crescente |
-| 105 | [Solomon Islands](paises/SLB.md) | 60,7 | Moderado | 74% |  |  |
-| 106 | [Tajikistan](paises/TJK.md) | 60,5 | Moderado | 78% |  |  |
-| 107 | [Bahrain](paises/BHR.md) | 60,1 | Crítico | 66% | Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações |  |
-| 108 | [Serbia](paises/SRB.md) | 60,1 | Moderado | 77% |  |  |
-| 109 | [St. Vincent and the Grenadines](paises/VCT.md) | 60,1 | Intermédio | 68% | Dívida pública/PIB acima do limiar e crescente |  |
-| 110 | [Lesotho](paises/LSO.md) | 60,0 | Moderado | 77% |  | Dívida pública/PIB acima do limiar e crescente |
-| 111 | [North Macedonia](paises/MKD.md) | 60,0 | Moderado | 81% |  | Dívida pública/PIB acima do limiar e crescente |
-| 112 | [Nicaragua](paises/NIC.md) | 59,6 | Moderado | 78% |  |  |
-| 113 | [Timor-Leste](paises/TLS.md) | 59,6 | Moderado | 74% |  | Risco bancário: crédito > 10 p.p. do PIB acima da tendência |
-| 114 | [Cambodia](paises/KHM.md) | 59,4 | Moderado | 78% |  | Conflito armado ativo |
-| 115 | [Ghana](paises/GHA.md) | 58,9 | Moderado | 79% |  |  |
-| 116 | [Namibia](paises/NAM.md) | 58,6 | Intermédio | 75% | Dívida pública/PIB acima do limiar e crescente |  |
-| 117 | [Colombia](paises/COL.md) | 58,2 | Intermédio | 82% | Serviço da dívida/exportações > 40% | Conflito armado ativo |
-| 118 | [Azerbaijan](paises/AZE.md) | 57,8 | Moderado | 80% |  |  |
-| 119 | [Honduras](paises/HND.md) | 57,7 | Moderado | 80% |  |  |
-| 120 | [St. Lucia](paises/LCA.md) | 57,5 | Moderado | 66% |  | Dívida pública/PIB acima do limiar e crescente |
-| 121 | [Armenia](paises/ARM.md) | 57,0 | Moderado | 80% |  |  |
-| 122 | [Sri Lanka](paises/LKA.md) | 56,5 | Moderado | 75% |  | Dívida pública/PIB acima do limiar e crescente |
-| 123 | [Russian Federation](paises/RUS.md) | 56,5 | Crítico | 78% | Conflito armado ativo; Default / debt distress |  |
-| 124 | [Turkiye](paises/TUR.md) | 56,5 | Intermédio | 80% | Inflação > 25% ou deflação persistente com recessão | Conflito armado ativo |
-| 125 | [Kyrgyz Republic](paises/KGZ.md) | 56,2 | Moderado | 80% |  |  |
-| 126 | [Kiribati](paises/KIR.md) | 56,2 | Moderado | 57% |  |  |
-| 127 | [Uzbekistan](paises/UZB.md) | 56,2 | Moderado | 80% |  |  |
-| 128 | [Tunisia](paises/TUN.md) | 55,7 | Intermédio | 79% | Dívida pública/PIB acima do limiar e crescente |  |
-| 129 | [Algeria](paises/DZA.md) | 54,7 | Intermédio | 79% |  |  |
-| 130 | [El Salvador](paises/SLV.md) | 53,8 | Frágil | 81% | Serviço da dívida/exportações > 40% | Dívida pública/PIB acima do limiar e crescente |
-| 131 | [Belarus](paises/BLR.md) | 52,9 | Frágil | 76% | Default / debt distress |  |
-| 132 | [Dominica](paises/DMA.md) | 52,3 | Frágil | 63% | Default / debt distress | Dívida pública/PIB acima do limiar e crescente |
-| 133 | [Jordan](paises/JOR.md) | 52,3 | Frágil | 78% | Dívida pública/PIB acima do limiar e crescente |  |
-| 134 | [Libya](paises/LBY.md) | 51,7 | Intermédio | 67% |  | Dívida pública/PIB acima do limiar e crescente |
-| 135 | [Cote d'Ivoire](paises/CIV.md) | 51,6 | Intermédio | 77% |  |  |
-| 136 | [Senegal](paises/SEN.md) | 51,5 | Frágil | 77% | Dívida pública/PIB acima do limiar e crescente |  |
-| 137 | [Eswatini](paises/SWZ.md) | 50,7 | Frágil | 79% | Reservas < 2 meses de importações | Reservas < 2 meses de importações |
-| 138 | [Lao PDR](paises/LAO.md) | 50,4 | Frágil | 71% | Dívida pública/PIB acima do limiar e crescente |  |
-| 139 | [Papua New Guinea](paises/PNG.md) | 50,4 | Intermédio | 74% |  | Dívida pública/PIB acima do limiar e crescente |
-| 140 | [Bolivia](paises/BOL.md) | 49,8 | Crítico | 80% | Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações |  |
-| 141 | [Comoros](paises/COM.md) | 49,8 | Intermédio | 75% |  |  |
-| 142 | [Burkina Faso](paises/BFA.md) | 49,7 | Frágil | 74% | Conflito armado ativo |  |
-| 143 | [Sao Tome and Principe](paises/STP.md) | 49,7 | Intermédio | 73% |  | Dívida pública/PIB acima do limiar e crescente |
-| 144 | [Bangladesh](paises/BGD.md) | 48,9 | Intermédio | 78% |  |  |
-| 145 | [Mali](paises/MLI.md) | 48,9 | Frágil | 75% | Conflito armado ativo |  |
-| 146 | [Gambia, The](paises/GMB.md) | 48,8 | Intermédio | 77% |  | Dívida pública/PIB acima do limiar e crescente |
-| 147 | [Djibouti](paises/DJI.md) | 48,7 | Frágil | 72% | Reservas < 2 meses de importações |  |
-| 148 | [Tanzania](paises/TZA.md) | 46,9 | Intermédio | 72% |  | Dívida pública/PIB acima do limiar e crescente |
-| 149 | [Kenya](paises/KEN.md) | 46,7 | Frágil | 79% | Dívida pública/PIB acima do limiar e crescente | Conflito armado ativo |
-| 150 | [Niger](paises/NER.md) | 46,3 | Intermédio | 74% |  | Conflito armado ativo |
-| 151 | [Rwanda](paises/RWA.md) | 46,2 | Intermédio | 79% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
-| 152 | [Zambia](paises/ZMB.md) | 46,2 | Intermédio | 78% |  | Dívida pública/PIB acima do limiar e crescente |
-| 153 | [Chad](paises/TCD.md) | 46,1 | Intermédio | 73% |  |  |
-| 154 | [Iran, Islamic Rep.](paises/IRN.md) | 45,5 | Crítico | 69% | Conflito armado ativo; Inflação > 25% ou deflação persistente com recessão |  |
-| 155 | [Venezuela, RB](paises/VEN.md) | 45,4 | Crítico | 57% | Default / debt distress; Inflação > 25% ou deflação persistente com recessão |  |
-| 156 | [Iraq](paises/IRQ.md) | 45,0 | Intermédio | 78% |  | Conflito armado ativo |
-| 157 | [Mauritania](paises/MRT.md) | 44,0 | Intermédio | 69% |  |  |
-| 158 | [Liberia](paises/LBR.md) | 43,6 | Intermédio | 70% |  | Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações |
-| 159 | [Nigeria](paises/NGA.md) | 43,5 | Frágil | 78% | Conflito armado ativo | Inflação > 25% ou deflação persistente com recessão |
-| 160 | [Egypt, Arab Rep.](paises/EGY.md) | 43,4 | Intermédio | 79% |  | Dívida pública/PIB acima do limiar e crescente |
-| 161 | [Myanmar](paises/MMR.md) | 43,4 | Frágil | 64% | Conflito armado ativo | Dívida pública/PIB acima do limiar e crescente |
-| 162 | [Uganda](paises/UGA.md) | 42,5 | Intermédio | 79% |  | Dívida pública/PIB acima do limiar e crescente |
-| 163 | [Gabon](paises/GAB.md) | 42,2 | Intermédio | 72% |  | Dívida pública/PIB acima do limiar e crescente |
-| 164 | [Benin](paises/BEN.md) | 42,1 | Intermédio | 76% |  | Conflito armado ativo |
-| 165 | [Haiti](paises/HTI.md) | 42,1 | Crítico | 73% | Conflito armado ativo; Inflação > 25% ou deflação persistente com recessão |  |
-| 166 | [Congo, Dem. Rep.](paises/COD.md) | 41,9 | Crítico | 80% | Conflito armado ativo; Reservas < 2 meses de importações |  |
-| 167 | [Pakistan](paises/PAK.md) | 41,6 | Frágil | 80% | Conflito armado ativo | Dívida pública/PIB acima do limiar e crescente |
-| 168 | [Equatorial Guinea](paises/GNQ.md) | 41,2 | Intermédio | 70% |  |  |
-| 169 | [Cameroon](paises/CMR.md) | 41,0 | Intermédio | 78% |  | Conflito armado ativo |
-| 170 | [Lebanon](paises/LBN.md) | 41,0 | Frágil | 76% | Default / debt distress | Dívida pública/PIB acima do limiar e crescente |
-| 171 | [Ukraine](paises/UKR.md) | 40,7 | Crítico | 77% | Conflito armado ativo; Default / debt distress; Dívida pública/PIB acima do limiar e crescente |  |
-| 172 | [Madagascar](paises/MDG.md) | 40,4 | Intermédio | 78% |  | Dívida pública/PIB acima do limiar e crescente |
-| 173 | [Central African Republic](paises/CAF.md) | 40,2 | Intermédio | 70% |  | Conflito armado ativo |
-| 174 | [Ethiopia](paises/ETH.md) | 39,8 | Crítico | 75% | Conflito armado ativo; Default / debt distress; Reservas < 2 meses de importações; EMP > 2 dp |  |
-| 175 | [Togo](paises/TGO.md) | 39,4 | Frágil | 72% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
-| 176 | [Burundi](paises/BDI.md) | 38,4 | Crítico | 75% | Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão; EMP > 2 dp |  |
-| 177 | [Sierra Leone](paises/SLE.md) | 38,2 | Crítico | 74% | Default / debt distress; Reservas < 2 meses de importações; EMP > 2 dp | Dívida pública/PIB acima do limiar e crescente |
-| 178 | [Guinea](paises/GIN.md) | 38,0 | Frágil | 69% | Reservas < 2 meses de importações |  |
-| 179 | [Malawi](paises/MWI.md) | 36,8 | Crítico | 71% | Default / debt distress; Dívida pública/PIB acima do limiar e crescente; Inflação > 25% ou deflação persistente com recessão |  |
-| 180 | [Zimbabwe](paises/ZWE.md) | 36,1 | Crítico | 74% | Default / debt distress; Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão |  |
-| 181 | [Congo, Rep.](paises/COG.md) | 34,0 | Frágil | 73% | Default / debt distress | Dívida pública/PIB acima do limiar e crescente |
-| 182 | [Angola](paises/AGO.md) | 33,3 | Frágil | 80% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
-| 183 | [Guinea-Bissau](paises/GNB.md) | 31,0 | Frágil | 71% |  | Dívida pública/PIB acima do limiar e crescente |
-| 184 | [Afghanistan](paises/AFG.md) | 30,9 | Frágil | 62% |  | Conflito armado ativo |
-| 185 | [South Sudan](paises/SSD.md) | 30,3 | Crítico | 60% | Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão | Conflito armado ativo |
-| 186 | [Mozambique](paises/MOZ.md) | 29,8 | Crítico | 77% | Default / debt distress; Serviço da dívida/exportações > 40% | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
-| 187 | [Sudan](paises/SDN.md) | 23,9 | Crítico | 61% | Conflito armado ativo; Default / debt distress; Inflação > 25% ou deflação persistente com recessão | Dívida pública/PIB acima do limiar e crescente |
-| 188 | [Yemen, Rep.](paises/YEM.md) | 23,4 | Crítico | 56% |  | Conflito armado ativo |
+| 84 | [Kuwait](paises/KWT.md) | 64,4 | Moderado | 74% |  |  |
+| 85 | [Bahamas, The](paises/BHS.md) | 64,2 | Moderado | 64% |  | Dívida pública/PIB acima do limiar e crescente |
+| 86 | [Hong Kong SAR, China](paises/HKG.md) | 64,2 | Moderado | 71% |  |  |
+| 87 | [Vanuatu](paises/VUT.md) | 63,7 | Moderado | 70% |  |  |
+| 88 | [Bosnia and Herzegovina](paises/BIH.md) | 63,6 | Moderado | 80% |  |  |
+| 89 | [Argentina](paises/ARG.md) | 63,2 | Intermédio | 81% | Inflação > 25% ou deflação persistente com recessão | Dívida pública/PIB acima do limiar e crescente |
+| 90 | [Guyana](paises/GUY.md) | 63,2 | Intermédio | 74% | Reservas < 2 meses de importações |  |
+| 91 | [India](paises/IND.md) | 63,2 | Moderado | 82% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
+| 92 | [Romania](paises/ROU.md) | 63,1 | Moderado | 79% |  |  |
+| 93 | [Georgia](paises/GEO.md) | 62,6 | Moderado | 82% |  |  |
+| 94 | [China](paises/CHN.md) | 62,5 | Intermédio | 81% | Dívida pública/PIB acima do limiar e crescente |  |
+| 95 | [Hungary](paises/HUN.md) | 62,2 | Moderado | 78% |  | Dívida pública/PIB acima do limiar e crescente |
+| 96 | [Jamaica](paises/JAM.md) | 62,1 | Intermédio | 77% | Serviço da dívida/exportações > 40% | Dívida pública/PIB acima do limiar e crescente |
+| 97 | [Maldives](paises/MDV.md) | 62,1 | Intermédio | 75% | Reservas < 2 meses de importações | Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações |
+| 98 | [Kazakhstan](paises/KAZ.md) | 61,7 | Intermédio | 82% | Serviço da dívida/exportações > 40% |  |
+| 99 | [Thailand](paises/THA.md) | 61,4 | Moderado | 81% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
+| 100 | [Suriname](paises/SUR.md) | 61,3 | Intermédio | 75% | Serviço da dívida/exportações > 40% | Dívida pública/PIB acima do limiar e crescente |
+| 101 | [Morocco](paises/MAR.md) | 61,2 | Moderado | 81% |  | Dívida pública/PIB acima do limiar e crescente |
+| 102 | [Guatemala](paises/GTM.md) | 61,1 | Moderado | 81% |  |  |
+| 103 | [Moldova](paises/MDA.md) | 61,1 | Moderado | 82% |  |  |
+| 104 | [Grenada](paises/GRD.md) | 61,0 | Moderado | 65% |  | Dívida pública/PIB acima do limiar e crescente |
+| 105 | [Tajikistan](paises/TJK.md) | 61,0 | Moderado | 79% |  |  |
+| 106 | [Bahrain](paises/BHR.md) | 60,6 | Crítico | 67% | Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações |  |
+| 107 | [St. Vincent and the Grenadines](paises/VCT.md) | 60,6 | Intermédio | 69% | Dívida pública/PIB acima do limiar e crescente |  |
+| 108 | [North Macedonia](paises/MKD.md) | 60,4 | Moderado | 82% |  | Dívida pública/PIB acima do limiar e crescente |
+| 109 | [Solomon Islands](paises/SLB.md) | 60,2 | Moderado | 74% |  |  |
+| 110 | [Serbia](paises/SRB.md) | 60,0 | Moderado | 78% |  |  |
+| 111 | [Timor-Leste](paises/TLS.md) | 60,0 | Moderado | 75% |  | Risco bancário: crédito > 10 p.p. do PIB acima da tendência |
+| 112 | [Nicaragua](paises/NIC.md) | 59,9 | Moderado | 79% |  |  |
+| 113 | [Cambodia](paises/KHM.md) | 59,8 | Moderado | 79% |  | Conflito armado ativo |
+| 114 | [Lesotho](paises/LSO.md) | 59,3 | Moderado | 78% |  | Dívida pública/PIB acima do limiar e crescente |
+| 115 | [Ghana](paises/GHA.md) | 59,2 | Moderado | 80% |  |  |
+| 116 | [Namibia](paises/NAM.md) | 59,1 | Intermédio | 76% | Dívida pública/PIB acima do limiar e crescente |  |
+| 117 | [Colombia](paises/COL.md) | 58,6 | Intermédio | 83% | Serviço da dívida/exportações > 40% | Conflito armado ativo |
+| 118 | [Azerbaijan](paises/AZE.md) | 58,2 | Moderado | 81% |  |  |
+| 119 | [Honduras](paises/HND.md) | 58,0 | Moderado | 81% |  |  |
+| 120 | [St. Lucia](paises/LCA.md) | 57,9 | Moderado | 67% |  | Dívida pública/PIB acima do limiar e crescente |
+| 121 | [Armenia](paises/ARM.md) | 57,4 | Moderado | 81% |  |  |
+| 122 | [Turkiye](paises/TUR.md) | 56,9 | Intermédio | 81% | Inflação > 25% ou deflação persistente com recessão | Conflito armado ativo |
+| 123 | [Kyrgyz Republic](paises/KGZ.md) | 56,7 | Moderado | 81% |  |  |
+| 124 | [Uzbekistan](paises/UZB.md) | 56,7 | Moderado | 81% |  |  |
+| 125 | [Sri Lanka](paises/LKA.md) | 56,4 | Moderado | 76% |  | Dívida pública/PIB acima do limiar e crescente |
+| 126 | [Tunisia](paises/TUN.md) | 56,2 | Intermédio | 80% | Dívida pública/PIB acima do limiar e crescente |  |
+| 127 | [Russian Federation](paises/RUS.md) | 56,0 | Crítico | 78% | Conflito armado ativo; Default / debt distress |  |
+| 128 | [Kiribati](paises/KIR.md) | 55,8 | Moderado | 58% |  |  |
+| 129 | [Algeria](paises/DZA.md) | 55,1 | Moderado | 80% |  |  |
+| 130 | [El Salvador](paises/SLV.md) | 54,2 | Frágil | 82% | Serviço da dívida/exportações > 40% | Dívida pública/PIB acima do limiar e crescente |
+| 131 | [Belarus](paises/BLR.md) | 53,5 | Frágil | 77% | Default / debt distress |  |
+| 132 | [Jordan](paises/JOR.md) | 53,0 | Frágil | 79% | Dívida pública/PIB acima do limiar e crescente |  |
+| 133 | [Dominica](paises/DMA.md) | 52,3 | Frágil | 63% | Default / debt distress | Dívida pública/PIB acima do limiar e crescente |
+| 134 | [Libya](paises/LBY.md) | 52,2 | Intermédio | 68% |  | Dívida pública/PIB acima do limiar e crescente |
+| 135 | [Cote d'Ivoire](paises/CIV.md) | 51,9 | Intermédio | 78% |  |  |
+| 136 | [Senegal](paises/SEN.md) | 51,8 | Frágil | 78% | Dívida pública/PIB acima do limiar e crescente |  |
+| 137 | [Papua New Guinea](paises/PNG.md) | 50,9 | Intermédio | 75% |  | Dívida pública/PIB acima do limiar e crescente |
+| 138 | [Lao PDR](paises/LAO.md) | 50,8 | Frágil | 73% | Dívida pública/PIB acima do limiar e crescente |  |
+| 139 | [Bolivia](paises/BOL.md) | 50,4 | Crítico | 81% | Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações |  |
+| 140 | [Eswatini](paises/SWZ.md) | 50,4 | Frágil | 80% | Reservas < 2 meses de importações | Reservas < 2 meses de importações |
+| 141 | [Comoros](paises/COM.md) | 50,1 | Intermédio | 76% |  |  |
+| 142 | [Sao Tome and Principe](paises/STP.md) | 50,1 | Intermédio | 74% |  | Dívida pública/PIB acima do limiar e crescente |
+| 143 | [Burkina Faso](paises/BFA.md) | 50,0 | Frágil | 75% | Conflito armado ativo |  |
+| 144 | [Bangladesh](paises/BGD.md) | 49,3 | Intermédio | 79% |  |  |
+| 145 | [Gambia, The](paises/GMB.md) | 49,2 | Intermédio | 77% |  | Dívida pública/PIB acima do limiar e crescente |
+| 146 | [Djibouti](paises/DJI.md) | 49,1 | Frágil | 72% | Reservas < 2 meses de importações |  |
+| 147 | [Mali](paises/MLI.md) | 49,1 | Frágil | 76% | Conflito armado ativo |  |
+| 148 | [Tanzania](paises/TZA.md) | 47,3 | Intermédio | 73% |  | Dívida pública/PIB acima do limiar e crescente |
+| 149 | [Kenya](paises/KEN.md) | 47,1 | Frágil | 80% | Dívida pública/PIB acima do limiar e crescente | Conflito armado ativo |
+| 150 | [Rwanda](paises/RWA.md) | 46,8 | Intermédio | 80% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
+| 151 | [Niger](paises/NER.md) | 46,6 | Intermédio | 75% |  | Conflito armado ativo |
+| 152 | [Chad](paises/TCD.md) | 46,6 | Intermédio | 74% |  |  |
+| 153 | [Zambia](paises/ZMB.md) | 46,6 | Intermédio | 79% |  | Dívida pública/PIB acima do limiar e crescente |
+| 154 | [Iran, Islamic Rep.](paises/IRN.md) | 46,1 | Crítico | 70% | Conflito armado ativo; Inflação > 25% ou deflação persistente com recessão |  |
+| 155 | [Venezuela, RB](paises/VEN.md) | 46,1 | Crítico | 58% | Default / debt distress; Inflação > 25% ou deflação persistente com recessão |  |
+| 156 | [Iraq](paises/IRQ.md) | 45,5 | Intermédio | 79% |  | Conflito armado ativo |
+| 157 | [Mauritania](paises/MRT.md) | 44,5 | Intermédio | 69% |  |  |
+| 158 | [Liberia](paises/LBR.md) | 44,2 | Intermédio | 71% |  | Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações |
+| 159 | [Egypt, Arab Rep.](paises/EGY.md) | 44,0 | Intermédio | 80% |  | Dívida pública/PIB acima do limiar e crescente |
+| 160 | [Myanmar](paises/MMR.md) | 43,9 | Frágil | 65% | Conflito armado ativo | Dívida pública/PIB acima do limiar e crescente |
+| 161 | [Nigeria](paises/NGA.md) | 43,9 | Frágil | 79% | Conflito armado ativo | Inflação > 25% ou deflação persistente com recessão |
+| 162 | [Uganda](paises/UGA.md) | 43,0 | Intermédio | 80% |  | Dívida pública/PIB acima do limiar e crescente |
+| 163 | [Gabon](paises/GAB.md) | 42,8 | Intermédio | 73% |  | Dívida pública/PIB acima do limiar e crescente |
+| 164 | [Benin](paises/BEN.md) | 42,6 | Intermédio | 77% |  | Conflito armado ativo |
+| 165 | [Haiti](paises/HTI.md) | 42,6 | Crítico | 74% | Conflito armado ativo; Inflação > 25% ou deflação persistente com recessão |  |
+| 166 | [Congo, Dem. Rep.](paises/COD.md) | 42,4 | Crítico | 81% | Conflito armado ativo; Reservas < 2 meses de importações |  |
+| 167 | [Pakistan](paises/PAK.md) | 42,1 | Frágil | 81% | Conflito armado ativo | Dívida pública/PIB acima do limiar e crescente |
+| 168 | [Equatorial Guinea](paises/GNQ.md) | 41,7 | Intermédio | 70% |  |  |
+| 169 | [Lebanon](paises/LBN.md) | 41,6 | Frágil | 77% | Default / debt distress | Dívida pública/PIB acima do limiar e crescente |
+| 170 | [Cameroon](paises/CMR.md) | 41,5 | Intermédio | 79% |  | Conflito armado ativo |
+| 171 | [Madagascar](paises/MDG.md) | 40,9 | Intermédio | 79% |  | Dívida pública/PIB acima do limiar e crescente |
+| 172 | [Central African Republic](paises/CAF.md) | 40,8 | Intermédio | 71% |  | Conflito armado ativo |
+| 173 | [Ethiopia](paises/ETH.md) | 40,4 | Crítico | 76% | Conflito armado ativo; Default / debt distress; Reservas < 2 meses de importações; EMP > 2 dp |  |
+| 174 | [Ukraine](paises/UKR.md) | 40,4 | Crítico | 78% | Conflito armado ativo; Default / debt distress; Dívida pública/PIB acima do limiar e crescente |  |
+| 175 | [Togo](paises/TGO.md) | 40,0 | Intermédio | 72% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
+| 176 | [Burundi](paises/BDI.md) | 39,0 | Crítico | 76% | Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão; EMP > 2 dp |  |
+| 177 | [Sierra Leone](paises/SLE.md) | 38,7 | Crítico | 75% | Default / debt distress; Reservas < 2 meses de importações; EMP > 2 dp | Dívida pública/PIB acima do limiar e crescente |
+| 178 | [Guinea](paises/GIN.md) | 38,6 | Frágil | 70% | Reservas < 2 meses de importações |  |
+| 179 | [Malawi](paises/MWI.md) | 37,4 | Crítico | 72% | Default / debt distress; Dívida pública/PIB acima do limiar e crescente; Inflação > 25% ou deflação persistente com recessão |  |
+| 180 | [Zimbabwe](paises/ZWE.md) | 36,0 | Crítico | 75% | Default / debt distress; Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão |  |
+| 181 | [Congo, Rep.](paises/COG.md) | 34,7 | Frágil | 73% | Default / debt distress | Dívida pública/PIB acima do limiar e crescente |
+| 182 | [Angola](paises/AGO.md) | 33,8 | Frágil | 81% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
+| 183 | [Guinea-Bissau](paises/GNB.md) | 31,6 | Frágil | 72% |  | Dívida pública/PIB acima do limiar e crescente |
+| 184 | [Afghanistan](paises/AFG.md) | 31,4 | Frágil | 63% |  | Conflito armado ativo |
+| 185 | [South Sudan](paises/SSD.md) | 31,0 | Crítico | 61% | Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão | Conflito armado ativo |
+| 186 | [Mozambique](paises/MOZ.md) | 30,4 | Crítico | 78% | Default / debt distress; Serviço da dívida/exportações > 40% | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
+| 187 | [Sudan](paises/SDN.md) | 24,6 | Crítico | 62% | Conflito armado ativo; Default / debt distress; Inflação > 25% ou deflação persistente com recessão | Dívida pública/PIB acima do limiar e crescente |
+| 188 | [Yemen, Rep.](paises/YEM.md) | 24,2 | Crítico | 57% |  | Conflito armado ativo |
 
 ## Sem dados suficientes (29)
 

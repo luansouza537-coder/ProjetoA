@@ -1,9 +1,9 @@
-# Cayman Islands — Análise de país (método v7.2)
+# Cayman Islands — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 74,2/100 · Fit share: 31% · Vetos: 1 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.3 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 74,2/100 · Fit share: 31% · Vetos: 1 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: F1, F2, G, H)). Cenário central: 74,2. Cenário pessimista: 30,8. Cenário optimista: 88,8.
 

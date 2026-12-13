@@ -1,12 +1,12 @@
-# Guinea — Análise de país (método v7.2)
+# Guinea — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Frágil (1 veto macro) · Score: 38,0/100 · Fit share: 69% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.3 · Classificação: Frágil (1 veto macro) · Score: 38,6/100 · Fit share: 70% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
-- Classe central: Frágil; faixa Crítico a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 29,8 · máximo 52,9 (informativos)
+- Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
+- Limites extremos: mínimo 30,7 · máximo 52,9 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 49,8 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 49,8 | 44% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | C Fiscal | 13,0% | 42,3 | ×0,95 — deteriorando (-26,2 pontos) | 40,2 | 75% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 54,5 | ×0,95 — deteriorando (-5,5 pontos) | 51,8 | 83% | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 27,7 | ×1,00 — estável (+1,5 pontos) | 27,7 | 71% | `██████░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 32,2 | ×1,00 — estável (+1,5 pontos) | 32,2 | 76% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 34,2 | ×1,05 — melhorando (+6,1 pontos) | 35,9 | 60% | `███████░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -103,7 +103,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › NEET (%) | 26,69 | 2025 | Triangulado | 0,0 | 20% × 20% | Imputação prudente: percentil 25 de 16 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,39 | 2025 | Triangulado | 65,0 | 15% × 40% | Imputação prudente: percentil 25 de 9 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 26,70 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 9 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 66,21 | 2018 | Excluído | — | 15% × 10% | Fora da janela de idade (7 anos > 5) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,31 | 2025 | Observado | 0,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 59,80 | 2024 | Observado | 0,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 54,42 | 2023 | Observado | 0,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 52,77 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 4,82 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 4,82 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 46,50 | 2018 | Excluído | — | 5% | Fora da janela de idade (7 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 2,02 | 2024 | Derivado (substituição) | 74,5 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

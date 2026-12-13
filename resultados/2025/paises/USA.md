@@ -1,12 +1,12 @@
-# United States — Análise de país (método v7.2)
+# United States — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 73,0/100 · Fit share: 76% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Moderado · Score: 72,8/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 59,7 · máximo 78,0 (informativos)
+- Limites extremos: mínimo 60,1 · máximo 77,5 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 | B Preços, Moeda e Financeiro | 10,0% | 82,4 | ×1,05 — melhorando (+6,5 pontos) | 86,5 | 75% | `█████████████████░░░` |
 | C Fiscal | 13,0% | 55,5 | ×1,05 — melhorando (+6,1 pontos) | 58,2 | 94% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 67,7 | ×0,95 — deteriorando (-13,7 pontos) | 64,4 | 76% | `█████████████░░░░░░░` |
-| E Trabalho e Social | 16,0% | 88,2 | ×1,05 — melhorando (+11,9 pontos) | 92,6 | 75% | `███████████████████░` |
+| E Trabalho e Social | 16,0% | 85,4 | ×1,05 — melhorando (+8,2 pontos) | 89,7 | 80% | `██████████████████░░` |
 | F1 Capacidade Estatal | 7,0% | 93,5 | ×1,00 — estável (-2,7 pontos) | 93,5 | 70% | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 73,6 | ×0,95 — deteriorando (-10,6 pontos) | 70,0 | 100% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 41,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 41,0 | 85% | `████████░░░░░░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 84,46 | 2024 | Derivado (método) | 100,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 15,63 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 15,63 | 2021 | Observado | 43,7 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 3,83 | 2024 | Derivado (substituição) | 29,2 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

@@ -44,3 +44,6 @@ XKX,Kosovo,dependencia_idosos,População com 65 ou mais anos,10.51,2025,projeç
 XKX,Kosovo,saldo_migratorio,Saldo migratório,-1.1656,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 XKX,Kosovo,informalidade,Emprego precário (por conta própria ou familiar),42.4057,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 XKX,Kosovo,participacao_feminina,Mulheres no mercado de trabalho,73.4401,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+XKX,Kosovo,populacao,População (milhões de habitantes),1.5769,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+XKX,Kosovo,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),12.4564,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+XKX,Kosovo,despesa_militar,Despesa militar (% do PIB),1.8528,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),

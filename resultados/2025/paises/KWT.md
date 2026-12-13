@@ -1,12 +1,12 @@
-# Kuwait — Análise de país (método v7.2)
+# Kuwait — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 64,0/100 · Fit share: 73% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Moderado · Score: 64,4/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 52,1 · máximo 71,6 (informativos)
+- Limites extremos: mínimo 53,0 · máximo 71,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 84,6 | ×1,00 — série de 5 anos em 4/9 indicadores — ×1,00 declarado | 84,6 | 65% | `█████████████████░░░` |
 | C Fiscal | 13,0% | 62,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 62,4 | 94% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 75,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 75,0 | 69% | `███████████████░░░░░` |
-| E Trabalho e Social | 16,0% | 86,0 | ×1,00 — série de 5 anos em 10/22 indicadores — ×1,00 declarado | 86,0 | 69% | `█████████████████░░░` |
+| E Trabalho e Social | 16,0% | 86,9 | ×1,00 — estável (-2,3 pontos) | 86,9 | 74% | `█████████████████░░░` |
 | F1 Capacidade Estatal | 7,0% | 85,3 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 85,3 | 70% | `█████████████████░░░` |
 | F2 Governação e Estado de direito | 7,0% | 54,1 | ×1,05 — melhorando (+12,2 pontos) | 56,8 | 100% | `███████████░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 75,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 75,3 | 85% | `███████████████░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 97,54 | 2024 | Derivado (método) | 100,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 2,31 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 2,31 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 2,71 | 2024 | Derivado (substituição) | 57,2 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

@@ -29,7 +29,8 @@ SDN,Sudão,mortalidade_infantil,Mortalidade infantil,42.9,2024,medido,Banco Mund
 SDN,Sudão,oop_saude,Saúde paga do próprio bolso,57.3663,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SDN,Sudão,matricula_superior,Acesso ao ensino superior,15.8646,2015,medido,Banco Mundial WDI (SE.TER.ENRR),
 SDN,Sudão,lays,Anos de escola com aprendizagem efetiva,4.3014,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-SDN,Sudão,suicidio,Taxa de suicídio,3.16,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+SDN,Sudão,suicidio,Taxa de suicídio,3.16,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+SDN,Sudão,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",52.328,2014,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 SDN,Sudão,casamento_infantil,Casamento antes dos 18 anos,34.2,2014,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 SDN,Sudão,wgi_ge,Eficácia do governo,1.4706,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 SDN,Sudão,agua,Acesso a água potável,64.8917,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -66,3 +67,10 @@ SDN,Sudão,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our Wo
 SDN,Sudão,tfr,Filhos por mulher,4.264,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 SDN,Sudão,dependencia_idosos,População com 65 ou mais anos,3.387,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 SDN,Sudão,saldo_migratorio,Saldo migratório,0.5642,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+SDN,Sudão,populacao,População (milhões de habitantes),51.6621,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+SDN,Sudão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),60.1626,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+SDN,Sudão,despesa_saude,Despesa total em saúde (% do PIB),2.8517,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+SDN,Sudão,despesa_militar,Despesa militar (% do PIB),0.9254,2021,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+SDN,Sudão,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),12.0,2022,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+SDN,Sudão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.0604,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+SDN,Sudão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.4335,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

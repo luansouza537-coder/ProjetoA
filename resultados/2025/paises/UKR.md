@@ -1,12 +1,12 @@
-# Ukraine — Análise de país (método v7.2)
+# Ukraine — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Crítico (2+ vetos) · Score: 40,7/100 · Fit share: 77% · Vetos: 1 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.3 · Classificação: Crítico (2+ vetos) · Score: 40,4/100 · Fit share: 78% · Vetos: 1 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 34,5 · máximo 50,7 (informativos)
+- Limites extremos: mínimo 34,5 · máximo 49,8 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | B Preços, Moeda e Financeiro | 10,0% | 49,5 | ×0,95 — deteriorando (-38,8 pontos) | 47,1 | 90% | `█████████░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 44,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 44,0 | 83% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 48,6 | ×0,95 — deteriorando (-15,6 pontos) | 46,2 | 100% | `█████████░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 79,2 | ×1,00 — estável (-0,1 pontos) | 79,2 | 66% | `████████████████░░░░` |
+| E Trabalho e Social | 16,0% | 74,2 | ×1,00 — estável (-0,1 pontos) | 74,2 | 72% | `███████████████░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 56,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 56,1 | 55% | `███████████░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 6,7 | ×1,00 — estável (+2,7 pontos) | 6,7 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 14,2 | ×0,95 — deteriorando (-6,6 pontos) | 13,5 | 85% | `███░░░░░░░░░░░░░░░░░` |
@@ -117,7 +117,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 74,31 | 2024 | Derivado (método) | 71,5 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 21,21 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 21,21 | 2021 | Observado | 0,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 9,10 | 2012 | Excluído | — | 5% | Fora da janela de idade (13 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 1,43 | 2024 | Derivado (substituição) | 89,2 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

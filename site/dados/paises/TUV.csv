@@ -17,6 +17,7 @@ TUV,Tuvalu,mortalidade_infantil,Mortalidade infantil,16.5,2024,medido,Banco Mund
 TUV,Tuvalu,oop_saude,Saúde paga do próprio bolso,0.0446,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 TUV,Tuvalu,matricula_superior,Acesso ao ensino superior,19.351,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
 TUV,Tuvalu,lays,Anos de escola com aprendizagem efetiva,5.9978,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+TUV,Tuvalu,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",2.1144,2019,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 TUV,Tuvalu,casamento_infantil,Casamento antes dos 18 anos,1.8,2020,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 TUV,Tuvalu,wgi_ge,Eficácia do governo,26.4706,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 TUV,Tuvalu,agua,Acesso a água potável,98.7415,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -47,3 +48,10 @@ TUV,Tuvalu,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",68.8,2
 TUV,Tuvalu,rsf,Liberdade de imprensa (RSF; 0 = mais livre),45.22,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 TUV,Tuvalu,informalidade,Emprego precário (por conta própria ou familiar),47.9825,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 TUV,Tuvalu,participacao_feminina,Mulheres no mercado de trabalho,65.1968,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+TUV,Tuvalu,populacao,População (milhões de habitantes),0.0095,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+TUV,Tuvalu,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),0.0573,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+TUV,Tuvalu,despesa_saude,Despesa total em saúde (% do PIB),27.0897,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+TUV,Tuvalu,despesa_educacao,Despesa pública em educação (% do PIB),12.8457,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+TUV,Tuvalu,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),4.5236,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+TUV,Tuvalu,mulheres_parlamento,Mulheres no parlamento (% dos lugares),0.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+TUV,Tuvalu,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

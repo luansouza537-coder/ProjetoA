@@ -27,7 +27,8 @@ CAF,República Centro-Africana,mortalidade_infantil,Mortalidade infantil,58.8,20
 CAF,República Centro-Africana,oop_saude,Saúde paga do próprio bolso,45.023,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 CAF,República Centro-Africana,matricula_superior,Acesso ao ensino superior,2.7752,2012,medido,Banco Mundial WDI (SE.TER.ENRR),
 CAF,República Centro-Africana,lays,Anos de escola com aprendizagem efetiva,2.6962,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-CAF,República Centro-Africana,suicidio,Taxa de suicídio,9.19,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+CAF,República Centro-Africana,suicidio,Taxa de suicídio,9.19,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+CAF,República Centro-Africana,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",80.4142,2018,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 CAF,República Centro-Africana,casamento_infantil,Casamento antes dos 18 anos,61.0,2019,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 CAF,República Centro-Africana,wgi_ge,Eficácia do governo,3.9216,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 CAF,República Centro-Africana,agua,Acesso a água potável,36.504,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -66,3 +67,13 @@ CAF,República Centro-Africana,tfr,Filhos por mulher,5.954,2024,projeção,Banco
 CAF,República Centro-Africana,dependencia_idosos,População com 65 ou mais anos,2.198,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 CAF,República Centro-Africana,saldo_migratorio,Saldo migratório,-0.2665,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 CAF,República Centro-Africana,neet,Jovens sem estudar nem trabalhar,46.529,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CAF,República Centro-Africana,populacao,População (milhões de habitantes),5.5133,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+CAF,República Centro-Africana,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),3.0661,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+CAF,República Centro-Africana,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),8.2063,2021,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+CAF,República Centro-Africana,despesa_saude,Despesa total em saúde (% do PIB),10.6555,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+CAF,República Centro-Africana,despesa_educacao,Despesa pública em educação (% do PIB),1.83,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+CAF,República Centro-Africana,despesa_militar,Despesa militar (% do PIB),2.3321,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+CAF,República Centro-Africana,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),10.086,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+CAF,República Centro-Africana,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.0161,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+CAF,República Centro-Africana,mulheres_parlamento,Mulheres no parlamento (% dos lugares),11.4286,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+CAF,República Centro-Africana,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0633,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

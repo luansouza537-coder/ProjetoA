@@ -58,3 +58,10 @@ DMA,Domínica,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação
 DMA,Domínica,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 DMA,Domínica,informalidade,Emprego precário (por conta própria ou familiar),36.161,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 DMA,Domínica,participacao_feminina,Mulheres no mercado de trabalho,64.8679,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+DMA,Domínica,populacao,População (milhões de habitantes),0.0659,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+DMA,Domínica,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),0.7239,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+DMA,Domínica,despesa_saude,Despesa total em saúde (% do PIB),5.0076,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+DMA,Domínica,despesa_educacao,Despesa pública em educação (% do PIB),5.3857,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+DMA,Domínica,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),20.8601,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+DMA,Domínica,mulheres_parlamento,Mulheres no parlamento (% dos lugares),40.625,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+DMA,Domínica,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.2733,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

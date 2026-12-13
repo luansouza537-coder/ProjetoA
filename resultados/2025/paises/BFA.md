@@ -1,16 +1,16 @@
-# Burkina Faso — Análise de país (método v7.2)
+# Burkina Faso — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.2 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 49,7/100 · Fit share: 74% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
-- Não funcional: **Método: v7.2 · Classificação: Frágil (Estado não funcional) · Score: 49,7/100 · Fit share: 74% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+- Funcional: **Método: v7.3 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 50,0/100 · Fit share: 75% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+- Não funcional: **Método: v7.3 · Classificação: Frágil (Estado não funcional) · Score: 50,0/100 · Fit share: 75% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 39,9 · máximo 60,4 (informativos)
+- Limites extremos: mínimo 40,8 · máximo 60,2 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | B Preços, Moeda e Financeiro | 10,0% | 63,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 63,0 | 48% ⚠ Parcial | `█████████████░░░░░░░` |
 | C Fiscal | 13,0% | 91,9 | ×1,05 — melhorando (+34,2 pontos) | 96,5 | 75% | `███████████████████░` |
 | D Setor Externo | 16,0% | 89,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 89,7 | 82% | `██████████████████░░` |
-| E Trabalho e Social | 16,0% | 29,7 | ×1,00 — estável (-0,4 pontos) | 29,7 | 80% | `██████░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 33,2 | ×1,00 — estável (-0,4 pontos) | 33,2 | 87% | `███████░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 28,3 | ×1,00 — estável (+1,3 pontos) | 28,3 | 60% | `██████░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 6,2 | ×1,00 — estável (-2,5 pontos) | 6,2 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -109,7 +109,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Desemprego + Informalidade + NEET › NEET (%) | 24,47 | 2025 | Observado | 3,5 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,37 | 2021 | Observado | 76,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 42,10 | 2021 | Observado | 0,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 64,47 | 2021 | Observado | 0,0 | 15% × 10% | PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty); % da população em pobreza multidimensional (IPM global; só países em desenvolvimento) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,28 | 2025 | Observado | 0,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 43,60 | 2024 | Observado | 0,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 43,82 | 2023 | Observado | 0,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
@@ -121,7 +121,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 37,31 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 8,50 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 8,50 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 38,20 | 2021 | Observado | 0,0 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 1,07 | 2024 | Derivado (substituição) | 98,2 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

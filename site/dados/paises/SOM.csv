@@ -18,7 +18,7 @@ SOM,Somália,informalidade,Emprego precário (por conta própria ou familiar),45
 SOM,Somália,neet,Jovens sem estudar nem trabalhar,50.951,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 SOM,Somália,mortalidade_infantil,Mortalidade infantil,65.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SOM,Somália,oop_saude,Saúde paga do próprio bolso,30.7795,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-SOM,Somália,suicidio,Taxa de suicídio,7.96,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+SOM,Somália,suicidio,Taxa de suicídio,7.96,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 SOM,Somália,casamento_infantil,Casamento antes dos 18 anos,45.3,2006,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 SOM,Somália,wgi_ge,Eficácia do governo,1.9608,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 SOM,Somália,agua,Acesso a água potável,75.2948,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -53,3 +53,13 @@ SOM,Somália,dependencia_idosos,População com 65 ou mais anos,2.6175,2025,proj
 SOM,Somália,saldo_migratorio,Saldo migratório,0.0614,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 SOM,Somália,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SOM,Somália,pobreza_monetaria,Pobreza extrema,85.3,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+SOM,Somália,populacao,População (milhões de habitantes),19.6547,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+SOM,Somália,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),12.9952,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+SOM,Somália,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),2.2387,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+SOM,Somália,despesa_saude,Despesa total em saúde (% do PIB),3.7441,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+SOM,Somália,despesa_educacao,Despesa pública em educação (% do PIB),0.0,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+SOM,Somália,despesa_militar,Despesa militar (% do PIB),1.541,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+SOM,Somália,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),34.23,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+SOM,Somália,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.723,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+SOM,Somália,mulheres_parlamento,Mulheres no parlamento (% dos lugares),18.9781,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+SOM,Somália,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0455,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

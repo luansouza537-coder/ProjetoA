@@ -1,12 +1,12 @@
-# Micronesia, Fed. Sts. — Análise de país (método v7.2)
+# Micronesia, Fed. Sts. — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 67,4/100 · Fit share: 52% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.3 · Classificação: Moderado · Score: 66,7/100 · Fit share: 53% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos: mínimo 41,9 · máximo 80,3 (informativos)
+- Limites extremos: mínimo 41,9 · máximo 79,4 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 100,0 | 58% | `████████████████████` |
 | C Fiscal | 13,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 75% | `████████████████████` |
 | D Setor Externo | 16,0% | 45,5 | ×1,00 — série de 5 anos em 2/10 indicadores — ×1,00 declarado | 45,5 | 28% ⚠ Parcial | `█████████░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 46,3 | ×1,00 — série de 5 anos em 6/22 indicadores — ×1,00 declarado | 46,3 | 54% | `█████████░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 43,3 | ×1,00 — série de 5 anos em 7/22 indicadores — ×1,00 declarado | 43,3 | 59% | `█████████░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 36,8 | ×1,00 — série de 5 anos em 4/11 indicadores — ×1,00 declarado | 36,8 | 32% ⚠ Parcial | `███████░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 72,8 | ×1,05 — melhorando (+10,2 pontos) | 76,5 | 90% | `███████████████░░░░░` |
 | G Demografia e Migração | 10,0% | 84,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,2 | 85% | `█████████████████░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 42,54 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 19,76 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 19,76 | 2021 | Observado | 2,4 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | — | — | Excluído | — | 5% | Sem dados |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

@@ -29,7 +29,8 @@ MRT,Mauritânia,mortalidade_infantil,Mortalidade infantil,30.2,2024,medido,Banco
 MRT,Mauritânia,oop_saude,Saúde paga do próprio bolso,43.7737,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MRT,Mauritânia,matricula_superior,Acesso ao ensino superior,5.9719,2020,medido,Banco Mundial WDI (SE.TER.ENRR),
 MRT,Mauritânia,lays,Anos de escola com aprendizagem efetiva,4.2314,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-MRT,Mauritânia,suicidio,Taxa de suicídio,2.71,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+MRT,Mauritânia,suicidio,Taxa de suicídio,2.71,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+MRT,Mauritânia,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",58.4481,2019,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 MRT,Mauritânia,casamento_infantil,Casamento antes dos 18 anos,36.6,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 MRT,Mauritânia,wgi_ge,Eficácia do governo,22.0588,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 MRT,Mauritânia,agua,Acesso a água potável,77.2846,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -66,3 +67,12 @@ MRT,Mauritânia,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via O
 MRT,Mauritânia,tfr,Filhos por mulher,4.625,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 MRT,Mauritânia,dependencia_idosos,População com 65 ou mais anos,3.2467,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 MRT,Mauritânia,saldo_migratorio,Saldo migratório,-0.0949,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+MRT,Mauritânia,populacao,População (milhões de habitantes),5.3151,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+MRT,Mauritânia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),11.6799,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+MRT,Mauritânia,despesa_saude,Despesa total em saúde (% do PIB),4.3433,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+MRT,Mauritânia,despesa_educacao,Despesa pública em educação (% do PIB),7.6101,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+MRT,Mauritânia,despesa_militar,Despesa militar (% do PIB),2.7484,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+MRT,Mauritânia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),22.921,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+MRT,Mauritânia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.9465,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+MRT,Mauritânia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),23.2955,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+MRT,Mauritânia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.9695,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

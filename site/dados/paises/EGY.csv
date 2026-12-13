@@ -30,7 +30,8 @@ EGY,Egito,mortalidade_infantil,Mortalidade infantil,20.8,2024,medido,Banco Mundi
 EGY,Egito,oop_saude,Saúde paga do próprio bolso,57.1951,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 EGY,Egito,matricula_superior,Acesso ao ensino superior,38.0398,2025,medido,Banco Mundial WDI (SE.TER.ENRR),
 EGY,Egito,lays,Anos de escola com aprendizagem efetiva,6.5294,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-EGY,Egito,suicidio,Taxa de suicídio,0.63,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+EGY,Egito,suicidio,Taxa de suicídio,0.63,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+EGY,Egito,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",1.5154,2021,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 EGY,Egito,casamento_infantil,Casamento antes dos 18 anos,15.8,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 EGY,Egito,wgi_ge,Eficácia do governo,43.6275,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 EGY,Egito,agua,Acesso a água potável,97.2982,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -67,3 +68,12 @@ EGY,Egito,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our Wor
 EGY,Egito,tfr,Filhos por mulher,2.735,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 EGY,Egito,dependencia_idosos,População com 65 ou mais anos,5.2712,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 EGY,Egito,saldo_migratorio,Saldo migratório,-0.0484,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+EGY,Egito,populacao,População (milhões de habitantes),118.366,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+EGY,Egito,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),365.2546,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+EGY,Egito,despesa_saude,Despesa total em saúde (% do PIB),4.8845,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+EGY,Egito,despesa_militar,Despesa militar (% do PIB),0.6056,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+EGY,Egito,investigacao,Investimento em investigação e desenvolvimento (% do PIB),1.0176,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+EGY,Egito,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),18.293,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+EGY,Egito,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),11.6871,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+EGY,Egito,mulheres_parlamento,Mulheres no parlamento (% dos lugares),26.8456,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+EGY,Egito,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.5025,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

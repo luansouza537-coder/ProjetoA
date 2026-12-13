@@ -1,9 +1,9 @@
-# Channel Islands — Análise de país (método v7.2)
+# Channel Islands — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 67,3/100 · Fit share: 19% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v7.3 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 67,3/100 · Fit share: 19% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
 Classificação indeterminada (fit share 19% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 67,3. Cenário pessimista: 19,8. Cenário optimista: 90,3.
 

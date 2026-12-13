@@ -1,12 +1,12 @@
-# Kiribati — Análise de país (método v7.2)
+# Kiribati — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 56,2/100 · Fit share: 57% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.3 · Classificação: Moderado · Score: 55,8/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 37,1 · máximo 72,3 (informativos)
+- Limites extremos: mínimo 37,3 · máximo 71,7 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 82,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 82,0 | 33% ⚠ Parcial | `████████████████░░░░` |
 | C Fiscal | 13,0% | 70,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 70,7 | 75% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 18,5 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 18,5 | 34% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 44,7 | ×1,00 — série de 5 anos em 7/22 indicadores — ×1,00 declarado | 44,7 | 66% | `█████████░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 43,5 | ×1,00 — série de 5 anos em 8/22 indicadores — ×1,00 declarado | 43,5 | 72% | `█████████░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 35,3 | ×1,05 — melhorando (+17,2 pontos) | 37,1 | 45% ⚠ Parcial | `███████░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 70,8 | ×1,00 — estável (-2,2 pontos) | 70,8 | 90% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 74,3 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 74,3 | 85% | `███████████████░░░░░` |
@@ -103,7 +103,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › NEET (%) | 35,41 | 2023 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,25 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,90 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 19,80 | 2018 | Excluído | — | 15% × 10% | Fora da janela de idade (7 anos > 5) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,56 | 2025 | Observado | 31,5 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 38,80 | 2024 | Observado | 4,8 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 2,91 | 2023 | Observado | 100,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 39,23 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 17,47 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 17,47 | 2021 | Observado | 25,3 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 18,40 | 2019 | Excluído | — | 5% | Fora da janela de idade (6 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 0,56 | 2024 | Derivado (substituição) | 100,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

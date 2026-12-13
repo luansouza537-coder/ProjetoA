@@ -1,12 +1,12 @@
-# Montenegro — Análise de país (método v7.2)
+# Montenegro — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 65,1/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Moderado · Score: 65,4/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 56,9 · máximo 70,0 (informativos)
+- Limites extremos: mínimo 57,7 · máximo 69,9 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 73% | `████████████████████` |
 | C Fiscal | 13,0% | 70,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 70,5 | 94% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 28,1 | ×1,00 — estável (+0,7 pontos) | 28,1 | 100% | `██████░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 77,0 | ×1,05 — melhorando (+17,2 pontos) | 80,9 | 75% | `████████████████░░░░` |
+| E Trabalho e Social | 16,0% | 77,6 | ×1,05 — melhorando (+16,9 pontos) | 81,5 | 80% | `████████████████░░░░` |
 | F1 Capacidade Estatal | 7,0% | 90,1 | ×1,05 — melhorando (+38,7 pontos) | 94,6 | 70% | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 51,8 | ×1,05 — melhorando (+5,2 pontos) | 54,4 | 100% | `███████████░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 47,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 47,2 | 85% | `█████████░░░░░░░░░░░` |
@@ -103,7 +103,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › NEET (%) | 14,25 | 2024 | Observado | 71,7 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 2,50 | 2021 | Observado | 93,8 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 1,24 | 2018 | Excluído | — | 15% × 10% | Fora da janela de idade (7 anos > 5) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,79 | 2025 | Observado | 100,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 1,90 | 2024 | Observado | 100,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 26,33 | 2023 | Observado | 68,3 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 54,31 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 11,31 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 11,31 | 2021 | Observado | 86,9 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 5,80 | 2018 | Excluído | — | 5% | Fora da janela de idade (7 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 1,23 | 2024 | Derivado (substituição) | 94,2 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

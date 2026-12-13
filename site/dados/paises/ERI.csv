@@ -25,7 +25,7 @@ ERI,Eritreia,informalidade,Emprego precário (por conta própria ou familiar),47
 ERI,Eritreia,mortalidade_infantil,Mortalidade infantil,24.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ERI,Eritreia,oop_saude,Saúde paga do próprio bolso,48.4457,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 ERI,Eritreia,matricula_superior,Acesso ao ensino superior,3.2026,2016,medido,Banco Mundial WDI (SE.TER.ENRR),
-ERI,Eritreia,suicidio,Taxa de suicídio,13.23,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+ERI,Eritreia,suicidio,Taxa de suicídio,13.23,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 ERI,Eritreia,casamento_infantil,Casamento antes dos 18 anos,40.7,2010,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 ERI,Eritreia,wgi_ge,Eficácia do governo,4.902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 ERI,Eritreia,agua,Acesso a água potável,51.8497,2016,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -61,3 +61,9 @@ ERI,Eritreia,saldo_migratorio,Saldo migratório,-0.1857,2025,projeção,Banco Mu
 ERI,Eritreia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ERI,Eritreia,pobreza_monetaria,Pobreza extrema,85.3,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ERI,Eritreia,neet,Jovens sem estudar nem trabalhar,46.529,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+ERI,Eritreia,populacao,População (milhões de habitantes),3.607,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+ERI,Eritreia,despesa_saude,Despesa total em saúde (% do PIB),3.6838,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+ERI,Eritreia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),10.241,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+ERI,Eritreia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.1654,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+ERI,Eritreia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),22.0,2019,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+ERI,Eritreia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.22,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

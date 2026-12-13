@@ -25,7 +25,7 @@ FSM,Micronésia,mortalidade_infantil,Mortalidade infantil,20.3,2024,medido,Banco
 FSM,Micronésia,oop_saude,Saúde paga do próprio bolso,2.5811,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 FSM,Micronésia,matricula_superior,Acesso ao ensino superior,13.3582,2000,medido,Banco Mundial WDI (SE.TER.ENRR),
 FSM,Micronésia,lays,Anos de escola com aprendizagem efetiva,7.1864,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-FSM,Micronésia,suicidio,Taxa de suicídio,19.76,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+FSM,Micronésia,suicidio,Taxa de suicídio,19.76,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 FSM,Micronésia,wgi_ge,Eficácia do governo,45.098,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 FSM,Micronésia,agua,Acesso a água potável,89.882,2020,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 FSM,Micronésia,saneamento,Acesso a saneamento,90.4539,2020,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
@@ -54,3 +54,11 @@ FSM,Micronésia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",6
 FSM,Micronésia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),45.22,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 FSM,Micronésia,informalidade,Emprego precário (por conta própria ou familiar),47.9825,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 FSM,Micronésia,participacao_feminina,Mulheres no mercado de trabalho,65.1968,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+FSM,Micronésia,populacao,População (milhões de habitantes),0.1137,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+FSM,Micronésia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),0.5018,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+FSM,Micronésia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),7.0312,2020,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+FSM,Micronésia,despesa_saude,Despesa total em saúde (% do PIB),12.8809,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+FSM,Micronésia,despesa_educacao,Despesa pública em educação (% do PIB),11.5591,2020,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+FSM,Micronésia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),5.8182,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+FSM,Micronésia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),21.4286,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+FSM,Micronésia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0018,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

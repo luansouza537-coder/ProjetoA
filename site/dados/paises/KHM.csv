@@ -29,7 +29,8 @@ KHM,Camboja,mortalidade_infantil,Mortalidade infantil,16.4,2024,medido,Banco Mun
 KHM,Camboja,oop_saude,Saúde paga do próprio bolso,60.6012,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 KHM,Camboja,matricula_superior,Acesso ao ensino superior,21.4437,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 KHM,Camboja,lays,Anos de escola com aprendizagem efetiva,6.844,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-KHM,Camboja,suicidio,Taxa de suicídio,4.5,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+KHM,Camboja,suicidio,Taxa de suicídio,4.5,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+KHM,Camboja,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",16.6447,2021,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 KHM,Camboja,casamento_infantil,Casamento antes dos 18 anos,17.9,2022,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 KHM,Camboja,wgi_ge,Eficácia do governo,32.8431,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 KHM,Camboja,agua,Acesso a água potável,82.8498,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -68,3 +69,13 @@ KHM,Camboja,dependencia_idosos,População com 65 ou mais anos,6.3771,2025,proje
 KHM,Camboja,saldo_migratorio,Saldo migratório,-0.1763,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 KHM,Camboja,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KHM,Camboja,pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KHM,Camboja,populacao,População (milhões de habitantes),17.848,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+KHM,Camboja,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),51.2671,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+KHM,Camboja,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),12.2035,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+KHM,Camboja,despesa_saude,Despesa total em saúde (% do PIB),4.6171,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+KHM,Camboja,despesa_educacao,Despesa pública em educação (% do PIB),2.1809,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+KHM,Camboja,despesa_militar,Despesa militar (% do PIB),1.4501,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+KHM,Camboja,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),0.711,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+KHM,Camboja,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),4.1457,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+KHM,Camboja,mulheres_parlamento,Mulheres no parlamento (% dos lugares),13.6,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+KHM,Camboja,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.1021,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

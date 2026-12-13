@@ -1,12 +1,12 @@
-# Hungary — Análise de país (método v7.2)
+# Hungary — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 62,4/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Moderado · Score: 62,2/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 52,5 · máximo 68,2 (informativos)
+- Limites extremos: mínimo 52,8 · máximo 67,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 96,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,2 | 90% | `███████████████████░` |
 | C Fiscal | 13,0% | 69,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 69,5 | 94% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 58,3 | ×0,95 — deteriorando (-33,5 pontos) | 55,4 | 69% | `███████████░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 93,9 | ×1,00 — estável (+0,1 pontos) | 93,9 | 75% | `███████████████████░` |
+| E Trabalho e Social | 16,0% | 90,3 | ×1,00 — estável (+3,5 pontos) | 90,3 | 80% | `██████████████████░░` |
 | F1 Capacidade Estatal | 7,0% | 82,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 82,1 | 70% | `████████████████░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 51,9 | ×0,95 — deteriorando (-11,1 pontos) | 49,3 | 100% | `██████████░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 18,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 18,7 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 70,54 | 2024 | Derivado (método) | 52,7 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 16,45 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 16,45 | 2021 | Observado | 35,5 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 1,60 | 2024 | Derivado (substituição) | 85,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

@@ -32,7 +32,8 @@ IRQ,Iraque,mortalidade_infantil,Mortalidade infantil,20.1,2024,medido,Banco Mund
 IRQ,Iraque,oop_saude,Saúde paga do próprio bolso,53.9824,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 IRQ,Iraque,matricula_superior,Acesso ao ensino superior,15.5581,2005,medido,Banco Mundial WDI (SE.TER.ENRR),
 IRQ,Iraque,lays,Anos de escola com aprendizagem efetiva,4.0309,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-IRQ,Iraque,suicidio,Taxa de suicídio,2.97,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+IRQ,Iraque,suicidio,Taxa de suicídio,2.97,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+IRQ,Iraque,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",8.6354,2018,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 IRQ,Iraque,casamento_infantil,Casamento antes dos 18 anos,27.9,2018,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 IRQ,Iraque,wgi_ge,Eficácia do governo,12.2549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 IRQ,Iraque,agua,Acesso a água potável,98.4077,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -69,3 +70,13 @@ IRQ,Iraque,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our Wo
 IRQ,Iraque,tfr,Filhos por mulher,3.221,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 IRQ,Iraque,dependencia_idosos,População com 65 ou mais anos,3.4492,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 IRQ,Iraque,saldo_migratorio,Saldo migratório,-0.0023,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+IRQ,Iraque,populacao,População (milhões de habitantes),47.0208,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+IRQ,Iraque,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),254.3673,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+IRQ,Iraque,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),1.3446,2019,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+IRQ,Iraque,despesa_saude,Despesa total em saúde (% do PIB),5.5328,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+IRQ,Iraque,despesa_militar,Despesa militar (% do PIB),2.4473,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+IRQ,Iraque,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.0407,2021,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+IRQ,Iraque,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),32.012,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+IRQ,Iraque,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),17.6333,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+IRQ,Iraque,mulheres_parlamento,Mulheres no parlamento (% dos lugares),25.5319,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+IRQ,Iraque,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),5.1838,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

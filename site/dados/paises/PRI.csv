@@ -14,7 +14,7 @@ PRI,Porto Rico,desemprego,Desemprego,5.991,2025,medido,Banco Mundial WDI (SL.UEM
 PRI,Porto Rico,informalidade,Emprego precário (por conta própria ou familiar),10.3114,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 PRI,Porto Rico,neet,Jovens sem estudar nem trabalhar,19.487,2020,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 PRI,Porto Rico,matricula_superior,Acesso ao ensino superior,77.9264,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
-PRI,Porto Rico,suicidio,Taxa de suicídio,5.42,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+PRI,Porto Rico,suicidio,Taxa de suicídio,5.42,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 PRI,Porto Rico,wgi_ge,Eficácia do governo,32.3529,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 PRI,Porto Rico,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 PRI,Porto Rico,saneamento,Acesso a saneamento,100.0,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
@@ -42,3 +42,9 @@ PRI,Porto Rico,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89
 PRI,Porto Rico,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 PRI,Porto Rico,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 PRI,Porto Rico,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+PRI,Porto Rico,populacao,População (milhões de habitantes),3.1848,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+PRI,Porto Rico,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),129.3685,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+PRI,Porto Rico,despesa_educacao,Despesa pública em educação (% do PIB),4.271,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+PRI,Porto Rico,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),13.984,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+PRI,Porto Rico,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),27.9891,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+PRI,Porto Rico,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.8181,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

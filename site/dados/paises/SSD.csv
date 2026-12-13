@@ -27,7 +27,7 @@ SSD,Sudão do Sul,pobreza_monetaria,Pobreza extrema,85.3,2025,triangulado,Imputa
 SSD,Sudão do Sul,mortalidade_infantil,Mortalidade infantil,71.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SSD,Sudão do Sul,oop_saude,Saúde paga do próprio bolso,27.1448,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SSD,Sudão do Sul,lays,Anos de escola com aprendizagem efetiva,2.5113,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-SSD,Sudão do Sul,suicidio,Taxa de suicídio,7.89,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+SSD,Sudão do Sul,suicidio,Taxa de suicídio,7.89,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 SSD,Sudão do Sul,casamento_infantil,Casamento antes dos 18 anos,51.5,2010,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 SSD,Sudão do Sul,wgi_ge,Eficácia do governo,0.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 SSD,Sudão do Sul,agua,Acesso a água potável,39.7494,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -61,3 +61,9 @@ SSD,Sudão do Sul,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via
 SSD,Sudão do Sul,tfr,Filhos por mulher,3.785,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 SSD,Sudão do Sul,dependencia_idosos,População com 65 ou mais anos,3.0753,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 SSD,Sudão do Sul,saldo_migratorio,Saldo migratório,0.0504,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+SSD,Sudão do Sul,populacao,População (milhões de habitantes),12.1888,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+SSD,Sudão do Sul,despesa_saude,Despesa total em saúde (% do PIB),11.61,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+SSD,Sudão do Sul,despesa_militar,Despesa militar (% do PIB),3.4247,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+SSD,Sudão do Sul,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),18.524,2023,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+SSD,Sudão do Sul,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.0017,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+SSD,Sudão do Sul,mulheres_parlamento,Mulheres no parlamento (% dos lugares),32.3636,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

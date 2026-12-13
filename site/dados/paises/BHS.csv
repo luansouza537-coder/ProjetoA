@@ -23,7 +23,7 @@ BHS,Baamas,desemprego,Desemprego,9.207,2025,medido,Banco Mundial WDI (SL.UEM.TOT
 BHS,Baamas,informalidade,Emprego precário (por conta própria ou familiar),15.9433,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BHS,Baamas,mortalidade_infantil,Mortalidade infantil,11.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BHS,Baamas,oop_saude,Saúde paga do próprio bolso,27.4838,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-BHS,Baamas,suicidio,Taxa de suicídio,3.25,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+BHS,Baamas,suicidio,Taxa de suicídio,3.25,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 BHS,Baamas,wgi_ge,Eficácia do governo,72.0588,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 BHS,Baamas,agua,Acesso a água potável,98.9453,2019,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 BHS,Baamas,saneamento,Acesso a saneamento,93.71,2019,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
@@ -58,3 +58,12 @@ BHS,Baamas,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulad
 BHS,Baamas,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 BHS,Baamas,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 BHS,Baamas,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+BHS,Baamas,populacao,População (milhões de habitantes),0.403,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+BHS,Baamas,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),15.8328,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+BHS,Baamas,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),17.2812,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+BHS,Baamas,despesa_saude,Despesa total em saúde (% do PIB),6.3026,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+BHS,Baamas,despesa_educacao,Despesa pública em educação (% do PIB),2.7419,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+BHS,Baamas,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),19.248,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+BHS,Baamas,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),25.268,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+BHS,Baamas,mulheres_parlamento,Mulheres no parlamento (% dos lugares),18.4211,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+BHS,Baamas,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.6363,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

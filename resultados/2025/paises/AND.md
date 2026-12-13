@@ -1,9 +1,9 @@
-# Andorra — Análise de país (método v7.2)
+# Andorra — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Forte · Score: 85,5/100 · Fit share: 56% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.3 · Classificação: Forte · Score: 85,5/100 · Fit share: 56% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
 - Limites extremos: mínimo 55,9 · máximo 90,4 (informativos)

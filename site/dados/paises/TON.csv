@@ -31,7 +31,8 @@ TON,Tonga,mortalidade_infantil,Mortalidade infantil,7.8,2024,medido,Banco Mundia
 TON,Tonga,oop_saude,Saúde paga do próprio bolso,5.8638,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 TON,Tonga,matricula_superior,Acesso ao ensino superior,42.8612,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
 TON,Tonga,lays,Anos de escola com aprendizagem efetiva,7.1402,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-TON,Tonga,suicidio,Taxa de suicídio,4.73,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+TON,Tonga,suicidio,Taxa de suicídio,4.73,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+TON,Tonga,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",0.8746,2019,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 TON,Tonga,casamento_infantil,Casamento antes dos 18 anos,10.1,2019,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 TON,Tonga,wgi_ge,Eficácia do governo,45.5882,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 TON,Tonga,agua,Acesso a água potável,98.8583,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -64,3 +65,12 @@ TON,Tonga,saldo_migratorio,Saldo migratório,-2.0724,2025,projeção,Banco Mundi
 TON,Tonga,democracia,"Democracia (V-Dem, 0 a 100)",29.1,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 TON,Tonga,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",58.6,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 TON,Tonga,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",68.8,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+TON,Tonga,populacao,População (milhões de habitantes),0.1037,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+TON,Tonga,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),0.6792,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+TON,Tonga,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),20.4539,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+TON,Tonga,despesa_saude,Despesa total em saúde (% do PIB),7.3604,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+TON,Tonga,despesa_educacao,Despesa pública em educação (% do PIB),5.3102,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+TON,Tonga,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),6.029,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+TON,Tonga,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),8.1739,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+TON,Tonga,mulheres_parlamento,Mulheres no parlamento (% dos lugares),3.8462,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+TON,Tonga,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.6299,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

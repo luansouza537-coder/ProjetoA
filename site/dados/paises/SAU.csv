@@ -28,7 +28,7 @@ SAU,Arábia Saudita,mortalidade_infantil,Mortalidade infantil,4.7,2024,medido,Ba
 SAU,Arábia Saudita,oop_saude,Saúde paga do próprio bolso,14.116,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SAU,Arábia Saudita,matricula_superior,Acesso ao ensino superior,83.8841,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 SAU,Arábia Saudita,lays,Anos de escola com aprendizagem efetiva,7.8882,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-SAU,Arábia Saudita,suicidio,Taxa de suicídio,0.95,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+SAU,Arábia Saudita,suicidio,Taxa de suicídio,0.95,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 SAU,Arábia Saudita,casamento_infantil,Casamento antes dos 18 anos,3.4,2024,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 SAU,Arábia Saudita,wgi_ge,Eficácia do governo,73.5294,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 SAU,Arábia Saudita,agua,Acesso a água potável,99.0408,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -65,3 +65,14 @@ SAU,Arábia Saudita,dependencia_idosos,População com 65 ou mais anos,3.0568,20
 SAU,Arábia Saudita,saldo_migratorio,Saldo migratório,0.3238,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 SAU,Arábia Saudita,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SAU,Arábia Saudita,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+SAU,Arábia Saudita,populacao,População (milhões de habitantes),36.9736,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+SAU,Arábia Saudita,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1276.9429,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+SAU,Arábia Saudita,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),8.0912,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+SAU,Arábia Saudita,despesa_saude,Despesa total em saúde (% do PIB),5.6872,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+SAU,Arábia Saudita,despesa_educacao,Despesa pública em educação (% do PIB),4.4809,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+SAU,Arábia Saudita,despesa_militar,Despesa militar (% do PIB),6.4823,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+SAU,Arábia Saudita,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.6352,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+SAU,Arábia Saudita,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),10.01,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+SAU,Arábia Saudita,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),44.0706,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+SAU,Arábia Saudita,mulheres_parlamento,Mulheres no parlamento (% dos lugares),19.8675,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+SAU,Arábia Saudita,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),18.4846,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

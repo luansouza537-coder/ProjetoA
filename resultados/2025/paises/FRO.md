@@ -1,9 +1,9 @@
-# Faroe Islands — Análise de país (método v7.2)
+# Faroe Islands — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 83,1/100 · Fit share: 19% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v7.3 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 83,1/100 · Fit share: 19% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
 Classificação indeterminada (fit share 19% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 83,1. Cenário pessimista: 25,3. Cenário optimista: 94,8.
 

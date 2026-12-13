@@ -26,7 +26,7 @@ OMN,Omã,mortalidade_infantil,Mortalidade infantil,8.3,2024,medido,Banco Mundial
 OMN,Omã,oop_saude,Saúde paga do próprio bolso,6.3109,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 OMN,Omã,matricula_superior,Acesso ao ensino superior,42.2269,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 OMN,Omã,lays,Anos de escola com aprendizagem efetiva,8.645,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-OMN,Omã,suicidio,Taxa de suicídio,0.91,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+OMN,Omã,suicidio,Taxa de suicídio,0.91,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 OMN,Omã,casamento_infantil,Casamento antes dos 18 anos,4.0,2014,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 OMN,Omã,wgi_ge,Eficácia do governo,65.1961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 OMN,Omã,agua,Acesso a água potável,92.6702,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -63,3 +63,13 @@ OMN,Omã,dependencia_idosos,População com 65 ou mais anos,2.687,2025,projeçã
 OMN,Omã,saldo_migratorio,Saldo migratório,2.0699,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 OMN,Omã,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 OMN,Omã,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+OMN,Omã,populacao,População (milhões de habitantes),5.4947,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+OMN,Omã,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),109.6048,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+OMN,Omã,despesa_saude,Despesa total em saúde (% do PIB),3.4905,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+OMN,Omã,despesa_educacao,Despesa pública em educação (% do PIB),4.3831,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+OMN,Omã,despesa_militar,Despesa militar (% do PIB),5.6824,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+OMN,Omã,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.3898,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+OMN,Omã,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),13.885,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+OMN,Omã,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),11.0648,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+OMN,Omã,mulheres_parlamento,Mulheres no parlamento (% dos lugares),0.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+OMN,Omã,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),18.652,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

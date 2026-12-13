@@ -1,12 +1,12 @@
-# Germany — Análise de país (método v7.2)
+# Germany — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Forte · Score: 80,2/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Forte · Score: 80,1/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 67,7 · máximo 83,1 (informativos)
+- Limites extremos: mínimo 68,2 · máximo 82,9 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 83% | `████████████████████` |
 | C Fiscal | 13,0% | 87,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 87,2 | 94% | `█████████████████░░░` |
 | D Setor Externo | 16,0% | 73,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,3 | 76% | `███████████████░░░░░` |
-| E Trabalho e Social | 16,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 75% | `████████████████████` |
+| E Trabalho e Social | 16,0% | 98,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 98,2 | 80% | `████████████████████` |
 | F1 Capacidade Estatal | 7,0% | 92,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 92,9 | 70% | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 88,3 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 88,3 | 100% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 82,92 | 2024 | Derivado (método) | 100,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 12,90 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 12,90 | 2021 | Observado | 71,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 0,38 | 2024 | Derivado (substituição) | 100,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

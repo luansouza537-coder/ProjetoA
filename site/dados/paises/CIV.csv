@@ -30,7 +30,8 @@ CIV,Costa do Marfim,mortalidade_infantil,Mortalidade infantil,44.8,2024,medido,B
 CIV,Costa do Marfim,oop_saude,Saúde paga do próprio bolso,31.9931,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 CIV,Costa do Marfim,matricula_superior,Acesso ao ensino superior,12.3355,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 CIV,Costa do Marfim,lays,Anos de escola com aprendizagem efetiva,4.8116,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-CIV,Costa do Marfim,suicidio,Taxa de suicídio,7.39,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+CIV,Costa do Marfim,suicidio,Taxa de suicídio,7.39,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+CIV,Costa do Marfim,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",42.7734,2021,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 CIV,Costa do Marfim,casamento_infantil,Casamento antes dos 18 anos,25.8,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 CIV,Costa do Marfim,wgi_ge,Eficácia do governo,36.7647,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 CIV,Costa do Marfim,agua,Acesso a água potável,77.2471,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -64,3 +65,13 @@ CIV,Costa do Marfim,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) v
 CIV,Costa do Marfim,tfr,Filhos por mulher,4.23,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 CIV,Costa do Marfim,dependencia_idosos,População com 65 ou mais anos,2.6535,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 CIV,Costa do Marfim,saldo_migratorio,Saldo migratório,0.0346,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+CIV,Costa do Marfim,populacao,População (milhões de habitantes),32.7115,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+CIV,Costa do Marfim,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),99.7736,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+CIV,Costa do Marfim,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),13.0372,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+CIV,Costa do Marfim,despesa_saude,Despesa total em saúde (% do PIB),3.4322,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+CIV,Costa do Marfim,despesa_educacao,Despesa pública em educação (% do PIB),3.6128,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+CIV,Costa do Marfim,despesa_militar,Despesa militar (% do PIB),0.7749,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+CIV,Costa do Marfim,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),4.011,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+CIV,Costa do Marfim,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),1.6015,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+CIV,Costa do Marfim,mulheres_parlamento,Mulheres no parlamento (% dos lugares),13.3858,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+CIV,Costa do Marfim,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.5891,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

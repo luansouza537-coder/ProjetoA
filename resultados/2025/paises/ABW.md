@@ -1,9 +1,9 @@
-# Aruba — Análise de país (método v7.2)
+# Aruba — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Forte · Score: 79,5/100 · Fit share: 50% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Média**
+**Método: v7.3 · Classificação: Forte · Score: 79,5/100 · Fit share: 50% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
 - Limites extremos: mínimo 49,8 · máximo 87,6 (informativos; obrigatórios porque o fit share < 50%)

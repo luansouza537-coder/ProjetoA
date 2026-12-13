@@ -31,7 +31,8 @@ COM,Comores,mortalidade_infantil,Mortalidade infantil,35.0,2024,medido,Banco Mun
 COM,Comores,oop_saude,Saúde paga do próprio bolso,56.5667,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 COM,Comores,matricula_superior,Acesso ao ensino superior,18.819,2017,medido,Banco Mundial WDI (SE.TER.ENRR),
 COM,Comores,lays,Anos de escola com aprendizagem efetiva,5.1294,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-COM,Comores,suicidio,Taxa de suicídio,6.0,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+COM,Comores,suicidio,Taxa de suicídio,6.0,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+COM,Comores,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",19.2189,2022,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 COM,Comores,casamento_infantil,Casamento antes dos 18 anos,20.7,2022,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 COM,Comores,wgi_ge,Eficácia do governo,10.7843,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 COM,Comores,agua,Acesso a água potável,85.0539,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -67,3 +68,11 @@ COM,Comores,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our W
 COM,Comores,tfr,Filhos por mulher,3.822,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 COM,Comores,dependencia_idosos,População com 65 ou mais anos,4.4543,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 COM,Comores,saldo_migratorio,Saldo migratório,-0.2409,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+COM,Comores,populacao,População (milhões de habitantes),0.8828,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+COM,Comores,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1.8149,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+COM,Comores,despesa_saude,Despesa total em saúde (% do PIB),6.5521,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+COM,Comores,despesa_educacao,Despesa pública em educação (% do PIB),2.3415,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+COM,Comores,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),8.753,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+COM,Comores,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.3879,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+COM,Comores,mulheres_parlamento,Mulheres no parlamento (% dos lugares),18.1818,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+COM,Comores,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.515,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

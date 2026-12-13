@@ -4,7 +4,7 @@
 # e o que falta sai do denominador. Ver docs/alteracoes_v6.9.md.
 herda: v6.8.yaml
 versao: "6.9"
-ignorar_dados: [emp, protecao_social, idh_d, ituc, spar, dep_cereais]     # acrescentados na v7.0
+ignorar_dados: [emp, protecao_social, idh_d, ituc, spar, dep_cereais, pobreza_multidim]     # acrescentados na v7.0 e v7.3
 
 # 1. Dois tetos: governação muito fraca (F2) e liberdades quase inexistentes (H) limitam a classe a Moderado.
 #    Um país pode ser rico e bem gerido, mas sem liberdades básicas não chega a «Forte».

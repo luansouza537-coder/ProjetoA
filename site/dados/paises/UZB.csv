@@ -31,7 +31,8 @@ UZB,Usbequistão,mortalidade_infantil,Mortalidade infantil,12.8,2024,medido,Banc
 UZB,Usbequistão,oop_saude,Saúde paga do próprio bolso,64.0592,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 UZB,Usbequistão,matricula_superior,Acesso ao ensino superior,59.8087,2025,medido,Banco Mundial WDI (SE.TER.ENRR),
 UZB,Usbequistão,lays,Anos de escola com aprendizagem efetiva,9.1334,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-UZB,Usbequistão,suicidio,Taxa de suicídio,8.34,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+UZB,Usbequistão,suicidio,Taxa de suicídio,8.34,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+UZB,Usbequistão,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",1.7295,2021,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 UZB,Usbequistão,casamento_infantil,Casamento antes dos 18 anos,3.4,2022,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 UZB,Usbequistão,wgi_ge,Eficácia do governo,39.7059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 UZB,Usbequistão,agua,Acesso a água potável,97.2905,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -69,3 +70,13 @@ UZB,Usbequistão,tfr,Filhos por mulher,3.486,2024,projeção,Banco Mundial WDI (
 UZB,Usbequistão,dependencia_idosos,População com 65 ou mais anos,6.0693,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 UZB,Usbequistão,saldo_migratorio,Saldo migratório,-0.0189,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 UZB,Usbequistão,neet,Jovens sem estudar nem trabalhar,25.781,2025,triangulado,Imputação prudente: percentil 25 de 35 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+UZB,Usbequistão,populacao,População (milhões de habitantes),37.0534,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+UZB,Usbequistão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),147.0381,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+UZB,Usbequistão,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),11.0059,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+UZB,Usbequistão,despesa_saude,Despesa total em saúde (% do PIB),6.7431,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+UZB,Usbequistão,despesa_educacao,Despesa pública em educação (% do PIB),5.4729,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+UZB,Usbequistão,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.1042,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+UZB,Usbequistão,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),11.381,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+UZB,Usbequistão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),34.7381,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+UZB,Usbequistão,mulheres_parlamento,Mulheres no parlamento (% dos lugares),38.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+UZB,Usbequistão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.085,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

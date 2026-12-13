@@ -68,9 +68,15 @@ def mudancas(antes: dict[str, dict], depois: dict[str, dict], rotulos: dict | No
         areas = []
         for b in AREAS:
             xa, xd = _f(a.get(f"bloco_{b}")), _f(d.get(f"bloco_{b}"))
-            if xa is not None and xd is not None and abs(xd - xa) >= LIMIAR_AREA:
-                areas.append((abs(xd - xa), f"{AREAS[b][0]} {'+' if xd > xa else '−'}{_n(abs(xd - xa), 0)}"))
-        razoes += [t for _, t in sorted(areas, reverse=True)[:3]]
+            if xa is not None and xd is not None and abs(xd - xa) >= 0.5:
+                casas = 0 if abs(xd - xa) >= LIMIAR_AREA else 1
+                areas.append((abs(xd - xa), f"{AREAS[b][0]} {'+' if xd > xa else '−'}{_n(abs(xd - xa), casas)}"))
+        areas.sort(reverse=True)
+        razoes += [t for v, t in areas[:3] if v >= LIMIAR_AREA]
+        if not razoes and ca and cd and ca != cd and delta is not None and abs(delta) < 1:
+            # mudança pequena que atravessou o limite da classe: mostrar a área que mais mexeu
+            razoes.append(f"estava perto do limite da classe (nota {'+' if delta > 0 else '−'}{_n(abs(delta), 1)})")
+            razoes += [t for _, t in areas[:1]]
         out.append({"iso3": iso, "classe_antes": ca, "classe_depois": cd, "nota_antes": sa, "nota_depois": sd,
                     "delta": delta, "razoes": razoes,
                     "sentido": _sentido(ca, cd, delta)})
@@ -241,6 +247,11 @@ def escrever_csvs(saida: pathlib.Path, linhas, hist, entradas: dict, margens: di
                 continue
             ls.append([iso, nomes.get(iso, iso), k, INDIC.get(k, (k,))[0], d["valor"], d.get("ano", ""),
                        TIPO_TXT.get(d.get("tipo", ""), d.get("tipo", "")), d.get("fonte", ""), d.get("nota", "") or d.get("correcao", "")])
+        from .site import _fontes_outros
+        meta = _fontes_outros()
+        for k, o in (entradas[iso].get("outros") or {}).items():
+            ls.append([iso, nomes.get(iso, iso), k, f'{meta.get(k, {}).get("nome", k)} ({meta.get(k, {}).get("unidade", "")})',
+                       o["valor"], o["ano"], "contexto (não entra na nota)", o.get("fonte", ""), ""])
         _escrever(pasta / "paises" / f"{iso}.csv", cab_ind, ls)
         todos += ls
     _escrever(pasta / f"indicadores_{ano}.csv", cab_ind, todos)

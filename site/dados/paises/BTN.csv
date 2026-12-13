@@ -31,7 +31,8 @@ BTN,Butão,mortalidade_infantil,Mortalidade infantil,13.7,2024,medido,Banco Mund
 BTN,Butão,oop_saude,Saúde paga do próprio bolso,25.4628,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 BTN,Butão,matricula_superior,Acesso ao ensino superior,13.0113,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 BTN,Butão,lays,Anos de escola com aprendizagem efetiva,6.3268,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-BTN,Butão,suicidio,Taxa de suicídio,4.9,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+BTN,Butão,suicidio,Taxa de suicídio,4.9,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+BTN,Butão,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",9.7934,2022,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 BTN,Butão,casamento_infantil,Casamento antes dos 18 anos,9.0,2023,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 BTN,Butão,wgi_ge,Eficácia do governo,73.0392,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 BTN,Butão,agua,Acesso a água potável,99.5466,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -66,3 +67,13 @@ BTN,Butão,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our Wo
 BTN,Butão,tfr,Filhos por mulher,1.449,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 BTN,Butão,dependencia_idosos,População com 65 ou mais anos,6.6273,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 BTN,Butão,saldo_migratorio,Saldo migratório,0.0571,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+BTN,Butão,populacao,População (milhões de habitantes),0.7967,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+BTN,Butão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),3.5793,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+BTN,Butão,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),12.2846,2020,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+BTN,Butão,despesa_saude,Despesa total em saúde (% do PIB),4.4155,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+BTN,Butão,despesa_educacao,Despesa pública em educação (% do PIB),5.8452,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+BTN,Butão,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.0998,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+BTN,Butão,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),17.052,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+BTN,Butão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),2.9207,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+BTN,Butão,mulheres_parlamento,Mulheres no parlamento (% dos lugares),4.2553,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+BTN,Butão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.0112,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

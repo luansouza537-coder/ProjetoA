@@ -1,11 +1,11 @@
-# Korea, Dem. People's Rep. — Análise de país (método v7.2)
+# Korea, Dem. People's Rep. — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 30,2/100 · Fit share: 35% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.3 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 31,4/100 · Fit share: 36% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 30,2. Cenário pessimista: 12,3. Cenário optimista: 71,6.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 31,4. Cenário pessimista: 13,1. Cenário optimista: 71,6.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/9 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 1/11 indicadores — ×1,00 declarado | 100,0 | 9% ⚠ Parcial | `████████████████████` |
-| E Trabalho e Social | 16,0% | 49,8 | ×1,00 — série de 5 anos em 7/22 indicadores — ×1,00 declarado | 49,8 | 55% | `██████████░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 53,2 | ×1,00 — série de 5 anos em 8/22 indicadores — ×1,00 declarado | 53,2 | 61% | `███████████░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 20,6 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 20,6 | 40% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 6,0 | ×1,00 — estável (+2,3 pontos) | 6,0 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 64,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 64,8 | 85% | `█████████████░░░░░░░` |
@@ -114,7 +114,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 56,23 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 9,31 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 9,31 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 0,10 | 2017 | Excluído | — | 5% | Fora da janela de idade (8 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | — | — | Excluído | — | 5% | Sem dados |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

@@ -1,12 +1,12 @@
-# Belarus — Análise de país (método v7.2)
+# Belarus — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 52,9/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 53,5/100 · Fit share: 77% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 44,3 · máximo 61,2 (informativos)
+- Limites extremos: mínimo 45,2 · máximo 61,4 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 90,2 | ×1,00 — série de 5 anos em 4/9 indicadores — ×1,00 declarado | 90,2 | 65% | `██████████████████░░` |
 | C Fiscal | 13,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 83% | `████████████████████` |
 | D Setor Externo | 16,0% | 43,5 | ×1,00 — estável (-1,3 pontos) | 43,5 | 91% | `█████████░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 88,5 | ×0,95 — deteriorando (-6,8 pontos) | 84,1 | 75% | `█████████████████░░░` |
+| E Trabalho e Social | 16,0% | 85,7 | ×1,00 — estável (+3,3 pontos) | 85,7 | 80% | `█████████████████░░░` |
 | F1 Capacidade Estatal | 7,0% | 62,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 62,5 | 60% | `████████████░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 4,0 | ×0,95 — deteriorando (-9,9 pontos) | 3,8 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 95,92 | 2024 | Derivado (método) | 100,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 15,61 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 15,61 | 2021 | Observado | 43,9 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 4,70 | 2019 | Excluído | — | 5% | Fora da janela de idade (6 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 9,92 | 2024 | Derivado (substituição) | 0,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

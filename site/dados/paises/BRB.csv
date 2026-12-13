@@ -26,7 +26,7 @@ BRB,Barbados,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação 
 BRB,Barbados,mortalidade_infantil,Mortalidade infantil,9.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BRB,Barbados,oop_saude,Saúde paga do próprio bolso,49.4934,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 BRB,Barbados,matricula_superior,Acesso ao ensino superior,50.8011,2025,medido,Banco Mundial WDI (SE.TER.ENRR),
-BRB,Barbados,suicidio,Taxa de suicídio,3.5,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+BRB,Barbados,suicidio,Taxa de suicídio,3.5,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 BRB,Barbados,casamento_infantil,Casamento antes dos 18 anos,29.2,2012,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 BRB,Barbados,wgi_ge,Eficácia do governo,71.0784,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 BRB,Barbados,agua,Acesso a água potável,99.1626,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -61,3 +61,11 @@ BRB,Barbados,tfr,Filhos por mulher,1.708,2024,projeção,Banco Mundial WDI (SP.D
 BRB,Barbados,dependencia_idosos,População com 65 ou mais anos,17.0865,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 BRB,Barbados,saldo_migratorio,Saldo migratório,-0.0308,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 BRB,Barbados,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+BRB,Barbados,populacao,População (milhões de habitantes),0.2826,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+BRB,Barbados,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),8.0166,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+BRB,Barbados,despesa_saude,Despesa total em saúde (% do PIB),5.4046,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+BRB,Barbados,despesa_educacao,Despesa pública em educação (% do PIB),3.5559,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+BRB,Barbados,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),18.479,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+BRB,Barbados,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),37.4843,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+BRB,Barbados,mulheres_parlamento,Mulheres no parlamento (% dos lugares),26.6667,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+BRB,Barbados,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.5235,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

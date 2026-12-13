@@ -29,7 +29,8 @@ NER,Níger,mortalidade_infantil,Mortalidade infantil,65.6,2024,medido,Banco Mund
 NER,Níger,oop_saude,Saúde paga do próprio bolso,51.4802,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 NER,Níger,matricula_superior,Acesso ao ensino superior,4.1517,2019,medido,Banco Mundial WDI (SE.TER.ENRR),
 NER,Níger,lays,Anos de escola com aprendizagem efetiva,2.6825,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-NER,Níger,suicidio,Taxa de suicídio,4.48,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+NER,Níger,suicidio,Taxa de suicídio,4.48,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+NER,Níger,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",79.8878,2021,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 NER,Níger,casamento_infantil,Casamento antes dos 18 anos,76.3,2012,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 NER,Níger,wgi_ge,Eficácia do governo,15.6863,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 NER,Níger,agua,Acesso a água potável,53.4275,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -64,3 +65,12 @@ NER,Níger,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our Wo
 NER,Níger,tfr,Filhos por mulher,5.935,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 NER,Níger,dependencia_idosos,População com 65 ou mais anos,2.618,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 NER,Níger,saldo_migratorio,Saldo migratório,-0.0276,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+NER,Níger,populacao,População (milhões de habitantes),27.9178,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+NER,Níger,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),21.6462,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+NER,Níger,despesa_saude,Despesa total em saúde (% do PIB),4.049,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+NER,Níger,despesa_educacao,Despesa pública em educação (% do PIB),4.0741,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+NER,Níger,despesa_militar,Despesa militar (% do PIB),2.1358,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+NER,Níger,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),0.457,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+NER,Níger,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.1113,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+NER,Níger,mulheres_parlamento,Mulheres no parlamento (% dos lugares),19.5876,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+NER,Níger,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.1189,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

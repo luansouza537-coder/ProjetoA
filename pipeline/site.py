@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import csv
 import datetime as dt
+import functools
 import html
 import json
 import pathlib
@@ -86,6 +87,7 @@ INDIC = {
     "informalidade": ("Emprego precário (por conta própria ou familiar)", "{v}% dos empregos", 0),
     "gini": ("Desigualdade de rendimentos (Gini, 0 a 1)", "{v}", 2),
     "pobreza_monetaria": ("Pobreza extrema", "{v}% da população", 1),
+    "pobreza_multidim": ("Pobreza multidimensional (falta de saúde, educação e condições de vida)", "{v}% da população", 1),
     "mortalidade_infantil": ("Mortalidade infantil", "{v} por mil nascimentos", 1),
     "oop_saude": ("Saúde paga do próprio bolso", "{v}% da despesa em saúde", 0),
     "matricula_superior": ("Acesso ao ensino superior", "{v}% (taxa bruta)", 0),
@@ -698,7 +700,44 @@ def margem_txt(r, classe: str) -> str:
             f'mudam dentro do seu erro provável. Ver «Como funciona».">{txt}</p>')
 
 
-def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None) -> str:
+@functools.lru_cache(maxsize=1)
+def _fontes_outros() -> dict:
+    from .__main__ import carregar_fontes
+    return carregar_fontes().get("outros") or {}
+
+
+def outros_html(entrada: dict | None, med_reg_outros: dict | None = None, regiao: str = "") -> str:
+    """Dados de contexto (não entram na nota), com a mediana da região para comparar."""
+    outros = (entrada or {}).get("outros") or {}
+    if not outros:
+        return ""
+    meta = _fontes_outros()
+    med = med_reg_outros or {}
+    linhas = []
+    for ind, spec in meta.items():
+        if ind not in outros:
+            continue
+        o, c = outros[ind], spec.get("casas", 1)
+        linhas.append(f'<tr><th scope="row">{html.escape(spec["nome"])}</th>'
+                      f'<td class="num"><strong>{_n(o["valor"], c)}</strong> <span class="menor">{html.escape(spec["unidade"])}'
+                      f'</span></td><td class="num">{_n(med.get(ind), c)}</td><td class="num menor">{o["ano"]}</td></tr>')
+    return ('<h2>Outros dados</h2><p class="menor">Informação de contexto do Banco Mundial. <strong>Não conta para a '
+            f'nota.</strong> Mediana: valor do meio entre os países da mesma região ({html.escape(regiao)}).</p>'
+            '<div class="tabela"><table class="cmp"><thead><tr><th>Indicador</th><th class="num">Valor</th>'
+            '<th class="num">Mediana da região</th><th class="num">Ano</th></tr></thead><tbody>'
+            + "".join(linhas) + "</tbody></table></div>")
+
+
+def medianas_outros(linhas, entradas: dict) -> dict:
+    """{região: {indicador: mediana}} dos «outros dados»."""
+    grupos = {}
+    for l in linhas:
+        for ind, o in ((entradas.get(l["iso3"]) or {}).get("outros") or {}).items():
+            grupos.setdefault(l["regiao_pt"], {}).setdefault(ind, []).append(o["valor"])
+    return {g: {i: statistics.median(v) for i, v in d.items()} for g, d in grupos.items()}
+
+
+def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, med_outros=None) -> str:
     nome = l["nome_pt"]
     res = {**r["central"]["blocos"], **(r.get("coesao") or {}).get("blocos", {})}
     folhas = {bl.id: [f for ln in bl.linhas for f in ln.folhas if f.estado == "ok" and f.score is not None]
@@ -729,7 +768,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None) ->
                  + alerta + notas_dados(entrada)
                  + '<h2>O que se sabe</h2><div class="areas-ficha">'
                  + "".join(cartao_area(b, None, res.get(b), folhas.get(b, [])) for b in AREAS if b in res)
-                 + "</div>"
+                 + "</div>" + outros_html(entrada, med_outros, l["regiao_pt"])
                  + f'<p><a class="botao sec" href="../dados/paises/{l["iso3"]}.csv" download>Descarregar os dados de '
                    f'{html.escape(nome)} (CSV)</a></p>')
         return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao">{corpo}</section>', raiz="../")
@@ -788,7 +827,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None) ->
     csv_link = (f'<p><a class="botao sec" href="../dados/paises/{l["iso3"]}.csv" download>Descarregar os dados de '
                 f'{html.escape(nome)} (CSV)</a></p>')
     corpo = (cab + topo + resumo + avisos + notas_dados(entrada) + f'<h2>As áreas, uma a uma</h2><div class="areas-ficha">{areas}</div>'
-             + evol + comparacao + qualidade + tecnico + csv_link)
+             + evol + comparacao + outros_html(entrada, med_outros, l["regiao_pt"]) + qualidade + tecnico + csv_link)
     return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao pais">{corpo}</section>', raiz="../",
                   descricao=f"{nome}: nota {_n(score, 0)} em 100, classe {l['classe_final']}. Retrato do país em dados.")
 
@@ -887,7 +926,8 @@ contam na percentagem de dados disponíveis.</p>
 <h2>O que mudou e dados abertos</h2>
 <p>A página <a href="mudou.html">O que mudou</a> lista os países que mudaram de classe desde a atualização anterior
 e de um ano para o outro, com as razões. Todos os resultados e indicadores podem ser
-<a href="explorar.html#descargas">descarregados em CSV</a>.</p>
+<a href="explorar.html#descargas">descarregados em CSV</a>. As fichas mostram também «outros dados» de contexto
+(população, impostos, despesa em saúde e educação, despesa militar, emissões…), que não contam para a nota.</p>
 <h2>Limites</h2>
 <p>Os resultados são automáticos. Alguns indicadores do método completo (por exemplo, liberdade religiosa,
 a avaliação das finanças públicas PEFA ou a análise de risco de dívida do FMI) ainda não estão incluídos. A nota não é uma previsão nem um conselho de
@@ -1029,17 +1069,19 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     (saida / "metodo.html").write_text(pagina_metodo(cfg, versao, versao_doc), encoding="utf-8")
     (saida / "validacao.html").write_text(pagina_validacao(raiz, taxas), encoding="utf-8")
     auto = raiz / "dados" / "auto" / str(ano)
-    entradas, margens = {}, {}
+    entradas = {l["iso3"]: yaml.safe_load((auto / f"{l['iso3']}.yaml").read_text(encoding="utf-8")) for l in linhas}
+    med_outros = medianas_outros(linhas, entradas)
+    margens = {}
     for l in linhas:
         md = (res / str(ano) / "paises" / f"{l['iso3']}.md").read_text(encoding="utf-8")
-        entrada = yaml.safe_load((auto / f"{l['iso3']}.yaml").read_text(encoding="utf-8"))
+        entrada = entradas[l["iso3"]]
         r = analisar(entrada, cfg)
-        entradas[l["iso3"]] = entrada
         if l["classificado"] and r.get("monte_carlo"):
             margens[l["iso3"]] = (r["monte_carlo"]["p05"], r["monte_carlo"]["p95"])
         (saida / "paises" / f"{l['iso3']}.html").write_text(
             pagina_pais(l, r, md, hist.get(l["iso3"], []), med_reg.get(l["regiao_pt"], {}),
-                        med_rend.get(l["rend_pt"], {}), regime_de(entrada), entrada), encoding="utf-8")
+                        med_rend.get(l["rend_pt"], {}), regime_de(entrada), entrada,
+                        med_outros.get(l["regiao_pt"])), encoding="utf-8")
     links = px.escrever_csvs(saida, linhas, hist, entradas, margens, ano)
     (saida / "explorar.html").write_text(pagina_explorar(linhas, ano, px.secao_descargas(links, ano)), encoding="utf-8")
     nomes = {l["iso3"]: l["nome_pt"] for l in linhas}

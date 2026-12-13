@@ -343,3 +343,35 @@ def test_validacao_avisa_fonte_de_eventos_desatualizada():
                          "default": "default", "nota_default": "confirmado: x (declaração de 2025, mantida até haver dados novos)"}}}
     assert len(fontes_desatualizadas(ev, 2026)) == 1 and not fontes_desatualizadas(ev, 2025)
     assert {a["indicador"] for a in eventos_por_confirmar(ev, 2026)} == {"conflito", "default"}
+
+
+# ---------------------------------------------------------------- v7.3: suicídio, pobreza multidimensional, outros dados
+
+def test_v73_suicidio_entra_com_dado_de_quatro_anos():
+    """A OMS publica o suicídio a cada 3–4 anos: na v7.3 um dado de 2021 conta em 2025 (antes era descartado)."""
+    entrada = {"pais": "X", "iso3": "XXX", "regiao": "", "ano_referencia": 2025, "perfis": ["P4"],
+               "grupo_rendimento": "alto", "acesso_mercado": True, "divida_predominante_fx": False,
+               "eventos": {"conflito": "nenhum", "default": "nenhum"}, "teste_funcionalidade": {},
+               "dados": {"suicidio": {"valor": 8.0, "tipo": "observado", "ano": 2021, "fonte": "OMS"}}}
+
+    def estado(versao):
+        r = analisar(entrada, carregar_config(RAIZ / "config" / f"{versao}.yaml"))
+        return next(f.estado for bl in r["blocos"] for l in bl.linhas for f in l.folhas if f.id == "suicidio")
+    assert estado("v7.2") == "excluido" and estado("v7.3") == "ok"
+
+
+def test_versoes_antigas_ignoram_a_pobreza_multidimensional():
+    for v in ("v6.7", "v6.9", "v7.0", "v7.1", "v7.2"):
+        assert "pobreza_multidim" in carregar_config(RAIZ / "config" / f"{v}.yaml")["ignorar_dados"], v
+    assert carregar_config(RAIZ / "config" / "v7.3.yaml")["ignorar_dados"] == []
+
+
+def test_outros_dados_nao_entram_na_nota():
+    from pipeline.montar import CHAVE_OUTROS, outros_dados
+    fontes = {"outros": {"carga_fiscal": {"fonte": "wb", "codigo": "GC.TAX.TOTL.GD.ZS", "nome": "Impostos",
+                                          "unidade": "% do PIB"}}}
+    finais = {CHAVE_OUTROS: {"carga_fiscal": {"PRT": {2015: 20.0, 2024: 22.3, 2026: 23.0}}}}
+    o = outros_dados("PRT", 2025, finais, fontes)
+    assert o["carga_fiscal"]["valor"] == 22.3 and o["carga_fiscal"]["ano"] == 2024     # não usa o ano seguinte
+    assert outros_dados("PRT", 2040, finais, fontes) == {}                              # demasiado antigo
+    assert any(s["codigo"] == "GC.TAX.TOTL.GD.ZS" for s in series_necessarias({"indicadores": {}, **fontes}))

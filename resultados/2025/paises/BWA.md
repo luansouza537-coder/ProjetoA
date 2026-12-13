@@ -1,12 +1,12 @@
-# Botswana — Análise de país (método v7.2)
+# Botswana — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 67,6/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Moderado · Score: 67,9/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 58,7 · máximo 71,4 (informativos)
+- Limites extremos: mínimo 59,6 · máximo 71,4 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 89,5 | ×1,00 — estável (+0,6 pontos) | 89,5 | 74% | `██████████████████░░` |
 | C Fiscal | 13,0% | 63,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 63,1 | 94% | `█████████████░░░░░░░` |
 | D Setor Externo | 16,0% | 76,2 | ×1,05 — melhorando (+26,2 pontos) | 80,0 | 100% | `████████████████░░░░` |
-| E Trabalho e Social | 16,0% | 41,7 | ×1,00 — estável (+4,1 pontos) | 41,7 | 75% | `████████░░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 45,4 | ×1,00 — estável (+4,7 pontos) | 45,4 | 80% | `█████████░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 54,5 | ×1,05 — melhorando (+11,0 pontos) | 57,3 | 70% | `███████████░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 69,7 | ×1,00 — estável (-4,9 pontos) | 69,7 | 100% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 91,6 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,6 | 85% | `██████████████████░░` |
@@ -103,7 +103,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › NEET (%) | 38,00 | 2024 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,41 | 2025 | Triangulado | 43,0 | 15% × 40% | Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 3,70 | 2025 | Triangulado | 78,8 | 15% × 40% | Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 17,22 | 2015 | Excluído | — | 15% × 10% | Fora da janela de idade (10 anos > 5) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,51 | 2025 | Observado | 6,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 32,10 | 2024 | Observado | 31,6 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 4,26 | 2023 | Observado | 100,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 44,15 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 8,35 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 8,35 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 2,91 | 2024 | Derivado (substituição) | 52,2 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

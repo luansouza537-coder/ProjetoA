@@ -35,3 +35,8 @@ CYM,Ilhas Caimão,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputa�
 CYM,Ilhas Caimão,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 CYM,Ilhas Caimão,informalidade,Emprego precário (por conta própria ou familiar),18.8021,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 CYM,Ilhas Caimão,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CYM,Ilhas Caimão,populacao,População (milhões de habitantes),0.0758,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+CYM,Ilhas Caimão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),7.7653,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+CYM,Ilhas Caimão,despesa_educacao,Despesa pública em educação (% do PIB),1.5702,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+CYM,Ilhas Caimão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),56.3604,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+CYM,Ilhas Caimão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.9962,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

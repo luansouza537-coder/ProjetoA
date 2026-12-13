@@ -1,11 +1,11 @@
-# West Bank and Gaza — Análise de país (método v7.2)
+# West Bank and Gaza — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 42,6/100 · Fit share: 43% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.3 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 43,4/100 · Fit share: 44% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 42,6. Cenário pessimista: 23,2. Cenário optimista: 70,5.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 43,4. Cenário pessimista: 24,0. Cenário optimista: 70,5.
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 100,0 | 24% ⚠ Parcial | `████████████████████` |
 | C Fiscal | 13,0% | 0,0 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 0,0 | 11% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 43,3 | ×1,00 — série de 5 anos em 4/11 indicadores — ×1,00 declarado | 43,3 | 32% ⚠ Parcial | `█████████░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 62,0 | ×1,00 — série de 5 anos em 9/22 indicadores — ×1,00 declarado | 62,0 | 58% | `████████████░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 64,5 | ×1,00 — série de 5 anos em 10/22 indicadores — ×1,00 declarado | 64,5 | 63% | `█████████████░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 52,1 | ×0,95 — deteriorando (-10,3 pontos) | 49,5 | 55% | `██████████░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 4,0 | ×0,95 — deteriorando (-5,3 pontos) | 3,8 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 69,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 69,1 | 85% | `██████████████░░░░░░` |
@@ -102,7 +102,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › NEET (%) | 25,78 | 2025 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,36 | 2023 | Observado | 86,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 2,10 | 2023 | Observado | 98,8 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 0,57 | 2019 | Excluído | — | 15% × 10% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,53 | 2025 | Observado | 16,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 17,00 | 2024 | Observado | 92,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 42,07 | 2023 | Observado | 0,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
@@ -114,7 +114,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | — | — | Excluído | — | 5% | Sem dados |
-| Taxa de suicídio (por 100 mil) | 0,65 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 0,65 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 13,40 | 2020 | Observado | 83,0 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | — | — | Excluído | — | 5% | Sem dados |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

@@ -32,7 +32,8 @@ MAR,Marrocos,mortalidade_infantil,Mortalidade infantil,14.7,2024,medido,Banco Mu
 MAR,Marrocos,oop_saude,Saúde paga do próprio bolso,37.2543,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MAR,Marrocos,matricula_superior,Acesso ao ensino superior,48.184,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 MAR,Marrocos,lays,Anos de escola com aprendizagem efetiva,6.3177,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-MAR,Marrocos,suicidio,Taxa de suicídio,2.91,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+MAR,Marrocos,suicidio,Taxa de suicídio,2.91,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+MAR,Marrocos,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",6.3597,2017,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 MAR,Marrocos,casamento_infantil,Casamento antes dos 18 anos,13.7,2018,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 MAR,Marrocos,wgi_ge,Eficácia do governo,55.3922,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 MAR,Marrocos,agua,Acesso a água potável,92.212,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -70,3 +71,13 @@ MAR,Marrocos,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our 
 MAR,Marrocos,tfr,Filhos por mulher,2.208,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 MAR,Marrocos,dependencia_idosos,População com 65 ou mais anos,8.4503,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 MAR,Marrocos,saldo_migratorio,Saldo migratório,-0.1464,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+MAR,Marrocos,populacao,População (milhões de habitantes),38.4308,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+MAR,Marrocos,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),182.3743,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+MAR,Marrocos,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),22.6813,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+MAR,Marrocos,despesa_saude,Despesa total em saúde (% do PIB),6.064,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+MAR,Marrocos,despesa_educacao,Despesa pública em educação (% do PIB),6.021,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+MAR,Marrocos,despesa_militar,Despesa militar (% do PIB),3.5431,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+MAR,Marrocos,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),21.882,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+MAR,Marrocos,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),7.3028,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+MAR,Marrocos,mulheres_parlamento,Mulheres no parlamento (% dos lugares),24.3038,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+MAR,Marrocos,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.8393,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

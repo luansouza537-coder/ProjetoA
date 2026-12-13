@@ -227,7 +227,26 @@ def calcular_finais(fontes: dict, brutos: dict, isos: set[str], correcoes: list[
     finais = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in fontes["indicadores"].items()}
     aplicar_correcoes(finais, correcoes or [])
     finais[CHAVE_QUOTA_FX] = quota_divida_externa(fontes, brutos, finais.get("divida_publica") or {})
+    finais[CHAVE_OUTROS] = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in (fontes.get("outros") or {}).items()
+                            if chave(spec) in brutos}
     return finais
+
+
+CHAVE_OUTROS = "__outros__"
+IDADE_MAX_OUTROS = 6        # «outros dados» mais antigos do que isto não se mostram
+
+
+def outros_dados(iso: str, ano_ref: int, finais: dict, fontes: dict) -> dict:
+    """Dados de contexto do país (não entram na nota): o valor mais recente até ao ano de referência."""
+    out = {}
+    for ind, spec in (fontes.get("outros") or {}).items():
+        serie = (finais.get(CHAVE_OUTROS) or {}).get(ind, {}).get(iso) or {}
+        anos = [a for a, v in serie.items() if ano_ref - IDADE_MAX_OUTROS <= a <= ano_ref and v is not None
+                and math.isfinite(v)]
+        if anos:
+            fonte, url = _descricao_fonte(spec)
+            out[ind] = {"valor": round(serie[max(anos)], 4), "ano": max(anos), "fonte": fonte, "url": url}
+    return out
 
 
 CHAVE_QUOTA_FX = "__quota_divida_externa__"
@@ -347,6 +366,8 @@ def montar_pais(pais_meta: dict, ano_ref: int, finais: dict, fontes: dict, event
         "teste_funcionalidade": ev.get("teste_funcionalidade") or {},
         "dados": dados,
     }
+    if outros := outros_dados(iso, ano_ref, finais, fontes):
+        entrada["outros"] = outros          # contexto para o site; o motor não os lê
     if entrada["racionamento_divisas"] is None:
         entrada.pop("racionamento_divisas")
     return entrada

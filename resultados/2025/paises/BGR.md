@@ -1,12 +1,12 @@
-# Bulgaria — Análise de país (método v7.2)
+# Bulgaria — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 73,7/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Moderado · Score: 74,0/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 62,4 · máximo 78,4 (informativos)
+- Limites extremos: mínimo 63,3 · máximo 78,4 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 83% | `████████████████████` |
 | C Fiscal | 13,0% | 86,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 86,4 | 94% | `█████████████████░░░` |
 | D Setor Externo | 16,0% | 60,9 | ×0,95 — deteriorando (-58,5 pontos) | 57,8 | 80% | `████████████░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 87,2 | ×1,05 — melhorando (+5,8 pontos) | 91,6 | 75% | `██████████████████░░` |
+| E Trabalho e Social | 16,0% | 88,0 | ×1,05 — melhorando (+5,8 pontos) | 92,4 | 80% | `██████████████████░░` |
 | F1 Capacidade Estatal | 7,0% | 80,6 | ×1,05 — melhorando (+30,3 pontos) | 84,6 | 70% | `█████████████████░░░` |
 | F2 Governação e Estado de direito | 7,0% | 44,0 | ×1,00 — estável (-1,9 pontos) | 44,0 | 100% | `█████████░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 50,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 50,6 | 85% | `██████████░░░░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 75,69 | 2024 | Derivado (método) | 78,5 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 9,51 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 9,51 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 1,41 | 2024 | Derivado (substituição) | 89,8 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

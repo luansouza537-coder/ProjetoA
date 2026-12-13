@@ -37,3 +37,9 @@ LIE,Listenstaine,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputaç
 LIE,Listenstaine,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 LIE,Listenstaine,informalidade,Emprego precário (por conta própria ou familiar),5.3952,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 LIE,Listenstaine,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+LIE,Listenstaine,populacao,População (milhões de habitantes),0.041,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+LIE,Listenstaine,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),8.9058,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+LIE,Listenstaine,despesa_saude,Despesa total em saúde (% do PIB),5.7146,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+LIE,Listenstaine,investigacao,Investimento em investigação e desenvolvimento (% do PIB),6.0098,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+LIE,Listenstaine,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),50.005,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+LIE,Listenstaine,mulheres_parlamento,Mulheres no parlamento (% dos lugares),32.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

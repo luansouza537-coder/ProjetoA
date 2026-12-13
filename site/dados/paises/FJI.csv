@@ -32,7 +32,8 @@ FJI,Fiji,mortalidade_infantil,Mortalidade infantil,23.5,2024,medido,Banco Mundia
 FJI,Fiji,oop_saude,Saúde paga do próprio bolso,8.3142,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 FJI,Fiji,matricula_superior,Acesso ao ensino superior,75.009,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 FJI,Fiji,lays,Anos de escola com aprendizagem efetiva,6.9511,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-FJI,Fiji,suicidio,Taxa de suicídio,8.27,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+FJI,Fiji,suicidio,Taxa de suicídio,8.27,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+FJI,Fiji,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",1.5113,2021,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 FJI,Fiji,casamento_infantil,Casamento antes dos 18 anos,4.0,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 FJI,Fiji,wgi_ge,Eficácia do governo,70.098,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 FJI,Fiji,agua,Acesso a água potável,95.5604,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -69,3 +70,13 @@ FJI,Fiji,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our Worl
 FJI,Fiji,tfr,Filhos por mulher,2.27,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 FJI,Fiji,dependencia_idosos,População com 65 ou mais anos,6.6349,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 FJI,Fiji,saldo_migratorio,Saldo migratório,-0.3524,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+FJI,Fiji,populacao,População (milhões de habitantes),0.9332,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+FJI,Fiji,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),6.198,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+FJI,Fiji,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),23.9464,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+FJI,Fiji,despesa_saude,Despesa total em saúde (% do PIB),3.6152,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+FJI,Fiji,despesa_educacao,Despesa pública em educação (% do PIB),4.2468,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+FJI,Fiji,despesa_militar,Despesa militar (% do PIB),1.33,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+FJI,Fiji,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),15.208,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+FJI,Fiji,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),1.8001,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+FJI,Fiji,mulheres_parlamento,Mulheres no parlamento (% dos lugares),9.0909,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+FJI,Fiji,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.6222,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

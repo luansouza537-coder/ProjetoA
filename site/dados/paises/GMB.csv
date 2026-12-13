@@ -32,7 +32,8 @@ GMB,Gâmbia,mortalidade_infantil,Mortalidade infantil,32.7,2024,medido,Banco Mun
 GMB,Gâmbia,oop_saude,Saúde paga do próprio bolso,33.7827,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 GMB,Gâmbia,matricula_superior,Acesso ao ensino superior,13.4766,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 GMB,Gâmbia,lays,Anos de escola com aprendizagem efetiva,5.3754,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-GMB,Gâmbia,suicidio,Taxa de suicídio,4.81,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+GMB,Gâmbia,suicidio,Taxa de suicídio,4.81,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+GMB,Gâmbia,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",41.7091,2019,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 GMB,Gâmbia,casamento_infantil,Casamento antes dos 18 anos,23.1,2020,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 GMB,Gâmbia,wgi_ge,Eficácia do governo,31.8627,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 GMB,Gâmbia,agua,Acesso a água potável,87.1035,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -68,3 +69,12 @@ GMB,Gâmbia,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our W
 GMB,Gâmbia,tfr,Filhos por mulher,3.907,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 GMB,Gâmbia,dependencia_idosos,População com 65 ou mais anos,3.185,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 GMB,Gâmbia,saldo_migratorio,Saldo migratório,-0.1057,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+GMB,Gâmbia,populacao,População (milhões de habitantes),2.8221,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+GMB,Gâmbia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),2.5937,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+GMB,Gâmbia,despesa_saude,Despesa total em saúde (% do PIB),2.8925,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+GMB,Gâmbia,despesa_educacao,Despesa pública em educação (% do PIB),2.8084,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+GMB,Gâmbia,despesa_militar,Despesa militar (% do PIB),0.5698,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+GMB,Gâmbia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),10.863,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+GMB,Gâmbia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.5186,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+GMB,Gâmbia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),8.6207,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+GMB,Gâmbia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.1784,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

@@ -53,3 +53,11 @@ MAC,"Macau, RAE da China",mulheres_poder,"Poder político das mulheres (V-Dem, 0
 MAC,"Macau, RAE da China",rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.44,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MAC,"Macau, RAE da China",gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MAC,"Macau, RAE da China",pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+MAC,"Macau, RAE da China",populacao,População (milhões de habitantes),0.6859,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+MAC,"Macau, RAE da China",pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),52.061,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+MAC,"Macau, RAE da China",carga_fiscal,Impostos cobrados pelo Estado (% do PIB),27.4162,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+MAC,"Macau, RAE da China",despesa_educacao,Despesa pública em educação (% do PIB),3.5018,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+MAC,"Macau, RAE da China",investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.311,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+MAC,"Macau, RAE da China",desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),6.779,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+MAC,"Macau, RAE da China",banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),29.8554,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+MAC,"Macau, RAE da China",co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.5253,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

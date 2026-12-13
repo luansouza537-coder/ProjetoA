@@ -1,9 +1,9 @@
-# Northern Mariana Islands — Análise de país (método v7.2)
+# Northern Mariana Islands — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 54,0/100 · Fit share: 15% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v7.3 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 54,0/100 · Fit share: 15% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
 Classificação indeterminada (fit share 15% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 54,0. Cenário pessimista: 14,0. Cenário optimista: 88,0.
 

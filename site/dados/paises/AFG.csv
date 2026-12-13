@@ -28,7 +28,8 @@ AFG,Afeganistão,mortalidade_infantil,Mortalidade infantil,48.3,2024,medido,Banc
 AFG,Afeganistão,oop_saude,Saúde paga do próprio bolso,77.1396,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 AFG,Afeganistão,matricula_superior,Acesso ao ensino superior,10.8544,2020,medido,Banco Mundial WDI (SE.TER.ENRR),
 AFG,Afeganistão,lays,Anos de escola com aprendizagem efetiva,5.0528,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-AFG,Afeganistão,suicidio,Taxa de suicídio,3.6,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+AFG,Afeganistão,suicidio,Taxa de suicídio,3.6,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+AFG,Afeganistão,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",64.8829,2022,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 AFG,Afeganistão,casamento_infantil,Casamento antes dos 18 anos,28.7,2023,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 AFG,Afeganistão,wgi_ge,Eficácia do governo,0.9804,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 AFG,Afeganistão,agua,Acesso a água potável,80.8324,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -68,3 +69,11 @@ AFG,Afeganistão,dependencia_idosos,População com 65 ou mais anos,2.4256,2025,
 AFG,Afeganistão,saldo_migratorio,Saldo migratório,-0.1697,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 AFG,Afeganistão,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 AFG,Afeganistão,pobreza_monetaria,Pobreza extrema,38.6,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+AFG,Afeganistão,populacao,População (milhões de habitantes),43.8441,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+AFG,Afeganistão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),17.7785,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+AFG,Afeganistão,despesa_saude,Despesa total em saúde (% do PIB),14.9858,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+AFG,Afeganistão,despesa_militar,Despesa militar (% do PIB),1.8279,2021,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+AFG,Afeganistão,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),16.785,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+AFG,Afeganistão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.0801,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+AFG,Afeganistão,mulheres_parlamento,Mulheres no parlamento (% dos lugares),27.0161,2021,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+AFG,Afeganistão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.283,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

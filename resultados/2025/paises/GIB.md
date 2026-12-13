@@ -1,9 +1,9 @@
-# Gibraltar — Análise de país (método v7.2)
+# Gibraltar — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 82,9/100 · Fit share: 14% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v7.3 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 82,9/100 · Fit share: 14% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
 Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 82,9. Cenário pessimista: 21,8. Cenário optimista: 95,5.
 

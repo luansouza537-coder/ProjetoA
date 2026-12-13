@@ -1,12 +1,12 @@
-# Japan — Análise de país (método v7.2)
+# Japan — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 74,9/100 · Fit share: 75% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Forte · Score: 75,1/100 · Fit share: 75% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 60,1 · máximo 79,5 (informativos)
+- Classe central: Forte; faixa Moderado a Forte
+- Limites extremos: mínimo 60,9 · máximo 79,7 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 | B Preços, Moeda e Financeiro | 10,0% | 67,7 | ×0,95 — deteriorando (-18,2 pontos) | 64,3 | 56% | `█████████████░░░░░░░` |
 | C Fiscal | 13,0% | 70,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 70,3 | 83% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 67,2 | ×1,00 — estável (-4,1 pontos) | 67,2 | 76% | `█████████████░░░░░░░` |
-| E Trabalho e Social | 16,0% | 96,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,4 | 75% | `███████████████████░` |
+| E Trabalho e Social | 16,0% | 92,0 | ×1,05 — melhorando (+5,0 pontos) | 96,6 | 80% | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 93,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 93,1 | 70% | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 100% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 98,46 | 2024 | Derivado (método) | 100,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 17,43 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 17,43 | 2021 | Observado | 25,7 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 1,11 | 2024 | Derivado (substituição) | 97,2 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

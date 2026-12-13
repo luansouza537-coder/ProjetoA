@@ -28,7 +28,8 @@ TCD,Chade,mortalidade_infantil,Mortalidade infantil,56.3,2024,medido,Banco Mundi
 TCD,Chade,oop_saude,Saúde paga do próprio bolso,51.6791,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 TCD,Chade,matricula_superior,Acesso ao ensino superior,4.3967,2020,medido,Banco Mundial WDI (SE.TER.ENRR),
 TCD,Chade,lays,Anos de escola com aprendizagem efetiva,2.8304,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-TCD,Chade,suicidio,Taxa de suicídio,5.21,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+TCD,Chade,suicidio,Taxa de suicídio,5.21,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+TCD,Chade,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",84.1749,2019,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 TCD,Chade,casamento_infantil,Casamento antes dos 18 anos,60.6,2019,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 TCD,Chade,wgi_ge,Eficácia do governo,11.7647,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 TCD,Chade,agua,Acesso a água potável,52.2091,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -64,3 +65,12 @@ TCD,Chade,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our Wor
 TCD,Chade,tfr,Filhos por mulher,6.028,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 TCD,Chade,dependencia_idosos,População com 65 ou mais anos,2.1189,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 TCD,Chade,saldo_migratorio,Saldo migratório,-0.5861,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+TCD,Chade,populacao,População (milhões de habitantes),21.0037,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+TCD,Chade,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),21.4728,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+TCD,Chade,despesa_saude,Despesa total em saúde (% do PIB),4.9971,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+TCD,Chade,despesa_educacao,Despesa pública em educação (% do PIB),3.2015,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+TCD,Chade,despesa_militar,Despesa militar (% do PIB),3.1852,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+TCD,Chade,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),1.457,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+TCD,Chade,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.0,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+TCD,Chade,mulheres_parlamento,Mulheres no parlamento (% dos lugares),33.5106,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+TCD,Chade,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.1425,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

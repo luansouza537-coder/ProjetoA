@@ -1,12 +1,12 @@
-# Antigua and Barbuda — Análise de país (método v7.2)
+# Antigua and Barbuda — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 74,9/100 · Fit share: 59% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.3 · Classificação: Forte · Score: 75,2/100 · Fit share: 60% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 52,3 · máximo 83,0 (informativos)
+- Classe central: Forte; faixa Moderado a Forte
+- Limites extremos: mínimo 53,2 · máximo 83,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 96,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,1 | 73% | `███████████████████░` |
 | C Fiscal | 13,0% | 66,4 | ×1,05 — melhorando (+31,8 pontos) | 69,7 | 83% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 53,8 | ×1,05 — melhorando (+33,3 pontos) | 56,5 | 49% ⚠ Parcial | `███████████░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 74,7 | ×1,00 — série de 5 anos em 6/22 indicadores — ×1,00 declarado | 74,7 | 57% | `███████████████░░░░░` |
+| E Trabalho e Social | 16,0% | 76,3 | ×1,00 — série de 5 anos em 7/22 indicadores — ×1,00 declarado | 76,3 | 63% | `███████████████░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 76,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 76,5 | 55% | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 81,5 | ×1,05 — melhorando (+8,6 pontos) | 85,6 | 90% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 46,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 46,2 | 85% | `█████████░░░░░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 56,77 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 1,46 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 1,46 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 0,72 | 2024 | Derivado (substituição) | 100,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

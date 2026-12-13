@@ -31,7 +31,7 @@ SLB,Ilhas Salomão,pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Imput
 SLB,Ilhas Salomão,mortalidade_infantil,Mortalidade infantil,16.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SLB,Ilhas Salomão,oop_saude,Saúde paga do próprio bolso,3.1605,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SLB,Ilhas Salomão,lays,Anos de escola com aprendizagem efetiva,4.6751,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-SLB,Ilhas Salomão,suicidio,Taxa de suicídio,19.6,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+SLB,Ilhas Salomão,suicidio,Taxa de suicídio,19.6,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 SLB,Ilhas Salomão,casamento_infantil,Casamento antes dos 18 anos,21.3,2015,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 SLB,Ilhas Salomão,wgi_ge,Eficácia do governo,17.1569,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 SLB,Ilhas Salomão,agua,Acesso a água potável,71.609,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -69,3 +69,12 @@ SLB,Ilhas Salomão,tfr,Filhos por mulher,3.513,2024,projeção,Banco Mundial WDI
 SLB,Ilhas Salomão,dependencia_idosos,População com 65 ou mais anos,3.6687,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 SLB,Ilhas Salomão,saldo_migratorio,Saldo migratório,0.1945,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 SLB,Ilhas Salomão,rsf,Liberdade de imprensa (RSF; 0 = mais livre),70.56,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+SLB,Ilhas Salomão,populacao,População (milhões de habitantes),0.8386,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+SLB,Ilhas Salomão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1.7496,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+SLB,Ilhas Salomão,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),23.2738,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+SLB,Ilhas Salomão,despesa_saude,Despesa total em saúde (% do PIB),5.3637,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+SLB,Ilhas Salomão,despesa_educacao,Despesa pública em educação (% do PIB),8.2935,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+SLB,Ilhas Salomão,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),2.759,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+SLB,Ilhas Salomão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.107,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+SLB,Ilhas Salomão,mulheres_parlamento,Mulheres no parlamento (% dos lugares),6.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+SLB,Ilhas Salomão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.3839,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

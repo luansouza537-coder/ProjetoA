@@ -1,16 +1,16 @@
-# Israel — Análise de país (método v7.2)
+# Israel — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.2 · Classificação: Moderado (alerta geopolítico (Estado funcional)) · Score: 80,0/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
-- Não funcional: **Método: v7.2 · Classificação: Intermédio (Estado não funcional) · Score: 80,0/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+- Funcional: **Método: v7.3 · Classificação: Moderado (alerta geopolítico (Estado funcional)) · Score: 80,2/100 · Fit share: 77% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+- Não funcional: **Método: v7.3 · Classificação: Intermédio (Estado não funcional) · Score: 80,2/100 · Fit share: 77% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
 - Classe central: Intermédio; faixa Frágil a Intermédio
-- Limites extremos: mínimo 65,9 · máximo 83,4 (informativos)
+- Limites extremos: mínimo 66,8 · máximo 83,4 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 80% | `████████████████████` |
 | C Fiscal | 13,0% | 68,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 68,3 | 94% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 85,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 85,7 | 60% | `█████████████████░░░` |
-| E Trabalho e Social | 16,0% | 95,4 | ×1,00 — estável (-0,3 pontos) | 95,4 | 80% | `███████████████████░` |
+| E Trabalho e Social | 16,0% | 95,7 | ×1,00 — estável (-0,3 pontos) | 95,7 | 85% | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 93,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 93,8 | 70% | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 70,1 | ×1,05 — melhorando (+5,0 pontos) | 73,6 | 100% | `███████████████░░░░░` |
 | G Demografia e Migração | 10,0% | 51,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 51,3 | 85% | `██████████░░░░░░░░░░` |
@@ -121,7 +121,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 87,15 | 2024 | Derivado (método) | 100,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 4,37 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 4,37 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 0,80 | 2022 | Observado | 100,0 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 0,00 | 2024 | Derivado (substituição) | 100,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

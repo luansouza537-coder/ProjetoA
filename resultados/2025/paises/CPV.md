@@ -1,12 +1,12 @@
-# Cabo Verde — Análise de país (método v7.2)
+# Cabo Verde — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Forte · Score: 76,3/100 · Fit share: 72% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Forte · Score: 76,0/100 · Fit share: 73% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 61,2 · máximo 81,0 (informativos)
+- Limites extremos: mínimo 61,6 · máximo 80,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 92,7 | ×1,00 — série de 5 anos em 4/9 indicadores — ×1,00 declarado | 92,7 | 59% | `███████████████████░` |
 | C Fiscal | 13,0% | 71,8 | ×1,05 — melhorando (+31,9 pontos) | 75,4 | 85% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 71,5 | ×1,05 — melhorando (+28,6 pontos) | 75,1 | 91% | `███████████████░░░░░` |
-| E Trabalho e Social | 16,0% | 56,9 | ×1,00 — estável (+3,1 pontos) | 56,9 | 68% | `███████████░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 56,5 | ×1,00 — estável (+2,6 pontos) | 56,5 | 74% | `███████████░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 84,0 | ×1,05 — melhorando (+29,8 pontos) | 88,2 | 70% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 68,3 | ×1,00 — estável (+1,2 pontos) | 68,3 | 100% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 69,3 | ×0,95 — deteriorando (-12,9 pontos) | 65,9 | 85% | `█████████████░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 58,38 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 14,90 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 14,90 | 2021 | Observado | 51,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 8,40 | 2018 | Excluído | — | 5% | Fora da janela de idade (7 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 0,47 | 2024 | Derivado (substituição) | 100,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

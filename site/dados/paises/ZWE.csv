@@ -30,7 +30,8 @@ ZWE,Zimbabué,mortalidade_infantil,Mortalidade infantil,62.4,2024,medido,Banco M
 ZWE,Zimbabué,oop_saude,Saúde paga do próprio bolso,10.6348,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 ZWE,Zimbabué,matricula_superior,Acesso ao ensino superior,7.7491,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 ZWE,Zimbabué,lays,Anos de escola com aprendizagem efetiva,7.0066,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-ZWE,Zimbabué,suicidio,Taxa de suicídio,17.34,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+ZWE,Zimbabué,suicidio,Taxa de suicídio,17.34,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+ZWE,Zimbabué,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",25.8,2019,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 ZWE,Zimbabué,casamento_infantil,Casamento antes dos 18 anos,33.7,2019,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 ZWE,Zimbabué,wgi_ge,Eficácia do governo,14.7059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 ZWE,Zimbabué,agua,Acesso a água potável,67.211,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -67,3 +68,12 @@ ZWE,Zimbabué,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our
 ZWE,Zimbabué,tfr,Filhos por mulher,3.674,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 ZWE,Zimbabué,dependencia_idosos,População com 65 ou mais anos,3.5615,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 ZWE,Zimbabué,saldo_migratorio,Saldo migratório,-0.3218,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+ZWE,Zimbabué,populacao,População (milhões de habitantes),16.9508,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+ZWE,Zimbabué,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),51.2156,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+ZWE,Zimbabué,despesa_saude,Despesa total em saúde (% do PIB),2.926,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+ZWE,Zimbabué,despesa_educacao,Despesa pública em educação (% do PIB),0.3848,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+ZWE,Zimbabué,despesa_militar,Despesa militar (% do PIB),0.5646,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+ZWE,Zimbabué,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),15.548,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+ZWE,Zimbabué,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),1.9387,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+ZWE,Zimbabué,mulheres_parlamento,Mulheres no parlamento (% dos lugares),30.1075,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+ZWE,Zimbabué,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.7728,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

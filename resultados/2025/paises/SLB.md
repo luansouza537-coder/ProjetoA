@@ -1,12 +1,12 @@
-# Solomon Islands — Análise de país (método v7.2)
+# Solomon Islands — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 60,7/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Moderado · Score: 60,2/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 49,5 · máximo 68,4 (informativos)
+- Limites extremos: mínimo 49,5 · máximo 67,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | B Preços, Moeda e Financeiro | 10,0% | 76,5 | ×1,00 — estável (-1,8 pontos) | 76,5 | 80% | `███████████████░░░░░` |
 | C Fiscal | 13,0% | 75,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 75,7 | 75% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 77,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 77,9 | 83% | `████████████████░░░░` |
-| E Trabalho e Social | 16,0% | 43,0 | ×1,00 — série de 5 anos em 10/22 indicadores — ×1,00 declarado | 43,0 | 71% | `█████████░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 40,6 | ×1,00 — estável (+1,6 pontos) | 40,6 | 76% | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 12,8 | ×1,05 — melhorando (+8,4 pontos) | 13,4 | 60% | `███░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 40,7 | ×1,00 — estável (+0,7 pontos) | 40,7 | 100% | `████████░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 48,92 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 19,60 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 19,60 | 2021 | Observado | 4,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 21,30 | 2015 | Excluído | — | 5% | Fora da janela de idade (10 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 2,76 | 2024 | Derivado (substituição) | 56,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

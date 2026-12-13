@@ -29,7 +29,8 @@ TLS,Timor-Leste,mortalidade_infantil,Mortalidade infantil,34.6,2024,medido,Banco
 TLS,Timor-Leste,oop_saude,Saúde paga do próprio bolso,6.9933,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 TLS,Timor-Leste,matricula_superior,Acesso ao ensino superior,30.9611,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
 TLS,Timor-Leste,lays,Anos de escola com aprendizagem efetiva,6.2927,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-TLS,Timor-Leste,suicidio,Taxa de suicídio,3.56,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+TLS,Timor-Leste,suicidio,Taxa de suicídio,3.56,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+TLS,Timor-Leste,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",48.2537,2016,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 TLS,Timor-Leste,casamento_infantil,Casamento antes dos 18 anos,14.9,2016,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 TLS,Timor-Leste,wgi_ge,Eficácia do governo,29.4118,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 TLS,Timor-Leste,agua,Acesso a água potável,87.3297,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -65,3 +66,13 @@ TLS,Timor-Leste,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via O
 TLS,Timor-Leste,tfr,Filhos por mulher,2.627,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 TLS,Timor-Leste,dependencia_idosos,População com 65 ou mais anos,5.2293,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 TLS,Timor-Leste,saldo_migratorio,Saldo migratório,-0.1798,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+TLS,Timor-Leste,populacao,População (milhões de habitantes),1.4185,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+TLS,Timor-Leste,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1.9022,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+TLS,Timor-Leste,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),21.6431,2022,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+TLS,Timor-Leste,despesa_saude,Despesa total em saúde (% do PIB),9.5978,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+TLS,Timor-Leste,despesa_educacao,Despesa pública em educação (% do PIB),5.2405,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+TLS,Timor-Leste,despesa_militar,Despesa militar (% do PIB),2.2549,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+TLS,Timor-Leste,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),3.717,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+TLS,Timor-Leste,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.006,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+TLS,Timor-Leste,mulheres_parlamento,Mulheres no parlamento (% dos lugares),35.3846,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+TLS,Timor-Leste,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.4993,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

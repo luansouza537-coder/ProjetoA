@@ -1,12 +1,12 @@
-# Albania — Análise de país (método v7.2)
+# Albania — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 70,8/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Moderado · Score: 71,1/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 61,5 · máximo 75,0 (informativos)
+- Limites extremos: mínimo 62,4 · máximo 75,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 98,0 | ×1,05 — melhorando (+38,4 pontos) | 100,0 | 80% | `████████████████████` |
 | C Fiscal | 13,0% | 94,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,9 | 83% | `███████████████████░` |
 | D Setor Externo | 16,0% | 82,3 | ×1,05 — melhorando (+50,8 pontos) | 86,4 | 100% | `█████████████████░░░` |
-| E Trabalho e Social | 16,0% | 72,1 | ×1,05 — melhorando (+11,1 pontos) | 75,7 | 75% | `███████████████░░░░░` |
+| E Trabalho e Social | 16,0% | 73,8 | ×1,05 — melhorando (+11,1 pontos) | 77,5 | 80% | `████████████████░░░░` |
 | F1 Capacidade Estatal | 7,0% | 86,7 | ×1,05 — melhorando (+26,2 pontos) | 91,1 | 70% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 40,5 | ×1,05 — melhorando (+13,8 pontos) | 42,5 | 100% | `████████░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 11,4 | ×0,95 — deteriorando (-8,3 pontos) | 10,8 | 85% | `██░░░░░░░░░░░░░░░░░░` |
@@ -103,7 +103,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › NEET (%) | 21,03 | 2024 | Observado | 26,5 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,29 | 2020 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,30 | 2020 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |
-| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
+| Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 0,70 | 2017 | Excluído | — | 15% × 10% | Fora da janela de idade (8 anos > 5) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,76 | 2025 | Observado | 100,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 8,30 | 2024 | Observado | 100,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 48,27 | 2023 | Observado | 0,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 86,77 | 2024 | Derivado (método) | 100,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 2,75 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 2,75 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 11,80 | 2018 | Excluído | — | 5% | Fora da janela de idade (7 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 1,88 | 2024 | Derivado (substituição) | 78,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

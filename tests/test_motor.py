@@ -369,7 +369,7 @@ def test_v69_liberdades_teto_duplo_e_pesos():
 
 def test_v70_pesos_e_novos_indicadores():
     v70 = carregar_config(RAIZ / "config" / "v7.0.yaml")
-    assert v70["versao"] == "7.0" and v70["ignorar_dados"] == ["spar", "dep_cereais"]
+    assert v70["versao"] == "7.0" and v70["ignorar_dados"] == ["spar", "dep_cereais", "pobreza_multidim"]
     b = v70["blocos"]
     assert set(b["B"]["indicadores"]["endividamento_privado"]["sub"]) == {"credito_privado", "divida_familias"}
     assert "esperanca_vida" in b["E"]["indicadores"]["saude_linha"]["sub"]

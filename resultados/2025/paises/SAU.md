@@ -1,12 +1,12 @@
-# Saudi Arabia — Análise de país (método v7.2)
+# Saudi Arabia — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Moderado · Score: 69,6/100 · Fit share: 73% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.3 · Classificação: Moderado · Score: 70,0/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 56,3 · máximo 76,3 (informativos)
+- Limites extremos: mínimo 57,1 · máximo 76,3 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 4/9 indicadores — ×1,00 declarado | 100,0 | 51% | `████████████████████` |
 | C Fiscal | 13,0% | 66,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 66,3 | 94% | `█████████████░░░░░░░` |
 | D Setor Externo | 16,0% | 59,4 | ×1,05 — melhorando (+15,8 pontos) | 62,3 | 69% | `████████████░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 83,7 | ×1,05 — melhorando (+17,8 pontos) | 87,9 | 78% | `██████████████████░░` |
+| E Trabalho e Social | 16,0% | 84,6 | ×1,05 — melhorando (+17,8 pontos) | 88,9 | 84% | `██████████████████░░` |
 | F1 Capacidade Estatal | 7,0% | 73,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,4 | 60% | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 60,4 | ×1,05 — melhorando (+24,9 pontos) | 63,4 | 100% | `█████████████░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 85% | `████████████████████` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 95,62 | 2024 | Derivado (método) | 100,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 0,95 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 0,95 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 3,40 | 2024 | Observado | 100,0 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 6,64 | 2024 | Derivado (substituição) | 0,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

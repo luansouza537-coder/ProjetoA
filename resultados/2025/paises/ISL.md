@@ -1,12 +1,12 @@
-# Iceland — Análise de país (método v7.2)
+# Iceland — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Forte · Score: 80,2/100 · Fit share: 75% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.3 · Classificação: Forte · Score: 80,2/100 · Fit share: 76% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 66,0 · máximo 83,1 (informativos)
+- Limites extremos: mínimo 66,7 · máximo 82,9 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 96,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,6 | 90% | `███████████████████░` |
 | C Fiscal | 13,0% | 92,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 92,1 | 94% | `██████████████████░░` |
 | D Setor Externo | 16,0% | 50,9 | ×0,95 — deteriorando (-41,8 pontos) | 48,4 | 60% | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 99,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,4 | 75% | `████████████████████` |
+| E Trabalho e Social | 16,0% | 98,3 | ×1,00 — estável (+1,4 pontos) | 98,3 | 80% | `████████████████████` |
 | F1 Capacidade Estatal | 7,0% | 83,3 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 83,3 | 70% | `█████████████████░░░` |
 | F2 Governação e Estado de direito | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 100% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 34,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 34,1 | 85% | `███████░░░░░░░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 78,23 | 2024 | Derivado (método) | 91,2 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 11,91 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 11,91 | 2021 | Observado | 80,9 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 0,00 | 2024 | Derivado (substituição) | 100,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

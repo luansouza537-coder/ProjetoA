@@ -1,12 +1,12 @@
-# Singapore — Análise de país (método v7.2)
+# Singapore — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P3 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Intermédio (1 veto macro) · Score: 68,7/100 · Fit share: 67% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.3 · Classificação: Intermédio (1 veto macro) · Score: 69,1/100 · Fit share: 68% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 51,0 · máximo 77,0 (informativos)
+- Limites extremos: mínimo 51,9 · máximo 77,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P3 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 98,8 | ×1,00 — série de 5 anos em 4/9 indicadores — ×1,00 declarado | 98,8 | 56% | `████████████████████` |
 | C Fiscal | 13,0% | 38,7 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 38,7 | 56% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 70,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 70,6 | 55% | `██████████████░░░░░░` |
-| E Trabalho e Social | 16,0% | 96,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,1 | 77% | `███████████████████░` |
+| E Trabalho e Social | 16,0% | 96,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,3 | 82% | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 70% | `████████████████████` |
 | F2 Governação e Estado de direito | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 100% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,05 — melhorando (+21,8 pontos) | 18,5 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 94,85 | 2024 | Derivado (método) | 100,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 8,10 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 8,10 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 0,10 | 2025 | Observado | 100,0 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 2,70 | 2024 | Derivado (substituição) | 57,5 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

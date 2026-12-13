@@ -53,3 +53,11 @@ KNA,São Cristóvão e Neves,pobreza_monetaria,Pobreza extrema,0.4,2025,triangul
 KNA,São Cristóvão e Neves,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KNA,São Cristóvão e Neves,informalidade,Emprego precário (por conta própria ou familiar),18.8021,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KNA,São Cristóvão e Neves,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KNA,São Cristóvão e Neves,populacao,População (milhões de habitantes),0.0469,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+KNA,São Cristóvão e Neves,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1.1835,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+KNA,São Cristóvão e Neves,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),15.0424,2020,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+KNA,São Cristóvão e Neves,despesa_saude,Despesa total em saúde (% do PIB),5.736,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+KNA,São Cristóvão e Neves,despesa_educacao,Despesa pública em educação (% do PIB),3.4973,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+KNA,São Cristóvão e Neves,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),46.7447,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+KNA,São Cristóvão e Neves,mulheres_parlamento,Mulheres no parlamento (% dos lugares),31.25,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+KNA,São Cristóvão e Neves,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.8841,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

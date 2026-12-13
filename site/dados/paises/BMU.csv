@@ -35,3 +35,9 @@ BMU,Bermudas,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.268,2025,triangu
 BMU,Bermudas,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 BMU,Bermudas,informalidade,Emprego precário (por conta própria ou familiar),13.4986,2025,triangulado,Imputação prudente: percentil 25 de 63 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 BMU,Bermudas,participacao_feminina,Mulheres no mercado de trabalho,77.3723,2025,triangulado,Imputação prudente: percentil 25 de 63 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+BMU,Bermudas,populacao,População (milhões de habitantes),0.0646,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+BMU,Bermudas,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),9.1945,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+BMU,Bermudas,despesa_educacao,Despesa pública em educação (% do PIB),1.8651,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+BMU,Bermudas,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.2255,2020,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+BMU,Bermudas,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),51.3027,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+BMU,Bermudas,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.1355,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

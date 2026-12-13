@@ -32,7 +32,8 @@ CMR,Camarões,mortalidade_infantil,Mortalidade infantil,40.2,2024,medido,Banco M
 CMR,Camarões,oop_saude,Saúde paga do próprio bolso,67.6512,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 CMR,Camarões,matricula_superior,Acesso ao ensino superior,16.6614,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 CMR,Camarões,lays,Anos de escola com aprendizagem efetiva,5.2869,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-CMR,Camarões,suicidio,Taxa de suicídio,8.5,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+CMR,Camarões,suicidio,Taxa de suicídio,8.5,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+CMR,Camarões,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",43.5916,2018,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 CMR,Camarões,casamento_infantil,Casamento antes dos 18 anos,29.8,2018,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 CMR,Camarões,wgi_ge,Eficácia do governo,19.6078,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 CMR,Camarões,agua,Acesso a água potável,71.4102,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -70,3 +71,13 @@ CMR,Camarões,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our
 CMR,Camarões,tfr,Filhos por mulher,4.261,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 CMR,Camarões,dependencia_idosos,População com 65 ou mais anos,2.8176,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 CMR,Camarões,saldo_migratorio,Saldo migratório,-0.0515,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+CMR,Camarões,populacao,População (milhões de habitantes),29.8793,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+CMR,Camarões,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),58.9335,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+CMR,Camarões,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),11.3415,2021,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+CMR,Camarões,despesa_saude,Despesa total em saúde (% do PIB),4.5546,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+CMR,Camarões,despesa_educacao,Despesa pública em educação (% do PIB),2.8391,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+CMR,Camarões,despesa_militar,Despesa militar (% do PIB),1.0583,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+CMR,Camarões,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),6.548,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+CMR,Camarões,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),2.1286,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+CMR,Camarões,mulheres_parlamento,Mulheres no parlamento (% dos lugares),33.8889,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+CMR,Camarões,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.3534,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

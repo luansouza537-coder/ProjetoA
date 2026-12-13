@@ -31,7 +31,8 @@ GIN,Guiné,mortalidade_infantil,Mortalidade infantil,59.8,2024,medido,Banco Mund
 GIN,Guiné,oop_saude,Saúde paga do próprio bolso,54.4157,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 GIN,Guiné,matricula_superior,Acesso ao ensino superior,10.8547,2014,medido,Banco Mundial WDI (SE.TER.ENRR),
 GIN,Guiné,lays,Anos de escola com aprendizagem efetiva,4.5682,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-GIN,Guiné,suicidio,Taxa de suicídio,4.82,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+GIN,Guiné,suicidio,Taxa de suicídio,4.82,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+GIN,Guiné,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",66.2111,2018,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 GIN,Guiné,casamento_infantil,Casamento antes dos 18 anos,46.5,2018,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 GIN,Guiné,wgi_ge,Eficácia do governo,13.7255,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 GIN,Guiné,agua,Acesso a água potável,74.1925,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -67,3 +68,12 @@ GIN,Guiné,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our Wo
 GIN,Guiné,tfr,Filhos por mulher,4.131,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 GIN,Guiné,dependencia_idosos,População com 65 ou mais anos,3.473,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 GIN,Guiné,saldo_migratorio,Saldo migratório,-0.1078,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+GIN,Guiné,populacao,População (milhões de habitantes),15.0997,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+GIN,Guiné,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),28.346,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+GIN,Guiné,despesa_saude,Despesa total em saúde (% do PIB),3.6944,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+GIN,Guiné,despesa_educacao,Despesa pública em educação (% do PIB),1.7247,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+GIN,Guiné,despesa_militar,Despesa militar (% do PIB),2.028,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+GIN,Guiné,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),7.017,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+GIN,Guiné,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.0063,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+GIN,Guiné,mulheres_parlamento,Mulheres no parlamento (% dos lugares),29.6296,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+GIN,Guiné,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.3528,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

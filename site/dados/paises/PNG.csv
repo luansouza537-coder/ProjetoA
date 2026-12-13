@@ -31,7 +31,8 @@ PNG,Papua-Nova Guiné,pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Im
 PNG,Papua-Nova Guiné,mortalidade_infantil,Mortalidade infantil,31.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 PNG,Papua-Nova Guiné,oop_saude,Saúde paga do próprio bolso,8.5541,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 PNG,Papua-Nova Guiné,lays,Anos de escola com aprendizagem efetiva,5.9989,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-PNG,Papua-Nova Guiné,suicidio,Taxa de suicídio,1.82,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+PNG,Papua-Nova Guiné,suicidio,Taxa de suicídio,1.82,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+PNG,Papua-Nova Guiné,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",56.6286,2016,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 PNG,Papua-Nova Guiné,casamento_infantil,Casamento antes dos 18 anos,27.3,2018,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 PNG,Papua-Nova Guiné,wgi_ge,Eficácia do governo,23.0392,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 PNG,Papua-Nova Guiné,agua,Acesso a água potável,53.2985,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -68,3 +69,13 @@ PNG,Papua-Nova Guiné,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem)
 PNG,Papua-Nova Guiné,tfr,Filhos por mulher,3.072,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 PNG,Papua-Nova Guiné,dependencia_idosos,População com 65 ou mais anos,3.5881,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 PNG,Papua-Nova Guiné,saldo_migratorio,Saldo migratório,-0.0026,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+PNG,Papua-Nova Guiné,populacao,População (milhões de habitantes),10.7628,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+PNG,Papua-Nova Guiné,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),32.4987,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+PNG,Papua-Nova Guiné,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),15.5435,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+PNG,Papua-Nova Guiné,despesa_saude,Despesa total em saúde (% do PIB),2.8708,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+PNG,Papua-Nova Guiné,despesa_educacao,Despesa pública em educação (% do PIB),0.7821,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+PNG,Papua-Nova Guiné,despesa_militar,Despesa militar (% do PIB),0.3503,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+PNG,Papua-Nova Guiné,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),3.785,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+PNG,Papua-Nova Guiné,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.2326,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+PNG,Papua-Nova Guiné,mulheres_parlamento,Mulheres no parlamento (% dos lugares),2.7027,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+PNG,Papua-Nova Guiné,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.517,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

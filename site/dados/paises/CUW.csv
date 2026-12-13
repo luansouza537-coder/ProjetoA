@@ -31,3 +31,7 @@ CUW,Curaçau,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangu
 CUW,Curaçau,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 CUW,Curaçau,informalidade,Emprego precário (por conta própria ou familiar),18.8021,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 CUW,Curaçau,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CUW,Curaçau,populacao,População (milhões de habitantes),0.1563,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+CUW,Curaçau,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),3.5612,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+CUW,Curaçau,despesa_educacao,Despesa pública em educação (% do PIB),5.4431,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+CUW,Curaçau,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),31.5127,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),

@@ -24,3 +24,7 @@ FRO,Ilhas Faroé,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputaç
 FRO,Ilhas Faroé,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 FRO,Ilhas Faroé,informalidade,Emprego precário (por conta própria ou familiar),5.3952,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 FRO,Ilhas Faroé,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+FRO,Ilhas Faroé,populacao,População (milhões de habitantes),0.0549,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+FRO,Ilhas Faroé,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),4.0529,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+FRO,Ilhas Faroé,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),34.5874,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+FRO,Ilhas Faroé,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0384,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

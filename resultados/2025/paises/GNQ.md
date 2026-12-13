@@ -1,12 +1,12 @@
-# Equatorial Guinea — Análise de país (método v7.2)
+# Equatorial Guinea — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Intermédio · Score: 41,2/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.3 · Classificação: Intermédio · Score: 41,7/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 31,4 · máximo 55,9 (informativos)
+- Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
+- Limites extremos: mínimo 32,2 · máximo 55,9 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | B Preços, Moeda e Financeiro | 10,0% | 40,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 40,0 | 73% | `████████░░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 76,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 76,7 | 83% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 97,0 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 97,0 | 56% | `███████████████████░` |
-| E Trabalho e Social | 16,0% | 37,9 | ×1,00 — série de 5 anos em 9/22 indicadores — ×1,00 declarado | 37,9 | 64% | `████████░░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 41,8 | ×1,00 — série de 5 anos em 10/22 indicadores — ×1,00 declarado | 41,8 | 69% | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 7,7 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 7,7 | 47% ⚠ Parcial | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 3,5 | ×1,00 — estável (+2,8 pontos) | 3,5 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 46,92 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 7,03 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 7,03 | 2021 | Observado | 100,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 29,50 | 2011 | Excluído | — | 5% | Fora da janela de idade (14 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 4,80 | 2024 | Derivado (substituição) | 5,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

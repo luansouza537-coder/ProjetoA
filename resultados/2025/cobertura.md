@@ -4,7 +4,7 @@
 
 Fora da base: Taiwan, Vaticano, Ilhas Cook, Niuê, Sara Ocidental — o Banco Mundial não os cobre; só com dados manuais.
 
-Dados usados (fit share) nos classificados: mínimo 41%, mediana 77%, máximo 83%. 11% do peso do método (v7.2) ainda não tem fonte automática.
+Dados usados (fit share) nos classificados: mínimo 41%, mediana 78%, máximo 84%. 11% do peso do método (v7.3) ainda não tem fonte automática.
 
 ## Países sem classificação
 
@@ -12,7 +12,7 @@ Dados usados (fit share) nos classificados: mínimo 41%, mediana 77%, máximo 83
 |---|---|---|---|
 | Bermudas | 25 | nenhum bloco macro (B, C, D) | B, C, D, E |
 | Coreia do Norte | 35 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
-| Cuba | 44 | nenhum bloco macro (B, C, D) | B, C, D, F1 |
+| Cuba | 45 | nenhum bloco macro (B, C, D) | B, C, D, F1 |
 | Curaçau | 22 | só 2 blocos com ≥ 50% dos dados (mínimo 5); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | Eritreia | 59 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
 | Gibraltar | 10 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 14% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
@@ -28,7 +28,7 @@ Dados usados (fit share) nos classificados: mínimo 41%, mediana 77%, máximo 83
 | Ilhas do Canal | 12 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 19% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | Kosovo | 43 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | B, C, D, E, F1 |
 | Mónaco | 26 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
-| Nauru | 33 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
+| Nauru | 34 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
 | Nova Caledónia | 28 | só 3 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E, F1 |
 | Palau | 40 | nenhum bloco macro (B, C, D) | B, C, D, F1 |
 | Polinésia Francesa | 25 | só 3 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E, F1 |
@@ -37,8 +37,8 @@ Dados usados (fit share) nos classificados: mínimo 41%, mediana 77%, máximo 83
 | São Martinho (Saint-Martin) | 9 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 15% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | São Martinho (Sint Maarten) | 16 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 17% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | Síria | 62 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
-| Territórios palestinianos | 48 | nenhum bloco macro (B, C, D) | B, C, D |
-| Turquemenistão | 52 | nenhum bloco macro (B, C, D) | B, C, D |
+| Territórios palestinianos | 49 | nenhum bloco macro (B, C, D) | B, C, D |
+| Turquemenistão | 53 | nenhum bloco macro (B, C, D) | B, C, D |
 
 ## Países classificados com menos dados (fit share < 55%)
 
@@ -46,12 +46,12 @@ Dados usados (fit share) nos classificados: mínimo 41%, mediana 77%, máximo 83
 |---|---|---|
 | Listenstaine | 30 | 41% |
 | Aruba | 36 | 50% |
-| Tuvalu | 40 | 50% |
-| Micronésia | 46 | 52% |
-| Porto Rico | 36 | 53% |
+| Tuvalu | 41 | 50% |
+| Micronésia | 46 | 53% |
+| Porto Rico | 36 | 54% |
 | São Cristóvão e Neves | 45 | 55% |
 
-## Cobertura por indicador (72 automáticos)
+## Cobertura por indicador (73 automáticos)
 
 Países com dado próprio (de 217), quantos têm o último dado com 5 ou mais anos e quantos recebem um valor estimado a partir de países parecidos (imputação prudente).
 
@@ -59,6 +59,7 @@ Países com dado próprio (de 217), quantos têm o último dado com 5 ou mais an
 |---|---|---|---|---|
 | divida_familias | 86 | 40% | 4 |  |
 | reer_desvio | 94 | 43% | 1 |  |
+| pobreza_multidim | 108 | 50% | 64 |  |
 | divida_curto_prazo | 110 | 51% | 6 |  |
 | gini | 116 | 53% | 8 | 101 |
 | pobreza_monetaria | 116 | 53% | 8 | 101 |

@@ -1,12 +1,12 @@
-# Russian Federation — Análise de país (método v7.2)
+# Russian Federation — Análise de país (método v7.3)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.2 · Classificação: Crítico (2+ vetos) · Score: 56,5/100 · Fit share: 78% · Vetos: 0 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.3 · Classificação: Crítico (2+ vetos) · Score: 56,0/100 · Fit share: 78% · Vetos: 0 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 47,6 · máximo 63,8 (informativos)
+- Limites extremos: mínimo 47,6 · máximo 63,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 76,4 | ×1,05 — melhorando (+5,3 pontos) | 80,2 | 81% | `████████████████░░░░` |
 | C Fiscal | 13,0% | 81,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,1 | 94% | `████████████████░░░░` |
 | D Setor Externo | 16,0% | 81,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 81,2 | 74% | `████████████████░░░░` |
-| E Trabalho e Social | 16,0% | 90,9 | ×1,00 — estável (+4,2 pontos) | 90,9 | 75% | `██████████████████░░` |
+| E Trabalho e Social | 16,0% | 85,2 | ×1,00 — estável (+3,6 pontos) | 85,2 | 80% | `█████████████████░░░` |
 | F1 Capacidade Estatal | 7,0% | 57,6 | ×1,05 — melhorando (+24,9 pontos) | 60,5 | 70% | `████████████░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (-2,8 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 19,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 19,5 | 85% | `████░░░░░░░░░░░░░░░░` |
@@ -117,7 +117,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 100,00 | 2024 | Derivado (método) | 100,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
-| Taxa de suicídio (por 100 mil) | 21,37 | 2021 | Excluído | — | 5% | Fora da janela de idade (4 anos > 3) |
+| Taxa de suicídio (por 100 mil) | 21,37 | 2021 | Observado | 0,0 | 5% | OMS via Banco Mundial (SH.STA.SUIC.P5); Antigo (4 anos) |
 | Casamento infantil (%) | 6,20 | 2017 | Excluído | — | 5% | Fora da janela de idade (8 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 3,71 | 2024 | Derivado (substituição) | 32,2 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |

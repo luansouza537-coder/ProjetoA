@@ -30,7 +30,7 @@ LCA,Santa Lúcia,mortalidade_infantil,Mortalidade infantil,15.8,2024,medido,Banc
 LCA,Santa Lúcia,oop_saude,Saúde paga do próprio bolso,37.1449,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 LCA,Santa Lúcia,matricula_superior,Acesso ao ensino superior,15.0396,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
 LCA,Santa Lúcia,lays,Anos de escola com aprendizagem efetiva,8.4803,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-LCA,Santa Lúcia,suicidio,Taxa de suicídio,5.27,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+LCA,Santa Lúcia,suicidio,Taxa de suicídio,5.27,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
 LCA,Santa Lúcia,casamento_infantil,Casamento antes dos 18 anos,24.0,2012,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
 LCA,Santa Lúcia,wgi_ge,Eficácia do governo,62.2549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 LCA,Santa Lúcia,agua,Acesso a água potável,98.0957,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -63,3 +63,11 @@ LCA,Santa Lúcia,democracia,"Democracia (V-Dem, 0 a 100)",37.6,2025,triangulado,
 LCA,Santa Lúcia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",70.6,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 LCA,Santa Lúcia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",72.2,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 LCA,Santa Lúcia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),38.45,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+LCA,Santa Lúcia,populacao,População (milhões de habitantes),0.1801,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+LCA,Santa Lúcia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),2.6564,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+LCA,Santa Lúcia,despesa_saude,Despesa total em saúde (% do PIB),4.7298,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+LCA,Santa Lúcia,despesa_educacao,Despesa pública em educação (% do PIB),3.847,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+LCA,Santa Lúcia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),20.251,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+LCA,Santa Lúcia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),13.5719,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+LCA,Santa Lúcia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),10.5263,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+LCA,Santa Lúcia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.7108,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),

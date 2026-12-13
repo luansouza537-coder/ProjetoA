@@ -32,7 +32,8 @@ BWA,Botsuana,mortalidade_infantil,Mortalidade infantil,32.1,2024,medido,Banco Mu
 BWA,Botsuana,oop_saude,Saúde paga do próprio bolso,4.2587,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 BWA,Botsuana,matricula_superior,Acesso ao ensino superior,21.4088,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 BWA,Botsuana,lays,Anos de escola com aprendizagem efetiva,5.083,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-BWA,Botsuana,suicidio,Taxa de suicídio,8.35,2021,medido,Banco Mundial WDI (SH.STA.SUIC.P5),
+BWA,Botsuana,suicidio,Taxa de suicídio,8.35,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+BWA,Botsuana,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",17.2193,2015,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
 BWA,Botsuana,wgi_ge,Eficácia do governo,66.6667,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 BWA,Botsuana,agua,Acesso a água potável,91.7714,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 BWA,Botsuana,saneamento,Acesso a saneamento,72.1155,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
@@ -68,3 +69,13 @@ BWA,Botsuana,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our 
 BWA,Botsuana,tfr,Filhos por mulher,2.703,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 BWA,Botsuana,dependencia_idosos,População com 65 ou mais anos,4.0829,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 BWA,Botsuana,saldo_migratorio,Saldo migratório,-0.2211,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+BWA,Botsuana,populacao,População (milhões de habitantes),2.5621,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+BWA,Botsuana,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),19.9285,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+BWA,Botsuana,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),22.4199,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+BWA,Botsuana,despesa_saude,Despesa total em saúde (% do PIB),6.2557,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+BWA,Botsuana,despesa_educacao,Despesa pública em educação (% do PIB),8.0583,2020,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+BWA,Botsuana,despesa_militar,Despesa militar (% do PIB),3.1078,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+BWA,Botsuana,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),46.004,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+BWA,Botsuana,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),7.441,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+BWA,Botsuana,mulheres_parlamento,Mulheres no parlamento (% dos lugares),8.9552,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+BWA,Botsuana,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.7375,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
