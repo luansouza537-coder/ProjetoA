@@ -1,9 +1,9 @@
-# Kenya — Análise de país (método v7.4)
+# Kenya — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Frágil (1 veto macro) · Score: 47,1/100 · Fit share: 80% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Frágil (1 veto macro) · Score: 47,1/100 · Fit share: 80% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15)
 - Limites extremos: mínimo 40,8 · máximo 54,3 (informativos)

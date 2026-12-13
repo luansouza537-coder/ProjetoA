@@ -1,9 +1,9 @@
-# Guinea — Análise de país (método v7.4)
+# Guinea — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Frágil (1 veto macro) · Score: 38,6/100 · Fit share: 70% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.5 · Classificação: Frágil (1 veto macro) · Score: 38,6/100 · Fit share: 70% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 30,7 · máximo 52,9 (informativos)

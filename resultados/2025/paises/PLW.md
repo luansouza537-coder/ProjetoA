@@ -1,22 +1,22 @@
-# Palau — Análise de país (método v7.4)
+# Palau — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 75,6/100 · Fit share: 51% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 74,1/100 · Fit share: 51% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F2, G, H)). Cenário central: 75,6. Cenário pessimista: 45,9. Cenário optimista: 85,4.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F2, G, H)). Cenário central: 74,1. Cenário pessimista: 45,9. Cenário optimista: 85,4.
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 82,4 | ×1,05 — melhorando (+35,4 pontos) | 86,5 | 80% | `█████████████████░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 100,0 | 33% ⚠ Parcial | `████████████████████` |
-| C Fiscal | 13,0% | 93,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 93,0 | 44% ⚠ Parcial | `███████████████████░` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 83,3 | 33% ⚠ Parcial | `█████████████████░░░` |
+| C Fiscal | 13,0% | 93,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 88,2 | 44% ⚠ Parcial | `██████████████████░░` |
 | D Setor Externo | 16,0% | 48,1 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 48,1 | 34% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 84,0 | ×1,00 — série de 5 anos em 7/22 indicadores — ×1,00 declarado | 84,0 | 63% | `█████████████████░░░` |
-| F1 Capacidade Estatal | 7,0% | 71,9 | ×1,00 — série de 5 anos em 4/11 indicadores — ×1,00 declarado | 71,9 | 45% ⚠ Parcial | `██████████████░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 71,9 | ×1,00 — série de 5 anos em 4/11 indicadores — ×1,00 declarado | 69,7 | 45% ⚠ Parcial | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 90,6 | ×1,00 — estável (+0,5 pontos) | 90,6 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 71,6 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 71,6 | 85% | `██████████████░░░░░░` |
 | H Liberdades e direitos | 12,0% | 52,9 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 52,9 | 90% | `███████████░░░░░░░░░` |

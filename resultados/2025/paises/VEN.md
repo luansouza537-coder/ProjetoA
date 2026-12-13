@@ -1,11 +1,11 @@
-# Venezuela, RB — Análise de país (método v7.4)
+# Venezuela, RB — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Crítico (2+ vetos) · Score: 46,1/100 · Fit share: 58% · Vetos: 1 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.5 · Classificação: Crítico (2+ vetos) · Score: 45,7/100 · Fit share: 58% · Vetos: 1 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
+- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 58% < 65%)
 - Limites extremos: mínimo 30,3 · máximo 66,6 (informativos)
 
 ## Scores por bloco
@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | A Atividade e Transformação Produtiva | 9,0% | 66,7 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 66,7 | 60% | `█████████████░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 1/9 indicadores — ×1,00 declarado | 0,0 | 20% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 33,0 | ×1,05 — melhorando (+41,6 pontos) | 34,6 | 61% | `███████░░░░░░░░░░░░░` |
-| D Setor Externo | 16,0% | 89,3 | ×1,05 — melhorando (+61,0 pontos) | 93,7 | 46% ⚠ Parcial | `███████████████████░` |
+| D Setor Externo | 16,0% | 89,3 | ×1,05 — melhorando (+61,0 pontos) | 90,5 | 46% ⚠ Parcial | `██████████████████░░` |
 | E Trabalho e Social | 16,0% | 57,7 | ×1,05 — melhorando (+11,2 pontos) | 60,6 | 74% | `████████████░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 38,4 | ×1,05 — melhorando (+16,9 pontos) | 40,3 | 55% | `████████░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |

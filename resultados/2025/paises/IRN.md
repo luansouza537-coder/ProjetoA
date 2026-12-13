@@ -1,9 +1,9 @@
-# Iran, Islamic Rep. — Análise de país (método v7.4)
+# Iran, Islamic Rep. — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Crítico (2+ vetos) · Score: 46,1/100 · Fit share: 70% · Vetos: 1 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.5 · Classificação: Crítico (2+ vetos) · Score: 46,1/100 · Fit share: 70% · Vetos: 1 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 35,8 · máximo 59,5 (informativos)

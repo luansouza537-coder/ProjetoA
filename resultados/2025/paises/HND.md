@@ -1,9 +1,9 @@
-# Honduras — Análise de país (método v7.4)
+# Honduras — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 58,0/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 58,0/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 15)
 - Limites extremos: mínimo 51,5 · máximo 64,2 (informativos)

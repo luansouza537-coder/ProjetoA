@@ -1,11 +1,11 @@
-# San Marino — Análise de país (método v7.4)
+# San Marino — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 73,9/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 72,4/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Moderado; faixa Moderado a Forte
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 58% < 65%)
 - Limites extremos: mínimo 50,8 · máximo 81,8 (informativos)
 
 ## Scores por bloco
@@ -15,9 +15,9 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | A Atividade e Transformação Produtiva | 9,0% | 39,1 | ×0,95 — deteriorando (-33,6 pontos) | 37,1 | 80% | `███████░░░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 57,1 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 57,1 | 58% | `███████████░░░░░░░░░` |
 | C Fiscal | 13,0% | 80,5 | ×1,05 — melhorando (+50,1 pontos) | 84,5 | 94% | `█████████████████░░░` |
-| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 3/10 indicadores — ×1,00 declarado | 100,0 | 34% ⚠ Parcial | `████████████████████` |
+| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 3/10 indicadores — ×1,00 declarado | 83,8 | 34% ⚠ Parcial | `█████████████████░░░` |
 | E Trabalho e Social | 16,0% | 89,7 | ×1,00 — série de 5 anos em 6/22 indicadores — ×1,00 declarado | 89,7 | 59% | `██████████████████░░` |
-| F1 Capacidade Estatal | 7,0% | 94,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,1 | 45% ⚠ Parcial | `███████████████████░` |
+| F1 Capacidade Estatal | 7,0% | 94,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 89,7 | 45% ⚠ Parcial | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 97,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 97,9 | 90% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 92,6 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 92,6 | 90% | `███████████████████░` |

@@ -1,9 +1,9 @@
-# El Salvador — Análise de país (método v7.4)
+# El Salvador — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Frágil (1 veto macro) · Score: 54,2/100 · Fit share: 82% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Frágil (1 veto macro) · Score: 54,2/100 · Fit share: 82% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 48,6 · máximo 60,3 (informativos)

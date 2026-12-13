@@ -1,9 +1,9 @@
-# Slovenia — Análise de país (método v7.4)
+# Slovenia — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Forte · Score: 78,3/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Forte · Score: 78,3/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
 - Limites extremos: mínimo 66,6 · máximo 81,3 (informativos)

@@ -1,9 +1,9 @@
-# Sao Tome and Principe — Análise de país (método v7.4)
+# Sao Tome and Principe — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio · Score: 50,1/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Intermédio · Score: 50,1/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Intermédio a Moderado
 - Limites extremos: mínimo 40,9 · máximo 58,9 (informativos)

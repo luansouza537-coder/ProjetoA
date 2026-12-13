@@ -1,11 +1,11 @@
-# Sudan — Análise de país (método v7.4)
+# Sudan — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Crítico · Score: 24,6/100 · Fit share: 62% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.5 · Classificação: Crítico · Score: 24,6/100 · Fit share: 62% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
+- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 62% < 65%)
 - Limites extremos: mínimo 17,2 · máximo 48,9 (informativos)
 
 ## Scores por bloco

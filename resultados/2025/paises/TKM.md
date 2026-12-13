@@ -1,20 +1,20 @@
-# Turkmenistan — Análise de país (método v7.4)
+# Turkmenistan — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 57,7/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 56,0/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 57,7. Cenário pessimista: 38,3. Cenário optimista: 73,0.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 56,0. Cenário pessimista: 38,3. Cenário optimista: 73,0.
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 64,2 | ×1,00 — estável (+4,4 pontos) | 64,2 | 85% | `█████████████░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/9 indicadores — ×1,00 declarado | 100,0 | 20% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/9 indicadores — ×1,00 declarado | 70,0 | 20% ⚠ Parcial | `██████████████░░░░░░` |
 | C Fiscal | 13,0% | 50,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 50,0 | 44% ⚠ Parcial | `██████████░░░░░░░░░░` |
-| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 100,0 | 43% ⚠ Parcial | `████████████████████` |
+| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 93,0 | 43% ⚠ Parcial | `███████████████████░` |
 | E Trabalho e Social | 16,0% | 75,9 | ×1,05 — melhorando (+12,2 pontos) | 79,7 | 83% | `████████████████░░░░` |
 | F1 Capacidade Estatal | 7,0% | 53,8 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 53,8 | 50% | `███████████░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 8,9 | ×1,00 — estável (+3,9 pontos) | 8,9 | 100% | `██░░░░░░░░░░░░░░░░░░` |

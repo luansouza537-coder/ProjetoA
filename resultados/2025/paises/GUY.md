@@ -1,9 +1,9 @@
-# Guyana — Análise de país (método v7.4)
+# Guyana — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio (1 veto macro) · Score: 63,2/100 · Fit share: 74% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Intermédio (1 veto macro) · Score: 63,2/100 · Fit share: 74% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio
 - Limites extremos: mínimo 52,2 · máximo 70,5 (informativos)

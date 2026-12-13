@@ -1,11 +1,11 @@
-# St. Kitts and Nevis — Análise de país (método v7.4)
+# St. Kitts and Nevis — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 64,4/100 · Fit share: 55% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.5 · Classificação: Moderado · Score: 64,2/100 · Fit share: 55% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Forte
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 55% < 65%)
 - Limites extremos: mínimo 41,7 · máximo 76,0 (informativos)
 
 ## Scores por bloco
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 59,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 59,1 | 83% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 21,7 | ×1,00 — série de 5 anos em 3/10 indicadores — ×1,00 declarado | 21,7 | 29% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 67,1 | ×1,00 — série de 5 anos em 6/22 indicadores — ×1,00 declarado | 67,1 | 57% | `█████████████░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 77,6 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 77,6 | 42% ⚠ Parcial | `████████████████░░░░` |
+| F1 Capacidade Estatal | 7,0% | 77,6 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 73,0 | 42% ⚠ Parcial | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 80,6 | ×1,05 — melhorando (+5,3 pontos) | 84,6 | 90% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 44,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 44,0 | 85% | `█████████░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 91,1 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 91,1 | 90% | `██████████████████░░` |

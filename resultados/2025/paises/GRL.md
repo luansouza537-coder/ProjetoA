@@ -1,11 +1,11 @@
-# Greenland — Análise de país (método v7.4)
+# Greenland — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 80,0/100 · Fit share: 31% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 76,6/100 · Fit share: 31% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G, H)). Cenário central: 80,0. Cenário pessimista: 33,1. Cenário optimista: 92,2.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G, H)). Cenário central: 76,6. Cenário pessimista: 33,1. Cenário optimista: 92,2.
 
 ## Scores por bloco
 
@@ -13,10 +13,10 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 63,6 | ×1,00 — estável (+4,1 pontos) | 63,6 | 55% | `█████████████░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| C Fiscal | 13,0% | 100,0 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 100,0 | 11% ⚠ Parcial | `████████████████████` |
+| C Fiscal | 13,0% | 100,0 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 61,1 | 11% ⚠ Parcial | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 0,0 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 0,0 | 5% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 82,2 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 82,2 | 33% ⚠ Parcial | `████████████████░░░░` |
-| F1 Capacidade Estatal | 7,0% | 96,4 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 96,4 | 40% ⚠ Parcial | `███████████████████░` |
+| E Trabalho e Social | 16,0% | 82,2 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 71,0 | 33% ⚠ Parcial | `██████████████░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 96,4 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 87,2 | 40% ⚠ Parcial | `█████████████████░░░` |
 | F2 Governação e Estado de direito | 7,0% | 94,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,2 | 90% | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 63,7 | ×0,95 — deteriorando (-18,8 pontos) | 60,5 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 92,6 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 92,6 | 90% | `███████████████████░` |

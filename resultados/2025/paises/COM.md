@@ -1,9 +1,9 @@
-# Comoros — Análise de país (método v7.4)
+# Comoros — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio · Score: 50,1/100 · Fit share: 76% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Intermédio · Score: 50,1/100 · Fit share: 76% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 42,1 · máximo 59,3 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 45,5 | ×1,05 — melhorando (+35,5 pontos) | 47,8 | 95% | `██████████░░░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 72,7 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 72,7 | 49% ⚠ Parcial | `███████████████░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 72,7 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 72,3 | 49% ⚠ Parcial | `██████████████░░░░░░` |
 | C Fiscal | 13,0% | 66,3 | ×0,95 — deteriorando (-5,4 pontos) | 63,0 | 85% | `█████████████░░░░░░░` |
 | D Setor Externo | 16,0% | 81,0 | ×1,05 — melhorando (+5,7 pontos) | 85,0 | 91% | `█████████████████░░░` |
 | E Trabalho e Social | 16,0% | 51,7 | ×1,00 — estável (+4,8 pontos) | 51,7 | 83% | `██████████░░░░░░░░░░` |

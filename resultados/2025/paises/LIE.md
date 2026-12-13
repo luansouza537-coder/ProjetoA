@@ -1,11 +1,11 @@
-# Liechtenstein — Análise de país (método v7.4)
+# Liechtenstein — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Forte · Score: 79,9/100 · Fit share: 41% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 76,2/100 · Fit share: 41% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Alta**
 
-- Classe central: Forte; faixa Moderado a Forte
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 41% < 65%)
 - Limites extremos: mínimo 40,3 · máximo 89,7 (informativos; obrigatórios porque o fit share < 50%)
 
 ## Scores por bloco
@@ -14,9 +14,9 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 28,6 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 28,6 | 35% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 100,0 | 58% | `████████████████████` |
-| C Fiscal | 13,0% | 100,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 100,0 | 22% ⚠ Parcial | `████████████████████` |
-| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 100,0 | 12% ⚠ Parcial | `████████████████████` |
-| E Trabalho e Social | 16,0% | 99,8 | ×1,00 — série de 5 anos em 4/22 indicadores — ×1,00 declarado | 99,8 | 45% ⚠ Parcial | `████████████████████` |
+| C Fiscal | 13,0% | 100,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 72,2 | 22% ⚠ Parcial | `██████████████░░░░░░` |
+| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 62,5 | 12% ⚠ Parcial | `████████████░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 99,8 | ×1,00 — série de 5 anos em 4/22 indicadores — ×1,00 declarado | 95,0 | 45% ⚠ Parcial | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 93,3 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 93,3 | 55% | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 90% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |

@@ -1,9 +1,9 @@
-# Tanzania — Análise de país (método v7.4)
+# Tanzania — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio · Score: 47,3/100 · Fit share: 73% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v7.5 · Classificação: Intermédio · Score: 47,2/100 · Fit share: 73% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 38,6 · máximo 57,8 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 64,0 | ×1,05 — melhorando (+6,9 pontos) | 67,2 | 95% | `█████████████░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 70,0 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 70,0 | 44% ⚠ Parcial | `██████████████░░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 70,0 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 67,6 | 44% ⚠ Parcial | `██████████████░░░░░░` |
 | C Fiscal | 13,0% | 45,0 | ×0,95 — deteriorando (-6,0 pontos) | 42,7 | 75% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 84,1 | ×0,95 — deteriorando (-5,7 pontos) | 79,9 | 80% | `████████████████░░░░` |
 | E Trabalho e Social | 16,0% | 40,8 | ×1,00 — estável (-0,8 pontos) | 40,8 | 87% | `████████░░░░░░░░░░░░` |

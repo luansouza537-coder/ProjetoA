@@ -1,9 +1,9 @@
-# Senegal — Análise de país (método v7.4)
+# Senegal — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Frágil (1 veto macro) · Score: 51,8/100 · Fit share: 78% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Frágil (1 veto macro) · Score: 51,7/100 · Fit share: 78% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio
 - Limites extremos: mínimo 43,7 · máximo 60,3 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 77,4 | ×1,05 — melhorando (+32,6 pontos) | 81,3 | 95% | `████████████████░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 80,5 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 80,5 | 48% ⚠ Parcial | `████████████████░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 80,5 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 79,5 | 48% ⚠ Parcial | `████████████████░░░░` |
 | C Fiscal | 13,0% | 32,3 | ×1,00 — estável (-1,9 pontos) | 32,3 | 85% | `██████░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 40,7 | ×1,05 — melhorando (+16,5 pontos) | 42,7 | 92% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 34,5 | ×1,00 — estável (+2,6 pontos) | 34,5 | 87% | `███████░░░░░░░░░░░░░` |

@@ -1,9 +1,9 @@
-# North Macedonia — Análise de país (método v7.4)
+# North Macedonia — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 60,4/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 60,4/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
 - Limites extremos: mínimo 54,5 · máximo 64,9 (informativos)

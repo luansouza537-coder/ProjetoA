@@ -1,11 +1,11 @@
-# Aruba — Análise de país (método v7.4)
+# Aruba — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Forte · Score: 79,5/100 · Fit share: 50% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 78,1/100 · Fit share: 50% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Alta**
 
-- Classe central: Forte; faixa Moderado a Forte
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 50% < 65%)
 - Limites extremos: mínimo 49,8 · máximo 87,6 (informativos; obrigatórios porque o fit share < 50%)
 
 ## Scores por bloco
@@ -13,11 +13,11 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 68,0 | ×1,05 — melhorando (+27,1 pontos) | 71,4 | 60% | `██████████████░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 100,0 | 39% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 89,0 | 39% ⚠ Parcial | `██████████████████░░` |
 | C Fiscal | 13,0% | 71,5 | ×1,05 — melhorando (+44,0 pontos) | 75,1 | 83% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 98,4 | ×1,05 — melhorando (+82,6 pontos) | 100,0 | 52% | `████████████████████` |
-| E Trabalho e Social | 16,0% | 58,8 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 58,8 | 37% ⚠ Parcial | `████████████░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 95,3 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 95,3 | 33% ⚠ Parcial | `███████████████████░` |
+| E Trabalho e Social | 16,0% | 58,8 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 56,5 | 37% ⚠ Parcial | `███████████░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 95,3 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 80,2 | 33% ⚠ Parcial | `████████████████░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 97,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 97,9 | 90% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 38,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 38,9 | 85% | `████████░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 94,3 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 94,3 | 90% | `███████████████████░` |

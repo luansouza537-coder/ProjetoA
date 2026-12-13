@@ -1,18 +1,18 @@
-# South Sudan — Análise de país (método v7.4)
+# South Sudan — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Crítico (2+ vetos) · Score: 31,0/100 · Fit share: 61% · Vetos: 3 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.5 · Classificação: Crítico (2+ vetos) · Score: 30,9/100 · Fit share: 61% · Vetos: 3 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
+- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 61% < 65%)
 - Limites extremos: mínimo 21,3 · máximo 52,9 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
-| A Atividade e Transformação Produtiva | 9,0% | 62,5 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 62,5 | 40% ⚠ Parcial | `████████████░░░░░░░░` |
+| A Atividade e Transformação Produtiva | 9,0% | 62,5 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 60,0 | 40% ⚠ Parcial | `████████████░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 30,8 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 30,8 | 59% | `██████░░░░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 56,2 | ×1,05 — melhorando (+8,1 pontos) | 59,0 | 85% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 41,0 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 41,0 | 42% ⚠ Parcial | `████████░░░░░░░░░░░░` |

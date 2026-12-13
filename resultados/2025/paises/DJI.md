@@ -1,9 +1,9 @@
-# Djibouti — Análise de país (método v7.4)
+# Djibouti — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Frágil (1 veto macro) · Score: 49,1/100 · Fit share: 72% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Frágil (1 veto macro) · Score: 48,9/100 · Fit share: 72% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 40,2 · máximo 60,5 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 81,5 | ×1,05 — melhorando (+33,3 pontos) | 85,6 | 95% | `█████████████████░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 77,7 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 77,7 | 44% ⚠ Parcial | `████████████████░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 77,7 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 74,4 | 44% ⚠ Parcial | `███████████████░░░░░` |
 | C Fiscal | 13,0% | 69,4 | ×1,00 — estável (+4,2 pontos) | 69,4 | 75% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 56,5 | ×0,95 — deteriorando (-9,0 pontos) | 53,6 | 91% | `███████████░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 31,1 | ×1,00 — estável (-0,8 pontos) | 31,1 | 74% | `██████░░░░░░░░░░░░░░` |

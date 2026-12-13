@@ -1,9 +1,9 @@
-# St. Vincent and the Grenadines — Análise de país (método v7.4)
+# St. Vincent and the Grenadines — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio (1 veto macro) · Score: 60,6/100 · Fit share: 69% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.5 · Classificação: Intermédio (1 veto macro) · Score: 60,6/100 · Fit share: 69% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado
 - Limites extremos: mínimo 48,5 · máximo 68,6 (informativos)

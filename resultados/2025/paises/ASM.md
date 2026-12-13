@@ -1,11 +1,11 @@
-# American Samoa — Análise de país (método v7.4)
+# American Samoa — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 66,4/100 · Fit share: 23% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 63,8/100 · Fit share: 23% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 66,4. Cenário pessimista: 22,1. Cenário optimista: 89,3.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 63,8. Cenário pessimista: 22,1. Cenário optimista: 89,3.
 
 ## Scores por bloco
 
@@ -15,8 +15,8 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, 
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/10 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| E Trabalho e Social | 16,0% | 80,1 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 80,1 | 33% ⚠ Parcial | `████████████████░░░░` |
-| F1 Capacidade Estatal | 7,0% | 85,6 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 85,6 | 28% ⚠ Parcial | `█████████████████░░░` |
+| E Trabalho e Social | 16,0% | 80,1 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 69,7 | 33% ⚠ Parcial | `██████████████░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 85,6 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 70,2 | 28% ⚠ Parcial | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 92,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 92,7 | 90% | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 73,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,3 | 85% | `███████████████░░░░░` |
 | H Liberdades e direitos | 12,0% | 35,4 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 35,4 | 90% | `███████░░░░░░░░░░░░░` |

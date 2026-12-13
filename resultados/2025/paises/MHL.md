@@ -1,11 +1,11 @@
-# Marshall Islands — Análise de país (método v7.4)
+# Marshall Islands — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 66,6/100 · Fit share: 56% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.5 · Classificação: Moderado · Score: 65,2/100 · Fit share: 56% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Forte
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 56% < 65%)
 - Limites extremos: mínimo 43,8 · máximo 79,5 (informativos)
 
 ## Scores por bloco
@@ -13,9 +13,9 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 59,5 | ×1,05 — melhorando (+16,3 pontos) | 62,5 | 80% | `█████████████░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 100,0 | 33% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 83,3 | 33% ⚠ Parcial | `█████████████████░░░` |
 | C Fiscal | 13,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 75% | `████████████████████` |
-| D Setor Externo | 16,0% | 68,5 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 68,5 | 34% ⚠ Parcial | `██████████████░░░░░░` |
+| D Setor Externo | 16,0% | 68,5 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 62,5 | 34% ⚠ Parcial | `█████████████░░░░░░░` |
 | E Trabalho e Social | 16,0% | 52,6 | ×1,00 — série de 5 anos em 7/22 indicadores — ×1,00 declarado | 52,6 | 63% | `███████████░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 45,0 | ×1,05 — melhorando (+10,2 pontos) | 47,3 | 45% ⚠ Parcial | `█████████░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 69,4 | ×1,05 — melhorando (+8,2 pontos) | 72,9 | 90% | `███████████████░░░░░` |

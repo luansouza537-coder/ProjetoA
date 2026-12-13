@@ -1,9 +1,9 @@
-# Serbia — Análise de país (método v7.4)
+# Serbia — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 60,0/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 59,9/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 51,0 · máximo 66,7 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 65,7 | ×1,05 — melhorando (+7,4 pontos) | 69,0 | 95% | `██████████████░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 93,7 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 93,7 | 49% ⚠ Parcial | `███████████████████░` |
+| B Preços, Moeda e Financeiro | 10,0% | 93,7 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 92,8 | 49% ⚠ Parcial | `███████████████████░` |
 | C Fiscal | 13,0% | 78,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,3 | 94% | `████████████████░░░░` |
 | D Setor Externo | 16,0% | 55,3 | ×0,95 — deteriorando (-17,5 pontos) | 52,5 | 91% | `██████████░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 83,9 | ×1,05 — melhorando (+14,0 pontos) | 88,0 | 80% | `██████████████████░░` |

@@ -1,12 +1,12 @@
-# Myanmar — Análise de país (método v7.4)
+# Myanmar — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.4 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 43,9/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
-- Não funcional: **Método: v7.4 · Classificação: Frágil (Estado não funcional) · Score: 43,9/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+- Funcional: **Método: v7.5 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 43,9/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+- Não funcional: **Método: v7.5 · Classificação: Frágil (Estado não funcional) · Score: 43,9/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)

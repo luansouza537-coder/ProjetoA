@@ -1,9 +1,9 @@
-# Canada — Análise de país (método v7.4)
+# Canada — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Forte · Score: 81,9/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Forte · Score: 81,9/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
 - Limites extremos: mínimo 68,3 · máximo 86,1 (informativos)

@@ -1,9 +1,9 @@
-# St. Lucia — Análise de país (método v7.4)
+# St. Lucia — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 57,9/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 57,9/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
 - Limites extremos: mínimo 44,4 · máximo 66,9 (informativos)

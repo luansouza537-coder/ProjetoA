@@ -1,11 +1,11 @@
-# Isle of Man — Análise de país (método v7.4)
+# Isle of Man — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 74,0/100 · Fit share: 18% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 67,5/100 · Fit share: 18% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
-Classificação indeterminada (fit share 18% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 74,0. Cenário pessimista: 21,6. Cenário optimista: 92,4.
+Classificação indeterminada (fit share 18% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 67,5. Cenário pessimista: 21,6. Cenário optimista: 92,4.
 
 ## Scores por bloco
 
@@ -13,10 +13,10 @@ Classificação indeterminada (fit share 18% < 20%; cobertura mínima falhada (b
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 50,0 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 50,0 | 20% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| C Fiscal | 13,0% | 100,0 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 100,0 | 11% ⚠ Parcial | `████████████████████` |
+| C Fiscal | 13,0% | 100,0 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 61,1 | 11% ⚠ Parcial | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/10 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| E Trabalho e Social | 16,0% | 99,9 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 99,9 | 33% ⚠ Parcial | `████████████████████` |
-| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 100,0 | 20% ⚠ Parcial | `████████████████████` |
+| E Trabalho e Social | 16,0% | 99,9 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 82,6 | 33% ⚠ Parcial | `█████████████████░░░` |
+| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 70,0 | 20% ⚠ Parcial | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | — | ×1,00 — série de 5 anos em 0/5 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | G Demografia e Migração | 10,0% | 32,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 32,5 | 85% | `██████░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 91,3 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 91,3 | 90% | `██████████████████░░` |

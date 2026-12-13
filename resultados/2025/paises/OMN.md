@@ -1,9 +1,9 @@
-# Oman — Análise de país (método v7.4)
+# Oman — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 69,2/100 · Fit share: 71% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.5 · Classificação: Moderado · Score: 68,4/100 · Fit share: 71% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 54,7 · máximo 76,2 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 76,7 | ×1,05 — melhorando (+35,7 pontos) | 80,5 | 95% | `████████████████░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 100,0 | 29% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 79,0 | 29% ⚠ Parcial | `████████████████░░░░` |
 | C Fiscal | 13,0% | 88,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 88,2 | 94% | `██████████████████░░` |
 | D Setor Externo | 16,0% | 59,7 | ×1,05 — melhorando (+31,6 pontos) | 62,7 | 69% | `█████████████░░░░░░░` |
 | E Trabalho e Social | 16,0% | 76,5 | ×1,00 — estável (-4,2 pontos) | 76,5 | 80% | `███████████████░░░░░` |

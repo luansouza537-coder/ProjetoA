@@ -1,21 +1,21 @@
-# Kosovo — Análise de país (método v7.4)
+# Kosovo — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 55,1/100 · Fit share: 47% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 53,9/100 · Fit share: 47% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G, H)). Cenário central: 55,1. Cenário pessimista: 29,5. Cenário optimista: 76,6.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G, H)). Cenário central: 53,9. Cenário pessimista: 29,5. Cenário optimista: 76,6.
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 77,8 | ×1,05 — melhorando (+20,9 pontos) | 81,7 | 55% | `████████████████░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 100,0 | 40% ⚠ Parcial | `████████████████████` |
-| C Fiscal | 13,0% | 61,6 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 61,6 | 10% ⚠ Parcial | `████████████░░░░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 90,0 | 40% ⚠ Parcial | `██████████████████░░` |
+| C Fiscal | 13,0% | 61,6 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 52,3 | 10% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 48,5 | ×1,00 — estável (+0,1 pontos) | 48,5 | 48% ⚠ Parcial | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 59,8 | ×1,00 — série de 5 anos em 5/22 indicadores — ×1,00 declarado | 59,8 | 43% ⚠ Parcial | `████████████░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 59,8 | ×1,00 — série de 5 anos em 5/22 indicadores — ×1,00 declarado | 58,3 | 43% ⚠ Parcial | `████████████░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 31,2 | ×1,00 — série de 5 anos em 2/11 indicadores — ×1,00 declarado | 31,2 | 30% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 33,0 | ×1,05 — melhorando (+9,9 pontos) | 34,6 | 100% | `███████░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 44,6 | ×0,95 — deteriorando (-26,4 pontos) | 42,3 | 85% | `████████░░░░░░░░░░░░` |

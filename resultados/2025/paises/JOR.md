@@ -1,9 +1,9 @@
-# Jordan — Análise de país (método v7.4)
+# Jordan — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Frágil (1 veto macro) · Score: 53,0/100 · Fit share: 79% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Frágil (1 veto macro) · Score: 53,0/100 · Fit share: 79% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 47,0 · máximo 59,9 (informativos)

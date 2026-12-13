@@ -1,22 +1,22 @@
-# New Caledonia — Análise de país (método v7.4)
+# New Caledonia — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 58,0/100 · Fit share: 29% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 54,5/100 · Fit share: 29% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 58,0. Cenário pessimista: 22,8. Cenário optimista: 83,1.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 54,5. Cenário pessimista: 22,8. Cenário optimista: 83,1.
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
-| A Atividade e Transformação Produtiva | 9,0% | 100,0 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 100,0 | 35% ⚠ Parcial | `████████████████████` |
+| A Atividade e Transformação Produtiva | 9,0% | 100,0 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 85,0 | 35% ⚠ Parcial | `█████████████████░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/9 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| C Fiscal | 13,0% | 85,2 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 85,2 | 11% ⚠ Parcial | `█████████████████░░░` |
+| C Fiscal | 13,0% | 85,2 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 57,8 | 11% ⚠ Parcial | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 0,0 | ×1,00 — série de 5 anos em 2/11 indicadores — ×1,00 declarado | 0,0 | 13% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 75,2 | ×1,00 — série de 5 anos em 6/22 indicadores — ×1,00 declarado | 75,2 | 44% ⚠ Parcial | `███████████████░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 88,1 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 88,1 | 25% ⚠ Parcial | `██████████████████░░` |
+| E Trabalho e Social | 16,0% | 75,2 | ×1,00 — série de 5 anos em 6/22 indicadores — ×1,00 declarado | 72,3 | 44% ⚠ Parcial | `██████████████░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 88,1 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 69,1 | 25% ⚠ Parcial | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 51,2 | ×1,00 — série de 5 anos em 2/5 indicadores — ×1,00 declarado | 51,2 | 71% | `██████████░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 71,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 71,9 | 85% | `██████████████░░░░░░` |
 | H Liberdades e direitos | 12,0% | 29,3 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 29,3 | 90% | `██████░░░░░░░░░░░░░░` |

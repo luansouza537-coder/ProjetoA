@@ -1,9 +1,9 @@
-# Qatar — Análise de país (método v7.4)
+# Qatar — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 71,1/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.5 · Classificação: Moderado · Score: 70,9/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 55,0 · máximo 78,0 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 62,2 | ×1,05 — melhorando (+35,4 pontos) | 65,3 | 75% | `█████████████░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 66,6 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 66,6 | 39% ⚠ Parcial | `█████████████░░░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 66,6 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 63,0 | 39% ⚠ Parcial | `█████████████░░░░░░░` |
 | C Fiscal | 13,0% | 88,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 88,2 | 94% | `██████████████████░░` |
 | D Setor Externo | 16,0% | 73,3 | ×1,05 — melhorando (+25,8 pontos) | 77,0 | 65% | `███████████████░░░░░` |
 | E Trabalho e Social | 16,0% | 85,5 | ×1,05 — melhorando (+20,5 pontos) | 89,8 | 82% | `██████████████████░░` |

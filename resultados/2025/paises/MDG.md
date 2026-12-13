@@ -1,9 +1,9 @@
-# Madagascar — Análise de país (método v7.4)
+# Madagascar — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio · Score: 40,9/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Intermédio · Score: 40,9/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15)
 - Limites extremos: mínimo 35,1 · máximo 49,1 (informativos)

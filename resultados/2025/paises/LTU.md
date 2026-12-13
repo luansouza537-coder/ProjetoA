@@ -1,9 +1,9 @@
-# Lithuania — Análise de país (método v7.4)
+# Lithuania — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Forte · Score: 85,6/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.5 · Classificação: Forte · Score: 85,6/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Forte; faixa Forte a Forte
 - Limites extremos: mínimo 73,9 · máximo 87,6 (informativos)

@@ -1,9 +1,9 @@
-# Libya — Análise de país (método v7.4)
+# Libya — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio · Score: 52,2/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.5 · Classificação: Intermédio · Score: 52,1/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 40,0 · máximo 65,6 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 70,3 | ×1,05 — melhorando (+42,5 pontos) | 73,8 | 85% | `███████████████░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 72,7 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 72,7 | 49% ⚠ Parcial | `███████████████░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 72,7 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 72,3 | 49% ⚠ Parcial | `██████████████░░░░░░` |
 | C Fiscal | 13,0% | 44,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 44,0 | 83% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 84,3 | ×1,05 — melhorando (+75,0 pontos) | 88,5 | 55% | `██████████████████░░` |
 | E Trabalho e Social | 16,0% | 50,7 | ×1,00 — estável (+1,1 pontos) | 50,7 | 77% | `██████████░░░░░░░░░░` |

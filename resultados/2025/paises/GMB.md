@@ -1,9 +1,9 @@
-# Gambia, The — Análise de país (método v7.4)
+# Gambia, The — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio · Score: 49,2/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v7.5 · Classificação: Intermédio · Score: 49,2/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15)
 - Limites extremos: mínimo 41,7 · máximo 57,6 (informativos)

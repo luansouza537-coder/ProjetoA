@@ -1,9 +1,9 @@
-# Zambia — Análise de país (método v7.4)
+# Zambia — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio · Score: 46,6/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v7.5 · Classificação: Intermédio · Score: 46,6/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15)
 - Limites extremos: mínimo 40,0 · máximo 55,1 (informativos)

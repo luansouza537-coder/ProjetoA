@@ -1,11 +1,11 @@
-# Cuba — Análise de país (método v7.4)
+# Cuba — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 28,9/100 · Fit share: 43% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 28,5/100 · Fit share: 43% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F2, G, H)). Cenário central: 28,9. Cenário pessimista: 14,7. Cenário optimista: 65,7.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F2, G, H)). Cenário central: 28,5. Cenário pessimista: 14,7. Cenário optimista: 65,7.
 
 ## Scores por bloco
 
@@ -13,7 +13,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 29,2 | ×0,95 — deteriorando (-5,2 pontos) | 27,7 | 55% | `██████░░░░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/9 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| C Fiscal | 13,0% | 67,8 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 67,8 | 11% ⚠ Parcial | `██████████████░░░░░░` |
+| C Fiscal | 13,0% | 67,8 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 54,0 | 11% ⚠ Parcial | `███████████░░░░░░░░░` |
 | D Setor Externo | 16,0% | 0,0 | ×1,00 — série de 5 anos em 2/11 indicadores — ×1,00 declarado | 0,0 | 13% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 71,4 | ×0,95 — deteriorando (-5,2 pontos) | 67,8 | 76% | `██████████████░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 46,1 | ×1,00 — estável (-0,4 pontos) | 46,1 | 45% ⚠ Parcial | `█████████░░░░░░░░░░░` |

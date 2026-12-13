@@ -1,9 +1,9 @@
-# Georgia — Análise de país (método v7.4)
+# Georgia — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 62,6/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 62,6/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
 - Limites extremos: mínimo 55,9 · máximo 66,7 (informativos)

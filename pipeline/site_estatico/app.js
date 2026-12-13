@@ -52,7 +52,7 @@
       lista.innerHTML = ls.map((p, i) => {
         const v = val(p);
         return `<li><a href="paises/${p.i}.html"><span class="r-pos">${o === "s" ? pos.get(p.i) : i + 1}</span>` +
-          `<span class="r-nome">${esc(p.n)}<small>${esc(p.r)}</small></span><span>${selo(p.c)}</span>` +
+          `<span class="r-nome">${esc(p.n)}<small>${esc(p.r)}${p.d ? " · dados limitados" : ""}</small></span><span>${selo(p.c)}</span>` +
           `<span class="r-barra"><span class="barra ${o === "s" ? "" : leitura(v)}"><i style="width:${v}%"></i></span></span>` +
           `<span class="r-nota">${num(v)}</span></a></li>`;
       }).join("");

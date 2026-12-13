@@ -1,11 +1,11 @@
-# Antigua and Barbuda — Análise de país (método v7.4)
+# Antigua and Barbuda — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Forte · Score: 75,2/100 · Fit share: 60% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 75,1/100 · Fit share: 60% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Forte; faixa Moderado a Forte
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 60% < 65%)
 - Limites extremos: mínimo 53,2 · máximo 83,0 (informativos)
 
 ## Scores por bloco
@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | A Atividade e Transformação Produtiva | 9,0% | 79,1 | ×1,05 — melhorando (+52,7 pontos) | 83,0 | 60% | `█████████████████░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 96,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,1 | 73% | `███████████████████░` |
 | C Fiscal | 13,0% | 66,4 | ×1,05 — melhorando (+31,8 pontos) | 69,7 | 83% | `██████████████░░░░░░` |
-| D Setor Externo | 16,0% | 53,8 | ×1,05 — melhorando (+33,3 pontos) | 56,5 | 49% ⚠ Parcial | `███████████░░░░░░░░░` |
+| D Setor Externo | 16,0% | 53,8 | ×1,05 — melhorando (+33,3 pontos) | 56,4 | 49% ⚠ Parcial | `███████████░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 76,3 | ×1,00 — série de 5 anos em 7/22 indicadores — ×1,00 declarado | 76,3 | 63% | `███████████████░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 76,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 76,5 | 55% | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 81,5 | ×1,05 — melhorando (+8,6 pontos) | 85,6 | 90% | `█████████████████░░░` |

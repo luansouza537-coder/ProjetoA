@@ -1,22 +1,22 @@
-# French Polynesia — Análise de país (método v7.4)
+# French Polynesia — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 55,9/100 · Fit share: 26% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 52,8/100 · Fit share: 26% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 55,9. Cenário pessimista: 20,4. Cenário optimista: 83,4.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 52,8. Cenário pessimista: 20,4. Cenário optimista: 83,4.
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
-| A Atividade e Transformação Produtiva | 9,0% | 98,9 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 98,9 | 35% ⚠ Parcial | `████████████████████` |
+| A Atividade e Transformação Produtiva | 9,0% | 98,9 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 84,2 | 35% ⚠ Parcial | `█████████████████░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/9 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | 0,0 | ×1,00 — série de 5 anos em 1/11 indicadores — ×1,00 declarado | 0,0 | 4% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 81,3 | ×1,00 — série de 5 anos em 5/22 indicadores — ×1,00 declarado | 81,3 | 44% ⚠ Parcial | `████████████████░░░░` |
-| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 4/11 indicadores — ×1,00 declarado | 100,0 | 25% ⚠ Parcial | `████████████████████` |
+| E Trabalho e Social | 16,0% | 81,3 | ×1,00 — série de 5 anos em 5/22 indicadores — ×1,00 declarado | 77,6 | 44% ⚠ Parcial | `████████████████░░░░` |
+| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 4/11 indicadores — ×1,00 declarado | 75,1 | 25% ⚠ Parcial | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 64,1 | ×1,00 — série de 5 anos em 2/5 indicadores — ×1,00 declarado | 64,1 | 71% | `█████████████░░░░░░░` |
 | G Demografia e Migração | 10,0% | 39,1 | ×0,95 — deteriorando (-19,0 pontos) | 37,1 | 85% | `███████░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 34,3 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 34,3 | 90% | `███████░░░░░░░░░░░░░` |

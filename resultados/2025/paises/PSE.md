@@ -1,18 +1,18 @@
-# West Bank and Gaza — Análise de país (método v7.4)
+# West Bank and Gaza — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 43,4/100 · Fit share: 44% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 42,2/100 · Fit share: 44% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 43,4. Cenário pessimista: 24,0. Cenário optimista: 70,5.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 42,2. Cenário pessimista: 24,0. Cenário optimista: 70,5.
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 73,3 | ×1,05 — melhorando (+32,4 pontos) | 77,0 | 55% | `███████████████░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 100,0 | 24% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 74,0 | 24% ⚠ Parcial | `███████████████░░░░░` |
 | C Fiscal | 13,0% | 0,0 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 0,0 | 11% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 43,3 | ×1,00 — série de 5 anos em 4/11 indicadores — ×1,00 declarado | 43,3 | 32% ⚠ Parcial | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 64,5 | ×1,00 — série de 5 anos em 10/22 indicadores — ×1,00 declarado | 64,5 | 63% | `█████████████░░░░░░░` |

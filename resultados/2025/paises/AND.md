@@ -1,11 +1,11 @@
-# Andorra — Análise de país (método v7.4)
+# Andorra — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Forte · Score: 85,5/100 · Fit share: 56% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 83,6/100 · Fit share: 56% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Forte; faixa Moderado a Forte
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 56% < 65%)
 - Limites extremos: mínimo 55,9 · máximo 90,4 (informativos)
 
 ## Scores por bloco
@@ -13,9 +13,9 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 83,3 | ×1,05 — melhorando (+52,1 pontos) | 87,5 | 60% | `██████████████████░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 100,0 | 33% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 83,3 | 33% ⚠ Parcial | `█████████████████░░░` |
 | C Fiscal | 13,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 94% | `████████████████████` |
-| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 100,0 | 39% ⚠ Parcial | `████████████████████` |
+| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 88,8 | 39% ⚠ Parcial | `██████████████████░░` |
 | E Trabalho e Social | 16,0% | 92,7 | ×1,00 — série de 5 anos em 7/22 indicadores — ×1,00 declarado | 92,7 | 56% | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 98,7 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 98,7 | 55% | `████████████████████` |
 | F2 Governação e Estado de direito | 7,0% | 97,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 97,9 | 90% | `████████████████████` |

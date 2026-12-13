@@ -1,9 +1,9 @@
-# Timor-Leste — Análise de país (método v7.4)
+# Timor-Leste — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 60,0/100 · Fit share: 75% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 59,9/100 · Fit share: 75% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
 - Limites extremos: mínimo 49,3 · máximo 67,6 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 53,1 | ×1,00 — estável (-1,6 pontos) | 53,1 | 95% | `███████████░░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 98,2 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 98,2 | 48% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 98,2 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 96,6 | 48% ⚠ Parcial | `███████████████████░` |
 | C Fiscal | 13,0% | 62,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 62,4 | 85% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 47,2 | ×0,95 — deteriorando (-60,0 pontos) | 44,9 | 90% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 47,0 | ×1,00 — estável (+3,7 pontos) | 47,0 | 80% | `█████████░░░░░░░░░░░` |

@@ -1,11 +1,11 @@
-# Kiribati — Análise de país (método v7.4)
+# Kiribati — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 55,8/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 55,3/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Moderado
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 58% < 65%)
 - Limites extremos: mínimo 37,3 · máximo 71,7 (informativos)
 
 ## Scores por bloco
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 74,7 | ×1,05 — melhorando (+61,7 pontos) | 78,4 | 80% | `████████████████░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 82,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 82,0 | 33% ⚠ Parcial | `████████████████░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 82,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 71,3 | 33% ⚠ Parcial | `██████████████░░░░░░` |
 | C Fiscal | 13,0% | 70,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 70,7 | 75% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 18,5 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 18,5 | 34% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 43,5 | ×1,00 — série de 5 anos em 8/22 indicadores — ×1,00 declarado | 43,5 | 72% | `█████████░░░░░░░░░░░` |

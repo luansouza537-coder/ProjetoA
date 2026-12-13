@@ -1,9 +1,9 @@
-# Niger — Análise de país (método v7.4)
+# Niger — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio · Score: 46,6/100 · Fit share: 75% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v7.5 · Classificação: Intermédio · Score: 46,6/100 · Fit share: 75% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 38,5 · máximo 57,9 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 56,3 | ×1,05 — melhorando (+16,3 pontos) | 59,1 | 95% | `████████████░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 57,1 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 57,1 | 48% ⚠ Parcial | `███████████░░░░░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 57,1 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 56,9 | 48% ⚠ Parcial | `███████████░░░░░░░░░` |
 | C Fiscal | 13,0% | 59,9 | ×1,00 — estável (-3,8 pontos) | 59,9 | 75% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 68,1 | ×1,05 — melhorando (+8,9 pontos) | 71,5 | 92% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 38,8 | ×1,00 — estável (+4,5 pontos) | 38,8 | 77% | `████████░░░░░░░░░░░░` |

@@ -296,6 +296,10 @@ def agregar(blocos: list[Bloco], cfg: dict, pais: dict, mult: dict, grupo: str,
             if bl.id == "B" and rac["modo"] == "penalizacao" and pais.get("racionamento_divisas"):
                 ajust -= rac["pontos"]
             ajust = min(100.0, max(0.0, ajust * mult.get(bl.id, 1.0)))
+            enc = cfg.get("encolher_blocos") or {}
+            if enc.get("ativo") and cob < enc["cobertura"] and ajust > enc["alvo"]:   # só para baixo (prudência)
+                # v7.5: área com poucos dados puxada para o valor neutro, em proporção ao que falta
+                ajust = enc["alvo"] + (ajust - enc["alvo"]) * cob / enc["cobertura"]
             num += bl.peso * cob * ajust
             den += bl.peso * cob
         res[bl.id] = {"bruto": bruto, "cobertura": cob, "ajustado": ajust}
@@ -369,8 +373,22 @@ def classe_de(score: float, cfg: dict) -> int:
     return 0
 
 
-def teto_por_blocos(res_blocos: dict, cfg: dict) -> tuple[int, str]:
-    tetos = [_teto_blocos_criticos(res_blocos, cfg), _teto_instituicoes(res_blocos, cfg)]
+def _teto_dados(fit_share: float | None, cfg: dict) -> tuple[int, str]:
+    """v7.5: sem dados suficientes não se pode concluir que o país está nas melhores classes."""
+    idx, notas = len(CLASSES) - 1, []
+    if fit_share is None:
+        return idx, ""
+    for t in cfg.get("teto_dados") or []:
+        if fit_share < t["fit_share_min"]:
+            i = CLASSES.index(t["teto"])
+            if i < idx:
+                idx = i
+                notas = [f"teto {t['teto']} (dados: fit share {fit_share:.0f}% < {t['fit_share_min']}%)"]
+    return idx, "; ".join(notas)
+
+
+def teto_por_blocos(res_blocos: dict, cfg: dict, fit_share: float | None = None) -> tuple[int, str]:
+    tetos = [_teto_blocos_criticos(res_blocos, cfg), _teto_instituicoes(res_blocos, cfg), _teto_dados(fit_share, cfg)]
     idx = min(t[0] for t in tetos)
     return idx, "; ".join(t[1] for t in tetos if t[1])
 
@@ -410,9 +428,10 @@ def _teto_blocos_criticos(res_blocos: dict, cfg: dict) -> tuple[int, str]:
     return len(CLASSES) - 1, ""
 
 
-def classificar(score: float, res_blocos: dict, n_macro: int, n_exist: int, estado: str, cfg: dict) -> list[dict]:
+def classificar(score: float, res_blocos: dict, n_macro: int, n_exist: int, estado: str, cfg: dict,
+                fit_share: float | None = None) -> list[dict]:
     base = classe_de(score, cfg)
-    teto, nota_teto = teto_por_blocos(res_blocos, cfg)
+    teto, nota_teto = teto_por_blocos(res_blocos, cfg, fit_share)
     apos_teto = min(base, teto)
     saida = []
     for idx, etiqueta in aplicar_escada(apos_teto, n_macro, n_exist, estado):
@@ -501,9 +520,9 @@ def analisar(pais: dict, cfg: dict) -> dict:
         resultado["faixa"] = None
         resultado["confianca"] = None
     else:
-        cls = classificar(score, central["blocos"], n_macro, n_exist, estado, cfg)
-        lo = classificar(max(0.0, score - w), central["blocos"], n_macro, n_exist, estado, cfg)
-        hi = classificar(min(100.0, score + w), central["blocos"], n_macro, n_exist, estado, cfg)
+        cls = classificar(score, central["blocos"], n_macro, n_exist, estado, cfg, fs)
+        lo = classificar(max(0.0, score - w), central["blocos"], n_macro, n_exist, estado, cfg, fs)
+        hi = classificar(min(100.0, score + w), central["blocos"], n_macro, n_exist, estado, cfg, fs)
         resultado["classificacao"] = cls
         faixas, confs = [], []
         # a escada pode devolver 1 ou 2 saídas consoante a classe-base (Crítico → 1): alinhar pelo índice
@@ -517,7 +536,7 @@ def analisar(pais: dict, cfg: dict) -> dict:
         resultado["confianca"] = confs
 
     if cfg["monte_carlo"]["ativo"] and score is not None:
-        resultado["monte_carlo"] = monte_carlo(blocos, cfg, pais, mult, pen, n_macro, n_exist, estado)
+        resultado["monte_carlo"] = monte_carlo(blocos, cfg, pais, mult, pen, n_macro, n_exist, estado, fs)
 
     if cfg.get("construto") == "duplo":
         co = agregar(blocos, cfg, pais, mult, "coesao")
@@ -529,7 +548,7 @@ def analisar(pais: dict, cfg: dict) -> dict:
     return resultado
 
 
-def monte_carlo(blocos, cfg, pais, mult, pen, n_macro, n_exist, estado) -> dict:
+def monte_carlo(blocos, cfg, pais, mult, pen, n_macro, n_exist, estado, fs=None) -> dict:
     mc = cfg["monte_carlo"]
     rng = random.Random(mc["semente"])
     sd = mc["desvio_padrao"]
@@ -552,7 +571,7 @@ def monte_carlo(blocos, cfg, pais, mult, pen, n_macro, n_exist, estado) -> dict:
         r = agregar(blocos, cfg, pais, mult, "robustez", scores=s)
         sc = max(0.0, r["composto"] - pen)
         scores.append(sc)
-        c = classificar(sc, r["blocos"], n_macro, n_exist, estado_mc, cfg)[0]
+        c = classificar(sc, r["blocos"], n_macro, n_exist, estado_mc, cfg, fs)[0]
         contagem[c["final"]] += 1
     n = mc["simulacoes"]
     scores.sort()

@@ -1,12 +1,12 @@
-# Mali — Análise de país (método v7.4)
+# Mali — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.4 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 49,1/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
-- Não funcional: **Método: v7.4 · Classificação: Frágil (Estado não funcional) · Score: 49,1/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+- Funcional: **Método: v7.5 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 49,1/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+- Não funcional: **Método: v7.5 · Classificação: Frágil (Estado não funcional) · Score: 49,1/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
@@ -17,7 +17,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 52,8 | ×1,05 — melhorando (+20,0 pontos) | 55,4 | 95% | `███████████░░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 58,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 58,0 | 48% ⚠ Parcial | `████████████░░░░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 58,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 57,8 | 48% ⚠ Parcial | `████████████░░░░░░░░` |
 | C Fiscal | 13,0% | 73,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,0 | 85% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 94,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,4 | 82% | `███████████████████░` |
 | E Trabalho e Social | 16,0% | 31,4 | ×0,95 — deteriorando (-9,5 pontos) | 29,8 | 83% | `██████░░░░░░░░░░░░░░` |

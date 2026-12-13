@@ -1,9 +1,9 @@
-# Malawi — Análise de país (método v7.4)
+# Malawi — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Crítico (2+ vetos) · Score: 37,4/100 · Fit share: 72% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.5 · Classificação: Crítico (2+ vetos) · Score: 37,4/100 · Fit share: 72% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico
 - Limites extremos: mínimo 29,8 · máximo 49,9 (informativos)

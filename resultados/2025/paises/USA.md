@@ -1,9 +1,9 @@
-# United States — Análise de país (método v7.4)
+# United States — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 72,8/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 72,8/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
 - Limites extremos: mínimo 60,1 · máximo 77,5 (informativos)

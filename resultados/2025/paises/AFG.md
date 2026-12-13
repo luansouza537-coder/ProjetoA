@@ -1,11 +1,11 @@
-# Afghanistan — Análise de país (método v7.4)
+# Afghanistan — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Frágil · Score: 31,4/100 · Fit share: 63% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.5 · Classificação: Frágil · Score: 30,6/100 · Fit share: 63% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
-- Classe central: Frágil; faixa Crítico a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
+- Classe central: Frágil; faixa Crítico a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 63% < 65%)
 - Limites extremos: mínimo 22,4 · máximo 52,0 (informativos)
 
 ## Scores por bloco
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 16,9 | ×1,00 — estável (-1,9 pontos) | 16,9 | 95% | `███░░░░░░░░░░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/9 indicadores — ×1,00 declarado | 100,0 | 20% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/9 indicadores — ×1,00 declarado | 70,0 | 20% ⚠ Parcial | `██████████████░░░░░░` |
 | C Fiscal | 13,0% | 84,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,8 | 75% | `█████████████████░░░` |
 | D Setor Externo | 16,0% | 44,9 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 44,9 | 34% ⚠ Parcial | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 12,5 | ×1,00 — estável (+0,5 pontos) | 12,5 | 83% | `███░░░░░░░░░░░░░░░░░` |

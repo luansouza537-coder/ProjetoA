@@ -24,6 +24,7 @@ from motor import analisar, carregar_config
 from .markdown_html import md_para_html
 
 NOME_SITE = "Raio-X dos Países"
+FIT_SHARE_BOM = 65      # abaixo disto: «dados limitados» (v7.5: a classe não passa de Moderado)
 CLASSES = ["Forte", "Moderado", "Intermédio", "Frágil", "Crítico"]
 CLASSE_TXT = {
     "Forte": "Economia equilibrada, contas em ordem, boas condições de vida e instituições sólidas.",
@@ -280,6 +281,7 @@ def carregar(raiz: pathlib.Path, ano: int):
         l["rend_pt"] = RENDIMENTO.get(l["rendimento"], l["rendimento"])
         l["classificado"] = bool(l["score"]) and "insuficientes" not in l["classe_final"]
         l["base"] = classe_base(l["classe_final"]) if l["classificado"] else None
+        l["dados_limitados"] = l["classificado"] and float(l["fit_share"] or 0) < FIT_SHARE_BOM
     ok = sorted([l for l in linhas if l["classificado"]], key=lambda l: -float(l["score"]))
     for pos, l in enumerate(ok, 1):
         l["pos"] = pos
@@ -365,8 +367,10 @@ def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
     def lista(ls):
         return "".join(f'<li><a href="paises/{l["iso3"]}.html"><span>{html.escape(l["nome_pt"])}</span>'
                        f'<span class="nota-peq">{_n(l["score"], 0)}</span></a></li>' for l in ls)
-    destaques = (f'<div class="destaques"><div><h3>Notas mais altas</h3><ol class="lista-paises">{lista(ok[:5])}</ol></div>'
-                 f'<div><h3>Notas mais baixas</h3><ol class="lista-paises">{lista(ok[-5:][::-1])}</ol></div></div>')
+    bons = [l for l in ok if not l["dados_limitados"]]
+    destaques = (f'<div class="destaques"><div><h3>Notas mais altas</h3><ol class="lista-paises">{lista(bons[:5])}</ol></div>'
+                 f'<div><h3>Notas mais baixas</h3><ol class="lista-paises">{lista(bons[-5:][::-1])}</ol></div></div>'
+                 f'<p class="menor">Só países com dados para pelo menos {FIT_SHARE_BOM}% do que o método avalia.</p>')
     por_area = "".join(f'<a class="chip" href="explorar.html?ordem={b}">{AREAS[b][0]}</a>' for b in AREAS)
     faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in FAQ)
     nomes = json.dumps(sorted([[l["nome_pt"], l["iso3"]] for l in linhas]), ensure_ascii=False)
@@ -449,7 +453,7 @@ def dados_json(linhas) -> str:
         out.append({"i": l["iso3"], "n": l["nome_pt"], "r": l["regiao_pt"], "g": l["rend_pt"],
                     "s": _f(l["score"]) if l["classificado"] else None, "c": l["classe_final"] if l["classificado"] else "",
                     "k": CLASSES.index(l["base"]) if l["base"] else None,
-                    "b": {b: _f(l[f"bloco_{b}"]) for b in AREAS}})
+                    "b": {b: _f(l[f"bloco_{b}"]) for b in AREAS}, "d": 1 if l.get("dados_limitados") else 0})
     return json.dumps(out, ensure_ascii=False)
 
 
@@ -595,14 +599,18 @@ def resumo_texto(l, r, hist, med_reg: dict | None = None, hist_areas: dict | Non
             quais = [x for x, chave in (("as liberdades quase inexistentes", "liberdades"),
                                         ("a governação muito fraca", "governação"),
                                         ("as instituições muito fracas", "instituições")) if chave in t]
-            motivo.append(f"{' e '.join(quais)} não {'deixam' if len(quais) > 1 or 'liberdades' in t else 'deixa'} "
-                          "passar de Moderado" if quais else "uma área em situação crítica limita a classe")
+            if "dados" in t:
+                motivo.append(f"só há dados para {_n(r['fit_share'], 0)}% do que o método avalia, e sem ver as "
+                              "áreas que faltam não se pode concluir que é Forte")
+            else:
+                motivo.append(f"{' e '.join(quais)} não {'deixam' if len(quais) > 1 or 'liberdades' in t else 'deixa'} "
+                              "passar de Moderado" if quais else "uma área em situação crítica limita a classe")
         if c0.get("apos_teto") != c0["final"]:
             n = len(graves)
             motivo.append(("um alerta grave: " if n == 1 else f"{['', '', 'dois', 'três', 'quatro'][min(n, 4)] or n} "
                            "alertas graves: ") + _lista_pt(graves) if graves else "os alertas graves")
         partes.append(f"Pela nota ({_n(nota, 0)}) seria {c0['base']}, mas fica em <strong>{cls}</strong> por causa "
-                      f"de {' e de '.join(motivo)}." if not any(m.startswith(("as ", "a ")) for m in motivo)
+                      f"de {' e de '.join(motivo)}." if not any(m.startswith(("as ", "a ", "só ")) for m in motivo)
                       else f"Pela nota ({_n(nota, 0)}) seria {c0['base']}, mas fica em <strong>{cls}</strong> porque "
                       f"{' e por causa de '.join(motivo)}.")
 
@@ -973,6 +981,10 @@ mesmo que haja muitos dados sociais e políticos.</li>
 <li><strong>Sem liberdades ou sem justiça, não há «Forte».</strong> Se a área «Liberdades e direitos» tiver nota
 abaixo de 25 (regimes sem eleições livres nem imprensa livre), ou a área «Governação e justiça» abaixo de 15, o país
 não passa de Moderado, por mais rico que seja.</li>
+<li><strong>Poucos dados não dão «Forte».</strong> Se só houver dados para menos de 65% do que o método avalia,
+o país não passa de Moderado: sem ver as áreas que faltam (bancos, dívida externa, emprego…) não se pode concluir que
+é sólido. Além disso, uma área com menos de metade dos seus dados é puxada para 50, em proporção ao que falta — mas
+só para baixo: uma área má com poucos dados nunca melhora. Estes países aparecem com a etiqueta «dados limitados».</li>
 <li><strong>Pressão sobre a moeda.</strong> Medimos se a moeda está a cair e as reservas a esvaziar mais do que é
 normal no próprio país. Acima de 2 desvios do normal, é um alerta grave.</li>
 <li><strong>Dívida em moeda estrangeira pesa mais.</strong> Quando mais de 60% da dívida do Estado é externa

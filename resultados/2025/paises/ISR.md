@@ -1,12 +1,12 @@
-# Israel — Análise de país (método v7.4)
+# Israel — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.4 · Classificação: Moderado (alerta geopolítico (Estado funcional)) · Score: 80,2/100 · Fit share: 77% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
-- Não funcional: **Método: v7.4 · Classificação: Intermédio (Estado não funcional) · Score: 80,2/100 · Fit share: 77% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+- Funcional: **Método: v7.5 · Classificação: Moderado (alerta geopolítico (Estado funcional)) · Score: 80,2/100 · Fit share: 77% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+- Não funcional: **Método: v7.5 · Classificação: Intermédio (Estado não funcional) · Score: 80,2/100 · Fit share: 77% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
 - Classe central: Intermédio; faixa Frágil a Intermédio

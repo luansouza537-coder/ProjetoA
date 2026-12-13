@@ -45,7 +45,8 @@ def painel(paises, anos, finais, fontes, eventos, cfg, montar_ano, crises, horiz
             r = analisar(entrada, cfg)
             if r["score"] is None or (r["motivo_condicional"] and "dados insuficientes" in r["motivo_condicional"]):
                 continue
-            prov = classificar(r["score"], r["central"]["blocos"], r["n_macro"], 0, "funcional", cfg)[0]["final"]
+            prov = classificar(r["score"], r["central"]["blocos"], r["n_macro"], 0, "funcional", cfg,
+                               r["fit_share"])[0]["final"]
             l = {"iso3": iso, "pais": meta["nome"], "ano": t, "score": round(r["score"], 2), "classe": prov,
                  "fit_share": round(r["fit_share"], 1), "rendimento": entrada["grupo_rendimento"],
                  "vetos_macro": ";".join(v["id"] for v in r["vetos"]

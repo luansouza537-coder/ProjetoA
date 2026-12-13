@@ -1,11 +1,11 @@
-# Northern Mariana Islands — Análise de país (método v7.4)
+# Northern Mariana Islands — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 54,0/100 · Fit share: 15% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 49,5/100 · Fit share: 15% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
-Classificação indeterminada (fit share 15% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 54,0. Cenário pessimista: 14,0. Cenário optimista: 88,0.
+Classificação indeterminada (fit share 15% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 49,5. Cenário pessimista: 14,0. Cenário optimista: 88,0.
 
 ## Scores por bloco
 
@@ -15,8 +15,8 @@ Classificação indeterminada (fit share 15% < 20%; cobertura mínima falhada (b
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/10 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| E Trabalho e Social | 16,0% | 91,0 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 91,0 | 33% ⚠ Parcial | `██████████████████░░` |
-| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 100,0 | 20% ⚠ Parcial | `████████████████████` |
+| E Trabalho e Social | 16,0% | 91,0 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 76,7 | 33% ⚠ Parcial | `███████████████░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 70,0 | 20% ⚠ Parcial | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | — | ×1,00 — série de 5 anos em 0/5 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | G Demografia e Migração | 10,0% | 60,1 | ×0,95 — deteriorando (-25,2 pontos) | 57,1 | 85% | `███████████░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 27,8 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 27,8 | 90% | `██████░░░░░░░░░░░░░░` |

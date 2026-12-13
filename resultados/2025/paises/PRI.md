@@ -1,11 +1,11 @@
-# Puerto Rico (US) — Análise de país (método v7.4)
+# Puerto Rico (US) — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 67,8/100 · Fit share: 54% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.5 · Classificação: Moderado · Score: 66,4/100 · Fit share: 54% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Forte
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 54% < 65%)
 - Limites extremos: mínimo 42,4 · máximo 79,9 (informativos)
 
 ## Scores por bloco
@@ -13,9 +13,9 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 45,6 | ×1,00 — estável (+2,7 pontos) | 45,6 | 85% | `█████████░░░░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 100,0 | 33% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 83,3 | 33% ⚠ Parcial | `█████████████████░░░` |
 | C Fiscal | 13,0% | 88,0 | ×1,00 — estável (+4,6 pontos) | 88,0 | 94% | `██████████████████░░` |
-| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 100,0 | 5% ⚠ Parcial | `████████████████████` |
+| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 55,0 | 5% ⚠ Parcial | `███████████░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 82,1 | ×1,00 — série de 5 anos em 7/22 indicadores — ×1,00 declarado | 82,1 | 51% | `████████████████░░░░` |
 | F1 Capacidade Estatal | 7,0% | 44,1 | ×1,05 — melhorando (+5,2 pontos) | 46,3 | 70% | `█████████░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 63,3 | ×1,00 — estável (-3,0 pontos) | 63,3 | 90% | `█████████████░░░░░░░` |

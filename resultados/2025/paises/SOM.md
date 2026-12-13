@@ -1,18 +1,18 @@
-# Somalia, Fed. Rep. — Análise de país (método v7.4)
+# Somalia, Fed. Rep. — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 31,6/100 · Fit share: 58% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 31,4/100 · Fit share: 58% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 31,6. Cenário pessimista: 21,4. Cenário optimista: 56,6.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 31,4. Cenário pessimista: 21,4. Cenário optimista: 56,6.
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 68,9 | ×1,05 — melhorando (+50,7 pontos) | 72,4 | 75% | `██████████████░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 70,0 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 70,0 | 44% ⚠ Parcial | `██████████████░░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 70,0 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 67,6 | 44% ⚠ Parcial | `██████████████░░░░░░` |
 | C Fiscal | 13,0% | 0,0 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 0,0 | 30% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 51,1 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 51,1 | 48% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 22,8 | ×1,00 — série de 5 anos em 9/22 indicadores — ×1,00 declarado | 22,8 | 74% | `█████░░░░░░░░░░░░░░░` |

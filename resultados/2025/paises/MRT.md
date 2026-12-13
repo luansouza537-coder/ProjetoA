@@ -1,9 +1,9 @@
-# Mauritania — Análise de país (método v7.4)
+# Mauritania — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio · Score: 44,5/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.5 · Classificação: Intermédio · Score: 43,8/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 34,9 · máximo 58,2 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 68,8 | ×1,05 — melhorando (+22,1 pontos) | 72,2 | 95% | `██████████████░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/9 indicadores — ×1,00 declarado | 100,0 | 20% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/9 indicadores — ×1,00 declarado | 70,0 | 20% ⚠ Parcial | `██████████████░░░░░░` |
 | C Fiscal | 13,0% | 67,9 | ×1,05 — melhorando (+16,8 pontos) | 71,3 | 85% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 59,4 | ×1,05 — melhorando (+26,2 pontos) | 62,3 | 71% | `████████████░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 22,3 | ×1,00 — estável (+1,0 pontos) | 22,3 | 81% | `████░░░░░░░░░░░░░░░░` |

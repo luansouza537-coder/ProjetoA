@@ -1,9 +1,9 @@
-# Singapore — Análise de país (método v7.4)
+# Singapore — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P3 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio (1 veto macro) · Score: 69,1/100 · Fit share: 68% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.5 · Classificação: Intermédio (1 veto macro) · Score: 69,1/100 · Fit share: 68% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 51,9 · máximo 77,0 (informativos)

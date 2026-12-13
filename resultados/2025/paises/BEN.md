@@ -1,9 +1,9 @@
-# Benin — Análise de país (método v7.4)
+# Benin — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio · Score: 42,6/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Intermédio · Score: 42,5/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio
 - Limites extremos: mínimo 35,5 · máximo 53,2 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 66,9 | ×1,05 — melhorando (+5,3 pontos) | 70,2 | 95% | `██████████████░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 57,1 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 57,1 | 48% ⚠ Parcial | `███████████░░░░░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 57,1 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 56,9 | 48% ⚠ Parcial | `███████████░░░░░░░░░` |
 | C Fiscal | 13,0% | 55,0 | ×1,00 — estável (+3,5 pontos) | 55,0 | 75% | `███████████░░░░░░░░░` |
 | D Setor Externo | 16,0% | 25,0 | ×0,95 — deteriorando (-31,9 pontos) | 23,8 | 92% | `█████░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 39,1 | ×1,00 — estável (+0,4 pontos) | 39,1 | 87% | `████████░░░░░░░░░░░░` |

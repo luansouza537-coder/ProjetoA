@@ -449,3 +449,23 @@ def test_v74_alerta_credito_rapido_usa_a_subida_em_5_anos():
     r = analisar({**base, "dados": {"credito_privado": {"valor": 90.0, "valor_5a": 60.0, "tipo": "observado",
                                                          "ano": 2025, "fonte": "BM"}}}, cfg)
     assert r["n_macro"] == 0                                 # alerta: não conta como veto
+
+
+def test_v75_poucos_dados_nao_dao_vantagem():
+    """Uma área com menos de metade dos dados é puxada para 50 (só para baixo) e sem 65% de dados não há Forte."""
+    import pathlib
+    from motor.motor import agregar, classificar, preparar
+    raiz = pathlib.Path(__file__).resolve().parent.parent
+    cfg = carregar_config(raiz / "config" / "v7.5.yaml")
+    assert classificar(90.0, {}, 0, 0, "funcional", cfg, 60.0)[0]["final"] == "Moderado"
+    assert classificar(90.0, {}, 0, 0, "funcional", cfg, 70.0)[0]["final"] == "Forte"
+    base = {"pais": "X", "iso3": "XXX", "regiao": "", "ano_referencia": 2025, "perfis": ["P4"], "grupo_rendimento": "alto",
+            "acesso_mercado": True, "divida_predominante_fx": False, "teste_funcionalidade": {},
+            "eventos": {"conflito": "nenhum", "default": "nenhum"}}
+
+    def bloco_b(inflacao):
+        e = {**base, "dados": {"inflacao_ipc": {"valor": inflacao, "tipo": "observado", "ano": 2025, "fonte": "FMI"}}}
+        return analisar(e, cfg)["central"]["blocos"]["B"]
+    bom, mau = bloco_b(2.0), bloco_b(60.0)
+    assert bom["cobertura"] < 0.5 and 50 < bom["ajustado"] < 100     # puxado para baixo
+    assert mau["ajustado"] < 10                                       # área má: não é puxada para cima

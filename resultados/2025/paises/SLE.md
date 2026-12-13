@@ -1,9 +1,9 @@
-# Sierra Leone — Análise de país (método v7.4)
+# Sierra Leone — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Crítico (2+ vetos) · Score: 38,7/100 · Fit share: 75% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.5 · Classificação: Crítico (2+ vetos) · Score: 38,7/100 · Fit share: 75% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15)
 - Limites extremos: mínimo 32,3 · máximo 49,7 (informativos)

@@ -1,9 +1,9 @@
-# Maldives — Análise de país (método v7.4)
+# Maldives — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio (1 veto macro) · Score: 62,1/100 · Fit share: 75% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Intermédio (1 veto macro) · Score: 62,1/100 · Fit share: 75% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio
 - Limites extremos: mínimo 51,9 · máximo 69,7 (informativos)

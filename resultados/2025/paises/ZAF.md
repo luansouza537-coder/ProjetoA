@@ -1,9 +1,9 @@
-# South Africa — Análise de país (método v7.4)
+# South Africa — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio (1 veto macro) · Score: 65,2/100 · Fit share: 83% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Intermédio (1 veto macro) · Score: 65,2/100 · Fit share: 83% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Intermédio a Moderado
 - Limites extremos: mínimo 58,4 · máximo 68,4 (informativos)

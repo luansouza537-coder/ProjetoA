@@ -1,11 +1,11 @@
-# Macao SAR, China — Análise de país (método v7.4)
+# Macao SAR, China — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 71,1/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 70,8/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Moderado; faixa Moderado a Forte
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 58% < 65%)
 - Limites extremos: mínimo 49,4 · máximo 80,0 (informativos)
 
 ## Scores por bloco
@@ -16,7 +16,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 90,9 | ×1,05 — melhorando (+27,3 pontos) | 95,5 | 74% | `███████████████████░` |
 | C Fiscal | 13,0% | 98,1 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 98,1 | 56% | `████████████████████` |
 | D Setor Externo | 16,0% | 100,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 52% | `████████████████████` |
-| E Trabalho e Social | 16,0% | 96,6 | ×1,00 — série de 5 anos em 5/22 indicadores — ×1,00 declarado | 96,6 | 47% ⚠ Parcial | `███████████████████░` |
+| E Trabalho e Social | 16,0% | 96,6 | ×1,00 — série de 5 anos em 5/22 indicadores — ×1,00 declarado | 94,1 | 47% ⚠ Parcial | `███████████████████░` |
 | F1 Capacidade Estatal | 7,0% | 99,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,6 | 70% | `████████████████████` |
 | F2 Governação e Estado de direito | 7,0% | 91,1 | ×1,00 — estável (-1,9 pontos) | 91,1 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |

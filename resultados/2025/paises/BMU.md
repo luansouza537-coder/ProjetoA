@@ -1,11 +1,11 @@
-# Bermuda — Análise de país (método v7.4)
+# Bermuda — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 65,1/100 · Fit share: 31% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 63,1/100 · Fit share: 31% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F1, F2, G, H)). Cenário central: 65,1. Cenário pessimista: 28,1. Cenário optimista: 85,1.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F1, F2, G, H)). Cenário central: 63,1. Cenário pessimista: 28,1. Cenário optimista: 85,1.
 
 ## Scores por bloco
 
@@ -14,8 +14,8 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F
 | A Atividade e Transformação Produtiva | 9,0% | 45,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 45,5 | 55% | `█████████░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/9 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| D Setor Externo | 16,0% | 72,1 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 72,1 | 18% ⚠ Parcial | `██████████████░░░░░░` |
-| E Trabalho e Social | 16,0% | 80,5 | ×1,00 — série de 5 anos em 2/22 indicadores — ×1,00 declarado | 80,5 | 37% ⚠ Parcial | `████████████████░░░░` |
+| D Setor Externo | 16,0% | 72,1 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 58,1 | 18% ⚠ Parcial | `████████████░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 80,5 | ×1,00 — série de 5 anos em 2/22 indicadores — ×1,00 declarado | 72,4 | 37% ⚠ Parcial | `██████████████░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 90,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,3 | 50% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 90,4 | ×1,00 — estável (+3,4 pontos) | 90,4 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 18,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 18,2 | 85% | `████░░░░░░░░░░░░░░░░` |

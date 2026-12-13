@@ -1,22 +1,22 @@
-# Turks and Caicos Islands — Análise de país (método v7.4)
+# Turks and Caicos Islands — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 65,3/100 · Fit share: 21% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 64,3/100 · Fit share: 21% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 65,3. Cenário pessimista: 21,0. Cenário optimista: 88,9.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 64,3. Cenário pessimista: 21,0. Cenário optimista: 88,9.
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
-| A Atividade e Transformação Produtiva | 9,0% | 64,7 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 64,7 | 35% ⚠ Parcial | `█████████████░░░░░░░` |
+| A Atividade e Transformação Produtiva | 9,0% | 64,7 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 60,3 | 35% ⚠ Parcial | `████████████░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/10 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| E Trabalho e Social | 16,0% | 60,9 | ×1,00 — série de 5 anos em 3/22 indicadores — ×1,00 declarado | 60,9 | 47% ⚠ Parcial | `████████████░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 66,7 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 66,7 | 30% ⚠ Parcial | `█████████████░░░░░░░` |
+| E Trabalho e Social | 16,0% | 60,9 | ×1,00 — série de 5 anos em 3/22 indicadores — ×1,00 declarado | 60,2 | 47% ⚠ Parcial | `████████████░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 66,7 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 60,0 | 30% ⚠ Parcial | `████████████░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | — | ×1,00 — série de 5 anos em 0/5 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | G Demografia e Migração | 10,0% | 36,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 36,7 | 85% | `███████░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 90,8 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 90,8 | 90% | `██████████████████░░` |

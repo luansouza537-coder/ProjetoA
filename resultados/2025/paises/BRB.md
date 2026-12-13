@@ -1,11 +1,11 @@
-# Barbados — Análise de país (método v7.4)
+# Barbados — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 73,9/100 · Fit share: 61% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.5 · Classificação: Moderado · Score: 73,0/100 · Fit share: 61% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Moderado; faixa Moderado a Forte
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 61% < 65%)
 - Limites extremos: mínimo 50,6 · máximo 82,3 (informativos)
 
 ## Scores por bloco
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 76,7 | ×1,05 — melhorando (+48,0 pontos) | 80,6 | 75% | `████████████████░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 100,0 | 29% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 79,0 | 29% ⚠ Parcial | `████████████████░░░░` |
 | C Fiscal | 13,0% | 62,0 | ×0,95 — deteriorando (-7,2 pontos) | 58,9 | 83% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 30,8 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 30,8 | 28% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 71,7 | ×1,05 — melhorando (+5,8 pontos) | 75,3 | 78% | `███████████████░░░░░` |

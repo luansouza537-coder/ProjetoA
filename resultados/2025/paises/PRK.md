@@ -1,11 +1,11 @@
-# Korea, Dem. People's Rep. — Análise de país (método v7.4)
+# Korea, Dem. People's Rep. — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 31,4/100 · Fit share: 36% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 30,0/100 · Fit share: 36% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 31,4. Cenário pessimista: 13,1. Cenário optimista: 71,6.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 30,0. Cenário pessimista: 13,1. Cenário optimista: 71,6.
 
 ## Scores por bloco
 
@@ -14,7 +14,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F
 | A Atividade e Transformação Produtiva | 9,0% | 0,0 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 0,0 | 15% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/9 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 1/11 indicadores — ×1,00 declarado | 100,0 | 9% ⚠ Parcial | `████████████████████` |
+| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 1/11 indicadores — ×1,00 declarado | 58,6 | 9% ⚠ Parcial | `████████████░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 53,2 | ×1,00 — série de 5 anos em 8/22 indicadores — ×1,00 declarado | 53,2 | 61% | `███████████░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 20,6 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 20,6 | 40% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 6,0 | ×1,00 — estável (+2,3 pontos) | 6,0 | 100% | `█░░░░░░░░░░░░░░░░░░░` |

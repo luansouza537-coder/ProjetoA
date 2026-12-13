@@ -1,22 +1,22 @@
-# Naoero — Análise de país (método v7.4)
+# Naoero — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 65,0/100 · Fit share: 47% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 62,6/100 · Fit share: 47% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 65,0. Cenário pessimista: 37,1. Cenário optimista: 80,9.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 62,6. Cenário pessimista: 37,1. Cenário optimista: 80,9.
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
-| A Atividade e Transformação Produtiva | 9,0% | 60,5 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 60,5 | 40% ⚠ Parcial | `████████████░░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 78,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 78,0 | 33% ⚠ Parcial | `████████████████░░░░` |
-| C Fiscal | 13,0% | 100,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 100,0 | 44% ⚠ Parcial | `████████████████████` |
-| D Setor Externo | 16,0% | 85,2 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 85,2 | 34% ⚠ Parcial | `█████████████████░░░` |
+| A Atividade e Transformação Produtiva | 9,0% | 60,5 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 58,4 | 40% ⚠ Parcial | `████████████░░░░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 78,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 68,7 | 33% ⚠ Parcial | `██████████████░░░░░░` |
+| C Fiscal | 13,0% | 100,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 94,4 | 44% ⚠ Parcial | `███████████████████░` |
+| D Setor Externo | 16,0% | 85,2 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 73,8 | 34% ⚠ Parcial | `███████████████░░░░░` |
 | E Trabalho e Social | 16,0% | 59,9 | ×1,00 — série de 5 anos em 4/22 indicadores — ×1,00 declarado | 59,9 | 58% | `████████████░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 64,6 | ×1,00 — estável (+2,2 pontos) | 64,6 | 45% ⚠ Parcial | `█████████████░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 64,6 | ×1,00 — estável (+2,2 pontos) | 63,1 | 45% ⚠ Parcial | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 54,5 | ×1,00 — estável (+1,0 pontos) | 54,5 | 90% | `███████████░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 61,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 61,4 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 47,2 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 47,2 | 90% | `█████████░░░░░░░░░░░` |

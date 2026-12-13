@@ -26,7 +26,7 @@ from .montar import calcular_finais, montar_ano
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CACHE = RAIZ / "cache"
-CONFIG_PADRAO = "v7.4.yaml"          # versão oficial do método usada por omissão
+CONFIG_PADRAO = "v7.5.yaml"          # versão oficial do método usada por omissão
 
 
 def carregar_fontes() -> dict:
@@ -54,7 +54,8 @@ def _carregar(forcar=False):
 
 def _linha_resumo(meta, entrada, r, cfg):
     if r["score"] is not None and not (r["motivo_condicional"] and "dados insuficientes" in r["motivo_condicional"]):
-        prov = classificar(r["score"], r["central"]["blocos"], r["n_macro"], 0, "funcional", cfg)[0]["final"]
+        prov = classificar(r["score"], r["central"]["blocos"], r["n_macro"], 0, "funcional", cfg,
+                               r["fit_share"])[0]["final"]
     else:
         prov = "Indeterminada — dados insuficientes"
     if r["classificacao"]:   # Estado por declarar com veto existencial: «funcional / não funcional»

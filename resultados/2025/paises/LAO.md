@@ -1,9 +1,9 @@
-# Lao PDR — Análise de país (método v7.4)
+# Lao PDR — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Frágil (1 veto macro) · Score: 50,8/100 · Fit share: 73% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Frágil (1 veto macro) · Score: 50,5/100 · Fit share: 73% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 40,4 · máximo 62,0 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 59,6 | ×1,05 — melhorando (+30,6 pontos) | 62,6 | 75% | `█████████████░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 73,0 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 73,0 | 40% ⚠ Parcial | `███████████████░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 73,0 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 68,4 | 40% ⚠ Parcial | `██████████████░░░░░░` |
 | C Fiscal | 13,0% | 56,7 | ×1,05 — melhorando (+26,1 pontos) | 59,6 | 75% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 71,8 | ×1,00 — estável (+4,0 pontos) | 71,8 | 87% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 37,7 | ×1,00 — estável (+3,9 pontos) | 37,7 | 87% | `████████░░░░░░░░░░░░` |

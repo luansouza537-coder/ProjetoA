@@ -1,9 +1,9 @@
-# Russian Federation — Análise de país (método v7.4)
+# Russian Federation — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Crítico (2+ vetos) · Score: 56,0/100 · Fit share: 78% · Vetos: 0 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.5 · Classificação: Crítico (2+ vetos) · Score: 56,0/100 · Fit share: 78% · Vetos: 0 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 47,6 · máximo 63,0 (informativos)

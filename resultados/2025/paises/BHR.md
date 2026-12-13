@@ -1,9 +1,9 @@
-# Bahrain — Análise de país (método v7.4)
+# Bahrain — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Crítico (2+ vetos) · Score: 60,6/100 · Fit share: 67% · Vetos: 2 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.5 · Classificação: Crítico (2+ vetos) · Score: 59,6/100 · Fit share: 67% · Vetos: 2 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 45,8 · máximo 71,1 (informativos)
@@ -13,9 +13,9 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 97,4 | ×1,05 — melhorando (+61,2 pontos) | 100,0 | 95% | `████████████████████` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 100,0 | 30% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 80,0 | 30% ⚠ Parcial | `████████████████░░░░` |
 | C Fiscal | 13,0% | 11,9 | ×0,95 — deteriorando (-5,6 pontos) | 11,3 | 94% | `██░░░░░░░░░░░░░░░░░░` |
-| D Setor Externo | 16,0% | 69,8 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 69,8 | 46% ⚠ Parcial | `██████████████░░░░░░` |
+| D Setor Externo | 16,0% | 69,8 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 68,3 | 46% ⚠ Parcial | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 84,5 | ×1,00 — estável (+3,2 pontos) | 84,5 | 75% | `█████████████████░░░` |
 | F1 Capacidade Estatal | 7,0% | 88,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 88,6 | 70% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 51,3 | ×1,05 — melhorando (+16,5 pontos) | 53,8 | 100% | `███████████░░░░░░░░░` |

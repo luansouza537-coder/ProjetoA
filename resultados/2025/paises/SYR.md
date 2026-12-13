@@ -1,20 +1,20 @@
-# Syrian Arab Republic — Análise de país (método v7.4)
+# Syrian Arab Republic — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 32,8/100 · Fit share: 39% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 32,0/100 · Fit share: 39% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 32,8. Cenário pessimista: 15,5. Cenário optimista: 70,8.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 32,0. Cenário pessimista: 15,5. Cenário optimista: 70,8.
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
-| A Atividade e Transformação Produtiva | 9,0% | 79,0 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 79,0 | 15% ⚠ Parcial | `████████████████░░░░` |
+| A Atividade e Transformação Produtiva | 9,0% | 79,0 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 58,7 | 15% ⚠ Parcial | `████████████░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/9 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| D Setor Externo | 16,0% | 54,2 | ×1,00 — série de 5 anos em 2/11 indicadores — ×1,00 declarado | 54,2 | 17% ⚠ Parcial | `███████████░░░░░░░░░` |
+| D Setor Externo | 16,0% | 54,2 | ×1,00 — série de 5 anos em 2/11 indicadores — ×1,00 declarado | 51,4 | 17% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 30,5 | ×1,00 — estável (+2,6 pontos) | 30,5 | 72% | `██████░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 28,8 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 28,8 | 40% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |

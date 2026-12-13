@@ -1,9 +1,9 @@
-# United Arab Emirates — Análise de país (método v7.4)
+# United Arab Emirates — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 70,0/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.5 · Classificação: Moderado · Score: 69,5/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 54,1 · máximo 76,8 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 89,2 | ×1,05 — melhorando (+69,0 pontos) | 93,6 | 75% | `███████████████████░` |
-| B Preços, Moeda e Financeiro | 10,0% | 99,0 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 99,0 | 41% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 99,0 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 90,2 | 41% ⚠ Parcial | `██████████████████░░` |
 | C Fiscal | 13,0% | 88,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 88,2 | 94% | `██████████████████░░` |
 | D Setor Externo | 16,0% | 67,3 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 67,3 | 63% | `█████████████░░░░░░░` |
 | E Trabalho e Social | 16,0% | 88,9 | ×0,95 — deteriorando (-7,3 pontos) | 84,5 | 80% | `█████████████████░░░` |

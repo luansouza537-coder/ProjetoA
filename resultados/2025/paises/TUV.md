@@ -1,23 +1,23 @@
-# Tuvalu — Análise de país (método v7.4)
+# Tuvalu — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 69,1/100 · Fit share: 50% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.5 · Classificação: Moderado · Score: 66,2/100 · Fit share: 50% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Forte
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 50% < 65%)
 - Limites extremos: mínimo 41,4 · máximo 82,4 (informativos)
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
-| A Atividade e Transformação Produtiva | 9,0% | 79,1 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 79,1 | 40% ⚠ Parcial | `████████████████░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 100,0 | 33% ⚠ Parcial | `████████████████████` |
+| A Atividade e Transformação Produtiva | 9,0% | 79,1 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 73,3 | 40% ⚠ Parcial | `███████████████░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 1/6 indicadores — ×1,00 declarado | 83,3 | 33% ⚠ Parcial | `█████████████████░░░` |
 | C Fiscal | 13,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 75% | `████████████████████` |
-| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 2/10 indicadores — ×1,00 declarado | 100,0 | 19% ⚠ Parcial | `████████████████████` |
+| D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 2/10 indicadores — ×1,00 declarado | 68,8 | 19% ⚠ Parcial | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 53,1 | ×1,00 — série de 5 anos em 7/22 indicadores — ×1,00 declarado | 53,1 | 68% | `███████████░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 53,0 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 53,0 | 40% ⚠ Parcial | `███████████░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 53,0 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 52,4 | 40% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 76,2 | ×1,05 — melhorando (+11,7 pontos) | 80,0 | 90% | `████████████████░░░░` |
 | G Demografia e Migração | 10,0% | 54,3 | ×1,05 — melhorando (+5,0 pontos) | 57,1 | 85% | `███████████░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 43,4 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 43,4 | 90% | `█████████░░░░░░░░░░░` |

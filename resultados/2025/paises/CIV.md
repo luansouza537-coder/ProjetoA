@@ -1,9 +1,9 @@
-# Cote d'Ivoire — Análise de país (método v7.4)
+# Cote d'Ivoire — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Intermédio · Score: 51,9/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Intermédio · Score: 51,9/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Intermédio a Moderado
 - Limites extremos: mínimo 43,9 · máximo 60,7 (informativos)
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 63,8 | ×1,05 — melhorando (+34,4 pontos) | 67,0 | 95% | `█████████████░░░░░░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 62,9 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 62,9 | 48% ⚠ Parcial | `█████████████░░░░░░░` |
+| B Preços, Moeda e Financeiro | 10,0% | 62,9 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 62,4 | 48% ⚠ Parcial | `████████████░░░░░░░░` |
 | C Fiscal | 13,0% | 50,4 | ×1,00 — estável (+3,0 pontos) | 50,4 | 85% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 77,2 | ×1,05 — melhorando (+22,4 pontos) | 81,0 | 92% | `████████████████░░░░` |
 | E Trabalho e Social | 16,0% | 41,1 | ×1,05 — melhorando (+10,4 pontos) | 43,2 | 87% | `█████████░░░░░░░░░░░` |

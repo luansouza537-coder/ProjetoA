@@ -1,0 +1,13 @@
+# v7.5 — países com poucos dados deixam de parecer melhores do que são. Ver docs/alteracoes_v7.5.md.
+herda: v7.4.yaml
+versao: "7.5"
+
+# 1. Uma área com menos de metade dos dados (cobertura < 0,5) é puxada para 50 em proporção ao que falta:
+#    nota = 50 + (nota − 50) × cobertura / 0,5. Antes, uma única inflação baixa dava 100 a «Preços, moeda e bancos».
+#    Só para baixo: uma área má com poucos dados não sobe (a falta de dados nunca dá vantagem).
+encolher_blocos: {ativo: true, cobertura: 0.5, alvo: 50}
+
+# 2. Sem dados para pelo menos 65% do que o método avalia («dados disponíveis: boa» no site), a classe não passa de
+#    Moderado: não se pode concluir que um país é Forte sem ver as suas fraquezas.
+teto_dados:
+  - {fit_share_min: 65, teto: Moderado}

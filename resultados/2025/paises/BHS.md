@@ -1,11 +1,11 @@
-# Bahamas, The — Análise de país (método v7.4)
+# Bahamas, The — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Moderado · Score: 64,2/100 · Fit share: 64% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.5 · Classificação: Moderado · Score: 63,7/100 · Fit share: 64% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Forte
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 64% < 65%)
 - Limites extremos: mínimo 47,3 · máximo 73,0 (informativos)
 
 ## Scores por bloco
@@ -13,7 +13,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 87,3 | ×1,05 — melhorando (+35,2 pontos) | 91,7 | 95% | `██████████████████░░` |
-| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 100,0 | 40% ⚠ Parcial | `████████████████████` |
+| B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 90,0 | 40% ⚠ Parcial | `██████████████████░░` |
 | C Fiscal | 13,0% | 44,1 | ×1,05 — melhorando (+19,8 pontos) | 46,3 | 83% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 32,5 | ×0,95 — deteriorando (-14,0 pontos) | 30,9 | 60% | `██████░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 65,9 | ×1,05 — melhorando (+9,8 pontos) | 69,2 | 71% | `██████████████░░░░░░` |

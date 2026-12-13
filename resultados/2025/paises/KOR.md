@@ -1,9 +1,9 @@
-# Korea, Rep. — Análise de país (método v7.4)
+# Korea, Rep. — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Forte · Score: 77,0/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.5 · Classificação: Forte · Score: 77,0/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
 - Limites extremos: mínimo 64,8 · máximo 80,3 (informativos)

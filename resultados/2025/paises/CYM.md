@@ -1,21 +1,21 @@
-# Cayman Islands — Análise de país (método v7.4)
+# Cayman Islands — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 74,2/100 · Fit share: 31% · Vetos: 1 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 72,8/100 · Fit share: 31% · Vetos: 1 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F1, F2, G, H)). Cenário central: 74,2. Cenário pessimista: 30,8. Cenário optimista: 88,8.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F1, F2, G, H)). Cenário central: 72,8. Cenário pessimista: 30,8. Cenário optimista: 88,8.
 
 ## Scores por bloco
 
 | Bloco | Peso | Score bruto | Trajetória | Score ajustado | Cobertura | |
 |---|---|---|---|---|---|---|
-| A Atividade e Transformação Produtiva | 9,0% | 62,2 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 62,2 | 35% ⚠ Parcial | `████████████░░░░░░░░` |
+| A Atividade e Transformação Produtiva | 9,0% | 62,2 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 58,5 | 35% ⚠ Parcial | `████████████░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/9 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | 25,1 | ×1,00 — série de 5 anos em 2/11 indicadores — ×1,00 declarado | 25,1 | 28% ⚠ Parcial | `█████░░░░░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 75,9 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 75,9 | 33% ⚠ Parcial | `███████████████░░░░░` |
+| E Trabalho e Social | 16,0% | 75,9 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 66,9 | 33% ⚠ Parcial | `█████████████░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 92,8 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 92,8 | 50% | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 92,3 | ×1,00 — estável (-0,5 pontos) | 92,3 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 56,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 56,9 | 85% | `███████████░░░░░░░░░` |

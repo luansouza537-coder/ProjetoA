@@ -1,11 +1,11 @@
-# Gibraltar — Análise de país (método v7.4)
+# Gibraltar — Análise de país (método v7.5)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 82,9/100 · Fit share: 14% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 77,9/100 · Fit share: 14% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
-Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 82,9. Cenário pessimista: 21,8. Cenário optimista: 95,5.
+Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 77,9. Cenário pessimista: 21,8. Cenário optimista: 95,5.
 
 ## Scores por bloco
 
@@ -15,8 +15,8 @@ Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (b
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/9 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/11 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| E Trabalho e Social | 16,0% | 99,9 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 99,9 | 33% ⚠ Parcial | `████████████████████` |
-| F1 Capacidade Estatal | 7,0% | 96,6 | ×1,00 — série de 5 anos em 4/11 indicadores — ×1,00 declarado | 96,6 | 25% ⚠ Parcial | `███████████████████░` |
+| E Trabalho e Social | 16,0% | 99,9 | ×1,00 — série de 5 anos em 1/22 indicadores — ×1,00 declarado | 82,6 | 33% ⚠ Parcial | `█████████████████░░░` |
+| F1 Capacidade Estatal | 7,0% | 96,6 | ×1,00 — série de 5 anos em 4/11 indicadores — ×1,00 declarado | 73,4 | 25% ⚠ Parcial | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | — | ×1,00 — série de 5 anos em 0/5 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 91,3 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 91,3 | 90% | `██████████████████░░` |
