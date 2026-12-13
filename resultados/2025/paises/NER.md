@@ -3,10 +3,10 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Intermédio · Score: 47,4/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v8.0 · Classificação: Intermédio · Score: 47,4/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 35)
-- Limites extremos: mínimo 39,8 · máximo 57,6 (informativos)
+- Limites extremos (todos os dados em falta no pior e no melhor valor possível): mínimo 39,8 · máximo 57,6 (informativos)
 
 ## Scores por bloco
 

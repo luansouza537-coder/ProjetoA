@@ -2,7 +2,7 @@
 
 Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultado provisório:**
 
-**Distribuição:** Forte 32 · Moderado 80 · Intermédio 41 · Frágil 19 · Crítico 17 (com duas saídas conta a pior)
+**Distribuição:** Forte 32 · Moderado 81 · Intermédio 40 · Frágil 19 · Crítico 17 (com duas saídas conta a pior)
 
 - Só entram os indicadores automáticos; os restantes contam como Excluídos e baixam o fit share.
 - **Classe** = classe final após a escada de vetos. Conflito armado (UCDP/PRIO) e default soberano (BoC–BoE) vêm da base de eventos (`python -m pipeline eventos`); correções manuais em `dados/eventos.yaml`.
@@ -25,7 +25,7 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 | 12 | [Estonia](paises/EST.md) | 81,4 | Forte | 82% |  |  |
 | 13 | [Germany](paises/DEU.md) | 80,5 | Forte | 81% |  |  |
 | 14 | [Iceland](paises/ISL.md) | 80,2 | Forte | 78% |  |  |
-| 15 | [Israel](paises/ISR.md) | 80,0 | Moderado / Intermédio | 79% | Conflito armado ativo | Dívida pública/PIB acima do limiar e crescente |
+| 15 | [Israel](paises/ISR.md) | 80,0 | Moderado | 79% | Conflito armado ativo | Dívida pública/PIB acima do limiar e crescente |
 | 16 | [Netherlands](paises/NLD.md) | 79,8 | Forte | 81% |  |  |
 | 17 | [Portugal](paises/PRT.md) | 79,2 | Forte | 82% |  | Dívida pública/PIB acima do limiar e crescente |
 | 18 | [Spain](paises/ESP.md) | 78,8 | Forte | 82% |  | Dívida pública/PIB acima do limiar e crescente |

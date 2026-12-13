@@ -34,7 +34,7 @@ def _linha_saida(r, i=0):
     conf = r["confianca"][i] if r["confianca"] else "—"
     return (f"**Método: v{r['versao']} · Classificação: {cls} · Score: {n(r['score'])}/100 · "
             f"Fit share: {n(r['fit_share'], 0)}% · Vetos: {r['n_macro']} macro + {r['n_exist']} existencial · "
-            f"Incerteza: {w} · Confiança: {conf}**")
+            f"Incerteza pela cobertura dos dados (regra do método): {w} · Confiança: {conf}**")
 
 
 def gerar_markdown(r: dict, cfg: dict) -> str:
@@ -69,8 +69,8 @@ def gerar_markdown(r: dict, cfg: dict) -> str:
     else:
         for (a, b), c in zip(r["faixa"], r["classificacao"]):
             p(f"- Classe central: {c['final']}; faixa {a} a {b}" + (f" — {c['teto']}" if c["teto"] else ""))
-        p(f"- Limites extremos: mínimo {n(r['score_min'])} · máximo {n(r['score_max'])} "
-          f"(informativos{'; obrigatórios porque o fit share < 50%' if r['fit_share'] < 50 else ''})\n")
+        p(f"- Limites extremos (todos os dados em falta no pior e no melhor valor possível): mínimo {n(r['score_min'])} "
+          f"· máximo {n(r['score_max'])} (informativos{'; obrigatórios porque o fit share < 50%' if r['fit_share'] < 50 else ''})\n")
 
     if "monte_carlo" in r:
         mc = r["monte_carlo"]

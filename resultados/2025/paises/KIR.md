@@ -3,10 +3,10 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 55,7/100 · Fit share: 60% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado · Score: 55,7/100 · Fit share: 60% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 60% < 65%)
-- Limites extremos: mínimo 38,1 · máximo 71,3 (informativos)
+- Limites extremos (todos os dados em falta no pior e no melhor valor possível): mínimo 38,1 · máximo 71,3 (informativos)
 
 ## Scores por bloco
 

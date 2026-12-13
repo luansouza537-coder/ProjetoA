@@ -5,12 +5,12 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v8.0 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 43,2/100 · Fit share: 84% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
-- Não funcional: **Método: v8.0 · Classificação: Frágil (Estado não funcional) · Score: 43,2/100 · Fit share: 84% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+- Funcional: **Método: v8.0 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 43,2/100 · Fit share: 84% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
+- Não funcional: **Método: v8.0 · Classificação: Frágil (Estado não funcional) · Score: 43,2/100 · Fit share: 84% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 38,5 · máximo 49,8 (informativos)
+- Limites extremos (todos os dados em falta no pior e no melhor valor possível): mínimo 38,5 · máximo 49,8 (informativos)
 
 ## Scores por bloco
 

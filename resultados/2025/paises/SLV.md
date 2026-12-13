@@ -3,10 +3,10 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Intermédio (1 veto macro) · Score: 55,2/100 · Fit share: 85% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Intermédio (1 veto macro) · Score: 55,2/100 · Fit share: 85% · Vetos: 1 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 49,5 · máximo 59,8 (informativos)
+- Limites extremos (todos os dados em falta no pior e no melhor valor possível): mínimo 49,5 · máximo 59,8 (informativos)
 
 ## Scores por bloco
 

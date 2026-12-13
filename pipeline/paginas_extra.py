@@ -201,11 +201,11 @@ def pagina_revisao(filas: list[tuple[int, list[dict], list[str]]], nomes) -> str
             fonte, url = FONTE_EVENTO[c["indicador"]]
             linhas.append(f'<tr><th scope="row"><a href="paises/{c["pais"]}.html">'
                           f'{html.escape(nomes.get(c["pais"], c["pais"]))}</a> ({c["pais"]})</th>'
-                          f'<td>{c["indicador"]}</td><td><code>{html.escape(str(c.get("valor", "")))}</code></td>'
+                          f'<td>{c["indicador"]}</td><td><code>{html.escape(str(c.get("valor") or "por decidir"))}</code></td>'
                           f'<td class="menor">{html.escape(c["detalhe"])}</td>'
                           f'<td class="menor"><a href="{url}" rel="noopener">{fonte}</a></td></tr>')
             nota = "nota_default" if c["indicador"] == "default" else "nota_conflito"
-            yaml_txt.append(f'{c["pais"]}:\n  {ano}: {{{c["indicador"]}: {c.get("valor", "")}, '
+            yaml_txt.append(f'{c["pais"]}:\n  {ano}: {{{c["indicador"]}: {c.get("valor") or "atrasados | nenhum"}, '
                             f'{nota}: "confirmado: …"}}')
         partes.append('<div class="tabela"><table class="cmp"><thead><tr><th>País</th><th>Evento</th><th>Valor atual</th>'
                       '<th>De onde vem</th><th>Verificar em</th></tr></thead><tbody>' + "".join(linhas)
@@ -213,7 +213,8 @@ def pagina_revisao(filas: list[tuple[int, list[dict], list[str]]], nomes) -> str
         partes.append('<details class="tecnico"><summary>Modelo para copiar para dados/eventos.yaml</summary>'
                       f'<pre><code>{html.escape(chr(10).join(yaml_txt))}</code></pre></details>')
     corpo = ('<section class="faixa secao"><h1>Fila de revisão</h1><p class="lead">Página de trabalho do analista. '
-             "Eventos que o sistema herdou da última edição da fonte e que ainda não foram confirmados à mão. "
+             "Eventos que o sistema herdou da última edição da fonte e que ainda não foram confirmados à mão, e atrasos "
+             "a credores oficiais que a regra automática não trata como incumprimento («por decidir»). "
              "Para cada um: verificar na fonte, declarar em <code>dados/eventos.yaml</code> com uma nota «confirmado:» "
              "ou «revisto:», e voltar a correr o pipeline.</p>"
              '<p class="menor">As anomalias nos dados (valores impossíveis, quebras de série, fontes contraditórias) '

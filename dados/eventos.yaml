@@ -52,3 +52,13 @@ CUB:
 MWI:
   2025: {default: default, nota_default: "confirmado: reestruturação com credores comerciais ainda por concluir"}
 # Por confirmar (aparecem no site como «estado de 2024, ainda não confirmado»): COG, DMA, MOZ, SLE.
+
+# Teste de funcionalidade do Estado (5.2) para países em guerra cuja classe dependia dele (revisão de dez. 2026).
+ISR:
+  2025:
+    teste_funcionalidade:
+      financiamento_externo: cumprido     # rating A (S&P, Moody's, Fitch) e emissões regulares
+      reservas_3_meses: cumprido          # reservas de mais de 200 mil milhões de dólares (Banco de Israel)
+      banco_central_independente: cumprido
+      instituicoes_eleitorais: cumprido   # eleições regulares; V-Dem e Freedom House
+      servicos_publicos: cumprido         # serviços públicos em todo o território do Estado

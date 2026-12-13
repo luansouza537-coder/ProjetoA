@@ -3,14 +3,10 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-Estado indeterminado — reportam-se os dois resultados (4.9):
-
-- Funcional: **Método: v8.0 · Classificação: Moderado (alerta geopolítico (Estado funcional)) · Score: 80,0/100 · Fit share: 79% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
-- Não funcional: **Método: v8.0 · Classificação: Intermédio (Estado não funcional) · Score: 80,0/100 · Fit share: 79% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v8.0 · Classificação: Moderado (alerta geopolítico (Estado funcional)) · Score: 80,0/100 · Fit share: 79% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
-- Classe central: Intermédio; faixa Frágil a Intermédio
-- Limites extremos: mínimo 67,7 · máximo 83,0 (informativos)
+- Limites extremos (todos os dados em falta no pior e no melhor valor possível): mínimo 67,7 · máximo 83,0 (informativos)
 
 ## Scores por bloco
 
@@ -42,7 +38,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | 3,5 | 10,0 | Não |  |  |
 | Crédito a subir depressa: > 20 p.p. do PIB em 5 anos | alerta | 4,5 | 20,0 | Não |  |  |
 
-Teste de funcionalidade do Estado (5.2): **indeterminado**
+Teste de funcionalidade do Estado (5.2): **funcional**
 
 ## Folha de cálculo por bloco (Passo 3)
 

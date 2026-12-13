@@ -3,7 +3,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 32,9/100 · Fit share: 61% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 32,9/100 · Fit share: 61% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 32,9. Cenário pessimista: 23,1. Cenário optimista: 55,7.
 

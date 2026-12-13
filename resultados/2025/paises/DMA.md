@@ -3,10 +3,10 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 51,1/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v8.0 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 51,1/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio
-- Limites extremos: mínimo 39,1 · máximo 62,4 (informativos)
+- Limites extremos (todos os dados em falta no pior e no melhor valor possível): mínimo 39,1 · máximo 62,4 (informativos)
 
 ## Scores por bloco
 

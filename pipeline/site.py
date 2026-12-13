@@ -258,6 +258,12 @@ FAQ = [
     ("Posso usar isto para investir?",
      "Serve para perceber e comparar países, não é aconselhamento de investimento. Os resultados são automáticos "
      "e alguns indicadores do método ainda não estão incluídos."),
+    ("Porque é que a Chéquia ou a Lituânia aparecem à frente da Noruega ou da Suíça?",
+     "Porque a nota mede solidez, não riqueza. Um país de rendimento médio-alto com inflação baixa, contas do Estado "
+     "e com o exterior equilibradas e instituições sólidas pode ficar à frente de um país mais rico que, nesse ano, "
+     "cresceu pouco ou depende de um só produto. A ficha de cada país mostra área a área onde ganha e onde perde. E no "
+     "topo as diferenças são pequenas: a nota de um país muda em média cerca de 3 pontos de um ano para o outro, por isso "
+     "quatro ou cinco lugares no topo valem pouco."),
     ("Porque é que um país rico pode não ser «Forte»?",
      "Porque a nota não mede só dinheiro. Um país muito rico pode ter contas públicas e reservas excelentes e, mesmo "
      "assim, não ter eleições livres, imprensa livre ou direitos políticos. Esses países ficam no máximo em "
@@ -267,7 +273,9 @@ FAQ = [
     ("De quando são os dados?",
      "Usamos o dado mais recente de cada indicador, desde que não seja antigo demais (2 anos para os dados "
      "económicos, 3 a 6 para os índices e inquéritos; os mais antigos ficam de fora). Na ficha de cada país, em "
-     "«Ver detalhes técnicos», está o ano e a fonte de cada número."),
+     "«Ver detalhes técnicos», está o ano e a fonte de cada número. O site é recalculado todos os meses com o que as "
+     "fontes publicaram entretanto, mas a maioria publica uma vez por ano: uma atualização mensal muitas vezes não muda "
+     "nada, e a data no fim de cada página é a do último cálculo, não a dos dados."),
 ]
 
 
@@ -350,7 +358,8 @@ def pagina(titulo: str, corpo: str, raiz: str = "", ativo: str = "", descricao: 
 </main>
 <footer class="rodape"><div class="faixa">
 <p><strong>{NOME_SITE}</strong> — um retrato de cada país com dados públicos. Resultados automáticos e provisórios;
-não é aconselhamento de investimento.</p>
+não é aconselhamento de investimento. Última atualização do site: {ATUALIZADO[0]} (a maioria dos dados é anual:
+cada ficha diz o ano de cada número).</p>
 <p><a href="{raiz}metodo.html">Como funciona</a> · <a href="{raiz}validacao.html">O método é fiável?</a> ·
 <a href="{raiz}mudou.html">O que mudou</a> · <a href="{raiz}explorar.html#descargas">Descarregar os dados</a> ·
 Dados: Banco Mundial, FMI, OMS, OIT, UCDP (Uppsala), Bank of Canada / Bank of England e Our World in Data.</p>
@@ -522,13 +531,24 @@ def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
         f'<tr><td>{selo(c)}</td><td class="num">{lo}–{hi}</td><td>{CLASSE_TXT[c]}</td>'
         f'<td class="num"><a href="explorar.html?classe={c}">{contagem[c]}</a></td></tr>' for c, lo, hi in limites)
 
+    crit = [l for l in ok if l["base"] == "Crítico"]
+    n_alerta = sum(1 for l in crit if classe_da_nota(float(l["score"])) != "Crítico")
+    por_alertas = (f"A coluna «Nota» é a regra geral. Dos {len(crit)} países Críticos, {n_alerta} estão nesta classe por "
+                   f"causa de alertas graves e não da nota (por exemplo {html.escape(ex['nome_pt'])}, com nota "
+                   f"{_n(float(ex['score']), 0)}). Cada ficha explica porquê."
+                   if crit and n_alerta and (ex := max(crit, key=lambda l: float(l["score"]))) else "")
+
     def lista(ls):
-        return "".join(f'<li><a href="paises/{l["iso3"]}.html"><span>{html.escape(l["nome_pt"])}</span>'
+        return "".join(f'<li><a href="paises/{l["iso3"]}.html"><span>{html.escape(l["nome_pt"])}'
+                       f'{" *" if l["dados_limitados"] else ""}</span>'
                        f'<span class="nota-peq">{_n(l["score"], 0)}</span></a></li>' for l in ls)
     bons = [l for l in ok if not l["dados_limitados"]]
+    piores = sorted(ok, key=lambda l: float(l["score"]))[:5]
     destaques = (f'<div class="destaques"><div><h3>Notas mais altas</h3><ol class="lista-paises">{lista(bons[:5])}</ol></div>'
-                 f'<div><h3>Notas mais baixas</h3><ol class="lista-paises">{lista(bons[-5:][::-1])}</ol></div></div>'
-                 f'<p class="menor" style="margin-top:16px">Só países com dados para pelo menos {FIT_SHARE_BOM}% do que o método avalia.</p>')
+                 f'<div><h3>Notas mais baixas</h3><ol class="lista-paises">{lista(piores)}</ol></div></div>'
+                 f'<p class="menor" style="margin-top:16px">Nas notas mais altas só entram países com dados para pelo menos '
+                 f'{FIT_SHARE_BOM}% do que o método avalia. Nas mais baixas entram todos, porque os países em guerra têm '
+                 f'muitas vezes menos dados; * = dados limitados, nota a ler com cautela.</p>')
     por_area = "".join(f'<a class="chip" href="explorar.html?ordem={b}">{AREAS[b][0]}</a>' for b in AREAS)
     faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in FAQ)
     nomes = json.dumps(sorted([[l["nome_pt"], l["iso3"]] for l in linhas]), ensure_ascii=False)
@@ -646,6 +666,7 @@ de Moderado sem liberdades e justiça mínimas, ou com dados para menos de 65% d
 <div class="escala-rot" aria-hidden="true">{escala_rot}</div>
 <div class="tabela"><table class="classes-tab"><thead><tr><th>Classe</th><th class="num">Nota</th><th>O que quer dizer</th>
 <th class="num">Países</th></tr></thead><tbody>{classes}</tbody></table></div>
+<p class="menor">{por_alertas}</p>
 </section>
 
 <section class="faixa">
@@ -685,18 +706,23 @@ def leituras(r: dict) -> dict[str, float | None]:
     return out
 
 
-def leituras_html(lt: dict) -> str:
+def leituras_html(lt: dict, areas: dict | None = None) -> str:
     eco, soc = lt.get("eco"), lt.get("soc")
     if eco is None or soc is None:
         return ""
     if eco >= 60 and soc >= 60:
-        frase = "As duas frentes estão bem: economia em ordem e uma sociedade com boas condições e instituições."
+        frase = "As duas frentes estão, em média, acima de 60: economia e finanças, e sociedade e instituições."
     elif eco >= 60:
         frase = "A economia e as finanças estão em ordem, mas a sociedade e as instituições ficam para trás."
     elif soc >= 60:
-        frase = "Boas condições de vida e instituições, mas a economia e as finanças são mais frágeis."
+        frase = "A sociedade e as instituições estão melhor do que a economia e as finanças, que são mais frágeis."
     else:
         frase = "Fragilidades nas duas frentes: na economia e finanças e na sociedade e instituições."
+    # uma média boa pode esconder uma área muito fraca (ex.: Brasil, governação e justiça 32 com a sociedade a 65)
+    fracas = sorted(((v, b) for b, v in (areas or {}).items() if v is not None and v < 40))
+    if fracas and (eco >= 60 or soc >= 60):
+        frase += (" Mas a média esconde " + ("uma área fraca: " if len(fracas) == 1 else "áreas fracas: ")
+                  + _lista_pt([f"{area_min(b)} ({_n(v, 0)})" for v, b in fracas]) + ".")
     blocos = "".join(
         f'<div><p class="rotulo">{LEITURAS[k][0]}</p><p class="area-nota leitura-n">{_n(v, 0)}</p>'
         f'<div class="area-barra">{barra(v, leitura(v)[1])}</div>'
@@ -1097,13 +1123,32 @@ def notas_dados(entrada: dict | None) -> str:
             'Ver <a href="../metodo.html#revisao">como revemos os dados</a>.</p></div>')
 
 
+ATUALIZADO = ["—"]          # data do último cálculo do site, preenchida por gerar()
+OSCILACAO_GERAL = [2.6]     # mudança anual mediana da nota em todos os países, preenchida por gerar()
+
+
+def oscilacao(hist, ano_ref: int, anos: int = 10):
+    """Mudança média (em valor absoluto) da nota de um ano para o seguinte nos últimos `anos` anos."""
+    pts = {a: s for a, s, *_ in hist if s is not None and ano_ref - anos <= a <= ano_ref}
+    difs = [abs(pts[a] - pts[a - 1]) for a in pts if a - 1 in pts]
+    return sum(difs) / len(difs) if len(difs) >= 5 else None
+
+
+def margem_curta(r) -> str:
+    mc = r.get("monte_carlo")
+    if not mc:
+        return "sem margem calculada"
+    lo, hi = round(mc["p05"]), round(mc["p95"])
+    return f"{lo} a {hi}" if hi > lo else "menos de 1 ponto"
+
+
 def margem_txt(r, classe: str) -> str:
     """Margem provável da nota (Monte Carlo sobre os valores estimados) e, se for o caso, a probabilidade da classe."""
     mc = r.get("monte_carlo")
     if not mc:
         return ""
     lo, hi = round(mc["p05"]), round(mc["p95"])
-    txt = (f"provavelmente entre {lo} e {hi}" if hi > lo else "margem inferior a 1 ponto")
+    txt = (f"entre {lo} e {hi} com o erro dos valores estimados" if hi > lo else "margem dos valores estimados inferior a 1 ponto")
     partes = [p for p in classe.split(" / ") if p in CLASSES]
     if len(partes) == 1 and not mc.get("nota"):
         p = mc["probabilidades"].get(partes[0], 0)
@@ -1342,6 +1387,13 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
     hist_html = grafico_historico(hist, l["iso3"])
     evol = (f"<h2>Evolução da nota</h2><p class=\"menor\">Nota calculada para cada ano com os dados disponíveis "
             f"nesse ano.</p>" + (f'<p>{rumo_txt(l.get("rumo"))}</p>' if l.get("rumo") else "") + f"{hist_html}{grafico_areas(HIST_AREAS.get(l['iso3']), int(r['ano_referencia']))}") if hist_html else ""
+    osc = oscilacao(hist, int(r["ano_referencia"]))
+    precisao = (f"<p><strong>Quão precisa é a nota?</strong> A margem junto à nota ({margem_curta(r)}) mede só o erro dos "
+                f"valores estimados. Há outra fonte de variação: os dados mudam todos os anos e as fontes revêem-nos. Nos "
+                f"últimos 10 anos, a nota deste país mudou em média {_n(osc, 1)} pontos de um ano para o outro "
+                f"(em todos os países, {_n(OSCILACAO_GERAL[0], 1)}). Por isso, diferenças de 2 ou 3 pontos entre países "
+                "ou entre anos não querem dizer muito; o rumo de 10 anos é mais fiável do que a mudança de um ano.</p>"
+                if osc is not None else "")
     qualidade = (f'<h2>Cobertura dos dados: {qual}</h2><p>Usámos dados para {_n(fs, 0)}% do que o método avalia '
                  f"(nenhum país passa de {COBERTURA_MAX[0]}%, porque alguns indicadores ainda não são automáticos). "
                  "O resto são indicadores por automatizar, sem dados recentes ou estimados. "
@@ -1350,7 +1402,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                     "que existe.</p>" if (faltas := faltas_importantes(r)[0]) else "")
                  + (f"<p><strong>Estimados (o país não publica dados recentes):</strong> {_lista_pt(est)}. Usámos um valor "
                     "prudente — o do quarto pior entre os países parecidos — para que não publicar dados não dê vantagem.</p>"
-                    if (est := faltas_importantes(r)[1]) else ""))
+                    if (est := faltas_importantes(r)[1]) else "") + precisao)
     from .documento import tabela_decomposicao
     calculo = (f'<details class="tecnico"><summary>Como se chega à nota {_n(score, 0)}</summary>'
                f'<p>Cada área tem uma nota de 0 a 100 (a média dos seus indicadores). A nota geral é a média das áreas '
@@ -1360,7 +1412,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                f'{md_para_html(md, saltar_titulo=True)}</details>')
     csv_link = (f'<p><a class="botao sec" href="../dados/paises/{l["iso3"]}.csv" download>Descarregar os dados deste país '
                 f'(CSV)</a></p>')
-    corpo = (cab + topo + resumo + significado_classe(l["classe_final"]) + leituras_html(l.get("leit") or {}) + avisos
+    corpo = (cab + topo + resumo + significado_classe(l["classe_final"]) + leituras_html(l.get("leit") or {}, {b: _f(l[f"bloco_{b}"]) for b in AREAS}) + avisos
              + risco_bancario_html(l.get("rb"), nome) + notas_dados(entrada) + f'<h2>As áreas, uma a uma</h2><div class="areas-ficha">{areas}</div>'
              + evol + comparacao + outros_html(entrada, med_outros, l["regiao_pt"]) + qualidade + tecnico + csv_link)
     return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao pais">{corpo}</section>', raiz="../",
@@ -1369,10 +1421,30 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
 
 # ---------------------------------------------------------------- método e validação
 
+PORQUE_PESO = {
+    "A": "O crescimento muda muito de um ano para o outro e depende do ciclo económico; mais peso tornava a nota mais "
+         "instável.",
+    "B": "Sozinha, é das áreas que melhor antecipa crises de moeda. O risco de crise bancária tem um indicador à parte.",
+    "C": "O saldo e a dívida do Estado decidem se o país consegue pagar o que deve.",
+    "D": "Falta de dólares é a via clássica das crises nos países emergentes, por isso tem o maior peso do lado "
+         "económico — embora, sozinha, não seja das áreas que melhor antecipa crises no teste histórico.",
+    "E": "É o que mais diretamente importa a quem vive no país; tem o maior peso do lado social.",
+    "F1": "Parte do que mede já entra noutras áreas (os serviços básicos repetem as condições de vida), por isso pesa "
+          "menos.",
+    "F2": "Sozinha, é a área que melhor antecipa crises, mas anda muito a par do rendimento e das liberdades. Em vez "
+          "de mais peso, funciona como travão: com governação muito fraca, o país não passa de Moderado.",
+    "G": "O envelhecimento e a emigração pesam a prazo nas contas e no crescimento, mas não ajudam a antecipar crises "
+         "de dívida ou de moeda.",
+    "H": "Contam por si. Também funcionam como travão: sem liberdades mínimas, o país não passa de Moderado.",
+}
+
+
 def pagina_metodo(cfg, versao, versao_doc=None) -> str:
     versao_doc = versao_doc or versao
     pesos = "".join(
-        f'<tr><td>{AREAS[b][0]}</td><td>{AREAS[b][2]}</td><td class="num">{_n(v["peso"], 0)}%</td></tr>'
+        f'<tr><td>{AREAS[b][0]}</td><td>{AREAS[b][2]}'
+        + (f'<span class="porque-peso">Porquê {_n(v["peso"], 0)}%: {PORQUE_PESO[b]}</span>' if b in PORQUE_PESO else "")
+        + f'</td><td class="num">{_n(v["peso"], 0)}%</td></tr>'
         for b, v in cfg["blocos"].items() if b in AREAS)
     corpo = f"""
 <section class="faixa secao estreito">
@@ -1390,6 +1462,11 @@ com estes pesos (<a href="sensibilidade.html">porquê estes, e o que muda com ou
 </ol>
 <div class="tabela"><table><thead><tr><th>Área</th><th>O que mede</th><th class="num">Peso</th></tr></thead>
 <tbody>{pesos}</tbody></table></div>
+<p class="menor">Os pesos são uma escolha sobre o que conta para um país ser sólido, não um resultado estatístico.
+Perto de metade (48%) vai para a economia e as finanças, que antecipam as crises; o resto para as condições de vida, o Estado e
+as instituições, porque um país não é sólido só por ter as contas em ordem. Testámos pesos iguais e três alternativas: a
+ordem dos países quase não muda, e nenhuma alternativa antecipa melhor todos os tipos de crise
+(<a href="sensibilidade.html">ver o teste</a>).</p>
 <ol class="passos" start="4">
 <li><strong>Aplicar os alertas graves.</strong> Algumas situações baixam a classe um degrau, seja qual for a nota
 (dois ou mais levam a Crítico): guerra,
@@ -1645,6 +1722,11 @@ def calcular_historico(raiz: pathlib.Path, anos, config) -> pathlib.Path:
 # ---------------------------------------------------------------- geração
 
 def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None) -> pathlib.Path:
+    import datetime as _dt
+    hoje_d = _dt.date.today()
+    MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
+             "novembro", "dezembro"]
+    ATUALIZADO[0] = f"{hoje_d.day} de {MESES[hoje_d.month - 1]} de {hoje_d.year}"
     res = raiz / "resultados"
     anos = sorted(int(p.name) for p in res.iterdir() if p.is_dir() and p.name.isdigit() and (p / "resumo.csv").exists())
     ano = ano or anos[-1]
@@ -1679,7 +1761,7 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     (saida / "index.html").write_text(pagina_inicio(raiz, linhas, ok, ano, taxas), encoding="utf-8")
     from . import paginas_extra as px
     from .__main__ import carregar_eventos
-    from .validar import eventos_por_confirmar, fontes_desatualizadas
+    from .validar import atrasos_por_decidir, eventos_por_confirmar, fontes_desatualizadas
 
     (saida / "comparar.html").write_text(pagina_comparar(linhas), encoding="utf-8")
     docs = sorted((raiz / "docs").glob("Sistema_de_Analise_de_Pais_v*.pdf"))
@@ -1696,6 +1778,9 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     for l in linhas:
         l["rb"] = risco_bancario(entradas[l["iso3"]].get("dados") or {}, ano)
     margens = {}
+    oscs = sorted(o for h in hist.values() if (o := oscilacao(h, ano)) is not None)
+    if oscs:
+        OSCILACAO_GERAL[0] = oscs[len(oscs) // 2]
     exemplo = None
     for l in linhas:
         md = (res / str(ano) / "paises" / f"{l['iso3']}.md").read_text(encoding="utf-8")
@@ -1731,7 +1816,7 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
                                       encoding="utf-8")
     eventos = carregar_eventos()
     hoje = dt.date.today().year
-    filas = [(a, eventos_por_confirmar(eventos, a), fontes_desatualizadas(eventos, a))
+    filas = [(a, eventos_por_confirmar(eventos, a) + atrasos_por_decidir(eventos, a), fontes_desatualizadas(eventos, a))
              for a in range(ano, min(ano + 1, hoje) + 1)]
     (saida / "revisao.html").write_text(px.pagina_revisao(filas, nomes), encoding="utf-8")
     bt = res / "backtest"

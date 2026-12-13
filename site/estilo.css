@@ -470,3 +470,5 @@ h3.sub { font-size: var(--t-sub); margin: var(--e-32) 0 var(--e-4); }
 .leitura-n { margin: var(--e-16) 0 var(--e-8); }
 .outros td.num { white-space: nowrap; }
 @media (max-width: 720px) { .leituras-par { grid-template-columns: 1fr; } }
+
+.porque-peso { display: block; margin-top: var(--e-8); font-size: var(--t-pequeno); color: var(--texto-2); }

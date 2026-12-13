@@ -3,10 +3,10 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Intermédio · Score: 46,8/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v8.0 · Classificação: Intermédio · Score: 46,8/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 41,2 · máximo 53,4 (informativos)
+- Limites extremos (todos os dados em falta no pior e no melhor valor possível): mínimo 41,2 · máximo 53,4 (informativos)
 
 ## Scores por bloco
 

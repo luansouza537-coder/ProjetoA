@@ -19,6 +19,30 @@ Defaults e conflitos herdados da última edição da fonte. Confirmar e declarar
 | Mozambique (MOZ) | default | 2025 | evento | credores privados externos: 1.0% do PIB; estado de 2024 (última edição BoC–BoE) |
 | Sierra Leone (SLE) | default | 2025 | evento | credores privados externos: 3.3% do PIB; estado de 2024 (última edição BoC–BoE) |
 
+## Atrasos por decidir
+
+Atrasos a credores oficiais ou em moeda local registados pelo Bank of Canada / Bank of England. A regra automática não os trata como incumprimento, por isso não há alerta grave. Decidir caso a caso em `dados/eventos.yaml` (`default: atrasados` ou `default: nenhum` com a justificação).
+
+| País | Indicador | Ano | Verificação | Detalhe |
+|---|---|---|---|---|
+| Afghanistan (AFG) | default | 2025 | por decidir | incumprimento oficial/moeda local de 14.5% do PIB (BoC–BoE) |
+| Antigua and Barbuda (ATG) | default | 2025 | por decidir | incumprimento oficial/moeda local de 9.1% do PIB (BoC–BoE) |
+| Central African Republic (CAF) | default | 2025 | por decidir | incumprimento oficial/moeda local de 8.6% do PIB (BoC–BoE) |
+| Congo, Dem. Rep. (COD) | default | 2025 | por decidir | incumprimento oficial/moeda local de 1.3% do PIB (BoC–BoE) |
+| Djibouti (DJI) | default | 2025 | por decidir | incumprimento oficial/moeda local de 19.0% do PIB (BoC–BoE) |
+| Gabon (GAB) | default | 2025 | por decidir | incumprimento oficial/moeda local de 1.2% do PIB (BoC–BoE) |
+| Gambia, The (GMB) | default | 2025 | por decidir | incumprimento oficial/moeda local de 1.5% do PIB (BoC–BoE) |
+| Grenada (GRD) | default | 2025 | por decidir | incumprimento oficial/moeda local de 2.6% do PIB (BoC–BoE) |
+| Haiti (HTI) | default | 2025 | por decidir | incumprimento oficial/moeda local de 6.7% do PIB (BoC–BoE) |
+| Iraq (IRQ) | default | 2025 | por decidir | incumprimento oficial/moeda local de 15.5% do PIB (BoC–BoE) |
+| Cambodia (KHM) | default | 2025 | por decidir | incumprimento oficial/moeda local de 1.4% do PIB (BoC–BoE) |
+| Mauritania (MRT) | default | 2025 | por decidir | incumprimento oficial/moeda local de 3.0% do PIB (BoC–BoE) |
+| Nicaragua (NIC) | default | 2025 | por decidir | incumprimento oficial/moeda local de 6.2% do PIB (BoC–BoE) |
+| Pakistan (PAK) | default | 2025 | por decidir | incumprimento oficial/moeda local de 4.9% do PIB (BoC–BoE) |
+| Sao Tome and Principe (STP) | default | 2025 | por decidir | incumprimento oficial/moeda local de 13.5% do PIB (BoC–BoE) |
+| Syrian Arab Republic (SYR) | default | 2025 | por decidir | incumprimento oficial/moeda local de 17.7% do PIB (BoC–BoE) |
+| Tanzania (TZA) | default | 2025 | por decidir | incumprimento oficial/moeda local de 1.8% do PIB (BoC–BoE) |
+
 ## Anomalias já revistas
 
 | País | Indicador | Ano | Verificação | Detalhe | Revisão |

@@ -81,3 +81,21 @@ fiável.
   alunos em testes internacionais e índice de capital humano (Banco Mundial).
 - **Kit de reprodução:** `python -m pipeline verificar` e `python -m pipeline pacote` (ver o README). Verificado: o
   pacote, aberto numa pasta vazia, reproduz as 217 notas de 2025 com diferença máxima 0,000.
+
+## Revisão a seguir à análise cruzada (mesma versão, a nota não muda)
+
+- Israel: teste de funcionalidade do Estado declarado (5 critérios cumpridos), passa de «Moderado ou Intermédio»
+  a Moderado.
+- Página inicial: as notas mais baixas incluem os países com menos dados (Sudão, Iémen, Sudão do Sul), marcados com
+  «*»; a tabela das classes diz quantos Críticos o são por alertas graves e não pela nota (15 de 17).
+- Fichas: a frase das duas leituras assinala áreas abaixo de 40 que a média esconde; a margem passa a dizer que só
+  mede o erro dos valores estimados, e um parágrafo novo dá a oscilação típica da nota de ano para ano (mediana de
+  3,2 pontos entre países). Nos detalhes técnicos, «Incerteza» e «Limites extremos» explicam o que medem.
+- «Como funciona»: uma justificação por área para o peso, assumindo que os pesos são uma escolha e não um resultado
+  estatístico (sozinha, a área exterior, com 16%, antecipa pouco as crises; a governação, com 7%, é a que mais
+  antecipa, e funciona como travão da classe).
+- Validação e fila de revisão: os 17 atrasos a credores oficiais marcados «A REVER» em 2025 aparecem como «por
+  decidir».
+- Rodapé com a data do último cálculo; pergunta frequente sobre a diferença entre atualização mensal e dados anuais,
+  e outra sobre o topo do ranking.
+- Atualização mensal: limite de tempo de 90 para 240 minutos (19 backtests).

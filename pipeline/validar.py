@@ -7,6 +7,7 @@ Procura, nos valores que cada país usa na avaliação do ano:
 - quebras de série (valor muito diferente da mediana dos 5 anos anteriores);
 - contradições entre fontes que medem o mesmo (diferença em percentis);
 - eventos por confirmar (defaults herdados da última edição BoC–BoE) — só aviso, não faz falhar.
+- atrasos por decidir (atrasos a credores oficiais marcados «A REVER») — só aviso, não faz falhar.
 
 Anomalias já revistas ficam em dados/validacao_revista.yaml (valor real, com explicação) ou foram tratadas em
 dados/correcoes.yaml. Qualquer anomalia nova faz o comando sair com código 1 (a atualização automática para).
@@ -89,6 +90,19 @@ def eventos_por_confirmar(eventos: dict, ano: int) -> list[dict]:
     return out
 
 
+def atrasos_por_decidir(eventos: dict, ano: int) -> list[dict]:
+    """Atrasos a credores oficiais ou em moeda local que a regra automática não trata como incumprimento (ficam
+    marcados «A REVER» e não disparam alerta). Precisam de uma decisão em `dados/eventos.yaml`."""
+    out = []
+    for iso, anos in sorted((k, v) for k, v in eventos.items() if not str(k).startswith("_")):
+        ev = (anos or {}).get(ano) or {}
+        nota = str(ev.get("nota_default", ""))
+        if "A REVER" in nota and ev.get("default") in (None, "nenhum"):
+            out.append({"pais": iso, "indicador": "default", "ano": ano, "verificacao": "por decidir",
+                        "detalhe": nota.split(";")[0].replace("A REVER: ", ""), "valor": None})
+    return out
+
+
 def fontes_desatualizadas(eventos: dict, ano: int) -> list[str]:
     """Avisos quando a última edição de uma base de eventos tem mais de um ano de atraso face ao ano avaliado."""
     cob = eventos.get("_cobertura") or {}
@@ -145,6 +159,12 @@ def validar(raiz: pathlib.Path, finais: dict, isos: set[str], ano: int, eventos:
     md += ["## Eventos por confirmar", "",
            "Defaults e conflitos herdados da última edição da fonte. Confirmar e declarar em `dados/eventos.yaml`.", ""]
     md += tabela(confirmar)
+    decidir = atrasos_por_decidir(eventos, ano)
+    md += ["## Atrasos por decidir", "",
+           "Atrasos a credores oficiais ou em moeda local registados pelo Bank of Canada / Bank of England. A regra "
+           "automática não os trata como incumprimento, por isso não há alerta grave. Decidir caso a caso em "
+           "`dados/eventos.yaml` (`default: atrasados` ou `default: nenhum` com a justificação).", ""]
+    md += tabela(decidir)
     md += ["## Anomalias já revistas", ""] + tabela(vistas, com_nota=True)
     if obsoletas:
         md += ["## Revisões que já não se aplicam", "",

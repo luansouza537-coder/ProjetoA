@@ -3,10 +3,10 @@ Ano de referência: 2025 · Perfis: P1, P2, P3 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Forte · Score: 86,3/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v8.0 · Classificação: Forte · Score: 86,3/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
 
 - Classe central: Forte; faixa Forte a Forte
-- Limites extremos: mínimo 74,8 · máximo 88,3 (informativos)
+- Limites extremos (todos os dados em falta no pior e no melhor valor possível): mínimo 74,8 · máximo 88,3 (informativos)
 
 ## Scores por bloco
 
