@@ -92,6 +92,7 @@ DJI,Jibuti,exportacoes,Exportações de bens e serviços (% do PIB),110.4936,202
 DJI,Jibuti,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.2228,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 DJI,Jibuti,populacao_urbana,População a viver em cidades (%),72.9759,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 DJI,Jibuti,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),33.344,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+DJI,Jibuti,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),35453.85,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
 DJI,Jibuti,spi,Qualidade das estatísticas oficiais (pontos em 100),38.1079,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 DJI,Jibuti,renovaveis,Energia renovável (% do consumo final),26.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 DJI,Jibuti,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",42.1859,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),

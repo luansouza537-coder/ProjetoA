@@ -46,6 +46,7 @@ PYF,Polinésia Francesa,exportacoes,Exportações de bens e serviços (% do PIB)
 PYF,Polinésia Francesa,ied_entradas,Investimento estrangeiro que entra (% do PIB),-0.2193,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 PYF,Polinésia Francesa,populacao_urbana,População a viver em cidades (%),61.7584,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 PYF,Polinésia Francesa,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),60.3,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+PYF,Polinésia Francesa,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),97694.99,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
 PYF,Polinésia Francesa,renovaveis,Energia renovável (% do consumo final),7.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 PYF,Polinésia Francesa,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",16.5918,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 PYF,Polinésia Francesa,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),51.48,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

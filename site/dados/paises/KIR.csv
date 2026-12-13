@@ -79,6 +79,8 @@ KIR,Quiribáti,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.1915
 KIR,Quiribáti,populacao_urbana,População a viver em cidades (%),63.3851,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 KIR,Quiribáti,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),573.477,2023,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 KIR,Quiribáti,salario_minimo,Salário mínimo nacional (dólares PPP por mês),289.374,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+KIR,Quiribáti,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",411.4845,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+KIR,Quiribáti,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.4926,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
 KIR,Quiribáti,spi,Qualidade das estatísticas oficiais (pontos em 100),50.0417,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 KIR,Quiribáti,renovaveis,Energia renovável (% do consumo final),41.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 KIR,Quiribáti,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",97.8256,2021,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),

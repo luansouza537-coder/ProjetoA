@@ -69,3 +69,15 @@ Nota média −0,1. Mudam de classe três países, todos à beira de um limite: 
 (75,4 → 74,9) passam de Forte a Moderado, e a Bielorrússia (55,8 → 54,6) de Intermédio a Frágil (tem um alerta grave).
 A cobertura média dos dados sobe de 70% para 71%, porque os substitutos equivalentes deixam de contar como dado menos
 fiável.
+
+## Acrescentos que não mudam a nota
+
+- **Rumo nos últimos 10 anos.** Etiqueta em cada ficha e filtro em «Explorar»: a melhorar depressa (≥ +8 pontos por
+  década), a melhorar (≥ +3), estável, a piorar (≤ −3), a piorar depressa (≤ −8), pela regressão linear das notas dos
+  últimos 10 anos (mínimo 8 anos). Se os dois últimos anos forem no sentido contrário com 5 pontos ou mais, junta
+  «mas a recuperar» ou «mas a recuar» (por exemplo a Chéquia: 91 em 2015, 75 em 2023, 86 em 2025). Em 2025: 22 a
+  melhorar depressa, 38 a melhorar, 50 estáveis, 40 a piorar, 37 a piorar depressa, 30 sem anos suficientes.
+- **Dados de contexto novos:** produtividade do trabalho (PIB por trabalhador, OIT), resultados harmonizados dos
+  alunos em testes internacionais e índice de capital humano (Banco Mundial).
+- **Kit de reprodução:** `python -m pipeline verificar` e `python -m pipeline pacote` (ver o README). Verificado: o
+  pacote, aberto numa pasta vazia, reproduz as 217 notas de 2025 com diferença máxima 0,000.

@@ -80,6 +80,7 @@ SOM,Somália,exportacoes,Exportações de bens e serviços (% do PIB),29.2485,20
 SOM,Somália,ied_entradas,Investimento estrangeiro que entra (% do PIB),6.4178,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 SOM,Somália,populacao_urbana,População a viver em cidades (%),55.1399,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 SOM,Somália,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),34.776,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+SOM,Somália,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),9135.94,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
 SOM,Somália,spi,Qualidade das estatísticas oficiais (pontos em 100),51.7108,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 SOM,Somália,renovaveis,Energia renovável (% do consumo final),95.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 SOM,Somália,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),37.553,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

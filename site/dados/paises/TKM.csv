@@ -81,6 +81,7 @@ TKM,Turquemenistão,ied_entradas,Investimento estrangeiro que entra (% do PIB),1
 TKM,Turquemenistão,populacao_urbana,População a viver em cidades (%),47.1054,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 TKM,Turquemenistão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),44.827,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 TKM,Turquemenistão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),608.719,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+TKM,Turquemenistão,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),56832.24,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
 TKM,Turquemenistão,spi,Qualidade das estatísticas oficiais (pontos em 100),29.6542,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 TKM,Turquemenistão,renovaveis,Energia renovável (% do consumo final),0.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 TKM,Turquemenistão,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),46.234,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

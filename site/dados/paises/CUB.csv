@@ -72,6 +72,7 @@ CUB,Cuba,exportacoes,Exportações de bens e serviços (% do PIB),42.4702,2024,c
 CUB,Cuba,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.0015,2020,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 CUB,Cuba,populacao_urbana,População a viver em cidades (%),77.2271,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 CUB,Cuba,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),63.831,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+CUB,Cuba,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),45728.4,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
 CUB,Cuba,renovaveis,Energia renovável (% do consumo final),20.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 CUB,Cuba,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",85.6293,2022,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
 CUB,Cuba,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),41.306,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

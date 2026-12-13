@@ -87,6 +87,15 @@ jobs:
         run: python -m pytest -q
       - name: Site
         run: python -m pipeline site
+      - name: Verificar e empacotar (reprodução)
+        run: |
+          python -m pipeline verificar --ano $(( $(date +%Y) - 1 ))
+          python -m pipeline pacote --ano $(( $(date +%Y) - 1 )) --destino reproducao.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pacote-reproducao
+          path: reproducao.zip
+          retention-days: 90
       - name: Gravar
         run: |
           git config user.name "github-actions[bot]"

@@ -1,4 +1,5 @@
 """Testes do gerador do site (conversão de markdown)."""
+import pytest
 from pipeline.markdown_html import md_para_html
 from pipeline.site import selo
 
@@ -91,7 +92,10 @@ def test_margem_monte_carlo_centrada_na_nota():
     from motor import analisar, carregar_config
     cfg = carregar_config(RAIZ / "config" / "v7.2.yaml")
     cfg["monte_carlo"].update({"ativo": True, "simulacoes": 200, "excluidos": "ignorar"})
-    entrada = yaml.safe_load((RAIZ / "dados" / "auto" / "2025" / "DNK.yaml").read_text(encoding="utf-8"))
+    f = RAIZ / "dados" / "auto" / "2025" / "DNK.yaml"
+    if not f.exists():
+        pytest.skip("sem dados/auto (correr `python -m pipeline correr --ano 2025`)")
+    entrada = yaml.safe_load(f.read_text(encoding="utf-8"))
     for ind in cfg.get("ignorar_dados") or []:          # como em montar_ano
         entrada["dados"].pop(ind, None)
     r = analisar(entrada, cfg)

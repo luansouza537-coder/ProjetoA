@@ -47,5 +47,6 @@ NCL,Nova Caledónia,ied_entradas,Investimento estrangeiro que entra (% do PIB),5
 NCL,Nova Caledónia,populacao_urbana,População a viver em cidades (%),68.1718,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 NCL,Nova Caledónia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),65.094,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 NCL,Nova Caledónia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1364.731,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+NCL,Nova Caledónia,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),109361.34,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
 NCL,Nova Caledónia,renovaveis,Energia renovável (% do consumo final),9.6,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 NCL,Nova Caledónia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),52.942,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

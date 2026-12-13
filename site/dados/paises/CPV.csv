@@ -97,6 +97,7 @@ CPV,Cabo Verde,ied_entradas,Investimento estrangeiro que entra (% do PIB),5.0334
 CPV,Cabo Verde,populacao_urbana,População a viver em cidades (%),77.6301,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 CPV,Cabo Verde,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),62.238,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 CPV,Cabo Verde,salario_minimo,Salário mínimo nacional (dólares PPP por mês),282.15,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+CPV,Cabo Verde,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),27937.0,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
 CPV,Cabo Verde,spi,Qualidade das estatísticas oficiais (pontos em 100),59.8738,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 CPV,Cabo Verde,renovaveis,Energia renovável (% do consumo final),21.8,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 CPV,Cabo Verde,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",87.5363,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),

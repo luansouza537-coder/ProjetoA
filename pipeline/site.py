@@ -714,7 +714,7 @@ def dados_json(linhas) -> str:
                     "s": _f(l["score"]) if l["classificado"] else None, "c": l["classe_final"] if l["classificado"] else "",
                     "k": CLASSES.index(l["base"]) if l["base"] else None,
                     "b": {**{b: _f(l[f"bloco_{b}"]) for b in AREAS}, **(l.get("leit") or {})},
-                    "d": 1 if l.get("dados_limitados") else 0})
+                    "d": 1 if l.get("dados_limitados") else 0, "m": (l.get("rumo") or [""])[0], "mt": rumo_curto(l.get("rumo"))})
     return json.dumps(out, ensure_ascii=False)
 
 
@@ -734,10 +734,12 @@ finanças; sociedade e instituições) ou por uma área, e filtre por região, c
 <label>Região<select id="fr"><option value="">Todas</option>{opc(sorted(set(REGIOES.values())))}</select></label>
 <label>Classe<select id="fc"><option value="">Todas</option>{opc(CLASSES)}</select></label>
 <label>Rendimento<select id="fg"><option value="">Todos</option>{opc(RENDIMENTO.values())}</select></label>
+<label>Rumo em 10 anos<select id="fm"><option value="">Todos</option>{opc(e for _, e in RUMOS)}</select></label>
 </div>
 <p class="menor" id="contagem" aria-live="polite"></p>
 <ol class="ranking" id="ranking"></ol>
-<p class="menor">Rendimento: grupos do Banco Mundial pelo rendimento médio por pessoa.</p>
+<p class="menor">Rendimento: grupos do Banco Mundial pelo rendimento médio por pessoa. Rumo: tendência da nota nos
+últimos 10 anos (estável entre −3 e +3 pontos por década).</p>
 {descargas}
 </section>
 <script type="application/json" id="dados-paises">{dados_json(linhas)}</script>
@@ -835,6 +837,42 @@ def _variacao(pts: list, ano_ref: int, anos: int = 5):
         return None
     a0 = max(cand)
     return a0, pts[ult] - pts[a0]
+
+
+RUMOS = [(8, "a melhorar depressa"), (3, "a melhorar"), (-3, "estável"), (-8, "a piorar"), (None, "a piorar depressa")]
+
+
+def rumo(hist, ano_ref: int, anos: int = 10):
+    """Rumo da nota nos últimos `anos` anos: tendência linear em pontos por década (menos sensível a um ano mau que
+    a diferença entre dois anos). Exige pelo menos 8 anos com nota. Devolve (etiqueta, pontos por década, ano
+    inicial, nota inicial, nota final) ou None."""
+    pts = {a: s for a, s, *_ in hist if s is not None and ano_ref - anos <= a <= ano_ref}
+    if len(pts) < 8 or ano_ref not in pts:
+        return None
+    xs = sorted(pts)
+    mx, my = sum(xs) / len(xs), sum(pts.values()) / len(xs)
+    dec = 10 * sum((x - mx) * (pts[x] - my) for x in xs) / sum((x - mx) ** 2 for x in xs)
+    etiqueta = next(e for lim, e in RUMOS if lim is None or dec >= lim)
+    recente = pts[ano_ref] - pts[ano_ref - 2] if ano_ref - 2 in pts else 0
+    ressalva = ("a recuperar" if dec <= -3 and recente >= 5 else "a recuar" if dec >= 3 and recente <= -5 else "")
+    return etiqueta, dec, xs[0], pts[xs[0]], pts[ano_ref], ressalva
+
+
+def rumo_curto(rm) -> str:
+    return rm[0] + (f", mas {rm[5]}" if rm[5] else "") if rm else ""
+
+
+def rumo_txt(rm) -> str:
+    if not rm:
+        return ""
+    e, dec, a0, v0, v1, ress = rm
+    sinal = "+" if dec >= 0 else "−"
+    extra = (f" Mas nos últimos dois anos a nota {'subiu' if ress == 'a recuperar' else 'desceu'} 5 pontos ou mais: "
+             f"{'está a recuperar' if ress == 'a recuperar' else 'está a recuar'}." if ress else "")
+    return (f"<strong>{e.capitalize()}</strong> nos últimos 10 anos: a tendência é de {sinal}{_n(abs(dec), 0)} pontos por "
+            f"década (a nota passou de {_n(v0, 0)} em {a0} para {_n(v1, 0)}).{extra} Conta a linha que melhor passa por todos os "
+            "anos, para que um ano excecional não decida o rumo. Entre −3 e +3 pontos por década é estável; ±8 ou mais é "
+            "depressa.")
 
 
 REGIAO_COM_ARTIGO = {
@@ -1085,10 +1123,10 @@ TEMAS_OUTROS = [
     ("Pessoas e trabalho", ["populacao", "populacao_urbana", "participacao_trabalho", "desemprego_jovem", "salario_medio",
                             "salario_minimo", "parte_salarios", "rendimento_top10", "mulheres_parlamento"]),
     ("Educação, saúde e alimentação", ["pobreza_aprendizagem", "desnutricao_cronica", "inseguranca_alimentar",
-                                       "despesa_saude", "despesa_educacao"]),
+                                       "despesa_saude", "despesa_educacao", "resultados_testes", "capital_humano"]),
     ("Economia e Estado", ["pib_usd", "inflacao_dezembro", "carga_fiscal", "despesa_militar", "investigacao", "poupanca",
                            "exportacoes", "materias_primas", "alta_tecnologia", "ied_entradas", "rendas_recursos",
-                           "ajuda_externa", "spi"]),
+                           "ajuda_externa", "spi", "pib_por_trabalhador"]),
     ("Bancos e dinheiro", ["conta_bancaria", "divida_privada_total", "massa_monetaria", "liquidez_bancos", "spread_juros",
                            "bolsa"]),
     ("Ambiente e infraestruturas", ["renovaveis", "co2_pc", "poluicao_ar", "stress_hidrico", "banda_larga"]),
@@ -1272,7 +1310,8 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
               if c0.get("base") == c0.get("final") else "")
     topo = (f'<div class="pais-topo"><div class="pais-nota"><div class="nota-grande">{_n(score, 0)}</div>'
             f'<div class="menor">nota em 100</div>{margem_txt(r, l["classe_final"])}</div><div class="pais-classe">{selo(l["classe_final"], True)}'
-            f'<p class="menor">{l["pos"]}.º de {l["_total"]} países</p></div></div>'
+            f'<p class="menor">{l["pos"]}.º de {l["_total"]} países</p>'
+            + (f'<p class="rumo">Rumo: {rumo_curto(l["rumo"])}</p>' if l.get("rumo") else "") + '</div></div>'
             + (f'<p class="fronteira">↔ {limite}</p>' if limite else ""))
     resumo = f'<p class="resumo">{resumo_texto(l, r, hist, med_reg, HIST_AREAS.get(l["iso3"]))}</p>'
     avisos = ""
@@ -1302,7 +1341,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                   f'<p><a class="botao sec" href="../comparar.html?p={l["iso3"]}">Comparar {html.escape(nome)} com outro país</a></p>')
     hist_html = grafico_historico(hist, l["iso3"])
     evol = (f"<h2>Evolução da nota</h2><p class=\"menor\">Nota calculada para cada ano com os dados disponíveis "
-            f"nesse ano.</p>{hist_html}{grafico_areas(HIST_AREAS.get(l['iso3']), int(r['ano_referencia']))}") if hist_html else ""
+            f"nesse ano.</p>" + (f'<p>{rumo_txt(l.get("rumo"))}</p>' if l.get("rumo") else "") + f"{hist_html}{grafico_areas(HIST_AREAS.get(l['iso3']), int(r['ano_referencia']))}") if hist_html else ""
     qualidade = (f'<h2>Cobertura dos dados: {qual}</h2><p>Usámos dados para {_n(fs, 0)}% do que o método avalia '
                  f"(nenhum país passa de {COBERTURA_MAX[0]}%, porque alguns indicadores ainda não são automáticos). "
                  "O resto são indicadores por automatizar, sem dados recentes ou estimados. "
@@ -1420,6 +1459,13 @@ mulheres — trabalhar, receber o mesmo salário, herdar, abrir uma empresa (Ban
 <li><strong>Duas leituras da mesma nota.</strong> Cada ficha mostra também a média das áreas 1 a 4 («economia e
 finanças») e das áreas 5 a 9 («sociedade e instituições»), com os mesmos pesos. Um país pode ter contas em ordem e
 pobreza alta, ou boas condições de vida e dívida a mais — as duas leituras mostram isso. Não mudam a nota nem a classe.</li>
+<li><strong>Rumo nos últimos 10 anos.</strong> Cada ficha diz se a nota está a melhorar, estável ou a piorar, pela
+linha que melhor passa pelas notas dos últimos 10 anos (estável entre −3 e +3 pontos por década; «depressa» a partir
+de ±8). Se os dois últimos anos forem no sentido contrário, com 5 pontos ou mais, a etiqueta diz-o («a piorar, mas a
+recuperar»). É só uma descrição: não muda a nota nem a classe. Em «Explorar» pode filtrar os países pelo rumo.</li>
+<li><strong>Dados de contexto.</strong> As fichas mostram, sem entrarem na nota, outros dados úteis para ler o país:
+produtividade do trabalho (OIT), resultados dos alunos em testes internacionais e índice de capital humano (Banco
+Mundial), entre outros. A pobreza multidimensional já conta na nota (área das condições de vida).</li>
 </ul>
 <h2 id="revisao">Como revemos os dados</h2>
 <p>As fontes oficiais também erram: quebras de série, projeções apresentadas como dados medidos e bases que só
@@ -1657,6 +1703,7 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
         r = analisar(entrada, cfg)
         if l["classificado"]:
             l["leit"] = leituras(r)
+            l["rumo"] = rumo(hist.get(l["iso3"], []), int(r["ano_referencia"]))
         if l["iso3"] == "BRA" and l["classificado"]:
             exemplo = (r, l["nome_pt"])
         if l["classificado"] and r.get("monte_carlo"):

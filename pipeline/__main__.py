@@ -7,6 +7,8 @@
     python -m pipeline backtest --de 2005 --ate 2021   # o score antecipa as crises seguintes?
     python -m pipeline validar --ano 2025     # procura dados impossíveis, quebras de série e fontes contraditórias
     python -m pipeline site                   # gera o site estático em site/ (publicado pela Vercel)
+    python -m pipeline pacote --ano 2025      # pacote de reprodução (dados brutos + código + resultados) num .zip
+    python -m pipeline verificar --ano 2025   # refaz o cálculo com os dados da cache e compara com o publicado
 """
 from __future__ import annotations
 
@@ -27,6 +29,7 @@ from .montar import calcular_finais, montar_ano
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CACHE = RAIZ / "cache"
 CONFIG_PADRAO = "v8.0.yaml"          # versão oficial do método usada por omissão
+ANO_HOJE: int | None = None          # «ano atual» dos dados; fixado por `verificar` para reproduzir um pacote antigo
 
 
 def carregar_fontes() -> dict:
@@ -34,7 +37,7 @@ def carregar_fontes() -> dict:
     descarrega até ao ano atual e trata como Projeção os valores do FMI do ano atual em diante."""
     import datetime as dt
     fontes = yaml.safe_load((RAIZ / "pipeline" / "fontes.yaml").read_text(encoding="utf-8"))
-    hoje = dt.date.today().year
+    hoje = ANO_HOJE or dt.date.today().year
     fontes["anos"] = [fontes["anos"][0], max(int(fontes["anos"][1]), hoje)]
     fontes["projecao_desde"] = max(int(fontes["projecao_desde"]), hoje)
     return fontes
@@ -152,26 +155,32 @@ def gerar_eventos(forcar: bool):
     print(f"Sem correspondência (ignorados): {base['sem_correspondencia']}")
 
 
-def correr(ano: int, config: str, apenas: list[str] | None, forcar: bool):
-    cfg = carregar_config(config)
+def _calcular_ano(ano: int, cfg: dict, apenas: list[str] | None = None, forcar: bool = False):
+    """[(meta, entrada, resultado, linha do resumo)] para todos os países, sem escrever nada."""
     fontes, paises, brutos = _carregar(forcar)
     if apenas:
         paises = [p for p in paises if p["iso3"] in apenas]
     isos = {p["iso3"] for p in baixar_paises(CACHE)}
     finais = calcular_finais(fontes, brutos, isos, carregar_correcoes())
-    eventos = carregar_eventos()
+    out = []
+    for meta, entrada in zip(paises, montar_ano(paises, ano, finais, fontes, carregar_eventos(), cfg)):
+        r = analisar(entrada, cfg)
+        out.append((meta, entrada, r, _linha_resumo(meta, entrada, r, cfg)))
+    return out
 
+
+def correr(ano: int, config: str, apenas: list[str] | None, forcar: bool):
+    cfg = carregar_config(config)
     pasta_dados = RAIZ / "dados" / "auto" / str(ano)
     pasta_res = RAIZ / "resultados" / str(ano)
     (pasta_res / "paises").mkdir(parents=True, exist_ok=True)
     pasta_dados.mkdir(parents=True, exist_ok=True)
     linhas = []
-    for meta, entrada in zip(paises, montar_ano(paises, ano, finais, fontes, eventos, cfg)):
+    for meta, entrada, r, linha in _calcular_ano(ano, cfg, apenas, forcar):
         (pasta_dados / f"{meta['iso3']}.yaml").write_text(
             yaml.safe_dump(entrada, allow_unicode=True, sort_keys=False, width=200), encoding="utf-8")
-        r = analisar(entrada, cfg)
         (pasta_res / "paises" / f"{meta['iso3']}.md").write_text(gerar_markdown(r, cfg), encoding="utf-8")
-        linhas.append(_linha_resumo(meta, entrada, r, cfg))
+        linhas.append(linha)
 
     guardar_anterior(pasta_res, linhas)
     with open(pasta_res / "resumo.csv", "w", newline="", encoding="utf-8") as f:
@@ -270,6 +279,27 @@ def backtest(de: int, ate: int, config: str, horizonte: int, pesos: str | None =
     print(f"{len(linhas)} observações · resultados em {pasta}")
 
 
+def verificar(ano: int, config: str, cache: str | None, hoje: int | None) -> int:
+    """Refaz o cálculo de `ano` com os dados brutos da cache e compara nota e classe com o resumo publicado.
+    Não escreve nada. Devolve 0 se tudo coincide (diferença de nota < 0,05) e 1 caso contrário."""
+    global CACHE, ANO_HOJE
+    from .reproducao import comparar
+    if cache:
+        CACHE = pathlib.Path(cache).resolve()
+    ANO_HOJE = hoje
+    if not (CACHE / "paises.json").exists():
+        print(f"Sem dados brutos em {CACHE}: correr `python -m pipeline baixar` ou usar --cache com um pacote.")
+        return 1
+    cfg = carregar_config(config)
+    novas = [linha for *_, linha in _calcular_ano(ano, cfg)]
+    publicado = RAIZ / "resultados" / str(ano) / "resumo.csv"
+    with open(publicado, encoding="utf-8") as f:
+        antigas = list(csv.DictReader(f))
+    txt, ok = comparar(antigas, novas)
+    print(txt)
+    return 0 if ok else 1
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="pipeline")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -297,6 +327,14 @@ def main(argv=None):
     w = sub.add_parser("site", help="gerar o site estático (pasta site/)")
     w.add_argument("--ano", type=int, help="ano dos resultados (por omissão o mais recente)")
     w.add_argument("--sem-historico", action="store_true", help="não recalcular resultados/historico.csv")
+    z = sub.add_parser("pacote", help="pacote de reprodução para revisão externa (.zip em relatorios/)")
+    z.add_argument("--ano", type=int, required=True)
+    z.add_argument("--destino", help="ficheiro .zip (por omissão relatorios/reproducao-v<versão>-<data>.zip)")
+    y = sub.add_parser("verificar", help="refazer o cálculo com a cache e comparar com resultados/<ano>/resumo.csv")
+    y.add_argument("--ano", type=int, required=True)
+    y.add_argument("--config", default=str(RAIZ / "config" / CONFIG_PADRAO))
+    y.add_argument("--cache", help="pasta com os dados brutos (por omissão cache/)")
+    y.add_argument("--hoje", type=int, help="ano em que os dados foram descarregados (vem em PACOTE.yaml)")
     a = ap.parse_args(argv)
     if a.cmd == "baixar":
         _carregar(a.forcar)
@@ -320,6 +358,11 @@ def main(argv=None):
         return validar(a.ano)
     elif a.cmd == "eventos":
         gerar_eventos(a.forcar)
+    elif a.cmd == "pacote":
+        from .reproducao import pacote
+        print(f"Pacote em {pacote(RAIZ, a.ano, carregar_config(RAIZ / 'config' / CONFIG_PADRAO), a.destino)}")
+    elif a.cmd == "verificar":
+        return verificar(a.ano, a.config, a.cache, a.hoje)
     else:
         correr(a.ano, a.config, a.paises, a.forcar)
     return 0

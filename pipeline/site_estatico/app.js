@@ -39,25 +39,26 @@
     const params = new URLSearchParams(location.search);
     if (params.get("ordem")) $("#ordem").value = params.get("ordem");
     if (params.get("classe")) $("#fc").value = params.get("classe");
+    if (params.get("rumo")) $("#fm").value = params.get("rumo");
     const com = paises.filter(p => p.s != null);
     const pos = new Map([...com].sort((a, b) => b.s - a.s).map((p, i) => [p.i, i + 1]));
     const render = () => {
-      const q = norm($("#q").value), o = $("#ordem").value, r = $("#fr").value, c = $("#fc").value, g = $("#fg").value;
+      const q = norm($("#q").value), o = $("#ordem").value, r = $("#fr").value, c = $("#fc").value, g = $("#fg").value, m = $("#fm").value;
       const val = p => o === "s" ? p.s : p.b[o];
       let ls = com.filter(p => (!q || norm(p.n).includes(q)) && (!r || p.r === r) &&
-        (!c || p.c.split(" / ").includes(c)) && (!g || p.g === g) && val(p) != null);
+        (!c || p.c.split(" / ").includes(c)) && (!g || p.g === g) && (!m || p.m === m) && val(p) != null);
       ls.sort((a, b) => val(b) - val(a));
       const rot = o === "s" ? "nota geral" : areas[o];
       $("#contagem").textContent = `${ls.length} países · ordenados por: ${rot}`;
       lista.innerHTML = ls.map((p, i) => {
         const v = val(p);
         return `<li><a href="paises/${p.i}.html"><span class="r-pos">${o === "s" ? pos.get(p.i) : i + 1}</span>` +
-          `<span class="r-nome">${esc(p.n)}<small>${esc(p.r)}${p.d ? " · dados limitados" : ""}</small></span><span>${selo(p.c)}</span>` +
+          `<span class="r-nome">${esc(p.n)}<small>${esc(p.r)}${p.mt ? " · " + esc(p.mt) : ""}${p.d ? " · dados limitados" : ""}</small></span><span>${selo(p.c)}</span>` +
           `<span class="r-barra"><span class="barra ${o === "s" ? "" : leitura(v)}"><i style="width:${v}%"></i></span></span>` +
           `<span class="r-nota">${num(v)}</span></a></li>`;
       }).join("");
     };
-    ["q", "ordem", "fr", "fc", "fg"].forEach(id => $("#" + id).addEventListener("input", render));
+    ["q", "ordem", "fr", "fc", "fg", "fm"].forEach(id => $("#" + id).addEventListener("input", render));
     render();
   }
 

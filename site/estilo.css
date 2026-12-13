@@ -306,6 +306,7 @@ table.classes-tab td:first-child, table.classes-tab td.num { white-space: nowrap
   padding: var(--e-24); background: var(--sup-2); border: 1px solid var(--fio); border-radius: var(--raio); }
 .nota-grande { font: 700 var(--t-display)/.95 var(--fonte); letter-spacing: -0.02em; color: var(--texto-forte); font-variant-numeric: tabular-nums lining-nums; }
 .pais-classe p { margin: var(--e-8) 0 0; }
+.pais-classe .rumo { font-size: var(--t-pequeno); color: var(--texto); }
 .fronteira { border-left: 2px solid var(--d-medio); background: var(--sup-2); padding: var(--e-8) var(--e-16); font-size: var(--t-pequeno); max-width: 72ch; }
 .resumo { font-size: var(--t-corpo); line-height: 1.5; color: var(--texto); max-width: 66ch; margin: var(--e-24) 0; }
 .avisos { background: var(--sup-2); border: 1px solid var(--fio); border-left: 2px solid var(--d-medio); border-radius: var(--raio);

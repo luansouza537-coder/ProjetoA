@@ -84,6 +84,8 @@ SSD,Sudão do Sul,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m
 SSD,Sudão do Sul,stress_hidrico,Água doce retirada face à disponível (%),4.2261,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 SSD,Sudão do Sul,populacao_urbana,População a viver em cidades (%),21.6844,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 SSD,Sudão do Sul,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),74.349,2023,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+SSD,Sudão do Sul,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",335.5874,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+SSD,Sudão do Sul,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.3065,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
 SSD,Sudão do Sul,spi,Qualidade das estatísticas oficiais (pontos em 100),27.1225,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 SSD,Sudão do Sul,renovaveis,Energia renovável (% do consumo final),32.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 SSD,Sudão do Sul,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),37.567,2023,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

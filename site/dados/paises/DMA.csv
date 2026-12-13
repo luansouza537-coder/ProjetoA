@@ -84,6 +84,8 @@ DMA,Domínica,stress_hidrico,Água doce retirada face à disponível (%),10.0,20
 DMA,Domínica,ied_entradas,Investimento estrangeiro que entra (% do PIB),6.8354,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 DMA,Domínica,populacao_urbana,População a viver em cidades (%),73.9862,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 DMA,Domínica,salario_minimo,Salário mínimo nacional (dólares PPP por mês),999.709,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+DMA,Domínica,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",403.7832,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+DMA,Domínica,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.5447,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
 DMA,Domínica,spi,Qualidade das estatísticas oficiais (pontos em 100),40.7071,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 DMA,Domínica,renovaveis,Energia renovável (% do consumo final),8.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 DMA,Domínica,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",42.2186,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),

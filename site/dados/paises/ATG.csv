@@ -83,6 +83,8 @@ ATG,Antígua e Barbuda,ied_entradas,Investimento estrangeiro que entra (% do PIB
 ATG,Antígua e Barbuda,populacao_urbana,População a viver em cidades (%),24.3335,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 ATG,Antígua e Barbuda,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1319.621,2023,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 ATG,Antígua e Barbuda,salario_minimo,Salário mínimo nacional (dólares PPP por mês),702.092,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+ATG,Antígua e Barbuda,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",406.9974,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+ATG,Antígua e Barbuda,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.5957,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
 ATG,Antígua e Barbuda,spi,Qualidade das estatísticas oficiais (pontos em 100),63.2108,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 ATG,Antígua e Barbuda,renovaveis,Energia renovável (% do consumo final),0.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 ATG,Antígua e Barbuda,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",85.1863,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),

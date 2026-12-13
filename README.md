@@ -31,7 +31,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `dados/correcoes.yaml` | Correções manuais aos dados das fontes (anular, substituir ou assinalar), com o motivo |
 | `dados/validacao_revista.yaml` | Anomalias da validação automática já revistas à mão |
 | `pipeline/validacao.yaml` | Regras da validação automática (limites, quebras de série, cruzamento de fontes) |
-| `tests/` | 129 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas «O que mudou», margem, CSV, países âncora sintéticos) |
+| `tests/` | 131 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas «O que mudou», margem, CSV, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
 
 ## Instalação
@@ -82,6 +82,19 @@ Limites atuais:
 - Controlo territorial e capacidade do Estado (funcional / não funcional) não são automáticos: declare-os em `dados/eventos.yaml`.
 - Perfis (P1–P3) e acesso a mercado vêm de listas em `pipeline/fontes.yaml` (revistas em dezembro de 2026; um teste garante que as uniões monetárias estão no P2). A dívida predominantemente em moeda estrangeira ainda não é detetada automaticamente: declare-a em `dados/eventos.yaml`.
 - Antes de publicar, `python -m pipeline validar` tem de passar (a atualização mensal para se não passar). Erros comprovados das fontes vão para `dados/correcoes.yaml`; valores estranhos mas reais vão para `dados/validacao_revista.yaml`. Ver `docs/revisao_dados_2025.md`.
+
+## Reprodução e revisão externa
+
+```bash
+python -m pipeline verificar --ano 2025         # refaz o cálculo com a cache e compara com resultados/2025/resumo.csv
+python -m pipeline pacote --ano 2025            # relatorios/reproducao-v<versão>-2025-<data>.zip
+```
+
+O pacote junta os dados brutos tal como foram descarregados (`cache/`, que não vai para o git), o código, a
+configuração, as correções, a base de eventos e os resultados publicados, com um manifesto SHA-256 e um `LEIA-ME.md`
+para quem revê. Quem o recebe corre `python -m pipeline verificar --ano 2025 --cache cache --hoje <ano dos dados>`
+e deve obter «Reprodução exata». A atualização mensal guarda o pacote como artefacto da execução no GitHub Actions
+(90 dias).
 
 ## Manutenção anual
 

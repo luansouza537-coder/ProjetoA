@@ -86,6 +86,8 @@ GRD,Granada,stress_hidrico,Água doce retirada face à disponível (%),7.05,2022
 GRD,Granada,ied_entradas,Investimento estrangeiro que entra (% do PIB),12.0172,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 GRD,Granada,populacao_urbana,População a viver em cidades (%),36.6708,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 GRD,Granada,salario_minimo,Salário mínimo nacional (dólares PPP por mês),704.813,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+GRD,Granada,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",394.7491,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+GRD,Granada,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.5651,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
 GRD,Granada,spi,Qualidade das estatísticas oficiais (pontos em 100),50.8104,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 GRD,Granada,renovaveis,Energia renovável (% do consumo final),10.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 GRD,Granada,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",70.8572,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
