@@ -1,9 +1,9 @@
-# Liechtenstein — Análise de país (método v7.7)
+# Liechtenstein — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Moderado · Score: 75,8/100 · Fit share: 41% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Alta**
+**Método: v7.8 · Classificação: Moderado · Score: 75,8/100 · Fit share: 41% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 41% < 65%)
 - Limites extremos: mínimo 39,8 · máximo 89,6 (informativos; obrigatórios porque o fit share < 50%)

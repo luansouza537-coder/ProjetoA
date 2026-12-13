@@ -1,12 +1,12 @@
-# Angola — Análise de país (método v7.7)
+# Angola — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Frágil · Score: 33,6/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v7.8 · Classificação: Frágil · Score: 35,4/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Frágil; faixa Crítico a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 30,0 · máximo 40,3 (informativos)
+- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
+- Limites extremos: mínimo 31,7 · máximo 41,9 (informativos)
 
 ## Scores por bloco
 
@@ -17,10 +17,10 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 24,1 | ×0,95 — deteriorando (-18,9 pontos) | 22,9 | 94% | `█████░░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 62,4 | ×1,05 — melhorando (+13,2 pontos) | 65,5 | 100% | `█████████████░░░░░░░` |
 | E Trabalho e Social | 16,0% | 25,6 | ×1,00 — estável (+1,4 pontos) | 25,6 | 87% | `█████░░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 13,4 | ×1,05 — melhorando (+5,7 pontos) | 14,1 | 75% | `███░░░░░░░░░░░░░░░░░` |
-| F2 Governação e Estado de direito | 7,0% | 0,6 | ×1,00 — estável (+1,2 pontos) | 0,6 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 16,6 | ×1,05 — melhorando (+7,2 pontos) | 17,4 | 75% | `███░░░░░░░░░░░░░░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 16,8 | ×1,05 — melhorando (+8,8 pontos) | 17,7 | 100% | `████░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 13,4 | ×1,00 — estável (+3,6 pontos) | 13,4 | 90% | `███░░░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 15,8 | ×1,00 — estável (+3,7 pontos) | 15,8 | 90% | `███░░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -131,7 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 58,15 | 2024 | Derivado (substituição) | 27,2 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 23,53 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 23,53 | 2025 | Derivado (método) | 16,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 67,96 | 2024 | Observado | 51,3 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 50,30 | 2022 | Observado | 29,4 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
@@ -147,11 +147,11 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 28,64 | 2025 | Derivado (método) | 0,0 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 23,04 | 2025 | Derivado (método) | 0,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
-| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 30,58 | 2025 | Derivado (método) | 1,1 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
-| Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 32,00 | 2024 | Observado | 5,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
-| WGI Rule of Law (percentil) | 16,99 | 2025 | Derivado (método) | 0,0 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 28,64 | 2025 | Derivado (método) | 23,3 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 23,04 | 2025 | Derivado (método) | 16,3 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 30,58 | 2025 | Derivado (método) | 25,7 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 32,00 | 2024 | Observado | 28,3 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
+| WGI Rule of Law (percentil) | 16,99 | 2025 | Derivado (método) | 8,7 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração
 
@@ -170,7 +170,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Democracia liberal (V-Dem × 100) | 16,30 | 2025 | Observado | 0,0 | 25% | V-Dem via Our World in Data (liberal-democracy-index); Índice de democracia liberal do V-Dem (0–1) × 100 |
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 28,00 | 2025 | Derivado (método) | 0,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 49,70 | 2025 | Observado | 0,0 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
-| WGI Voice & Accountability (percentil) | 26,73 | 2025 | Derivado (método) | 0,0 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
+| WGI Voice & Accountability (percentil) | 26,73 | 2025 | Derivado (método) | 20,9 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
 | Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 34,06 | 2021 | Derivado (substituição) | 43,8 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 77,00 | 2025 | Observado | 77,1 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
 

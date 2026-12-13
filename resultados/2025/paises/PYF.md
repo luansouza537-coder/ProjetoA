@@ -1,11 +1,11 @@
-# French Polynesia — Análise de país (método v7.7)
+# French Polynesia — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 52,0/100 · Fit share: 26% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
+**Método: v7.8 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 52,6/100 · Fit share: 26% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 52,0. Cenário pessimista: 19,8. Cenário optimista: 83,4.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 52,6. Cenário pessimista: 20,0. Cenário optimista: 83,6.
 
 ## Scores por bloco
 
@@ -17,9 +17,9 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, 
 | D Setor Externo | 16,0% | 0,0 | ×1,00 — série de 5 anos em 1/11 indicadores — ×1,00 declarado | 0,0 | 4% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 81,3 | ×1,00 — série de 5 anos em 5/25 indicadores — ×1,00 declarado | 76,7 | 43% ⚠ Parcial | `███████████████░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 4/12 indicadores — ×1,00 declarado | 70,1 | 20% ⚠ Parcial | `██████████████░░░░░░` |
-| F2 Governação e Estado de direito | 7,0% | 64,1 | ×1,00 — série de 5 anos em 2/5 indicadores — ×1,00 declarado | 64,1 | 71% | `█████████████░░░░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 69,1 | ×1,00 — série de 5 anos em 2/5 indicadores — ×1,00 declarado | 69,1 | 71% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 39,1 | ×0,95 — deteriorando (-19,0 pontos) | 37,1 | 85% | `███████░░░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 34,3 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 34,3 | 90% | `███████░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 34,0 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 34,0 | 90% | `███████░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -146,11 +146,11 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 65,05 | 2025 | Derivado (método) | 63,7 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 65,05 | 2025 | Derivado (método) | 68,8 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
 | Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | — | — | Excluído | — | 60% × 33% | Sem dados |
-| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 50,49 | 2025 | Derivado (método) | 37,2 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 50,49 | 2025 | Derivado (método) | 50,6 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | — | — | Excluído | — | 60% × 16% | Sem dados |
-| WGI Rule of Law (percentil) | 72,82 | 2025 | Derivado (método) | 77,8 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
+| WGI Rule of Law (percentil) | 72,82 | 2025 | Derivado (método) | 78,5 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração
 
@@ -169,7 +169,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Democracia liberal (V-Dem × 100) | 36,00 | 2025 | Triangulado | 15,0 | 25% | Imputação prudente: percentil 25 de 6 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 48,00 | 2025 | Triangulado | 20,0 | 20% | Imputação prudente: percentil 25 de 9 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 40,00 | 2025 | Triangulado | 0,0 | 15% | Imputação prudente: percentil 25 de 6 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
-| WGI Voice & Accountability (percentil) | 77,72 | 2025 | Derivado (método) | 86,8 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
+| WGI Voice & Accountability (percentil) | 77,72 | 2025 | Derivado (método) | 84,7 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
 | Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 30,44 | 2025 | Triangulado | 58,2 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 80,10 | 2025 | Triangulado | 86,0 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 

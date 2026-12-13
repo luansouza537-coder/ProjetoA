@@ -1,11 +1,11 @@
-# Cayman Islands — Análise de país (método v7.7)
+# Cayman Islands — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 72,7/100 · Fit share: 31% · Vetos: 1 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.8 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 72,1/100 · Fit share: 31% · Vetos: 1 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 72,7. Cenário pessimista: 30,6. Cenário optimista: 88,8.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 72,1. Cenário pessimista: 30,4. Cenário optimista: 88,5.
 
 ## Scores por bloco
 
@@ -16,10 +16,10 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, 
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | 25,1 | ×1,00 — série de 5 anos em 2/11 indicadores — ×1,00 declarado | 25,1 | 28% ⚠ Parcial | `█████░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 79,6 | ×1,00 — série de 5 anos em 2/25 indicadores — ×1,00 declarado | 70,1 | 34% ⚠ Parcial | `██████████████░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 92,8 | ×1,00 — série de 5 anos em 5/12 indicadores — ×1,00 declarado | 88,6 | 45% ⚠ Parcial | `██████████████████░░` |
-| F2 Governação e Estado de direito | 7,0% | 92,3 | ×1,00 — estável (-0,5 pontos) | 92,3 | 90% | `██████████████████░░` |
+| F1 Capacidade Estatal | 7,0% | 90,9 | ×1,00 — série de 5 anos em 5/12 indicadores — ×1,00 declarado | 86,9 | 45% ⚠ Parcial | `█████████████████░░░` |
+| F2 Governação e Estado de direito | 7,0% | 90,0 | ×1,00 — estável (-0,3 pontos) | 90,0 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 56,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 56,9 | 85% | `███████████░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 94,3 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 94,3 | 90% | `███████████████████░` |
+| H Liberdades e direitos | 12,0% | 93,7 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 93,7 | 90% | `███████████████████░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -130,7 +130,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 82,35 | 2025 | Derivado (método) | 95,2 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 82,35 | 2025 | Derivado (método) | 90,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 95,46 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 83,24 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
@@ -147,10 +147,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 97,57 | 2025 | Derivado (método) | 100,0 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 78,43 | 2025 | Derivado (método) | 88,1 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
-| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 72,82 | 2025 | Derivado (método) | 77,8 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 78,43 | 2025 | Derivado (método) | 85,5 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 72,82 | 2025 | Derivado (método) | 78,5 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | — | — | Excluído | — | 60% × 16% | Sem dados |
-| WGI Rule of Law (percentil) | 82,04 | 2025 | Derivado (método) | 94,6 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
+| WGI Rule of Law (percentil) | 82,04 | 2025 | Derivado (método) | 90,0 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração
 
@@ -169,7 +169,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Democracia liberal (V-Dem × 100) | 66,80 | 2025 | Triangulado | 92,0 | 25% | Imputação prudente: percentil 25 de 7 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 90,00 | 2025 | Triangulado | 100,0 | 20% | Imputação prudente: percentil 25 de 10 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 91,10 | 2025 | Triangulado | 100,0 | 15% | Imputação prudente: percentil 25 de 7 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
-| WGI Voice & Accountability (percentil) | 85,64 | 2025 | Derivado (método) | 100,0 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
+| WGI Voice & Accountability (percentil) | 85,64 | 2025 | Derivado (método) | 94,6 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
 | Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 27,89 | 2025 | Triangulado | 68,4 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 89,50 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 

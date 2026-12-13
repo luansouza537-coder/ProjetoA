@@ -1,12 +1,12 @@
-# Andorra — Análise de país (método v7.7)
+# Andorra — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Moderado · Score: 81,9/100 · Fit share: 57% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.8 · Classificação: Moderado · Score: 81,7/100 · Fit share: 57% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 57% < 65%)
-- Limites extremos: mínimo 55,7 · máximo 89,0 (informativos)
+- Limites extremos: mínimo 55,6 · máximo 88,9 (informativos)
 
 ## Scores por bloco
 
@@ -17,8 +17,8 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 94% | `████████████████████` |
 | D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 88,8 | 39% ⚠ Parcial | `██████████████████░░` |
 | E Trabalho e Social | 16,0% | 89,1 | ×1,00 — série de 5 anos em 10/25 indicadores — ×1,00 declarado | 89,1 | 57% | `██████████████████░░` |
-| F1 Capacidade Estatal | 7,0% | 78,7 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 78,7 | 70% | `████████████████░░░░` |
-| F2 Governação e Estado de direito | 7,0% | 97,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 97,9 | 90% | `████████████████████` |
+| F1 Capacidade Estatal | 7,0% | 78,5 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,5 | 70% | `████████████████░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 96,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,3 | 90% | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 90,5 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 90,5 | 90% | `██████████████████░░` |
 
@@ -131,7 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 49,87 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 89,22 | 2025 | Derivado (método) | 100,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 89,22 | 2025 | Derivado (método) | 99,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
@@ -148,8 +148,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 100,00 | 2025 | Derivado (método) | 100,0 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 80,39 | 2025 | Derivado (método) | 91,6 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
-| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 84,47 | 2025 | Derivado (método) | 99,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 80,39 | 2025 | Derivado (método) | 88,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 84,47 | 2025 | Derivado (método) | 93,1 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | — | — | Excluído | — | 60% × 16% | Sem dados |
 | WGI Rule of Law (percentil) | 93,20 | 2025 | Derivado (método) | 100,0 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
@@ -170,7 +170,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Democracia liberal (V-Dem × 100) | 64,20 | 2025 | Triangulado | 85,5 | 25% | Imputação prudente: percentil 25 de 31 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 93,00 | 2025 | Derivado (método) | 100,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 81,00 | 2025 | Triangulado | 88,6 | 15% | Imputação prudente: percentil 25 de 31 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
-| WGI Voice & Accountability (percentil) | 74,75 | 2025 | Derivado (método) | 81,4 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
+| WGI Voice & Accountability (percentil) | 74,75 | 2025 | Derivado (método) | 80,9 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
 | Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 23,32 | 2021 | Derivado (substituição) | 86,7 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 85,60 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 31 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 

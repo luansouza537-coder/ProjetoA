@@ -1,12 +1,12 @@
-# Equatorial Guinea — Análise de país (método v7.7)
+# Equatorial Guinea — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Intermédio · Score: 41,2/100 · Fit share: 72% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.8 · Classificação: Intermédio · Score: 41,6/100 · Fit share: 72% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 32,2 · máximo 54,7 (informativos)
+- Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
+- Limites extremos: mínimo 32,4 · máximo 55,0 (informativos)
 
 ## Scores por bloco
 
@@ -17,8 +17,8 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | C Fiscal | 13,0% | 76,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 76,7 | 83% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 97,0 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 97,0 | 56% | `███████████████████░` |
 | E Trabalho e Social | 16,0% | 41,8 | ×1,00 — série de 5 anos em 12/25 indicadores — ×1,00 declarado | 41,8 | 69% | `████████░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 7,7 | ×1,05 — melhorando (+5,2 pontos) | 8,1 | 65% | `██░░░░░░░░░░░░░░░░░░` |
-| F2 Governação e Estado de direito | 7,0% | 3,5 | ×1,00 — estável (+2,8 pontos) | 3,5 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 7,7 | ×1,05 — melhorando (+5,0 pontos) | 8,1 | 65% | `██░░░░░░░░░░░░░░░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 7,5 | ×1,00 — estável (+1,6 pontos) | 7,5 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
 
@@ -147,7 +147,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 39,32 | 2025 | Derivado (método) | 16,9 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 39,32 | 2025 | Derivado (método) | 36,7 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
 | Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 7,35 | 2025 | Derivado (método) | 0,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
 | Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 5,83 | 2025 | Derivado (método) | 0,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 13,00 | 2024 | Observado | 0,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |

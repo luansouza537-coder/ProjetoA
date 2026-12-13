@@ -1,11 +1,11 @@
-# Greenland — Análise de país (método v7.7)
+# Greenland — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 76,2/100 · Fit share: 31% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.8 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 75,3/100 · Fit share: 31% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G, H)). Cenário central: 76,2. Cenário pessimista: 32,7. Cenário optimista: 92,3.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G, H)). Cenário central: 75,3. Cenário pessimista: 32,4. Cenário optimista: 91,9.
 
 ## Scores por bloco
 
@@ -16,8 +16,8 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F
 | C Fiscal | 13,0% | 100,0 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 61,1 | 11% ⚠ Parcial | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 0,0 | ×1,00 — série de 5 anos em 1/10 indicadores — ×1,00 declarado | 0,0 | 5% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 82,2 | ×1,00 — série de 5 anos em 1/25 indicadores — ×1,00 declarado | 70,5 | 32% ⚠ Parcial | `██████████████░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 96,3 | ×1,00 — série de 5 anos em 5/12 indicadores — ×1,00 declarado | 82,5 | 35% ⚠ Parcial | `█████████████████░░░` |
-| F2 Governação e Estado de direito | 7,0% | 94,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,2 | 90% | `███████████████████░` |
+| F1 Capacidade Estatal | 7,0% | 95,6 | ×1,00 — série de 5 anos em 5/12 indicadores — ×1,00 declarado | 82,0 | 35% ⚠ Parcial | `████████████████░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 93,7 | ×0,95 — deteriorando (-5,3 pontos) | 89,0 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 63,7 | ×0,95 — deteriorando (-18,8 pontos) | 60,5 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 92,6 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 92,6 | 90% | `███████████████████░` |
 
@@ -130,7 +130,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 88,73 | 2025 | Derivado (método) | 100,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 88,73 | 2025 | Derivado (método) | 98,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 62,50 | 2022 | Observado | 64,3 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
@@ -146,8 +146,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 71,84 | 2025 | Derivado (método) | 76,1 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 87,25 | 2025 | Derivado (método) | 100,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 71,84 | 2025 | Derivado (método) | 77,3 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 87,25 | 2025 | Derivado (método) | 96,6 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
 | Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 90,78 | 2025 | Derivado (método) | 100,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | — | — | Excluído | — | 60% × 16% | Sem dados |
 | WGI Rule of Law (percentil) | 93,69 | 2025 | Derivado (método) | 100,0 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |

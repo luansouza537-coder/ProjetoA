@@ -1,11 +1,11 @@
-# Afghanistan — Análise de país (método v7.7)
+# Afghanistan — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Frágil · Score: 30,7/100 · Fit share: 64% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.8 · Classificação: Frágil · Score: 30,7/100 · Fit share: 64% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
-- Classe central: Frágil; faixa Crítico a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 64% < 65%)
+- Classe central: Frágil; faixa Crítico a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 64% < 65%)
 - Limites extremos: mínimo 22,6 · máximo 51,0 (informativos)
 
 ## Scores por bloco
@@ -18,9 +18,9 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | D Setor Externo | 16,0% | 44,9 | ×1,00 — série de 5 anos em 3/11 indicadores — ×1,00 declarado | 44,9 | 34% ⚠ Parcial | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 14,7 | ×1,00 — estável (+0,6 pontos) | 14,7 | 84% | `███░░░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 20,5 | ×0,95 — deteriorando (-5,2 pontos) | 19,5 | 85% | `████░░░░░░░░░░░░░░░░` |
-| F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 0,3 | ×1,00 — estável (+0,3 pontos) | 0,3 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 2,1 | ×0,95 — deteriorando (-11,2 pontos) | 2,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 2,1 | ×0,95 — deteriorando (-13,0 pontos) | 2,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -150,7 +150,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 3,40 | 2025 | Derivado (método) | 0,0 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
 | Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 6,86 | 2025 | Derivado (método) | 0,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
 | Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 9,22 | 2025 | Derivado (método) | 0,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
-| Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 17,00 | 2024 | Observado | 0,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
+| Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 17,00 | 2024 | Observado | 3,3 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
 | WGI Rule of Law (percentil) | 2,43 | 2025 | Derivado (método) | 0,0 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração

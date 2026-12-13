@@ -1,11 +1,11 @@
-# South Sudan — Análise de país (método v7.7)
+# South Sudan — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Crítico (2+ vetos) · Score: 30,3/100 · Fit share: 62% · Vetos: 3 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.8 · Classificação: Crítico (2+ vetos) · Score: 30,3/100 · Fit share: 62% · Vetos: 3 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 62% < 65%)
+- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 62% < 65%)
 - Limites extremos: mínimo 21,2 · máximo 51,9 (informativos)
 
 ## Scores por bloco
@@ -147,7 +147,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 10,19 | 2025 | Derivado (método) | 0,0 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 10,19 | 2025 | Derivado (método) | 0,2 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
 | Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 1,47 | 2025 | Derivado (método) | 0,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
 | Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 0,00 | 2025 | Derivado (método) | 0,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 8,00 | 2024 | Observado | 0,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |

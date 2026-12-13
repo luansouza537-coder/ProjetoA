@@ -1,11 +1,11 @@
-# Northern Mariana Islands — Análise de país (método v7.7)
+# Northern Mariana Islands — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 48,8/100 · Fit share: 14% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
+**Método: v7.8 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 49,5/100 · Fit share: 14% · Vetos: 0 macro + 0 existencial · Incerteza: — · Confiança: —**
 
-Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 48,8. Cenário pessimista: 13,6. Cenário optimista: 88,0.
+Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 49,5. Cenário pessimista: 13,8. Cenário optimista: 88,2.
 
 ## Scores por bloco
 
@@ -19,7 +19,7 @@ Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (b
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 3/12 indicadores — ×1,00 declarado | 65,0 | 15% ⚠ Parcial | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | — | ×1,00 — série de 5 anos em 0/5 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | G Demografia e Migração | 10,0% | 60,1 | ×0,95 — deteriorando (-25,2 pontos) | 57,1 | 85% | `███████████░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 27,8 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 27,8 | 90% | `██████░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 29,6 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 29,6 | 90% | `██████░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -169,7 +169,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Democracia liberal (V-Dem × 100) | 36,00 | 2025 | Triangulado | 15,0 | 25% | Imputação prudente: percentil 25 de 6 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 48,00 | 2025 | Triangulado | 20,0 | 20% | Imputação prudente: percentil 25 de 9 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 40,00 | 2025 | Triangulado | 0,0 | 15% | Imputação prudente: percentil 25 de 6 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
-| WGI Voice & Accountability (percentil) | 45,54 | 2025 | Triangulado | 28,3 | 10% | Imputação prudente: percentil 25 de 14 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
+| WGI Voice & Accountability (percentil) | 45,54 | 2025 | Triangulado | 44,4 | 10% | Imputação prudente: percentil 25 de 14 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 30,44 | 2025 | Triangulado | 58,2 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 80,10 | 2025 | Triangulado | 86,0 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 

@@ -1,16 +1,16 @@
-# Mali — Análise de país (método v7.7)
+# Mali — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.7 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 49,5/100 · Fit share: 77% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
-- Não funcional: **Método: v7.7 · Classificação: Frágil (Estado não funcional) · Score: 49,5/100 · Fit share: 77% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+- Funcional: **Método: v7.8 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 50,3/100 · Fit share: 77% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+- Não funcional: **Método: v7.8 · Classificação: Frágil (Estado não funcional) · Score: 50,3/100 · Fit share: 77% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
-- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 41,5 · máximo 58,8 (informativos)
+- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
+- Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
+- Limites extremos: mínimo 42,1 · máximo 59,4 (informativos)
 
 ## Scores por bloco
 
@@ -21,10 +21,10 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | C Fiscal | 13,0% | 73,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,0 | 85% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 94,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,4 | 82% | `███████████████████░` |
 | E Trabalho e Social | 16,0% | 31,2 | ×0,95 — deteriorando (-7,8 pontos) | 29,6 | 84% | `██████░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 47,8 | ×1,05 — melhorando (+24,7 pontos) | 50,2 | 75% | `██████████░░░░░░░░░░` |
-| F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 47,8 | ×1,05 — melhorando (+24,6 pontos) | 50,2 | 75% | `██████████░░░░░░░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 7,9 | ×0,95 — deteriorando (-5,1 pontos) | 7,5 | 100% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 11,7 | ×0,95 — deteriorando (-9,2 pontos) | 11,1 | 90% | `██░░░░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 12,8 | ×0,95 — deteriorando (-11,5 pontos) | 12,2 | 90% | `██░░░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -154,10 +154,10 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 0,49 | 2025 | Derivado (método) | 0,0 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 19,12 | 2025 | Derivado (método) | 0,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
-| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 21,36 | 2025 | Derivado (método) | 0,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
-| Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 27,00 | 2024 | Observado | 0,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
-| WGI Rule of Law (percentil) | 14,56 | 2025 | Derivado (método) | 0,0 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
+| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 19,12 | 2025 | Derivado (método) | 11,4 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 21,36 | 2025 | Derivado (método) | 14,2 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 27,00 | 2024 | Observado | 20,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
+| WGI Rule of Law (percentil) | 14,56 | 2025 | Derivado (método) | 5,7 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração
 
@@ -176,7 +176,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Democracia liberal (V-Dem × 100) | 15,00 | 2025 | Observado | 0,0 | 25% | V-Dem via Our World in Data (liberal-democracy-index); Índice de democracia liberal do V-Dem (0–1) × 100 |
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 21,00 | 2025 | Derivado (método) | 0,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 49,00 | 2025 | Observado | 0,0 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
-| WGI Voice & Accountability (percentil) | 18,32 | 2025 | Derivado (método) | 0,0 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
+| WGI Voice & Accountability (percentil) | 18,32 | 2025 | Derivado (método) | 10,4 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
 | Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 33,50 | 2021 | Derivado (substituição) | 46,0 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 70,60 | 2025 | Observado | 58,9 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
 

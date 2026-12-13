@@ -1,11 +1,11 @@
-# Yemen, Rep. — Análise de país (método v7.7)
+# Yemen, Rep. — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Crítico · Score: 23,8/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.8 · Classificação: Crítico · Score: 23,8/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Crítico; faixa Crítico a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 58% < 65%)
+- Classe central: Crítico; faixa Crítico a Frágil — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 58% < 65%)
 - Limites extremos: mínimo 15,9 · máximo 51,1 (informativos)
 
 ## Scores por bloco

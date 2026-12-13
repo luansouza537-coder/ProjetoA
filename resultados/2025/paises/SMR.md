@@ -1,12 +1,12 @@
-# San Marino — Análise de país (método v7.7)
+# San Marino — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Moderado · Score: 72,3/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.8 · Classificação: Moderado · Score: 72,1/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 58% < 65%)
-- Limites extremos: mínimo 50,8 · máximo 81,7 (informativos)
+- Limites extremos: mínimo 50,7 · máximo 81,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,10 +17,10 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 80,5 | ×1,05 — melhorando (+50,1 pontos) | 84,5 | 94% | `█████████████████░░░` |
 | D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 3/10 indicadores — ×1,00 declarado | 83,8 | 34% ⚠ Parcial | `█████████████████░░░` |
 | E Trabalho e Social | 16,0% | 88,8 | ×1,00 — série de 5 anos em 8/25 indicadores — ×1,00 declarado | 88,8 | 60% | `██████████████████░░` |
-| F1 Capacidade Estatal | 7,0% | 94,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 89,7 | 45% ⚠ Parcial | `██████████████████░░` |
-| F2 Governação e Estado de direito | 7,0% | 97,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 97,9 | 90% | `████████████████████` |
+| F1 Capacidade Estatal | 7,0% | 93,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 88,8 | 45% ⚠ Parcial | `██████████████████░░` |
+| F2 Governação e Estado de direito | 7,0% | 96,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,3 | 90% | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 92,6 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 92,6 | 90% | `███████████████████░` |
+| H Liberdades e direitos | 12,0% | 92,5 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 92,5 | 90% | `███████████████████░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -131,7 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 77,94 | 2025 | Derivado (método) | 87,2 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 77,94 | 2025 | Derivado (método) | 84,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
@@ -148,8 +148,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 97,09 | 2025 | Derivado (método) | 100,0 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 80,39 | 2025 | Derivado (método) | 91,6 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
-| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 84,47 | 2025 | Derivado (método) | 99,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 80,39 | 2025 | Derivado (método) | 88,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 84,47 | 2025 | Derivado (método) | 93,1 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | — | — | Excluído | — | 60% × 16% | Sem dados |
 | WGI Rule of Law (percentil) | 90,29 | 2025 | Derivado (método) | 100,0 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
@@ -170,7 +170,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Democracia liberal (V-Dem × 100) | 64,20 | 2025 | Triangulado | 85,5 | 25% | Imputação prudente: percentil 25 de 31 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 97,00 | 2025 | Derivado (método) | 100,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 81,00 | 2025 | Triangulado | 88,6 | 15% | Imputação prudente: percentil 25 de 31 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
-| WGI Voice & Accountability (percentil) | 89,60 | 2025 | Derivado (método) | 100,0 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
+| WGI Voice & Accountability (percentil) | 89,60 | 2025 | Derivado (método) | 99,5 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
 | Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 23,38 | 2025 | Triangulado | 86,5 | 10% | Imputação prudente: percentil 25 de 33 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 85,60 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 31 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 

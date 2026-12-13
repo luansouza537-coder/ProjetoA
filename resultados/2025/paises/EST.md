@@ -1,12 +1,12 @@
-# Estonia — Análise de país (método v7.7)
+# Estonia — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Forte · Score: 81,3/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.8 · Classificação: Forte · Score: 81,4/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 70,1 · máximo 83,3 (informativos)
+- Limites extremos: mínimo 70,4 · máximo 83,4 (informativos)
 
 ## Scores por bloco
 
@@ -17,8 +17,8 @@ Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 | C Fiscal | 13,0% | 90,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,8 | 94% | `██████████████████░░` |
 | D Setor Externo | 16,0% | 84,3 | ×0,95 — deteriorando (-20,6 pontos) | 80,1 | 76% | `████████████████░░░░` |
 | E Trabalho e Social | 16,0% | 85,7 | ×0,95 — deteriorando (-9,7 pontos) | 81,4 | 80% | `████████████████░░░░` |
-| F1 Capacidade Estatal | 7,0% | 98,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 98,7 | 85% | `████████████████████` |
-| F2 Governação e Estado de direito | 7,0% | 96,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,7 | 100% | `███████████████████░` |
+| F1 Capacidade Estatal | 7,0% | 98,7 | ×1,05 — melhorando (+32,5 pontos) | 100,0 | 85% | `████████████████████` |
+| F2 Governação e Estado de direito | 7,0% | 96,4 | ×1,00 — estável (+0,1 pontos) | 96,4 | 100% | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 12,0 | ×0,95 — deteriorando (-32,3 pontos) | 11,4 | 85% | `██░░░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 90% | `████████████████████` |
 
@@ -147,11 +147,11 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 76,21 | 2025 | Derivado (método) | 84,0 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 76,21 | 2025 | Derivado (método) | 82,8 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
 | Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 91,67 | 2025 | Derivado (método) | 100,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
 | Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 93,69 | 2025 | Derivado (método) | 100,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 76,00 | 2024 | Observado | 100,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
-| WGI Rule of Law (percentil) | 89,81 | 2025 | Derivado (método) | 100,0 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
+| WGI Rule of Law (percentil) | 89,81 | 2025 | Derivado (método) | 99,8 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração
 

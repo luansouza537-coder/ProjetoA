@@ -1,11 +1,11 @@
-# Eritrea — Análise de país (método v7.7)
+# Eritrea — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 22,7/100 · Fit share: 35% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.8 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 23,2/100 · Fit share: 35% · Vetos: 0 macro + 1 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 22,7. Cenário pessimista: 9,4. Cenário optimista: 68,3.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 23,2. Cenário pessimista: 9,6. Cenário optimista: 68,6.
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/11 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | E Trabalho e Social | 16,0% | 38,1 | ×1,00 — estável (+2,7 pontos) | 38,1 | 71% | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 0,0 | ×1,00 — série de 5 anos em 4/12 indicadores — ×1,00 declarado | 0,0 | 30% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
-| F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 3,1 | ×1,00 — estável (-0,5 pontos) | 3,1 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
 
@@ -146,7 +146,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 22,33 | 2025 | Derivado (método) | 0,0 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 22,33 | 2025 | Derivado (método) | 15,4 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
 | Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 0,00 | 2025 | Derivado (método) | 0,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
 | Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 1,94 | 2025 | Derivado (método) | 0,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 13,00 | 2024 | Observado | 0,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |

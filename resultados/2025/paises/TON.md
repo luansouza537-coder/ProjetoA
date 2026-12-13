@@ -1,12 +1,12 @@
-# Tonga — Análise de país (método v7.7)
+# Tonga — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Moderado · Score: 70,0/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.8 · Classificação: Moderado · Score: 70,6/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 58,6 · máximo 75,0 (informativos)
+- Limites extremos: mínimo 59,1 · máximo 75,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,8 +17,8 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 86,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 86,4 | 85% | `█████████████████░░░` |
 | D Setor Externo | 16,0% | 68,5 | ×1,05 — melhorando (+11,5 pontos) | 71,9 | 83% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 78,2 | ×1,00 — série de 5 anos em 12/25 indicadores — ×1,00 declarado | 78,2 | 78% | `████████████████░░░░` |
-| F1 Capacidade Estatal | 7,0% | 65,4 | ×0,95 — deteriorando (-15,8 pontos) | 62,1 | 75% | `████████████░░░░░░░░` |
-| F2 Governação e Estado de direito | 7,0% | 66,4 | ×1,00 — estável (+0,4 pontos) | 66,4 | 90% | `█████████████░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 68,4 | ×0,95 — deteriorando (-14,2 pontos) | 65,0 | 75% | `█████████████░░░░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 72,2 | ×1,00 — estável (+0,5 pontos) | 72,2 | 90% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 57,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 57,6 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 49,9 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 49,9 | 90% | `██████████░░░░░░░░░░` |
 
@@ -131,7 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 63,20 | 2024 | Derivado (substituição) | 44,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 45,59 | 2025 | Derivado (método) | 28,3 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 45,59 | 2025 | Derivado (método) | 44,5 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 98,86 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 93,93 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
@@ -148,10 +148,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 93,69 | 2025 | Derivado (método) | 100,0 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 43,63 | 2025 | Derivado (método) | 24,8 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
-| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 38,84 | 2025 | Derivado (método) | 16,1 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 43,63 | 2025 | Derivado (método) | 42,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 38,84 | 2025 | Derivado (método) | 36,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | — | — | Excluído | — | 60% × 16% | Sem dados |
-| WGI Rule of Law (percentil) | 77,18 | 2025 | Derivado (método) | 85,8 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
+| WGI Rule of Law (percentil) | 77,18 | 2025 | Derivado (método) | 84,0 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração
 
@@ -170,7 +170,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Democracia liberal (V-Dem × 100) | 29,10 | 2025 | Triangulado | 0,0 | 25% | Imputação prudente: percentil 25 de 8 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 79,00 | 2025 | Derivado (método) | 97,5 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 58,60 | 2025 | Triangulado | 24,6 | 15% | Imputação prudente: percentil 25 de 8 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
-| WGI Voice & Accountability (percentil) | 75,25 | 2025 | Derivado (método) | 82,3 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
+| WGI Voice & Accountability (percentil) | 75,25 | 2025 | Derivado (método) | 81,6 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
 | Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 24,59 | 2021 | Derivado (substituição) | 81,6 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 68,80 | 2025 | Triangulado | 53,7 | 10% | Imputação prudente: percentil 25 de 8 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 

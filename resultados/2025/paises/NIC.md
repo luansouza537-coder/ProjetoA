@@ -1,12 +1,12 @@
-# Nicaragua — Análise de país (método v7.7)
+# Nicaragua — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Moderado · Score: 59,8/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.8 · Classificação: Moderado · Score: 60,3/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 52,2 · máximo 64,6 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
+- Limites extremos: mínimo 52,6 · máximo 65,0 (informativos)
 
 ## Scores por bloco
 
@@ -17,10 +17,10 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 89,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 89,8 | 75% | `██████████████████░░` |
 | D Setor Externo | 16,0% | 62,0 | ×1,05 — melhorando (+6,3 pontos) | 65,1 | 100% | `█████████████░░░░░░░` |
 | E Trabalho e Social | 16,0% | 47,6 | ×0,95 — deteriorando (-16,5 pontos) | 45,2 | 78% | `█████████░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 47,6 | ×1,05 — melhorando (+26,7 pontos) | 50,0 | 75% | `██████████░░░░░░░░░░` |
-| F2 Governação e Estado de direito | 7,0% | 5,1 | ×1,00 — estável (+5,0 pontos) | 5,1 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 48,5 | ×1,05 — melhorando (+25,6 pontos) | 50,9 | 75% | `██████████░░░░░░░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 9,8 | ×1,00 — estável (-2,2 pontos) | 9,8 | 100% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 85% | `████████████████████` |
-| H Liberdades e direitos | 12,0% | 3,2 | ×0,95 — deteriorando (-11,5 pontos) | 3,1 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 3,2 | ×0,95 — deteriorando (-12,3 pontos) | 3,1 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -131,7 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 55,80 | 2024 | Derivado (substituição) | 19,3 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 14,22 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 14,22 | 2025 | Derivado (método) | 5,3 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | — | — | Excluído | — | 20% × 25% | Sem dados |
 | Infraestrutura básica › Acesso a saneamento (%) | — | — | Excluído | — | 20% × 25% | Sem dados |
@@ -147,8 +147,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 43,69 | 2025 | Derivado (método) | 24,9 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 14,71 | 2025 | Derivado (método) | 0,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 43,69 | 2025 | Derivado (método) | 42,1 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 14,71 | 2025 | Derivado (método) | 5,9 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
 | Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 7,28 | 2025 | Derivado (método) | 0,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 14,00 | 2024 | Observado | 0,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
 | WGI Rule of Law (percentil) | 6,31 | 2025 | Derivado (método) | 0,0 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |

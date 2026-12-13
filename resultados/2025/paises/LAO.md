@@ -1,12 +1,12 @@
-# Lao PDR — Análise de país (método v7.7)
+# Lao PDR — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Frágil (1 veto macro) · Score: 50,7/100 · Fit share: 73% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.8 · Classificação: Frágil (1 veto macro) · Score: 52,7/100 · Fit share: 73% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 40,5 · máximo 60,9 (informativos)
+- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
+- Limites extremos: mínimo 42,1 · máximo 62,6 (informativos)
 
 ## Scores por bloco
 
@@ -17,8 +17,8 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 56,7 | ×1,05 — melhorando (+26,1 pontos) | 59,6 | 75% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 71,8 | ×1,00 — estável (+4,0 pontos) | 71,8 | 87% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 38,1 | ×1,00 — estável (+1,5 pontos) | 38,1 | 87% | `████████░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 52,5 | ×1,05 — melhorando (+25,0 pontos) | 55,1 | 75% | `███████████░░░░░░░░░` |
-| F2 Governação e Estado de direito | 7,0% | 14,5 | ×1,00 — estável (+2,6 pontos) | 14,5 | 100% | `███░░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 56,7 | ×1,05 — melhorando (+26,5 pontos) | 59,5 | 75% | `████████████░░░░░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 32,7 | ×1,05 — melhorando (+6,8 pontos) | 34,4 | 100% | `███████░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
 | H Liberdades e direitos | 12,0% | 0,3 | ×1,00 — estável (+0,4 pontos) | 0,3 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
 
@@ -131,7 +131,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 60,84 | 2024 | Derivado (substituição) | 36,1 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
-| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 27,94 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
+| Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 27,94 | 2025 | Derivado (método) | 22,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 95,86 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
 | Infraestrutura básica › Acesso a saneamento (%) | 88,73 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
@@ -147,11 +147,11 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 64,08 | 2025 | Derivado (método) | 62,0 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 26,96 | 2025 | Derivado (método) | 0,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
-| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 18,45 | 2025 | Derivado (método) | 0,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
-| Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 33,00 | 2024 | Observado | 7,5 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
-| WGI Rule of Law (percentil) | 31,55 | 2025 | Derivado (método) | 2,8 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 64,08 | 2025 | Derivado (método) | 67,6 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 26,96 | 2025 | Derivado (método) | 21,2 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 18,45 | 2025 | Derivado (método) | 10,6 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 33,00 | 2024 | Observado | 30,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
+| WGI Rule of Law (percentil) | 31,55 | 2025 | Derivado (método) | 26,9 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração
 

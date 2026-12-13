@@ -1,11 +1,11 @@
-# Korea, Dem. People's Rep. — Análise de país (método v7.7)
+# Korea, Dem. People's Rep. — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 29,7/100 · Fit share: 35% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.8 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 30,3/100 · Fit share: 35% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 29,7. Cenário pessimista: 12,9. Cenário optimista: 71,5.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 30,3. Cenário pessimista: 13,1. Cenário optimista: 71,7.
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F
 | D Setor Externo | 16,0% | 100,0 | ×1,00 — série de 5 anos em 1/11 indicadores — ×1,00 declarado | 58,6 | 9% ⚠ Parcial | `████████████░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 53,9 | ×1,00 — série de 5 anos em 9/25 indicadores — ×1,00 declarado | 53,9 | 59% | `███████████░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 15,4 | ×1,00 — estável (+0,0 pontos) | 15,4 | 40% ⚠ Parcial | `███░░░░░░░░░░░░░░░░░` |
-| F2 Governação e Estado de direito | 7,0% | 6,0 | ×1,00 — estável (+2,3 pontos) | 6,0 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
+| F2 Governação e Estado de direito | 7,0% | 9,2 | ×1,00 — estável (+0,9 pontos) | 9,2 | 100% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 64,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 64,8 | 85% | `█████████████░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
 
@@ -146,7 +146,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 46,12 | 2025 | Derivado (método) | 29,3 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 46,12 | 2025 | Derivado (método) | 45,1 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
 | Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 0,49 | 2025 | Derivado (método) | 0,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
 | Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 2,91 | 2025 | Derivado (método) | 0,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 15,00 | 2024 | Observado | 0,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |

@@ -1,12 +1,12 @@
-# Germany — Análise de país (método v7.7)
+# Germany — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Forte · Score: 80,3/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.8 · Classificação: Forte · Score: 80,4/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 69,3 · máximo 82,9 (informativos)
+- Limites extremos: mínimo 69,5 · máximo 83,1 (informativos)
 
 ## Scores por bloco
 
@@ -18,7 +18,7 @@ Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 | D Setor Externo | 16,0% | 73,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,3 | 76% | `███████████████░░░░░` |
 | E Trabalho e Social | 16,0% | 98,2 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 98,2 | 80% | `████████████████████` |
 | F1 Capacidade Estatal | 7,0% | 92,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 92,9 | 85% | `███████████████████░` |
-| F2 Governação e Estado de direito | 7,0% | 88,3 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 88,3 | 100% | `██████████████████░░` |
+| F2 Governação e Estado de direito | 7,0% | 90,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,7 | 100% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 90% | `████████████████████` |
 
@@ -147,7 +147,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 53,40 | 2025 | Derivado (método) | 42,5 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 53,40 | 2025 | Derivado (método) | 54,2 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
 | Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 90,20 | 2025 | Derivado (método) | 100,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
 | Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 94,17 | 2025 | Derivado (método) | 100,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 75,00 | 2024 | Observado | 100,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |

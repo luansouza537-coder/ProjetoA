@@ -1,9 +1,9 @@
-# Syrian Arab Republic — Análise de país (método v7.7)
+# Syrian Arab Republic — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 31,8/100 · Fit share: 40% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.8 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 31,8/100 · Fit share: 40% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F1, F2, G, H)). Cenário central: 31,8. Cenário pessimista: 15,4. Cenário optimista: 69,3.
 

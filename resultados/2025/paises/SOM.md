@@ -1,9 +1,9 @@
-# Somalia, Fed. Rep. — Análise de país (método v7.7)
+# Somalia, Fed. Rep. — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 32,7/100 · Fit share: 60% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v7.8 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 32,7/100 · Fit share: 60% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 32,7. Cenário pessimista: 23,0. Cenário optimista: 55,8.
 
@@ -19,7 +19,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E
 | F1 Capacidade Estatal | 7,0% | 6,4 | ×1,05 — melhorando (+5,9 pontos) | 6,7 | 75% | `█░░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 5,7 | ×1,00 — estável (+4,4 pontos) | 5,7 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 5,7 | ×1,00 — estável (+4,5 pontos) | 5,7 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -171,7 +171,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Democracia liberal (V-Dem × 100) | 12,80 | 2025 | Observado | 0,0 | 25% | V-Dem via Our World in Data (liberal-democracy-index); Índice de democracia liberal do V-Dem (0–1) × 100 |
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 8,00 | 2025 | Derivado (método) | 0,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 61,90 | 2025 | Observado | 34,0 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
-| WGI Voice & Accountability (percentil) | 10,40 | 2025 | Derivado (método) | 0,0 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
+| WGI Voice & Accountability (percentil) | 10,40 | 2025 | Derivado (método) | 0,5 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
 | Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 55,47 | 2021 | Derivado (substituição) | 0,0 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 33,70 | 2025 | Observado | 0,0 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
 

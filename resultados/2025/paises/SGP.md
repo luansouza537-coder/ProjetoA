@@ -1,12 +1,12 @@
-# Singapore — Análise de país (método v7.7)
+# Singapore — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P3 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Intermédio (1 veto macro) · Score: 70,9/100 · Fit share: 70% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.8 · Classificação: Intermédio (1 veto macro) · Score: 71,2/100 · Fit share: 70% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Intermédio; faixa Intermédio a Intermédio — teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 55,6 · máximo 77,5 (informativos)
+- Limites extremos: mínimo 55,8 · máximo 77,7 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P3 · Grupo de dívida: emergente
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
 | F2 Governação e Estado de direito | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 100% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,05 — melhorando (+21,8 pontos) | 18,5 | 85% | `████░░░░░░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 20,8 | ×1,00 — estável (+0,6 pontos) | 20,8 | 90% | `████░░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 22,6 | ×1,00 — estável (+0,3 pontos) | 22,6 | 90% | `█████░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -170,7 +170,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Democracia liberal (V-Dem × 100) | 36,00 | 2025 | Observado | 15,0 | 25% | V-Dem via Our World in Data (liberal-democracy-index); Índice de democracia liberal do V-Dem (0–1) × 100 |
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 48,00 | 2025 | Derivado (método) | 20,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 40,00 | 2025 | Observado | 0,0 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
-| WGI Voice & Accountability (percentil) | 45,54 | 2025 | Derivado (método) | 28,3 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
+| WGI Voice & Accountability (percentil) | 45,54 | 2025 | Derivado (método) | 44,4 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
 | Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 55,20 | 2021 | Derivado (substituição) | 0,0 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 78,50 | 2025 | Observado | 81,4 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
 

@@ -1,9 +1,9 @@
-# Iceland — Análise de país (método v7.7)
+# Iceland — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Forte · Score: 80,2/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.8 · Classificação: Forte · Score: 80,1/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
 - Limites extremos: mínimo 67,7 · máximo 82,9 (informativos)
@@ -18,7 +18,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | D Setor Externo | 16,0% | 50,9 | ×0,95 — deteriorando (-41,8 pontos) | 48,4 | 60% | `██████████░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 98,3 | ×1,00 — estável (+4,4 pontos) | 98,3 | 80% | `████████████████████` |
 | F1 Capacidade Estatal | 7,0% | 83,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 83,3 | 85% | `█████████████████░░░` |
-| F2 Governação e Estado de direito | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 100% | `████████████████████` |
+| F2 Governação e Estado de direito | 7,0% | 99,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,1 | 100% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 34,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 34,1 | 85% | `███████░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 99,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,8 | 90% | `████████████████████` |
 
@@ -148,7 +148,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 94,17 | 2025 | Derivado (método) | 100,0 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 86,27 | 2025 | Derivado (método) | 100,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 86,27 | 2025 | Derivado (método) | 95,3 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
 | Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 95,15 | 2025 | Derivado (método) | 100,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 77,00 | 2024 | Observado | 100,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
 | WGI Rule of Law (percentil) | 94,66 | 2025 | Derivado (método) | 100,0 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |

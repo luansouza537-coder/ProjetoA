@@ -442,3 +442,14 @@ def test_outros_esconde_valores_implausiveis():
     finais = {CHAVE_OUTROS: {"salario_minimo": {"URY": {2024: 63.0}}, "salario_medio": {"URY": {2024: 1636.0}}}}
     o = outros_dados("URY", 2025, finais, fontes)
     assert "salario_minimo" not in o and o["salario_medio"]["valor"] == 1636.0
+
+
+def test_v78_governacao_a_meio_da_tabela_vale_50():
+    from motor.escalas import pontuar
+    c = carregar_config(RAIZ / "config" / "v7.8.yaml")
+    sub = c["blocos"]["F2"]["indicadores"]["governanca"]["sub"]
+    assert abs(pontuar(50, sub["wgi_cc"]["escala"]) - 50) < 1e-9
+    tetos = {t["bloco"]: t["limiar"] for t in c["teto_instituicoes"]}
+    assert tetos == {"F2": 35, "H": 25}
+    antiga = carregar_config(RAIZ / "config" / "v7.7.yaml")        # versões antigas não mudam
+    assert antiga["blocos"]["F2"]["indicadores"]["governanca"]["sub"]["wgi_cc"]["escala"]["vermelho"] == 30

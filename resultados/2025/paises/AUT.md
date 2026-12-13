@@ -1,12 +1,12 @@
-# Austria — Análise de país (método v7.7)
+# Austria — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Forte · Score: 76,0/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.8 · Classificação: Forte · Score: 75,7/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 65,6 · máximo 79,1 (informativos)
+- Limites extremos: mínimo 65,3 · máximo 78,7 (informativos)
 
 ## Scores por bloco
 
@@ -18,7 +18,7 @@ Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 | D Setor Externo | 16,0% | 68,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 68,6 | 76% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 90,2 | ×0,95 — deteriorando (-21,5 pontos) | 85,7 | 80% | `█████████████████░░░` |
 | F1 Capacidade Estatal | 7,0% | 93,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 93,7 | 85% | `███████████████████░` |
-| F2 Governação e Estado de direito | 7,0% | 90,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,8 | 100% | `██████████████████░░` |
+| F2 Governação e Estado de direito | 7,0% | 90,7 | ×0,95 — deteriorando (-8,2 pontos) | 86,1 | 100% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 90% | `████████████████████` |
 
@@ -147,10 +147,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 62,14 | 2025 | Derivado (método) | 58,4 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 86,76 | 2025 | Derivado (método) | 100,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
-| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 88,83 | 2025 | Derivado (método) | 100,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
-| Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 67,00 | 2024 | Observado | 92,5 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 62,14 | 2025 | Derivado (método) | 65,2 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 86,76 | 2025 | Derivado (método) | 96,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 88,83 | 2025 | Derivado (método) | 98,5 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 67,00 | 2024 | Observado | 86,7 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
 | WGI Rule of Law (percentil) | 95,63 | 2025 | Derivado (método) | 100,0 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração

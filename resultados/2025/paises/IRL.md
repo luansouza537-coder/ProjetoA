@@ -1,9 +1,9 @@
-# Ireland — Análise de país (método v7.7)
+# Ireland — Análise de país (método v7.8)
 Ano de referência: 2025 · Perfis: P1, P2, P3 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.7 · Classificação: Forte · Score: 86,3/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.8 · Classificação: Forte · Score: 86,3/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Forte; faixa Forte a Forte
 - Limites extremos: mínimo 74,5 · máximo 88,3 (informativos)
@@ -17,8 +17,8 @@ Ano de referência: 2025 · Perfis: P1, P2, P3 · Grupo de dívida: avancada
 | C Fiscal | 13,0% | 98,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 98,0 | 94% | `████████████████████` |
 | D Setor Externo | 16,0% | 68,6 | ×1,05 — melhorando (+33,3 pontos) | 72,1 | 76% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 98,1 | ×1,00 — estável (+4,7 pontos) | 98,1 | 80% | `████████████████████` |
-| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 85% | `████████████████████` |
-| F2 Governação e Estado de direito | 7,0% | 94,6 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,6 | 100% | `███████████████████░` |
+| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
+| F2 Governação e Estado de direito | 7,0% | 95,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 95,0 | 100% | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 24,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 24,9 | 85% | `█████░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 90% | `████████████████████` |
 
@@ -147,7 +147,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 70,39 | 2025 | Derivado (método) | 73,4 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 70,39 | 2025 | Derivado (método) | 75,5 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
 | Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 96,57 | 2025 | Derivado (método) | 100,0 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
 | Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 91,26 | 2025 | Derivado (método) | 100,0 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
 | Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 77,00 | 2024 | Observado | 100,0 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
