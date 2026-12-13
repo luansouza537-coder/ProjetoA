@@ -276,7 +276,7 @@ def pagina(titulo: str, corpo: str, raiz: str = "", ativo: str = "", descricao: 
 <meta name="description" content="{html.escape(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{raiz}estilo.css">
 </head>
 <body>
@@ -377,6 +377,46 @@ def mapa_svg(raiz: pathlib.Path, linhas, prefixo="paises/") -> tuple[str, list]:
     return svg, fora_do_mapa
 
 
+ASCII_DENSIDADE = " .:-=+*#%@"
+
+
+@functools.lru_cache(maxsize=4)
+def _mapa_ascii(caminho: str, colunas: int = 150) -> tuple[str, dict]:
+    """Mapa-múndi em arte ASCII: a densidade de caracteres desenha os continentes (textura do herói).
+    Devolve o texto e, para cada país, o centro da caixa em % da largura e altura do texto."""
+    m = json.loads(pathlib.Path(caminho).read_text(encoding="utf-8"))
+    x0, y0, w, h = (float(v) for v in m["viewBox"].split())
+    cw = w / colunas
+    ch = cw / 0.6                       # um carácter mono tem ~0,6 de largura por 1 de altura
+    linhas_n = max(1, round(h / ch))
+    arestas, centros = [], {}
+    for iso, d in m["paises"].items():
+        xs, ys = [], []
+        for anel in re.findall(r"M([^MZ]+)Z?", d):
+            pts = [tuple(map(float, p.split(","))) for p in anel.split("L") if p.strip()]
+            for (ax, ay), (bx, by) in zip(pts, pts[1:] + pts[:1]):
+                if ay != by:
+                    arestas.append((ax, ay, bx, by))
+            xs += [p[0] for p in pts]
+            ys += [p[1] for p in pts]
+        if xs:
+            centros[iso] = ((min(xs) + max(xs)) / 2 - x0) / w * 100, ((min(ys) + max(ys)) / 2 - y0) / h * 100
+    sub = 4
+    grelha = [[0.0] * colunas for _ in range(linhas_n)]
+    for r in range(linhas_n):
+        for k in range(sub):
+            y = y0 + (r + (k + 0.5) / sub) * ch
+            xs = sorted(ax + (y - ay) * (bx - ax) / (by - ay) for ax, ay, bx, by in arestas
+                        if (ay <= y < by) or (by <= y < ay))
+            for a, b in zip(xs[::2], xs[1::2]):        # regra par-ímpar
+                ca, cb = (a - x0) / cw, (b - x0) / cw
+                for c in range(max(0, int(ca)), min(colunas, int(cb) + 1)):
+                    grelha[r][c] += max(0.0, min(cb, c + 1) - max(ca, c)) / sub
+    n = len(ASCII_DENSIDADE) - 1
+    texto = "\n".join("".join(ASCII_DENSIDADE[min(n, round(v * n))] for v in linha) for linha in grelha)
+    return texto, centros
+
+
 def legenda_classes(contagem=None) -> str:
     itens = []
     for k, c in enumerate(CLASSES):
@@ -389,7 +429,6 @@ def legenda_classes(contagem=None) -> str:
 def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
     contagem = {c: sum(1 for l in ok if l["base"] == c) for c in CLASSES}
     mapa, fora = mapa_svg(raiz, linhas)
-    areas = "".join(f"<div><dt>{nome}</dt><dd>{txt}</dd></div>" for nome, _, txt in AREAS.values())
     limites = [("Forte", 75, 100), ("Moderado", 55, 75), ("Intermédio", 40, 55), ("Frágil", 25, 40), ("Crítico", 0, 25)]
     escala = "".join(f'<span class="m{CLASSES.index(c)}b" style="width:{hi - lo}%" title="{c}: {lo} a {hi}"></span>'
                      for c, lo, hi in reversed(limites))
@@ -404,18 +443,10 @@ def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
     bons = [l for l in ok if not l["dados_limitados"]]
     destaques = (f'<div class="destaques"><div><h3>Notas mais altas</h3><ol class="lista-paises">{lista(bons[:5])}</ol></div>'
                  f'<div><h3>Notas mais baixas</h3><ol class="lista-paises">{lista(bons[-5:][::-1])}</ol></div></div>'
-                 f'<p class="menor">Só países com dados para pelo menos {FIT_SHARE_BOM}% do que o método avalia.</p>')
+                 f'<p class="menor" style="margin-top:16px">Só países com dados para pelo menos {FIT_SHARE_BOM}% do que o método avalia.</p>')
     por_area = "".join(f'<a class="chip" href="explorar.html?ordem={b}">{AREAS[b][0]}</a>' for b in AREAS)
     faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in FAQ)
     nomes = json.dumps(sorted([[l["nome_pt"], l["iso3"]] for l in linhas]), ensure_ascii=False)
-    forte_crit = ""
-    if taxas:
-        forte_crit = ("<p>Contas feitas com a nota que cada país teria tido em cada ano entre 2005 e 2021, só com os "
-                      "dados conhecidos na altura. "
-                      '<a href="validacao.html">Como testámos o método</a>.</p>'
-                      "<p>As crises bancárias são outra história: acontecem sobretudo em países ricos com crédito a "
-                      "crescer depressa, que têm notas altas. Por isso cada ficha mostra à parte um "
-                      '<a href="metodo.html#risco-bancario">risco de crise bancária</a>, que não conta para a nota.</p>')
     total = sum(contagem.values()) or 1
     distrib = "".join(
         f'<span class="m{CLASSES.index(c)}b" style="width:{contagem[c] / total * 100:.2f}%" title="{c}: {contagem[c]}"></span>'
@@ -424,19 +455,38 @@ def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
         f'<a href="explorar.html?classe={c}"><span class="leg-cor m{CLASSES.index(c)}b" aria-hidden="true"></span>'
         f'<strong>{contagem[c]}</strong> {c}</a>' for c in CLASSES)
     sem_nota = len(linhas) - len(ok)
-    areas_cartoes = "".join(f'<li><span class="area-n">{k:02d}</span><h3>{nome}</h3><p>{txt}</p></li>'
+    areas_cartoes = "".join(f'<li class="cartao"><span class="area-n">{k:02d}</span><h3>{nome}</h3><p>{txt}</p></li>'
                             for k, (nome, _, txt) in enumerate(AREAS.values(), 1))
-    crises = ""
+
+    # textura do herói: mapa em ASCII, com um marcador no país de nota mais alta
+    textura = ""
+    f_mapa = raiz / "dados" / "mapa_mundo.json"
+    if f_mapa.exists():
+        ascii_txt, centros = _mapa_ascii(str(f_mapa))
+        marca = ""
+        if bons and bons[0]["iso3"] in centros:
+            x, y = centros[bons[0]["iso3"]]
+            marca = (f'<span class="heroi-marca" style="left:{x:.1f}%;top:{y:.1f}%"></span>'
+                     f'<span class="heroi-local" style="left:{x:.1f}%;top:{y:.1f}%">01 · {html.escape(bons[0]["nome_pt"])} · '
+                     f'{_n(bons[0]["score"], 0)}</span>')
+        textura = f'<div class="heroi-ascii" aria-hidden="true"><div class="heroi-mapa"><pre>{ascii_txt}</pre>{marca}</div></div>'
+
+    crises = forte_crit = ""
     if taxas:
-        crises = (f'<div class="contraste"><div><span class="contraste-n">{_n(taxas[0][1], 0)}<small>em 100</small></span>'
-                  f'<span>{selo("Forte")} tiveram crise de dívida ou de moeda em 3 anos</span></div>'
-                  f'<div><span class="contraste-n">{_n(taxas[-1][1], 0)}<small>em 100</small></span>'
-                  f'<span>{selo("Crítico")} tiveram crise de dívida ou de moeda em 3 anos</span></div></div>')
+        crises = (f'<div class="contraste"><div><span class="rotulo">Nota Forte</span><span class="contraste-n">{_n(taxas[0][1], 0)}'
+                  f'<small>em 100</small></span><span>tiveram uma crise de dívida ou de moeda nos 3 anos seguintes.</span></div>'
+                  f'<div><span class="rotulo">Nota Crítico</span><span class="contraste-n">{_n(taxas[-1][1], 0)}'
+                  f'<small>em 100</small></span><span>tiveram uma crise de dívida ou de moeda nos 3 anos seguintes.</span></div></div>')
+        forte_crit = ("<p>Contas feitas com a nota que cada país teria tido em cada ano entre 2005 e 2021, só com os "
+                      'dados conhecidos na altura. <a href="validacao.html">Como testámos o método</a>.</p>'
+                      "<p>As crises bancárias são outra história: acontecem sobretudo em países ricos com crédito a "
+                      "crescer depressa, que têm notas altas. Por isso cada ficha mostra à parte um "
+                      '<a href="metodo.html#risco-bancario">risco de crise bancária</a>, que não conta para a nota.</p>')
     corpo = f"""
-<section class="noite">
-<div class="faixa noite-in">
-<div class="noite-txt">
-<p class="sobretitulo">Dados de {ano} · {len(ok)} países com nota · atualizado todos os meses</p>
+<section class="heroi">
+{textura}
+<div class="faixa heroi-in">
+<p class="sobretitulo">Dados de {ano} · {len(ok)} países com nota</p>
 <h1>Como está cada país, medido com dados públicos</h1>
 <p class="abertura-txt">Uma nota de 0 a 100 e uma classe para cada país, calculadas com as mesmas regras para todos a
 partir de cerca de 80 indicadores do Banco Mundial, do FMI, da OMS, da ONU e de outras fontes abertas. Cada ficha mostra o que pesa
@@ -450,55 +500,59 @@ na nota, de onde vem cada número e o que falta.</p>
 <p class="menor abertura-ex">Por exemplo: <a href="paises/BRA.html">Brasil</a>, <a href="paises/PRT.html">Portugal</a>,
 <a href="paises/AGO.html">Angola</a>, <a href="paises/MOZ.html">Moçambique</a>, <a href="paises/USA.html">Estados Unidos</a>.</p>
 </div>
-<div class="noite-mapa">
-<div class="distrib" role="img" aria-label="{"; ".join(f"{c}: {contagem[c]} países" for c in CLASSES)}">{distrib}</div>
-<div class="distrib-rot">{distrib_rot}</div>
-<div class="mapa-caixa">{mapa}</div>
-<p class="menor">{f"{sem_nota} territórios sem dados suficientes para ter nota (a cinzento). " if sem_nota else ""}Pequenos
-demais para o mapa (têm nota, veja a ficha): {", ".join(f'<a href="paises/{l["iso3"]}.html">{html.escape(l["nome_pt"])}</a>' for l in fora)}.</p>
-</div>
-</div>
 </section>
 <script type="application/json" id="dados-nomes">{nomes}</script>
 
-<section class="faixa secao">
-<h2>Ranking {ano}</h2>
-{destaques}
-<p class="menor" style="margin-top:18px">Ordenar por área:</p>
-<div class="chips">{por_area}</div>
-<p><a class="botao" href="explorar.html">Todos os países</a> <a class="botao sec" href="comparar.html">Comparar países</a>
-<a class="botao sec" href="mudou.html">O que mudou</a></p>
+<section class="faixa">
+<header class="cab-secao"><p class="rotulo">Mapa {ano}</p><h2>O mundo em {ano}</h2>
+<p>A cor de cada país é a sua classe. Toque num país para abrir a ficha.</p></header>
+<div class="distrib" role="img" aria-label="{"; ".join(f"{c}: {contagem[c]} países" for c in CLASSES)}">{distrib}</div>
+<div class="distrib-rot">{distrib_rot}</div>
+<div class="mapa-caixa">{mapa}</div>
+<p class="menor" style="margin-top:16px">{f"{sem_nota} territórios sem dados suficientes para ter nota (a cinzento-escuro). " if sem_nota else ""}Pequenos
+demais para o mapa (têm nota, veja a ficha): {", ".join(f'<a href="paises/{l["iso3"]}.html">{html.escape(l["nome_pt"])}</a>' for l in fora)}.</p>
 </section>
 
-<section class="faixa secao">
-<h2>As classes</h2>
-<p class="lead">A classe segue a nota, com exceções. Um alerta grave — guerra, dívida em incumprimento, inflação
+<section class="faixa">
+<header class="cab-secao"><p class="rotulo">Ranking {ano}</p><h2>Do mais sólido ao mais frágil</h2>
+<p>Os cinco países com a nota mais alta e os cinco com a mais baixa.</p></header>
+{destaques}
+<div class="chips" aria-label="Ordenar por área">{por_area}</div>
+<div class="botoes"><a class="botao" href="explorar.html">Todos os países</a><a class="botao sec" href="comparar.html">Comparar países</a><a class="botao sec" href="mudou.html">O que mudou</a></div>
+</section>
+
+<section class="faixa-azul" style="margin-top:88px">
+<div class="faixa"><p>As mesmas regras para todos os países, cerca de 80 indicadores públicos, atualizado todos os meses.</p>
+<a href="metodo.html">Como funciona →</a></div>
+</section>
+
+<section class="faixa">
+<header class="cab-secao"><p class="rotulo">Método</p><h2>O que entra na nota</h2>
+<p>Nove áreas, cada uma com nota própria de 0 a 100. A nota geral é a média ponderada das áreas
+(os pesos estão em <a href="metodo.html">Como funciona</a>).</p></header>
+<ol class="cartoes">{areas_cartoes}</ol>
+</section>
+
+<section class="faixa">
+<header class="cab-secao"><p class="rotulo">Classes</p><h2>O que quer dizer cada classe</h2>
+<p>A classe segue a nota, com exceções. Um alerta grave — guerra, dívida em incumprimento, inflação
 acima de 25%, reservas quase esgotadas, dívida pública alta e a subir, pagamento da dívida externa acima de 40% das
 exportações ou moeda sob forte pressão — baixa a classe um degrau; dois ou mais levam a Crítico. E um país não passa
-de Moderado sem liberdades e justiça mínimas, ou com dados para menos de 65% do que o método avalia.</p>
+de Moderado sem liberdades e justiça mínimas, ou com dados para menos de 65% do que o método avalia.</p></header>
 <div class="escala" aria-hidden="true">{escala}</div>
 <div class="escala-rot" aria-hidden="true">{escala_rot}</div>
 <div class="tabela"><table class="classes-tab"><thead><tr><th>Classe</th><th class="num">Nota</th><th>O que quer dizer</th>
 <th class="num">Países</th></tr></thead><tbody>{classes}</tbody></table></div>
 </section>
 
-<section class="faixa secao">
-<h2>O que entra na nota</h2>
-<p class="lead">Nove áreas, cada uma com nota própria de 0 a 100. A nota geral é a média ponderada das áreas
-(os pesos estão em <a href="metodo.html">Como funciona</a>).</p>
-<ol class="areas-cartoes">{areas_cartoes}</ol>
-</section>
-
-<section class="noite noite-faixa">
-<div class="faixa secao">
-<h2>A nota antecipa crises?</h2>
+<section class="faixa">
+<header class="cab-secao"><p class="rotulo">Teste 2005–2021</p><h2>A nota antecipa crises?</h2></header>
 {crises}
 {forte_crit}
-</div>
 </section>
 
-<section class="faixa secao">
-<h2>Perguntas frequentes</h2>
+<section class="faixa">
+<header class="cab-secao"><p class="rotulo">Perguntas</p><h2>Perguntas frequentes</h2></header>
 <div class="faq">{faq}</div>
 </section>
 """
