@@ -32,17 +32,17 @@ CLASSE_TXT = {
     "Frágil": "Desequilíbrios importantes em várias áreas ao mesmo tempo.",
     "Crítico": "Problemas graves — guerra, dívida em incumprimento, inflação descontrolada — ou várias áreas muito fracas.",
 }
-# área: (nome simples, ícone, o que mede)
+# área: (nome simples, ícone (não usado desde o redesenho), o que mede)
 AREAS = {
-    "A": ("Economia e produção", "🏭", "Crescimento, rendimento por pessoa, investimento e indústria."),
-    "B": ("Preços, moeda e bancos", "💶", "Inflação, taxa de câmbio, juros e saúde do crédito."),
-    "C": ("Contas do Estado", "🏛️", "Saldo do orçamento, receita, dívida pública e quanto se paga de juros."),
-    "D": ("Relações com o exterior", "🌍", "Comércio, reservas em moeda estrangeira e dívida ao exterior."),
-    "E": ("Trabalho e condições de vida", "👥", "Emprego, desigualdade, pobreza, fome, esperança de vida, saúde e educação."),
-    "F1": ("Capacidade do Estado", "⚙️", "Eficácia do governo, segurança e acesso a água, saneamento, eletricidade e internet."),
-    "F2": ("Governação e justiça", "⚖️", "Estabilidade política, qualidade das regras, corrupção e Estado de direito."),
-    "G": ("População", "📈", "Filhos por mulher, envelhecimento e migração."),
-    "H": ("Liberdades e direitos", "🗽", "Democracia, direitos políticos e civis, liberdade de expressão e de imprensa, poder político das mulheres."),
+    "A": ("Economia e produção", "", "Crescimento, rendimento por pessoa, investimento e indústria."),
+    "B": ("Preços, moeda e bancos", "", "Inflação, taxa de câmbio, juros e saúde do crédito."),
+    "C": ("Contas do Estado", "", "Saldo do orçamento, receita, dívida pública e quanto se paga de juros."),
+    "D": ("Relações com o exterior", "", "Comércio, reservas em moeda estrangeira e dívida ao exterior."),
+    "E": ("Trabalho e condições de vida", "", "Emprego, desigualdade, pobreza, fome, esperança de vida, saúde e educação."),
+    "F1": ("Capacidade do Estado", "", "Eficácia do governo, segurança e acesso a água, saneamento, eletricidade e internet."),
+    "F2": ("Governação e justiça", "", "Estabilidade política, qualidade das regras, corrupção e Estado de direito."),
+    "G": ("População", "", "Filhos por mulher, envelhecimento e migração."),
+    "H": ("Liberdades e direitos", "", "Democracia, direitos políticos e civis, liberdade de expressão e de imprensa, poder político das mulheres."),
 }
 REGIME_TXT = {0: "autocracia fechada", 1: "autocracia eleitoral", 2: "democracia eleitoral", 3: "democracia liberal"}
 REGIOES = {
@@ -155,8 +155,8 @@ FAQ = [
      "V-Dem, Freedom House e Repórteres Sem Fronteiras (democracia e liberdades). Os dados são atualizados "
      "todos os meses."),
     ("A nota é uma previsão?",
-     "Não. É um retrato do estado do país hoje, área a área. Mas o método foi testado nos últimos 20 anos e os "
-     "países com nota baixa tiveram muito mais crises — sinal de que a nota mede algo real."),
+     "Não. É um retrato do estado do país hoje, área a área. Testámos o método nos anos de 2005 a 2021: os países "
+     "com nota baixa tiveram muito mais crises de dívida e de moeda nos três anos seguintes."),
     ("Porque é que um país não tem nota?",
      "Para dar uma nota exigimos dados suficientes em pelo menos 5 áreas, e pelo menos uma tem de ser económica "
      "(preços e moeda, contas do Estado ou relações com o exterior). Alguns microestados, territórios e países "
@@ -241,12 +241,12 @@ def pagina(titulo: str, corpo: str, raiz: str = "", ativo: str = "", descricao: 
 <meta name="description" content="{html.escape(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{raiz}estilo.css">
 </head>
 <body>
 <header class="topo"><div class="faixa topo-in">
-<a class="marca" href="{raiz}index.html"><span class="marca-icone" aria-hidden="true">◎</span>{NOME_SITE}</a>
+<a class="marca" href="{raiz}index.html">{NOME_SITE}</a>
 <nav aria-label="Principal">{nav("index.html", "Início", "inicio")}{nav("explorar.html", "Explorar", "explorar")}{nav("comparar.html", "Comparar", "comparar")}{nav("metodo.html", "Como funciona", "metodo")}{nav("mudou.html", "O que mudou", "mudou")}</nav>
 </div></header>
 <main>
@@ -345,91 +345,83 @@ def legenda_classes(contagem=None) -> str:
 def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
     contagem = {c: sum(1 for l in ok if l["base"] == c) for c in CLASSES}
     mapa, fora = mapa_svg(raiz, linhas)
-    areas = "".join(
-        f'<div class="area-cartao"><div class="area-icone" aria-hidden="true">{ic}</div>'
-        f'<h3>{nome}</h3><p>{txt}</p></div>' for nome, ic, txt in AREAS.values())
+    areas = "".join(f"<div><dt>{nome}</dt><dd>{txt}</dd></div>" for nome, _, txt in AREAS.values())
+    limites = [("Forte", 75, 100), ("Moderado", 55, 75), ("Intermédio", 40, 55), ("Frágil", 25, 40), ("Crítico", 0, 25)]
+    escala = "".join(f'<span class="m{CLASSES.index(c)}b" style="width:{hi - lo}%" title="{c}: {lo} a {hi}"></span>'
+                     for c, lo, hi in reversed(limites))
+    escala_rot = "".join(f'<span style="width:{hi - lo}%">{lo}</span>' for c, lo, hi in reversed(limites)) + "<span>100</span>"
     classes = "".join(
-        f'<div class="classe-cartao c{k}"><div class="classe-topo">{selo(c)}'
-        f'<span class="classe-faixa">nota {lim}</span></div><p>{CLASSE_TXT[c]}</p>'
-        f'<p class="menor">{contagem[c]} países</p></div>'
-        for k, (c, lim) in enumerate(zip(CLASSES, ["75 a 100", "55 a 75", "40 a 55", "25 a 40", "0 a 25"])))
+        f'<tr><td>{selo(c)}</td><td class="num">{lo}–{hi}</td><td>{CLASSE_TXT[c]}</td>'
+        f'<td class="num"><a href="explorar.html?classe={c}">{contagem[c]}</a></td></tr>' for c, lo, hi in limites)
 
     def lista(ls):
         return "".join(f'<li><a href="paises/{l["iso3"]}.html"><span>{html.escape(l["nome_pt"])}</span>'
                        f'<span class="nota-peq">{_n(l["score"], 0)}</span></a></li>' for l in ls)
     destaques = (f'<div class="destaques"><div><h3>Notas mais altas</h3><ol class="lista-paises">{lista(ok[:5])}</ol></div>'
                  f'<div><h3>Notas mais baixas</h3><ol class="lista-paises">{lista(ok[-5:][::-1])}</ol></div></div>')
-    por_area = "".join(f'<a class="chip" href="explorar.html?ordem={b}">{AREAS[b][1]} {AREAS[b][0]}</a>'
-                       for b in AREAS)
+    por_area = "".join(f'<a class="chip" href="explorar.html?ordem={b}">{AREAS[b][0]}</a>' for b in AREAS)
     faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in FAQ)
     nomes = json.dumps(sorted([[l["nome_pt"], l["iso3"]] for l in linhas]), ensure_ascii=False)
     forte_crit = ""
     if taxas:
-        forte_crit = (f"Nos últimos 20 anos, só {_n(taxas[0][1], 0)} em cada 100 países com nota Forte tiveram uma crise "
-                      f"de dívida ou de moeda nos 3 anos seguintes; nos Críticos foram {_n(taxas[-1][1], 0)} em cada 100.")
+        forte_crit = (f"<p>Entre 2005 e 2021, {_n(taxas[0][1], 0)} em cada 100 países com nota Forte tiveram uma crise de "
+                      f"dívida ou de moeda nos 3 anos seguintes. Nos Críticos foram {_n(taxas[-1][1], 0)} em cada 100. "
+                      '<a href="validacao.html">Como testámos o método</a>.</p>')
     corpo = f"""
-<section class="heroi"><div class="faixa">
-<p class="sobretitulo">Dados de {ano} · {len(ok)} países com nota</p>
-<h1>Conheça qualquer país<br>através dos dados.</h1>
-<p class="heroi-txt">Economia, contas do Estado, condições de vida, instituições e população — avaliadas com o mesmo
-método para todos os países e explicadas em linguagem simples.</p>
+<section class="faixa abertura">
+<p class="sobretitulo">Dados de {ano} · {len(ok)} países com nota · atualizado todos os meses</p>
+<h1>Como está cada país, medido com dados públicos</h1>
+<p class="abertura-txt">Uma nota de 0 a 100 e uma classe para cada país, calculadas com as mesmas regras para todos a
+partir de cerca de 70 indicadores do Banco Mundial, do FMI e de outras fontes abertas. Cada ficha mostra o que pesa
+na nota, de onde vem cada número e o que falta.</p>
 <form class="procura" role="search" data-procura>
 <label for="procura" class="sr">Procurar um país</label>
-<input id="procura" list="lista-paises" placeholder="Procure um país — por exemplo, Brasil" autocomplete="off">
+<input id="procura" list="lista-paises" placeholder="Nome do país" autocomplete="off">
 <datalist id="lista-paises"></datalist>
-<button type="submit">Ver país</button>
+<button type="submit">Abrir ficha</button>
 </form>
-<p class="menor heroi-ex">Experimente: <a href="paises/BRA.html">Brasil</a> · <a href="paises/PRT.html">Portugal</a> ·
-<a href="paises/AGO.html">Angola</a> · <a href="paises/MOZ.html">Moçambique</a> · <a href="paises/USA.html">Estados Unidos</a></p>
-</div></section>
+<p class="menor abertura-ex">Por exemplo: <a href="paises/BRA.html">Brasil</a>, <a href="paises/PRT.html">Portugal</a>,
+<a href="paises/AGO.html">Angola</a>, <a href="paises/MOZ.html">Moçambique</a>, <a href="paises/USA.html">Estados Unidos</a>.</p>
+</section>
 <script type="application/json" id="dados-nomes">{nomes}</script>
 
 <section class="faixa secao">
-<h2>O que é o {NOME_SITE}?</h2>
-<div class="duas-col">
-<p class="grande">É um retrato de cada país feito com dados públicos. Junta dezenas de indicadores — do crescimento
-da economia à corrupção, da dívida pública ao acesso à internet — e resume-os numa <strong>nota de 0 a 100</strong>,
-numa <strong>classe</strong> e numa leitura área a área.</p>
-<div>
-<p><strong>Para quê?</strong> Para perceber como está um país, o que corre bem e o que corre mal, e compará-lo com
-outros de forma justa, com as mesmas regras para todos.</p>
-<p><strong>Para quem?</strong> Estudantes, jornalistas, investidores e qualquer pessoa curiosa sobre o mundo.</p>
-</div></div>
-</section>
-
-<section class="faixa secao">
-<h2>O que analisamos</h2>
-<p class="lead">Nove áreas da vida de um país. Cada uma recebe uma nota de 0 a 100; a nota geral junta todas.</p>
-<div class="areas">{areas}</div>
-</section>
-
-<section class="faixa secao">
-<h2>Como ler a nota</h2>
-<p class="lead">Cada país fica numa de cinco classes. Guerra, dívida em incumprimento ou inflação descontrolada
-baixam a classe, seja qual for a nota.</p>
-<div class="classes">{classes}</div>
-</section>
-
-<section class="faixa secao">
 <h2>O mundo em {ano}</h2>
-<p class="lead">Clique num país para ver a sua ficha.</p>
 {legenda_classes(contagem)}
 <div class="mapa-caixa">{mapa}</div>
-<p class="menor">Países pequenos que não aparecem no mapa: {", ".join(f'<a href="paises/{l["iso3"]}.html">{html.escape(l["nome_pt"])}</a>' for l in fora)}.</p>
+<p class="menor">Não aparecem no mapa: {", ".join(f'<a href="paises/{l["iso3"]}.html">{html.escape(l["nome_pt"])}</a>' for l in fora)}.</p>
 </section>
 
 <section class="faixa secao">
-<h2>Explorar</h2>
+<h2>Ranking</h2>
 {destaques}
-<p><strong>Quem está melhor em cada área?</strong></p>
+<p class="menor" style="margin-top:18px">Ordenar por área:</p>
 <div class="chips">{por_area}</div>
-<p><a class="botao" href="explorar.html">Ver todos os países</a> <a class="botao sec" href="comparar.html">Comparar países</a></p>
+<p><a class="botao" href="explorar.html">Todos os países</a> <a class="botao sec" href="comparar.html">Comparar países</a>
+<a class="botao sec" href="mudou.html">O que mudou</a></p>
+</section>
+
+<section class="faixa secao">
+<h2>As classes</h2>
+<p class="lead">A classe segue a nota, com uma exceção: guerra, dívida em incumprimento, inflação acima de 25% ou
+reservas quase esgotadas baixam a classe, seja qual for a nota.</p>
+<div class="escala" aria-hidden="true">{escala}</div>
+<div class="escala-rot" aria-hidden="true">{escala_rot}</div>
+<div class="tabela"><table class="classes-tab"><thead><tr><th>Classe</th><th class="num">Nota</th><th>O que quer dizer</th>
+<th class="num">Países</th></tr></thead><tbody>{classes}</tbody></table></div>
+</section>
+
+<section class="faixa secao">
+<h2>O que entra na nota</h2>
+<p class="lead">Nove áreas, cada uma com nota própria de 0 a 100. A nota geral é a média ponderada das áreas
+(os pesos estão em <a href="metodo.html">Como funciona</a>).</p>
+<dl class="areas-lista">{areas}</dl>
 </section>
 
 <section class="faixa secao">
 <div class="caixa-info">
-<h2>O método é fiável?</h2>
-<p>{forte_crit} <a href="validacao.html">Ver como testámos o método</a>.</p>
+<h2>A nota antecipa crises?</h2>
+{forte_crit}
 </div>
 </section>
 
@@ -438,7 +430,7 @@ baixam a classe, seja qual for a nota.</p>
 <div class="faq">{faq}</div>
 </section>
 """
-    return pagina(f"{NOME_SITE} — conheça qualquer país através dos dados", corpo, ativo="inicio")
+    return pagina(f"{NOME_SITE}: como está cada país, em dados", corpo, ativo="inicio")
 
 
 # ---------------------------------------------------------------- explorar e comparar
@@ -493,7 +485,7 @@ def pagina_comparar(linhas) -> str:
 <div id="comparacao"></div>
 </section>
 <script type="application/json" id="dados-paises">{dados_json(linhas)}</script>
-<script type="application/json" id="dados-areas">{json.dumps({b: [AREAS[b][0], AREAS[b][1]] for b in AREAS}, ensure_ascii=False)}</script>
+<script type="application/json" id="dados-areas">{json.dumps({b: [AREAS[b][0], ""] for b in AREAS}, ensure_ascii=False)}</script>
 """
     return pagina(f"Comparar países — {NOME_SITE}", corpo, ativo="comparar")
 
@@ -642,7 +634,7 @@ def cartao_area(bid, bl, res, folhas) -> str:
                       f'<span class="tag t-{lc}">{lr}</span></li>')
     sem = "" if linhas else '<p class="menor">Ainda sem dados automáticos para esta área.</p>'
     nota = f'<span class="area-nota">{_n(s, 0)}</span>' if s is not None else '<span class="area-nota na">—</span>'
-    return (f'<article class="area-ficha"><header><span class="area-icone" aria-hidden="true">{ic}</span>'
+    return (f'<article class="area-ficha"><header>'
             f'<div><h3>{nome}</h3><p class="menor">{txt}</p></div>{nota}</header>'
             f'<div class="area-barra">{barra(s, cls)}<span class="tag t-{cls}">{rot}</span></div>'
             f'<ul class="indicadores">{"".join(linhas)}</ul>{sem}</article>')
@@ -762,7 +754,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                        "Isto acontece com microestados, territórios e países que deixaram de publicar estatísticas.</p>")
         graves = [v for v in r["vetos"] if v["estado"] == "acionado" and v["categoria"] != "alerta"]
         alerta = ("" if not graves else '<div class="avisos grave"><h2>Alertas graves</h2><ul>'
-                  + "".join(f'<li class="aviso-forte">⚠️ {VETO_TXT.get(v["id"], v["nome"])}</li>' for v in graves)
+                  + "".join(f'<li class="aviso-forte">{VETO_TXT.get(v["id"], v["nome"])}</li>' for v in graves)
                   + "</ul></div>")
         corpo = (cab + '<div class="caixa-info"><h2>Sem dados suficientes para dar uma nota</h2>' + explica + "</div>"
                  + alerta + notas_dados(entrada)
@@ -789,8 +781,8 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
     resumo = f'<p class="resumo">{resumo_texto(l, r, hist)}</p>'
     avisos = ""
     if vetos or alertas:
-        itens = "".join(f'<li class="aviso-forte">⚠️ {VETO_TXT.get(v["id"], v["nome"])}</li>' for v in vetos)
-        itens += "".join(f'<li>ℹ️ {ALERTA_TXT.get(v["id"], v["nome"] + " (perto do limite)")}</li>' for v in alertas)
+        itens = "".join(f'<li class="aviso-forte">{VETO_TXT.get(v["id"], v["nome"])}</li>' for v in vetos)
+        itens += "".join(f'<li>{ALERTA_TXT.get(v["id"], v["nome"] + " (perto do limite)")}</li>' for v in alertas)
         avisos = (f'<div class="avisos{" grave" if vetos else ""}"><h2>{"Alertas graves" if vetos else "A acompanhar"}</h2>'
                   f'<ul>{itens}</ul></div>')
     areas = "".join(cartao_area(b, None, res.get(b), folhas.get(b, [])) for b in AREAS if b in res)
@@ -800,7 +792,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
             continue
         s = res[b].get("ajustado")
         mr, mg = med_reg.get(b), med_rend.get(b)
-        linhas_cmp.append(f"<tr><th scope='row'>{AREAS[b][1]} {AREAS[b][0]}</th><td class='num'><strong>{_n(s, 0)}</strong></td>"
+        linhas_cmp.append(f"<tr><th scope='row'>{AREAS[b][0]}</th><td class='num'><strong>{_n(s, 0)}</strong></td>"
                           f"<td class='num'>{_n(mr, 0)}</td><td class='num'>{_n(mg, 0)}</td></tr>")
     comparacao = (f'<h2>Comparado com outros países</h2><p class="menor">Média dos países da mesma região '
                   f'({html.escape(l["regiao_pt"])}) e do mesmo grupo de rendimento ({l["rend_pt"].lower()}).</p>'
@@ -837,7 +829,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
 def pagina_metodo(cfg, versao, versao_doc=None) -> str:
     versao_doc = versao_doc or versao
     pesos = "".join(
-        f'<tr><td>{AREAS[b][1]} {AREAS[b][0]}</td><td>{AREAS[b][2]}</td><td class="num">{_n(v["peso"], 0)}%</td></tr>'
+        f'<tr><td>{AREAS[b][0]}</td><td>{AREAS[b][2]}</td><td class="num">{_n(v["peso"], 0)}%</td></tr>'
         for b, v in cfg["blocos"].items() if b in AREAS)
     corpo = f"""
 <section class="faixa secao estreito">

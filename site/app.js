@@ -38,6 +38,7 @@
   if (lista && paises) {
     const params = new URLSearchParams(location.search);
     if (params.get("ordem")) $("#ordem").value = params.get("ordem");
+    if (params.get("classe")) $("#fc").value = params.get("classe");
     const com = paises.filter(p => p.s != null);
     const pos = new Map([...com].sort((a, b) => b.s - a.s).map((p, i) => [p.i, i + 1]));
     const render = () => {
@@ -85,11 +86,11 @@
       h += linha("Classe", esc_.map(p => selo(p.c)), -1);
       const ss = esc_.map(p => p.s);
       h += linha("<strong>Nota geral</strong>", ss.map(s => `<strong>${num(s)}</strong><span class="barra"><i style="width:${s || 0}%"></i></span>`), melhorDe(ss));
-      for (const [b, [nome, ic]] of Object.entries(areas)) {
+      for (const [b, [nome]] of Object.entries(areas)) {
         const vs = esc_.map(p => p.b[b]);
-        h += linha(`${ic} ${nome}`, vs.map(v => `<strong>${num(v)}</strong><span class="barra ${leitura(v)}"><i style="width:${v || 0}%"></i></span>`), melhorDe(vs));
+        h += linha(nome, vs.map(v => `<strong>${num(v)}</strong><span class="barra ${leitura(v)}"><i style="width:${v || 0}%"></i></span>`), melhorDe(vs));
       }
-      caixa.innerHTML = `<div class="cmp-grelha">${h}</div><p class="menor">★ = melhor nota da comparação nessa área. Notas de 0 a 100.</p>`;
+      caixa.innerHTML = `<div class="cmp-grelha">${h}</div><p class="menor">Fundo sombreado: a nota mais alta da comparação em cada área. Notas de 0 a 100.</p>`;
     };
     sels.forEach(s => s.addEventListener("change", render));
     render();

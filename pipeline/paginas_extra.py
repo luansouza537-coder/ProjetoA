@@ -174,7 +174,7 @@ def pagina_revisao(filas: list[tuple[int, list[dict], list[str]]], nomes) -> str
     for ano, confirmar, avisos in filas:
         partes.append(f"<h2>Ano avaliado {ano} — {len(confirmar)} por confirmar</h2>")
         if avisos:
-            partes.append('<div class="avisos"><ul>' + "".join(f"<li>ℹ️ {html.escape(a)}</li>" for a in avisos)
+            partes.append('<div class="avisos"><ul>' + "".join(f"<li>{html.escape(a)}</li>" for a in avisos)
                           + "</ul></div>")
         if not confirmar:
             partes.append("<p>Nada por confirmar.</p>")
