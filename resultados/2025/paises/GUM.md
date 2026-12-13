@@ -1,11 +1,11 @@
-# Guam — Análise de país (método v7.8)
+# Guam — Análise de país (método v7.9)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.8 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 61,2/100 · Fit share: 27% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
+**Método: v7.9 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 61,1/100 · Fit share: 27% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 61,2. Cenário pessimista: 23,2. Cenário optimista: 87,7.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 61,1. Cenário pessimista: 23,0. Cenário optimista: 87,7.
 
 ## Scores por bloco
 
@@ -15,8 +15,8 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, 
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/10 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| E Trabalho e Social | 16,0% | 89,6 | ×1,00 — série de 5 anos em 4/25 indicadores — ×1,00 declarado | 81,9 | 40% ⚠ Parcial | `████████████████░░░░` |
-| F1 Capacidade Estatal | 7,0% | 97,2 | ×1,00 — série de 5 anos em 4/12 indicadores — ×1,00 declarado | 78,3 | 30% ⚠ Parcial | `████████████████░░░░` |
+| E Trabalho e Social | 16,0% | 89,6 | ×1,00 — série de 5 anos em 4/26 indicadores — ×1,00 declarado | 81,3 | 39% ⚠ Parcial | `████████████████░░░░` |
+| F1 Capacidade Estatal | 7,0% | 97,2 | ×1,00 — série de 5 anos em 4/13 indicadores — ×1,00 declarado | 78,3 | 30% ⚠ Parcial | `████████████████░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 88,5 | ×1,00 — estável (+0,5 pontos) | 88,5 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 53,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 53,9 | 85% | `███████████░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 34,9 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 34,9 | 90% | `███████░░░░░░░░░░░░░` |
@@ -99,8 +99,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,57 | 2025 | Observado | 88,6 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | 11,75 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 18,39 | 2025 | Triangulado | 44,1 | 20% × 20% | Imputação prudente: percentil 25 de 8 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
+| Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 11,75 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 3 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,90 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 3 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
@@ -122,8 +122,9 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Casamento infantil (%) | — | — | Excluído | — | 5% | Sem dados |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | — | — | Excluído | — | 5% | Sem dados |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |
-| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 50% | Sem dados |
-| Igualdade de género › Participação feminina no trabalho (% da masculina) | 83,18 | 2025 | Observado | 100,0 | 5% × 50% | Banco Mundial WDI (SL.TLF.CACT.FM.ZS) |
+| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 35% | Sem dados |
+| Igualdade de género › Participação feminina no trabalho (% da masculina) | 83,18 | 2025 | Observado | 100,0 | 5% × 35% | Banco Mundial WDI (SL.TLF.CACT.FM.ZS) |
+| Igualdade de género › Igualdade de mulheres e homens na lei (0–100) | — | — | Excluído | — | 5% × 30% | Sem dados |
 
 ### F1. Capacidade Estatal
 
@@ -136,11 +137,12 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Infraestrutura básica › Acesso a saneamento (%) | 90,38 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
 | Infraestrutura básica › Acesso a eletricidade (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (EG.ELC.ACCS.ZS) |
 | Infraestrutura básica › Acesso a gás ou eletricidade para cozinhar (%) | — | — | Excluído | — | 20% × 25% | Sem dados |
-| Digitalização › Assinaturas móveis por 100 hab. | 59,83 | 2004 | Excluído | — | 15% × 34% | Fora da janela de idade (21 anos > 3) |
-| Digitalização › Utilizadores de internet (%) | 80,51 | 2017 | Excluído | — | 15% × 33% | Fora da janela de idade (8 anos > 3) |
-| Digitalização › EGDI (0–1) | — | — | Excluído | — | 15% × 33% | Sem dados |
+| Digitalização › Assinaturas móveis por 100 hab. | 59,83 | 2004 | Excluído | — | 10% × 34% | Fora da janela de idade (21 anos > 3) |
+| Digitalização › Utilizadores de internet (%) | 80,51 | 2017 | Excluído | — | 10% × 33% | Fora da janela de idade (8 anos > 3) |
+| Digitalização › EGDI (0–1) | — | — | Excluído | — | 10% × 33% | Sem dados |
 | Crescimento da produtividade por trabalhador (%) | — | — | Excluído | — | 15% | Sem dados |
 | Homicídios (por 100 mil habitantes) | 4,33 | 2019 | Excluído | — | 10% | Fora da janela de idade (6 anos > 5) |
+| Refugiados que fugiram do país (% da população) | — | — | Excluído | — | 5% | Sem dados |
 
 ### F2. Governação e Estado de direito
 

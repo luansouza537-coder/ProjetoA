@@ -1,11 +1,11 @@
-# Turks and Caicos Islands — Análise de país (método v7.8)
+# Turks and Caicos Islands — Análise de país (método v7.9)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.8 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 65,6/100 · Fit share: 21% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
+**Método: v7.9 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 64,9/100 · Fit share: 21% · Vetos: 0 macro + 0 existencial · Incerteza: ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 65,6. Cenário pessimista: 20,8. Cenário optimista: 89,1.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 64,9. Cenário pessimista: 20,7. Cenário optimista: 88,9.
 
 ## Scores por bloco
 
@@ -15,8 +15,8 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: G, H
 | B Preços, Moeda e Financeiro | 10,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/10 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
-| E Trabalho e Social | 16,0% | 66,5 | ×1,00 — série de 5 anos em 3/25 indicadores — ×1,00 declarado | 65,3 | 46% ⚠ Parcial | `█████████████░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 66,7 | ×1,00 — série de 5 anos em 3/12 indicadores — ×1,00 declarado | 58,3 | 25% ⚠ Parcial | `████████████░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 62,6 | ×1,00 — série de 5 anos em 3/26 indicadores — ×1,00 declarado | 61,5 | 46% ⚠ Parcial | `████████████░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 71,4 | ×1,00 — série de 5 anos em 4/13 indicadores — ×1,00 declarado | 62,9 | 30% ⚠ Parcial | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | — | ×1,00 — série de 5 anos em 0/5 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | G Demografia e Migração | 10,0% | 36,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 36,7 | 85% | `███████░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 91,2 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 91,2 | 90% | `██████████████████░░` |
@@ -99,8 +99,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
-| Desemprego + Informalidade + NEET › Informalidade (%) | 18,80 | 2025 | Triangulado | 100,0 | 20% × 40% | Imputação prudente: percentil 25 de 10 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Desemprego + Informalidade + NEET › NEET (%) | 19,43 | 2025 | Triangulado | 37,1 | 20% × 20% | Imputação prudente: percentil 25 de 9 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
+| Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 36,11 | 2025 | Triangulado | 79,6 | 20% × 40% | Imputação prudente: percentil 25 de 11 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,50 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 4 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,40 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 4 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
@@ -122,8 +122,9 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Casamento infantil (%) | 23,30 | 2020 | Observado | 33,5 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | — | — | Excluído | — | 5% | Sem dados |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |
-| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 50% | Sem dados |
-| Igualdade de género › Participação feminina no trabalho (% da masculina) | 70,55 | 2025 | Triangulado | 68,5 | 5% × 50% | Imputação prudente: percentil 25 de 10 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
+| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 35% | Sem dados |
+| Igualdade de género › Participação feminina no trabalho (% da masculina) | 70,55 | 2025 | Triangulado | 68,5 | 5% × 35% | Imputação prudente: percentil 25 de 10 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
+| Igualdade de género › Igualdade de mulheres e homens na lei (0–100) | — | — | Excluído | — | 5% × 30% | Sem dados |
 
 ### F1. Capacidade Estatal
 
@@ -136,11 +137,12 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Infraestrutura básica › Acesso a saneamento (%) | 93,15 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
 | Infraestrutura básica › Acesso a eletricidade (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (EG.ELC.ACCS.ZS) |
 | Infraestrutura básica › Acesso a gás ou eletricidade para cozinhar (%) | — | — | Excluído | — | 20% × 25% | Sem dados |
-| Digitalização › Assinaturas móveis por 100 hab. | 109,75 | 2004 | Excluído | — | 15% × 34% | Fora da janela de idade (21 anos > 3) |
-| Digitalização › Utilizadores de internet (%) | — | — | Excluído | — | 15% × 33% | Sem dados |
-| Digitalização › EGDI (0–1) | — | — | Excluído | — | 15% × 33% | Sem dados |
+| Digitalização › Assinaturas móveis por 100 hab. | 109,75 | 2004 | Excluído | — | 10% × 34% | Fora da janela de idade (21 anos > 3) |
+| Digitalização › Utilizadores de internet (%) | — | — | Excluído | — | 10% × 33% | Sem dados |
+| Digitalização › EGDI (0–1) | — | — | Excluído | — | 10% × 33% | Sem dados |
 | Crescimento da produtividade por trabalhador (%) | — | — | Excluído | — | 15% | Sem dados |
 | Homicídios (por 100 mil habitantes) | 76,34 | 2022 | Observado | 0,0 | 10% | Banco Mundial WDI (VC.IHR.PSRC.P5) |
+| Refugiados que fugiram do país (% da população) | 0,03 | 2025 | Derivado (método) | 100,0 | 5% | ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL); Refugiados com origem no país, em % da população que ficou |
 
 ### F2. Governação e Estado de direito
 

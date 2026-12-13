@@ -25,6 +25,7 @@ TON,Tonga,remessas,Dinheiro enviado por emigrantes,39.322,2025,medido,Banco Mund
 TON,Tonga,desemprego,Desemprego,2.008,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 TON,Tonga,informalidade,Emprego precário (por conta própria ou familiar),33.6965,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 TON,Tonga,neet,Jovens sem estudar nem trabalhar,25.611,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+TON,Tonga,informalidade_oit,Emprego informal (sem contrato nem proteção social),33.6965,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 TON,Tonga,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.271,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 TON,Tonga,pobreza_monetaria,Pobreza extrema,0.4,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 TON,Tonga,mortalidade_infantil,Mortalidade infantil,7.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -60,6 +61,8 @@ TON,Tonga,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.707,20
 TON,Tonga,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.87,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 TON,Tonga,esperanca_vida,Esperança de vida,73.07,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 TON,Tonga,homicidios,Homicídios,0.9463,2019,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+TON,Tonga,refugiados,Refugiados que fugiram do país,0.0627,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+TON,Tonga,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),61.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 TON,Tonga,anos_escolaridade,Anos de escola esperados para uma criança,18.1796,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 TON,Tonga,spar,"Preparação para epidemias (OMS, 0 a 100)",52.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 TON,Tonga,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",79.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -96,3 +99,7 @@ TON,Tonga,populacao_urbana,População a viver em cidades (%),21.1561,2025,conte
 TON,Tonga,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),52.17,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 TON,Tonga,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),860.168,2023,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 TON,Tonga,renovaveis,Energia renovável (% do consumo final),2.3,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+TON,Tonga,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",15.7452,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+TON,Tonga,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),43.681,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+TON,Tonga,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),14.8,2022,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+TON,Tonga,inflacao_dezembro,Inflação de dezembro a dezembro (%),1.0,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

@@ -1,12 +1,12 @@
-# Bhutan — Análise de país (método v7.8)
+# Bhutan — Análise de país (método v7.9)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.8 · Classificação: Moderado · Score: 66,0/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.9 · Classificação: Moderado · Score: 65,8/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 56,0 · máximo 70,7 (informativos)
+- Limites extremos: mínimo 56,1 · máximo 70,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,8 +16,8 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | B Preços, Moeda e Financeiro | 10,0% | 87,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 87,5 | 74% | `██████████████████░░` |
 | C Fiscal | 13,0% | 68,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 68,7 | 75% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 46,1 | ×0,95 — deteriorando (-7,5 pontos) | 43,8 | 91% | `█████████░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 66,8 | ×1,00 — estável (+4,3 pontos) | 66,8 | 79% | `█████████████░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 83,0 | ×1,05 — melhorando (+23,0 pontos) | 87,2 | 85% | `█████████████████░░░` |
+| E Trabalho e Social | 16,0% | 65,5 | ×1,00 — estável (+4,1 pontos) | 65,5 | 80% | `█████████████░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 83,1 | ×1,05 — melhorando (+23,0 pontos) | 87,2 | 87% | `█████████████████░░░` |
 | F2 Governação e Estado de direito | 7,0% | 82,7 | ×1,00 — estável (+2,7 pontos) | 82,7 | 100% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 63,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 63,9 | 85% | `█████████████░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 55,0 | ×0,95 — deteriorando (-5,5 pontos) | 52,2 | 90% | `██████████░░░░░░░░░░` |
@@ -100,8 +100,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 3,23 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | 69,03 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 15,30 | 2025 | Observado | 64,7 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
+| Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 69,03 | 2025 | Derivado (substituição) | 0,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,28 | 2022 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,00 | 2022 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 9,79 | 2022 | Observado | 76,0 | 15% × 10% | PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty); % da população em pobreza multidimensional (IPM global; só países em desenvolvimento) |
@@ -123,8 +123,9 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Casamento infantil (%) | 9,00 | 2023 | Observado | 100,0 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | — | — | Excluído | — | 5% | Sem dados |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |
-| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 50% | Sem dados |
-| Igualdade de género › Participação feminina no trabalho (% da masculina) | 78,99 | 2025 | Observado | 96,6 | 5% × 50% | Banco Mundial WDI (SL.TLF.CACT.FM.ZS) |
+| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 35% | Sem dados |
+| Igualdade de género › Participação feminina no trabalho (% da masculina) | 78,99 | 2025 | Observado | 96,6 | 5% × 35% | Banco Mundial WDI (SL.TLF.CACT.FM.ZS) |
+| Igualdade de género › Igualdade de mulheres e homens na lei (0–100) | 75,00 | 2025 | Observado | 50,0 | 5% × 30% | Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score); Igualdade de direitos de mulheres e homens na lei (0–100) |
 
 ### F1. Capacidade Estatal
 
@@ -137,11 +138,12 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Infraestrutura básica › Acesso a saneamento (%) | 86,84 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
 | Infraestrutura básica › Acesso a eletricidade (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (EG.ELC.ACCS.ZS) |
 | Infraestrutura básica › Acesso a gás ou eletricidade para cozinhar (%) | 93,00 | 2024 | Observado | 95,6 | 20% × 25% | OMS via Banco Mundial (EG.CFT.ACCS.ZS); População que cozinha com gás, eletricidade ou outros combustíveis limpos (%) |
-| Digitalização › Assinaturas móveis por 100 hab. | 99,76 | 2024 | Observado | 99,2 | 15% × 34% | Banco Mundial WDI (IT.CEL.SETS.P2) |
-| Digitalização › Utilizadores de internet (%) | 91,28 | 2024 | Observado | 100,0 | 15% × 33% | Banco Mundial WDI (IT.NET.USER.ZS) |
-| Digitalização › EGDI (0–1) | — | — | Excluído | — | 15% × 33% | Sem dados |
+| Digitalização › Assinaturas móveis por 100 hab. | 99,76 | 2024 | Observado | 99,2 | 10% × 34% | Banco Mundial WDI (IT.CEL.SETS.P2) |
+| Digitalização › Utilizadores de internet (%) | 91,28 | 2024 | Observado | 100,0 | 10% × 33% | Banco Mundial WDI (IT.NET.USER.ZS) |
+| Digitalização › EGDI (0–1) | — | — | Excluído | — | 10% × 33% | Sem dados |
 | Crescimento da produtividade por trabalhador (%) | 6,64 | 2025 | Derivado (método) | 100,0 | 15% | Banco Mundial WDI (SL.GDP.PCAP.EM.KD); Variação anual do PIB por trabalhador (PPP constante) |
 | Homicídios (por 100 mil habitantes) | 2,47 | 2020 | Observado | 92,2 | 10% | Banco Mundial WDI (VC.IHR.PSRC.P5) |
+| Refugiados que fugiram do país (% da população) | 0,91 | 2025 | Derivado (método) | 100,0 | 5% | ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL); Refugiados com origem no país, em % da população que ficou |
 
 ### F2. Governação e Estado de direito
 

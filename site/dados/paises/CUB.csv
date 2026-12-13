@@ -7,6 +7,7 @@ CUB,Cuba,balanca_comercial,Exportações menos importações,-39.9229,2024,medid
 CUB,Cuba,dep_energia,Energia importada,69.2624,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 CUB,Cuba,desemprego,Desemprego,1.746,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 CUB,Cuba,informalidade,Emprego precário (por conta própria ou familiar),19.3219,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+CUB,Cuba,informalidade_oit,Emprego informal (sem contrato nem proteção social),19.3219,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 CUB,Cuba,mortalidade_infantil,Mortalidade infantil,6.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 CUB,Cuba,oop_saude,Saúde paga do próprio bolso,16.5824,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 CUB,Cuba,matricula_superior,Acesso ao ensino superior,43.1041,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -34,6 +35,7 @@ CUB,Cuba,protecao_social,Pessoas com alguma proteção social,63.9,2022,substitu
 CUB,Cuba,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.75,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 CUB,Cuba,esperanca_vida,Esperança de vida,78.264,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 CUB,Cuba,homicidios,Homicídios,4.4632,2019,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+CUB,Cuba,refugiados,Refugiados que fugiram do país,0.2688,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 CUB,Cuba,anos_escolaridade,Anos de escola esperados para uma criança,13.4588,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 CUB,Cuba,spar,"Preparação para epidemias (OMS, 0 a 100)",89.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 CUB,Cuba,cpi,Perceção da corrupção (TI; 100 = muito limpo),41.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -71,3 +73,5 @@ CUB,Cuba,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.0015,2020,
 CUB,Cuba,populacao_urbana,População a viver em cidades (%),77.2271,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 CUB,Cuba,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),63.831,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 CUB,Cuba,renovaveis,Energia renovável (% do consumo final),20.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+CUB,Cuba,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",85.6293,2022,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+CUB,Cuba,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),41.306,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

@@ -24,6 +24,7 @@ SVK,Eslováquia,dep_energia,Energia importada,53.0501,2024,medido,Banco Mundial 
 SVK,Eslováquia,desemprego,Desemprego,5.359,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 SVK,Eslováquia,informalidade,Emprego precário (por conta própria ou familiar),11.7598,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SVK,Eslováquia,neet,Jovens sem estudar nem trabalhar,8.017,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+SVK,Eslováquia,informalidade_oit,Emprego informal (sem contrato nem proteção social),6.247,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 SVK,Eslováquia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.238,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 SVK,Eslováquia,pobreza_monetaria,Pobreza extrema,0.5,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 SVK,Eslováquia,mortalidade_infantil,Mortalidade infantil,5.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -57,6 +58,8 @@ SVK,Eslováquia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.
 SVK,Eslováquia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 SVK,Eslováquia,esperanca_vida,Esperança de vida,78.3707,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 SVK,Eslováquia,homicidios,Homicídios,1.1236,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+SVK,Eslováquia,refugiados,Refugiados que fugiram do país,0.0115,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+SVK,Eslováquia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),87.5,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 SVK,Eslováquia,anos_escolaridade,Anos de escola esperados para uma criança,15.236,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 SVK,Eslováquia,spar,"Preparação para epidemias (OMS, 0 a 100)",49.8462,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 SVK,Eslováquia,cpi,Perceção da corrupção (TI; 100 = muito limpo),49.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -97,3 +100,7 @@ SVK,Eslováquia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham o
 SVK,Eslováquia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),3904.527,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 SVK,Eslováquia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1442.338,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 SVK,Eslováquia,renovaveis,Energia renovável (% do consumo final),17.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+SVK,Eslováquia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",7.1342,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+SVK,Eslováquia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),53.788,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+SVK,Eslováquia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),7.3,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+SVK,Eslováquia,inflacao_dezembro,Inflação de dezembro a dezembro (%),4.1,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

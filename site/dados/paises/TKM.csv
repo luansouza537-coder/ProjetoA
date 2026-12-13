@@ -14,6 +14,7 @@ TKM,Turquemenistão,divida_externa,Dívida externa,5.6652,2025,substituto (indic
 TKM,Turquemenistão,dep_energia,Energia importada,-105.3239,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 TKM,Turquemenistão,desemprego,Desemprego,4.267,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 TKM,Turquemenistão,informalidade,Emprego precário (por conta própria ou familiar),28.2736,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+TKM,Turquemenistão,informalidade_oit,Emprego informal (sem contrato nem proteção social),28.2736,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 TKM,Turquemenistão,mortalidade_infantil,Mortalidade infantil,30.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 TKM,Turquemenistão,oop_saude,Saúde paga do próprio bolso,77.3933,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 TKM,Turquemenistão,matricula_superior,Acesso ao ensino superior,20.425,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -43,6 +44,7 @@ TKM,Turquemenistão,protecao_social,Pessoas com alguma proteção social,42.7,20
 TKM,Turquemenistão,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.43,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 TKM,Turquemenistão,esperanca_vida,Esperança de vida,70.201,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 TKM,Turquemenistão,homicidios,Homicídios,1.0136,2015,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+TKM,Turquemenistão,refugiados,Refugiados que fugiram do país,0.0245,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 TKM,Turquemenistão,anos_escolaridade,Anos de escola esperados para uma criança,12.3358,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 TKM,Turquemenistão,spar,"Preparação para epidemias (OMS, 0 a 100)",79.6923,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 TKM,Turquemenistão,cpi,Perceção da corrupção (TI; 100 = muito limpo),17.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -80,3 +82,5 @@ TKM,Turquemenistão,populacao_urbana,População a viver em cidades (%),47.1054,
 TKM,Turquemenistão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),44.827,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 TKM,Turquemenistão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),608.719,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 TKM,Turquemenistão,renovaveis,Energia renovável (% do consumo final),0.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+TKM,Turquemenistão,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),46.234,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+TKM,Turquemenistão,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

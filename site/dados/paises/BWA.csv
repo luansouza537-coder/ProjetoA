@@ -26,6 +26,7 @@ BWA,Botsuana,dep_energia,Energia importada,25.3082,2024,medido,Banco Mundial WDI
 BWA,Botsuana,desemprego,Desemprego,24.477,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 BWA,Botsuana,informalidade,Emprego precário (por conta própria ou familiar),25.6101,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BWA,Botsuana,neet,Jovens sem estudar nem trabalhar,37.998,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+BWA,Botsuana,informalidade_oit,Emprego informal (sem contrato nem proteção social),75.582,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 BWA,Botsuana,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
 BWA,Botsuana,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
 BWA,Botsuana,mortalidade_infantil,Mortalidade infantil,32.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -60,6 +61,8 @@ BWA,Botsuana,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.512
 BWA,Botsuana,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.91,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 BWA,Botsuana,esperanca_vida,Esperança de vida,69.293,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 BWA,Botsuana,homicidios,Homicídios,11.3682,2021,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+BWA,Botsuana,refugiados,Refugiados que fugiram do país,0.015,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+BWA,Botsuana,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),66.875,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 BWA,Botsuana,anos_escolaridade,Anos de escola esperados para uma criança,12.1942,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 BWA,Botsuana,spar,"Preparação para epidemias (OMS, 0 a 100)",44.1538,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 BWA,Botsuana,cpi,Perceção da corrupção (TI; 100 = muito limpo),57.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -103,3 +106,7 @@ BWA,Botsuana,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou p
 BWA,Botsuana,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1232.066,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 BWA,Botsuana,salario_minimo,Salário mínimo nacional (dólares PPP por mês),354.438,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 BWA,Botsuana,renovaveis,Energia renovável (% do consumo final),27.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+BWA,Botsuana,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",12.6374,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+BWA,Botsuana,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),40.045,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+BWA,Botsuana,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),52.0,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+BWA,Botsuana,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.9,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

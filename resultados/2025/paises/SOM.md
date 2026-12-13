@@ -1,11 +1,11 @@
-# Somalia, Fed. Rep. — Análise de país (método v7.8)
+# Somalia, Fed. Rep. — Análise de país (método v7.9)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.8 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 32,7/100 · Fit share: 60% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v7.9 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 32,9/100 · Fit share: 60% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 32,7. Cenário pessimista: 23,0. Cenário optimista: 55,8.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 32,9. Cenário pessimista: 23,2. Cenário optimista: 55,7.
 
 ## Scores por bloco
 
@@ -15,8 +15,8 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E
 | B Preços, Moeda e Financeiro | 10,0% | 70,0 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 67,6 | 44% ⚠ Parcial | `██████████████░░░░░░` |
 | C Fiscal | 13,0% | 30,2 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 30,2 | 43% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 51,1 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 51,1 | 48% ⚠ Parcial | `██████████░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 22,5 | ×1,00 — série de 5 anos em 10/25 indicadores — ×1,00 declarado | 22,5 | 71% | `█████░░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 6,4 | ×1,05 — melhorando (+5,9 pontos) | 6,7 | 75% | `█░░░░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 22,5 | ×1,00 — série de 5 anos em 11/26 indicadores — ×1,00 declarado | 22,5 | 72% | `█████░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 10,2 | ×1,05 — melhorando (+5,7 pontos) | 10,7 | 77% | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 5,7 | ×1,00 — estável (+4,5 pontos) | 5,7 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -101,8 +101,8 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 18,95 | 2025 | Observado | 0,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | 45,97 | 2025 | Derivado (substituição) | 46,8 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 50,95 | 2022 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
+| Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 45,97 | 2025 | Derivado (substituição) | 46,8 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,39 | 2025 | Triangulado | 56,0 | 15% × 40% | Imputação prudente: percentil 25 de 14 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 85,30 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 14 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
@@ -124,8 +124,9 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Casamento infantil (%) | 45,30 | 2006 | Excluído | — | 5% | Fora da janela de idade (19 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 1,50 | 2024 | Derivado (substituição) | 87,5 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |
-| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 50% | Sem dados |
-| Igualdade de género › Participação feminina no trabalho (% da masculina) | 43,82 | 2025 | Observado | 0,0 | 5% × 50% | Banco Mundial WDI (SL.TLF.CACT.FM.ZS) |
+| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 35% | Sem dados |
+| Igualdade de género › Participação feminina no trabalho (% da masculina) | 43,82 | 2025 | Observado | 0,0 | 5% × 35% | Banco Mundial WDI (SL.TLF.CACT.FM.ZS) |
+| Igualdade de género › Igualdade de mulheres e homens na lei (0–100) | 55,62 | 2025 | Observado | 0,0 | 5% × 30% | Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score); Igualdade de direitos de mulheres e homens na lei (0–100) |
 
 ### F1. Capacidade Estatal
 
@@ -138,11 +139,12 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Infraestrutura básica › Acesso a saneamento (%) | 44,46 | 2024 | Observado | 12,7 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
 | Infraestrutura básica › Acesso a eletricidade (%) | 54,40 | 2024 | Observado | 0,0 | 20% × 25% | Banco Mundial WDI (EG.ELC.ACCS.ZS) |
 | Infraestrutura básica › Acesso a gás ou eletricidade para cozinhar (%) | 5,00 | 2024 | Observado | 0,0 | 20% × 25% | OMS via Banco Mundial (EG.CFT.ACCS.ZS); População que cozinha com gás, eletricidade ou outros combustíveis limpos (%) |
-| Digitalização › Assinaturas móveis por 100 hab. | 53,96 | 2023 | Observado | 0,0 | 15% × 34% | Banco Mundial WDI (IT.CEL.SETS.P2) |
-| Digitalização › Utilizadores de internet (%) | 27,94 | 2024 | Observado | 0,0 | 15% × 33% | Banco Mundial WDI (IT.NET.USER.ZS) |
-| Digitalização › EGDI (0–1) | — | — | Excluído | — | 15% × 33% | Sem dados |
+| Digitalização › Assinaturas móveis por 100 hab. | 53,96 | 2023 | Observado | 0,0 | 10% × 34% | Banco Mundial WDI (IT.CEL.SETS.P2) |
+| Digitalização › Utilizadores de internet (%) | 27,94 | 2024 | Observado | 0,0 | 10% × 33% | Banco Mundial WDI (IT.NET.USER.ZS) |
+| Digitalização › EGDI (0–1) | — | — | Excluído | — | 10% × 33% | Sem dados |
 | Crescimento da produtividade por trabalhador (%) | -0,31 | 2025 | Derivado (método) | 0,0 | 15% | Banco Mundial WDI (SL.GDP.PCAP.EM.KD); Variação anual do PIB por trabalhador (PPP constante) |
 | Homicídios (por 100 mil habitantes) | — | — | Excluído | — | 10% | Sem dados |
+| Refugiados que fugiram do país (% da população) | 4,54 | 2025 | Derivado (método) | 60,7 | 5% | ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL); Refugiados com origem no país, em % da população que ficou |
 
 ### F2. Governação e Estado de direito
 

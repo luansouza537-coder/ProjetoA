@@ -34,6 +34,7 @@ ABW,Aruba,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.
 ABW,Aruba,protecao_social,Pessoas com alguma proteção social,94.3,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 ABW,Aruba,esperanca_vida,Esperança de vida,76.5,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 ABW,Aruba,homicidios,Homicídios,1.9348,2014,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+ABW,Aruba,refugiados,Refugiados que fugiram do país,0.0,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 ABW,Aruba,tfr,Filhos por mulher,1.606,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 ABW,Aruba,dependencia_idosos,População com 65 ou mais anos,17.7605,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 ABW,Aruba,saldo_migratorio,Saldo migratório,0.102,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
@@ -44,7 +45,7 @@ ABW,Aruba,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,20
 ABW,Aruba,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ABW,Aruba,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ABW,Aruba,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-ABW,Aruba,informalidade,Emprego precário (por conta própria ou familiar),18.8021,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+ABW,Aruba,informalidade_oit,Emprego informal (sem contrato nem proteção social),36.11,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ABW,Aruba,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ABW,Aruba,populacao,População (milhões de habitantes),0.1088,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 ABW,Aruba,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),4.1676,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
@@ -60,3 +61,5 @@ ABW,Aruba,exportacoes,Exportações de bens e serviços (% do PIB),85.9688,2024,
 ABW,Aruba,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.4775,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 ABW,Aruba,populacao_urbana,População a viver em cidades (%),61.7485,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 ABW,Aruba,renovaveis,Energia renovável (% do consumo final),8.8,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+ABW,Aruba,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",74.2009,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+ABW,Aruba,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.4,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

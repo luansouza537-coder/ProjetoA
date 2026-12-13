@@ -25,6 +25,7 @@ GIN,Guiné,remessas,Dinheiro enviado por emigrantes,2.4648,2024,medido,Banco Mun
 GIN,Guiné,desemprego,Desemprego,5.163,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 GIN,Guiné,informalidade,Emprego precário (por conta própria ou familiar),79.1688,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 GIN,Guiné,neet,Jovens sem estudar nem trabalhar,26.694,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+GIN,Guiné,informalidade_oit,Emprego informal (sem contrato nem proteção social),79.1688,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 GIN,Guiné,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 GIN,Guiné,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 GIN,Guiné,mortalidade_infantil,Mortalidade infantil,59.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -59,6 +60,8 @@ GIN,Guiné,protecao_social,Pessoas com alguma proteção social,3.7,2021,substit
 GIN,Guiné,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.313,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 GIN,Guiné,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.02,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 GIN,Guiné,esperanca_vida,Esperança de vida,60.904,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+GIN,Guiné,refugiados,Refugiados que fugiram do país,0.3158,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+GIN,Guiné,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),76.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 GIN,Guiné,anos_escolaridade,Anos de escola esperados para uma criança,10.6457,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 GIN,Guiné,spar,"Preparação para epidemias (OMS, 0 a 100)",52.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 GIN,Guiné,cpi,Perceção da corrupção (TI; 100 = muito limpo),28.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -100,3 +103,5 @@ GIN,Guiné,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou pro
 GIN,Guiné,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),586.523,2019,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 GIN,Guiné,salario_minimo,Salário mínimo nacional (dólares PPP por mês),153.47,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 GIN,Guiné,renovaveis,Energia renovável (% do consumo final),66.6,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+GIN,Guiné,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),36.183,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+GIN,Guiné,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.9,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

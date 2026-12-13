@@ -26,6 +26,7 @@ MAR,Marrocos,dep_energia,Energia importada,93.886,2024,medido,Banco Mundial WDI 
 MAR,Marrocos,desemprego,Desemprego,9.0,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 MAR,Marrocos,informalidade,Emprego precário (por conta própria ou familiar),35.537,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MAR,Marrocos,neet,Jovens sem estudar nem trabalhar,28.524,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+MAR,Marrocos,informalidade_oit,Emprego informal (sem contrato nem proteção social),35.537,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 MAR,Marrocos,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.355,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
 MAR,Marrocos,pobreza_monetaria,Pobreza extrema,5.8,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
 MAR,Marrocos,mortalidade_infantil,Mortalidade infantil,14.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -62,6 +63,8 @@ MAR,Marrocos,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.523
 MAR,Marrocos,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.44,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 MAR,Marrocos,esperanca_vida,Esperança de vida,75.493,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 MAR,Marrocos,homicidios,Homicídios,1.705,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+MAR,Marrocos,refugiados,Refugiados que fugiram do país,0.0271,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+MAR,Marrocos,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),75.625,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 MAR,Marrocos,anos_escolaridade,Anos de escola esperados para uma criança,15.2135,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 MAR,Marrocos,spar,"Preparação para epidemias (OMS, 0 a 100)",75.3846,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 MAR,Marrocos,cpi,Perceção da corrupção (TI; 100 = muito limpo),37.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -105,3 +108,6 @@ MAR,Marrocos,populacao_urbana,População a viver em cidades (%),63.1279,2025,co
 MAR,Marrocos,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),47.759,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 MAR,Marrocos,salario_minimo,Salário mínimo nacional (dólares PPP por mês),772.632,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MAR,Marrocos,renovaveis,Energia renovável (% do consumo final),10.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+MAR,Marrocos,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",16.4247,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+MAR,Marrocos,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),40.955,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+MAR,Marrocos,inflacao_dezembro,Inflação de dezembro a dezembro (%),-0.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

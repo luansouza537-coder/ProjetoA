@@ -10,6 +10,7 @@ VGB,Ilhas Virgens Britânicas,conclusao_primario,Crianças que acabam o ensino p
 VGB,Ilhas Virgens Britânicas,protecao_social,Pessoas com alguma proteção social,78.3,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 VGB,Ilhas Virgens Britânicas,esperanca_vida,Esperança de vida,77.431,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 VGB,Ilhas Virgens Britânicas,homicidios,Homicídios,8.1656,2006,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+VGB,Ilhas Virgens Britânicas,refugiados,Refugiados que fugiram do país,0.0,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 VGB,Ilhas Virgens Britânicas,tfr,Filhos por mulher,1.048,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 VGB,Ilhas Virgens Britânicas,dependencia_idosos,População com 65 ou mais anos,10.1077,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 VGB,Ilhas Virgens Britânicas,saldo_migratorio,Saldo migratório,0.3851,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
@@ -22,7 +23,7 @@ VGB,Ilhas Virgens Britânicas,wgi_va,Voz dos cidadãos e eleições (Banco Mundi
 VGB,Ilhas Virgens Britânicas,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 VGB,Ilhas Virgens Britânicas,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 VGB,Ilhas Virgens Britânicas,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-VGB,Ilhas Virgens Britânicas,informalidade,Emprego precário (por conta própria ou familiar),18.8021,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+VGB,Ilhas Virgens Britânicas,informalidade_oit,Emprego informal (sem contrato nem proteção social),36.11,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 VGB,Ilhas Virgens Britânicas,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 VGB,Ilhas Virgens Britânicas,populacao,População (milhões de habitantes),0.0397,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 VGB,Ilhas Virgens Britânicas,despesa_educacao,Despesa pública em educação (% do PIB),3.1728,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),

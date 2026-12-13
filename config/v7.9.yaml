@@ -1,0 +1,36 @@
+# v7.9 — dados novos com acesso automático: emprego informal (OIT), refugiados (ACNUR) e igualdade na lei (Banco Mundial).
+# Ver docs/alteracoes_v7.9.md.
+herda: v7.8.yaml
+versao: "7.9"
+
+# O emprego vulnerável continua como recurso onde a OIT não tem a taxa de informalidade (EUA, Japão…).
+usar_alternativas: [juros_receita, informalidade_oit]
+
+blocos:
+  E:
+    indicadores:
+      emprego_linha:
+        sub:
+          informalidade: null
+          # Taxa de informalidade da OIT (inquéritos ao emprego); onde falta, o emprego vulnerável (recurso).
+          informalidade_oit: {nome: "Emprego informal (% do emprego)", peso: 40,
+                              escala: {tipo: banda, verde: 30, vermelho: 60}, janela: inquerito}
+      genero:
+        sub:
+          sigi: {peso: 35}
+          participacao_feminina: {peso: 35}
+          # Women, Business and the Law (Banco Mundial): leis sobre trabalho, salário, casamento, herança,
+          # empresa e pensões. Mediana mundial ≈ 81.
+          mulheres_lei: {nome: "Igualdade de mulheres e homens na lei (0–100)", peso: 30,
+                         escala: {tipo: banda, verde: 90, vermelho: 60}, janela: indice_anual}
+  F1:
+    indicadores:
+      digitalizacao: {peso: 10}
+      # Refugiados com origem no país (ACNUR) em % da população: sinal de Estado que deixou de proteger
+      # (Síria e Sudão do Sul ≈ 20%, Ucrânia ≈ 14%, Afeganistão ≈ 6%).
+      refugiados: {nome: "Refugiados que fugiram do país (% da população)", peso: 5,
+                   escala: {tipo: banda, verde: 1, vermelho: 10}, janela: indice_anual}
+
+imputacao:
+  indicadores: [democracia, direitos_fh, expressao, mulheres_poder, rsf, wgi_va, gini, pobreza_monetaria, neet,
+                informalidade_oit, participacao_feminina]

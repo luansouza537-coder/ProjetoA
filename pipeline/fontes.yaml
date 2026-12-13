@@ -50,6 +50,7 @@ indicadores:
   desemprego:           {fonte: wb, codigo: SL.UEM.TOTL.ZS}
   informalidade:        {fonte: wb, codigo: SL.EMP.VULN.ZS, tipo: substituicao, nota: "Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"}
   neet:                 {fonte: wb, codigo: SL.UEM.NEET.ZS}
+  informalidade_oit:    {fonte: ilo, codigo: EMP_NIFL_SEX_RT_A, filtro: {sex: SEX_T}, nome_fonte: "OIT (ILOSTAT)", nota: "Emprego informal em % do emprego total", alternativa: {fonte: wb, codigo: SL.EMP.VULN.ZS, nota: "Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"}}   # v7.9
   gini:                 {fonte: wb, codigo: SI.POV.GINI, escala: 0.01}
   pobreza_monetaria:    {fonte: wb, codigo: SI.POV.DDAY}
   mortalidade_infantil: {fonte: wb, codigo: SP.DYN.IMRT.IN}
@@ -92,6 +93,8 @@ indicadores:
   ituc:                 {fonte: owid, codigo: level-of-national-compliance-with-labor-rights, coluna: _8_8_2__sl_lbr_ntlcpl, nome_fonte: "OIT (ODS 8.8.2) via Our World in Data", tipo: substituicao, nota: "Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"}
   esperanca_vida:       {fonte: wb, codigo: SP.DYN.LE00.IN, projecao_desde: 2024}
   homicidios:           {fonte: wb, codigo: VC.IHR.PSRC.P5}
+  refugiados:           {derivado: percentagem, series: {parte: {fonte: owid, codigo: refugee-population-by-country-or-territory-of-origin, coluna: refugees, nome_fonte: "ACNUR via Our World in Data"}, total: {fonte: wb, codigo: SP.POP.TOTL}}, tipo: metodo, nota: "Refugiados com origem no país, em % da população que ficou"}   # v7.9
+  mulheres_lei:         {fonte: owid, codigo: women-business-and-the-law-index-score, coluna: sg_law_indx, nome_fonte: "Banco Mundial (Women, Business and the Law) via Our World in Data", nota: "Igualdade de direitos de mulheres e homens na lei (0–100)"}   # v7.9
   # v7.1
   anos_escolaridade:    {fonte: owid, codigo: expected-years-of-schooling, coluna: eys__sex_total, nome_fonte: "PNUD via Our World in Data"}
   spar:                 {fonte: owid, codigo: ihr-core-capacity-index-sdgs, colunas: ["_3_d_1__sh_ihr_caps__"], minimo_colunas: 7, nome_fonte: "OMS (ODS 3.d.1) via Our World in Data", tipo: metodo, nota: "Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)"}
@@ -150,6 +153,10 @@ outros:
   salario_medio:        {fonte: ilo, codigo: EAR_EMTA_SEX_CUR_NB_A, filtro: {sex: SEX_T, classif1: CUR_TYPE_PPP}, nome_fonte: "OIT (ILOSTAT)", nome: "Salário médio dos trabalhadores por conta de outrem", unidade: "dólares PPP por mês", casas: 0}
   salario_minimo:       {fonte: ilo, codigo: EAR_INEE_CUR_NB_A, filtro: {classif1: CUR_TYPE_PPP}, nome_fonte: "OIT (ILOSTAT)", nome: "Salário mínimo nacional", unidade: "dólares PPP por mês", casas: 0, minimo: 100}
   renovaveis:           {fonte: wb, codigo: EG.FEC.RNEW.ZS, nome: "Energia renovável", unidade: "% do consumo final", casas: 0}
+  materias_primas:      {derivado: soma, series: {metais: {fonte: wb, codigo: TX.VAL.MMTL.ZS.UN}, agricolas: {fonte: wb, codigo: TX.VAL.AGRI.ZS.UN}, alimentos: {fonte: wb, codigo: TX.VAL.FOOD.ZS.UN}}, nome: "Minérios, metais, alimentos e matérias-primas agrícolas", unidade: "% das exportações de bens", casas: 0}   # v7.9 (testado na nota e posto de parte)
+  parte_salarios:       {fonte: ilo, codigo: LAP_2GDP_NOC_RT_A, nome_fonte: "OIT (ILOSTAT)", nome: "Parte do rendimento do país que vai para quem trabalha", unidade: "% do PIB", casas: 0}   # v7.9
+  inseguranca_alimentar: {fonte: wb, codigo: SN.ITK.MSFI.ZS, nome_fonte: "FAO via Banco Mundial", nome: "População com insegurança alimentar moderada ou grave", unidade: "%", casas: 0}   # v7.9
+  inflacao_dezembro:    {fonte: imf, codigo: PCPIEPCH, nome_fonte: "FMI WEO", nome: "Inflação de dezembro a dezembro", unidade: "%", casas: 1}   # v7.9
 
 # Perfis de aplicabilidade (provisórios). Os restantes países são P4.
 # Séries auxiliares: não são indicadores do método; servem regras do pipeline (v7.2).

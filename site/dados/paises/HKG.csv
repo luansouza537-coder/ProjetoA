@@ -25,6 +25,7 @@ HKG,"Hong Kong, RAE da China",dep_energia,Energia importada,215.6155,2024,medido
 HKG,"Hong Kong, RAE da China",desemprego,Desemprego,2.799,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 HKG,"Hong Kong, RAE da China",informalidade,Emprego precário (por conta própria ou familiar),5.7608,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 HKG,"Hong Kong, RAE da China",neet,Jovens sem estudar nem trabalhar,5.951,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+HKG,"Hong Kong, RAE da China",informalidade_oit,Emprego informal (sem contrato nem proteção social),5.7608,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 HKG,"Hong Kong, RAE da China",matricula_superior,Acesso ao ensino superior,120.0898,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 HKG,"Hong Kong, RAE da China",lays,Anos de escola com aprendizagem efetiva,11.8868,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
 HKG,"Hong Kong, RAE da China",wgi_ge,Eficácia do governo,91.6667,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
@@ -48,6 +49,8 @@ HKG,"Hong Kong, RAE da China",protecao_social,Pessoas com alguma proteção soci
 HKG,"Hong Kong, RAE da China",idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.846,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 HKG,"Hong Kong, RAE da China",esperanca_vida,Esperança de vida,85.3927,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 HKG,"Hong Kong, RAE da China",homicidios,Homicídios,0.3762,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+HKG,"Hong Kong, RAE da China",refugiados,Refugiados que fugiram do país,0.0033,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+HKG,"Hong Kong, RAE da China",mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),91.875,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 HKG,"Hong Kong, RAE da China",anos_escolaridade,Anos de escola esperados para uma criança,18.7224,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 HKG,"Hong Kong, RAE da China",cpi,Perceção da corrupção (TI; 100 = muito limpo),74.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
 HKG,"Hong Kong, RAE da China",democracia,"Democracia (V-Dem, 0 a 100)",14.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
@@ -84,3 +87,6 @@ HKG,"Hong Kong, RAE da China",populacao_urbana,População a viver em cidades (%
 HKG,"Hong Kong, RAE da China",participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),71.603,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 HKG,"Hong Kong, RAE da China",salario_minimo,Salário mínimo nacional (dólares PPP por mês),1186.436,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 HKG,"Hong Kong, RAE da China",renovaveis,Energia renovável (% do consumo final),0.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+HKG,"Hong Kong, RAE da China",materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",3.3978,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+HKG,"Hong Kong, RAE da China",parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),53.363,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+HKG,"Hong Kong, RAE da China",inflacao_dezembro,Inflação de dezembro a dezembro (%),1.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

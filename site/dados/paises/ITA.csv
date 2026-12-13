@@ -25,6 +25,7 @@ ITA,Itália,dep_energia,Energia importada,79.1904,2024,medido,Banco Mundial WDI 
 ITA,Itália,desemprego,Desemprego,6.391,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 ITA,Itália,informalidade,Emprego precário (por conta própria ou familiar),14.3497,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ITA,Itália,neet,Jovens sem estudar nem trabalhar,9.909,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+ITA,Itália,informalidade_oit,Emprego informal (sem contrato nem proteção social),8.353,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 ITA,Itália,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.343,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 ITA,Itália,pobreza_monetaria,Pobreza extrema,0.9,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 ITA,Itália,mortalidade_infantil,Mortalidade infantil,2.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -58,6 +59,8 @@ ITA,Itália,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.821,
 ITA,Itália,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 ITA,Itália,esperanca_vida,Esperança de vida,83.9512,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 ITA,Itália,homicidios,Homicídios,0.5681,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+ITA,Itália,refugiados,Refugiados que fugiram do país,0.0005,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+ITA,Itália,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),97.5,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 ITA,Itália,anos_escolaridade,Anos de escola esperados para uma criança,16.8399,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 ITA,Itália,spar,"Preparação para epidemias (OMS, 0 a 100)",68.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 ITA,Itália,cpi,Perceção da corrupção (TI; 100 = muito limpo),54.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -98,3 +101,7 @@ ITA,Itália,populacao_urbana,População a viver em cidades (%),69.6809,2025,con
 ITA,Itália,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.604,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 ITA,Itália,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),5481.102,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 ITA,Itália,renovaveis,Energia renovável (% do consumo final),17.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+ITA,Itália,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",14.3174,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+ITA,Itália,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),58.452,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+ITA,Itália,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),1.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+ITA,Itália,inflacao_dezembro,Inflação de dezembro a dezembro (%),1.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

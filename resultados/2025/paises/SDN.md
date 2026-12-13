@@ -1,12 +1,12 @@
-# Sudan — Análise de país (método v7.8)
+# Sudan — Análise de país (método v7.9)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.8 · Classificação: Crítico · Score: 24,3/100 · Fit share: 62% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.9 · Classificação: Crítico · Score: 22,8/100 · Fit share: 63% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 62% < 65%)
-- Limites extremos: mínimo 17,0 · máximo 48,2 (informativos)
+- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 63% < 65%)
+- Limites extremos: mínimo 16,3 · máximo 46,9 (informativos)
 
 ## Scores por bloco
 
@@ -16,8 +16,8 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | B Preços, Moeda e Financeiro | 10,0% | 0,0 | ×1,00 — série de 5 anos em 1/9 indicadores — ×1,00 declarado | 0,0 | 20% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | C Fiscal | 13,0% | 29,7 | ×1,05 — melhorando (+14,1 pontos) | 31,2 | 75% | `██████░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 44,3 | ×1,05 — melhorando (+7,4 pontos) | 46,5 | 71% | `█████████░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 22,8 | ×1,00 — série de 5 anos em 11/25 indicadores — ×1,00 declarado | 22,8 | 62% | `█████░░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 9,1 | ×1,05 — melhorando (+7,6 pontos) | 9,5 | 55% | `██░░░░░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 11,6 | ×1,00 — série de 5 anos em 11/26 indicadores — ×1,00 declarado | 11,6 | 63% | `██░░░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 12,9 | ×1,00 — estável (+1,4 pontos) | 12,9 | 58% | `███░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (-0,4 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -102,8 +102,8 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 7,53 | 2022 | Excluído | — | 20% × 40% | Fora da janela de idade (3 anos > 2) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | 39,67 | 2022 | Derivado (substituição) | 67,8 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 46,53 | 2022 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
+| Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 94,19 | 2022 | Observado | 0,0 | 20% × 40% | OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A); Emprego informal em % do emprego total |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,39 | 2025 | Triangulado | 56,0 | 15% × 40% | Imputação prudente: percentil 25 de 14 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 85,30 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 14 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014) |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 52,33 | 2014 | Excluído | — | 15% × 10% | Fora da janela de idade (11 anos > 5) |
@@ -125,8 +125,9 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Casamento infantil (%) | 34,20 | 2014 | Excluído | — | 5% | Fora da janela de idade (11 anos > 5) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 8,59 | 2024 | Derivado (substituição) | 0,0 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |
-| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 50% | Sem dados |
-| Igualdade de género › Participação feminina no trabalho (% da masculina) | 23,44 | 2022 | Observado | 0,0 | 5% × 50% | Banco Mundial WDI (SL.TLF.CACT.FM.ZS) |
+| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 35% | Sem dados |
+| Igualdade de género › Participação feminina no trabalho (% da masculina) | 23,44 | 2022 | Observado | 0,0 | 5% × 35% | Banco Mundial WDI (SL.TLF.CACT.FM.ZS) |
+| Igualdade de género › Igualdade de mulheres e homens na lei (0–100) | 32,50 | 2025 | Observado | 0,0 | 5% × 30% | Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score); Igualdade de direitos de mulheres e homens na lei (0–100) |
 
 ### F1. Capacidade Estatal
 
@@ -139,11 +140,12 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Infraestrutura básica › Acesso a saneamento (%) | 65,71 | 2024 | Observado | 73,5 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
 | Infraestrutura básica › Acesso a eletricidade (%) | 66,00 | 2024 | Observado | 0,0 | 20% × 25% | Banco Mundial WDI (EG.ELC.ACCS.ZS) |
 | Infraestrutura básica › Acesso a gás ou eletricidade para cozinhar (%) | 47,00 | 2024 | Observado | 0,0 | 20% × 25% | OMS via Banco Mundial (EG.CFT.ACCS.ZS); População que cozinha com gás, eletricidade ou outros combustíveis limpos (%) |
-| Digitalização › Assinaturas móveis por 100 hab. | 70,21 | 2022 | Observado | 0,7 | 15% × 34% | Banco Mundial WDI (IT.CEL.SETS.P2) |
-| Digitalização › Utilizadores de internet (%) | 18,60 | 2017 | Excluído | — | 15% × 33% | Fora da janela de idade (8 anos > 3) |
-| Digitalização › EGDI (0–1) | — | — | Excluído | — | 15% × 33% | Sem dados |
+| Digitalização › Assinaturas móveis por 100 hab. | 70,21 | 2022 | Observado | 0,7 | 10% × 34% | Banco Mundial WDI (IT.CEL.SETS.P2) |
+| Digitalização › Utilizadores de internet (%) | 18,60 | 2017 | Excluído | — | 10% × 33% | Fora da janela de idade (8 anos > 3) |
+| Digitalização › EGDI (0–1) | — | — | Excluído | — | 10% × 33% | Sem dados |
 | Crescimento da produtividade por trabalhador (%) | -5,68 | 2022 | Excluído | — | 15% | Fora da janela de idade (3 anos > 2) |
 | Homicídios (por 100 mil habitantes) | 5,15 | 2008 | Excluído | — | 10% | Fora da janela de idade (17 anos > 5) |
+| Refugiados que fugiram do país (% da população) | 5,46 | 2025 | Derivado (método) | 50,4 | 5% | ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL); Refugiados com origem no país, em % da população que ficou |
 
 ### F2. Governação e Estado de direito
 

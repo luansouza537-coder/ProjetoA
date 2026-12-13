@@ -25,6 +25,7 @@ ROU,Roménia,dep_energia,Energia importada,30.4205,2024,medido,Banco Mundial WDI
 ROU,Roménia,desemprego,Desemprego,5.992,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 ROU,Roménia,informalidade,Emprego precário (por conta própria ou familiar),13.0458,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ROU,Roménia,neet,Jovens sem estudar nem trabalhar,16.513,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+ROU,Roménia,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.161,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 ROU,Roménia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.298,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 ROU,Roménia,pobreza_monetaria,Pobreza extrema,0.7,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 ROU,Roménia,mortalidade_infantil,Mortalidade infantil,6.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -59,6 +60,8 @@ ROU,Roménia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.785
 ROU,Roménia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.78,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 ROU,Roménia,esperanca_vida,Esperança de vida,76.4585,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 ROU,Roménia,homicidios,Homicídios,1.1089,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+ROU,Roménia,refugiados,Refugiados que fugiram do país,0.0165,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+ROU,Roménia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),90.625,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 ROU,Roménia,anos_escolaridade,Anos de escola esperados para uma criança,13.8211,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 ROU,Roménia,spar,"Preparação para epidemias (OMS, 0 a 100)",61.6923,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 ROU,Roménia,cpi,Perceção da corrupção (TI; 100 = muito limpo),46.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -103,3 +106,7 @@ ROU,Roménia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou p
 ROU,Roménia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),3531.252,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 ROU,Roménia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1857.344,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 ROU,Roménia,renovaveis,Energia renovável (% do consumo final),23.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+ROU,Roménia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",16.5195,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+ROU,Roménia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),44.549,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+ROU,Roménia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),15.2,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+ROU,Roménia,inflacao_dezembro,Inflação de dezembro a dezembro (%),9.7,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

@@ -25,6 +25,7 @@ WSM,Samoa,remessas,Dinheiro enviado por emigrantes,22.37,2025,medido,Banco Mundi
 WSM,Samoa,desemprego,Desemprego,4.996,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 WSM,Samoa,informalidade,Emprego precário (por conta própria ou familiar),41.6433,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 WSM,Samoa,neet,Jovens sem estudar nem trabalhar,30.09,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+WSM,Samoa,informalidade_oit,Emprego informal (sem contrato nem proteção social),41.6433,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 WSM,Samoa,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
 WSM,Samoa,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
 WSM,Samoa,mortalidade_infantil,Mortalidade infantil,12.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -61,6 +62,8 @@ WSM,Samoa,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.622,20
 WSM,Samoa,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.67,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 WSM,Samoa,esperanca_vida,Esperança de vida,71.826,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 WSM,Samoa,homicidios,Homicídios,6.2626,2018,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+WSM,Samoa,refugiados,Refugiados que fugiram do país,0.0078,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+WSM,Samoa,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),75.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 WSM,Samoa,anos_escolaridade,Anos de escola esperados para uma criança,12.514,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 WSM,Samoa,spar,"Preparação para epidemias (OMS, 0 a 100)",47.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 WSM,Samoa,subnutricao,Pessoas subnutridas,3.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
@@ -98,3 +101,7 @@ WSM,Samoa,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou proc
 WSM,Samoa,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),896.934,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 WSM,Samoa,salario_minimo,Salário mínimo nacional (dólares PPP por mês),440.06,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 WSM,Samoa,renovaveis,Energia renovável (% do consumo final),35.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+WSM,Samoa,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",26.4586,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+WSM,Samoa,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),42.11,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+WSM,Samoa,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),18.2,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+WSM,Samoa,inflacao_dezembro,Inflação de dezembro a dezembro (%),1.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

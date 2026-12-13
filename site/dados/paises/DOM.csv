@@ -27,6 +27,7 @@ DOM,República Dominicana,dep_energia,Energia importada,94.195,2024,medido,Banco
 DOM,República Dominicana,desemprego,Desemprego,5.092,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 DOM,República Dominicana,informalidade,Emprego precário (por conta própria ou familiar),37.9941,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 DOM,República Dominicana,neet,Jovens sem estudar nem trabalhar,24.686,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+DOM,República Dominicana,informalidade_oit,Emprego informal (sem contrato nem proteção social),53.504,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 DOM,República Dominicana,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.39,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 DOM,República Dominicana,pobreza_monetaria,Pobreza extrema,0.8,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 DOM,República Dominicana,mortalidade_infantil,Mortalidade infantil,27.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -62,6 +63,8 @@ DOM,República Dominicana,idh_d,Desenvolvimento humano ajustado à desigualdade 
 DOM,República Dominicana,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.8,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 DOM,República Dominicana,esperanca_vida,Esperança de vida,73.868,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 DOM,República Dominicana,homicidios,Homicídios,10.9167,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+DOM,República Dominicana,refugiados,Refugiados que fugiram do país,0.0108,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+DOM,República Dominicana,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),86.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 DOM,República Dominicana,anos_escolaridade,Anos de escola esperados para uma criança,13.8096,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 DOM,República Dominicana,spar,"Preparação para epidemias (OMS, 0 a 100)",58.4615,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 DOM,República Dominicana,cpi,Perceção da corrupção (TI; 100 = muito limpo),36.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -107,3 +110,7 @@ DOM,República Dominicana,participacao_trabalho,Pessoas dos 15 aos 64 anos que t
 DOM,República Dominicana,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1263.086,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 DOM,República Dominicana,salario_minimo,Salário mínimo nacional (dólares PPP por mês),826.282,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 DOM,República Dominicana,renovaveis,Energia renovável (% do consumo final),14.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+DOM,República Dominicana,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",27.7073,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+DOM,República Dominicana,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),48.396,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+DOM,República Dominicana,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),41.3,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+DOM,República Dominicana,inflacao_dezembro,Inflação de dezembro a dezembro (%),5.0,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

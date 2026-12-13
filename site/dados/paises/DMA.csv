@@ -45,6 +45,8 @@ DMA,Domínica,protecao_social,Pessoas com alguma proteção social,53.2,2020,sub
 DMA,Domínica,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.17,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 DMA,Domínica,esperanca_vida,Esperança de vida,71.294,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 DMA,Domínica,homicidios,Homicídios,27.0634,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+DMA,Domínica,refugiados,Refugiados que fugiram do país,0.1473,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+DMA,Domínica,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),62.5,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 DMA,Domínica,anos_escolaridade,Anos de escola esperados para uma criança,13.7889,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 DMA,Domínica,spar,"Preparação para epidemias (OMS, 0 a 100)",69.3077,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 DMA,Domínica,cpi,Perceção da corrupção (TI; 100 = muito limpo),60.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -61,7 +63,7 @@ DMA,Domínica,rsf,Liberdade de imprensa (RSF; 0 = mais livre),38.45,2025,triangu
 DMA,Domínica,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 DMA,Domínica,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 DMA,Domínica,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-DMA,Domínica,informalidade,Emprego precário (por conta própria ou familiar),36.161,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+DMA,Domínica,informalidade_oit,Emprego informal (sem contrato nem proteção social),63.626,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 DMA,Domínica,participacao_feminina,Mulheres no mercado de trabalho,64.8679,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 DMA,Domínica,populacao,População (milhões de habitantes),0.0659,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 DMA,Domínica,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),0.7239,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
@@ -83,3 +85,6 @@ DMA,Domínica,ied_entradas,Investimento estrangeiro que entra (% do PIB),6.8354,
 DMA,Domínica,populacao_urbana,População a viver em cidades (%),73.9862,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 DMA,Domínica,salario_minimo,Salário mínimo nacional (dólares PPP por mês),999.709,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 DMA,Domínica,renovaveis,Energia renovável (% do consumo final),8.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+DMA,Domínica,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",42.2186,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+DMA,Domínica,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),34.4,2022,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+DMA,Domínica,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.7,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

@@ -23,6 +23,7 @@ MCO,Mónaco,estado_direito,Estado de direito,95.1456,2025,calculado pelo método
 MCO,Mónaco,protecao_social,Pessoas com alguma proteção social,54.6,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 MCO,Mónaco,esperanca_vida,Esperança de vida,86.497,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 MCO,Mónaco,homicidios,Homicídios,3.0819,2001,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+MCO,Mónaco,refugiados,Refugiados que fugiram do país,0.0131,2019,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 MCO,Mónaco,anos_escolaridade,Anos de escola esperados para uma criança,21.0068,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 MCO,Mónaco,spar,"Preparação para epidemias (OMS, 0 a 100)",77.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 MCO,Mónaco,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",82.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -36,7 +37,7 @@ MCO,Mónaco,rsf,Liberdade de imprensa (RSF; 0 = mais livre),23.38,2025,triangula
 MCO,Mónaco,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MCO,Mónaco,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MCO,Mónaco,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-MCO,Mónaco,informalidade,Emprego precário (por conta própria ou familiar),5.3952,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+MCO,Mónaco,informalidade_oit,Emprego informal (sem contrato nem proteção social),2.217,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MCO,Mónaco,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MCO,Mónaco,populacao,População (milhões de habitantes),0.0383,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 MCO,Mónaco,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),11.1258,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

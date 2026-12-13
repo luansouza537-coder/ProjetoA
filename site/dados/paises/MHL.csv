@@ -14,6 +14,7 @@ MHL,Ilhas Marshall,conta_corrente,Saldo com o exterior,33.8,2025,medido,FMI WEO 
 MHL,Ilhas Marshall,ied_liquido,Investimento estrangeiro líquido,4.6873,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
 MHL,Ilhas Marshall,remessas,Dinheiro enviado por emigrantes,23.4766,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 MHL,Ilhas Marshall,neet,Jovens sem estudar nem trabalhar,39.972,2021,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+MHL,Ilhas Marshall,informalidade_oit,Emprego informal (sem contrato nem proteção social),32.575,2021,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 MHL,Ilhas Marshall,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MHL,Ilhas Marshall,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MHL,Ilhas Marshall,mortalidade_infantil,Mortalidade infantil,22.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -41,6 +42,8 @@ MHL,Ilhas Marshall,protecao_social,Pessoas com alguma proteção social,25.2,201
 MHL,Ilhas Marshall,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.617,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 MHL,Ilhas Marshall,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.55,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 MHL,Ilhas Marshall,esperanca_vida,Esperança de vida,67.075,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+MHL,Ilhas Marshall,refugiados,Refugiados que fugiram do país,0.0,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+MHL,Ilhas Marshall,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),65.625,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 MHL,Ilhas Marshall,anos_escolaridade,Anos de escola esperados para uma criança,14.0234,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 MHL,Ilhas Marshall,spar,"Preparação para epidemias (OMS, 0 a 100)",55.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 MHL,Ilhas Marshall,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",93.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -51,7 +54,6 @@ MHL,Ilhas Marshall,democracia,"Democracia (V-Dem, 0 a 100)",29.1,2025,triangulad
 MHL,Ilhas Marshall,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",58.6,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MHL,Ilhas Marshall,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",68.8,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MHL,Ilhas Marshall,rsf,Liberdade de imprensa (RSF; 0 = mais livre),45.22,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-MHL,Ilhas Marshall,informalidade,Emprego precário (por conta própria ou familiar),47.9825,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MHL,Ilhas Marshall,participacao_feminina,Mulheres no mercado de trabalho,65.1968,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MHL,Ilhas Marshall,populacao,População (milhões de habitantes),0.0363,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 MHL,Ilhas Marshall,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),0.308,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
@@ -72,3 +74,4 @@ MHL,Ilhas Marshall,populacao_urbana,População a viver em cidades (%),79.1055,2
 MHL,Ilhas Marshall,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),803.603,2019,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 MHL,Ilhas Marshall,salario_minimo,Salário mínimo nacional (dólares PPP por mês),655.414,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MHL,Ilhas Marshall,renovaveis,Energia renovável (% do consumo final),12.2,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+MHL,Ilhas Marshall,inflacao_dezembro,Inflação de dezembro a dezembro (%),1.9,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

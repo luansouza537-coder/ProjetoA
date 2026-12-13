@@ -20,6 +20,7 @@ ATG,Antígua e Barbuda,reservas_meses,Reservas em moeda estrangeira,3.0045,2025,
 ATG,Antígua e Barbuda,ied_liquido,Investimento estrangeiro líquido,12.458,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
 ATG,Antígua e Barbuda,remessas,Dinheiro enviado por emigrantes,0.9425,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 ATG,Antígua e Barbuda,neet,Jovens sem estudar nem trabalhar,15.843,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+ATG,Antígua e Barbuda,informalidade_oit,Emprego informal (sem contrato nem proteção social),19.01,2023,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 ATG,Antígua e Barbuda,mortalidade_infantil,Mortalidade infantil,7.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ATG,Antígua e Barbuda,oop_saude,Saúde paga do próprio bolso,20.8076,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 ATG,Antígua e Barbuda,matricula_superior,Acesso ao ensino superior,25.1156,2012,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -46,6 +47,8 @@ ATG,Antígua e Barbuda,protecao_social,Pessoas com alguma proteção social,65.4
 ATG,Antígua e Barbuda,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.72,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 ATG,Antígua e Barbuda,esperanca_vida,Esperança de vida,77.766,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 ATG,Antígua e Barbuda,homicidios,Homicídios,10.7163,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+ATG,Antígua e Barbuda,refugiados,Refugiados que fugiram do país,0.103,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+ATG,Antígua e Barbuda,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),71.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 ATG,Antígua e Barbuda,anos_escolaridade,Anos de escola esperados para uma criança,15.5669,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 ATG,Antígua e Barbuda,spar,"Preparação para epidemias (OMS, 0 a 100)",56.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 ATG,Antígua e Barbuda,dep_cereais,Cereais importados,99.6415,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
@@ -59,7 +62,6 @@ ATG,Antígua e Barbuda,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 
 ATG,Antígua e Barbuda,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ATG,Antígua e Barbuda,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ATG,Antígua e Barbuda,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-ATG,Antígua e Barbuda,informalidade,Emprego precário (por conta própria ou familiar),18.8021,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ATG,Antígua e Barbuda,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ATG,Antígua e Barbuda,populacao,População (milhões de habitantes),0.0942,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 ATG,Antígua e Barbuda,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),2.3382,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
@@ -82,3 +84,6 @@ ATG,Antígua e Barbuda,populacao_urbana,População a viver em cidades (%),24.33
 ATG,Antígua e Barbuda,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1319.621,2023,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 ATG,Antígua e Barbuda,salario_minimo,Salário mínimo nacional (dólares PPP por mês),702.092,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 ATG,Antígua e Barbuda,renovaveis,Energia renovável (% do consumo final),0.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+ATG,Antígua e Barbuda,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",85.1863,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+ATG,Antígua e Barbuda,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),13.5,2023,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+ATG,Antígua e Barbuda,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.1,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

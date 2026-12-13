@@ -26,6 +26,7 @@ AZE,Azerbaijão,dep_energia,Energia importada,-254.6567,2024,medido,Banco Mundia
 AZE,Azerbaijão,desemprego,Desemprego,5.457,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 AZE,Azerbaijão,informalidade,Emprego precário (por conta própria ou familiar),53.8408,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 AZE,Azerbaijão,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
+AZE,Azerbaijão,informalidade_oit,Emprego informal (sem contrato nem proteção social),53.8408,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 AZE,Azerbaijão,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.274,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2005)
 AZE,Azerbaijão,pobreza_monetaria,Pobreza extrema,0.3,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2005)
 AZE,Azerbaijão,mortalidade_infantil,Mortalidade infantil,12.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -61,6 +62,8 @@ AZE,Azerbaijão,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.
 AZE,Azerbaijão,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.54,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 AZE,Azerbaijão,esperanca_vida,Esperança de vida,74.576,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 AZE,Azerbaijão,homicidios,Homicídios,2.1612,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+AZE,Azerbaijão,refugiados,Refugiados que fugiram do país,1.2783,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+AZE,Azerbaijão,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),85.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 AZE,Azerbaijão,anos_escolaridade,Anos de escola esperados para uma criança,13.1152,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 AZE,Azerbaijão,spar,"Preparação para epidemias (OMS, 0 a 100)",66.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 AZE,Azerbaijão,cpi,Perceção da corrupção (TI; 100 = muito limpo),22.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -107,3 +110,7 @@ AZE,Azerbaijão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham o
 AZE,Azerbaijão,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1649.431,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 AZE,Azerbaijão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),653.513,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 AZE,Azerbaijão,renovaveis,Energia renovável (% do consumo final),1.3,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+AZE,Azerbaijão,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",7.4259,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+AZE,Azerbaijão,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),48.225,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+AZE,Azerbaijão,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),14.6,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+AZE,Azerbaijão,inflacao_dezembro,Inflação de dezembro a dezembro (%),5.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

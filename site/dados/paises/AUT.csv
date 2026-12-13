@@ -24,6 +24,7 @@ AUT,Áustria,dep_energia,Energia importada,56.1638,2024,medido,Banco Mundial WDI
 AUT,Áustria,desemprego,Desemprego,5.582,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 AUT,Áustria,informalidade,Emprego precário (por conta própria ou familiar),7.8518,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 AUT,Áustria,neet,Jovens sem estudar nem trabalhar,13.408,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+AUT,Áustria,informalidade_oit,Emprego informal (sem contrato nem proteção social),5.495,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 AUT,Áustria,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.312,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 AUT,Áustria,pobreza_monetaria,Pobreza extrema,0.5,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 AUT,Áustria,mortalidade_infantil,Mortalidade infantil,2.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -57,6 +58,8 @@ AUT,Áustria,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.858
 AUT,Áustria,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.17,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 AUT,Áustria,esperanca_vida,Esperança de vida,81.9951,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 AUT,Áustria,homicidios,Homicídios,0.8762,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+AUT,Áustria,refugiados,Refugiados que fugiram do país,0.0004,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+AUT,Áustria,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),96.875,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 AUT,Áustria,anos_escolaridade,Anos de escola esperados para uma criança,16.2047,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 AUT,Áustria,spar,"Preparação para epidemias (OMS, 0 a 100)",67.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 AUT,Áustria,cpi,Perceção da corrupção (TI; 100 = muito limpo),67.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -98,3 +101,7 @@ AUT,Áustria,populacao_urbana,População a viver em cidades (%),69.7152,2025,co
 AUT,Áustria,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.946,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 AUT,Áustria,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),7259.17,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 AUT,Áustria,renovaveis,Energia renovável (% do consumo final),36.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+AUT,Áustria,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",14.1247,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+AUT,Áustria,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),62.058,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+AUT,Áustria,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),4.4,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+AUT,Áustria,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.8,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

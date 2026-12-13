@@ -25,6 +25,7 @@ MDV,Maldivas,remessas,Dinheiro enviado por emigrantes,0.0767,2025,medido,Banco M
 MDV,Maldivas,desemprego,Desemprego,4.514,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 MDV,Maldivas,informalidade,Emprego precário (por conta própria ou familiar),16.9072,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MDV,Maldivas,neet,Jovens sem estudar nem trabalhar,24.686,2025,triangulado,Imputação prudente: percentil 25 de 43 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MDV,Maldivas,informalidade_oit,Emprego informal (sem contrato nem proteção social),51.026,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 MDV,Maldivas,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MDV,Maldivas,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MDV,Maldivas,mortalidade_infantil,Mortalidade infantil,4.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -59,6 +60,8 @@ MDV,Maldivas,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.615
 MDV,Maldivas,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),4.6,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 MDV,Maldivas,esperanca_vida,Esperança de vida,81.285,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 MDV,Maldivas,homicidios,Homicídios,0.6151,2019,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+MDV,Maldivas,refugiados,Refugiados que fugiram do país,0.0117,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+MDV,Maldivas,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),73.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 MDV,Maldivas,anos_escolaridade,Anos de escola esperados para uma criança,12.928,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 MDV,Maldivas,spar,"Preparação para epidemias (OMS, 0 a 100)",55.3846,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 MDV,Maldivas,cpi,Perceção da corrupção (TI; 100 = muito limpo),38.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -99,3 +102,7 @@ MDV,Maldivas,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou p
 MDV,Maldivas,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1485.647,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 MDV,Maldivas,salario_minimo,Salário mínimo nacional (dólares PPP por mês),586.998,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 MDV,Maldivas,renovaveis,Energia renovável (% do consumo final),1.2,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+MDV,Maldivas,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",99.712,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+MDV,Maldivas,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),42.682,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+MDV,Maldivas,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),13.4,2022,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+MDV,Maldivas,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

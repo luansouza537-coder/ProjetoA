@@ -23,6 +23,7 @@ MAC,"Macau, RAE da China",remessas,Dinheiro enviado por emigrantes,0.3339,2025,m
 MAC,"Macau, RAE da China",desemprego,Desemprego,2.347,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 MAC,"Macau, RAE da China",informalidade,Emprego precário (por conta própria ou familiar),3.3264,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MAC,"Macau, RAE da China",neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+MAC,"Macau, RAE da China",informalidade_oit,Emprego informal (sem contrato nem proteção social),3.3264,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 MAC,"Macau, RAE da China",matricula_superior,Acesso ao ensino superior,141.8648,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 MAC,"Macau, RAE da China",lays,Anos de escola com aprendizagem efetiva,11.5738,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
 MAC,"Macau, RAE da China",wgi_ge,Eficácia do governo,84.3137,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
@@ -44,6 +45,7 @@ MAC,"Macau, RAE da China",emp,Pressão sobre a moeda,0.064,2025,calculado pelo m
 MAC,"Macau, RAE da China",protecao_social,Pessoas com alguma proteção social,75.3,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 MAC,"Macau, RAE da China",esperanca_vida,Esperança de vida,83.3317,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 MAC,"Macau, RAE da China",homicidios,Homicídios,0.5603,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+MAC,"Macau, RAE da China",refugiados,Refugiados que fugiram do país,0.0022,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 MAC,"Macau, RAE da China",tfr,Filhos por mulher,0.582,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 MAC,"Macau, RAE da China",dependencia_idosos,População com 65 ou mais anos,15.0948,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 MAC,"Macau, RAE da China",saldo_migratorio,Saldo migratório,-0.0478,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
@@ -74,3 +76,6 @@ MAC,"Macau, RAE da China",ied_entradas,Investimento estrangeiro que entra (% do 
 MAC,"Macau, RAE da China",populacao_urbana,População a viver em cidades (%),100.0,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 MAC,"Macau, RAE da China",participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),78.977,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 MAC,"Macau, RAE da China",renovaveis,Energia renovável (% do consumo final),11.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+MAC,"Macau, RAE da China",materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",84.0808,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+MAC,"Macau, RAE da China",parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),30.068,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+MAC,"Macau, RAE da China",inflacao_dezembro,Inflação de dezembro a dezembro (%),0.7,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

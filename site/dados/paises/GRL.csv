@@ -30,7 +30,7 @@ GRL,Gronelândia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),23.38,2025,tria
 GRL,Gronelândia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 GRL,Gronelândia,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 GRL,Gronelândia,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-GRL,Gronelândia,informalidade,Emprego precário (por conta própria ou familiar),5.3952,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+GRL,Gronelândia,informalidade_oit,Emprego informal (sem contrato nem proteção social),2.217,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 GRL,Gronelândia,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 GRL,Gronelândia,populacao,População (milhões de habitantes),0.0568,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 GRL,Gronelândia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),3.3265,2023,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

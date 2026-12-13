@@ -3,6 +3,7 @@ PRK,Coreia do Norte,emprego_agricultura,Emprego na agricultura,54.0793,2025,medi
 PRK,Coreia do Norte,dep_energia,Energia importada,5.0388,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 PRK,Coreia do Norte,desemprego,Desemprego,3.545,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 PRK,Coreia do Norte,informalidade,Emprego precário (por conta própria ou familiar),56.7656,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+PRK,Coreia do Norte,informalidade_oit,Emprego informal (sem contrato nem proteção social),56.7656,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 PRK,Coreia do Norte,mortalidade_infantil,Mortalidade infantil,13.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 PRK,Coreia do Norte,matricula_superior,Acesso ao ensino superior,26.7206,2018,medido,Banco Mundial WDI (SE.TER.ENRR),
 PRK,Coreia do Norte,suicidio,Taxa de suicídio,9.31,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
@@ -24,6 +25,7 @@ PRK,Coreia do Norte,wgi_cc,Controlo da corrupção,2.9126,2025,calculado pelo m�
 PRK,Coreia do Norte,estado_direito,Estado de direito,7.2816,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 PRK,Coreia do Norte,participacao_feminina,Mulheres no mercado de trabalho,89.5755,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 PRK,Coreia do Norte,esperanca_vida,Esperança de vida,73.743,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+PRK,Coreia do Norte,refugiados,Refugiados que fugiram do país,0.001,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 PRK,Coreia do Norte,anos_escolaridade,Anos de escola esperados para uma criança,12.2421,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 PRK,Coreia do Norte,spar,"Preparação para epidemias (OMS, 0 a 100)",56.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 PRK,Coreia do Norte,cpi,Perceção da corrupção (TI; 100 = muito limpo),15.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -50,3 +52,4 @@ PRK,Coreia do Norte,stress_hidrico,Água doce retirada face à disponível (%),2
 PRK,Coreia do Norte,populacao_urbana,População a viver em cidades (%),64.1898,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 PRK,Coreia do Norte,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),89.274,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 PRK,Coreia do Norte,renovaveis,Energia renovável (% do consumo final),14.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+PRK,Coreia do Norte,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),38.554,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

@@ -33,6 +33,12 @@ def _ied_liquido(s):
     return {t: -i[t] / y[t] * 100 for t in i if t in y and y[t]}
 
 
+def _percentagem(s):
+    """Parte em % do total (v7.9: refugiados com origem no país em % da população)."""
+    p, tot = s["parte"], s["total"]
+    return {t: p[t] / tot[t] * 100 for t in p if t in tot and tot[t]}
+
+
 def _crescimento(s):
     x = s["nivel"]
     return {t: (x[t] / x[t - 1] - 1) * 100 for t in x if t - 1 in x and x[t - 1]}
@@ -141,7 +147,7 @@ def _soma(s):
 
 
 DERIVADOS = {"dep_cereais": _dep_cereais, "emp": _emp, "soma": _soma, "credit_gap": _credit_gap, "reer_desvio": _reer_desvio, "juros_receita": _juros_receita, "ied_liquido": _ied_liquido,
-             "crescimento": _crescimento, "migracao": _migracao}
+             "crescimento": _crescimento, "migracao": _migracao, "percentagem": _percentagem}
 
 
 def percentis_wgi(est: dict, paises: set[str]) -> dict:
@@ -232,7 +238,7 @@ def calcular_finais(fontes: dict, brutos: dict, isos: set[str], correcoes: list[
     aplicar_correcoes(finais, correcoes or [])
     finais[CHAVE_QUOTA_FX] = quota_divida_externa(fontes, brutos, finais.get("divida_publica") or {})
     finais[CHAVE_OUTROS] = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in (fontes.get("outros") or {}).items()
-                            if chave(spec) in brutos}
+                            if all(chave(x) in brutos for x in (spec["series"].values() if "series" in spec else [spec]))}
     return finais
 
 
@@ -314,7 +320,8 @@ def _descricao_fonte(spec: dict) -> tuple[str, str]:
     series = list(spec["series"].values()) if "series" in spec else [spec]
     partes, urls = [], []
     for s in series:
-        nome = "Banco Mundial WGI" if s.get("source") == 3 else spec.get("nome_fonte") or NOMES_FONTE[s["fonte"]]
+        nome = ("Banco Mundial WGI" if s.get("source") == 3
+                else s.get("nome_fonte") or spec.get("nome_fonte") or NOMES_FONTE[s["fonte"]])
         partes.append(f"{nome} ({s['codigo']})")
         urls.append(f"https://ourworldindata.org/grapher/{s['codigo']}" if s["fonte"] == "owid"
                     else f"https://ilostat.ilo.org/data/" if s["fonte"] == "ilo"

@@ -22,6 +22,7 @@ SSD,Sudão do Sul,dep_energia,Energia importada,-504.0191,2024,medido,Banco Mund
 SSD,Sudão do Sul,desemprego,Desemprego,12.374,2023,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 SSD,Sudão do Sul,informalidade,Emprego precário (por conta própria ou familiar),80.263,2023,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SSD,Sudão do Sul,neet,Jovens sem estudar nem trabalhar,46.529,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2008)
+SSD,Sudão do Sul,informalidade_oit,Emprego informal (sem contrato nem proteção social),80.263,2023,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 SSD,Sudão do Sul,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 SSD,Sudão do Sul,pobreza_monetaria,Pobreza extrema,85.3,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 SSD,Sudão do Sul,mortalidade_infantil,Mortalidade infantil,71.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -52,6 +53,8 @@ SSD,Sudão do Sul,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),
 SSD,Sudão do Sul,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.18,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 SSD,Sudão do Sul,esperanca_vida,Esperança de vida,57.738,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 SSD,Sudão do Sul,homicidios,Homicídios,13.9826,2012,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+SSD,Sudão do Sul,refugiados,Refugiados que fugiram do país,19.5795,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+SSD,Sudão do Sul,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),73.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 SSD,Sudão do Sul,anos_escolaridade,Anos de escola esperados para uma criança,5.6915,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 SSD,Sudão do Sul,spar,"Preparação para epidemias (OMS, 0 a 100)",41.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 SSD,Sudão do Sul,cpi,Perceção da corrupção (TI; 100 = muito limpo),8.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -82,3 +85,6 @@ SSD,Sudão do Sul,stress_hidrico,Água doce retirada face à disponível (%),4.2
 SSD,Sudão do Sul,populacao_urbana,População a viver em cidades (%),21.6844,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 SSD,Sudão do Sul,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),74.349,2023,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 SSD,Sudão do Sul,renovaveis,Energia renovável (% do consumo final),32.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+SSD,Sudão do Sul,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),37.567,2023,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+SSD,Sudão do Sul,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),88.8,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+SSD,Sudão do Sul,inflacao_dezembro,Inflação de dezembro a dezembro (%),27.6,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

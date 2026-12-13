@@ -22,7 +22,7 @@ FRO,Ilhas Faroé,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),78.7129,2
 FRO,Ilhas Faroé,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 FRO,Ilhas Faroé,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 FRO,Ilhas Faroé,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-FRO,Ilhas Faroé,informalidade,Emprego precário (por conta própria ou familiar),5.3952,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+FRO,Ilhas Faroé,informalidade_oit,Emprego informal (sem contrato nem proteção social),2.217,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 FRO,Ilhas Faroé,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 FRO,Ilhas Faroé,populacao,População (milhões de habitantes),0.0549,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 FRO,Ilhas Faroé,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),4.0529,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
@@ -32,3 +32,4 @@ FRO,Ilhas Faroé,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, 
 FRO,Ilhas Faroé,exportacoes,Exportações de bens e serviços (% do PIB),54.5563,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
 FRO,Ilhas Faroé,populacao_urbana,População a viver em cidades (%),39.6433,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 FRO,Ilhas Faroé,renovaveis,Energia renovável (% do consumo final),7.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+FRO,Ilhas Faroé,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",94.3699,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),

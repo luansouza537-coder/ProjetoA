@@ -20,6 +20,7 @@ SYC,Seicheles,reservas_meses,Reservas em moeda estrangeira,3.6669,2024,medido,Ba
 SYC,Seicheles,ied_liquido,Investimento estrangeiro líquido,11.9753,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
 SYC,Seicheles,remessas,Dinheiro enviado por emigrantes,0.5239,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 SYC,Seicheles,neet,Jovens sem estudar nem trabalhar,17.796,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+SYC,Seicheles,informalidade_oit,Emprego informal (sem contrato nem proteção social),8.911,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 SYC,Seicheles,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 SYC,Seicheles,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 SYC,Seicheles,mortalidade_infantil,Mortalidade infantil,12.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -51,6 +52,8 @@ SYC,Seicheles,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.76
 SYC,Seicheles,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.07,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 SYC,Seicheles,esperanca_vida,Esperança de vida,76.2951,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 SYC,Seicheles,homicidios,Homicídios,7.9667,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+SYC,Seicheles,refugiados,Refugiados que fugiram do país,0.0081,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+SYC,Seicheles,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),79.375,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 SYC,Seicheles,anos_escolaridade,Anos de escola esperados para uma criança,18.2249,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 SYC,Seicheles,spar,"Preparação para epidemias (OMS, 0 a 100)",66.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 SYC,Seicheles,cpi,Perceção da corrupção (TI; 100 = muito limpo),72.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -64,7 +67,6 @@ SYC,Seicheles,regime,regime,3.0,2025,medido,Regimes of the World (V-Dem) via Our
 SYC,Seicheles,tfr,Filhos por mulher,1.85,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 SYC,Seicheles,dependencia_idosos,População com 65 ou mais anos,8.7454,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 SYC,Seicheles,saldo_migratorio,Saldo migratório,1.2955,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-SYC,Seicheles,informalidade,Emprego precário (por conta própria ou familiar),13.4986,2025,triangulado,Imputação prudente: percentil 25 de 63 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SYC,Seicheles,participacao_feminina,Mulheres no mercado de trabalho,77.3723,2025,triangulado,Imputação prudente: percentil 25 de 63 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SYC,Seicheles,populacao,População (milhões de habitantes),0.1227,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 SYC,Seicheles,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),2.387,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
@@ -88,3 +90,5 @@ SYC,Seicheles,populacao_urbana,População a viver em cidades (%),45.4828,2025,c
 SYC,Seicheles,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1602.598,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 SYC,Seicheles,salario_minimo,Salário mínimo nacional (dólares PPP por mês),766.059,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 SYC,Seicheles,renovaveis,Energia renovável (% do consumo final),1.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+SYC,Seicheles,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",99.6504,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+SYC,Seicheles,inflacao_dezembro,Inflação de dezembro a dezembro (%),-0.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

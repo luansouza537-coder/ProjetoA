@@ -1,11 +1,11 @@
-# West Bank and Gaza — Análise de país (método v7.8)
+# West Bank and Gaza — Análise de país (método v7.9)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.8 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 45,9/100 · Fit share: 44% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.9 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 43,7/100 · Fit share: 45% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 45,9. Cenário pessimista: 25,7. Cenário optimista: 71,8.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 43,7. Cenário pessimista: 24,8. Cenário optimista: 70,3.
 
 ## Scores por bloco
 
@@ -15,8 +15,8 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/9 indicadores — ×1,00 declarado | 74,0 | 24% ⚠ Parcial | `███████████████░░░░░` |
 | C Fiscal | 13,0% | 0,0 | ×1,00 — série de 5 anos em 0/6 indicadores — ×1,00 declarado | 0,0 | 11% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 43,3 | ×1,00 — série de 5 anos em 4/11 indicadores — ×1,00 declarado | 43,3 | 32% ⚠ Parcial | `█████████░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 65,5 | ×1,00 — série de 5 anos em 12/25 indicadores — ×1,00 declarado | 65,5 | 62% | `█████████████░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 68,4 | ×1,00 — estável (-4,4 pontos) | 68,4 | 65% | `██████████████░░░░░░` |
+| E Trabalho e Social | 16,0% | 54,4 | ×0,95 — deteriorando (-12,6 pontos) | 51,7 | 63% | `██████████░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 71,0 | ×1,00 — estável (-1,1 pontos) | 71,0 | 67% | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 17,3 | ×1,00 — estável (-3,2 pontos) | 17,3 | 90% | `███░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 69,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 69,1 | 85% | `██████████████░░░░░░` |
 | H Liberdades e direitos | 12,0% | 3,8 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 3,8 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -99,8 +99,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 24,42 | 2022 | Excluído | — | 20% × 40% | Fora da janela de idade (3 anos > 2) |
-| Desemprego + Informalidade + NEET › Informalidade (%) | 18,38 | 2022 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade |
 | Desemprego + Informalidade + NEET › NEET (%) | 25,78 | 2025 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
+| Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 48,80 | 2025 | Observado | 37,3 | 20% × 40% | OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A); Emprego informal em % do emprego total |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,36 | 2023 | Observado | 86,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 2,10 | 2023 | Observado | 98,8 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 0,57 | 2019 | Excluído | — | 15% × 10% | Fora da janela de idade (6 anos > 5) |
@@ -122,8 +122,9 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Casamento infantil (%) | 13,40 | 2020 | Observado | 83,0 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | — | — | Excluído | — | 5% | Sem dados |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |
-| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 50% | Sem dados |
-| Igualdade de género › Participação feminina no trabalho (% da masculina) | 26,26 | 2022 | Observado | 0,0 | 5% × 50% | Banco Mundial WDI (SL.TLF.CACT.FM.ZS) |
+| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 35% | Sem dados |
+| Igualdade de género › Participação feminina no trabalho (% da masculina) | 26,26 | 2022 | Observado | 0,0 | 5% × 35% | Banco Mundial WDI (SL.TLF.CACT.FM.ZS) |
+| Igualdade de género › Igualdade de mulheres e homens na lei (0–100) | 26,25 | 2025 | Observado | 0,0 | 5% × 30% | Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score); Igualdade de direitos de mulheres e homens na lei (0–100) |
 
 ### F1. Capacidade Estatal
 
@@ -136,11 +137,12 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Infraestrutura básica › Acesso a saneamento (%) | 99,39 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
 | Infraestrutura básica › Acesso a eletricidade (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (EG.ELC.ACCS.ZS) |
 | Infraestrutura básica › Acesso a gás ou eletricidade para cozinhar (%) | — | — | Excluído | — | 20% × 25% | Sem dados |
-| Digitalização › Assinaturas móveis por 100 hab. | 76,69 | 2023 | Observado | 22,3 | 15% × 34% | Banco Mundial WDI (IT.CEL.SETS.P2) |
-| Digitalização › Utilizadores de internet (%) | 86,64 | 2023 | Observado | 100,0 | 15% × 33% | Banco Mundial WDI (IT.NET.USER.ZS) |
-| Digitalização › EGDI (0–1) | — | — | Excluído | — | 15% × 33% | Sem dados |
+| Digitalização › Assinaturas móveis por 100 hab. | 76,69 | 2023 | Observado | 22,3 | 10% × 34% | Banco Mundial WDI (IT.CEL.SETS.P2) |
+| Digitalização › Utilizadores de internet (%) | 86,64 | 2023 | Observado | 100,0 | 10% × 33% | Banco Mundial WDI (IT.NET.USER.ZS) |
+| Digitalização › EGDI (0–1) | — | — | Excluído | — | 10% × 33% | Sem dados |
 | Crescimento da produtividade por trabalhador (%) | -5,16 | 2022 | Excluído | — | 15% | Fora da janela de idade (3 anos > 2) |
 | Homicídios (por 100 mil habitantes) | 0,62 | 2022 | Observado | 100,0 | 10% | Banco Mundial WDI (VC.IHR.PSRC.P5) |
+| Refugiados que fugiram do país (% da população) | 0,89 | 2025 | Derivado (método) | 100,0 | 5% | ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL); Refugiados com origem no país, em % da população que ficou |
 
 ### F2. Governação e Estado de direito
 

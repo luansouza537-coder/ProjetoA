@@ -8,6 +8,7 @@ NCL,Nova Caledónia,remessas,Dinheiro enviado por emigrantes,7.1185,2016,medido,
 NCL,Nova Caledónia,desemprego,Desemprego,11.174,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 NCL,Nova Caledónia,informalidade,Emprego precário (por conta própria ou familiar),14.1606,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 NCL,Nova Caledónia,neet,Jovens sem estudar nem trabalhar,24.742,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+NCL,Nova Caledónia,informalidade_oit,Emprego informal (sem contrato nem proteção social),14.1606,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 NCL,Nova Caledónia,agua,Acesso a água potável,99.5387,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 NCL,Nova Caledónia,saneamento,Acesso a saneamento,100.0,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 NCL,Nova Caledónia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
@@ -22,6 +23,7 @@ NCL,Nova Caledónia,participacao_feminina,Mulheres no mercado de trabalho,82.347
 NCL,Nova Caledónia,protecao_social,Pessoas com alguma proteção social,72.6,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 NCL,Nova Caledónia,esperanca_vida,Esperança de vida,78.921,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 NCL,Nova Caledónia,homicidios,Homicídios,3.1098,2009,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+NCL,Nova Caledónia,refugiados,Refugiados que fugiram do país,0.0,2024,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 NCL,Nova Caledónia,subnutricao,Pessoas subnutridas,4.1,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
 NCL,Nova Caledónia,dep_cereais,Cereais importados,89.692,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 NCL,Nova Caledónia,tfr,Filhos por mulher,1.964,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
@@ -46,3 +48,4 @@ NCL,Nova Caledónia,populacao_urbana,População a viver em cidades (%),68.1718,
 NCL,Nova Caledónia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),65.094,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 NCL,Nova Caledónia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1364.731,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 NCL,Nova Caledónia,renovaveis,Energia renovável (% do consumo final),9.6,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+NCL,Nova Caledónia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),52.942,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

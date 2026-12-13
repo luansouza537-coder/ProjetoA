@@ -22,6 +22,7 @@ YEM,Iémen,dep_energia,Energia importada,71.6556,2024,medido,Banco Mundial WDI (
 YEM,Iémen,desemprego,Desemprego,17.322,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 YEM,Iémen,informalidade,Emprego precário (por conta própria ou familiar),45.5904,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 YEM,Iémen,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+YEM,Iémen,informalidade_oit,Emprego informal (sem contrato nem proteção social),45.5904,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 YEM,Iémen,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
 YEM,Iémen,pobreza_monetaria,Pobreza extrema,38.6,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
 YEM,Iémen,mortalidade_infantil,Mortalidade infantil,33.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -56,6 +57,8 @@ YEM,Iémen,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.338,2
 YEM,Iémen,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.08,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 YEM,Iémen,esperanca_vida,Esperança de vida,69.439,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 YEM,Iémen,homicidios,Homicídios,5.8097,2013,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+YEM,Iémen,refugiados,Refugiados que fugiram do país,0.1372,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+YEM,Iémen,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),26.875,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 YEM,Iémen,anos_escolaridade,Anos de escola esperados para uma criança,9.5493,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 YEM,Iémen,spar,"Preparação para epidemias (OMS, 0 a 100)",35.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 YEM,Iémen,cpi,Perceção da corrupção (TI; 100 = muito limpo),13.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -82,3 +85,6 @@ YEM,Iémen,stress_hidrico,Água doce retirada face à disponível (%),169.7619,2
 YEM,Iémen,populacao_urbana,População a viver em cidades (%),37.0337,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 YEM,Iémen,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),33.986,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 YEM,Iémen,renovaveis,Energia renovável (% do consumo final),3.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+YEM,Iémen,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",65.1199,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+YEM,Iémen,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),32.383,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+YEM,Iémen,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),74.4,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),

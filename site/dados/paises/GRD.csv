@@ -21,6 +21,7 @@ GRD,Granada,servico_divida,Pagamento da dívida externa,5.519,2025,medido,Banco 
 GRD,Granada,ied_liquido,Investimento estrangeiro líquido,12.2721,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
 GRD,Granada,remessas,Dinheiro enviado por emigrantes,3.3452,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 GRD,Granada,neet,Jovens sem estudar nem trabalhar,20.092,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+GRD,Granada,informalidade_oit,Emprego informal (sem contrato nem proteção social),48.048,2023,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 GRD,Granada,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 GRD,Granada,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 GRD,Granada,mortalidade_infantil,Mortalidade infantil,16.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -51,6 +52,8 @@ GRD,Granada,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.643,
 GRD,Granada,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.71,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 GRD,Granada,esperanca_vida,Esperança de vida,75.367,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 GRD,Granada,homicidios,Homicídios,13.6658,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+GRD,Granada,refugiados,Refugiados que fugiram do país,0.0997,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+GRD,Granada,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),80.625,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 GRD,Granada,anos_escolaridade,Anos de escola esperados para uma criança,18.2724,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 GRD,Granada,spar,"Preparação para epidemias (OMS, 0 a 100)",51.0,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 GRD,Granada,cpi,Perceção da corrupção (TI; 100 = muito limpo),56.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -63,7 +66,6 @@ GRD,Granada,democracia,"Democracia (V-Dem, 0 a 100)",37.6,2025,triangulado,Imput
 GRD,Granada,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",70.6,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 GRD,Granada,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",72.2,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 GRD,Granada,rsf,Liberdade de imprensa (RSF; 0 = mais livre),38.45,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-GRD,Granada,informalidade,Emprego precário (por conta própria ou familiar),36.161,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 GRD,Granada,participacao_feminina,Mulheres no mercado de trabalho,64.8679,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 GRD,Granada,populacao,População (milhões de habitantes),0.1173,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 GRD,Granada,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1.4202,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
@@ -85,3 +87,6 @@ GRD,Granada,ied_entradas,Investimento estrangeiro que entra (% do PIB),12.0172,2
 GRD,Granada,populacao_urbana,População a viver em cidades (%),36.6708,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 GRD,Granada,salario_minimo,Salário mínimo nacional (dólares PPP por mês),704.813,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 GRD,Granada,renovaveis,Energia renovável (% do consumo final),10.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+GRD,Granada,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",70.8572,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+GRD,Granada,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),16.5,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+GRD,Granada,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.6,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

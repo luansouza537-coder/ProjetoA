@@ -21,6 +21,7 @@ BHS,Baamas,ied_liquido,Investimento estrangeiro líquido,0.4902,2024,medido,Banc
 BHS,Baamas,remessas,Dinheiro enviado por emigrantes,0.4164,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 BHS,Baamas,desemprego,Desemprego,9.207,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 BHS,Baamas,informalidade,Emprego precário (por conta própria ou familiar),15.9433,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+BHS,Baamas,informalidade_oit,Emprego informal (sem contrato nem proteção social),15.502,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 BHS,Baamas,mortalidade_infantil,Mortalidade infantil,11.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BHS,Baamas,oop_saude,Saúde paga do próprio bolso,27.4838,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 BHS,Baamas,suicidio,Taxa de suicídio,3.25,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
@@ -48,6 +49,8 @@ BHS,Baamas,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.695,2
 BHS,Baamas,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 BHS,Baamas,esperanca_vida,Esperança de vida,74.71,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 BHS,Baamas,homicidios,Homicídios,32.1981,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+BHS,Baamas,refugiados,Refugiados que fugiram do país,0.3965,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+BHS,Baamas,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),81.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 BHS,Baamas,anos_escolaridade,Anos de escola esperados para uma criança,14.1629,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 BHS,Baamas,spar,"Preparação para epidemias (OMS, 0 a 100)",58.3846,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 BHS,Baamas,cpi,Perceção da corrupção (TI; 100 = muito limpo),65.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -87,3 +90,7 @@ BHS,Baamas,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou pro
 BHS,Baamas,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2659.773,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 BHS,Baamas,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1017.206,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 BHS,Baamas,renovaveis,Energia renovável (% do consumo final),1.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+BHS,Baamas,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",68.8496,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+BHS,Baamas,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),34.413,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+BHS,Baamas,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),17.2,2022,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+BHS,Baamas,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

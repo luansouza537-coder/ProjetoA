@@ -27,6 +27,7 @@ COD,Congo (Rep. Dem.),dep_energia,Energia importada,1.0674,2024,medido,Banco Mun
 COD,Congo (Rep. Dem.),desemprego,Desemprego,4.434,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 COD,Congo (Rep. Dem.),informalidade,Emprego precário (por conta própria ou familiar),81.5143,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 COD,Congo (Rep. Dem.),neet,Jovens sem estudar nem trabalhar,31.372,2020,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+COD,Congo (Rep. Dem.),informalidade_oit,Emprego informal (sem contrato nem proteção social),81.5143,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 COD,Congo (Rep. Dem.),gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.447,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 COD,Congo (Rep. Dem.),pobreza_monetaria,Pobreza extrema,85.3,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
 COD,Congo (Rep. Dem.),mortalidade_infantil,Mortalidade infantil,56.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -61,6 +62,8 @@ COD,Congo (Rep. Dem.),protecao_social,Pessoas com alguma proteção social,5.2,2
 COD,Congo (Rep. Dem.),idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.348,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 COD,Congo (Rep. Dem.),ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.16,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 COD,Congo (Rep. Dem.),esperanca_vida,Esperança de vida,62.074,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+COD,Congo (Rep. Dem.),refugiados,Refugiados que fugiram do país,1.0427,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+COD,Congo (Rep. Dem.),mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),78.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 COD,Congo (Rep. Dem.),anos_escolaridade,Anos de escola esperados para uma criança,11.0271,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 COD,Congo (Rep. Dem.),spar,"Preparação para epidemias (OMS, 0 a 100)",38.6154,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 COD,Congo (Rep. Dem.),cpi,Perceção da corrupção (TI; 100 = muito limpo),20.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -105,3 +108,7 @@ COD,Congo (Rep. Dem.),populacao_urbana,População a viver em cidades (%),45.113
 COD,Congo (Rep. Dem.),participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),64.587,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 COD,Congo (Rep. Dem.),salario_minimo,Salário mínimo nacional (dólares PPP por mês),198.093,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 COD,Congo (Rep. Dem.),renovaveis,Energia renovável (% do consumo final),96.3,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+COD,Congo (Rep. Dem.),materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",78.0111,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+COD,Congo (Rep. Dem.),parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),37.744,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+COD,Congo (Rep. Dem.),inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),81.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+COD,Congo (Rep. Dem.),inflacao_dezembro,Inflação de dezembro a dezembro (%),2.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

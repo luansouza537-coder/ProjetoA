@@ -23,6 +23,7 @@ SVN,Eslovénia,dep_energia,Energia importada,45.9949,2024,medido,Banco Mundial W
 SVN,Eslovénia,desemprego,Desemprego,3.175,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 SVN,Eslovénia,informalidade,Emprego precário (por conta própria ou familiar),10.6054,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SVN,Eslovénia,neet,Jovens sem estudar nem trabalhar,6.825,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+SVN,Eslovénia,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.345,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 SVN,Eslovénia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.247,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 SVN,Eslovénia,pobreza_monetaria,Pobreza extrema,0.0,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 SVN,Eslovénia,mortalidade_infantil,Mortalidade infantil,1.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -56,6 +57,8 @@ SVN,Eslovénia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.8
 SVN,Eslovénia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.18,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 SVN,Eslovénia,esperanca_vida,Esperança de vida,82.2854,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 SVN,Eslovénia,homicidios,Homicídios,0.5665,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+SVN,Eslovénia,refugiados,Refugiados que fugiram do país,0.0006,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+SVN,Eslovénia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),100.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 SVN,Eslovénia,anos_escolaridade,Anos de escola esperados para uma criança,17.4151,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 SVN,Eslovénia,spar,"Preparação para epidemias (OMS, 0 a 100)",80.8462,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 SVN,Eslovénia,cpi,Perceção da corrupção (TI; 100 = muito limpo),60.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -98,3 +101,7 @@ SVN,Eslovénia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou
 SVN,Eslovénia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),5515.15,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 SVN,Eslovénia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2155.856,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 SVN,Eslovénia,renovaveis,Energia renovável (% do consumo final),23.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+SVN,Eslovénia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",7.3249,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+SVN,Eslovénia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),61.927,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+SVN,Eslovénia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),7.6,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+SVN,Eslovénia,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.6,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

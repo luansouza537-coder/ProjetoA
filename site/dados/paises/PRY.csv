@@ -27,6 +27,7 @@ PRY,Paraguai,dep_energia,Energia importada,16.6503,2024,medido,Banco Mundial WDI
 PRY,Paraguai,desemprego,Desemprego,4.803,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 PRY,Paraguai,informalidade,Emprego precário (por conta própria ou familiar),36.0858,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 PRY,Paraguai,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+PRY,Paraguai,informalidade_oit,Emprego informal (sem contrato nem proteção social),64.499,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 PRY,Paraguai,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.442,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 PRY,Paraguai,pobreza_monetaria,Pobreza extrema,2.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 PRY,Paraguai,mortalidade_infantil,Mortalidade infantil,14.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -63,6 +64,8 @@ PRY,Paraguai,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.621
 PRY,Paraguai,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.01,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 PRY,Paraguai,esperanca_vida,Esperança de vida,73.982,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 PRY,Paraguai,homicidios,Homicídios,6.7795,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+PRY,Paraguai,refugiados,Refugiados que fugiram do país,0.0023,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+PRY,Paraguai,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),94.375,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 PRY,Paraguai,anos_escolaridade,Anos de escola esperados para uma criança,13.9456,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 PRY,Paraguai,spar,"Preparação para epidemias (OMS, 0 a 100)",61.3846,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 PRY,Paraguai,cpi,Perceção da corrupção (TI; 100 = muito limpo),24.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -108,3 +111,7 @@ PRY,Paraguai,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou p
 PRY,Paraguai,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1125.674,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 PRY,Paraguai,salario_minimo,Salário mínimo nacional (dólares PPP por mês),986.174,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 PRY,Paraguai,renovaveis,Energia renovável (% do consumo final),58.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+PRY,Paraguai,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",72.4349,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+PRY,Paraguai,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),45.237,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+PRY,Paraguai,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),25.8,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+PRY,Paraguai,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.1,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

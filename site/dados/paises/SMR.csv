@@ -40,6 +40,8 @@ SMR,São Marinho,protecao_social,Pessoas com alguma proteção social,88.7,2023,
 SMR,São Marinho,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 SMR,São Marinho,esperanca_vida,Esperança de vida,85.817,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 SMR,São Marinho,homicidios,Homicídios,3.6376,2002,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+SMR,São Marinho,refugiados,Refugiados que fugiram do país,0.0,2005,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+SMR,São Marinho,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),91.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 SMR,São Marinho,anos_escolaridade,Anos de escola esperados para uma criança,12.3143,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 SMR,São Marinho,spar,"Preparação para epidemias (OMS, 0 a 100)",27.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 SMR,São Marinho,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",97.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -53,7 +55,7 @@ SMR,São Marinho,rsf,Liberdade de imprensa (RSF; 0 = mais livre),23.38,2025,tria
 SMR,São Marinho,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SMR,São Marinho,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SMR,São Marinho,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-SMR,São Marinho,informalidade,Emprego precário (por conta própria ou familiar),5.3952,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+SMR,São Marinho,informalidade_oit,Emprego informal (sem contrato nem proteção social),2.217,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SMR,São Marinho,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SMR,São Marinho,populacao,População (milhões de habitantes),0.0341,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 SMR,São Marinho,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),2.0272,2023,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
@@ -71,3 +73,4 @@ SMR,São Marinho,ied_entradas,Investimento estrangeiro que entra (% do PIB),-0.8
 SMR,São Marinho,populacao_urbana,População a viver em cidades (%),97.187,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 SMR,São Marinho,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2979.155,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 SMR,São Marinho,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2339.185,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+SMR,São Marinho,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

@@ -26,6 +26,7 @@ RWA,Ruanda,dep_energia,Energia importada,12.0077,2024,medido,Banco Mundial WDI (
 RWA,Ruanda,desemprego,Desemprego,11.363,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 RWA,Ruanda,informalidade,Emprego precário (por conta própria ou familiar),39.3559,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 RWA,Ruanda,neet,Jovens sem estudar nem trabalhar,15.286,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+RWA,Ruanda,informalidade_oit,Emprego informal (sem contrato nem proteção social),90.055,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 RWA,Ruanda,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.394,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 RWA,Ruanda,pobreza_monetaria,Pobreza extrema,38.6,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 RWA,Ruanda,mortalidade_infantil,Mortalidade infantil,29.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -61,6 +62,8 @@ RWA,Ruanda,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.423,2
 RWA,Ruanda,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.28,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 RWA,Ruanda,esperanca_vida,Esperança de vida,68.017,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 RWA,Ruanda,homicidios,Homicídios,3.6125,2020,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+RWA,Ruanda,refugiados,Refugiados que fugiram do país,1.6776,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+RWA,Ruanda,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),91.875,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 RWA,Ruanda,anos_escolaridade,Anos de escola esperados para uma criança,12.9324,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 RWA,Ruanda,spar,"Preparação para epidemias (OMS, 0 a 100)",54.0,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 RWA,Ruanda,cpi,Perceção da corrupção (TI; 100 = muito limpo),57.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -105,3 +108,6 @@ RWA,Ruanda,populacao_urbana,População a viver em cidades (%),30.9134,2025,cont
 RWA,Ruanda,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.123,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 RWA,Ruanda,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),193.281,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 RWA,Ruanda,renovaveis,Energia renovável (% do consumo final),79.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+RWA,Ruanda,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",48.9469,2022,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+RWA,Ruanda,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),39.766,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+RWA,Ruanda,inflacao_dezembro,Inflação de dezembro a dezembro (%),8.0,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

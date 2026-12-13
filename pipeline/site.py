@@ -39,8 +39,8 @@ AREAS = {
     "B": ("Preços, moeda e bancos", "", "Inflação, taxa de câmbio, juros e saúde do crédito."),
     "C": ("Contas do Estado", "", "Saldo do orçamento, receita, dívida pública e quanto se paga de juros."),
     "D": ("Relações com o exterior", "", "Comércio, reservas em moeda estrangeira e dívida ao exterior."),
-    "E": ("Trabalho e condições de vida", "", "Emprego, desigualdade, pobreza, fome, esperança de vida, saúde e educação."),
-    "F1": ("Capacidade do Estado", "", "Eficácia do governo, segurança e acesso a água, saneamento, eletricidade e internet."),
+    "E": ("Trabalho e condições de vida", "", "Emprego e informalidade, desigualdade, pobreza, fome, esperança de vida, saúde, educação e igualdade de género."),
+    "F1": ("Capacidade do Estado", "", "Eficácia do governo, segurança, refugiados e acesso a água, saneamento, eletricidade e internet."),
     "F2": ("Governação e justiça", "", "Estabilidade política, qualidade das regras, corrupção e Estado de direito."),
     "G": ("População", "", "Filhos por mulher, envelhecimento e migração."),
     "H": ("Liberdades e direitos", "", "Democracia, direitos políticos e civis, liberdade de expressão e de imprensa, poder político das mulheres."),
@@ -127,6 +127,9 @@ INDIC = {
     "ituc": ("Respeito pelos direitos laborais (OIT; 0 = pleno)", "{v} em 10", 1),
     "esperanca_vida": ("Esperança de vida", "{v} anos", 1),
     "homicidios": ("Homicídios", "{v} por 100 mil habitantes", 1),
+    "refugiados": ("Refugiados que fugiram do país", "{v}% da população", 1),
+    "mulheres_lei": ("Igualdade de mulheres e homens na lei (Banco Mundial)", "{v} em 100", 0),
+    "informalidade_oit": ("Emprego informal (sem contrato nem proteção social)", "{v}% dos empregos", 0),
     "anos_escolaridade": ("Anos de escola esperados para uma criança", "{v} anos", 1),
     "spar": ("Preparação para epidemias (OMS, 0 a 100)", "{v}", 0),
     "cpi": ("Perceção da corrupção (TI; 100 = muito limpo)", "{v}", 0),
@@ -803,7 +806,7 @@ def grafico_areas(hist_areas: dict | None, ano_ref: int) -> str:
 
 
 LIMITES = [(75, "Moderado", "Forte"), (55, "Intermédio", "Moderado"), (40, "Frágil", "Intermédio"), (25, "Crítico", "Frágil")]
-IMPORTANTES = {"democracia": "democracia", "gini": "desigualdade", "pobreza_monetaria": "pobreza", "esperanca_vida": "esperança de vida", "subnutricao": "fome", "informalidade": "emprego precário",
+IMPORTANTES = {"democracia": "democracia", "gini": "desigualdade", "pobreza_monetaria": "pobreza", "esperanca_vida": "esperança de vida", "subnutricao": "fome", "informalidade": "emprego precário", "informalidade_oit": "emprego informal",
                "divida_publica": "dívida pública", "inflacao_ipc": "inflação", "saldo_fiscal": "saldo do orçamento",
                "reservas_meses": "reservas", "desemprego": "desemprego"}
 
@@ -1223,6 +1226,10 @@ infraestruturas incluem as casas que cozinham com gás ou eletricidade em vez de
 <li><strong>Meio da tabela vale meio da escala.</strong> Os indicadores de governação do Banco Mundial dizem em que
 posição o país está entre todos os países do mundo. Um país exatamente a meio da tabela tem 50 em 100; só os 10%
 piores ficam com zero e os 10% melhores com 100. No Índice de Perceção da Corrupção, 15 vale zero e 75 vale 100.</li>
+<li><strong>Emprego informal, refugiados e igualdade na lei.</strong> O emprego conta a parte dos trabalhadores
+sem contrato nem proteção social (OIT; onde falta, o emprego por conta própria ou familiar). A capacidade do Estado
+conta quantas pessoas fugiram do país como refugiadas (ACNUR). A igualdade de género inclui o que a lei permite às
+mulheres — trabalhar, receber o mesmo salário, herdar, abrir uma empresa (Banco Mundial).</li>
 </ul>
 <h2 id="revisao">Como revemos os dados</h2>
 <p>As fontes oficiais também erram: quebras de série, projeções apresentadas como dados medidos e bases que só

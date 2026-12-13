@@ -35,6 +35,7 @@ AND,Andorra,protecao_social,Pessoas com alguma proteção social,86.7,2022,subst
 AND,Andorra,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.848,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 AND,Andorra,esperanca_vida,Esperança de vida,84.188,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 AND,Andorra,homicidios,Homicídios,2.5846,2020,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+AND,Andorra,refugiados,Refugiados que fugiram do país,0.006,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 AND,Andorra,anos_escolaridade,Anos de escola esperados para uma criança,14.8955,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 AND,Andorra,spar,"Preparação para epidemias (OMS, 0 a 100)",50.6923,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 AND,Andorra,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",93.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -48,7 +49,7 @@ AND,Andorra,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",85.6,
 AND,Andorra,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 AND,Andorra,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 AND,Andorra,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-AND,Andorra,informalidade,Emprego precário (por conta própria ou familiar),5.3952,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+AND,Andorra,informalidade_oit,Emprego informal (sem contrato nem proteção social),2.217,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 AND,Andorra,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 AND,Andorra,populacao,População (milhões de habitantes),0.0829,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 AND,Andorra,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),4.501,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
@@ -65,3 +66,5 @@ AND,Andorra,ied_entradas,Investimento estrangeiro que entra (% do PIB),5.9933,20
 AND,Andorra,populacao_urbana,População a viver em cidades (%),88.9493,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 AND,Andorra,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1754.85,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 AND,Andorra,renovaveis,Energia renovável (% do consumo final),18.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+AND,Andorra,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",4.5854,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+AND,Andorra,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.7,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

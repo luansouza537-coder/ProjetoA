@@ -43,6 +43,8 @@ KNA,São Cristóvão e Neves,protecao_social,Pessoas com alguma proteção socia
 KNA,São Cristóvão e Neves,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.68,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 KNA,São Cristóvão e Neves,esperanca_vida,Esperança de vida,72.281,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 KNA,São Cristóvão e Neves,homicidios,Homicídios,64.1601,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+KNA,São Cristóvão e Neves,refugiados,Refugiados que fugiram do país,0.0767,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+KNA,São Cristóvão e Neves,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),71.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 KNA,São Cristóvão e Neves,anos_escolaridade,Anos de escola esperados para uma criança,19.0577,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 KNA,São Cristóvão e Neves,spar,"Preparação para epidemias (OMS, 0 a 100)",66.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 KNA,São Cristóvão e Neves,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",89.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -56,7 +58,7 @@ KNA,São Cristóvão e Neves,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.
 KNA,São Cristóvão e Neves,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KNA,São Cristóvão e Neves,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KNA,São Cristóvão e Neves,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-KNA,São Cristóvão e Neves,informalidade,Emprego precário (por conta própria ou familiar),18.8021,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KNA,São Cristóvão e Neves,informalidade_oit,Emprego informal (sem contrato nem proteção social),36.11,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KNA,São Cristóvão e Neves,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KNA,São Cristóvão e Neves,populacao,População (milhões de habitantes),0.0469,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 KNA,São Cristóvão e Neves,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1.1835,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
@@ -76,3 +78,5 @@ KNA,São Cristóvão e Neves,ied_entradas,Investimento estrangeiro que entra (% 
 KNA,São Cristóvão e Neves,populacao_urbana,População a viver em cidades (%),31.8988,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 KNA,São Cristóvão e Neves,salario_minimo,Salário mínimo nacional (dólares PPP por mês),740.226,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 KNA,São Cristóvão e Neves,renovaveis,Energia renovável (% do consumo final),1.5,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+KNA,São Cristóvão e Neves,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),21.1,2020,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+KNA,São Cristóvão e Neves,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.9,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

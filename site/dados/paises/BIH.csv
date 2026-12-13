@@ -26,6 +26,7 @@ BIH,Bósnia e Herzegovina,dep_energia,Energia importada,27.8766,2024,medido,Banc
 BIH,Bósnia e Herzegovina,desemprego,Desemprego,11.037,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 BIH,Bósnia e Herzegovina,informalidade,Emprego precário (por conta própria ou familiar),18.1102,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BIH,Bósnia e Herzegovina,neet,Jovens sem estudar nem trabalhar,14.475,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+BIH,Bósnia e Herzegovina,informalidade_oit,Emprego informal (sem contrato nem proteção social),14.098,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 BIH,Bósnia e Herzegovina,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.303,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 BIH,Bósnia e Herzegovina,pobreza_monetaria,Pobreza extrema,0.3,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 BIH,Bósnia e Herzegovina,mortalidade_infantil,Mortalidade infantil,5.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -60,6 +61,8 @@ BIH,Bósnia e Herzegovina,idh_d,Desenvolvimento humano ajustado à desigualdade 
 BIH,Bósnia e Herzegovina,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.89,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 BIH,Bósnia e Herzegovina,esperanca_vida,Esperança de vida,78.044,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 BIH,Bósnia e Herzegovina,homicidios,Homicídios,1.2245,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+BIH,Bósnia e Herzegovina,refugiados,Refugiados que fugiram do país,0.7851,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+BIH,Bósnia e Herzegovina,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),81.875,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 BIH,Bósnia e Herzegovina,anos_escolaridade,Anos de escola esperados para uma criança,14.2852,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 BIH,Bósnia e Herzegovina,spar,"Preparação para epidemias (OMS, 0 a 100)",35.0,2023,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 BIH,Bósnia e Herzegovina,cpi,Perceção da corrupção (TI; 100 = muito limpo),33.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -103,3 +106,7 @@ BIH,Bósnia e Herzegovina,participacao_trabalho,Pessoas dos 15 aos 64 anos que t
 BIH,Bósnia e Herzegovina,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2254.428,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 BIH,Bósnia e Herzegovina,salario_minimo,Salário mínimo nacional (dólares PPP por mês),850.112,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 BIH,Bósnia e Herzegovina,renovaveis,Energia renovável (% do consumo final),36.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+BIH,Bósnia e Herzegovina,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",21.3163,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+BIH,Bósnia e Herzegovina,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),56.168,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+BIH,Bósnia e Herzegovina,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),8.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+BIH,Bósnia e Herzegovina,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

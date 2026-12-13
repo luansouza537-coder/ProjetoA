@@ -26,6 +26,7 @@ GTM,Guatemala,dep_energia,Energia importada,39.9948,2024,medido,Banco Mundial WD
 GTM,Guatemala,desemprego,Desemprego,2.604,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 GTM,Guatemala,informalidade,Emprego precário (por conta própria ou familiar),36.161,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 GTM,Guatemala,neet,Jovens sem estudar nem trabalhar,22.254,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+GTM,Guatemala,informalidade_oit,Emprego informal (sem contrato nem proteção social),73.518,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 GTM,Guatemala,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.452,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 GTM,Guatemala,pobreza_monetaria,Pobreza extrema,9.7,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 GTM,Guatemala,mortalidade_infantil,Mortalidade infantil,17.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -61,6 +62,8 @@ GTM,Guatemala,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.50
 GTM,Guatemala,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),6.88,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 GTM,Guatemala,esperanca_vida,Esperança de vida,72.746,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 GTM,Guatemala,homicidios,Homicídios,23.3657,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+GTM,Guatemala,refugiados,Refugiados que fugiram do país,0.1873,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+GTM,Guatemala,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),73.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 GTM,Guatemala,anos_escolaridade,Anos de escola esperados para uma criança,10.6018,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 GTM,Guatemala,spar,"Preparação para epidemias (OMS, 0 a 100)",36.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 GTM,Guatemala,cpi,Perceção da corrupção (TI; 100 = muito limpo),25.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -107,3 +110,7 @@ GTM,Guatemala,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou 
 GTM,Guatemala,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1120.476,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 GTM,Guatemala,salario_minimo,Salário mínimo nacional (dólares PPP por mês),962.546,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 GTM,Guatemala,renovaveis,Energia renovável (% do consumo final),62.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+GTM,Guatemala,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",50.5062,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+GTM,Guatemala,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),43.85,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+GTM,Guatemala,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),49.0,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+GTM,Guatemala,inflacao_dezembro,Inflação de dezembro a dezembro (%),1.7,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

@@ -22,6 +22,7 @@ BFA,Burquina Faso,remessas,Dinheiro enviado por emigrantes,2.5727,2024,medido,Ba
 BFA,Burquina Faso,desemprego,Desemprego,3.477,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 BFA,Burquina Faso,informalidade,Emprego precário (por conta própria ou familiar),80.5552,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BFA,Burquina Faso,neet,Jovens sem estudar nem trabalhar,24.473,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+BFA,Burquina Faso,informalidade_oit,Emprego informal (sem contrato nem proteção social),94.73,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 BFA,Burquina Faso,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.374,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 BFA,Burquina Faso,pobreza_monetaria,Pobreza extrema,42.1,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 BFA,Burquina Faso,mortalidade_infantil,Mortalidade infantil,43.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -55,6 +56,8 @@ BFA,Burquina Faso,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),
 BFA,Burquina Faso,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.07,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 BFA,Burquina Faso,esperanca_vida,Esperança de vida,61.292,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 BFA,Burquina Faso,homicidios,Homicídios,1.2504,2017,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+BFA,Burquina Faso,refugiados,Refugiados que fugiram do país,1.4588,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+BFA,Burquina Faso,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),85.625,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 BFA,Burquina Faso,anos_escolaridade,Anos de escola esperados para uma criança,8.7094,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 BFA,Burquina Faso,spar,"Preparação para epidemias (OMS, 0 a 100)",37.3077,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 BFA,Burquina Faso,cpi,Perceção da corrupção (TI; 100 = muito limpo),41.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -101,3 +104,7 @@ BFA,Burquina Faso,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham
 BFA,Burquina Faso,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),639.375,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 BFA,Burquina Faso,salario_minimo,Salário mínimo nacional (dólares PPP por mês),225.578,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 BFA,Burquina Faso,renovaveis,Energia renovável (% do consumo final),71.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+BFA,Burquina Faso,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",13.37,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+BFA,Burquina Faso,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),43.474,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+BFA,Burquina Faso,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),41.2,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+BFA,Burquina Faso,inflacao_dezembro,Inflação de dezembro a dezembro (%),-2.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

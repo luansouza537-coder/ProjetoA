@@ -11,6 +11,7 @@ TUV,Tuvalu,conta_corrente,Saldo com o exterior,21.1,2025,medido,FMI WEO (BCA_NGD
 TUV,Tuvalu,ied_liquido,Investimento estrangeiro líquido,1.4858,2021,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
 TUV,Tuvalu,remessas,Dinheiro enviado por emigrantes,5.135,2023,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 TUV,Tuvalu,neet,Jovens sem estudar nem trabalhar,34.349,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+TUV,Tuvalu,informalidade_oit,Emprego informal (sem contrato nem proteção social),20.095,2022,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 TUV,Tuvalu,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
 TUV,Tuvalu,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
 TUV,Tuvalu,mortalidade_infantil,Mortalidade infantil,16.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -41,6 +42,7 @@ TUV,Tuvalu,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.586,2
 TUV,Tuvalu,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.42,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 TUV,Tuvalu,esperanca_vida,Esperança de vida,67.259,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 TUV,Tuvalu,homicidios,Homicídios,18.2907,2012,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+TUV,Tuvalu,refugiados,Refugiados que fugiram do país,0.0,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 TUV,Tuvalu,anos_escolaridade,Anos de escola esperados para uma criança,12.3751,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 TUV,Tuvalu,spar,"Preparação para epidemias (OMS, 0 a 100)",52.3077,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 TUV,Tuvalu,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",93.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -51,7 +53,6 @@ TUV,Tuvalu,democracia,"Democracia (V-Dem, 0 a 100)",29.1,2025,triangulado,Imputa
 TUV,Tuvalu,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",58.6,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 TUV,Tuvalu,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",68.8,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 TUV,Tuvalu,rsf,Liberdade de imprensa (RSF; 0 = mais livre),45.22,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-TUV,Tuvalu,informalidade,Emprego precário (por conta própria ou familiar),47.9825,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 TUV,Tuvalu,participacao_feminina,Mulheres no mercado de trabalho,65.1968,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 TUV,Tuvalu,populacao,População (milhões de habitantes),0.0095,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 TUV,Tuvalu,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),0.0573,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
@@ -67,3 +68,4 @@ TUV,Tuvalu,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a O
 TUV,Tuvalu,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.4097,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
 TUV,Tuvalu,populacao_urbana,População a viver em cidades (%),65.4481,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 TUV,Tuvalu,renovaveis,Energia renovável (% do consumo final),5.2,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+TUV,Tuvalu,inflacao_dezembro,Inflação de dezembro a dezembro (%),5.8,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

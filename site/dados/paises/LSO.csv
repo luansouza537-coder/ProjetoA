@@ -26,6 +26,7 @@ LSO,Lesoto,remessas,Dinheiro enviado por emigrantes,20.7885,2025,medido,Banco Mu
 LSO,Lesoto,desemprego,Desemprego,16.315,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 LSO,Lesoto,informalidade,Emprego precário (por conta própria ou familiar),32.6386,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LSO,Lesoto,neet,Jovens sem estudar nem trabalhar,37.98,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+LSO,Lesoto,informalidade_oit,Emprego informal (sem contrato nem proteção social),89.134,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 LSO,Lesoto,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 LSO,Lesoto,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 LSO,Lesoto,mortalidade_infantil,Mortalidade infantil,56.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -62,6 +63,8 @@ LSO,Lesoto,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.369,2
 LSO,Lesoto,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.99,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 LSO,Lesoto,esperanca_vida,Esperança de vida,57.798,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 LSO,Lesoto,homicidios,Homicídios,38.2397,2008,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+LSO,Lesoto,refugiados,Refugiados que fugiram do país,0.0011,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+LSO,Lesoto,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),90.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 LSO,Lesoto,anos_escolaridade,Anos de escola esperados para uma criança,11.0736,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 LSO,Lesoto,spar,"Preparação para epidemias (OMS, 0 a 100)",41.8462,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 LSO,Lesoto,cpi,Perceção da corrupção (TI; 100 = muito limpo),37.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -105,3 +108,7 @@ LSO,Lesoto,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou pro
 LSO,Lesoto,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),406.295,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
 LSO,Lesoto,salario_minimo,Salário mínimo nacional (dólares PPP por mês),306.402,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 LSO,Lesoto,renovaveis,Energia renovável (% do consumo final),34.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+LSO,Lesoto,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",29.9098,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+LSO,Lesoto,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),54.583,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+LSO,Lesoto,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),61.6,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+LSO,Lesoto,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

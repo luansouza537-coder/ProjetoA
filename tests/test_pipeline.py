@@ -19,8 +19,9 @@ def test_todos_os_indicadores_existem_no_metodo():
     v69 = carregar_config(RAIZ / "config" / "v6.9.yaml")
     v71 = carregar_config(RAIZ / "config" / "v7.1.yaml")
     v77 = carregar_config(RAIZ / "config" / "v7.7.yaml")
+    v79 = carregar_config(RAIZ / "config" / "v7.9.yaml")
     for b in [*CFG["blocos"].values(), *v7["blocos"].values(), *v69["blocos"].values(), *v71["blocos"].values(),
-              *v77["blocos"].values()]:
+              *v77["blocos"].values(), *v79["blocos"].values()]:
         for lid, linha in b["indicadores"].items():
             ids |= set(linha["sub"]) if "sub" in linha else {lid}
     entradas_derivadas = {"ied_liquido", "regime"}  # entrada do Basic Balance; tipo de regime (só informativo)
@@ -453,3 +454,24 @@ def test_v78_governacao_a_meio_da_tabela_vale_50():
     assert tetos == {"F2": 35, "H": 25}
     antiga = carregar_config(RAIZ / "config" / "v7.7.yaml")        # versões antigas não mudam
     assert antiga["blocos"]["F2"]["indicadores"]["governanca"]["sub"]["wgi_cc"]["escala"]["vermelho"] == 30
+
+
+def test_v79_dados_novos_so_na_v79():
+    novos = {"informalidade_oit", "refugiados", "mulheres_lei"}
+
+    def folhas(c):
+        return {f for b in c["blocos"].values() for lid, l in b["indicadores"].items()
+                for f in (l["sub"] if "sub" in l else {lid: l})}
+    v79 = carregar_config(RAIZ / "config" / "v7.9.yaml")
+    assert novos <= folhas(v79) and "informalidade" not in folhas(v79)
+    assert "informalidade_oit" in v79["usar_alternativas"] and "informalidade_oit" in v79["imputacao"]["indicadores"]
+    assert not novos & folhas(carregar_config(RAIZ / "config" / "v7.8.yaml"))     # versões antigas não mudam
+
+
+def test_percentagem_e_contexto_derivado():
+    from pipeline.montar import CHAVE_OUTROS, DERIVADOS, outros_dados
+    assert DERIVADOS["percentagem"]({"parte": {2024: 2.0, 2025: 5.0}, "total": {2024: 100.0}}) == {2024: 2.0}
+    fontes = {"outros": {"mp": {"derivado": "soma", "series": {"a": {"fonte": "wb", "codigo": "A"}, "b": {"fonte": "wb", "codigo": "B"}},
+                                "nome": "x", "unidade": "%"}}}
+    finais = {CHAVE_OUTROS: {"mp": {"PRT": {2024: 30.0}}}}
+    assert outros_dados("PRT", 2025, finais, fontes)["mp"]["valor"] == 30.0

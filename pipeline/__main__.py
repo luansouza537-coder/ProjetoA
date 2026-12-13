@@ -26,7 +26,7 @@ from .montar import calcular_finais, montar_ano
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CACHE = RAIZ / "cache"
-CONFIG_PADRAO = "v7.8.yaml"          # versão oficial do método usada por omissão
+CONFIG_PADRAO = "v7.9.yaml"          # versão oficial do método usada por omissão
 
 
 def carregar_fontes() -> dict:

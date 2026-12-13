@@ -21,6 +21,7 @@ CAF,República Centro-Africana,divida_externa,Dívida externa,34.3397,2025,subst
 CAF,República Centro-Africana,servico_divida,Pagamento da dívida externa,13.1674,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
 CAF,República Centro-Africana,desemprego,Desemprego,6.251,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 CAF,República Centro-Africana,informalidade,Emprego precário (por conta própria ou familiar),79.4222,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+CAF,República Centro-Africana,informalidade_oit,Emprego informal (sem contrato nem proteção social),79.4222,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 CAF,República Centro-Africana,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.43,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 CAF,República Centro-Africana,pobreza_monetaria,Pobreza extrema,71.6,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 CAF,República Centro-Africana,mortalidade_infantil,Mortalidade infantil,58.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
@@ -57,6 +58,8 @@ CAF,República Centro-Africana,idh_d,Desenvolvimento humano ajustado à desigual
 CAF,República Centro-Africana,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.45,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 CAF,República Centro-Africana,esperanca_vida,Esperança de vida,57.671,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 CAF,República Centro-Africana,homicidios,Homicídios,20.1204,2016,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+CAF,República Centro-Africana,refugiados,Refugiados que fugiram do país,12.229,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+CAF,República Centro-Africana,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),77.5,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 CAF,República Centro-Africana,anos_escolaridade,Anos de escola esperados para uma criança,8.3765,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 CAF,República Centro-Africana,spar,"Preparação para epidemias (OMS, 0 a 100)",30.4615,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 CAF,República Centro-Africana,cpi,Perceção da corrupção (TI; 100 = muito limpo),24.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
@@ -98,3 +101,7 @@ CAF,República Centro-Africana,populacao_urbana,População a viver em cidades (
 CAF,República Centro-Africana,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),73.582,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 CAF,República Centro-Africana,salario_minimo,Salário mínimo nacional (dólares PPP por mês),132.896,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
 CAF,República Centro-Africana,renovaveis,Energia renovável (% do consumo final),90.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+CAF,República Centro-Africana,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",12.45,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+CAF,República Centro-Africana,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),31.267,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+CAF,República Centro-Africana,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),88.1,2022,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+CAF,República Centro-Africana,inflacao_dezembro,Inflação de dezembro a dezembro (%),-0.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
