@@ -20,6 +20,8 @@ import pathlib
 from motor import analisar
 from motor.motor import classificar
 
+from . import risco_bancario
+
 CLASSES = ["Forte", "Moderado", "Intermédio", "Frágil", "Crítico"]
 BLOCOS = ["A", "B", "C", "D", "E", "F1", "F2", "G", "H"]
 # último ano com dados de cada tipo de crise
@@ -56,6 +58,8 @@ def painel(paises, anos, finais, fontes, eventos, cfg, montar_ano, crises, horiz
             for b in BLOCOS:
                 v = todos.get(b, {}).get("ajustado")
                 l[f"bloco_{b}"] = None if v is None else round(v, 1)
+            rb = risco_bancario.calcular(entrada["dados"], t)
+            l["risco_bancario"] = rb["indice"] if rb else None
             em_default = (eventos.get(iso, {}).get(t, {}) or {}).get("default") == "default"
             for tipo, fim in COBERTURA.items():
                 inicios = crises.get((iso, tipo), set())
@@ -170,6 +174,19 @@ def relatorio(linhas, anos, cfg, horizonte=3) -> str:
         elif frageis:
             out.append(f"- **{NOMES[alvo]}:** nenhum país Forte/Moderado teve esta crise; "
                        f"{_n(100 * sum(l[alvo] for l in frageis) / len(frageis))}% dos Frágeis/Críticos tiveram.")
+
+    sub = [l for l in linhas if l.get("risco_bancario") is not None and l["bancaria"] is not None]
+    if sub:
+        a, n1, nt = _auc_de(sub, "bancaria", "risco_bancario")
+        out += ["", "### Risco de crise bancária (indicador à parte, fora da nota)", "",
+                "A nota não antecipa as crises bancárias. O índice de risco bancário (`pipeline/risco_bancario.py`: "
+                "crédito acima da tendência, subida do crédito, nível do crédito, dívida das famílias e capital dos "
+                f"bancos) tem AUC de **{_n(1 - a, 2)}** ({n1} crises em {nt} país-anos; valor alto = risco).", "",
+                "| Risco bancário | País-anos | Com crise bancária nos 3 anos seguintes |", "|---|---|---|"]
+        for nome, lo, hi in [("Baixo (< 25)", 0, 25), ("Médio (25–50)", 25, 50), ("Alto (≥ 50)", 50, 101)]:
+            g = [l for l in sub if lo <= l["risco_bancario"] < hi]
+            k = sum(l["bancaria"] for l in g)
+            out.append(f"| {nome} | {len(g)} | {_n(100 * k / len(g)) if g else '—'}% ({k}) |")
 
     out += ["", "### Vetos macro e alertas: taxa de crise quando acionados", "",
             "| Veto | País-anos acionado | " + " | ".join(NOMES[a] for a in alvos) + " |",

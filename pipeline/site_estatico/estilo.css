@@ -265,3 +265,14 @@ h3.sub { font-size: 1.1rem; margin: 28px 0 2px; }
 .mini .rot { fill: var(--texto); font-size: 12px; font-weight: 600; font-family: var(--sans); }
 .mini .ax { fill: var(--texto-2); font-size: 10px; font-family: var(--sans); }
 @media (max-width: 760px) { .minis { grid-template-columns: 1fr 1fr; gap: 8px 16px; } .mini figcaption { font-size: .82rem; } }
+
+/* Risco de crise bancária (v7.6) e significado da classe */
+.significado { font-size: .95rem; color: var(--texto-2); margin: 4px 0 14px; }
+.risco-banc { border-left: 3px solid var(--linha); padding: 0 0 4px 18px; margin-top: 20px; }
+.risco-banc h2 { margin: 6px 0 4px; font-size: 1.15rem; border-top: 0; padding-top: 0; }
+.risco-banc ul { padding-left: 0; list-style: none; margin: 4px 0 6px; }
+.risco-banc li { padding: 2px 0; }
+.rb-nivel { font-size: 1.25rem; font-weight: 600; margin: 0 0 4px; }
+.risco-banc.nivel-alto { border-left-color: var(--fraco); }
+.risco-banc.nivel-alto .rb-nivel { color: var(--fraco); }
+.risco-banc.nivel-medio { border-left-color: var(--medio); }

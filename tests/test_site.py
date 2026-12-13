@@ -152,3 +152,31 @@ def test_resumo_explica_classe_baixada_por_alerta():
     assert t.startswith("Pela nota (62) seria Moderado, mas fica em <strong>Intermédio</strong> por causa de um "
                         "alerta grave: inflação muito alta.")
     assert "A nota está em linha com a média da África Subsariana" in t
+
+
+def test_risco_bancario_niveis_e_idade():
+    from pipeline.risco_bancario import calcular
+    d = {"credit_gap": {"valor": 12.0, "ano": 2024}, "credito_privado": {"valor": 130.0, "valor_5a": 100.0, "ano": 2024},
+         "divida_familias": {"valor": 30.0, "ano": 2024}}
+    r = calcular(d, 2025)
+    assert r["nivel"] == "alto" and len(r["sinais"]) == 4 and r["indice"] == 75.0     # 100, 100, 100, 0
+    assert calcular({"credit_gap": {"valor": 12.0, "ano": 2024}}, 2025) is None            # só um sinal
+    velho = {k: {**v, "ano": 2019} for k, v in d.items()}
+    assert calcular(velho, 2025) is None                                                  # dados antigos não contam
+    baixo = calcular({"credit_gap": {"valor": -3.0, "ano": 2025}, "capital_bancario": {"valor": 13.0, "ano": 2025}}, 2025)
+    assert baixo["nivel"] == "baixo" and baixo["indice"] == 0
+
+
+def test_risco_bancario_na_ficha_e_significado_da_classe():
+    from pipeline import site
+    site.CALIBRACAO.clear()
+    site.CALIBRACAO.update({"classe": {"Forte": (0.8, 490), "Moderado": (5.2, 1054), "Crítico": (35.1, 57)},
+                            "rb": {"baixo": (1.8, 984), "alto": (15.7, 287)}, "anos": (2005, 2021), "anos_rb": (2005, 2014)})
+    h = site.risco_bancario_html({"indice": 60.0, "nivel": "alto", "sinais": [
+        {"nome": "Dívida das famílias", "valor": 100.1, "ano": 2024, "risco": 100.0, "formato": "{v}% do PIB"}]}, "Canadá")
+    assert "Alto" in h and "16 em cada 100" in h and "baixo: 2 em cada 100" in h and "sinal de risco" in h
+    assert "não conta para a nota" in h
+    assert "Sem dados de crédito" in site.risco_bancario_html(None, "Somália")
+    t = site.significado_classe("Moderado")
+    assert "5 em cada 100" in t and "Forte: 1 em cada 100" in t and "Crítico: 35 em cada 100" in t
+    site.CALIBRACAO.clear()

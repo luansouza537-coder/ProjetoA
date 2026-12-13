@@ -300,6 +300,7 @@ def carregar(raiz: pathlib.Path, ano: int):
 
 
 HIST_AREAS: dict[str, dict[str, list]] = {}      # {iso: {área: [(ano, nota)]}}, preenchido por carregar()
+CALIBRACAO: dict = {}       # taxas históricas de crise por classe e por nível de risco bancário, preenchido por gerar()
 
 
 def medias(linhas, chave) -> dict:
@@ -379,7 +380,10 @@ def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
     if taxas:
         forte_crit = (f"<p>Entre 2005 e 2021, {_n(taxas[0][1], 0)} em cada 100 países com nota Forte tiveram uma crise de "
                       f"dívida ou de moeda nos 3 anos seguintes. Nos Críticos foram {_n(taxas[-1][1], 0)} em cada 100. "
-                      '<a href="validacao.html">Como testámos o método</a>.</p>')
+                      '<a href="validacao.html">Como testámos o método</a>.</p>'
+                      "<p>As crises bancárias são outra história: acontecem sobretudo em países ricos com crédito a "
+                      "crescer depressa, que têm notas altas. Por isso cada ficha mostra à parte um "
+                      '<a href="metodo.html#risco-bancario">risco de crise bancária</a>, que não conta para a nota.</p>')
     corpo = f"""
 <section class="faixa abertura">
 <p class="sobretitulo">Dados de {ano} · {len(ok)} países com nota · atualizado todos os meses</p>
@@ -840,6 +844,74 @@ def medianas_outros(linhas, entradas: dict) -> dict:
     return {g: {i: statistics.median(v) for i, v in d.items()} for g, d in grupos.items()}
 
 
+def calibracao(painel: pathlib.Path) -> dict:
+    """Do painel do backtest: % de país-anos com default ou crise cambial nos 3 anos seguintes, por classe, e % com
+    crise bancária por nível de risco bancário."""
+    from .risco_bancario import NIVEIS
+    with open(painel, encoding="utf-8") as f:
+        ls = list(csv.DictReader(f))
+    out = {"classe": {}, "rb": {}, "anos": None, "anos_rb": None}
+    q = [l for l in ls if l["qualquer"] in ("0", "1")]
+    if q:
+        out["anos"] = (min(int(l["ano"]) for l in q), max(int(l["ano"]) for l in q))
+    for c in CLASSES:
+        sub = [l for l in q if l["classe"] == c]
+        if sub:
+            out["classe"][c] = (100 * sum(l["qualquer"] == "1" for l in sub) / len(sub), len(sub))
+    b = [l for l in ls if l.get("risco_bancario") not in (None, "") and l["bancaria"] in ("0", "1")]
+    if b:
+        out["anos_rb"] = (min(int(l["ano"]) for l in b), max(int(l["ano"]) for l in b))
+        lims = [lim for lim, _ in NIVEIS]                       # [50, 25, 0]
+        for i, (lim, nivel) in enumerate(NIVEIS):
+            topo = lims[i - 1] if i else 1e9
+            sub = [l for l in b if lim <= float(l["risco_bancario"]) < topo]
+            if sub:
+                out["rb"][nivel] = (100 * sum(l["bancaria"] == "1" for l in sub) / len(sub), len(sub))
+    return out
+
+
+def _em_cada_100(p: float) -> str:
+    return "menos de 1 em cada 100" if p < 0.5 else f"{_n(p, 0)} em cada 100"
+
+
+def significado_classe(classe: str) -> str:
+    cal = CALIBRACAO.get("classe") or {}
+    if classe not in cal or not CALIBRACAO.get("anos"):
+        return ""
+    a0, a1 = CALIBRACAO["anos"]
+    extremos = "; ".join(f"{c}: {_em_cada_100(cal[c][0])}" for c in ("Forte", "Crítico") if c in cal and c != classe)
+    return (f'<p class="significado">O que quer dizer <strong>{classe}</strong>: entre {a0} e {a1}, '
+            f'{_em_cada_100(cal[classe][0])} países nesta classe tiveram um default ou uma crise cambial nos 3 anos '
+            f'seguintes{f" ({extremos})" if extremos else ""}. '
+            '<a href="../validacao.html">Como medimos</a></p>')
+
+
+def risco_bancario_html(rb: dict | None, nome: str) -> str:
+    from .risco_bancario import NIVEL_TXT
+    titulo = '<h2>Risco de crise bancária</h2>'
+    porque = ('<p class="menor">Indicador à parte: <strong>não conta para a nota</strong>. A nota mede a capacidade de '
+              'pagar e de aguentar choques, mas as crises bancárias seguem outra lógica — acontecem quando o crédito '
+              'cresce depressa demais, muitas vezes em países ricos e com notas altas (como em 2008).</p>')
+    if not rb:
+        return (f'<div class="risco-banc">{titulo}<p>Sem dados de crédito recentes suficientes para medir o risco '
+                f'bancário de {html.escape(nome)}.</p>{porque}</div>')
+    cal = CALIBRACAO.get("rb") or {}
+    hist = ""
+    if rb["nivel"] in cal and CALIBRACAO.get("anos_rb"):
+        a0, a1 = CALIBRACAO["anos_rb"]
+        outros = "; ".join(f"{NIVEL_TXT[n].lower()}: {_em_cada_100(cal[n][0])}" for n in ("baixo", "alto")
+                           if n in cal and n != rb["nivel"])
+        hist = (f'<p>Entre {a0} e {a1}, {_em_cada_100(cal[rb["nivel"]][0])} países com risco '
+                f'{NIVEL_TXT[rb["nivel"]].lower()} tiveram uma crise bancária nos 3 anos seguintes'
+                f'{f" ({outros})" if outros else ""}.</p>')
+    itens = "".join(
+        f'<li{" class=\"aviso-forte\"" if s["risco"] >= 50 else ""}>{s["nome"]}: '
+        f'{s["formato"].format(v=_n(s["valor"], 0 if abs(s["valor"]) >= 10 else 1))} ({s["ano"]})'
+        f'{" — sinal de risco" if s["risco"] >= 50 else ""}</li>' for s in rb["sinais"])
+    return (f'<div class="risco-banc nivel-{rb["nivel"]}">{titulo}<p class="rb-nivel">{NIVEL_TXT[rb["nivel"]]} '
+            f'<span class="menor">({_n(rb["indice"], 0)} em 100)</span></p>{hist}<ul>{itens}</ul>{porque}</div>')
+
+
 def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, med_outros=None) -> str:
     nome = l["nome_pt"]
     res = {**r["central"]["blocos"], **(r.get("coesao") or {}).get("blocos", {})}
@@ -868,7 +940,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                   + "".join(f'<li class="aviso-forte">{VETO_TXT.get(v["id"], v["nome"])}</li>' for v in graves)
                   + "</ul></div>")
         corpo = (cab + '<div class="caixa-info"><h2>Sem dados suficientes para dar uma nota</h2>' + explica + "</div>"
-                 + alerta + notas_dados(entrada)
+                 + alerta + risco_bancario_html(l.get("rb"), nome) + notas_dados(entrada)
                  + '<h2>O que se sabe</h2><div class="areas-ficha">'
                  + "".join(cartao_area(b, None, res.get(b), folhas.get(b, [])) for b in AREAS if b in res)
                  + "</div>" + outros_html(entrada, med_outros, l["regiao_pt"])
@@ -929,7 +1001,8 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                f'{md_para_html(md, saltar_titulo=True)}</details>')
     csv_link = (f'<p><a class="botao sec" href="../dados/paises/{l["iso3"]}.csv" download>Descarregar os dados de '
                 f'{html.escape(nome)} (CSV)</a></p>')
-    corpo = (cab + topo + resumo + avisos + notas_dados(entrada) + f'<h2>As áreas, uma a uma</h2><div class="areas-ficha">{areas}</div>'
+    corpo = (cab + topo + resumo + significado_classe(l["classe_final"]) + avisos
+             + risco_bancario_html(l.get("rb"), nome) + notas_dados(entrada) + f'<h2>As áreas, uma a uma</h2><div class="areas-ficha">{areas}</div>'
              + evol + comparacao + outros_html(entrada, med_outros, l["regiao_pt"]) + qualidade + tecnico + csv_link)
     return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao pais">{corpo}</section>', raiz="../",
                   descricao=f"{nome}: nota {_n(score, 0)} em 100, classe {l['classe_final']}. Retrato do país em dados.")
@@ -1037,6 +1110,22 @@ quanto isso pesa, recalculamos a nota 500 vezes, mudando esses valores ao acaso 
 de cada país mostra o intervalo onde caem 90% dessas notas («provavelmente entre…») e, quando a classe não é
 segura, a probabilidade de o país estar nela. A margem não inclui os indicadores que faltam por completo — esses
 contam na percentagem de dados disponíveis.</p>
+<h2 id="risco-bancario">Risco de crise bancária (à parte da nota)</h2>
+<p>A nota antecipa bem os defaults e as crises cambiais, mas não as crises bancárias: estas acontecem sobretudo em
+países ricos, com notas altas, quando o crédito cresce depressa demais (como em 2008). Por isso cada ficha mostra
+também um <strong>risco de crise bancária</strong>, que não conta para a nota. É a média de cinco sinais, cada um de
+0 (seguro) a 100 (risco):</p>
+<ul>
+<li>crédito acima da sua tendência (0 a 10 pontos do PIB);</li>
+<li>subida do crédito em 5 anos (5 a 20 pontos do PIB);</li>
+<li>crédito a famílias e empresas (60% a 120% do PIB);</li>
+<li>dívida das famílias (40% a 80% do PIB);</li>
+<li>capital dos bancos (12% a 6% dos ativos; quanto menos, mais risco).</li>
+</ul>
+<p>Risco baixo abaixo de 25, médio de 25 a 50, alto a partir de 50. São precisos pelo menos dois sinais com dados
+dos últimos 3 anos. Entre 2005 e 2014, cerca de 16 em cada 100 países com risco alto tiveram uma crise bancária nos
+3 anos seguintes, contra 2 em cada 100 com risco baixo. O índice separa bem os países também quando só se olha para
+os ricos, por isso não mede só a riqueza. Limite: quase todas as crises da amostra são as de 2007–2009.</p>
 <h2>O que mudou e dados abertos</h2>
 <p>A página <a href="mudou.html">O que mudou</a> lista os países que mudaram de classe desde a atualização anterior
 e de um ano para o outro, com as razões. Todos os resultados e indicadores podem ser
@@ -1187,6 +1276,12 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     auto = raiz / "dados" / "auto" / str(ano)
     entradas = {l["iso3"]: yaml.safe_load((auto / f"{l['iso3']}.yaml").read_text(encoding="utf-8")) for l in linhas}
     med_outros = medianas_outros(linhas, entradas)
+    from .risco_bancario import calcular as risco_bancario
+    for l in linhas:
+        l["rb"] = risco_bancario(entradas[l["iso3"]].get("dados") or {}, ano)
+    CALIBRACAO.clear()
+    if p_of.exists():
+        CALIBRACAO.update(calibracao(p_of))
     margens = {}
     for l in linhas:
         md = (res / str(ano) / "paises" / f"{l['iso3']}.md").read_text(encoding="utf-8")

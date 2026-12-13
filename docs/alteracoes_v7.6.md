@@ -41,3 +41,46 @@ ar, stress hídrico e energia renovável.
 
 Todas as versões anteriores têm `pefa` em `ignorar_dados` e não usam a alternativa dos juros. O backtest da v7.5
 dá um resultado idêntico ao de antes.
+
+## Adenda: risco de crise bancária e significado das classes (não muda a nota)
+
+**Problema.** No backtest, a nota não antecipa as crises bancárias. Entre os países-ano em Forte, 15,9% tiveram uma
+crise bancária nos 3 anos seguintes; entre os Críticos, 0%. Estas crises (sobretudo as de 2007–2009) aconteceram em
+países ricos com crédito a crescer depressa.
+
+**Risco de crise bancária** (`pipeline/risco_bancario.py`). É um indicador à parte, mostrado nas fichas e nos CSV,
+que não entra na nota. É a média de cinco sinais, cada um de 0 a 100, com pelo menos 2 sinais com dados dos últimos
+3 anos.
+
+| Sinal | 0 (seguro) → 100 (risco) | AUC sozinho |
+|---|---|---|
+| Crédito acima da tendência | 0 → 10 p.p. do PIB | 0,77 |
+| Subida do crédito em 5 anos | 5 → 20 p.p. do PIB | 0,78 |
+| Crédito privado | 60 → 120% do PIB | 0,79 |
+| Dívida das famílias | 40 → 80% do PIB | 0,73 |
+| Capital dos bancos | 12 → 6% dos ativos | 0,68 |
+
+Testados e postos de parte: crédito malparado (0,51), conta corrente (0,48), desvio do câmbio real (0,52) e juros
+reais (0,58).
+
+**Resultados do teste:**
+- AUC do índice, 1998–2014: 0,79.
+- Só países de rendimento alto: 0,75, quando o PIB per capita sozinho dá 0,55. O índice não mede só a riqueza.
+- No backtest 2005–2014, crise bancária nos 3 anos seguintes:
+
+| Risco | Limiar | Com crise |
+|---|---|---|
+| Baixo | < 25 | 1,8% |
+| Médio | 25–50 | 5,7% |
+| Alto | ≥ 50 | 15,7% |
+
+- **Limites:**
+  - quase todas as crises são de 2007–2009;
+  - os limites dos sinais são números redondos fixados antes do teste.
+
+Em 2025 há 14 países em risco alto: Canadá, China, Coreia, Vietname, Timor-Leste, Japão, Dinamarca, Suécia, Austrália,
+Reino Unido, Suíça, Noruega, Hong Kong e Nova Zelândia.
+
+**Significado da classe.** Cada ficha diz quantos países dessa classe tiveram um default ou uma crise cambial nos 3
+anos seguintes, entre 2005 e 2021. Por exemplo, Moderado: 5 em cada 100; Forte: 1; Crítico: 35. Os números vêm do
+painel do backtest da versão oficial.

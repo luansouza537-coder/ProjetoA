@@ -40,6 +40,16 @@ Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos s
 - **Default soberano:** os países Frágeis/Críticos tiveram 7,6 vezes mais crises do que os Fortes/Moderados (12,2% contra 1,6%).
 - **Crise cambial:** os países Frágeis/Críticos tiveram 6,1 vezes mais crises do que os Fortes/Moderados (14,1% contra 2,3%).
 
+### Risco de crise bancária (indicador à parte, fora da nota)
+
+A nota não antecipa as crises bancárias. O índice de risco bancário (`pipeline/risco_bancario.py`: crédito acima da tendência, subida do crédito, nível do crédito, dívida das famílias e capital dos bancos) tem AUC de **0,78** (85 crises em 1657 país-anos; valor alto = risco).
+
+| Risco bancário | País-anos | Com crise bancária nos 3 anos seguintes |
+|---|---|---|
+| Baixo (< 25) | 984 | 1,8% (18) |
+| Médio (25–50) | 386 | 5,7% (22) |
+| Alto (≥ 50) | 287 | 15,7% (45) |
+
 ### Vetos macro e alertas: taxa de crise quando acionados
 
 | Veto | País-anos acionado | Default soberano | Crise cambial | Default ou cambial | Crise bancária |

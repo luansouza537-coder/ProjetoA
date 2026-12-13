@@ -225,14 +225,15 @@ def escrever_csvs(saida: pathlib.Path, linhas, hist, entradas: dict, margens: di
     pasta = saida / "dados"
     nomes = {l["iso3"]: l["nome_pt"] for l in linhas}
     cab = (["iso3", "pais", "regiao", "rendimento", "posicao", "nota", "nota_min_provavel", "nota_max_provavel",
-            "classe", "dados_disponiveis_pct", "alertas_graves"] + [AREAS[b][0] for b in AREAS])
+            "classe", "dados_disponiveis_pct", "alertas_graves", "risco_bancario", "risco_bancario_nivel"] + [AREAS[b][0] for b in AREAS])
     tab = []
     for l in sorted(linhas, key=lambda l: (not l["classificado"], -(float(l["score"]) if l["classificado"] else 0))):
         mg = margens.get(l["iso3"]) or (None, None)
         tab.append([l["iso3"], l["nome_pt"], l["regiao_pt"], l["rend_pt"], l.get("pos", ""),
                     l["score"] if l["classificado"] else "", _r(mg[0]), _r(mg[1]),
                     l["classe_final"] if l["classificado"] else "Sem nota (dados insuficientes)", l["fit_share"],
-                    "; ".join(x for x in (l["vetos_existenciais"], l["vetos_macro"]) if x)]
+                    "; ".join(x for x in (l["vetos_existenciais"], l["vetos_macro"]) if x),
+                    (l.get("rb") or {}).get("indice", ""), (l.get("rb") or {}).get("nivel", "")]
                    + [l[f"bloco_{b}"] for b in AREAS])
     _escrever(pasta / f"paises_{ano}.csv", cab, tab)
     _escrever(pasta / "historico.csv", ["iso3", "pais", "ano", "nota", "classe"],
