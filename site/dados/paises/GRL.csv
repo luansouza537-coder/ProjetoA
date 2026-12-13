@@ -36,3 +36,6 @@ GRL,Gronelândia,populacao,População (milhões de habitantes),0.0568,2025,cont
 GRL,Gronelândia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),3.3265,2023,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 GRL,Gronelândia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),31.9843,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 GRL,Gronelândia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),10.4529,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+GRL,Gronelândia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2020,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+GRL,Gronelândia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",1.6363,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+GRL,Gronelândia,renovaveis,Energia renovável (% do consumo final),11.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

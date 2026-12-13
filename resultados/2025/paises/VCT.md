@@ -1,12 +1,12 @@
-# St. Vincent and the Grenadines — Análise de país (método v7.5)
+# St. Vincent and the Grenadines — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Intermédio (1 veto macro) · Score: 60,6/100 · Fit share: 69% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.6 · Classificação: Intermédio (1 veto macro) · Score: 60,3/100 · Fit share: 70% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado
-- Limites extremos: mínimo 48,5 · máximo 68,6 (informativos)
+- Limites extremos: mínimo 48,6 · máximo 67,6 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 42,2 | ×0,95 — deteriorando (-9,0 pontos) | 40,1 | 75% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 47,1 | ×1,05 — melhorando (+15,0 pontos) | 49,4 | 85% | `██████████░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 58,5 | ×1,05 — melhorando (+14,1 pontos) | 61,4 | 78% | `████████████░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 73,0 | ×1,05 — melhorando (+28,2 pontos) | 76,7 | 57% | `███████████████░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 65,4 | ×1,05 — melhorando (+24,6 pontos) | 68,6 | 72% | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 76,8 | ×1,00 — estável (+0,2 pontos) | 76,8 | 100% | `███████████████░░░░░` |
 | G Demografia e Migração | 10,0% | 62,6 | ×0,95 — deteriorando (-15,0 pontos) | 59,4 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 55,5 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 55,5 | 90% | `███████████░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 51,96 | 2024 | Derivado (substituição) | 6,5 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 58,82 | 2025 | Derivado (método) | 52,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 97,73 | 2018 | Excluído | — | 20% × 34% | Fora da janela de idade (7 anos > 3) |

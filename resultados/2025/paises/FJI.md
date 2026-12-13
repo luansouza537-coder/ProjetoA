@@ -1,12 +1,12 @@
-# Fiji — Análise de país (método v7.5)
+# Fiji — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Intermédio (1 veto macro) · Score: 66,3/100 · Fit share: 78% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Intermédio (1 veto macro) · Score: 66,4/100 · Fit share: 79% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Intermédio a Moderado
-- Limites extremos: mínimo 57,7 · máximo 71,7 (informativos)
+- Limites extremos: mínimo 58,3 · máximo 71,3 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 68,3 | ×1,05 — melhorando (+23,1 pontos) | 71,7 | 85% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 31,8 | ×1,00 — estável (-2,2 pontos) | 31,8 | 91% | `██████░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 67,8 | ×1,00 — estável (-1,4 pontos) | 67,8 | 87% | `██████████████░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 90,9 | ×1,05 — melhorando (+37,8 pontos) | 95,4 | 70% | `███████████████████░` |
+| F1 Capacidade Estatal | 7,0% | 88,5 | ×1,05 — melhorando (+34,5 pontos) | 93,0 | 85% | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 65,0 | ×1,05 — melhorando (+11,6 pontos) | 68,3 | 100% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
 | H Liberdades e direitos | 12,0% | 53,1 | ×1,05 — melhorando (+22,1 pontos) | 55,7 | 90% | `███████████░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 67,68 | 2024 | Derivado (substituição) | 58,9 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 70,10 | 2025 | Derivado (método) | 72,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 95,56 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

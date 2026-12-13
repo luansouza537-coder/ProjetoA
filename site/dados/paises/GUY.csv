@@ -38,6 +38,7 @@ GUY,Guiana,eletricidade,Acesso a eletricidade,93.0,2024,medido,Banco Mundial WDI
 GUY,Guiana,movel,Telemóveis,112.565,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 GUY,Guiana,internet,Utilizadores de internet,83.0008,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 GUY,Guiana,produtividade,Crescimento da produtividade,18.7016,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+GUY,Guiana,pefa,Qualidade das estatísticas oficiais (Banco Mundial),54.0583,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 GUY,Guiana,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),52.4752,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 GUY,Guiana,wgi_pv,Estabilidade política,52.4272,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 GUY,Guiana,wgi_rq,Qualidade das regras para empresas,37.7451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -75,3 +76,14 @@ GUY,Guiana,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),24.896,2025
 GUY,Guiana,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),12.9356,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 GUY,Guiana,mulheres_parlamento,Mulheres no parlamento (% dos lugares),36.1111,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 GUY,Guiana,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.5586,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+GUY,Guiana,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),10.3778,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+GUY,Guiana,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),27.4515,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+GUY,Guiana,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),7.4576,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+GUY,Guiana,massa_monetaria,Massa monetária (M2) (% do PIB),28.7521,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+GUY,Guiana,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",33.6833,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+GUY,Guiana,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),1.0361,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+GUY,Guiana,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),13.3341,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+GUY,Guiana,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),9.5,2019,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+GUY,Guiana,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",16.9462,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+GUY,Guiana,stress_hidrico,Água doce retirada face à disponível (%),3.2984,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+GUY,Guiana,renovaveis,Energia renovável (% do consumo final),12.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

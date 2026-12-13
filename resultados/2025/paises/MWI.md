@@ -1,12 +1,12 @@
-# Malawi — Análise de país (método v7.5)
+# Malawi — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Crítico (2+ vetos) · Score: 37,4/100 · Fit share: 72% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.6 · Classificação: Crítico (2+ vetos) · Score: 37,6/100 · Fit share: 73% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico
-- Limites extremos: mínimo 29,8 · máximo 49,9 (informativos)
+- Limites extremos: mínimo 30,4 · máximo 49,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 20,1 | ×1,05 — melhorando (+18,1 pontos) | 21,1 | 85% | `████░░░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 47,0 | ×1,00 — estável (+0,0 pontos) | 47,0 | 71% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 35,8 | ×1,00 — estável (+3,5 pontos) | 35,8 | 87% | `███████░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 7,8 | ×1,00 — estável (+4,2 pontos) | 7,8 | 60% | `██░░░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 16,7 | ×1,05 — melhorando (+6,2 pontos) | 17,6 | 75% | `████░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 18,1 | ×1,00 — estável (-1,8 pontos) | 18,1 | 100% | `████░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 58,3 | ×1,00 — estável (-4,0 pontos) | 58,3 | 90% | `████████████░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 64,34 | 2024 | Derivado (substituição) | 47,8 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 26,96 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 73,05 | 2024 | Observado | 65,9 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

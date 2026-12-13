@@ -1,12 +1,12 @@
-# Georgia — Análise de país (método v7.5)
+# Georgia — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 62,6/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Moderado · Score: 63,3/100 · Fit share: 83% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
-- Limites extremos: mínimo 55,9 · máximo 66,7 (informativos)
+- Limites extremos: mínimo 57,0 · máximo 66,7 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 91,2 | ×1,05 — melhorando (+54,4 pontos) | 95,8 | 94% | `███████████████████░` |
 | D Setor Externo | 16,0% | 41,2 | ×1,05 — melhorando (+17,2 pontos) | 43,3 | 100% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 70,3 | ×1,05 — melhorando (+20,6 pontos) | 73,8 | 85% | `███████████████░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 85,2 | ×1,05 — melhorando (+33,1 pontos) | 89,4 | 60% | `██████████████████░░` |
+| F1 Capacidade Estatal | 7,0% | 92,6 | ×1,05 — melhorando (+33,1 pontos) | 97,2 | 75% | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 44,1 | ×0,95 — deteriorando (-19,8 pontos) | 41,9 | 100% | `████████░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 34,4 | ×0,95 — deteriorando (-24,7 pontos) | 32,6 | 90% | `███████░░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 87,72 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 63,24 | 2025 | Derivado (método) | 60,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 97,29 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

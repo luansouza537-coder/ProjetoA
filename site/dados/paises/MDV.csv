@@ -40,6 +40,7 @@ MDV,Maldivas,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial 
 MDV,Maldivas,movel,Telemóveis,148.1371,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 MDV,Maldivas,internet,Utilizadores de internet,85.24,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 MDV,Maldivas,produtividade,Crescimento da produtividade,4.9764,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+MDV,Maldivas,pefa,Qualidade das estatísticas oficiais (Banco Mundial),64.3742,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 MDV,Maldivas,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),38.6139,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 MDV,Maldivas,wgi_pv,Estabilidade política,45.6311,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 MDV,Maldivas,wgi_rq,Qualidade das regras para empresas,39.2157,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -76,3 +77,15 @@ MDV,Maldivas,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),15.694,20
 MDV,Maldivas,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),19.649,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 MDV,Maldivas,mulheres_parlamento,Mulheres no parlamento (% dos lugares),3.2258,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 MDV,Maldivas,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.5665,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+MDV,Maldivas,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),31.4564,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+MDV,Maldivas,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),31.3106,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+MDV,Maldivas,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),8.0786,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+MDV,Maldivas,massa_monetaria,Massa monetária (M2) (% do PIB),60.2301,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+MDV,Maldivas,poupanca,Poupança nacional (% do PIB),11.1933,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+MDV,Maldivas,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0037,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+MDV,Maldivas,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),3.4192,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+MDV,Maldivas,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.0023,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+MDV,Maldivas,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),23.3,2019,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+MDV,Maldivas,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",11.1624,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+MDV,Maldivas,stress_hidrico,Água doce retirada face à disponível (%),15.6667,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+MDV,Maldivas,renovaveis,Energia renovável (% do consumo final),1.2,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

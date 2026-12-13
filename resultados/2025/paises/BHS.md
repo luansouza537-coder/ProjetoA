@@ -1,12 +1,12 @@
-# Bahamas, The — Análise de país (método v7.5)
+# Bahamas, The — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 63,7/100 · Fit share: 64% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.6 · Classificação: Moderado · Score: 63,1/100 · Fit share: 65% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 64% < 65%)
-- Limites extremos: mínimo 47,3 · máximo 73,0 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 65% < 65%)
+- Limites extremos: mínimo 47,4 · máximo 71,9 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 44,1 | ×1,05 — melhorando (+19,8 pontos) | 46,3 | 83% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 32,5 | ×0,95 — deteriorando (-14,0 pontos) | 30,9 | 60% | `██████░░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 65,9 | ×1,05 — melhorando (+9,8 pontos) | 69,2 | 71% | `██████████████░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 80,1 | ×1,05 — melhorando (+22,7 pontos) | 84,1 | 57% | `█████████████████░░░` |
+| F1 Capacidade Estatal | 7,0% | 68,1 | ×1,05 — melhorando (+19,0 pontos) | 71,5 | 72% | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 65,4 | ×1,00 — estável (+3,1 pontos) | 65,4 | 100% | `█████████████░░░░░░░` |
 | G Demografia e Migração | 10,0% | 28,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 28,9 | 85% | `██████░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 91,6 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 91,6 | 90% | `██████████████████░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 51,26 | 2024 | Derivado (substituição) | 4,2 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 72,06 | 2025 | Derivado (método) | 76,5 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 98,95 | 2019 | Excluído | — | 20% × 34% | Fora da janela de idade (6 anos > 3) |

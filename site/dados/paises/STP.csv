@@ -40,6 +40,7 @@ STP,São Tomé e Príncipe,eletricidade,Acesso a eletricidade,77.7,2024,medido,B
 STP,São Tomé e Príncipe,movel,Telemóveis,62.4367,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 STP,São Tomé e Príncipe,internet,Utilizadores de internet,59.1176,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 STP,São Tomé e Príncipe,produtividade,Crescimento da produtividade,-1.257,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+STP,São Tomé e Príncipe,pefa,Qualidade das estatísticas oficiais (Banco Mundial),52.9704,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 STP,São Tomé e Príncipe,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),56.4356,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 STP,São Tomé e Príncipe,wgi_pv,Estabilidade política,63.5922,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 STP,São Tomé e Príncipe,wgi_rq,Qualidade das regras para empresas,15.1961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -77,3 +78,15 @@ STP,São Tomé e Príncipe,desemprego_jovem,Desemprego dos jovens (15–24 anos)
 STP,São Tomé e Príncipe,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),2.994,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 STP,São Tomé e Príncipe,mulheres_parlamento,Mulheres no parlamento (% dos lugares),14.5455,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 STP,São Tomé e Príncipe,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.6271,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+STP,São Tomé e Príncipe,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),6.4023,2023,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+STP,São Tomé e Príncipe,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),67.3489,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+STP,São Tomé e Príncipe,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),15.3778,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+STP,São Tomé e Príncipe,massa_monetaria,Massa monetária (M2) (% do PIB),21.3742,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+STP,São Tomé e Príncipe,poupanca,Poupança nacional (% do PIB),0.2115,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+STP,São Tomé e Príncipe,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",1.8844,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+STP,São Tomé e Príncipe,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),11.5093,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+STP,São Tomé e Príncipe,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),29.2734,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+STP,São Tomé e Príncipe,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),11.7,2019,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+STP,São Tomé e Príncipe,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",15.1195,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+STP,São Tomé e Príncipe,stress_hidrico,Água doce retirada face à disponível (%),1.8761,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+STP,São Tomé e Príncipe,renovaveis,Energia renovável (% do consumo final),42.5,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

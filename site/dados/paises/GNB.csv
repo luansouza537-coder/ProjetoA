@@ -37,6 +37,7 @@ GNB,Guiné-Bissau,eletricidade,Acesso a eletricidade,43.7,2024,medido,Banco Mund
 GNB,Guiné-Bissau,movel,Telemóveis,147.1976,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 GNB,Guiné-Bissau,internet,Utilizadores de internet,29.7774,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 GNB,Guiné-Bissau,produtividade,Crescimento da produtividade,2.7073,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+GNB,Guiné-Bissau,pefa,Qualidade das estatísticas oficiais (Banco Mundial),47.5233,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 GNB,Guiné-Bissau,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),24.7525,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 GNB,Guiné-Bissau,wgi_pv,Estabilidade política,24.7573,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 GNB,Guiné-Bissau,wgi_rq,Qualidade das regras para empresas,9.8039,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -72,3 +73,14 @@ GNB,Guiné-Bissau,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),2.84
 GNB,Guiné-Bissau,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.3861,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 GNB,Guiné-Bissau,mulheres_parlamento,Mulheres no parlamento (% dos lugares),9.8039,2024,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 GNB,Guiné-Bissau,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.1554,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+GNB,Guiné-Bissau,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),10.4219,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+GNB,Guiné-Bissau,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),14.8198,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+GNB,Guiné-Bissau,massa_monetaria,Massa monetária (M2) (% do PIB),37.2014,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+GNB,Guiné-Bissau,poupanca,Poupança nacional (% do PIB),19.0801,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+GNB,Guiné-Bissau,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",10.4285,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+GNB,Guiné-Bissau,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),9.0449,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+GNB,Guiné-Bissau,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),28.1,2019,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+GNB,Guiné-Bissau,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),26.1,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+GNB,Guiné-Bissau,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",32.2919,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+GNB,Guiné-Bissau,stress_hidrico,Água doce retirada face à disponível (%),1.4957,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+GNB,Guiné-Bissau,renovaveis,Energia renovável (% do consumo final),87.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

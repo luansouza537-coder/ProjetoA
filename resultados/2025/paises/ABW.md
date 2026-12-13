@@ -1,9 +1,9 @@
-# Aruba — Análise de país (método v7.5)
+# Aruba — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 78,1/100 · Fit share: 50% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Alta**
+**Método: v7.6 · Classificação: Moderado · Score: 78,1/100 · Fit share: 50% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 50% < 65%)
 - Limites extremos: mínimo 49,8 · máximo 87,6 (informativos; obrigatórios porque o fit share < 50%)
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | — | — | Excluído | — | 30% × 50% | Sem dados |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 79,41 | 2025 | Derivado (método) | 89,8 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 96,74 | 2016 | Excluído | — | 20% × 34% | Fora da janela de idade (9 anos > 3) |

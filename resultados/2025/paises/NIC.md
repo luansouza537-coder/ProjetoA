@@ -1,12 +1,12 @@
-# Nicaragua — Análise de país (método v7.5)
+# Nicaragua — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 59,9/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Moderado · Score: 60,0/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 52,0 · máximo 65,6 (informativos)
+- Limites extremos: mínimo 52,2 · máximo 64,7 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 89,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 89,8 | 75% | `██████████████████░░` |
 | D Setor Externo | 16,0% | 62,0 | ×1,05 — melhorando (+6,3 pontos) | 65,1 | 100% | `█████████████░░░░░░░` |
 | E Trabalho e Social | 16,0% | 47,2 | ×0,95 — deteriorando (-11,5 pontos) | 44,8 | 80% | `█████████░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 48,8 | ×1,05 — melhorando (+31,1 pontos) | 51,3 | 57% | `██████████░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 52,0 | ×1,05 — melhorando (+28,6 pontos) | 54,6 | 72% | `███████████░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 5,1 | ×1,00 — estável (+5,0 pontos) | 5,1 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 85% | `████████████████████` |
 | H Liberdades e direitos | 12,0% | 3,2 | ×0,95 — deteriorando (-11,5 pontos) | 3,1 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 55,80 | 2024 | Derivado (substituição) | 19,3 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 14,22 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | — | — | Excluído | — | 20% × 34% | Sem dados |

@@ -40,6 +40,7 @@ TUN,Tunísia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial 
 TUN,Tunísia,movel,Telemóveis,117.6068,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 TUN,Tunísia,internet,Utilizadores de internet,76.5,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 TUN,Tunísia,produtividade,Crescimento da produtividade,1.5792,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+TUN,Tunísia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),75.4575,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 TUN,Tunísia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),34.6535,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 TUN,Tunísia,wgi_pv,Estabilidade política,19.4175,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 TUN,Tunísia,wgi_rq,Qualidade das regras para empresas,32.8431,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -78,3 +79,15 @@ TUN,Tunísia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),38.075,20
 TUN,Tunísia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),14.9742,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 TUN,Tunísia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),15.7895,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 TUN,Tunísia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.6211,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+TUN,Tunísia,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),9.0498,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+TUN,Tunísia,massa_monetaria,Massa monetária (M2) (% do PIB),85.2818,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+TUN,Tunísia,poupanca,Poupança nacional (% do PIB),4.2666,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+TUN,Tunísia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",2.2492,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+TUN,Tunísia,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),2.6121,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+TUN,Tunísia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),7.7011,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+TUN,Tunísia,bolsa,Valor das empresas cotadas em bolsa (% do PIB),20.8385,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+TUN,Tunísia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),37.8445,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+TUN,Tunísia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),27.0,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+TUN,Tunísia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",18.8748,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+TUN,Tunísia,stress_hidrico,Água doce retirada face à disponível (%),98.1134,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+TUN,Tunísia,renovaveis,Energia renovável (% do consumo final),11.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

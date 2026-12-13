@@ -1,12 +1,12 @@
-# Brunei Darussalam — Análise de país (método v7.5)
+# Brunei Darussalam — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 67,7/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.6 · Classificação: Moderado · Score: 67,2/100 · Fit share: 67% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 51,2 · máximo 75,2 (informativos)
+- Limites extremos: mínimo 51,6 · máximo 74,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 44,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 44,5 | 83% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 84,3 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,3 | 55% | `█████████████████░░░` |
 | E Trabalho e Social | 16,0% | 83,5 | ×1,05 — melhorando (+14,1 pontos) | 87,7 | 77% | `██████████████████░░` |
-| F1 Capacidade Estatal | 7,0% | 78,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,7 | 60% | `████████████████░░░░` |
+| F1 Capacidade Estatal | 7,0% | 69,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 69,1 | 75% | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 90,1 | ×1,00 — estável (+3,2 pontos) | 90,1 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 91,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,5 | 85% | `██████████████████░░` |
 | H Liberdades e direitos | 12,0% | 13,7 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 13,7 | 90% | `███░░░░░░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 61,44 | 2024 | Derivado (substituição) | 38,1 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 78,92 | 2025 | Derivado (método) | 88,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

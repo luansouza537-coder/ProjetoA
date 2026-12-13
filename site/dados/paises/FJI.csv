@@ -42,6 +42,7 @@ FJI,Fiji,eletricidade,Acesso a eletricidade,95.9,2024,medido,Banco Mundial WDI (
 FJI,Fiji,movel,Telemóveis,111.7491,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),Valores de 2023–2024 anulados na revisão de dados: 361 e 574 assinaturas por 100 habitantes (≈110 nos anos anteriores): erro da fonte
 FJI,Fiji,internet,Utilizadores de internet,74.7052,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 FJI,Fiji,produtividade,Crescimento da produtividade,2.4334,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+FJI,Fiji,pefa,Qualidade das estatísticas oficiais (Banco Mundial),67.6767,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 FJI,Fiji,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),57.9208,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 FJI,Fiji,wgi_pv,Estabilidade política,79.6117,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 FJI,Fiji,wgi_rq,Qualidade das regras para empresas,56.3725,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -80,3 +81,15 @@ FJI,Fiji,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),15.208,2025,c
 FJI,Fiji,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),1.8001,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 FJI,Fiji,mulheres_parlamento,Mulheres no parlamento (% dos lugares),9.0909,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 FJI,Fiji,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.6222,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+FJI,Fiji,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),28.3016,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+FJI,Fiji,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),2.8537,2024,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+FJI,Fiji,massa_monetaria,Massa monetária (M2) (% do PIB),90.4078,2023,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+FJI,Fiji,poupanca,Poupança nacional (% do PIB),13.0558,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+FJI,Fiji,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",2.2529,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+FJI,Fiji,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),3.6823,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+FJI,Fiji,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),3.2095,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+FJI,Fiji,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),7.2,2021,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+FJI,Fiji,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),24.2,2019,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+FJI,Fiji,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",6.4487,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+FJI,Fiji,stress_hidrico,Água doce retirada face à disponível (%),0.2974,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+FJI,Fiji,renovaveis,Energia renovável (% do consumo final),28.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

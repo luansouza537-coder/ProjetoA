@@ -1,12 +1,12 @@
-# Kenya — Análise de país (método v7.5)
+# Kenya — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Frágil (1 veto macro) · Score: 47,1/100 · Fit share: 80% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Frágil (1 veto macro) · Score: 47,6/100 · Fit share: 81% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15)
-- Limites extremos: mínimo 40,8 · máximo 54,3 (informativos)
+- Limites extremos: mínimo 41,7 · máximo 54,0 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 29,8 | ×1,05 — melhorando (+17,8 pontos) | 31,3 | 75% | `██████░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 58,0 | ×1,00 — estável (+4,3 pontos) | 58,0 | 100% | `████████████░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 40,6 | ×1,00 — estável (-1,4 pontos) | 40,6 | 87% | `████████░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 42,7 | ×1,05 — melhorando (+19,1 pontos) | 44,8 | 70% | `█████████░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 51,2 | ×1,05 — melhorando (+23,7 pontos) | 53,8 | 85% | `███████████░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 8,5 | ×1,00 — estável (+3,3 pontos) | 8,5 | 100% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 72,5 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 72,5 | 85% | `███████████████░░░░░` |
 | H Liberdades e direitos | 12,0% | 48,8 | ×1,00 — estável (+4,7 pontos) | 48,8 | 90% | `██████████░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 73,36 | 2024 | Derivado (substituição) | 77,9 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 44,61 | 2025 | Derivado (método) | 26,6 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 65,60 | 2024 | Observado | 44,6 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

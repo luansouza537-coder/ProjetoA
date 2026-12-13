@@ -1,12 +1,12 @@
-# Iran, Islamic Rep. — Análise de país (método v7.5)
+# Iran, Islamic Rep. — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Crítico (2+ vetos) · Score: 46,1/100 · Fit share: 70% · Vetos: 1 macro + 1 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.6 · Classificação: Crítico (2+ vetos) · Score: 46,5/100 · Fit share: 71% · Vetos: 1 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 35,8 · máximo 59,5 (informativos)
+- Limites extremos: mínimo 36,1 · máximo 58,7 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 44,2 | ×0,95 — deteriorando (-19,7 pontos) | 41,9 | 94% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 80,3 | ×1,05 — melhorando (+8,8 pontos) | 84,3 | 66% | `█████████████████░░░` |
 | E Trabalho e Social | 16,0% | 61,2 | ×1,05 — melhorando (+7,8 pontos) | 64,2 | 80% | `█████████████░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 43,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 43,8 | 60% | `█████████░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 52,2 | ×0,95 — deteriorando (-26,5 pontos) | 49,6 | 75% | `██████████░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 78,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,8 | 85% | `████████████████░░░░` |
 | H Liberdades e direitos | 12,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -129,7 +129,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 63,52 | 2024 | Derivado (substituição) | 45,1 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 16,18 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 97,85 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

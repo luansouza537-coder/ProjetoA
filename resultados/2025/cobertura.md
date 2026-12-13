@@ -1,10 +1,10 @@
 # Cobertura dos dados — 2025
 
-**217 países e territórios** na base do Banco Mundial (inclui os 193 Estados-membros da ONU). **188 classificados**, **29 sem dados suficientes**.
+**217 países e territórios** na base do Banco Mundial (inclui os 193 Estados-membros da ONU). **189 classificados**, **28 sem dados suficientes**.
 
 Fora da base: Taiwan, Vaticano, Ilhas Cook, Niuê, Sara Ocidental — o Banco Mundial não os cobre; só com dados manuais.
 
-Dados usados (fit share) nos classificados: mínimo 41%, mediana 78%, máximo 84%. 11% do peso do método (v7.4) ainda não tem fonte automática.
+Dados usados (fit share) nos classificados: mínimo 41%, mediana 79%, máximo 85%. 10% do peso do método (v7.6) ainda não tem fonte automática.
 
 ## Países sem classificação
 
@@ -28,30 +28,29 @@ Dados usados (fit share) nos classificados: mínimo 41%, mediana 78%, máximo 84
 | Ilhas do Canal | 12 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 19% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | Kosovo | 43 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | B, C, D, E, F1 |
 | Mónaco | 26 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
-| Nauru | 34 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
 | Nova Caledónia | 28 | só 3 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E, F1 |
-| Palau | 40 | nenhum bloco macro (B, C, D) | B, C, D, F1 |
+| Palau | 42 | nenhum bloco macro (B, C, D) | B, C, D |
 | Polinésia Francesa | 25 | só 3 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E, F1 |
 | Samoa Americana | 15 | só 3 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, E, F1 |
-| Somália | 52 | nenhum bloco macro (B, C, D) | B, C, D |
+| Somália | 54 | nenhum bloco macro (B, C, D) | B, C, D |
 | São Martinho (Saint-Martin) | 9 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 15% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
 | São Martinho (Sint Maarten) | 16 | só 2 blocos com ≥ 50% dos dados (mínimo 5); fit share de 17% (mínimo 20%); nenhum de E, F1, F2; nenhum bloco macro (B, C, D) | A, B, C, D, E, F1, F2 |
-| Síria | 62 | só 4 blocos com ≥ 50% dos dados (mínimo 5); nenhum bloco macro (B, C, D) | A, B, C, D, F1 |
-| Territórios palestinianos | 49 | nenhum bloco macro (B, C, D) | B, C, D |
-| Turquemenistão | 53 | nenhum bloco macro (B, C, D) | B, C, D |
+| Síria | 63 | nenhum bloco macro (B, C, D) | A, B, C, D |
+| Territórios palestinianos | 50 | nenhum bloco macro (B, C, D) | B, C, D |
+| Turquemenistão | 54 | nenhum bloco macro (B, C, D) | B, C, D |
 
 ## Países classificados com menos dados (fit share < 55%)
 
 | País | Indicadores | Fit share |
 |---|---|---|
 | Listenstaine | 30 | 41% |
+| Nauru | 36 | 49% |
 | Aruba | 36 | 50% |
-| Tuvalu | 41 | 50% |
-| Micronésia | 46 | 53% |
+| Tuvalu | 42 | 51% |
+| Micronésia | 47 | 53% |
 | Porto Rico | 36 | 54% |
-| São Cristóvão e Neves | 45 | 55% |
 
-## Cobertura por indicador (73 automáticos)
+## Cobertura por indicador (74 automáticos)
 
 Países com dado próprio (de 217), quantos têm o último dado com 5 ou mais anos e quantos recebem um valor estimado a partir de países parecidos (imputação prudente).
 
@@ -92,10 +91,11 @@ Países com dado próprio (de 217), quantos têm o último dado com 5 ou mais an
 | ituc | 186 | 86% | 0 |  |
 | emprego_agricultura | 187 | 86% | 0 |  |
 | saldo_fiscal | 187 | 86% | 2 |  |
-| juros_receita | 187 | 86% | 2 |  |
 | desemprego | 187 | 86% | 0 |  |
 | informalidade | 187 | 86% | 0 | 30 |
+| pefa | 188 | 87% | 0 |  |
 | divida_publica | 191 | 88% | 2 |  |
+| juros_receita | 192 | 88% | 3 |  |
 | receita | 193 | 89% | 2 |  |
 | balanca_comercial | 193 | 89% | 10 |  |
 | conta_corrente | 193 | 89% | 2 |  |

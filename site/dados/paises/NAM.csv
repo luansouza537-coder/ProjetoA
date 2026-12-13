@@ -39,6 +39,7 @@ NAM,Namíbia,eletricidade,Acesso a eletricidade,59.3,2024,medido,Banco Mundial W
 NAM,Namíbia,movel,Telemóveis,85.1649,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 NAM,Namíbia,internet,Utilizadores de internet,64.8746,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 NAM,Namíbia,produtividade,Crescimento da produtividade,-0.6302,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+NAM,Namíbia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),55.6642,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 NAM,Namíbia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),61.3861,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 NAM,Namíbia,wgi_pv,Estabilidade política,69.4175,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 NAM,Namíbia,wgi_rq,Qualidade das regras para empresas,58.3333,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -77,3 +78,15 @@ NAM,Namíbia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),38.05,202
 NAM,Namíbia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),2.8346,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 NAM,Namíbia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),42.3077,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 NAM,Namíbia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.2045,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+NAM,Namíbia,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),4.6759,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+NAM,Namíbia,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),5.5795,2024,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+NAM,Namíbia,massa_monetaria,Massa monetária (M2) (% do PIB),72.6054,2021,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+NAM,Namíbia,poupanca,Poupança nacional (% do PIB),9.4503,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+NAM,Namíbia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",4.0306,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+NAM,Namíbia,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),2.2732,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+NAM,Namíbia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.1173,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+NAM,Namíbia,bolsa,Valor das empresas cotadas em bolsa (% do PIB),18.1818,2024,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+NAM,Namíbia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),72.9188,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+NAM,Namíbia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",14.2253,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+NAM,Namíbia,stress_hidrico,Água doce retirada face à disponível (%),0.3147,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+NAM,Namíbia,renovaveis,Energia renovável (% do consumo final),30.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

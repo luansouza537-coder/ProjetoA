@@ -1,12 +1,12 @@
-# Peru — Análise de país (método v7.5)
+# Peru — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 72,6/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.6 · Classificação: Moderado · Score: 73,6/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (governação: F2 < 15)
-- Limites extremos: mínimo 64,1 · máximo 75,9 (informativos)
+- Limites extremos: mínimo 65,3 · máximo 76,2 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 69,0 | ×1,05 — melhorando (+31,8 pontos) | 72,4 | 94% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 88,8 | ×1,05 — melhorando (+14,3 pontos) | 93,3 | 100% | `███████████████████░` |
 | E Trabalho e Social | 16,0% | 65,1 | ×1,05 — melhorando (+7,9 pontos) | 68,3 | 83% | `██████████████░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 64,2 | ×1,00 — estável (-1,8 pontos) | 64,2 | 70% | `█████████████░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 77,2 | ×1,05 — melhorando (+6,5 pontos) | 81,0 | 85% | `████████████████░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 10,8 | ×0,95 — deteriorando (-11,6 pontos) | 10,3 | 100% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 85,5 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 85,5 | 85% | `█████████████████░░░` |
 | H Liberdades e direitos | 12,0% | 59,9 | ×0,95 — deteriorando (-20,5 pontos) | 56,9 | 90% | `███████████░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 81,98 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 42,16 | 2025 | Derivado (método) | 22,1 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 95,64 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

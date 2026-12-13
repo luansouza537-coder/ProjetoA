@@ -37,3 +37,6 @@ PYF,Polinésia Francesa,pib_usd,Tamanho da economia (PIB) (mil milhões de dóla
 PYF,Polinésia Francesa,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),36.566,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 PYF,Polinésia Francesa,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),35.5534,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 PYF,Polinésia Francesa,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.4559,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+PYF,Polinésia Francesa,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0036,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+PYF,Polinésia Francesa,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),1.9252,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+PYF,Polinésia Francesa,renovaveis,Energia renovável (% do consumo final),7.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

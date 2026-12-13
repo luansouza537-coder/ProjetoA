@@ -1,12 +1,12 @@
-# Mauritania — Análise de país (método v7.5)
+# Mauritania — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Intermédio · Score: 43,8/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.6 · Classificação: Intermédio · Score: 44,1/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
-- Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 34,9 · máximo 58,2 (informativos)
+- Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
+- Limites extremos: mínimo 35,2 · máximo 57,4 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 67,9 | ×1,05 — melhorando (+16,8 pontos) | 71,3 | 85% | `██████████████░░░░░░` |
 | D Setor Externo | 16,0% | 59,4 | ×1,05 — melhorando (+26,2 pontos) | 62,3 | 71% | `████████████░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 22,3 | ×1,00 — estável (+1,0 pontos) | 22,3 | 81% | `████░░░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 38,6 | ×1,05 — melhorando (+15,4 pontos) | 40,5 | 70% | `████████░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 43,2 | ×1,05 — melhorando (+15,2 pontos) | 45,4 | 85% | `█████████░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 13,1 | ×0,95 — deteriorando (-16,1 pontos) | 12,4 | 90% | `██░░░░░░░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 58,45 | 2024 | Derivado (substituição) | 28,2 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 22,06 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 77,28 | 2024 | Observado | 78,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

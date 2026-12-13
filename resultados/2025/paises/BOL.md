@@ -1,12 +1,12 @@
-# Bolivia — Análise de país (método v7.5)
+# Bolivia — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Crítico (2+ vetos) · Score: 50,4/100 · Fit share: 81% · Vetos: 2 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.6 · Classificação: Crítico (2+ vetos) · Score: 51,1/100 · Fit share: 82% · Vetos: 2 macro + 0 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15)
-- Limites extremos: mínimo 43,7 · máximo 56,0 (informativos)
+- Limites extremos: mínimo 44,5 · máximo 55,6 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 13,4 | ×0,95 — deteriorando (-25,3 pontos) | 12,7 | 83% | `███░░░░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 76,4 | ×1,00 — estável (+1,3 pontos) | 76,4 | 100% | `███████████████░░░░░` |
 | E Trabalho e Social | 16,0% | 65,9 | ×1,05 — melhorando (+9,3 pontos) | 69,2 | 81% | `██████████████░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 44,2 | ×1,05 — melhorando (+12,5 pontos) | 46,5 | 70% | `█████████░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 55,5 | ×1,05 — melhorando (+16,1 pontos) | 58,3 | 85% | `████████████░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 3,3 | ×1,00 — estável (+2,0 pontos) | 3,3 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 99,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,1 | 85% | `████████████████████` |
 | H Liberdades e direitos | 12,0% | 46,4 | ×1,05 — melhorando (+9,2 pontos) | 48,7 | 90% | `██████████░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 70,23 | 2024 | Derivado (substituição) | 67,4 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 25,00 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 93,39 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

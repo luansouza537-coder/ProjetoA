@@ -33,3 +33,6 @@ GUM,Guame,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),6.91,2022
 GUM,Guame,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),13.813,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 GUM,Guame,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),1.8392,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 GUM,Guame,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0018,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+GUM,Guame,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+GUM,Guame,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",3.4708,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+GUM,Guame,renovaveis,Energia renovável (% do consumo final),6.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

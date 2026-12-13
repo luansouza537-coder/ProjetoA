@@ -1,12 +1,12 @@
-# Bosnia and Herzegovina — Análise de país (método v7.5)
+# Bosnia and Herzegovina — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 63,6/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Moderado · Score: 64,3/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 15)
-- Limites extremos: mínimo 55,4 · máximo 69,4 (informativos)
+- Limites extremos: mínimo 56,1 · máximo 69,0 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 86,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 86,9 | 83% | `█████████████████░░░` |
 | D Setor Externo | 16,0% | 70,4 | ×1,00 — estável (-3,4 pontos) | 70,4 | 100% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 73,4 | ×1,05 — melhorando (+5,9 pontos) | 77,1 | 80% | `███████████████░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 67,2 | ×1,05 — melhorando (+14,5 pontos) | 70,6 | 63% | `██████████████░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 77,2 | ×1,05 — melhorando (+16,7 pontos) | 81,1 | 78% | `████████████████░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 14,9 | ×1,00 — estável (-2,7 pontos) | 14,9 | 100% | `███░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 27,1 | ×1,05 — melhorando (+5,6 pontos) | 28,5 | 85% | `██████░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 38,0 | ×1,00 — estável (+0,9 pontos) | 38,0 | 90% | `████████░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 68,56 | 2024 | Derivado (substituição) | 61,9 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 30,88 | 2025 | Derivado (método) | 1,6 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 96,09 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

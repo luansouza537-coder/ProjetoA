@@ -43,3 +43,5 @@ LIE,Listenstaine,despesa_saude,Despesa total em saúde (% do PIB),5.7146,2023,co
 LIE,Listenstaine,investigacao,Investimento em investigação e desenvolvimento (% do PIB),6.0098,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
 LIE,Listenstaine,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),50.005,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 LIE,Listenstaine,mulheres_parlamento,Mulheres no parlamento (% dos lugares),32.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+LIE,Listenstaine,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0015,2020,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+LIE,Listenstaine,renovaveis,Energia renovável (% do consumo final),56.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

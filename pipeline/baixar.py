@@ -141,7 +141,8 @@ def series_necessarias(fontes: dict) -> list[dict]:
     vistas, lista = set(), []
     for spec in [*fontes["indicadores"].values(), *(fontes.get("auxiliares") or {}).values(),
                  *(fontes.get("outros") or {}).values()]:
-        for s in (spec["series"].values() if "series" in spec else [spec]):
+        for s in [*(spec["series"].values() if "series" in spec else [spec]),
+                  *([spec["alternativa"]] if spec.get("alternativa") else [])]:
             k = chave(s)
             if k not in vistas:
                 vistas.add(k)

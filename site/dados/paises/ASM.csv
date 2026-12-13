@@ -27,3 +27,6 @@ ASM,Samoa Americana,participacao_feminina,Mulheres no mercado de trabalho,78.861
 ASM,Samoa Americana,populacao,População (milhões de habitantes),0.046,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 ASM,Samoa Americana,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),0.871,2022,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 ASM,Samoa Americana,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0021,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+ASM,Samoa Americana,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+ASM,Samoa Americana,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",4.3259,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+ASM,Samoa Americana,renovaveis,Energia renovável (% do consumo final),0.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

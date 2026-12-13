@@ -1,12 +1,12 @@
-# India — Análise de país (método v7.5)
+# India — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 63,2/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Moderado · Score: 63,6/100 · Fit share: 83% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 56,4 · máximo 68,0 (informativos)
+- Limites extremos: mínimo 57,2 · máximo 67,7 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 36,2 | ×1,05 — melhorando (+19,6 pontos) | 38,0 | 94% | `████████░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 91,2 | ×0,95 — deteriorando (-11,8 pontos) | 86,6 | 100% | `█████████████████░░░` |
 | E Trabalho e Social | 16,0% | 50,3 | ×1,05 — melhorando (+11,2 pontos) | 52,9 | 85% | `███████████░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 83,0 | ×1,05 — melhorando (+29,7 pontos) | 87,2 | 70% | `█████████████████░░░` |
+| F1 Capacidade Estatal | 7,0% | 84,4 | ×1,05 — melhorando (+28,0 pontos) | 88,6 | 85% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 24,9 | ×1,00 — estável (-1,8 pontos) | 24,9 | 100% | `█████░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 97,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 97,8 | 85% | `████████████████████` |
 | H Liberdades e direitos | 12,0% | 20,7 | ×1,00 — estável (-4,1 pontos) | 20,7 | 90% | `████░░░░░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 73,72 | 2024 | Derivado (substituição) | 79,1 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 69,12 | 2025 | Derivado (método) | 71,1 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 95,72 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

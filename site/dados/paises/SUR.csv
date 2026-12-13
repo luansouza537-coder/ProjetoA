@@ -39,6 +39,7 @@ SUR,Suriname,eletricidade,Acesso a eletricidade,99.0,2024,medido,Banco Mundial W
 SUR,Suriname,movel,Telemóveis,142.1226,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 SUR,Suriname,internet,Utilizadores de internet,87.4,2023,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 SUR,Suriname,produtividade,Crescimento da produtividade,0.7771,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+SUR,Suriname,pefa,Qualidade das estatísticas oficiais (Banco Mundial),58.625,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 SUR,Suriname,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),58.9109,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 SUR,Suriname,wgi_pv,Estabilidade política,66.0194,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 SUR,Suriname,wgi_rq,Qualidade das regras para empresas,20.098,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -76,3 +77,14 @@ SUR,Suriname,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),25.438,20
 SUR,Suriname,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),18.7524,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 SUR,Suriname,mulheres_parlamento,Mulheres no parlamento (% dos lugares),31.3725,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 SUR,Suriname,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.0611,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+SUR,Suriname,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),32.0837,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+SUR,Suriname,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),45.546,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+SUR,Suriname,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),7.8099,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+SUR,Suriname,massa_monetaria,Massa monetária (M2) (% do PIB),65.4079,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+SUR,Suriname,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",9.5927,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+SUR,Suriname,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),1.3808,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+SUR,Suriname,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),10.373,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+SUR,Suriname,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),30.1,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+SUR,Suriname,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",15.6702,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+SUR,Suriname,stress_hidrico,Água doce retirada face à disponível (%),3.9506,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+SUR,Suriname,renovaveis,Energia renovável (% do consumo final),14.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -1,12 +1,12 @@
-# Tonga — Análise de país (método v7.5)
+# Tonga — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 70,7/100 · Fit share: 73% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Moderado · Score: 70,7/100 · Fit share: 73% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 58,7 · máximo 76,4 (informativos)
+- Limites extremos: mínimo 59,1 · máximo 75,8 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 86,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 86,4 | 85% | `█████████████████░░░` |
 | D Setor Externo | 16,0% | 68,5 | ×1,05 — melhorando (+11,5 pontos) | 71,9 | 83% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 79,3 | ×1,05 — melhorando (+8,8 pontos) | 83,3 | 77% | `█████████████████░░░` |
-| F1 Capacidade Estatal | 7,0% | 63,0 | ×0,95 — deteriorando (-26,9 pontos) | 59,9 | 60% | `████████████░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 66,0 | ×0,95 — deteriorando (-26,9 pontos) | 62,7 | 75% | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 66,4 | ×1,00 — estável (+0,4 pontos) | 66,4 | 90% | `█████████████░░░░░░░` |
 | G Demografia e Migração | 10,0% | 57,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 57,6 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 49,9 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 49,9 | 90% | `██████████░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 63,20 | 2024 | Derivado (substituição) | 44,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 45,59 | 2025 | Derivado (método) | 28,3 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 98,86 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

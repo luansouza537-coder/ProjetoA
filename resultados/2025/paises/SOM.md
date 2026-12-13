@@ -1,11 +1,11 @@
-# Somalia, Fed. Rep. — Análise de país (método v7.5)
+# Somalia, Fed. Rep. — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 31,4/100 · Fit share: 58% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v7.6 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 32,8/100 · Fit share: 60% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 31,4. Cenário pessimista: 21,4. Cenário optimista: 56,6.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 32,8. Cenário pessimista: 23,1. Cenário optimista: 55,5.
 
 ## Scores por bloco
 
@@ -13,10 +13,10 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 68,9 | ×1,05 — melhorando (+50,7 pontos) | 72,4 | 75% | `██████████████░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 70,0 | ×1,00 — série de 5 anos em 3/9 indicadores — ×1,00 declarado | 67,6 | 44% ⚠ Parcial | `██████████████░░░░░░` |
-| C Fiscal | 13,0% | 0,0 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 0,0 | 30% ⚠ Parcial | `░░░░░░░░░░░░░░░░░░░░` |
+| C Fiscal | 13,0% | 30,2 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 30,2 | 43% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 51,1 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 51,1 | 48% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 22,8 | ×1,00 — série de 5 anos em 9/22 indicadores — ×1,00 declarado | 22,8 | 74% | `█████░░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 7,2 | ×1,05 — melhorando (+6,8 pontos) | 7,6 | 60% | `██░░░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 8,3 | ×1,05 — melhorando (+6,6 pontos) | 8,7 | 75% | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 5,7 | ×1,00 — estável (+4,4 pontos) | 5,7 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -73,7 +73,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 |---|---|---|---|---|---|---|
 | Saldo primário do governo geral (% PIB) | — | — | Excluído | — | 22% | Sem dados |
 | Receita (% PIB) | 7,04 | 2025 | Observado | 0,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
-| Juros (% receita) | — | — | Excluído | — | 13% | Sem dados |
+| Juros (% receita) | 0,64 | 2024 | Derivado (substituição) | 100,0 | 13% | Banco Mundial WDI (GC.XPN.INTP.RV.ZS); Juros pagos pelo governo central em % da receita (Banco Mundial), por falta do dado do FMI para as administrações públicas |
 | Dívida pública (% PIB) | — | — | Excluído | — | 20% | Sem dados |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
@@ -128,7 +128,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 51,71 | 2024 | Derivado (substituição) | 5,7 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 1,96 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 75,29 | 2024 | Observado | 72,3 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

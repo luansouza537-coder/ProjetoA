@@ -1,12 +1,12 @@
-# Singapore — Análise de país (método v7.5)
+# Singapore — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P3 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Intermédio (1 veto macro) · Score: 69,1/100 · Fit share: 68% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.6 · Classificação: Intermédio (1 veto macro) · Score: 70,2/100 · Fit share: 70% · Vetos: 1 macro + 0 existencial · Incerteza: ±15 · Confiança: Alta**
 
-- Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 51,9 · máximo 77,0 (informativos)
+- Classe central: Intermédio; faixa Intermédio a Intermédio — teto Moderado (liberdades: H < 25)
+- Limites extremos: mínimo 54,8 · máximo 77,0 (informativos)
 
 ## Scores por bloco
 
@@ -14,10 +14,10 @@ Ano de referência: 2025 · Perfis: P3 · Grupo de dívida: emergente
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 100,0 | ×1,05 — melhorando (+73,3 pontos) | 100,0 | 95% | `████████████████████` |
 | B Preços, Moeda e Financeiro | 10,0% | 98,8 | ×1,00 — série de 5 anos em 4/9 indicadores — ×1,00 declarado | 98,8 | 56% | `████████████████████` |
-| C Fiscal | 13,0% | 38,7 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 38,7 | 56% | `████████░░░░░░░░░░░░` |
+| C Fiscal | 13,0% | 51,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 51,4 | 70% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 70,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 70,6 | 55% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 96,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,3 | 82% | `███████████████████░` |
-| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 70% | `████████████████████` |
+| F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
 | F2 Governação e Estado de direito | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 100% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,05 — melhorando (+21,8 pontos) | 18,5 | 85% | `████░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 20,8 | ×1,00 — estável (+0,6 pontos) | 20,8 | 90% | `████░░░░░░░░░░░░░░░░` |
@@ -72,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 |---|---|---|---|---|---|---|
 | Saldo primário do governo geral (% PIB) | — | — | Excluído | — | 22% | Sem dados |
 | Receita (% PIB) | 19,68 | 2025 | Observado | 46,8 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
-| Juros (% receita) | — | — | Excluído | — | 13% | Sem dados |
+| Juros (% receita) | 0,47 | 2024 | Derivado (substituição) | 100,0 | 13% | Banco Mundial WDI (GC.XPN.INTP.RV.ZS); Juros pagos pelo governo central em % da receita (Banco Mundial), por falta do dado do FMI para as administrações públicas |
 | Dívida pública (% PIB) | 165,70 | 2025 | Observado | 0,0 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Não aplicável | — | 10% | Não aplicável pelo perfil |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 88,32 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 100,00 | 2025 | Derivado (método) | 100,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

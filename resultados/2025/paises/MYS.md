@@ -1,12 +1,12 @@
-# Malaysia — Análise de país (método v7.5)
+# Malaysia — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 69,5/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Moderado · Score: 70,1/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 59,2 · máximo 74,4 (informativos)
+- Limites extremos: mínimo 60,5 · máximo 74,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 44,6 | ×1,05 — melhorando (+5,6 pontos) | 46,9 | 94% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 75,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 75,8 | 69% | `███████████████░░░░░` |
 | E Trabalho e Social | 16,0% | 75,6 | ×1,00 — estável (+1,8 pontos) | 75,6 | 80% | `███████████████░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 97,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 97,2 | 70% | `███████████████████░` |
+| F1 Capacidade Estatal | 7,0% | 98,6 | ×1,05 — melhorando (+44,8 pontos) | 100,0 | 85% | `████████████████████` |
 | F2 Governação e Estado de direito | 7,0% | 63,8 | ×1,00 — estável (+2,3 pontos) | 63,8 | 100% | `█████████████░░░░░░░` |
 | G Demografia e Migração | 10,0% | 67,5 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 67,5 | 85% | `█████████████░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 29,9 | ×1,05 — melhorando (+8,9 pontos) | 31,4 | 90% | `██████░░░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 84,99 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 80,39 | 2025 | Derivado (método) | 91,6 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 97,94 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

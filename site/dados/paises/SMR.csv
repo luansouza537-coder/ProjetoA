@@ -58,3 +58,7 @@ SMR,São Marinho,despesa_saude,Despesa total em saúde (% do PIB),6.6083,2023,co
 SMR,São Marinho,despesa_educacao,Despesa pública em educação (% do PIB),2.8975,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 SMR,São Marinho,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),35.7876,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 SMR,São Marinho,mulheres_parlamento,Mulheres no parlamento (% dos lugares),35.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+SMR,São Marinho,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),3.0685,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+SMR,São Marinho,poupanca,Poupança nacional (% do PIB),38.577,2023,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+SMR,São Marinho,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2020,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+SMR,São Marinho,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",12.7361,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),

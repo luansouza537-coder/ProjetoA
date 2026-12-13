@@ -1,12 +1,12 @@
-# Mongolia — Análise de país (método v7.5)
+# Mongolia — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 67,1/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Moderado · Score: 68,1/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 58,4 · máximo 71,8 (informativos)
+- Limites extremos: mínimo 59,5 · máximo 71,8 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 78,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,7 | 83% | `████████████████░░░░` |
 | D Setor Externo | 16,0% | 37,5 | ×0,95 — deteriorando (-18,8 pontos) | 35,7 | 100% | `███████░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 78,0 | ×1,00 — estável (+4,5 pontos) | 78,0 | 85% | `████████████████░░░░` |
-| F1 Capacidade Estatal | 7,0% | 66,0 | ×1,05 — melhorando (+28,9 pontos) | 69,3 | 70% | `██████████████░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 79,9 | ×1,05 — melhorando (+26,1 pontos) | 83,9 | 85% | `█████████████████░░░` |
 | F2 Governação e Estado de direito | 7,0% | 38,2 | ×1,00 — estável (+1,4 pontos) | 38,2 | 100% | `████████░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
 | H Liberdades e direitos | 12,0% | 66,3 | ×0,95 — deteriorando (-11,8 pontos) | 63,0 | 90% | `█████████████░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 83,73 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 39,22 | 2025 | Derivado (método) | 16,8 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 86,09 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

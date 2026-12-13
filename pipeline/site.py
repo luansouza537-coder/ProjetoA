@@ -96,6 +96,7 @@ INDIC = {
     "suicidio": ("Taxa de suicídio", "{v} por 100 mil", 1),
     "casamento_infantil": ("Casamento antes dos 18 anos", "{v}% das mulheres", 0),
     "wgi_ge": ("Eficácia do governo", "melhor do que {v}% dos países", 0),
+    "pefa": ("Qualidade das estatísticas oficiais (Banco Mundial)", "{v} em 100", 0),
     "agua": ("Acesso a água potável", "{v}% da população", 0),
     "saneamento": ("Acesso a saneamento", "{v}% da população", 0),
     "eletricidade": ("Acesso a eletricidade", "{v}% da população", 0),
@@ -823,7 +824,7 @@ def outros_html(entrada: dict | None, med_reg_outros: dict | None = None, regiao
         linhas.append(f'<tr><th scope="row">{html.escape(spec["nome"])}</th>'
                       f'<td class="num"><strong>{_n(o["valor"], c)}</strong> <span class="menor">{html.escape(spec["unidade"])}'
                       f'</span></td><td class="num">{_n(med.get(ind), c)}</td><td class="num menor">{o["ano"]}</td></tr>')
-    return ('<h2>Outros dados</h2><p class="menor">Informação de contexto do Banco Mundial. <strong>Não conta para a '
+    return ('<h2>Outros dados</h2><p class="menor">Informação de contexto do Banco Mundial e do FMI. <strong>Não conta para a '
             f'nota.</strong> Mediana: valor do meio entre os países da mesma região ({html.escape(regiao)}).</p>'
             '<div class="tabela"><table class="cmp"><thead><tr><th>Indicador</th><th class="num">Valor</th>'
             '<th class="num">Mediana da região</th><th class="num">Ano</th></tr></thead><tbody>'
@@ -985,6 +986,11 @@ não passa de Moderado, por mais rico que seja.</li>
 o país não passa de Moderado: sem ver as áreas que faltam (bancos, dívida externa, emprego…) não se pode concluir que
 é sólido. Além disso, uma área com menos de metade dos seus dados é puxada para 50, em proporção ao que falta — mas
 só para baixo: uma área má com poucos dados nunca melhora. Estes países aparecem com a etiqueta «dados limitados».</li>
+<li><strong>Qualidade das estatísticas.</strong> A capacidade do Estado inclui a nota do Banco Mundial à qualidade
+do sistema estatístico do país (0 a 100): se os números oficiais são publicados, completos e comparáveis. Um país que
+mede mal o que faz é mais difícil de governar — e de avaliar.</li>
+<li><strong>Fonte de recurso para os juros da dívida.</strong> Quando o FMI não tem o peso dos juros na receita do
+Estado, usamos o do governo central publicado pelo Banco Mundial, marcado como «substituição».</li>
 <li><strong>Pressão sobre a moeda.</strong> Medimos se a moeda está a cair e as reservas a esvaziar mais do que é
 normal no próprio país. Acima de 2 desvios do normal, é um alerta grave.</li>
 <li><strong>Dívida em moeda estrangeira pesa mais.</strong> Quando mais de 60% da dívida do Estado é externa

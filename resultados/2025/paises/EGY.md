@@ -1,12 +1,12 @@
-# Egypt, Arab Rep. — Análise de país (método v7.5)
+# Egypt, Arab Rep. — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Intermédio · Score: 44,0/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Intermédio · Score: 45,2/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
-- Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 39,1 · máximo 52,1 (informativos)
+- Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
+- Limites extremos: mínimo 40,1 · máximo 52,0 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 30,1 | ×0,95 — deteriorando (-7,0 pontos) | 28,6 | 94% | `██████░░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 44,1 | ×0,95 — deteriorando (-14,8 pontos) | 41,9 | 100% | `████████░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 61,9 | ×1,00 — estável (+4,9 pontos) | 61,9 | 87% | `████████████░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 70,9 | ×1,05 — melhorando (+21,2 pontos) | 74,4 | 60% | `███████████████░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 83,8 | ×1,05 — melhorando (+19,0 pontos) | 88,0 | 75% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 1,9 | ×1,00 — estável (-0,9 pontos) | 1,9 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 90,3 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,3 | 85% | `██████████████████░░` |
 | H Liberdades e direitos | 12,0% | 1,5 | ×1,00 — estável (+2,2 pontos) | 1,5 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 78,14 | 2024 | Derivado (substituição) | 93,8 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 43,63 | 2025 | Derivado (método) | 24,8 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 97,30 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

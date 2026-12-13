@@ -23,3 +23,5 @@ IMN,Ilha de Man,informalidade,Emprego precário (por conta própria ou familiar)
 IMN,Ilha de Man,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 IMN,Ilha de Man,populacao,População (milhões de habitantes),0.0841,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 IMN,Ilha de Man,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),7.5761,2023,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+IMN,Ilha de Man,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2019,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+IMN,Ilha de Man,renovaveis,Energia renovável (% do consumo final),2.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

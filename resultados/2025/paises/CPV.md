@@ -1,12 +1,12 @@
-# Cabo Verde — Análise de país (método v7.5)
+# Cabo Verde — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Forte · Score: 76,0/100 · Fit share: 73% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Forte · Score: 75,7/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 61,6 · máximo 80,6 (informativos)
+- Limites extremos: mínimo 62,0 · máximo 79,9 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 71,8 | ×1,05 — melhorando (+31,9 pontos) | 75,4 | 85% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 71,5 | ×1,05 — melhorando (+28,6 pontos) | 75,1 | 91% | `███████████████░░░░░` |
 | E Trabalho e Social | 16,0% | 56,5 | ×1,00 — estável (+2,6 pontos) | 56,5 | 74% | `███████████░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 84,0 | ×1,05 — melhorando (+29,8 pontos) | 88,2 | 70% | `██████████████████░░` |
+| F1 Capacidade Estatal | 7,0% | 77,5 | ×1,05 — melhorando (+26,6 pontos) | 81,4 | 85% | `████████████████░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 68,3 | ×1,00 — estável (+1,2 pontos) | 68,3 | 100% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 69,3 | ×0,95 — deteriorando (-12,9 pontos) | 65,9 | 85% | `█████████████░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 93,8 | ×1,00 — estável (-0,4 pontos) | 93,8 | 90% | `███████████████████░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 59,87 | 2024 | Derivado (substituição) | 32,9 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 69,61 | 2025 | Derivado (método) | 72,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 92,28 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

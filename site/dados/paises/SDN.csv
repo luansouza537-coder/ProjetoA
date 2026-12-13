@@ -39,6 +39,7 @@ SDN,Sudão,eletricidade,Acesso a eletricidade,66.0,2024,medido,Banco Mundial WDI
 SDN,Sudão,movel,Telemóveis,70.2084,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 SDN,Sudão,internet,Utilizadores de internet,18.6,2017,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 SDN,Sudão,produtividade,Crescimento da produtividade,-5.6849,2022,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+SDN,Sudão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),42.0962,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 SDN,Sudão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),2.4752,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 SDN,Sudão,wgi_pv,Estabilidade política,2.9126,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 SDN,Sudão,wgi_rq,Qualidade das regras para empresas,2.9412,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -74,3 +75,12 @@ SDN,Sudão,despesa_militar,Despesa militar (% do PIB),0.9254,2021,contexto (não
 SDN,Sudão,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),12.0,2022,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 SDN,Sudão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.0604,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 SDN,Sudão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.4335,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+SDN,Sudão,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),8.5829,2022,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+SDN,Sudão,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),70.6365,2022,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+SDN,Sudão,massa_monetaria,Massa monetária (M2) (% do PIB),31.8835,2020,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+SDN,Sudão,poupanca,Poupança nacional (% do PIB),0.4852,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+SDN,Sudão,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",12.7502,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+SDN,Sudão,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),3.4678,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+SDN,Sudão,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",37.6124,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+SDN,Sudão,stress_hidrico,Água doce retirada face à disponível (%),118.6564,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+SDN,Sudão,renovaveis,Energia renovável (% do consumo final),61.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

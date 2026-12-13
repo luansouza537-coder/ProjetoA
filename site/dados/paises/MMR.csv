@@ -38,6 +38,7 @@ MMR,Mianmar (Birmânia),eletricidade,Acesso a eletricidade,80.4,2024,medido,Banc
 MMR,Mianmar (Birmânia),movel,Telemóveis,114.329,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 MMR,Mianmar (Birmânia),internet,Utilizadores de internet,45.4477,2020,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 MMR,Mianmar (Birmânia),produtividade,Crescimento da produtividade,-2.6918,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+MMR,Mianmar (Birmânia),pefa,Qualidade das estatísticas oficiais (Banco Mundial),64.5212,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 MMR,Mianmar (Birmânia),wgi_va,Voz dos cidadãos e eleições (Banco Mundial),1.4851,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 MMR,Mianmar (Birmânia),wgi_pv,Estabilidade política,2.4272,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 MMR,Mianmar (Birmânia),wgi_rq,Qualidade das regras para empresas,6.3725,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -78,3 +79,15 @@ MMR,Mianmar (Birmânia),desemprego_jovem,Desemprego dos jovens (15–24 anos) (%
 MMR,Mianmar (Birmânia),banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),2.8697,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 MMR,Mianmar (Birmânia),mulheres_parlamento,Mulheres no parlamento (% dos lugares),15.2941,2021,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 MMR,Mianmar (Birmânia),co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.5755,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+MMR,Mianmar (Birmânia),divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),27.1936,2020,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+MMR,Mianmar (Birmânia),liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),16.7645,2020,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+MMR,Mianmar (Birmânia),spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),9.0,2020,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+MMR,Mianmar (Birmânia),massa_monetaria,Massa monetária (M2) (% do PIB),69.2046,2020,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+MMR,Mianmar (Birmânia),rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",8.6785,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+MMR,Mianmar (Birmânia),ajuda_externa,Ajuda externa recebida (% do rendimento nacional),1.7528,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+MMR,Mianmar (Birmânia),alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),5.1999,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+MMR,Mianmar (Birmânia),conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),47.791,2021,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+MMR,Mianmar (Birmânia),pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),89.4679,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+MMR,Mianmar (Birmânia),poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",35.0665,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+MMR,Mianmar (Birmânia),stress_hidrico,Água doce retirada face à disponível (%),5.8015,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+MMR,Mianmar (Birmânia),renovaveis,Energia renovável (% do consumo final),62.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -35,6 +35,7 @@ OMN,Omã,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI 
 OMN,Omã,movel,Telemóveis,120.6111,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 OMN,Omã,internet,Utilizadores de internet,95.2517,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 OMN,Omã,produtividade,Crescimento da produtividade,-2.1644,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+OMN,Omã,pefa,Qualidade das estatísticas oficiais (Banco Mundial),59.2208,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 OMN,Omã,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),23.2673,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 OMN,Omã,wgi_pv,Estabilidade política,65.534,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 OMN,Omã,wgi_rq,Qualidade das regras para empresas,79.4118,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -73,3 +74,15 @@ OMN,Omã,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),13.885,2025,c
 OMN,Omã,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),11.0648,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 OMN,Omã,mulheres_parlamento,Mulheres no parlamento (% dos lugares),0.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 OMN,Omã,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),18.652,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+OMN,Omã,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),79.322,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+OMN,Omã,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),4.9755,2024,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+OMN,Omã,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),1.3463,2021,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+OMN,Omã,poupanca,Poupança nacional (% do PIB),27.7178,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+OMN,Omã,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",29.2116,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+OMN,Omã,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),5.0054,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+OMN,Omã,bolsa,Valor das empresas cotadas em bolsa (% do PIB),37.684,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+OMN,Omã,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),69.5362,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+OMN,Omã,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),40.6138,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+OMN,Omã,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",46.8558,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+OMN,Omã,stress_hidrico,Água doce retirada face à disponível (%),116.7143,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+OMN,Omã,renovaveis,Energia renovável (% do consumo final),0.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

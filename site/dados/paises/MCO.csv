@@ -40,3 +40,5 @@ MCO,Mónaco,despesa_saude,Despesa total em saúde (% do PIB),3.1196,2023,context
 MCO,Mónaco,despesa_educacao,Despesa pública em educação (% do PIB),1.7322,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 MCO,Mónaco,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),55.6781,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 MCO,Mónaco,mulheres_parlamento,Mulheres no parlamento (% dos lugares),45.8333,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+MCO,Mónaco,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+MCO,Mónaco,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",11.378,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),

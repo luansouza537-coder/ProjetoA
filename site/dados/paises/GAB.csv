@@ -42,6 +42,7 @@ GAB,Gabão,eletricidade,Acesso a eletricidade,95.1,2024,medido,Banco Mundial WDI
 GAB,Gabão,movel,Telemóveis,125.3371,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 GAB,Gabão,internet,Utilizadores de internet,68.7209,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 GAB,Gabão,produtividade,Crescimento da produtividade,0.5326,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+GAB,Gabão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),45.4821,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 GAB,Gabão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),30.198,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 GAB,Gabão,wgi_pv,Estabilidade política,48.5437,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 GAB,Gabão,wgi_rq,Qualidade das regras para empresas,25.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -78,3 +79,14 @@ GAB,Gabão,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),36.281,2025
 GAB,Gabão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),4.6941,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 GAB,Gabão,mulheres_parlamento,Mulheres no parlamento (% dos lugares),21.5827,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 GAB,Gabão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.0475,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+GAB,Gabão,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),26.1097,2019,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+GAB,Gabão,massa_monetaria,Massa monetária (M2) (% do PIB),22.9276,2019,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+GAB,Gabão,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",18.4933,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+GAB,Gabão,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),0.2984,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+GAB,Gabão,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),1.7731,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+GAB,Gabão,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),68.1813,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+GAB,Gabão,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),30.6776,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+GAB,Gabão,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),14.4,2020,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+GAB,Gabão,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",31.3216,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+GAB,Gabão,stress_hidrico,Água doce retirada face à disponível (%),0.5022,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+GAB,Gabão,renovaveis,Energia renovável (% do consumo final),91.3,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -1,7 +1,7 @@
 # v7.3 — dois indicadores do método que nenhum país tinha passam a ter dados. Ver docs/alteracoes_v7.3.md.
 herda: v7.2.yaml
 versao: "7.3"
-ignorar_dados: []
+ignorar_dados: [pefa]   # acrescentado na v7.6
 
 blocos:
   E:

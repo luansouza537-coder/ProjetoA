@@ -13,6 +13,7 @@ SGP,Singapura,npl,Crédito malparado,1.3064,2019,medido,Banco Mundial WDI (FB.AS
 SGP,Singapura,credit_gap,Crédito acima da tendência (credit gap),3.4657,2020,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SGP,Singapura,capital_bancario,capital_bancario,8.24,2019,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 SGP,Singapura,receita,Receita do Estado,19.6839,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+SGP,Singapura,juros_receita,Juros da dívida pública,0.4738,2024,substituto (indicador parecido),Banco Mundial WDI (GC.XPN.INTP.RV.ZS),"Juros pagos pelo governo central em % da receita (Banco Mundial), por falta do dado do FMI para as administrações públicas"
 SGP,Singapura,divida_publica,Dívida pública,165.7,2025,medido,FMI WEO (GGXWDG_NGDP),
 SGP,Singapura,balanca_comercial,Exportações menos importações,35.3969,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
 SGP,Singapura,conta_corrente,Saldo com o exterior,16.7,2025,medido,FMI WEO (BCA_NGDPD),
@@ -35,6 +36,7 @@ SGP,Singapura,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial
 SGP,Singapura,movel,Telemóveis,170.7826,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 SGP,Singapura,internet,Utilizadores de internet,94.3776,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 SGP,Singapura,produtividade,Crescimento da produtividade,3.1378,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+SGP,Singapura,pefa,Qualidade das estatísticas oficiais (Banco Mundial),88.3187,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 SGP,Singapura,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),45.5446,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 SGP,Singapura,wgi_pv,Estabilidade política,94.6602,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 SGP,Singapura,wgi_rq,Qualidade das regras para empresas,100.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -74,3 +76,15 @@ SGP,Singapura,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),6.781,20
 SGP,Singapura,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),27.8137,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 SGP,Singapura,mulheres_parlamento,Mulheres no parlamento (% dos lugares),32.3232,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 SGP,Singapura,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),9.7514,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+SGP,Singapura,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),167.0359,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+SGP,Singapura,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),5.1283,2021,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+SGP,Singapura,massa_monetaria,Massa monetária (M2) (% do PIB),147.7462,2020,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+SGP,Singapura,poupanca,Poupança nacional (% do PIB),39.9756,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+SGP,Singapura,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0002,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+SGP,Singapura,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),59.4298,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+SGP,Singapura,bolsa,Valor das empresas cotadas em bolsa (% do PIB),136.509,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+SGP,Singapura,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),97.9718,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+SGP,Singapura,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),3.37,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+SGP,Singapura,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",15.1427,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+SGP,Singapura,stress_hidrico,Água doce retirada face à disponível (%),33.2552,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+SGP,Singapura,renovaveis,Energia renovável (% do consumo final),1.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

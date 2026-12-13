@@ -1,12 +1,12 @@
-# Haiti — Análise de país (método v7.5)
+# Haiti — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Crítico (2+ vetos) · Score: 42,6/100 · Fit share: 74% · Vetos: 1 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.6 · Classificação: Crítico (2+ vetos) · Score: 42,2/100 · Fit share: 75% · Vetos: 1 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 34,9 · máximo 52,9 (informativos)
+- Limites extremos: mínimo 34,9 · máximo 51,8 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 64,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 64,7 | 85% | `█████████████░░░░░░░` |
 | D Setor Externo | 16,0% | 81,4 | ×1,00 — estável (+3,1 pontos) | 81,4 | 83% | `████████████████░░░░` |
 | E Trabalho e Social | 16,0% | 26,9 | ×1,00 — estável (-0,2 pontos) | 26,9 | 76% | `█████░░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 8,7 | ×1,00 — estável (-0,1 pontos) | 8,7 | 70% | `██░░░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 8,7 | ×1,00 — estável (-0,1 pontos) | 8,7 | 85% | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 94,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,9 | 85% | `███████████████████░` |
 | H Liberdades e direitos | 12,0% | 20,4 | ×1,00 — estável (-4,4 pontos) | 20,4 | 90% | `████░░░░░░░░░░░░░░░░` |
@@ -129,7 +129,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 38,74 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 0,49 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 73,32 | 2024 | Observado | 66,6 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

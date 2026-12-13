@@ -64,6 +64,7 @@ def test_montagem_escolhe_ano_e_tipo():
     finais = {ind: series_do_indicador(spec, brutos, {"XXX"}) for ind, spec in FONTES["indicadores"].items()}
     meta = {"iso3": "XXX", "nome": "Teste", "regiao": "R", "rendimento": "UMC", "emprestimo": "IBD"}
     e = montar_pais(meta, 2025, finais, FONTES, {})
+    e["dados"].pop("pefa", None)                                     # ignorado pela v6.7 (montar_ano)
     assert e["dados"]["fbkf"]["ano"] == 2025 and e["dados"]["fbkf"]["valor_5a"] == 10.0
     assert e["dados"]["divida_publica"]["tipo"] == "observado"
     e26 = montar_pais(meta, 2026, finais, FONTES, {})
@@ -81,6 +82,7 @@ def test_eventos_declarados_desbloqueiam():
     meta = {"iso3": "XXX", "nome": "Teste", "regiao": "R", "rendimento": "LIC", "emprestimo": "IDX"}
     ev = {"XXX": {2025: {"conflito": "nenhum", "default": "nenhum"}}}
     e = montar_pais(meta, 2025, finais, FONTES, ev)
+    e["dados"].pop("pefa", None)                                     # ignorado pela v6.7 (montar_ano)
     assert e["acesso_mercado"] is False
     r = analisar(e, CFG)
     assert "eventos de veto" not in r["motivo_condicional"]
@@ -363,7 +365,7 @@ def test_v73_suicidio_entra_com_dado_de_quatro_anos():
 def test_versoes_antigas_ignoram_a_pobreza_multidimensional():
     for v in ("v6.7", "v6.9", "v7.0", "v7.1", "v7.2"):
         assert "pobreza_multidim" in carregar_config(RAIZ / "config" / f"{v}.yaml")["ignorar_dados"], v
-    assert carregar_config(RAIZ / "config" / "v7.3.yaml")["ignorar_dados"] == []
+    assert carregar_config(RAIZ / "config" / "v7.6.yaml")["ignorar_dados"] == []
 
 
 def test_outros_dados_nao_entram_na_nota():
@@ -375,3 +377,28 @@ def test_outros_dados_nao_entram_na_nota():
     assert o["carga_fiscal"]["valor"] == 22.3 and o["carga_fiscal"]["ano"] == 2024     # não usa o ano seguinte
     assert outros_dados("PRT", 2040, finais, fontes) == {}                              # demasiado antigo
     assert any(s["codigo"] == "GC.TAX.TOTL.GD.ZS" for s in series_necessarias({"indicadores": {}, **fontes}))
+
+
+def test_v76_alternativa_dos_juros_so_quando_falta_o_fmi():
+    from pipeline.montar import CHAVE_ALTERNATIVAS
+    meta = {"iso3": "XXX", "nome": "Teste", "regiao": "R", "rendimento": "UMC", "emprestimo": "IBD"}
+    finais = {ind: {} for ind in FONTES["indicadores"]}
+    finais[CHAVE_ALTERNATIVAS] = {"juros_receita": {"XXX": {2024: 7.0}}}
+    sem = montar_pais(meta, 2025, finais, FONTES, {})                      # versões antigas: não usam a alternativa
+    assert "juros_receita" not in sem["dados"]
+    e = montar_pais(meta, 2025, finais, FONTES, {}, {"juros_receita"})
+    assert e["dados"]["juros_receita"]["valor"] == 7.0 and e["dados"]["juros_receita"]["tipo"] == "substituicao"
+    assert "GC.XPN.INTP.RV.ZS" in e["dados"]["juros_receita"]["fonte"]
+    finais["juros_receita"] = {"XXX": {2023: 12.0}}                       # FMI só 1 ano mais antigo: fica o FMI
+    e = montar_pais(meta, 2025, finais, FONTES, {}, {"juros_receita"})
+    assert e["dados"]["juros_receita"]["valor"] == 12.0
+    finais["juros_receita"] = {"XXX": {2021: 12.0}}                       # FMI 3 anos mais antigo: usa o BM
+    e = montar_pais(meta, 2025, finais, FONTES, {}, {"juros_receita"})
+    assert e["dados"]["juros_receita"]["valor"] == 7.0
+
+
+def test_v76_versoes_antigas_ignoram_o_spi():
+    for v in ["v6.7", "v6.9", "v7.0", "v7.1", "v7.2", "v7.3", "v7.4", "v7.5"]:
+        assert "pefa" in carregar_config(RAIZ / "config" / f"{v}.yaml")["ignorar_dados"], v
+    c = carregar_config(RAIZ / "config" / "v7.6.yaml")
+    assert "pefa" not in c["ignorar_dados"] and c["usar_alternativas"] == ["juros_receita"]

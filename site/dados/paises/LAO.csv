@@ -40,6 +40,7 @@ LAO,Laos,eletricidade,Acesso a eletricidade,96.5,2024,medido,Banco Mundial WDI (
 LAO,Laos,movel,Telemóveis,64.7588,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 LAO,Laos,internet,Utilizadores de internet,65.5927,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 LAO,Laos,produtividade,Crescimento da produtividade,2.5027,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+LAO,Laos,pefa,Qualidade das estatísticas oficiais (Banco Mundial),60.8413,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 LAO,Laos,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),7.9208,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 LAO,Laos,wgi_pv,Estabilidade política,64.0777,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 LAO,Laos,wgi_rq,Qualidade das regras para empresas,26.9608,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -76,3 +77,14 @@ LAO,Laos,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),2.384,2025,co
 LAO,Laos,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),2.7202,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 LAO,Laos,mulheres_parlamento,Mulheres no parlamento (% dos lugares),21.9512,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 LAO,Laos,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.3544,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+LAO,Laos,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),54.1252,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+LAO,Laos,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",5.3828,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+LAO,Laos,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),3.5057,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+LAO,Laos,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),7.4196,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+LAO,Laos,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),37.6502,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+LAO,Laos,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),97.7173,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+LAO,Laos,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),32.8,2023,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+LAO,Laos,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),28.5,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+LAO,Laos,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",25.9763,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+LAO,Laos,stress_hidrico,Água doce retirada face à disponível (%),4.7914,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+LAO,Laos,renovaveis,Energia renovável (% do consumo final),49.2,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

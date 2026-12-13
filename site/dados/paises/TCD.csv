@@ -38,6 +38,7 @@ TCD,Chade,eletricidade,Acesso a eletricidade,13.4,2024,medido,Banco Mundial WDI 
 TCD,Chade,movel,Telemóveis,72.929,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 TCD,Chade,internet,Utilizadores de internet,12.6269,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 TCD,Chade,produtividade,Crescimento da produtividade,2.1234,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+TCD,Chade,pefa,Qualidade das estatísticas oficiais (Banco Mundial),53.5662,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 TCD,Chade,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),12.3762,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 TCD,Chade,wgi_pv,Estabilidade política,9.7087,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 TCD,Chade,wgi_rq,Qualidade das regras para empresas,12.2549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -74,3 +75,15 @@ TCD,Chade,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),1.457,2025,c
 TCD,Chade,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.0,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 TCD,Chade,mulheres_parlamento,Mulheres no parlamento (% dos lugares),33.5106,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 TCD,Chade,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.1425,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+TCD,Chade,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),8.2189,2021,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+TCD,Chade,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),15.4545,2021,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+TCD,Chade,massa_monetaria,Massa monetária (M2) (% do PIB),15.9845,2021,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+TCD,Chade,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",21.3429,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+TCD,Chade,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),6.6044,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+TCD,Chade,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),20.8984,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+TCD,Chade,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),94.4105,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+TCD,Chade,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),31.9,2022,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+TCD,Chade,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),29.5,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+TCD,Chade,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",42.9595,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+TCD,Chade,stress_hidrico,Água doce retirada face à disponível (%),4.2949,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+TCD,Chade,renovaveis,Energia renovável (% do consumo final),70.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

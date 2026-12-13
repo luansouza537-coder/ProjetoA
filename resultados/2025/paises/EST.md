@@ -1,12 +1,12 @@
-# Estonia — Análise de país (método v7.5)
+# Estonia — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Forte · Score: 81,3/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Forte · Score: 81,5/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 69,3 · máximo 83,5 (informativos)
+- Limites extremos: mínimo 70,3 · máximo 83,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 | C Fiscal | 13,0% | 90,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,8 | 94% | `██████████████████░░` |
 | D Setor Externo | 16,0% | 84,3 | ×0,95 — deteriorando (-20,6 pontos) | 80,1 | 76% | `████████████████░░░░` |
 | E Trabalho e Social | 16,0% | 87,1 | ×0,95 — deteriorando (-5,8 pontos) | 82,7 | 80% | `█████████████████░░░` |
-| F1 Capacidade Estatal | 7,0% | 98,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 98,7 | 70% | `████████████████████` |
+| F1 Capacidade Estatal | 7,0% | 98,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 98,7 | 85% | `████████████████████` |
 | F2 Governação e Estado de direito | 7,0% | 96,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,7 | 100% | `███████████████████░` |
 | G Demografia e Migração | 10,0% | 12,0 | ×0,95 — deteriorando (-32,3 pontos) | 11,4 | 85% | `██░░░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 90% | `████████████████████` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 88,79 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 90,69 | 2025 | Derivado (método) | 100,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 100,00 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

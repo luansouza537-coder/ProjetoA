@@ -1,12 +1,12 @@
-# Guyana — Análise de país (método v7.5)
+# Guyana — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Intermédio (1 veto macro) · Score: 63,2/100 · Fit share: 74% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Intermédio (1 veto macro) · Score: 63,0/100 · Fit share: 75% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio
-- Limites extremos: mínimo 52,2 · máximo 70,5 (informativos)
+- Limites extremos: mínimo 52,3 · máximo 69,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 51,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 51,9 | 75% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 74,1 | ×1,05 — melhorando (+17,9 pontos) | 77,8 | 87% | `████████████████░░░░` |
 | E Trabalho e Social | 16,0% | 42,8 | ×1,00 — estável (-2,5 pontos) | 42,8 | 84% | `█████████░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 69,3 | ×1,05 — melhorando (+22,6 pontos) | 72,8 | 70% | `███████████████░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 64,3 | ×1,05 — melhorando (+21,1 pontos) | 67,5 | 85% | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 25,0 | ×1,00 — estável (+1,6 pontos) | 25,0 | 100% | `█████░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 98,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 98,7 | 85% | `████████████████████` |
 | H Liberdades e direitos | 12,0% | 56,7 | ×0,95 — deteriorando (-5,7 pontos) | 53,9 | 90% | `███████████░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 54,06 | 2024 | Derivado (substituição) | 13,5 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 53,92 | 2025 | Derivado (método) | 43,5 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 95,64 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

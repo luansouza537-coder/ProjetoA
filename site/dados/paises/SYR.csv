@@ -35,6 +35,7 @@ SYR,Síria,eletricidade,Acesso a eletricidade,89.3,2024,medido,Banco Mundial WDI
 SYR,Síria,movel,Telemóveis,71.2231,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 SYR,Síria,internet,Utilizadores de internet,33.77,2018,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 SYR,Síria,produtividade,Crescimento da produtividade,-10.1495,2022,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+SYR,Síria,pefa,Qualidade das estatísticas oficiais (Banco Mundial),32.4175,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 SYR,Síria,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),9.4059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 SYR,Síria,wgi_pv,Estabilidade política,0.9709,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 SYR,Síria,wgi_rq,Qualidade das regras para empresas,2.451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -70,3 +71,9 @@ SYR,Síria,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),33.101,2025
 SYR,Síria,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),6.8612,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 SYR,Síria,mulheres_parlamento,Mulheres no parlamento (% dos lugares),4.918,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 SYR,Síria,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.2747,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+SYR,Síria,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",6.3748,2020,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+SYR,Síria,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),31.3212,2022,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+SYR,Síria,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),20.9,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+SYR,Síria,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",32.0552,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+SYR,Síria,stress_hidrico,Água doce retirada face à disponível (%),124.3601,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+SYR,Síria,renovaveis,Energia renovável (% do consumo final),1.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

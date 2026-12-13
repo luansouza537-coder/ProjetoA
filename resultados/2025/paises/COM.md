@@ -1,12 +1,12 @@
-# Comoros — Análise de país (método v7.5)
+# Comoros — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Intermédio · Score: 50,1/100 · Fit share: 76% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Intermédio · Score: 50,0/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
-- Classe central: Intermédio; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 42,1 · máximo 59,3 (informativos)
+- Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
+- Limites extremos: mínimo 42,1 · máximo 58,2 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 66,3 | ×0,95 — deteriorando (-5,4 pontos) | 63,0 | 85% | `█████████████░░░░░░░` |
 | D Setor Externo | 16,0% | 81,0 | ×1,05 — melhorando (+5,7 pontos) | 85,0 | 91% | `█████████████████░░░` |
 | E Trabalho e Social | 16,0% | 51,7 | ×1,00 — estável (+4,8 pontos) | 51,7 | 83% | `██████████░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 36,6 | ×1,05 — melhorando (+33,7 pontos) | 38,4 | 60% | `████████░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 36,9 | ×1,05 — melhorando (+33,7 pontos) | 38,7 | 75% | `████████░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 2,0 | ×1,00 — estável (+2,0 pontos) | 2,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 8,7 | ×0,95 — deteriorando (-7,8 pontos) | 8,3 | 90% | `██░░░░░░░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 50,50 | 2024 | Derivado (substituição) | 1,7 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 10,78 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 85,05 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

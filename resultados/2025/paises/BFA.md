@@ -1,16 +1,16 @@
-# Burkina Faso — Análise de país (método v7.5)
+# Burkina Faso — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.5 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 50,0/100 · Fit share: 75% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
-- Não funcional: **Método: v7.5 · Classificação: Frágil (Estado não funcional) · Score: 50,0/100 · Fit share: 75% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+- Funcional: **Método: v7.6 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 50,9/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Média**
+- Não funcional: **Método: v7.6 · Classificação: Frágil (Estado não funcional) · Score: 50,9/100 · Fit share: 76% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 40,8 · máximo 60,2 (informativos)
+- Limites extremos: mínimo 41,8 · máximo 60,2 (informativos)
 
 ## Scores por bloco
 
@@ -21,7 +21,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | C Fiscal | 13,0% | 91,9 | ×1,05 — melhorando (+34,2 pontos) | 96,5 | 75% | `███████████████████░` |
 | D Setor Externo | 16,0% | 89,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 89,7 | 82% | `██████████████████░░` |
 | E Trabalho e Social | 16,0% | 33,2 | ×1,00 — estável (-0,4 pontos) | 33,2 | 87% | `███████░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 28,3 | ×1,00 — estável (+1,3 pontos) | 28,3 | 60% | `██████░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 44,7 | ×1,05 — melhorando (+11,5 pontos) | 47,0 | 75% | `█████████░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 6,2 | ×1,00 — estável (-2,5 pontos) | 6,2 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 12,9 | ×0,95 — deteriorando (-33,7 pontos) | 12,3 | 90% | `██░░░░░░░░░░░░░░░░░░` |
@@ -133,7 +133,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 76,37 | 2024 | Derivado (substituição) | 87,9 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 20,10 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 50,00 | 2024 | Observado | 0,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

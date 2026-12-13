@@ -1,11 +1,11 @@
-# Palau — Análise de país (método v7.5)
+# Palau — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 74,1/100 · Fit share: 51% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v7.6 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 74,1/100 · Fit share: 52% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F2, G, H)). Cenário central: 74,1. Cenário pessimista: 45,9. Cenário optimista: 85,4.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 74,1. Cenário pessimista: 46,3. Cenário optimista: 84,7.
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E
 | C Fiscal | 13,0% | 93,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 88,2 | 44% ⚠ Parcial | `██████████████████░░` |
 | D Setor Externo | 16,0% | 48,1 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 48,1 | 34% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 84,0 | ×1,00 — série de 5 anos em 7/22 indicadores — ×1,00 declarado | 84,0 | 63% | `█████████████████░░░` |
-| F1 Capacidade Estatal | 7,0% | 71,9 | ×1,00 — série de 5 anos em 4/11 indicadores — ×1,00 declarado | 69,7 | 45% ⚠ Parcial | `██████████████░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 71,3 | ×1,00 — série de 5 anos em 4/11 indicadores — ×1,00 declarado | 71,3 | 60% | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 90,6 | ×1,00 — estável (+0,5 pontos) | 90,6 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 71,6 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 71,6 | 85% | `██████████████░░░░░░` |
 | H Liberdades e direitos | 12,0% | 52,9 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 52,9 | 90% | `███████████░░░░░░░░░` |
@@ -71,7 +71,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 |---|---|---|---|---|---|---|
 | Saldo primário do governo geral (% PIB) | — | — | Excluído | — | 22% | Sem dados |
 | Receita (% PIB) | 52,76 | 2025 | Observado | 100,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
-| Juros (% receita) | — | — | Excluído | — | 13% | Sem dados |
+| Juros (% receita) | 0,60 | 2020 | Excluído | — | 13% | Fora da janela de idade (5 anos > 2) |
 | Dívida pública (% PIB) | 52,80 | 2025 | Observado | 86,0 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Não aplicável | — | 10% | Não aplicável pelo perfil |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
@@ -126,7 +126,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 60,95 | 2024 | Derivado (substituição) | 36,5 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 51,47 | 2025 | Derivado (método) | 39,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 99,53 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

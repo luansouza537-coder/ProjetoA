@@ -29,3 +29,4 @@ SXM,São Martinho (Sint Maarten),participacao_feminina,Mulheres no mercado de tr
 SXM,São Martinho (Sint Maarten),populacao,População (milhões de habitantes),0.0439,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 SXM,São Martinho (Sint Maarten),pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1.8877,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 SXM,São Martinho (Sint Maarten),despesa_educacao,Despesa pública em educação (% do PIB),3.9236,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+SXM,São Martinho (Sint Maarten),renovaveis,Energia renovável (% do consumo final),0.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

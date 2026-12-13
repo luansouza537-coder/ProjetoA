@@ -36,3 +36,6 @@ VIR,Ilhas Virgens dos EUA,pib_usd,Tamanho da economia (PIB) (mil milhões de dó
 VIR,Ilhas Virgens dos EUA,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),24.196,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 VIR,Ilhas Virgens dos EUA,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),10.0662,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 VIR,Ilhas Virgens dos EUA,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0019,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+VIR,Ilhas Virgens dos EUA,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.2054,2020,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+VIR,Ilhas Virgens dos EUA,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",6.7926,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+VIR,Ilhas Virgens dos EUA,renovaveis,Energia renovável (% do consumo final),5.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

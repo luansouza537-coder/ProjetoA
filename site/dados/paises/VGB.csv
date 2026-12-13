@@ -27,3 +27,4 @@ VGB,Ilhas Virgens Britânicas,populacao,População (milhões de habitantes),0.0
 VGB,Ilhas Virgens Britânicas,despesa_educacao,Despesa pública em educação (% do PIB),3.1728,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 VGB,Ilhas Virgens Britânicas,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),24.912,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 VGB,Ilhas Virgens Britânicas,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.3258,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+VGB,Ilhas Virgens Britânicas,renovaveis,Energia renovável (% do consumo final),1.3,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

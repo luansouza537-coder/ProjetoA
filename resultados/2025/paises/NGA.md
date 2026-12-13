@@ -1,16 +1,16 @@
-# Nigeria — Análise de país (método v7.5)
+# Nigeria — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
 Estado indeterminado — reportam-se os dois resultados (4.9):
 
-- Funcional: **Método: v7.5 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 43,9/100 · Fit share: 79% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
-- Não funcional: **Método: v7.5 · Classificação: Frágil (Estado não funcional) · Score: 43,9/100 · Fit share: 79% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+- Funcional: **Método: v7.6 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 44,4/100 · Fit share: 80% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+- Não funcional: **Método: v7.6 · Classificação: Frágil (Estado não funcional) · Score: 44,4/100 · Fit share: 80% · Vetos: 0 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 15)
-- Limites extremos: mínimo 38,1 · máximo 52,5 (informativos)
+- Limites extremos: mínimo 38,8 · máximo 52,1 (informativos)
 
 ## Scores por bloco
 
@@ -21,7 +21,7 @@ Estado indeterminado — reportam-se os dois resultados (4.9):
 | C Fiscal | 13,0% | 48,1 | ×1,05 — melhorando (+10,2 pontos) | 50,5 | 85% | `██████████░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 71,1 | ×1,00 — estável (-2,2 pontos) | 71,1 | 96% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 35,2 | ×1,05 — melhorando (+8,2 pontos) | 36,9 | 83% | `███████░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 20,5 | ×1,05 — melhorando (+8,8 pontos) | 21,5 | 70% | `████░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 31,1 | ×1,05 — melhorando (+12,8 pontos) | 32,7 | 85% | `███████░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 30,2 | ×1,00 — estável (-1,5 pontos) | 30,2 | 90% | `██████░░░░░░░░░░░░░░` |
@@ -133,7 +133,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 69,12 | 2024 | Derivado (substituição) | 63,7 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 13,24 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 82,25 | 2024 | Observado | 92,1 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

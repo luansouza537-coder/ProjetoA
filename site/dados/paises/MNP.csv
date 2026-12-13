@@ -22,3 +22,6 @@ MNP,Ilhas Marianas do Norte,participacao_feminina,Mulheres no mercado de trabalh
 MNP,Ilhas Marianas do Norte,populacao,População (milhões de habitantes),0.0435,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 MNP,Ilhas Marianas do Norte,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1.096,2022,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 MNP,Ilhas Marianas do Norte,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0023,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+MNP,Ilhas Marianas do Norte,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2019,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+MNP,Ilhas Marianas do Norte,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",2.6782,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+MNP,Ilhas Marianas do Norte,renovaveis,Energia renovável (% do consumo final),0.5,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

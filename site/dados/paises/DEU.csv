@@ -38,6 +38,7 @@ DEU,Alemanha,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial 
 DEU,Alemanha,movel,Telemóveis,129.1509,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 DEU,Alemanha,internet,Utilizadores de internet,93.5,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 DEU,Alemanha,produtividade,Crescimento da produtividade,1.1458,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+DEU,Alemanha,pefa,Qualidade das estatísticas oficiais (Banco Mundial),90.0554,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 DEU,Alemanha,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),96.0396,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 DEU,Alemanha,wgi_pv,Estabilidade política,53.3981,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 DEU,Alemanha,wgi_rq,Qualidade das regras para empresas,90.1961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -77,3 +78,14 @@ DEU,Alemanha,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),6.862,202
 DEU,Alemanha,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),45.6069,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 DEU,Alemanha,mulheres_parlamento,Mulheres no parlamento (% dos lugares),32.381,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 DEU,Alemanha,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),6.944,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+DEU,Alemanha,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),139.4117,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+DEU,Alemanha,poupanca,Poupança nacional (% do PIB),26.3281,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+DEU,Alemanha,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0771,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+DEU,Alemanha,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),17.9773,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+DEU,Alemanha,bolsa,Valor das empresas cotadas em bolsa (% do PIB),57.3882,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+DEU,Alemanha,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),98.2983,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+DEU,Alemanha,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),15.4399,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+DEU,Alemanha,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),26.2,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+DEU,Alemanha,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",8.8122,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+DEU,Alemanha,stress_hidrico,Água doce retirada face à disponível (%),35.3517,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+DEU,Alemanha,renovaveis,Energia renovável (% do consumo final),17.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -3,7 +3,7 @@
 # Ver docs/alteracoes_v7.1.md.
 herda: v7.0.yaml
 versao: "7.1"
-ignorar_dados: [pobreza_multidim]   # acrescentado na v7.3
+ignorar_dados: [pobreza_multidim, pefa]   # acrescentados na v7.3 e v7.6
 
 blocos:
   D:

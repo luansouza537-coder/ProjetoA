@@ -38,6 +38,7 @@ ESP,Espanha,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial W
 ESP,Espanha,movel,Telemóveis,130.261,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 ESP,Espanha,internet,Utilizadores de internet,95.7575,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 ESP,Espanha,produtividade,Crescimento da produtividade,1.0156,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+ESP,Espanha,pefa,Qualidade das estatísticas oficiais (Banco Mundial),91.8229,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 ESP,Espanha,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),86.6337,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 ESP,Espanha,wgi_pv,Estabilidade política,51.9417,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 ESP,Espanha,wgi_rq,Qualidade das regras para empresas,71.0784,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -77,3 +78,14 @@ ESP,Espanha,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),24.745,202
 ESP,Espanha,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),39.2338,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 ESP,Espanha,mulheres_parlamento,Mulheres no parlamento (% dos lugares),44.2857,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 ESP,Espanha,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.5054,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+ESP,Espanha,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),123.986,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+ESP,Espanha,poupanca,Poupança nacional (% do PIB),24.3212,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+ESP,Espanha,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.1152,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+ESP,Espanha,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),9.2845,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+ESP,Espanha,bolsa,Valor das empresas cotadas em bolsa (% do PIB),68.065,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+ESP,Espanha,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),98.3807,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+ESP,Espanha,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),7.3001,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+ESP,Espanha,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),24.5,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+ESP,Espanha,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",10.0808,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+ESP,Espanha,stress_hidrico,Água doce retirada face à disponível (%),43.254,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+ESP,Espanha,renovaveis,Energia renovável (% do consumo final),19.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

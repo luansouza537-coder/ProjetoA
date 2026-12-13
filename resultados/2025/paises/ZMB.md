@@ -1,12 +1,12 @@
-# Zambia — Análise de país (método v7.5)
+# Zambia — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Intermédio · Score: 46,6/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v7.6 · Classificação: Intermédio · Score: 46,8/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15)
-- Limites extremos: mínimo 40,0 · máximo 55,1 (informativos)
+- Limites extremos: mínimo 40,5 · máximo 54,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 56,0 | ×1,05 — melhorando (+36,8 pontos) | 58,8 | 75% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 55,5 | ×0,95 — deteriorando (-11,4 pontos) | 52,7 | 100% | `███████████░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 32,2 | ×1,00 — estável (+1,9 pontos) | 32,2 | 83% | `██████░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 18,4 | ×1,05 — melhorando (+6,9 pontos) | 19,3 | 60% | `████░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 25,9 | ×1,05 — melhorando (+7,7 pontos) | 27,2 | 75% | `█████░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 13,7 | ×1,05 — melhorando (+11,4 pontos) | 14,3 | 100% | `███░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 40,4 | ×1,05 — melhorando (+12,0 pontos) | 42,4 | 90% | `████████░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 64,17 | 2024 | Derivado (substituição) | 47,2 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 33,82 | 2025 | Derivado (método) | 7,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 73,41 | 2024 | Observado | 66,9 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

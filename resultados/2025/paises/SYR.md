@@ -1,11 +1,11 @@
-# Syrian Arab Republic — Análise de país (método v7.5)
+# Syrian Arab Republic — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 32,0/100 · Fit share: 39% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
+**Método: v7.6 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 31,8/100 · Fit share: 40% · Vetos: 0 macro + 0 existencial · Incerteza: ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F2, G, H)). Cenário central: 32,0. Cenário pessimista: 15,5. Cenário optimista: 70,8.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F1, F2, G, H)). Cenário central: 31,8. Cenário pessimista: 15,4. Cenário optimista: 69,5.
 
 ## Scores por bloco
 
@@ -16,7 +16,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: E, F
 | C Fiscal | 13,0% | — | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | D Setor Externo | 16,0% | 54,2 | ×1,00 — série de 5 anos em 2/11 indicadores — ×1,00 declarado | 51,4 | 17% ⚠ Parcial | `██████████░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 30,5 | ×1,00 — estável (+2,6 pontos) | 30,5 | 72% | `██████░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 28,8 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 28,8 | 40% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 28,8 | ×0,95 — deteriorando (-13,1 pontos) | 27,4 | 55% | `█████░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 91,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,8 | 85% | `██████████████████░░` |
 | H Liberdades e direitos | 12,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -126,7 +126,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 32,42 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 4,41 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 94,13 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

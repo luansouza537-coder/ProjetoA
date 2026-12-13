@@ -39,6 +39,7 @@ ISL,Islândia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial
 ISL,Islândia,movel,Telemóveis,120.9275,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 ISL,Islândia,internet,Utilizadores de internet,98.2092,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 ISL,Islândia,produtividade,Crescimento da produtividade,-0.2117,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+ISL,Islândia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),81.4704,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 ISL,Islândia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),92.5743,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 ISL,Islândia,wgi_pv,Estabilidade política,94.1748,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 ISL,Islândia,wgi_rq,Qualidade das regras para empresas,86.2745,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -78,3 +79,14 @@ ISL,Islândia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),8.671,20
 ISL,Islândia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),37.5243,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 ISL,Islândia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),46.0317,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 ISL,Islândia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),8.5199,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+ISL,Islândia,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),195.9024,2023,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+ISL,Islândia,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),7.1566,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+ISL,Islândia,massa_monetaria,Massa monetária (M2) (% do PIB),67.3721,2024,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+ISL,Islândia,poupanca,Poupança nacional (% do PIB),22.6014,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+ISL,Islândia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0001,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+ISL,Islândia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),53.9723,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+ISL,Islândia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),99.8548,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+ISL,Islândia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),22.4,2019,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+ISL,Islândia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",4.933,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+ISL,Islândia,stress_hidrico,Água doce retirada face à disponível (%),0.3941,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+ISL,Islândia,renovaveis,Energia renovável (% do consumo final),82.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -4,7 +4,7 @@
 herda: v6.9.yaml
 versao: "7.0"
 
-ignorar_dados: [spar, dep_cereais, pobreza_multidim]   # acrescentados na v7.1 e v7.3
+ignorar_dados: [spar, dep_cereais, pobreza_multidim, pefa]   # acrescentados na v7.1, v7.3 e v7.6
 
 # 8. Sem nota sem economia (correção de dezembro de 2026, caso de Cuba): além de 5 blocos com dados, é
 #    preciso pelo menos um dos blocos macroeconómicos centrais com ≥ 50% dos dados. Sem isso a nota

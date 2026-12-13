@@ -1,12 +1,12 @@
-# Rwanda — Análise de país (método v7.5)
+# Rwanda — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Intermédio · Score: 46,8/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v7.6 · Classificação: Intermédio · Score: 47,2/100 · Fit share: 80% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 40,6 · máximo 54,2 (informativos)
+- Limites extremos: mínimo 41,4 · máximo 54,0 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 36,6 | ×1,00 — estável (-0,9 pontos) | 36,6 | 85% | `███████░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 51,9 | ×1,05 — melhorando (+8,1 pontos) | 54,5 | 91% | `███████████░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 46,6 | ×1,05 — melhorando (+6,1 pontos) | 49,0 | 85% | `██████████░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 62,2 | ×1,05 — melhorando (+19,6 pontos) | 65,3 | 70% | `█████████████░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 64,4 | ×1,05 — melhorando (+21,1 pontos) | 67,6 | 85% | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 51,9 | ×1,00 — estável (+3,0 pontos) | 51,9 | 100% | `██████████░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 4,3 | ×0,95 — deteriorando (-6,6 pontos) | 4,1 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 72,60 | 2024 | Derivado (substituição) | 75,3 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 64,22 | 2025 | Derivado (método) | 62,2 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 61,39 | 2024 | Observado | 32,5 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

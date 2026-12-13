@@ -1,12 +1,12 @@
-# Equatorial Guinea — Análise de país (método v7.5)
+# Equatorial Guinea — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Intermédio · Score: 41,7/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Intermédio · Score: 41,3/100 · Fit share: 71% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 32,2 · máximo 55,9 (informativos)
+- Limites extremos: mínimo 32,2 · máximo 54,9 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | C Fiscal | 13,0% | 76,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 76,7 | 83% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 97,0 | ×1,00 — série de 5 anos em 4/10 indicadores — ×1,00 declarado | 97,0 | 56% | `███████████████████░` |
 | E Trabalho e Social | 16,0% | 41,8 | ×1,00 — série de 5 anos em 10/22 indicadores — ×1,00 declarado | 41,8 | 69% | `████████░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 7,7 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 7,7 | 47% ⚠ Parcial | `██░░░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 7,7 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 7,7 | 62% | `██░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 3,5 | ×1,00 — estável (+2,8 pontos) | 3,5 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 32,15 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 8,82 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 64,67 | 2017 | Excluído | — | 20% × 34% | Fora da janela de idade (8 anos > 3) |

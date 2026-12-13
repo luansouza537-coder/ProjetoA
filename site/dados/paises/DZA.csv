@@ -43,6 +43,7 @@ DZA,Argélia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial 
 DZA,Argélia,movel,Telemóveis,115.4573,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 DZA,Argélia,internet,Utilizadores de internet,77.4178,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 DZA,Argélia,produtividade,Crescimento da produtividade,2.7823,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+DZA,Argélia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),55.2375,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 DZA,Argélia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),23.7624,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 DZA,Argélia,wgi_pv,Estabilidade política,19.9029,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 DZA,Argélia,wgi_rq,Qualidade das regras para empresas,20.5882,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -81,3 +82,15 @@ DZA,Argélia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),29.444,20
 DZA,Argélia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),13.3173,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 DZA,Argélia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),7.8624,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 DZA,Argélia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.9808,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+DZA,Argélia,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),18.5341,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+DZA,Argélia,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),20.1032,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+DZA,Argélia,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),6.25,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+DZA,Argélia,massa_monetaria,Massa monetária (M2) (% do PIB),75.1481,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+DZA,Argélia,poupanca,Poupança nacional (% do PIB),38.8301,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+DZA,Argélia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",22.5903,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+DZA,Argélia,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),0.0828,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+DZA,Argélia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),35.2901,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+DZA,Argélia,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),9.8,2019,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+DZA,Argélia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",16.5395,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+DZA,Argélia,stress_hidrico,Água doce retirada face à disponível (%),144.815,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+DZA,Argélia,renovaveis,Energia renovável (% do consumo final),0.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

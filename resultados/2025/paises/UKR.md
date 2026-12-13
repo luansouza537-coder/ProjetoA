@@ -1,12 +1,12 @@
-# Ukraine — Análise de país (método v7.5)
+# Ukraine — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Crítico (2+ vetos) · Score: 40,4/100 · Fit share: 78% · Vetos: 1 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.6 · Classificação: Crítico (2+ vetos) · Score: 41,6/100 · Fit share: 79% · Vetos: 1 macro + 2 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 34,5 · máximo 49,8 (informativos)
+- Limites extremos: mínimo 35,5 · máximo 49,7 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 44,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 44,0 | 83% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 48,6 | ×0,95 — deteriorando (-15,6 pontos) | 46,2 | 100% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 74,2 | ×1,00 — estável (-0,1 pontos) | 74,2 | 72% | `███████████████░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 56,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 56,1 | 55% | `███████████░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 73,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,4 | 70% | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 6,7 | ×1,00 — estável (+2,7 pontos) | 6,7 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 14,2 | ×0,95 — deteriorando (-6,6 pontos) | 13,5 | 85% | `███░░░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 26,3 | ×0,95 — deteriorando (-24,3 pontos) | 25,0 | 90% | `█████░░░░░░░░░░░░░░░` |
@@ -129,7 +129,7 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 76,00 | 2024 | Derivado (substituição) | 86,7 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 27,45 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 93,48 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

@@ -41,3 +41,6 @@ PRK,Coreia do Norte,populacao,População (milhões de habitantes),26.571,2025,c
 PRK,Coreia do Norte,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),7.899,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 PRK,Coreia do Norte,mulheres_parlamento,Mulheres no parlamento (% dos lugares),17.6128,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 PRK,Coreia do Norte,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.4997,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+PRK,Coreia do Norte,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",21.7761,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+PRK,Coreia do Norte,stress_hidrico,Água doce retirada face à disponível (%),27.7405,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+PRK,Coreia do Norte,renovaveis,Energia renovável (% do consumo final),14.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

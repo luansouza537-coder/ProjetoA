@@ -37,6 +37,7 @@ CAF,República Centro-Africana,eletricidade,Acesso a eletricidade,18.2,2024,medi
 CAF,República Centro-Africana,movel,Telemóveis,38.8218,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 CAF,República Centro-Africana,internet,Utilizadores de internet,13.7825,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 CAF,República Centro-Africana,produtividade,Crescimento da produtividade,0.448,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+CAF,República Centro-Africana,pefa,Qualidade das estatísticas oficiais (Banco Mundial),46.8417,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 CAF,República Centro-Africana,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),16.8317,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 CAF,República Centro-Africana,wgi_pv,Estabilidade política,7.767,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 CAF,República Centro-Africana,wgi_rq,Qualidade das regras para empresas,8.3333,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -77,3 +78,14 @@ CAF,República Centro-Africana,desemprego_jovem,Desemprego dos jovens (15–24 a
 CAF,República Centro-Africana,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.0161,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 CAF,República Centro-Africana,mulheres_parlamento,Mulheres no parlamento (% dos lugares),11.4286,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 CAF,República Centro-Africana,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0633,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+CAF,República Centro-Africana,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),12.3398,2022,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+CAF,República Centro-Africana,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),12.2167,2022,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+CAF,República Centro-Africana,massa_monetaria,Massa monetária (M2) (% do PIB),32.8987,2022,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+CAF,República Centro-Africana,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",10.2602,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+CAF,República Centro-Africana,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),27.2524,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+CAF,República Centro-Africana,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),8.2998,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+CAF,República Centro-Africana,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),37.9,2022,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+CAF,República Centro-Africana,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),33.1,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+CAF,República Centro-Africana,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",33.2859,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+CAF,República Centro-Africana,stress_hidrico,Água doce retirada face à disponível (%),0.3356,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+CAF,República Centro-Africana,renovaveis,Energia renovável (% do consumo final),90.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

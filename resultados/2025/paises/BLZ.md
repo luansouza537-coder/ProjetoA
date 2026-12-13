@@ -1,12 +1,12 @@
-# Belize — Análise de país (método v7.5)
+# Belize — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 65,2/100 · Fit share: 71% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Moderado · Score: 65,4/100 · Fit share: 72% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 53,8 · máximo 71,7 (informativos)
+- Limites extremos: mínimo 54,5 · máximo 71,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | C Fiscal | 13,0% | 73,0 | ×1,05 — melhorando (+34,3 pontos) | 76,7 | 75% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 62,9 | ×1,05 — melhorando (+11,5 pontos) | 66,0 | 91% | `█████████████░░░░░░░` |
 | E Trabalho e Social | 16,0% | 52,4 | ×1,00 — estável (+1,5 pontos) | 52,4 | 78% | `██████████░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 36,9 | ×0,95 — deteriorando (-7,7 pontos) | 35,1 | 70% | `███████░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 43,5 | ×1,00 — estável (-1,4 pontos) | 43,5 | 85% | `█████████░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 32,8 | ×1,05 — melhorando (+6,2 pontos) | 34,5 | 90% | `███████░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 85% | `████████████████████` |
 | H Liberdades e direitos | 12,0% | 57,5 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 57,5 | 90% | `████████████░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 67,68 | 2024 | Derivado (substituição) | 58,9 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 40,69 | 2025 | Derivado (método) | 19,4 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 94,85 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

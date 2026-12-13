@@ -38,6 +38,7 @@ AFG,Afeganistão,eletricidade,Acesso a eletricidade,87.8,2024,medido,Banco Mundi
 AFG,Afeganistão,movel,Telemóveis,60.0991,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 AFG,Afeganistão,internet,Utilizadores de internet,16.095,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 AFG,Afeganistão,produtividade,Crescimento da produtividade,-1.8213,2024,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+AFG,Afeganistão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),54.3862,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 AFG,Afeganistão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),0.495,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 AFG,Afeganistão,wgi_pv,Estabilidade política,3.3981,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 AFG,Afeganistão,wgi_rq,Qualidade das regras para empresas,6.8627,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -77,3 +78,15 @@ AFG,Afeganistão,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),16.78
 AFG,Afeganistão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.0801,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 AFG,Afeganistão,mulheres_parlamento,Mulheres no parlamento (% dos lugares),27.0161,2021,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 AFG,Afeganistão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.283,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+AFG,Afeganistão,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),2.5692,2020,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+AFG,Afeganistão,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),86.8875,2020,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+AFG,Afeganistão,massa_monetaria,Massa monetária (M2) (% do PIB),37.5082,2020,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+AFG,Afeganistão,poupanca,Poupança nacional (% do PIB),-2.7378,2020,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+AFG,Afeganistão,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.4285,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+AFG,Afeganistão,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),17.7569,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+AFG,Afeganistão,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.0,2019,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+AFG,Afeganistão,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),9.6538,2021,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+AFG,Afeganistão,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),44.6,2022,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+AFG,Afeganistão,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",37.9483,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+AFG,Afeganistão,stress_hidrico,Água doce retirada face à disponível (%),54.757,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+AFG,Afeganistão,renovaveis,Energia renovável (% do consumo final),20.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

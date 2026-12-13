@@ -1,12 +1,12 @@
-# Chad — Análise de país (método v7.5)
+# Chad — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Intermédio · Score: 46,6/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
+**Método: v7.6 · Classificação: Intermédio · Score: 46,4/100 · Fit share: 75% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Baixa**
 
 - Classe central: Intermédio; faixa Frágil a Moderado — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
-- Limites extremos: mínimo 37,6 · máximo 57,9 (informativos)
+- Limites extremos: mínimo 37,7 · máximo 56,9 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | C Fiscal | 13,0% | 72,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 72,7 | 85% | `███████████████░░░░░` |
 | D Setor Externo | 16,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 74% | `████████████████████` |
 | E Trabalho e Social | 16,0% | 32,2 | ×1,00 — estável (-0,7 pontos) | 32,2 | 76% | `██████░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 20,2 | ×1,05 — melhorando (+16,4 pontos) | 21,2 | 60% | `████░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 22,4 | ×1,05 — melhorando (+15,8 pontos) | 23,6 | 75% | `█████░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 57,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 57,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 6,1 | ×1,00 — estável (+1,7 pontos) | 6,1 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 53,57 | 2024 | Derivado (substituição) | 11,9 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 11,76 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 52,21 | 2024 | Observado | 6,3 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

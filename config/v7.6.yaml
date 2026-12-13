@@ -1,0 +1,18 @@
+# v7.6 — dois dados novos na nota e dezasseis de contexto. Ver docs/alteracoes_v7.6.md.
+herda: v7.5.yaml
+versao: "7.6"
+ignorar_dados: []
+
+# Juros da dívida: quando o FMI não tem o dado das administrações públicas (ou o seu último dado tem 2+ anos
+# a menos), usa-se o do governo central do Banco Mundial (correlação 0,93 onde há os dois). Entra como Substituição.
+usar_alternativas: [juros_receita]
+
+blocos:
+  F1:
+    indicadores:
+      capacidade_impl:
+        sub:
+          # O lugar do PEFA (avaliação das finanças públicas, sem fonte aberta atualizada) passa a ter a qualidade do
+          # sistema estatístico do Banco Mundial (SPI, 0–100; 188 países). Mede a capacidade do Estado de medir o
+          # que faz — e diz quanto se pode confiar nos outros números do país. Mediana mundial de 2023: 69.
+          pefa: {nome: "Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA)", escala: {tipo: banda, verde: 80, vermelho: 50}, janela: indice_anual}

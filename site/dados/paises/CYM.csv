@@ -40,3 +40,7 @@ CYM,Ilhas Caimão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),7
 CYM,Ilhas Caimão,despesa_educacao,Despesa pública em educação (% do PIB),1.5702,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 CYM,Ilhas Caimão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),56.3604,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 CYM,Ilhas Caimão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.9962,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+CYM,Ilhas Caimão,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+CYM,Ilhas Caimão,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),85.5232,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+CYM,Ilhas Caimão,bolsa,Valor das empresas cotadas em bolsa (% do PIB),11.3931,2020,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+CYM,Ilhas Caimão,renovaveis,Energia renovável (% do consumo final),0.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

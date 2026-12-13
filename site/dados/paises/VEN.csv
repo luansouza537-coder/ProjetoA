@@ -34,6 +34,7 @@ VEN,Venezuela,saneamento,Acesso a saneamento,98.3956,2024,medido,Banco Mundial W
 VEN,Venezuela,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
 VEN,Venezuela,movel,Telemóveis,71.0076,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 VEN,Venezuela,internet,Utilizadores de internet,76.6789,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+VEN,Venezuela,pefa,Qualidade das estatísticas oficiais (Banco Mundial),39.4575,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 VEN,Venezuela,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),4.9505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 VEN,Venezuela,wgi_pv,Estabilidade política,10.6796,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 VEN,Venezuela,wgi_rq,Qualidade das regras para empresas,0.9804,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -68,3 +69,9 @@ VEN,Venezuela,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),10.444,2
 VEN,Venezuela,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),12.9447,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 VEN,Venezuela,mulheres_parlamento,Mulheres no parlamento (% dos lugares),32.13,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 VEN,Venezuela,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.3941,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+VEN,Venezuela,poupanca,Poupança nacional (% do PIB),12.8322,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+VEN,Venezuela,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),0.3921,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+VEN,Venezuela,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),87.3185,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+VEN,Venezuela,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",19.1983,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+VEN,Venezuela,stress_hidrico,Água doce retirada face à disponível (%),7.5404,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+VEN,Venezuela,renovaveis,Energia renovável (% do consumo final),33.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

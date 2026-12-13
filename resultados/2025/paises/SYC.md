@@ -1,12 +1,12 @@
-# Seychelles — Análise de país (método v7.5)
+# Seychelles — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Forte · Score: 83,7/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.6 · Classificação: Forte · Score: 83,3/100 · Fit share: 69% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
-- Limites extremos: mínimo 63,4 · máximo 88,1 (informativos)
+- Limites extremos: mínimo 63,9 · máximo 87,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 94,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,2 | 94% | `███████████████████░` |
 | D Setor Externo | 16,0% | 49,8 | ×1,05 — melhorando (+28,5 pontos) | 52,3 | 52% | `██████████░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 82,9 | ×1,00 — estável (+3,7 pontos) | 82,9 | 72% | `█████████████████░░░` |
-| F1 Capacidade Estatal | 7,0% | 83,7 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 83,7 | 55% | `█████████████████░░░` |
+| F1 Capacidade Estatal | 7,0% | 77,2 | ×1,00 — estável (+4,9 pontos) | 77,2 | 70% | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 82,4 | ×1,05 — melhorando (+10,2 pontos) | 86,5 | 100% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 89,7 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 89,7 | 85% | `██████████████████░░` |
 | H Liberdades e direitos | 12,0% | 93,6 | ×1,05 — melhorando (+14,0 pontos) | 98,3 | 90% | `████████████████████` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 64,53 | 2024 | Derivado (substituição) | 48,4 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 74,51 | 2025 | Derivado (método) | 80,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 97,73 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

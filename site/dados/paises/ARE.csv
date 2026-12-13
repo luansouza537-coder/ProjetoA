@@ -36,6 +36,7 @@ ARE,Emirados Árabes Unidos,eletricidade,Acesso a eletricidade,100.0,2024,medido
 ARE,Emirados Árabes Unidos,movel,Telemóveis,203.2064,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 ARE,Emirados Árabes Unidos,internet,Utilizadores de internet,100.0,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 ARE,Emirados Árabes Unidos,produtividade,Crescimento da produtividade,-1.1749,2024,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+ARE,Emirados Árabes Unidos,pefa,Qualidade das estatísticas oficiais (Banco Mundial),79.1496,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 ARE,Emirados Árabes Unidos,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),25.2475,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 ARE,Emirados Árabes Unidos,wgi_pv,Estabilidade política,74.2718,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 ARE,Emirados Árabes Unidos,wgi_rq,Qualidade das regras para empresas,89.2157,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -74,3 +75,15 @@ ARE,Emirados Árabes Unidos,desemprego_jovem,Desemprego dos jovens (15–24 anos
 ARE,Emirados Árabes Unidos,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),40.8401,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 ARE,Emirados Árabes Unidos,mulheres_parlamento,Mulheres no parlamento (% dos lugares),50.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 ARE,Emirados Árabes Unidos,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),18.2552,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+ARE,Emirados Árabes Unidos,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),101.0114,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+ARE,Emirados Árabes Unidos,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),18.6361,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+ARE,Emirados Árabes Unidos,massa_monetaria,Massa monetária (M2) (% do PIB),114.1394,2024,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+ARE,Emirados Árabes Unidos,poupanca,Poupança nacional (% do PIB),33.3495,2023,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+ARE,Emirados Árabes Unidos,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",17.6341,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+ARE,Emirados Árabes Unidos,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),8.9603,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+ARE,Emirados Árabes Unidos,bolsa,Valor das empresas cotadas em bolsa (% do PIB),190.8591,2024,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+ARE,Emirados Árabes Unidos,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),85.7422,2021,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+ARE,Emirados Árabes Unidos,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),25.9162,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+ARE,Emirados Árabes Unidos,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",57.1867,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+ARE,Emirados Árabes Unidos,stress_hidrico,Água doce retirada face à disponível (%),1509.9333,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+ARE,Emirados Árabes Unidos,renovaveis,Energia renovável (% do consumo final),1.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

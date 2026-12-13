@@ -1,12 +1,12 @@
-# United States — Análise de país (método v7.5)
+# United States — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 72,8/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Moderado · Score: 73,0/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 60,1 · máximo 77,5 (informativos)
+- Limites extremos: mínimo 61,1 · máximo 77,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 | C Fiscal | 13,0% | 55,5 | ×1,05 — melhorando (+6,1 pontos) | 58,2 | 94% | `████████████░░░░░░░░` |
 | D Setor Externo | 16,0% | 67,7 | ×0,95 — deteriorando (-13,7 pontos) | 64,4 | 76% | `█████████████░░░░░░░` |
 | E Trabalho e Social | 16,0% | 85,4 | ×1,05 — melhorando (+8,2 pontos) | 89,7 | 80% | `██████████████████░░` |
-| F1 Capacidade Estatal | 7,0% | 93,5 | ×1,00 — estável (-2,7 pontos) | 93,5 | 70% | `███████████████████░` |
+| F1 Capacidade Estatal | 7,0% | 93,6 | ×1,00 — estável (-2,7 pontos) | 93,6 | 85% | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 73,6 | ×0,95 — deteriorando (-10,6 pontos) | 70,0 | 100% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 41,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 41,0 | 85% | `████████░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 80,3 | ×0,95 — deteriorando (-18,0 pontos) | 76,3 | 90% | `███████████████░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 90,06 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 84,80 | 2025 | Derivado (método) | 99,6 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 99,98 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

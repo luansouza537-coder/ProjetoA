@@ -13,6 +13,7 @@ WSM,Samoa,npl,Crédito malparado,4.2023,2024,medido,Banco Mundial WDI (FB.AST.NP
 WSM,Samoa,credit_gap,Crédito acima da tendência (credit gap),-19.9501,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 WSM,Samoa,capital_bancario,capital_bancario,9.8075,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 WSM,Samoa,receita,Receita do Estado,31.0773,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+WSM,Samoa,juros_receita,Juros da dívida pública,1.2444,2023,substituto (indicador parecido),Banco Mundial WDI (GC.XPN.INTP.RV.ZS),"Juros pagos pelo governo central em % da receita (Banco Mundial), por falta do dado do FMI para as administrações públicas"
 WSM,Samoa,divida_publica,Dívida pública,21.2,2025,medido,FMI WEO (GGXWDG_NGDP),
 WSM,Samoa,balanca_comercial,Exportações menos importações,-15.3917,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
 WSM,Samoa,conta_corrente,Saldo com o exterior,5.7,2025,medido,FMI WEO (BCA_NGDPD),
@@ -40,6 +41,7 @@ WSM,Samoa,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI
 WSM,Samoa,movel,Telemóveis,62.3987,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 WSM,Samoa,internet,Utilizadores de internet,21.2,2014,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 WSM,Samoa,produtividade,Crescimento da produtividade,4.4018,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+WSM,Samoa,pefa,Qualidade das estatísticas oficiais (Banco Mundial),62.8296,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 WSM,Samoa,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),79.703,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 WSM,Samoa,wgi_pv,Estabilidade política,95.1456,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 WSM,Samoa,wgi_rq,Qualidade das regras para empresas,51.4706,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -75,3 +77,14 @@ WSM,Samoa,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),12.977,2025,
 WSM,Samoa,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.8775,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 WSM,Samoa,mulheres_parlamento,Mulheres no parlamento (% dos lugares),9.8039,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 WSM,Samoa,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.6044,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+WSM,Samoa,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),40.8736,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+WSM,Samoa,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),50.6857,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+WSM,Samoa,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),6.8036,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+WSM,Samoa,massa_monetaria,Massa monetária (M2) (% do PIB),50.6562,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+WSM,Samoa,poupanca,Poupança nacional (% do PIB),30.0276,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+WSM,Samoa,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.2803,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+WSM,Samoa,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),11.341,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+WSM,Samoa,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),76.6701,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+WSM,Samoa,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),7.3,2019,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+WSM,Samoa,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",4.5795,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+WSM,Samoa,renovaveis,Energia renovável (% do consumo final),35.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

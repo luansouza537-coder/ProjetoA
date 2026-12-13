@@ -42,6 +42,7 @@ CMR,Camarões,eletricidade,Acesso a eletricidade,72.0,2024,medido,Banco Mundial 
 CMR,Camarões,movel,Telemóveis,108.2131,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 CMR,Camarões,internet,Utilizadores de internet,46.2588,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 CMR,Camarões,produtividade,Crescimento da produtividade,0.5847,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+CMR,Camarões,pefa,Qualidade das estatísticas oficiais (Banco Mundial),66.0475,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 CMR,Camarões,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),17.8218,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 CMR,Camarões,wgi_pv,Estabilidade política,8.2524,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 CMR,Camarões,wgi_rq,Qualidade das regras para empresas,21.0784,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -81,3 +82,15 @@ CMR,Camarões,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),6.548,20
 CMR,Camarões,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),2.1286,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 CMR,Camarões,mulheres_parlamento,Mulheres no parlamento (% dos lugares),33.8889,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 CMR,Camarões,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.3534,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+CMR,Camarões,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),13.9265,2019,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+CMR,Camarões,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),22.7896,2019,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+CMR,Camarões,poupanca,Poupança nacional (% do PIB),15.5401,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+CMR,Camarões,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",5.526,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+CMR,Camarões,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),1.9652,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+CMR,Camarões,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),2.1036,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+CMR,Camarões,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),60.8738,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+CMR,Camarões,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),71.9326,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+CMR,Camarões,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),31.1,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+CMR,Camarões,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",55.6036,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+CMR,Camarões,stress_hidrico,Água doce retirada face à disponível (%),1.5604,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+CMR,Camarões,renovaveis,Energia renovável (% do consumo final),79.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

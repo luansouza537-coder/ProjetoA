@@ -41,6 +41,7 @@ BOL,Bolívia,eletricidade,Acesso a eletricidade,96.6,2024,medido,Banco Mundial W
 BOL,Bolívia,movel,Telemóveis,98.0288,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 BOL,Bolívia,internet,Utilizadores de internet,79.7047,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 BOL,Bolívia,produtividade,Crescimento da produtividade,-4.0458,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+BOL,Bolívia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),70.2321,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 BOL,Bolívia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),45.0495,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 BOL,Bolívia,wgi_pv,Estabilidade política,38.835,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 BOL,Bolívia,wgi_rq,Qualidade das regras para empresas,10.2941,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -79,3 +80,15 @@ BOL,Bolívia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),5.013,202
 BOL,Bolívia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),12.0711,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 BOL,Bolívia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),50.7692,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 BOL,Bolívia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.2907,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+BOL,Bolívia,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),30.0531,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+BOL,Bolívia,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),6.2713,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+BOL,Bolívia,massa_monetaria,Massa monetária (M2) (% do PIB),57.5882,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+BOL,Bolívia,poupanca,Poupança nacional (% do PIB),13.7805,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+BOL,Bolívia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",9.4677,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+BOL,Bolívia,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),1.4966,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+BOL,Bolívia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),8.794,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+BOL,Bolívia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),56.8491,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+BOL,Bolívia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),30.6,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+BOL,Bolívia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",28.1374,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+BOL,Bolívia,stress_hidrico,Água doce retirada face à disponível (%),0.203,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+BOL,Bolívia,renovaveis,Energia renovável (% do consumo final),12.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

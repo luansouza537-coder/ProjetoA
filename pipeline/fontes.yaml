@@ -35,7 +35,7 @@ indicadores:
   # C — Fiscal
   saldo_fiscal:         {fonte: imf, codigo: GGXONLB_G01_GDP_PT, nome_fonte: "FMI Fiscal Monitor"}
   receita:              {fonte: imf, codigo: GGR_G01_GDP_PT, nome_fonte: "FMI Fiscal Monitor"}
-  juros_receita:        {derivado: juros_receita, series: {primario: {fonte: imf, codigo: GGXONLB_G01_GDP_PT}, global: {fonte: imf, codigo: GGXCNL_G01_GDP_PT}, receita: {fonte: imf, codigo: GGR_G01_GDP_PT}}, tipo: metodo, nota: "(saldo primário − saldo global) / receita"}
+  juros_receita:        {derivado: juros_receita, series: {primario: {fonte: imf, codigo: GGXONLB_G01_GDP_PT}, global: {fonte: imf, codigo: GGXCNL_G01_GDP_PT}, receita: {fonte: imf, codigo: GGR_G01_GDP_PT}}, tipo: metodo, nota: "(saldo primário − saldo global) / receita", alternativa: {fonte: wb, codigo: GC.XPN.INTP.RV.ZS, nota: "Juros pagos pelo governo central em % da receita (Banco Mundial), por falta do dado do FMI para as administrações públicas"}}   # alternativa: v7.6
   divida_publica:       {fonte: imf, codigo: GGXWDG_NGDP, nome_fonte: "FMI WEO"}
   # D — Setor externo
   balanca_comercial:    {fonte: wb, codigo: NE.RSB.GNFS.ZS}
@@ -67,6 +67,7 @@ indicadores:
   movel:                {fonte: wb, codigo: IT.CEL.SETS.P2}
   internet:             {fonte: wb, codigo: IT.NET.USER.ZS}
   produtividade:        {derivado: crescimento, series: {nivel: {fonte: wb, codigo: SL.GDP.PCAP.EM.KD}}, tipo: metodo, nota: "Variação anual do PIB por trabalhador (PPP constante)"}
+  pefa:                 {fonte: wb, codigo: IQ.SPI.OVRL, tipo: substituicao, nome_fonte: "Banco Mundial (Statistical Performance Indicators)", nota: "Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"}   # v7.6
   # F2 — Qualidade institucional
   wgi_va:               {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_VA.EST, source: 3}}, tipo: metodo}
   wgi_pv:               {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_PV.EST, source: 3}}, tipo: metodo}
@@ -118,6 +119,23 @@ outros:
   banda_larga:          {fonte: wb, codigo: IT.NET.BBND.P2, nome: "Internet fixa de banda larga", unidade: "assinaturas por 100 habitantes", casas: 1}
   mulheres_parlamento:  {fonte: wb, codigo: SG.GEN.PARL.ZS, nome: "Mulheres no parlamento", unidade: "% dos lugares", casas: 0}
   co2_pc:               {fonte: wb, codigo: EN.GHG.CO2.PC.CE.AR5, nome: "Emissões de CO₂ por pessoa", unidade: "toneladas por ano", casas: 1}
+  # v7.6
+  divida_privada_total: {fonte: imf, codigo: PVD_LS, nome: "Dívida privada total (empresas e famílias)", unidade: "% do PIB", casas: 0, nome_fonte: "FMI Global Debt Database"}
+  liquidez_bancos:      {fonte: wb, codigo: FD.RES.LIQU.AS.ZS, nome: "Reservas líquidas dos bancos", unidade: "% dos ativos", casas: 1}
+  spread_juros:         {fonte: wb, codigo: FR.INR.LNDP, nome: "Diferença entre juros de empréstimos e de depósitos", unidade: "pontos percentuais", casas: 1}
+  massa_monetaria:      {fonte: wb, codigo: FM.LBL.BMNY.GD.ZS, nome: "Massa monetária (M2)", unidade: "% do PIB", casas: 0}
+  poupanca:             {fonte: wb, codigo: NY.GNS.ICTR.ZS, nome: "Poupança nacional", unidade: "% do PIB", casas: 1}
+  rendas_recursos:      {fonte: wb, codigo: NY.GDP.TOTL.RT.ZS, nome: "Rendas de recursos naturais (petróleo, gás, minérios, florestas)", unidade: "% do PIB", casas: 1}
+  ajuda_externa:        {fonte: wb, codigo: DT.ODA.ODAT.GN.ZS, nome: "Ajuda externa recebida", unidade: "% do rendimento nacional", casas: 1}
+  alta_tecnologia:      {fonte: wb, codigo: TX.VAL.TECH.MF.ZS, nome: "Exportações de alta tecnologia", unidade: "% das exportações industriais", casas: 0}
+  bolsa:                {fonte: wb, codigo: CM.MKT.LCAP.GD.ZS, nome: "Valor das empresas cotadas em bolsa", unidade: "% do PIB", casas: 0}
+  conta_bancaria:       {fonte: wb, codigo: FX.OWN.TOTL.ZS, nome: "Adultos com conta bancária ou de dinheiro móvel", unidade: "%", casas: 0}
+  pobreza_aprendizagem: {fonte: wb, codigo: SE.LPV.PRIM, nome: "Crianças de 10 anos que não conseguem ler um texto simples", unidade: "%", casas: 0}
+  desnutricao_cronica:  {fonte: wb, codigo: SH.STA.STNT.ZS, nome: "Crianças com menos de 5 anos com baixa altura para a idade", unidade: "%", casas: 1}
+  rendimento_top10:     {fonte: wb, codigo: SI.DST.10TH.10, nome: "Parte do rendimento dos 10% mais ricos", unidade: "%", casas: 1}
+  poluicao_ar:          {fonte: wb, codigo: EN.ATM.PM25.MC.M3, nome: "Poluição do ar (partículas finas PM2,5)", unidade: "µg/m³ (a OMS recomenda até 5)", casas: 0}
+  stress_hidrico:       {fonte: wb, codigo: ER.H2O.FWST.ZS, nome: "Água doce retirada face à disponível", unidade: "%", casas: 0}
+  renovaveis:           {fonte: wb, codigo: EG.FEC.RNEW.ZS, nome: "Energia renovável", unidade: "% do consumo final", casas: 0}
 
 # Perfis de aplicabilidade (provisórios). Os restantes países são P4.
 # Séries auxiliares: não são indicadores do método; servem regras do pipeline (v7.2).

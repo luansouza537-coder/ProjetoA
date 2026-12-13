@@ -27,6 +27,7 @@ MHL,Ilhas Marshall,saneamento,Acesso a saneamento,78.9586,2024,medido,Banco Mund
 MHL,Ilhas Marshall,eletricidade,Acesso a eletricidade,97.2,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
 MHL,Ilhas Marshall,movel,Telemóveis,39.7061,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 MHL,Ilhas Marshall,internet,Utilizadores de internet,65.9158,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+MHL,Ilhas Marshall,pefa,Qualidade das estatísticas oficiais (Banco Mundial),43.5404,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 MHL,Ilhas Marshall,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),80.198,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 MHL,Ilhas Marshall,wgi_pv,Estabilidade política,98.5437,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 MHL,Ilhas Marshall,wgi_rq,Qualidade das regras para empresas,24.0196,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -56,3 +57,9 @@ MHL,Ilhas Marshall,despesa_educacao,Despesa pública em educação (% do PIB),7.
 MHL,Ilhas Marshall,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),2.3505,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 MHL,Ilhas Marshall,mulheres_parlamento,Mulheres no parlamento (% dos lugares),12.1212,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 MHL,Ilhas Marshall,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0027,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+MHL,Ilhas Marshall,poupanca,Poupança nacional (% do PIB),38.0881,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+MHL,Ilhas Marshall,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+MHL,Ilhas Marshall,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),39.7671,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+MHL,Ilhas Marshall,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),27.5,2019,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+MHL,Ilhas Marshall,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",4.1016,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+MHL,Ilhas Marshall,renovaveis,Energia renovável (% do consumo final),12.2,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

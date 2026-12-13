@@ -27,6 +27,7 @@ TKM,Turquemenistão,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco M
 TKM,Turquemenistão,movel,Telemóveis,88.1929,2021,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 TKM,Turquemenistão,internet,Utilizadores de internet,17.9903,2016,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 TKM,Turquemenistão,produtividade,Crescimento da produtividade,4.7349,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+TKM,Turquemenistão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),29.6542,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 TKM,Turquemenistão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),1.9802,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 TKM,Turquemenistão,wgi_pv,Estabilidade política,53.8835,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 TKM,Turquemenistão,wgi_rq,Qualidade das regras para empresas,1.9608,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -64,3 +65,9 @@ TKM,Turquemenistão,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),10
 TKM,Turquemenistão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),5.2171,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 TKM,Turquemenistão,mulheres_parlamento,Mulheres no parlamento (% dos lugares),25.6,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 TKM,Turquemenistão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),10.8624,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+TKM,Turquemenistão,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",13.4925,2019,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+TKM,Turquemenistão,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),0.0957,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+TKM,Turquemenistão,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),7.2,2019,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+TKM,Turquemenistão,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",31.2476,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+TKM,Turquemenistão,stress_hidrico,Água doce retirada face à disponível (%),135.2138,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+TKM,Turquemenistão,renovaveis,Energia renovável (% do consumo final),0.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

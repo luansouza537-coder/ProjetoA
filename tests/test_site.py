@@ -92,6 +92,8 @@ def test_margem_monte_carlo_centrada_na_nota():
     cfg = carregar_config(RAIZ / "config" / "v7.2.yaml")
     cfg["monte_carlo"].update({"ativo": True, "simulacoes": 200, "excluidos": "ignorar"})
     entrada = yaml.safe_load((RAIZ / "dados" / "auto" / "2025" / "DNK.yaml").read_text(encoding="utf-8"))
+    for ind in cfg.get("ignorar_dados") or []:          # como em montar_ano
+        entrada["dados"].pop(ind, None)
     r = analisar(entrada, cfg)
     assert r["monte_carlo"]["p05"] - 0.5 <= r["score"] <= r["monte_carlo"]["p95"] + 0.5
 

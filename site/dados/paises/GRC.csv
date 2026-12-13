@@ -38,6 +38,7 @@ GRC,Grécia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial W
 GRC,Grécia,movel,Telemóveis,113.5976,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 GRC,Grécia,internet,Utilizadores de internet,86.2697,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 GRC,Grécia,produtividade,Crescimento da produtividade,0.6327,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+GRC,Grécia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),86.5842,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 GRC,Grécia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),76.7327,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 GRC,Grécia,wgi_pv,Estabilidade política,55.3398,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 GRC,Grécia,wgi_rq,Qualidade das regras para empresas,70.5882,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -77,3 +78,13 @@ GRC,Grécia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),21.389,202
 GRC,Grécia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),44.676,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 GRC,Grécia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),22.8956,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 GRC,Grécia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),5.0464,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+GRC,Grécia,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),94.5523,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+GRC,Grécia,poupanca,Poupança nacional (% do PIB),11.3968,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+GRC,Grécia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0875,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+GRC,Grécia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),15.0115,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+GRC,Grécia,bolsa,Valor das empresas cotadas em bolsa (% do PIB),45.9587,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+GRC,Grécia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),88.552,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+GRC,Grécia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),26.0,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+GRC,Grécia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",14.1187,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+GRC,Grécia,stress_hidrico,Água doce retirada face à disponível (%),20.3257,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+GRC,Grécia,renovaveis,Energia renovável (% do consumo final),21.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

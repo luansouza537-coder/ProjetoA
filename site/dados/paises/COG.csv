@@ -41,6 +41,7 @@ COG,Congo (Rep.),eletricidade,Acesso a eletricidade,53.0,2024,medido,Banco Mundi
 COG,Congo (Rep.),movel,Telemóveis,95.5319,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 COG,Congo (Rep.),internet,Utilizadores de internet,47.2516,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 COG,Congo (Rep.),produtividade,Crescimento da produtividade,-0.1586,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+COG,Congo (Rep.),pefa,Qualidade das estatísticas oficiais (Banco Mundial),38.8708,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 COG,Congo (Rep.),wgi_va,Voz dos cidadãos e eleições (Banco Mundial),15.8416,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 COG,Congo (Rep.),wgi_pv,Estabilidade política,26.699,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 COG,Congo (Rep.),wgi_rq,Qualidade das regras para empresas,10.7843,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -79,3 +80,15 @@ COG,Congo (Rep.),desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),40.50
 COG,Congo (Rep.),banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),1.268,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 COG,Congo (Rep.),mulheres_parlamento,Mulheres no parlamento (% dos lugares),14.5695,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 COG,Congo (Rep.),co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.3354,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+COG,Congo (Rep.),divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),14.4247,2023,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+COG,Congo (Rep.),liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),26.3497,2023,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+COG,Congo (Rep.),massa_monetaria,Massa monetária (M2) (% do PIB),28.4001,2023,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+COG,Congo (Rep.),poupanca,Poupança nacional (% do PIB),31.656,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+COG,Congo (Rep.),rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",37.7125,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+COG,Congo (Rep.),ajuda_externa,Ajuda externa recebida (% do rendimento nacional),2.7461,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+COG,Congo (Rep.),alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),3.1597,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+COG,Congo (Rep.),conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),55.576,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+COG,Congo (Rep.),pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),70.014,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+COG,Congo (Rep.),poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",36.5404,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+COG,Congo (Rep.),stress_hidrico,Água doce retirada face à disponível (%),0.0274,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+COG,Congo (Rep.),renovaveis,Energia renovável (% do consumo final),71.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

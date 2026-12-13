@@ -1,12 +1,12 @@
-# Costa Rica — Análise de país (método v7.5)
+# Costa Rica — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 70,5/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.6 · Classificação: Moderado · Score: 71,0/100 · Fit share: 79% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 59,4 · máximo 75,5 (informativos)
+- Limites extremos: mínimo 60,4 · máximo 75,5 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | C Fiscal | 13,0% | 44,2 | ×1,05 — melhorando (+16,1 pontos) | 46,4 | 94% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 65,9 | ×1,05 — melhorando (+6,9 pontos) | 69,2 | 69% | `██████████████░░░░░░` |
 | E Trabalho e Social | 16,0% | 73,4 | ×1,00 — estável (+0,3 pontos) | 73,4 | 76% | `███████████████░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 77,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 77,2 | 70% | `███████████████░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 83,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 83,0 | 85% | `█████████████████░░░` |
 | F2 Governação e Estado de direito | 7,0% | 81,9 | ×1,00 — estável (+3,2 pontos) | 81,9 | 100% | `████████████████░░░░` |
 | G Demografia e Migração | 10,0% | 25,0 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 25,0 | 85% | `█████░░░░░░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 99,6 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,6 | 90% | `████████████████████` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 90,98 | 2024 | Derivado (substituição) | 100,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 65,69 | 2025 | Derivado (método) | 64,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 99,82 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

@@ -1,12 +1,12 @@
-# Yemen, Rep. — Análise de país (método v7.5)
+# Yemen, Rep. — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Crítico · Score: 24,2/100 · Fit share: 57% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.6 · Classificação: Crítico · Score: 24,2/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Crítico; faixa Crítico a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 57% < 65%)
-- Limites extremos: mínimo 16,1 · máximo 52,2 (informativos)
+- Classe central: Crítico; faixa Crítico a Frágil — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 58% < 65%)
+- Limites extremos: mínimo 16,2 · máximo 51,3 (informativos)
 
 ## Scores por bloco
 
@@ -17,7 +17,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | C Fiscal | 13,0% | 33,8 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 33,8 | 65% | `███████░░░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 44,7 | ×1,00 — série de 5 anos em 4/11 indicadores — ×1,00 declarado | 44,7 | 51% | `█████████░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 24,3 | ×1,00 — estável (+4,1 pontos) | 24,3 | 79% | `█████░░░░░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 19,9 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 19,9 | 40% ⚠ Parcial | `████░░░░░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 19,9 | ×1,05 — melhorando (+15,4 pontos) | 20,9 | 55% | `████░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 0,0 | ×1,00 — estável (+0,0 pontos) | 0,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 37,44 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 2,45 | 2025 | Derivado (método) | 0,0 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 75,04 | 2024 | Observado | 71,5 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

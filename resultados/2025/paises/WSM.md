@@ -1,12 +1,12 @@
-# Samoa — Análise de país (método v7.5)
+# Samoa — Análise de país (método v7.6)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.5 · Classificação: Moderado · Score: 74,2/100 · Fit share: 70% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.6 · Classificação: Moderado · Score: 74,6/100 · Fit share: 72% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos: mínimo 60,5 · máximo 80,5 (informativos)
+- Limites extremos: mínimo 62,6 · máximo 79,9 (informativos)
 
 ## Scores por bloco
 
@@ -14,10 +14,10 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 |---|---|---|---|---|---|---|
 | A Atividade e Transformação Produtiva | 9,0% | 73,0 | ×1,05 — melhorando (+43,8 pontos) | 76,6 | 95% | `███████████████░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 99,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,2 | 90% | `████████████████████` |
-| C Fiscal | 13,0% | 80,0 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 80,0 | 50% | `████████████████░░░░` |
+| C Fiscal | 13,0% | 84,1 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 84,1 | 63% | `█████████████████░░░` |
 | D Setor Externo | 16,0% | 85,4 | ×1,05 — melhorando (+25,3 pontos) | 89,7 | 83% | `██████████████████░░` |
 | E Trabalho e Social | 16,0% | 65,4 | ×1,05 — melhorando (+7,5 pontos) | 68,7 | 85% | `██████████████░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 62,4 | ×1,05 — melhorando (+10,4 pontos) | 65,5 | 55% | `█████████████░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 61,1 | ×1,05 — melhorando (+14,0 pontos) | 64,1 | 70% | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 83,0 | ×1,00 — estável (-2,3 pontos) | 83,0 | 90% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 49,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 49,6 | 85% | `██████████░░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 53,4 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 53,4 | 90% | `███████████░░░░░░░░░` |
@@ -72,7 +72,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 |---|---|---|---|---|---|---|
 | Saldo primário do governo geral (% PIB) | — | — | Excluído | — | 22% | Sem dados |
 | Receita (% PIB) | 31,08 | 2025 | Observado | 100,0 | 20% | FMI Fiscal Monitor (GGR_G01_GDP_PT) |
-| Juros (% receita) | — | — | Excluído | — | 13% | Sem dados |
+| Juros (% receita) | 1,24 | 2023 | Derivado (substituição) | 100,0 | 13% | Banco Mundial WDI (GC.XPN.INTP.RV.ZS); Juros pagos pelo governo central em % da receita (Banco Mundial), por falta do dado do FMI para as administrações públicas |
 | Dívida pública (% PIB) | 21,20 | 2025 | Observado | 100,0 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
@@ -127,7 +127,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Capacidade de implementação (PEFA + WGI GE) › PEFA (nota global) | — | — | Excluído | — | 30% × 50% | Sem dados |
+| Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 62,83 | 2024 | Derivado (substituição) | 42,8 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 57,35 | 2025 | Derivado (método) | 49,7 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
 | Infraestrutura básica › Acesso a água potável (%) | 99,44 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |

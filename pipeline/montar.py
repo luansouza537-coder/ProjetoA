@@ -225,6 +225,9 @@ def aplicar_correcoes(finais: dict, correcoes: list[dict]) -> dict:
 def calcular_finais(fontes: dict, brutos: dict, isos: set[str], correcoes: list[dict] | None = None) -> dict:
     """Séries finais de todos os indicadores, com as correções manuais aplicadas."""
     finais = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in fontes["indicadores"].items()}
+    finais[CHAVE_ALTERNATIVAS] = {ind: series_do_indicador(spec["alternativa"], brutos, isos)
+                                  for ind, spec in fontes["indicadores"].items()
+                                  if spec.get("alternativa") and chave(spec["alternativa"]) in brutos}
     aplicar_correcoes(finais, correcoes or [])
     finais[CHAVE_QUOTA_FX] = quota_divida_externa(fontes, brutos, finais.get("divida_publica") or {})
     finais[CHAVE_OUTROS] = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in (fontes.get("outros") or {}).items()
@@ -233,6 +236,7 @@ def calcular_finais(fontes: dict, brutos: dict, isos: set[str], correcoes: list[
 
 
 CHAVE_OUTROS = "__outros__"
+CHAVE_ALTERNATIVAS = "__alternativas__"     # v7.6: fonte de recurso de um indicador (`alternativa` em fontes.yaml)
 IDADE_MAX_OUTROS = 6        # «outros dados» mais antigos do que isto não se mostram
 
 
@@ -321,13 +325,25 @@ def perfis_de(iso: str, fontes: dict) -> list[str]:
     return p or ["P4"]
 
 
-def montar_pais(pais_meta: dict, ano_ref: int, finais: dict, fontes: dict, eventos: dict) -> dict:
+def _anos_validos(serie: dict, ano_ref: int) -> list[int]:
+    return [a for a, v in serie.items() if a <= ano_ref and v is not None and math.isfinite(v)]
+
+
+def montar_pais(pais_meta: dict, ano_ref: int, finais: dict, fontes: dict, eventos: dict,
+                alternativas=()) -> dict:
+    """`alternativas`: indicadores em que esta versão do método aceita a fonte de recurso (v7.6). Usa-se quando a
+    fonte principal não tem dado ou o seu último dado é pelo menos 2 anos mais antigo do que o da alternativa."""
     iso = pais_meta["iso3"]
     hoje = dt.date.today().isoformat()
     dados = {}
     for ind, spec in fontes["indicadores"].items():
         serie = finais[ind].get(iso) or {}
-        anos = [a for a, v in serie.items() if a <= ano_ref and v is not None and math.isfinite(v)]
+        anos = _anos_validos(serie, ano_ref)
+        if ind in alternativas and spec.get("alternativa"):
+            alt = (finais.get(CHAVE_ALTERNATIVAS) or {}).get(ind, {}).get(iso) or {}
+            anos_alt = _anos_validos(alt, ano_ref)
+            if anos_alt and (not anos or max(anos_alt) >= max(anos) + 2):
+                serie, anos, spec = alt, anos_alt, {**spec["alternativa"], "tipo": "substituicao"}
         if not anos:
             continue
         ano = max(anos)
@@ -439,7 +455,8 @@ def imputar(metas: list[dict], entradas: list[dict], cfg: dict) -> None:
 
 def montar_ano(paises: list[dict], ano_ref: int, finais: dict, fontes: dict, eventos: dict, cfg: dict) -> list[dict]:
     """Entradas de todos os países num ano, já com a imputação da configuração aplicada."""
-    entradas = [montar_pais(m, ano_ref, finais, fontes, eventos) for m in paises]
+    alt = set(cfg.get("usar_alternativas") or [])
+    entradas = [montar_pais(m, ano_ref, finais, fontes, eventos, alt) for m in paises]
     for ent in entradas:          # dados que esta versão do método ainda não usava (reprodutibilidade)
         for ind in cfg.get("ignorar_dados") or []:
             ent["dados"].pop(ind, None)
