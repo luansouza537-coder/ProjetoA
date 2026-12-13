@@ -36,6 +36,10 @@ SYR,Síria,movel,Telemóveis,71.2231,2024,medido,Banco Mundial WDI (IT.CEL.SETS.
 SYR,Síria,internet,Utilizadores de internet,33.77,2018,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 SYR,Síria,produtividade,Crescimento da produtividade,-10.1495,2022,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 SYR,Síria,pefa,Qualidade das estatísticas oficiais (Banco Mundial),32.4175,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+SYR,Síria,vacinacao,Crianças vacinadas contra o sarampo,81.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+SYR,Síria,medicos,Médicos,1.521,2021,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+SYR,Síria,conclusao_primario,Crianças que acabam o ensino primário,60.127,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+SYR,Síria,cozinha_limpa,Casas que cozinham com gás ou eletricidade,96.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 SYR,Síria,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),9.4059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 SYR,Síria,wgi_pv,Estabilidade política,0.9709,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 SYR,Síria,wgi_rq,Qualidade das regras para empresas,2.451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -76,4 +80,7 @@ SYR,Síria,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),31.32
 SYR,Síria,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),20.9,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 SYR,Síria,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",32.0552,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 SYR,Síria,stress_hidrico,Água doce retirada face à disponível (%),124.3601,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+SYR,Síria,exportacoes,Exportações de bens e serviços (% do PIB),6.7772,2022,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+SYR,Síria,populacao_urbana,População a viver em cidades (%),72.0836,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+SYR,Síria,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),38.887,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 SYR,Síria,renovaveis,Energia renovável (% do consumo final),1.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

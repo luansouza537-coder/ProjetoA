@@ -43,6 +43,10 @@ PER,Peru,movel,Telemóveis,124.6235,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P
 PER,Peru,internet,Utilizadores de internet,81.9571,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 PER,Peru,produtividade,Crescimento da produtividade,1.7265,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 PER,Peru,pefa,Qualidade das estatísticas oficiais (Banco Mundial),81.9813,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+PER,Peru,vacinacao,Crianças vacinadas contra o sarampo,89.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+PER,Peru,medicos,Médicos,1.688,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+PER,Peru,conclusao_primario,Crianças que acabam o ensino primário,94.9882,2019,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+PER,Peru,cozinha_limpa,Casas que cozinham com gás ou eletricidade,93.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 PER,Peru,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),49.505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 PER,Peru,wgi_pv,Estabilidade política,25.7282,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 PER,Peru,wgi_rq,Qualidade das regras para empresas,59.3137,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -98,4 +102,8 @@ PER,Peru,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para
 PER,Peru,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),30.3,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 PER,Peru,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",31.0939,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 PER,Peru,stress_hidrico,Água doce retirada face à disponível (%),4.8284,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+PER,Peru,exportacoes,Exportações de bens e serviços (% do PIB),29.9698,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+PER,Peru,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.0918,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+PER,Peru,populacao_urbana,População a viver em cidades (%),85.5963,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+PER,Peru,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.029,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 PER,Peru,renovaveis,Energia renovável (% do consumo final),30.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -42,6 +42,10 @@ BWA,Botsuana,movel,Telemóveis,163.9999,2024,medido,Banco Mundial WDI (IT.CEL.SE
 BWA,Botsuana,internet,Utilizadores de internet,57.4595,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 BWA,Botsuana,produtividade,Crescimento da produtividade,-2.0357,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 BWA,Botsuana,pefa,Qualidade das estatísticas oficiais (Banco Mundial),64.2108,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+BWA,Botsuana,vacinacao,Crianças vacinadas contra o sarampo,97.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+BWA,Botsuana,medicos,Médicos,0.379,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+BWA,Botsuana,conclusao_primario,Crianças que acabam o ensino primário,101.5322,2022,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+BWA,Botsuana,cozinha_limpa,Casas que cozinham com gás ou eletricidade,71.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 BWA,Botsuana,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),62.8713,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 BWA,Botsuana,wgi_pv,Estabilidade política,83.0097,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 BWA,Botsuana,wgi_rq,Qualidade das regras para empresas,67.1569,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -92,4 +96,8 @@ BWA,Botsuana,bolsa,Valor das empresas cotadas em bolsa (% do PIB),21.4714,2025,c
 BWA,Botsuana,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),61.4385,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 BWA,Botsuana,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",13.2436,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 BWA,Botsuana,stress_hidrico,Água doce retirada face à disponível (%),2.23,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+BWA,Botsuana,exportacoes,Exportações de bens e serviços (% do PIB),32.0337,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+BWA,Botsuana,ied_entradas,Investimento estrangeiro que entra (% do PIB),-3.2566,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+BWA,Botsuana,populacao_urbana,População a viver em cidades (%),67.956,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+BWA,Botsuana,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),71.205,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 BWA,Botsuana,renovaveis,Energia renovável (% do consumo final),27.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

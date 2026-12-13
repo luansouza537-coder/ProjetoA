@@ -1,12 +1,12 @@
-# Suriname — Análise de país (método v7.6)
+# Suriname — Análise de país (método v7.7)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.6 · Classificação: Intermédio (1 veto macro) · Score: 61,3/100 · Fit share: 76% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.7 · Classificação: Intermédio (1 veto macro) · Score: 61,0/100 · Fit share: 76% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio
-- Limites extremos: mínimo 50,8 · máximo 68,2 (informativos)
+- Limites extremos: mínimo 50,5 · máximo 68,0 (informativos)
 
 ## Scores por bloco
 
@@ -16,8 +16,8 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | B Preços, Moeda e Financeiro | 10,0% | 60,5 | ×1,05 — melhorando (+32,1 pontos) | 63,5 | 65% | `█████████████░░░░░░░` |
 | C Fiscal | 13,0% | 41,6 | ×1,05 — melhorando (+16,4 pontos) | 43,7 | 75% | `█████████░░░░░░░░░░░` |
 | D Setor Externo | 16,0% | 40,7 | ×0,95 — deteriorando (-36,4 pontos) | 38,7 | 96% | `████████░░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 53,9 | ×1,00 — estável (+3,7 pontos) | 53,9 | 78% | `███████████░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 60,2 | ×1,05 — melhorando (+17,7 pontos) | 63,2 | 85% | `█████████████░░░░░░░` |
+| E Trabalho e Social | 16,0% | 52,2 | ×1,00 — estável (+2,2 pontos) | 52,2 | 78% | `██████████░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 60,2 | ×1,05 — melhorando (+15,1 pontos) | 63,2 | 85% | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 29,0 | ×1,00 — estável (-1,8 pontos) | 29,0 | 100% | `██████░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 93,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 93,0 | 85% | `███████████████████░` |
 | H Liberdades e direitos | 12,0% | 89,6 | ×1,00 — estável (+1,2 pontos) | 89,6 | 90% | `██████████████████░░` |
@@ -106,13 +106,16 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 2,20 | 2022 | Observado | 97,5 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 2,85 | 2018 | Excluído | — | 15% × 10% | Fora da janela de idade (7 anos > 5) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,57 | 2025 | Observado | 37,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
-| Saúde e alimentação › Mortalidade infantil (por 1.000) | 14,80 | 2024 | Observado | 100,0 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
-| Saúde e alimentação › OOP saúde (% despesa) | 19,72 | 2023 | Observado | 100,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
-| Saúde e alimentação › Esperança de vida à nascença (anos) | 73,76 | 2024 | Projeção | 58,4 | 15% × 30% | Banco Mundial WDI (SP.DYN.LE00.IN) |
-| Saúde e alimentação › Subnutrição (% da população) | 12,70 | 2024 | Observado | 14,4 | 15% × 20% | FAO via Banco Mundial (SN.ITK.DEFC.ZS); A FAO publica «< 2,5%» como 2,5 |
-| Educação (Matrícula + LAYS) › Matrícula no ensino superior (%) | 2,57 | 2024 | Observado | 0,0 | 10% × 40% | Banco Mundial WDI (SE.TER.ENRR) |
-| Educação (Matrícula + LAYS) › LAYS (anos; provisório) | — | — | Excluído | — | 10% × 20% | Sem dados |
-| Educação (Matrícula + LAYS) › Anos esperados de escolaridade | 10,80 | 2025 | Observado | 15,9 | 10% × 40% | PNUD via Our World in Data (expected-years-of-schooling) |
+| Saúde e alimentação › Mortalidade infantil (por 1.000) | 14,80 | 2024 | Observado | 100,0 | 15% × 25% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
+| Saúde e alimentação › OOP saúde (% despesa) | 19,72 | 2023 | Observado | 100,0 | 15% × 15% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
+| Saúde e alimentação › Esperança de vida à nascença (anos) | 73,76 | 2024 | Projeção | 58,4 | 15% × 25% | Banco Mundial WDI (SP.DYN.LE00.IN) |
+| Saúde e alimentação › Subnutrição (% da população) | 12,70 | 2024 | Observado | 14,4 | 15% × 15% | FAO via Banco Mundial (SN.ITK.DEFC.ZS); A FAO publica «< 2,5%» como 2,5 |
+| Saúde e alimentação › Vacinação contra o sarampo (% das crianças de 12–23 meses) | 73,00 | 2024 | Observado | 0,0 | 15% × 10% | OMS/UNICEF via Banco Mundial (SH.IMM.MEAS); Crianças de 12–23 meses vacinadas contra o sarampo (%) |
+| Saúde e alimentação › Médicos por 1.000 habitantes | 1,35 | 2023 | Observado | 23,7 | 15% × 10% | OMS via Banco Mundial (SH.MED.PHYS.ZS) |
+| Educação › Matrícula no ensino superior (%) | 2,57 | 2024 | Observado | 0,0 | 10% × 30% | Banco Mundial WDI (SE.TER.ENRR) |
+| Educação › LAYS (anos; provisório) | — | — | Excluído | — | 10% × 20% | Sem dados |
+| Educação › Anos esperados de escolaridade | 10,80 | 2025 | Observado | 15,9 | 10% × 30% | PNUD via Our World in Data (expected-years-of-schooling) |
+| Educação › Conclusão do ensino primário (% da idade; taxa bruta) | 75,24 | 2021 | Observado | 21,0 | 10% × 20% | UNESCO via Banco Mundial (SE.PRM.CMPT.ZS); Taxa bruta de conclusão do ensino primário (pode passar de 100%) |
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 38,00 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
@@ -130,9 +133,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 58,62 | 2024 | Derivado (substituição) | 28,8 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 47,55 | 2025 | Derivado (método) | 31,9 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
-| Infraestrutura básica › Acesso a água potável (%) | 98,00 | 2024 | Observado | 100,0 | 20% × 34% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
-| Infraestrutura básica › Acesso a saneamento (%) | 90,00 | 2024 | Observado | 100,0 | 20% × 33% | Banco Mundial WDI (SH.STA.BASS.ZS) |
-| Infraestrutura básica › Acesso a eletricidade (%) | 99,00 | 2024 | Observado | 100,0 | 20% × 33% | Banco Mundial WDI (EG.ELC.ACCS.ZS) |
+| Infraestrutura básica › Acesso a água potável (%) | 98,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.H2O.BASW.ZS) |
+| Infraestrutura básica › Acesso a saneamento (%) | 90,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (SH.STA.BASS.ZS) |
+| Infraestrutura básica › Acesso a eletricidade (%) | 99,00 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (EG.ELC.ACCS.ZS) |
+| Infraestrutura básica › Acesso a gás ou eletricidade para cozinhar (%) | 95,00 | 2024 | Observado | 100,0 | 20% × 25% | OMS via Banco Mundial (EG.CFT.ACCS.ZS); População que cozinha com gás, eletricidade ou outros combustíveis limpos (%) |
 | Digitalização › Assinaturas móveis por 100 hab. | 142,12 | 2024 | Observado | 100,0 | 15% × 34% | Banco Mundial WDI (IT.CEL.SETS.P2) |
 | Digitalização › Utilizadores de internet (%) | 87,40 | 2023 | Observado | 100,0 | 15% × 33% | Banco Mundial WDI (IT.NET.USER.ZS) |
 | Digitalização › EGDI (0–1) | — | — | Excluído | — | 15% × 33% | Sem dados |

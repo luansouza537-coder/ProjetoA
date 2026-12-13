@@ -35,4 +35,7 @@ GUM,Guame,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitant
 GUM,Guame,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0018,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
 GUM,Guame,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
 GUM,Guame,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",3.4708,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+GUM,Guame,exportacoes,Exportações de bens e serviços (% do PIB),7.8871,2022,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+GUM,Guame,populacao_urbana,População a viver em cidades (%),94.2197,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+GUM,Guame,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),70.525,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 GUM,Guame,renovaveis,Energia renovável (% do consumo final),6.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

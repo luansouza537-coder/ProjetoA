@@ -14,6 +14,7 @@ LIE,Listenstaine,saneamento,Acesso a saneamento,99.95,2024,medido,Banco Mundial 
 LIE,Listenstaine,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
 LIE,Listenstaine,movel,Telemóveis,128.9014,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 LIE,Listenstaine,internet,Utilizadores de internet,98.2642,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+LIE,Listenstaine,conclusao_primario,Crianças que acabam o ensino primário,88.9412,2021,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
 LIE,Listenstaine,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),91.5842,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 LIE,Listenstaine,wgi_pv,Estabilidade política,99.5146,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 LIE,Listenstaine,wgi_rq,Qualidade das regras para empresas,94.1176,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -44,4 +45,5 @@ LIE,Listenstaine,investigacao,Investimento em investigação e desenvolvimento (
 LIE,Listenstaine,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),50.005,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 LIE,Listenstaine,mulheres_parlamento,Mulheres no parlamento (% dos lugares),32.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 LIE,Listenstaine,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0015,2020,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+LIE,Listenstaine,populacao_urbana,População a viver em cidades (%),14.6299,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 LIE,Listenstaine,renovaveis,Energia renovável (% do consumo final),56.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

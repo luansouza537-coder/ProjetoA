@@ -55,3 +55,6 @@ XKX,Kosovo,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),3.765
 XKX,Kosovo,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),64.1618,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 XKX,Kosovo,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),37.9216,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
 XKX,Kosovo,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),25.1,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+XKX,Kosovo,exportacoes,Exportações de bens e serviços (% do PIB),43.9521,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+XKX,Kosovo,ied_entradas,Investimento estrangeiro que entra (% do PIB),10.0049,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+XKX,Kosovo,populacao_urbana,População a viver em cidades (%),50.9261,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),

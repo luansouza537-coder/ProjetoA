@@ -34,6 +34,7 @@ HKG,"Hong Kong, RAE da China",eletricidade,Acesso a eletricidade,100.0,2024,medi
 HKG,"Hong Kong, RAE da China",movel,Telemóveis,364.849,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 HKG,"Hong Kong, RAE da China",internet,Utilizadores de internet,95.7554,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 HKG,"Hong Kong, RAE da China",produtividade,Crescimento da produtividade,4.2908,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+HKG,"Hong Kong, RAE da China",conclusao_primario,Crianças que acabam o ensino primário,91.6803,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
 HKG,"Hong Kong, RAE da China",wgi_va,Voz dos cidadãos e eleições (Banco Mundial),37.1287,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 HKG,"Hong Kong, RAE da China",wgi_pv,Estabilidade política,70.8738,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 HKG,"Hong Kong, RAE da China",wgi_rq,Qualidade das regras para empresas,96.0784,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -77,4 +78,8 @@ HKG,"Hong Kong, RAE da China",alta_tecnologia,Exportações de alta tecnologia (
 HKG,"Hong Kong, RAE da China",bolsa,Valor das empresas cotadas em bolsa (% do PIB),1425.0128,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
 HKG,"Hong Kong, RAE da China",conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),97.308,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 HKG,"Hong Kong, RAE da China",pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),5.3902,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+HKG,"Hong Kong, RAE da China",exportacoes,Exportações de bens e serviços (% do PIB),199.7577,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+HKG,"Hong Kong, RAE da China",ied_entradas,Investimento estrangeiro que entra (% do PIB),28.3131,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+HKG,"Hong Kong, RAE da China",populacao_urbana,População a viver em cidades (%),100.0,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+HKG,"Hong Kong, RAE da China",participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),71.603,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 HKG,"Hong Kong, RAE da China",renovaveis,Energia renovável (% do consumo final),0.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

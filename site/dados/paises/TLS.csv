@@ -40,6 +40,10 @@ TLS,Timor-Leste,movel,Telemóveis,116.3824,2024,medido,Banco Mundial WDI (IT.CEL
 TLS,Timor-Leste,internet,Utilizadores de internet,35.042,2021,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 TLS,Timor-Leste,produtividade,Crescimento da produtividade,4.5036,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 TLS,Timor-Leste,pefa,Qualidade das estatísticas oficiais (Banco Mundial),60.5167,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+TLS,Timor-Leste,vacinacao,Crianças vacinadas contra o sarampo,72.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+TLS,Timor-Leste,medicos,Médicos,0.752,2020,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+TLS,Timor-Leste,conclusao_primario,Crianças que acabam o ensino primário,93.2105,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+TLS,Timor-Leste,cozinha_limpa,Casas que cozinham com gás ou eletricidade,19.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 TLS,Timor-Leste,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),64.3564,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 TLS,Timor-Leste,wgi_pv,Estabilidade política,66.9903,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 TLS,Timor-Leste,wgi_rq,Qualidade das regras para empresas,23.5294,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -88,4 +92,8 @@ TLS,Timor-Leste,alta_tecnologia,Exportações de alta tecnologia (% das exporta�
 TLS,Timor-Leste,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),46.7,2020,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
 TLS,Timor-Leste,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",11.9874,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 TLS,Timor-Leste,stress_hidrico,Água doce retirada face à disponível (%),28.2682,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+TLS,Timor-Leste,exportacoes,Exportações de bens e serviços (% do PIB),10.5576,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+TLS,Timor-Leste,ied_entradas,Investimento estrangeiro que entra (% do PIB),13.313,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+TLS,Timor-Leste,populacao_urbana,População a viver em cidades (%),28.7864,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+TLS,Timor-Leste,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),67.375,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 TLS,Timor-Leste,renovaveis,Energia renovável (% do consumo final),11.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

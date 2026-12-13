@@ -44,6 +44,10 @@ ARM,Arménia,movel,Telemóveis,134.8869,2024,medido,Banco Mundial WDI (IT.CEL.SE
 ARM,Arménia,internet,Utilizadores de internet,81.3393,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 ARM,Arménia,produtividade,Crescimento da produtividade,6.532,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 ARM,Arménia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),82.1804,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+ARM,Arménia,vacinacao,Crianças vacinadas contra o sarampo,96.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+ARM,Arménia,medicos,Médicos,3.36,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+ARM,Arménia,conclusao_primario,Crianças que acabam o ensino primário,98.2137,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+ARM,Arménia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 ARM,Arménia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),54.4554,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 ARM,Arménia,wgi_pv,Estabilidade política,29.6117,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 ARM,Arménia,wgi_rq,Qualidade das regras para empresas,62.2549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -96,4 +100,8 @@ ARM,Arménia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um
 ARM,Arménia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),23.3,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 ARM,Arménia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",28.5532,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 ARM,Arménia,stress_hidrico,Água doce retirada face à disponível (%),61.973,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+ARM,Arménia,exportacoes,Exportações de bens e serviços (% do PIB),48.0989,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+ARM,Arménia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.4212,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+ARM,Arménia,populacao_urbana,População a viver em cidades (%),65.9287,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+ARM,Arménia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),70.814,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 ARM,Arménia,renovaveis,Energia renovável (% do consumo final),9.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

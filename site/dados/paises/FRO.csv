@@ -29,4 +29,6 @@ FRO,Ilhas Faroé,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),4.
 FRO,Ilhas Faroé,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),34.5874,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 FRO,Ilhas Faroé,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0384,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
 FRO,Ilhas Faroé,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+FRO,Ilhas Faroé,exportacoes,Exportações de bens e serviços (% do PIB),54.5563,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+FRO,Ilhas Faroé,populacao_urbana,População a viver em cidades (%),39.6433,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 FRO,Ilhas Faroé,renovaveis,Energia renovável (% do consumo final),7.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

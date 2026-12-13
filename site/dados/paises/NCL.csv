@@ -40,4 +40,8 @@ NCL,Nova Caledónia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),33
 NCL,Nova Caledónia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),19.3729,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 NCL,Nova Caledónia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),17.0801,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
 NCL,Nova Caledónia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",16.7919,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+NCL,Nova Caledónia,exportacoes,Exportações de bens e serviços (% do PIB),11.6947,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+NCL,Nova Caledónia,ied_entradas,Investimento estrangeiro que entra (% do PIB),5.9076,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+NCL,Nova Caledónia,populacao_urbana,População a viver em cidades (%),68.1718,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+NCL,Nova Caledónia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),65.094,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 NCL,Nova Caledónia,renovaveis,Energia renovável (% do consumo final),9.6,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

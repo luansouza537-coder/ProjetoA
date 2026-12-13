@@ -40,6 +40,10 @@ CZE,Chéquia,movel,Telemóveis,126.6002,2024,medido,Banco Mundial WDI (IT.CEL.SE
 CZE,Chéquia,internet,Utilizadores de internet,87.6878,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 CZE,Chéquia,produtividade,Crescimento da produtividade,3.092,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 CZE,Chéquia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),87.01,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+CZE,Chéquia,vacinacao,Crianças vacinadas contra o sarampo,89.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+CZE,Chéquia,medicos,Médicos,4.352,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+CZE,Chéquia,conclusao_primario,Crianças que acabam o ensino primário,98.7294,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+CZE,Chéquia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 CZE,Chéquia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),88.6139,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 CZE,Chéquia,wgi_pv,Estabilidade política,81.068,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 CZE,Chéquia,wgi_rq,Qualidade das regras para empresas,87.7451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -92,4 +96,8 @@ CZE,Chéquia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um
 CZE,Chéquia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),21.5,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 CZE,Chéquia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",12.7488,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 CZE,Chéquia,stress_hidrico,Água doce retirada face à disponível (%),21.9738,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+CZE,Chéquia,exportacoes,Exportações de bens e serviços (% do PIB),66.9451,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+CZE,Chéquia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.6862,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+CZE,Chéquia,populacao_urbana,População a viver em cidades (%),72.8754,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+CZE,Chéquia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.514,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 CZE,Chéquia,renovaveis,Energia renovável (% do consumo final),17.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

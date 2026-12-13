@@ -42,6 +42,10 @@ BIH,Bósnia e Herzegovina,movel,Telemóveis,121.2324,2024,medido,Banco Mundial W
 BIH,Bósnia e Herzegovina,internet,Utilizadores de internet,86.1009,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 BIH,Bósnia e Herzegovina,produtividade,Crescimento da produtividade,3.6168,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 BIH,Bósnia e Herzegovina,pefa,Qualidade das estatísticas oficiais (Banco Mundial),68.5588,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+BIH,Bósnia e Herzegovina,vacinacao,Crianças vacinadas contra o sarampo,69.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+BIH,Bósnia e Herzegovina,medicos,Médicos,2.584,2019,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+BIH,Bósnia e Herzegovina,conclusao_primario,Crianças que acabam o ensino primário,100.5207,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+BIH,Bósnia e Herzegovina,cozinha_limpa,Casas que cozinham com gás ou eletricidade,65.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 BIH,Bósnia e Herzegovina,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),43.0693,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 BIH,Bósnia e Herzegovina,wgi_pv,Estabilidade política,32.0388,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 BIH,Bósnia e Herzegovina,wgi_rq,Qualidade das regras para empresas,38.7255,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -92,4 +96,8 @@ BIH,Bósnia e Herzegovina,conta_bancaria,Adultos com conta bancária ou de dinhe
 BIH,Bósnia e Herzegovina,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),23.6,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 BIH,Bósnia e Herzegovina,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",26.0887,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 BIH,Bósnia e Herzegovina,stress_hidrico,Água doce retirada face à disponível (%),2.0717,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+BIH,Bósnia e Herzegovina,exportacoes,Exportações de bens e serviços (% do PIB),41.0015,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+BIH,Bósnia e Herzegovina,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.6118,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+BIH,Bósnia e Herzegovina,populacao_urbana,População a viver em cidades (%),52.6915,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+BIH,Bósnia e Herzegovina,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),63.059,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 BIH,Bósnia e Herzegovina,renovaveis,Energia renovável (% do consumo final),36.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

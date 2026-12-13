@@ -35,6 +35,9 @@ LBY,Líbia,movel,Telemóveis,192.9731,2022,medido,Banco Mundial WDI (IT.CEL.SETS
 LBY,Líbia,internet,Utilizadores de internet,81.9545,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 LBY,Líbia,produtividade,Crescimento da produtividade,11.5778,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 LBY,Líbia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),34.7512,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+LBY,Líbia,vacinacao,Crianças vacinadas contra o sarampo,89.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+LBY,Líbia,medicos,Médicos,2.042,2017,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+LBY,Líbia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,95.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 LBY,Líbia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),13.8614,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 LBY,Líbia,wgi_pv,Estabilidade política,5.8252,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 LBY,Líbia,wgi_rq,Qualidade das regras para empresas,3.9216,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -81,4 +84,8 @@ LBY,Líbia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),
 LBY,Líbia,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),7.9,2022,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
 LBY,Líbia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",20.0145,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 LBY,Líbia,stress_hidrico,Água doce retirada face à disponível (%),817.1429,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+LBY,Líbia,exportacoes,Exportações de bens e serviços (% do PIB),71.7135,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+LBY,Líbia,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.7206,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+LBY,Líbia,populacao_urbana,População a viver em cidades (%),87.9112,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+LBY,Líbia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),51.428,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 LBY,Líbia,renovaveis,Energia renovável (% do consumo final),3.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

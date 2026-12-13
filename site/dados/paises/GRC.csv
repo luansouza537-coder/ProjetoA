@@ -39,6 +39,10 @@ GRC,Grécia,movel,Telemóveis,113.5976,2024,medido,Banco Mundial WDI (IT.CEL.SET
 GRC,Grécia,internet,Utilizadores de internet,86.2697,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 GRC,Grécia,produtividade,Crescimento da produtividade,0.6327,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 GRC,Grécia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),86.5842,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+GRC,Grécia,vacinacao,Crianças vacinadas contra o sarampo,91.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+GRC,Grécia,medicos,Médicos,6.576,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+GRC,Grécia,conclusao_primario,Crianças que acabam o ensino primário,99.9149,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+GRC,Grécia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 GRC,Grécia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),76.7327,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 GRC,Grécia,wgi_pv,Estabilidade política,55.3398,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 GRC,Grécia,wgi_rq,Qualidade das regras para empresas,70.5882,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -87,4 +91,8 @@ GRC,Grécia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%)
 GRC,Grécia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),26.0,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 GRC,Grécia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",14.1187,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 GRC,Grécia,stress_hidrico,Água doce retirada face à disponível (%),20.3257,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+GRC,Grécia,exportacoes,Exportações de bens e serviços (% do PIB),39.4618,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+GRC,Grécia,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.8371,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+GRC,Grécia,populacao_urbana,População a viver em cidades (%),79.2246,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+GRC,Grécia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),69.988,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 GRC,Grécia,renovaveis,Energia renovável (% do consumo final),21.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

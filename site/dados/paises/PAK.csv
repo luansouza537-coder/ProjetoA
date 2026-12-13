@@ -44,6 +44,10 @@ PAK,Paquistão,movel,Telemóveis,76.8545,2024,medido,Banco Mundial WDI (IT.CEL.S
 PAK,Paquistão,internet,Utilizadores de internet,57.253,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 PAK,Paquistão,produtividade,Crescimento da produtividade,1.2584,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 PAK,Paquistão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),68.0613,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+PAK,Paquistão,vacinacao,Crianças vacinadas contra o sarampo,86.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+PAK,Paquistão,medicos,Médicos,1.16,2021,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+PAK,Paquistão,conclusao_primario,Crianças que acabam o ensino primário,74.1353,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+PAK,Paquistão,cozinha_limpa,Casas que cozinham com gás ou eletricidade,51.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 PAK,Paquistão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),22.2772,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 PAK,Paquistão,wgi_pv,Estabilidade política,3.8835,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 PAK,Paquistão,wgi_rq,Qualidade das regras para empresas,16.1765,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -97,4 +101,8 @@ PAK,Paquistão,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler 
 PAK,Paquistão,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),27.7,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 PAK,Paquistão,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",58.3745,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 PAK,Paquistão,stress_hidrico,Água doce retirada face à disponível (%),109.9933,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+PAK,Paquistão,exportacoes,Exportações de bens e serviços (% do PIB),9.9852,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+PAK,Paquistão,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.4547,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+PAK,Paquistão,populacao_urbana,População a viver em cidades (%),39.5256,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+PAK,Paquistão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),54.738,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 PAK,Paquistão,renovaveis,Energia renovável (% do consumo final),41.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

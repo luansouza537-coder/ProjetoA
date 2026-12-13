@@ -68,6 +68,11 @@ indicadores:
   internet:             {fonte: wb, codigo: IT.NET.USER.ZS}
   produtividade:        {derivado: crescimento, series: {nivel: {fonte: wb, codigo: SL.GDP.PCAP.EM.KD}}, tipo: metodo, nota: "Variação anual do PIB por trabalhador (PPP constante)"}
   pefa:                 {fonte: wb, codigo: IQ.SPI.OVRL, tipo: substituicao, nome_fonte: "Banco Mundial (Statistical Performance Indicators)", nota: "Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"}   # v7.6
+  # v7.7
+  vacinacao:            {fonte: wb, codigo: SH.IMM.MEAS, nome_fonte: "OMS/UNICEF via Banco Mundial", nota: "Crianças de 12–23 meses vacinadas contra o sarampo (%)"}
+  medicos:              {fonte: wb, codigo: SH.MED.PHYS.ZS, nome_fonte: "OMS via Banco Mundial"}
+  conclusao_primario:   {fonte: wb, codigo: SE.PRM.CMPT.ZS, nome_fonte: "UNESCO via Banco Mundial", nota: "Taxa bruta de conclusão do ensino primário (pode passar de 100%)"}
+  cozinha_limpa:        {fonte: wb, codigo: EG.CFT.ACCS.ZS, nome_fonte: "OMS via Banco Mundial", nota: "População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"}
   # F2 — Qualidade institucional
   wgi_va:               {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_VA.EST, source: 3}}, tipo: metodo}
   wgi_pv:               {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_PV.EST, source: 3}}, tipo: metodo}
@@ -135,6 +140,10 @@ outros:
   rendimento_top10:     {fonte: wb, codigo: SI.DST.10TH.10, nome: "Parte do rendimento dos 10% mais ricos", unidade: "%", casas: 1}
   poluicao_ar:          {fonte: wb, codigo: EN.ATM.PM25.MC.M3, nome: "Poluição do ar (partículas finas PM2,5)", unidade: "µg/m³ (a OMS recomenda até 5)", casas: 0}
   stress_hidrico:       {fonte: wb, codigo: ER.H2O.FWST.ZS, nome: "Água doce retirada face à disponível", unidade: "%", casas: 0}
+  exportacoes:          {fonte: wb, codigo: NE.EXP.GNFS.ZS, nome: "Exportações de bens e serviços", unidade: "% do PIB", casas: 0}     # v7.7
+  ied_entradas:         {fonte: wb, codigo: BX.KLT.DINV.WD.GD.ZS, nome: "Investimento estrangeiro que entra", unidade: "% do PIB", casas: 1}
+  populacao_urbana:     {fonte: wb, codigo: SP.URB.TOTL.IN.ZS, nome: "População a viver em cidades", unidade: "%", casas: 0}
+  participacao_trabalho: {fonte: wb, codigo: SL.TLF.ACTI.ZS, nome: "Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho", unidade: "%", casas: 0}
   renovaveis:           {fonte: wb, codigo: EG.FEC.RNEW.ZS, nome: "Energia renovável", unidade: "% do consumo final", casas: 0}
 
 # Perfis de aplicabilidade (provisórios). Os restantes países são P4.

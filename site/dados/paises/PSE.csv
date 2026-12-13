@@ -33,6 +33,9 @@ PSE,Territórios palestinianos,movel,Telemóveis,76.6919,2023,medido,Banco Mundi
 PSE,Territórios palestinianos,internet,Utilizadores de internet,86.6377,2023,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 PSE,Territórios palestinianos,produtividade,Crescimento da produtividade,-5.1552,2022,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 PSE,Territórios palestinianos,pefa,Qualidade das estatísticas oficiais (Banco Mundial),74.4004,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+PSE,Territórios palestinianos,vacinacao,Crianças vacinadas contra o sarampo,89.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+PSE,Territórios palestinianos,medicos,Médicos,2.168,2018,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+PSE,Territórios palestinianos,conclusao_primario,Crianças que acabam o ensino primário,91.1695,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
 PSE,Territórios palestinianos,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),20.7921,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 PSE,Territórios palestinianos,wgi_pv,Estabilidade política,4.3689,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 PSE,Territórios palestinianos,wgi_rq,Qualidade das regras para empresas,38.2353,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -72,4 +75,8 @@ PSE,Territórios palestinianos,desnutricao_cronica,Crianças com menos de 5 anos
 PSE,Territórios palestinianos,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),27.1,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 PSE,Territórios palestinianos,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",22.3941,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 PSE,Territórios palestinianos,stress_hidrico,Água doce retirada face à disponível (%),47.7535,2021,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+PSE,Territórios palestinianos,exportacoes,Exportações de bens e serviços (% do PIB),21.2278,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+PSE,Territórios palestinianos,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.9213,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+PSE,Territórios palestinianos,populacao_urbana,População a viver em cidades (%),87.3819,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+PSE,Territórios palestinianos,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),47.313,2022,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 PSE,Territórios palestinianos,renovaveis,Energia renovável (% do consumo final),15.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

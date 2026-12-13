@@ -40,6 +40,10 @@ MUS,Maurícia,movel,Telemóveis,172.6836,2024,medido,Banco Mundial WDI (IT.CEL.S
 MUS,Maurícia,internet,Utilizadores de internet,73.3079,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 MUS,Maurícia,produtividade,Crescimento da produtividade,3.2898,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 MUS,Maurícia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),80.4412,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+MUS,Maurícia,vacinacao,Crianças vacinadas contra o sarampo,98.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+MUS,Maurícia,medicos,Médicos,1.436,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+MUS,Maurícia,conclusao_primario,Crianças que acabam o ensino primário,83.25,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+MUS,Maurícia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 MUS,Maurícia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),70.297,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 MUS,Maurícia,wgi_pv,Estabilidade política,77.1845,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 MUS,Maurícia,wgi_rq,Qualidade das regras para empresas,81.8627,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -92,4 +96,8 @@ MUS,Maurícia,bolsa,Valor das empresas cotadas em bolsa (% do PIB),55.0228,2025,
 MUS,Maurícia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),89.5984,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 MUS,Maurícia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",14.0611,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 MUS,Maurícia,stress_hidrico,Água doce retirada face à disponível (%),22.9735,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+MUS,Maurícia,exportacoes,Exportações de bens e serviços (% do PIB),65.0364,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+MUS,Maurícia,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.9786,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+MUS,Maurícia,populacao_urbana,População a viver em cidades (%),39.037,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+MUS,Maurícia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),68.781,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 MUS,Maurícia,renovaveis,Energia renovável (% do consumo final),8.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

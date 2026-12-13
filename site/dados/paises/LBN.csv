@@ -42,6 +42,10 @@ LBN,Líbano,movel,Telemóveis,74.0148,2022,medido,Banco Mundial WDI (IT.CEL.SETS
 LBN,Líbano,internet,Utilizadores de internet,80.634,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 LBN,Líbano,produtividade,Crescimento da produtividade,-2.0771,2023,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 LBN,Líbano,pefa,Qualidade das estatísticas oficiais (Banco Mundial),57.8137,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+LBN,Líbano,vacinacao,Crianças vacinadas contra o sarampo,67.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+LBN,Líbano,medicos,Médicos,2.68,2020,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+LBN,Líbano,conclusao_primario,Crianças que acabam o ensino primário,67.2665,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+LBN,Líbano,cozinha_limpa,Casas que cozinham com gás ou eletricidade,90.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 LBN,Líbano,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),36.1386,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 LBN,Líbano,wgi_pv,Estabilidade política,11.6505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 LBN,Líbano,wgi_rq,Qualidade das regras para empresas,18.1373,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -92,4 +96,8 @@ LBN,Líbano,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura p
 LBN,Líbano,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),25.6,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 LBN,Líbano,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",26.6949,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 LBN,Líbano,stress_hidrico,Água doce retirada face à disponível (%),58.793,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+LBN,Líbano,exportacoes,Exportações de bens e serviços (% do PIB),23.3165,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+LBN,Líbano,ied_entradas,Investimento estrangeiro que entra (% do PIB),6.7925,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+LBN,Líbano,populacao_urbana,População a viver em cidades (%),90.9602,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+LBN,Líbano,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),48.033,2023,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 LBN,Líbano,renovaveis,Energia renovável (% do consumo final),6.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

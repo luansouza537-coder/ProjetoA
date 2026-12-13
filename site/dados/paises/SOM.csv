@@ -29,6 +29,9 @@ SOM,Somália,movel,Telemóveis,53.958,2023,medido,Banco Mundial WDI (IT.CEL.SETS
 SOM,Somália,internet,Utilizadores de internet,27.9402,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 SOM,Somália,produtividade,Crescimento da produtividade,-0.3054,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 SOM,Somália,pefa,Qualidade das estatísticas oficiais (Banco Mundial),51.7108,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+SOM,Somália,vacinacao,Crianças vacinadas contra o sarampo,64.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+SOM,Somália,medicos,Médicos,0.048,2014,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+SOM,Somália,cozinha_limpa,Casas que cozinham com gás ou eletricidade,5.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 SOM,Somália,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),10.396,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 SOM,Somália,wgi_pv,Estabilidade política,1.4563,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 SOM,Somália,wgi_rq,Qualidade das regras para empresas,3.4314,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -70,4 +73,8 @@ SOM,Somália,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, min�
 SOM,Somália,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),20.4271,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 SOM,Somália,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",18.5403,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 SOM,Somália,stress_hidrico,Água doce retirada face à disponível (%),24.5277,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+SOM,Somália,exportacoes,Exportações de bens e serviços (% do PIB),29.2485,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+SOM,Somália,ied_entradas,Investimento estrangeiro que entra (% do PIB),6.4178,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+SOM,Somália,populacao_urbana,População a viver em cidades (%),55.1399,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+SOM,Somália,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),34.776,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 SOM,Somália,renovaveis,Energia renovável (% do consumo final),95.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

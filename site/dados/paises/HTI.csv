@@ -39,6 +39,9 @@ HTI,Haiti,movel,Telemóveis,65.1889,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P
 HTI,Haiti,internet,Utilizadores de internet,47.8614,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 HTI,Haiti,produtividade,Crescimento da produtividade,-3.9296,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 HTI,Haiti,pefa,Qualidade das estatísticas oficiais (Banco Mundial),38.7442,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+HTI,Haiti,vacinacao,Crianças vacinadas contra o sarampo,77.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+HTI,Haiti,medicos,Médicos,0.292,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+HTI,Haiti,cozinha_limpa,Casas que cozinham com gás ou eletricidade,6.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 HTI,Haiti,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),19.3069,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 HTI,Haiti,wgi_pv,Estabilidade política,11.165,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 HTI,Haiti,wgi_rq,Qualidade das regras para empresas,5.3922,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -86,4 +89,8 @@ HTI,Haiti,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),5.5048
 HTI,Haiti,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),22.0,2023,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
 HTI,Haiti,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",15.8128,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 HTI,Haiti,stress_hidrico,Água doce retirada face à disponível (%),13.3838,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+HTI,Haiti,exportacoes,Exportações de bens e serviços (% do PIB),1.56,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+HTI,Haiti,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.038,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+HTI,Haiti,populacao_urbana,População a viver em cidades (%),55.6149,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+HTI,Haiti,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),65.312,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 HTI,Haiti,renovaveis,Energia renovável (% do consumo final),76.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

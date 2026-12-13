@@ -30,6 +30,10 @@ KIR,Quiribáti,eletricidade,Acesso a eletricidade,97.7,2024,medido,Banco Mundial
 KIR,Quiribáti,movel,Telemóveis,53.5244,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 KIR,Quiribáti,internet,Utilizadores de internet,89.4403,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 KIR,Quiribáti,pefa,Qualidade das estatísticas oficiais (Banco Mundial),50.0417,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+KIR,Quiribáti,vacinacao,Crianças vacinadas contra o sarampo,79.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+KIR,Quiribáti,medicos,Médicos,0.193,2013,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+KIR,Quiribáti,conclusao_primario,Crianças que acabam o ensino primário,92.8148,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+KIR,Quiribáti,cozinha_limpa,Casas que cozinham com gás ou eletricidade,24.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 KIR,Quiribáti,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),82.1782,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 KIR,Quiribáti,wgi_pv,Estabilidade política,90.2913,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 KIR,Quiribáti,wgi_rq,Qualidade das regras para empresas,37.2549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -68,4 +72,7 @@ KIR,Quiribáti,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),2
 KIR,Quiribáti,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),2.2969,2021,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 KIR,Quiribáti,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),20.9,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 KIR,Quiribáti,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",3.867,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+KIR,Quiribáti,exportacoes,Exportações de bens e serviços (% do PIB),4.5159,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+KIR,Quiribáti,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.1915,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+KIR,Quiribáti,populacao_urbana,População a viver em cidades (%),63.3851,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 KIR,Quiribáti,renovaveis,Energia renovável (% do consumo final),41.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

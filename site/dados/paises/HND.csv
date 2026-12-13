@@ -43,6 +43,10 @@ HND,Honduras,movel,Telemóveis,70.9397,2024,medido,Banco Mundial WDI (IT.CEL.SET
 HND,Honduras,internet,Utilizadores de internet,58.6227,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 HND,Honduras,produtividade,Crescimento da produtividade,1.6078,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 HND,Honduras,pefa,Qualidade das estatísticas oficiais (Banco Mundial),65.6825,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+HND,Honduras,vacinacao,Crianças vacinadas contra o sarampo,79.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+HND,Honduras,medicos,Médicos,0.489,2020,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+HND,Honduras,conclusao_primario,Crianças que acabam o ensino primário,71.9895,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+HND,Honduras,cozinha_limpa,Casas que cozinham com gás ou eletricidade,57.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 HND,Honduras,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),35.6436,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 HND,Honduras,wgi_pv,Estabilidade política,29.1262,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 HND,Honduras,wgi_rq,Qualidade das regras para empresas,28.9216,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -97,4 +101,8 @@ HND,Honduras,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura 
 HND,Honduras,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),32.3,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 HND,Honduras,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",30.7189,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 HND,Honduras,stress_hidrico,Água doce retirada face à disponível (%),4.6213,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+HND,Honduras,exportacoes,Exportações de bens e serviços (% do PIB),34.9917,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+HND,Honduras,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.7092,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+HND,Honduras,populacao_urbana,População a viver em cidades (%),59.2517,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+HND,Honduras,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),58.723,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 HND,Honduras,renovaveis,Energia renovável (% do consumo final),45.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

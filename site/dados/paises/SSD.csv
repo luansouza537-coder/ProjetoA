@@ -36,6 +36,10 @@ SSD,Sudão do Sul,eletricidade,Acesso a eletricidade,5.4,2024,medido,Banco Mundi
 SSD,Sudão do Sul,movel,Telemóveis,46.6152,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 SSD,Sudão do Sul,internet,Utilizadores de internet,6.671,2019,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 SSD,Sudão do Sul,pefa,Qualidade das estatísticas oficiais (Banco Mundial),27.1225,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+SSD,Sudão do Sul,vacinacao,Crianças vacinadas contra o sarampo,72.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+SSD,Sudão do Sul,medicos,Médicos,0.041,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+SSD,Sudão do Sul,conclusao_primario,Crianças que acabam o ensino primário,28.6641,2011,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+SSD,Sudão do Sul,cozinha_limpa,Casas que cozinham com gás ou eletricidade,0.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 SSD,Sudão do Sul,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),2.9703,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 SSD,Sudão do Sul,wgi_pv,Estabilidade política,10.1942,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 SSD,Sudão do Sul,wgi_rq,Qualidade das regras para empresas,1.4706,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -75,4 +79,6 @@ SSD,Sudão do Sul,massa_monetaria,Massa monetária (M2) (% do PIB),21.0221,2025,
 SSD,Sudão do Sul,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),5.8314,2021,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 SSD,Sudão do Sul,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",23.6747,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 SSD,Sudão do Sul,stress_hidrico,Água doce retirada face à disponível (%),4.2261,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+SSD,Sudão do Sul,populacao_urbana,População a viver em cidades (%),21.6844,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+SSD,Sudão do Sul,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),74.349,2023,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 SSD,Sudão do Sul,renovaveis,Energia renovável (% do consumo final),32.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

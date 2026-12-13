@@ -39,6 +39,10 @@ BFA,Burquina Faso,movel,Telemóveis,116.5896,2024,medido,Banco Mundial WDI (IT.C
 BFA,Burquina Faso,internet,Utilizadores de internet,28.2527,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 BFA,Burquina Faso,produtividade,Crescimento da produtividade,2.0105,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 BFA,Burquina Faso,pefa,Qualidade das estatísticas oficiais (Banco Mundial),76.3679,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+BFA,Burquina Faso,vacinacao,Crianças vacinadas contra o sarampo,88.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+BFA,Burquina Faso,medicos,Médicos,0.148,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+BFA,Burquina Faso,conclusao_primario,Crianças que acabam o ensino primário,51.9893,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+BFA,Burquina Faso,cozinha_limpa,Casas que cozinham com gás ou eletricidade,18.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 BFA,Burquina Faso,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),20.297,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 BFA,Burquina Faso,wgi_pv,Estabilidade política,6.3107,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 BFA,Burquina Faso,wgi_rq,Qualidade das regras para empresas,29.4118,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -90,4 +94,8 @@ BFA,Burquina Faso,desnutricao_cronica,Crianças com menos de 5 anos com baixa al
 BFA,Burquina Faso,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),30.2,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 BFA,Burquina Faso,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",37.3246,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 BFA,Burquina Faso,stress_hidrico,Água doce retirada face à disponível (%),7.8203,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+BFA,Burquina Faso,exportacoes,Exportações de bens e serviços (% do PIB),34.9899,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+BFA,Burquina Faso,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.1289,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+BFA,Burquina Faso,populacao_urbana,População a viver em cidades (%),28.9226,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+BFA,Burquina Faso,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),71.219,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 BFA,Burquina Faso,renovaveis,Energia renovável (% do consumo final),71.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

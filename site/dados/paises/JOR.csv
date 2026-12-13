@@ -43,6 +43,10 @@ JOR,Jordânia,movel,Telemóveis,69.6426,2024,medido,Banco Mundial WDI (IT.CEL.SE
 JOR,Jordânia,internet,Utilizadores de internet,95.6224,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 JOR,Jordânia,produtividade,Crescimento da produtividade,2.1039,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 JOR,Jordânia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),78.8133,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+JOR,Jordânia,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+JOR,Jordânia,medicos,Médicos,2.851,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+JOR,Jordânia,conclusao_primario,Crianças que acabam o ensino primário,97.0489,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+JOR,Jordânia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 JOR,Jordânia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),32.6733,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 JOR,Jordânia,wgi_pv,Estabilidade política,33.9806,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 JOR,Jordânia,wgi_rq,Qualidade das regras para empresas,66.1765,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -95,4 +99,7 @@ JOR,Jordânia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler u
 JOR,Jordânia,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),8.2,2023,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
 JOR,Jordânia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",32.632,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 JOR,Jordânia,stress_hidrico,Água doce retirada face à disponível (%),105.2021,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+JOR,Jordânia,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.2819,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+JOR,Jordânia,populacao_urbana,População a viver em cidades (%),93.2085,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+JOR,Jordânia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),42.768,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 JOR,Jordânia,renovaveis,Energia renovável (% do consumo final),11.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

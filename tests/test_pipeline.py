@@ -18,7 +18,9 @@ def test_todos_os_indicadores_existem_no_metodo():
     v7 = carregar_config(RAIZ / "config" / "v7-rascunho.yaml")
     v69 = carregar_config(RAIZ / "config" / "v6.9.yaml")
     v71 = carregar_config(RAIZ / "config" / "v7.1.yaml")
-    for b in [*CFG["blocos"].values(), *v7["blocos"].values(), *v69["blocos"].values(), *v71["blocos"].values()]:
+    v77 = carregar_config(RAIZ / "config" / "v7.7.yaml")
+    for b in [*CFG["blocos"].values(), *v7["blocos"].values(), *v69["blocos"].values(), *v71["blocos"].values(),
+              *v77["blocos"].values()]:
         for lid, linha in b["indicadores"].items():
             ids |= set(linha["sub"]) if "sub" in linha else {lid}
     entradas_derivadas = {"ied_liquido", "regime"}  # entrada do Basic Balance; tipo de regime (só informativo)
@@ -402,3 +404,13 @@ def test_v76_versoes_antigas_ignoram_o_spi():
         assert "pefa" in carregar_config(RAIZ / "config" / f"{v}.yaml")["ignorar_dados"], v
     c = carregar_config(RAIZ / "config" / "v7.6.yaml")
     assert "pefa" not in c["ignorar_dados"] and c["usar_alternativas"] == ["juros_receita"]
+
+
+def test_v77_dados_novos_so_na_v77():
+    novos = {"vacinacao", "medicos", "conclusao_primario", "cozinha_limpa"}
+
+    def folhas(c):
+        return {f for b in c["blocos"].values() for lid, l in b["indicadores"].items()
+                for f in (l["sub"] if "sub" in l else {lid: l})}
+    assert novos <= folhas(carregar_config(RAIZ / "config" / "v7.7.yaml"))
+    assert not novos & folhas(carregar_config(RAIZ / "config" / "v7.6.yaml"))    # versões antigas não mudam

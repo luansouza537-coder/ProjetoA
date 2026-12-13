@@ -40,6 +40,10 @@ HRV,Croácia,movel,Telemóveis,121.7325,2024,medido,Banco Mundial WDI (IT.CEL.SE
 HRV,Croácia,internet,Utilizadores de internet,83.6324,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 HRV,Croácia,produtividade,Crescimento da produtividade,3.2962,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 HRV,Croácia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),85.0504,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+HRV,Croácia,vacinacao,Crianças vacinadas contra o sarampo,90.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+HRV,Croácia,medicos,Médicos,3.909,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+HRV,Croácia,conclusao_primario,Crianças que acabam o ensino primário,100.5164,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+HRV,Croácia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,97.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 HRV,Croácia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),74.2574,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 HRV,Croácia,wgi_pv,Estabilidade política,67.9612,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 HRV,Croácia,wgi_rq,Qualidade das regras para empresas,71.5686,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -89,4 +93,8 @@ HRV,Croácia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um
 HRV,Croácia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),23.3,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 HRV,Croácia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",15.7787,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 HRV,Croácia,stress_hidrico,Água doce retirada face à disponível (%),1.5096,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+HRV,Croácia,exportacoes,Exportações de bens e serviços (% do PIB),47.972,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+HRV,Croácia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.8467,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+HRV,Croácia,populacao_urbana,População a viver em cidades (%),57.8145,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+HRV,Croácia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),70.42,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 HRV,Croácia,renovaveis,Energia renovável (% do consumo final),34.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

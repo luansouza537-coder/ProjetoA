@@ -43,6 +43,10 @@ MNE,Montenegro,movel,Telemóveis,221.6873,2024,medido,Banco Mundial WDI (IT.CEL.
 MNE,Montenegro,internet,Utilizadores de internet,88.8826,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 MNE,Montenegro,produtividade,Crescimento da produtividade,3.4119,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 MNE,Montenegro,pefa,Qualidade das estatísticas oficiais (Banco Mundial),73.8921,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+MNE,Montenegro,vacinacao,Crianças vacinadas contra o sarampo,23.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+MNE,Montenegro,medicos,Médicos,2.783,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+MNE,Montenegro,conclusao_primario,Crianças que acabam o ensino primário,106.7342,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+MNE,Montenegro,cozinha_limpa,Casas que cozinham com gás ou eletricidade,73.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 MNE,Montenegro,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),63.3663,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 MNE,Montenegro,wgi_pv,Estabilidade política,60.1942,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 MNE,Montenegro,wgi_rq,Qualidade das regras para empresas,61.7647,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -90,4 +94,8 @@ MNE,Montenegro,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel 
 MNE,Montenegro,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),15.8113,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
 MNE,Montenegro,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),24.7,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 MNE,Montenegro,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",18.4547,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+MNE,Montenegro,exportacoes,Exportações de bens e serviços (% do PIB),40.0627,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+MNE,Montenegro,ied_entradas,Investimento estrangeiro que entra (% do PIB),7.3238,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+MNE,Montenegro,populacao_urbana,População a viver em cidades (%),65.6085,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+MNE,Montenegro,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),70.869,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 MNE,Montenegro,renovaveis,Energia renovável (% do consumo final),39.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

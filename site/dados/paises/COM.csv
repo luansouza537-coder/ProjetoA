@@ -42,6 +42,10 @@ COM,Comores,movel,Telemóveis,109.8556,2023,medido,Banco Mundial WDI (IT.CEL.SET
 COM,Comores,internet,Utilizadores de internet,32.5175,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 COM,Comores,produtividade,Crescimento da produtividade,0.7487,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 COM,Comores,pefa,Qualidade das estatísticas oficiais (Banco Mundial),50.5037,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+COM,Comores,vacinacao,Crianças vacinadas contra o sarampo,70.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+COM,Comores,medicos,Médicos,0.424,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+COM,Comores,conclusao_primario,Crianças que acabam o ensino primário,72.7188,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+COM,Comores,cozinha_limpa,Casas que cozinham com gás ou eletricidade,11.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 COM,Comores,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),24.2574,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 COM,Comores,wgi_pv,Estabilidade política,35.4369,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 COM,Comores,wgi_rq,Qualidade das regras para empresas,11.7647,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -90,4 +94,8 @@ COM,Comores,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura p
 COM,Comores,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),24.6,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 COM,Comores,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",10.1728,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 COM,Comores,stress_hidrico,Água doce retirada face à disponível (%),0.8333,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+COM,Comores,exportacoes,Exportações de bens e serviços (% do PIB),9.2978,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+COM,Comores,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.5069,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+COM,Comores,populacao_urbana,População a viver em cidades (%),33.9415,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+COM,Comores,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),57.387,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 COM,Comores,renovaveis,Energia renovável (% do consumo final),39.3,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

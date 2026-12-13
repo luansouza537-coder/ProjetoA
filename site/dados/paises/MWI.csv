@@ -42,6 +42,10 @@ MWI,Maláui,movel,Telemóveis,69.2605,2024,medido,Banco Mundial WDI (IT.CEL.SETS
 MWI,Maláui,internet,Utilizadores de internet,18.9616,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 MWI,Maláui,produtividade,Crescimento da produtividade,-1.0778,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 MWI,Maláui,pefa,Qualidade das estatísticas oficiais (Banco Mundial),64.3438,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+MWI,Maláui,vacinacao,Crianças vacinadas contra o sarampo,89.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+MWI,Maláui,medicos,Médicos,0.054,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+MWI,Maláui,conclusao_primario,Crianças que acabam o ensino primário,70.1399,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+MWI,Maláui,cozinha_limpa,Casas que cozinham com gás ou eletricidade,2.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 MWI,Maláui,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),50.495,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 MWI,Maláui,wgi_pv,Estabilidade política,38.3495,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 MWI,Maláui,wgi_rq,Qualidade das regras para empresas,30.8824,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -93,4 +97,8 @@ MWI,Maláui,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura p
 MWI,Maláui,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),31.0,2019,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 MWI,Maláui,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",16.7212,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 MWI,Maláui,stress_hidrico,Água doce retirada face à disponível (%),17.5048,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+MWI,Maláui,exportacoes,Exportações de bens e serviços (% do PIB),10.6489,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+MWI,Maláui,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.5536,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+MWI,Maláui,populacao_urbana,População a viver em cidades (%),17.595,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+MWI,Maláui,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),63.228,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 MWI,Maláui,renovaveis,Energia renovável (% do consumo final),62.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

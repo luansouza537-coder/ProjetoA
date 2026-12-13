@@ -11,6 +11,7 @@ TCA,Ilhas Turcas e Caicos,agua,Acesso a água potável,98.8323,2024,medido,Banco
 TCA,Ilhas Turcas e Caicos,saneamento,Acesso a saneamento,93.1526,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 TCA,Ilhas Turcas e Caicos,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
 TCA,Ilhas Turcas e Caicos,movel,Telemóveis,109.7524,2004,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+TCA,Ilhas Turcas e Caicos,conclusao_primario,Crianças que acabam o ensino primário,132.4211,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
 TCA,Ilhas Turcas e Caicos,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0105,2012,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 TCA,Ilhas Turcas e Caicos,protecao_social,Pessoas com alguma proteção social,52.1,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 TCA,Ilhas Turcas e Caicos,esperanca_vida,Esperança de vida,78.181,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -35,4 +36,6 @@ TCA,Ilhas Turcas e Caicos,despesa_educacao,Despesa pública em educação (% do 
 TCA,Ilhas Turcas e Caicos,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.9232,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
 TCA,Ilhas Turcas e Caicos,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0033,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
 TCA,Ilhas Turcas e Caicos,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),4.6,2020,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+TCA,Ilhas Turcas e Caicos,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.5209,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+TCA,Ilhas Turcas e Caicos,populacao_urbana,População a viver em cidades (%),94.3959,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 TCA,Ilhas Turcas e Caicos,renovaveis,Energia renovável (% do consumo final),0.8,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

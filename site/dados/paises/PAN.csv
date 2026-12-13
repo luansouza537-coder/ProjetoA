@@ -40,6 +40,10 @@ PAN,Panamá,movel,Telemóveis,156.5865,2023,medido,Banco Mundial WDI (IT.CEL.SET
 PAN,Panamá,internet,Utilizadores de internet,72.7715,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 PAN,Panamá,produtividade,Crescimento da produtividade,2.4995,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 PAN,Panamá,pefa,Qualidade das estatísticas oficiais (Banco Mundial),77.7325,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+PAN,Panamá,vacinacao,Crianças vacinadas contra o sarampo,93.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+PAN,Panamá,medicos,Médicos,1.625,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+PAN,Panamá,conclusao_primario,Crianças que acabam o ensino primário,96.2007,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+PAN,Panamá,cozinha_limpa,Casas que cozinham com gás ou eletricidade,94.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 PAN,Panamá,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),65.8416,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 PAN,Panamá,wgi_pv,Estabilidade política,54.3689,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 PAN,Panamá,wgi_rq,Qualidade das regras para empresas,49.0196,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -89,4 +93,8 @@ PAN,Panamá,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura p
 PAN,Panamá,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),37.6,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 PAN,Panamá,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",15.1211,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 PAN,Panamá,stress_hidrico,Água doce retirada face à disponível (%),0.9011,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+PAN,Panamá,exportacoes,Exportações de bens e serviços (% do PIB),44.3578,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+PAN,Panamá,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.0374,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+PAN,Panamá,populacao_urbana,População a viver em cidades (%),66.1501,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+PAN,Panamá,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),71.932,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 PAN,Panamá,renovaveis,Energia renovável (% do consumo final),28.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

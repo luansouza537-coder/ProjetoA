@@ -43,6 +43,10 @@ KGZ,Quirguistão,movel,Telemóveis,107.4923,2024,medido,Banco Mundial WDI (IT.CE
 KGZ,Quirguistão,internet,Utilizadores de internet,92.0286,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 KGZ,Quirguistão,produtividade,Crescimento da produtividade,8.8122,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 KGZ,Quirguistão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),79.1479,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+KGZ,Quirguistão,vacinacao,Crianças vacinadas contra o sarampo,96.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+KGZ,Quirguistão,medicos,Médicos,1.568,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+KGZ,Quirguistão,conclusao_primario,Crianças que acabam o ensino primário,95.3121,2025,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+KGZ,Quirguistão,cozinha_limpa,Casas que cozinham com gás ou eletricidade,82.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 KGZ,Quirguistão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),29.703,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 KGZ,Quirguistão,wgi_pv,Estabilidade política,42.7184,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 KGZ,Quirguistão,wgi_rq,Qualidade das regras para empresas,39.7059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -95,4 +99,8 @@ KGZ,Quirguistão,desnutricao_cronica,Crianças com menos de 5 anos com baixa alt
 KGZ,Quirguistão,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),22.9,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 KGZ,Quirguistão,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",20.1239,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 KGZ,Quirguistão,stress_hidrico,Água doce retirada face à disponível (%),50.039,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+KGZ,Quirguistão,exportacoes,Exportações de bens e serviços (% do PIB),26.8115,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+KGZ,Quirguistão,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.8395,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+KGZ,Quirguistão,populacao_urbana,População a viver em cidades (%),34.7464,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+KGZ,Quirguistão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),61.075,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 KGZ,Quirguistão,renovaveis,Energia renovável (% do consumo final),27.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

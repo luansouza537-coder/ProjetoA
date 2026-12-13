@@ -42,6 +42,10 @@ MOZ,Moçambique,movel,Telemóveis,49.5048,2024,medido,Banco Mundial WDI (IT.CEL.
 MOZ,Moçambique,internet,Utilizadores de internet,20.5273,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 MOZ,Moçambique,produtividade,Crescimento da produtividade,-3.8057,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 MOZ,Moçambique,pefa,Qualidade das estatísticas oficiais (Banco Mundial),66.7375,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+MOZ,Moçambique,vacinacao,Crianças vacinadas contra o sarampo,65.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+MOZ,Moçambique,medicos,Médicos,0.175,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+MOZ,Moçambique,conclusao_primario,Crianças que acabam o ensino primário,72.3656,2022,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+MOZ,Moçambique,cozinha_limpa,Casas que cozinham com gás ou eletricidade,8.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 MOZ,Moçambique,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),29.2079,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 MOZ,Moçambique,wgi_pv,Estabilidade política,9.2233,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 MOZ,Moçambique,wgi_rq,Qualidade das regras para empresas,22.549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -93,4 +97,8 @@ MOZ,Moçambique,desnutricao_cronica,Crianças com menos de 5 anos com baixa altu
 MOZ,Moçambique,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),40.8,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 MOZ,Moçambique,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",13.7217,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 MOZ,Moçambique,stress_hidrico,Água doce retirada face à disponível (%),1.7515,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+MOZ,Moçambique,exportacoes,Exportações de bens e serviços (% do PIB),41.3815,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+MOZ,Moçambique,ied_entradas,Investimento estrangeiro que entra (% do PIB),25.7844,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+MOZ,Moçambique,populacao_urbana,População a viver em cidades (%),37.2078,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+MOZ,Moçambique,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),79.147,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 MOZ,Moçambique,renovaveis,Energia renovável (% do consumo final),76.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

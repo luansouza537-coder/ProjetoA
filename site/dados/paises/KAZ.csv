@@ -42,6 +42,10 @@ KAZ,Cazaquistão,movel,Telemóveis,127.0852,2024,medido,Banco Mundial WDI (IT.CE
 KAZ,Cazaquistão,internet,Utilizadores de internet,93.3917,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 KAZ,Cazaquistão,produtividade,Crescimento da produtividade,9.1545,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 KAZ,Cazaquistão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),84.8933,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+KAZ,Cazaquistão,vacinacao,Crianças vacinadas contra o sarampo,93.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+KAZ,Cazaquistão,medicos,Médicos,3.754,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+KAZ,Cazaquistão,conclusao_primario,Crianças que acabam o ensino primário,98.0851,2025,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+KAZ,Cazaquistão,cozinha_limpa,Casas que cozinham com gás ou eletricidade,96.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 KAZ,Cazaquistão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),27.2277,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 KAZ,Cazaquistão,wgi_pv,Estabilidade política,36.4078,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 KAZ,Cazaquistão,wgi_rq,Qualidade das regras para empresas,55.8824,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -95,4 +99,8 @@ KAZ,Cazaquistão,pobreza_aprendizagem,Crianças de 10 anos que não conseguem le
 KAZ,Cazaquistão,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),24.8,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 KAZ,Cazaquistão,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",19.5961,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 KAZ,Cazaquistão,stress_hidrico,Água doce retirada face à disponível (%),34.6269,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+KAZ,Cazaquistão,exportacoes,Exportações de bens e serviços (% do PIB),31.5872,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+KAZ,Cazaquistão,ied_entradas,Investimento estrangeiro que entra (% do PIB),-0.2992,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+KAZ,Cazaquistão,populacao_urbana,População a viver em cidades (%),62.3856,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+KAZ,Cazaquistão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),76.975,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 KAZ,Cazaquistão,renovaveis,Energia renovável (% do consumo final),2.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

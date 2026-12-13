@@ -1,0 +1,34 @@
+# v7.7 — quatro dados novos na nota (saúde, educação e infraestruturas). Ver docs/alteracoes_v7.7.md.
+# Só mudam os pesos dentro das linhas: as áreas e as linhas mantêm o seu peso.
+herda: v7.6.yaml
+versao: "7.7"
+
+blocos:
+  E:
+    indicadores:
+      saude_linha:
+        sub:
+          mortalidade_infantil: {peso: 25}
+          oop_saude: {peso: 15}
+          esperanca_vida: {peso: 25}
+          subnutricao: {peso: 15}
+          # Meta da OMS: 95% das crianças vacinadas (sarampo, 1.ª dose). Abaixo de 80% há surtos.
+          vacinacao: {nome: "Vacinação contra o sarampo (% das crianças de 12–23 meses)", peso: 10, escala: {tipo: banda, verde: 95, vermelho: 80}, janela: indice_anual}
+          # Abaixo de 1 médico por 1.000 habitantes a OMS fala de falta crítica; os países ricos têm 3 a 4.
+          medicos: {nome: "Médicos por 1.000 habitantes", peso: 10, escala: {tipo: banda, verde: 2.5, vermelho: 1}, janela: periodico}
+      educacao_linha:
+        nome: Educação
+        sub:
+          matricula_superior: {peso: 30}
+          lays: {peso: 20}
+          anos_escolaridade: {peso: 30}
+          conclusao_primario: {nome: "Conclusão do ensino primário (% da idade; taxa bruta)", peso: 20, escala: {tipo: banda, verde: 95, vermelho: 70}, janela: inquerito}
+  F1:
+    indicadores:
+      infraestrutura:
+        sub:
+          agua: {peso: 25}
+          saneamento: {peso: 25}
+          eletricidade: {peso: 25}
+          # Cozinhar com lenha ou carvão: poluição dentro de casa, tempo perdido a apanhar lenha, desflorestação.
+          cozinha_limpa: {nome: "Acesso a gás ou eletricidade para cozinhar (%)", peso: 25, escala: {tipo: banda, verde: 95, vermelho: 50}, janela: indice_anual}

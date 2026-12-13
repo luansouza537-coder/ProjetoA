@@ -41,6 +41,10 @@ URY,Uruguai,movel,Telemóveis,145.5018,2024,medido,Banco Mundial WDI (IT.CEL.SET
 URY,Uruguai,internet,Utilizadores de internet,91.9911,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 URY,Uruguai,produtividade,Crescimento da produtividade,0.6358,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 URY,Uruguai,pefa,Qualidade das estatísticas oficiais (Banco Mundial),80.1467,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+URY,Uruguai,vacinacao,Crianças vacinadas contra o sarampo,97.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+URY,Uruguai,medicos,Médicos,4.674,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+URY,Uruguai,conclusao_primario,Crianças que acabam o ensino primário,101.169,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+URY,Uruguai,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 URY,Uruguai,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),89.1089,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 URY,Uruguai,wgi_pv,Estabilidade política,93.2039,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 URY,Uruguai,wgi_rq,Qualidade das regras para empresas,73.5294,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -91,4 +95,8 @@ URY,Uruguai,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um 
 URY,Uruguai,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),30.0,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 URY,Uruguai,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",10.8548,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 URY,Uruguai,stress_hidrico,Água doce retirada face à disponível (%),12.052,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+URY,Uruguai,exportacoes,Exportações de bens e serviços (% do PIB),27.0714,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+URY,Uruguai,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.2789,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+URY,Uruguai,populacao_urbana,População a viver em cidades (%),95.6537,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+URY,Uruguai,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.511,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 URY,Uruguai,renovaveis,Energia renovável (% do consumo final),57.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

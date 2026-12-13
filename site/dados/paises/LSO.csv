@@ -43,6 +43,10 @@ LSO,Lesoto,movel,Telemóveis,70.328,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P
 LSO,Lesoto,internet,Utilizadores de internet,51.7966,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 LSO,Lesoto,produtividade,Crescimento da produtividade,0.7317,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 LSO,Lesoto,pefa,Qualidade das estatísticas oficiais (Banco Mundial),58.2396,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+LSO,Lesoto,vacinacao,Crianças vacinadas contra o sarampo,90.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+LSO,Lesoto,medicos,Médicos,0.235,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+LSO,Lesoto,conclusao_primario,Crianças que acabam o ensino primário,66.9579,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+LSO,Lesoto,cozinha_limpa,Casas que cozinham com gás ou eletricidade,58.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 LSO,Lesoto,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),53.9604,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 LSO,Lesoto,wgi_pv,Estabilidade política,43.2039,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 LSO,Lesoto,wgi_rq,Qualidade das regras para empresas,34.3137,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -94,4 +98,8 @@ LSO,Lesoto,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),
 LSO,Lesoto,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),35.6,2024,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
 LSO,Lesoto,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",26.438,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 LSO,Lesoto,stress_hidrico,Água doce retirada face à disponível (%),2.5659,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+LSO,Lesoto,exportacoes,Exportações de bens e serviços (% do PIB),49.5308,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+LSO,Lesoto,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.3011,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+LSO,Lesoto,populacao_urbana,População a viver em cidades (%),44.6696,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+LSO,Lesoto,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),59.065,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 LSO,Lesoto,renovaveis,Energia renovável (% do consumo final),34.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

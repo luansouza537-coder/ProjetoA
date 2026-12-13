@@ -43,6 +43,10 @@ MNG,Mongólia,movel,Telemóveis,140.67,2024,medido,Banco Mundial WDI (IT.CEL.SET
 MNG,Mongólia,internet,Utilizadores de internet,85.1235,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 MNG,Mongólia,produtividade,Crescimento da produtividade,5.7204,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 MNG,Mongólia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),83.7333,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+MNG,Mongólia,vacinacao,Crianças vacinadas contra o sarampo,96.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+MNG,Mongólia,medicos,Médicos,4.13,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+MNG,Mongólia,conclusao_primario,Crianças que acabam o ensino primário,93.483,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+MNG,Mongólia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,59.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 MNG,Mongólia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),58.4158,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 MNG,Mongólia,wgi_pv,Estabilidade política,64.5631,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 MNG,Mongólia,wgi_rq,Qualidade das regras para empresas,52.9412,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -95,4 +99,8 @@ MNG,Mongólia,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura
 MNG,Mongólia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),24.6,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 MNG,Mongólia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",42.6917,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 MNG,Mongólia,stress_hidrico,Água doce retirada face à disponível (%),3.395,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+MNG,Mongólia,exportacoes,Exportações de bens e serviços (% do PIB),68.0691,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+MNG,Mongólia,ied_entradas,Investimento estrangeiro que entra (% do PIB),10.8211,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+MNG,Mongólia,populacao_urbana,População a viver em cidades (%),71.1451,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+MNG,Mongólia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),63.617,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 MNG,Mongólia,renovaveis,Energia renovável (% do consumo final),3.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

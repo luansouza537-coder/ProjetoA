@@ -14,6 +14,7 @@ BMU,Bermudas,saneamento,Acesso a saneamento,99.9417,2024,medido,Banco Mundial WD
 BMU,Bermudas,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
 BMU,Bermudas,movel,Telemóveis,96.6768,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 BMU,Bermudas,internet,Utilizadores de internet,98.37,2017,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+BMU,Bermudas,conclusao_primario,Crianças que acabam o ensino primário,102.1944,2015,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
 BMU,Bermudas,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),65.8416,2025,triangulado,Imputação prudente: percentil 25 de 74 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 BMU,Bermudas,wgi_pv,Estabilidade política,83.9806,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 BMU,Bermudas,wgi_rq,Qualidade das regras para empresas,75.4902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -46,4 +47,7 @@ BMU,Bermudas,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, min�
 BMU,Bermudas,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),14.3007,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 BMU,Bermudas,bolsa,Valor das empresas cotadas em bolsa (% do PIB),20.9686,2024,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
 BMU,Bermudas,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",4.6349,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+BMU,Bermudas,exportacoes,Exportações de bens e serviços (% do PIB),55.1466,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+BMU,Bermudas,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.2785,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+BMU,Bermudas,populacao_urbana,População a viver em cidades (%),100.0,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 BMU,Bermudas,renovaveis,Energia renovável (% do consumo final),0.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

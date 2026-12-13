@@ -39,6 +39,9 @@ DJI,Jibuti,movel,Telemóveis,48.4505,2023,medido,Banco Mundial WDI (IT.CEL.SETS.
 DJI,Jibuti,internet,Utilizadores de internet,65.2989,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 DJI,Jibuti,produtividade,Crescimento da produtividade,4.6753,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 DJI,Jibuti,pefa,Qualidade das estatísticas oficiais (Banco Mundial),38.1079,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+DJI,Jibuti,vacinacao,Crianças vacinadas contra o sarampo,75.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+DJI,Jibuti,medicos,Médicos,0.211,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+DJI,Jibuti,cozinha_limpa,Casas que cozinham com gás ou eletricidade,46.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 DJI,Jibuti,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),14.3564,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 DJI,Jibuti,wgi_pv,Estabilidade política,27.1845,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 DJI,Jibuti,wgi_rq,Qualidade das regras para empresas,16.6667,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -82,4 +85,8 @@ DJI,Jibuti,alta_tecnologia,Exportações de alta tecnologia (% das exportações
 DJI,Jibuti,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),25.5,2023,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
 DJI,Jibuti,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",40.2974,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 DJI,Jibuti,stress_hidrico,Água doce retirada face à disponível (%),6.3333,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+DJI,Jibuti,exportacoes,Exportações de bens e serviços (% do PIB),110.4936,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+DJI,Jibuti,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.2228,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+DJI,Jibuti,populacao_urbana,População a viver em cidades (%),72.9759,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+DJI,Jibuti,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),33.344,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 DJI,Jibuti,renovaveis,Energia renovável (% do consumo final),26.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

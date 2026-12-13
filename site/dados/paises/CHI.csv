@@ -23,3 +23,5 @@ CHI,Ilhas do Canal,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado
 CHI,Ilhas do Canal,populacao,População (milhões de habitantes),0.1685,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 CHI,Ilhas do Canal,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),12.5073,2023,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 CHI,Ilhas do Canal,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),14.126,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+CHI,Ilhas do Canal,populacao_urbana,População a viver em cidades (%),32.6431,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+CHI,Ilhas do Canal,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),71.911,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),

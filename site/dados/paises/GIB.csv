@@ -4,6 +4,7 @@ GIB,Gibraltar,saneamento,Acesso a saneamento,100.0,2024,medido,Banco Mundial WDI
 GIB,Gibraltar,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
 GIB,Gibraltar,movel,Telemóveis,97.6043,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 GIB,Gibraltar,internet,Utilizadores de internet,94.4445,2016,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+GIB,Gibraltar,conclusao_primario,Crianças que acabam o ensino primário,95.4071,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
 GIB,Gibraltar,esperanca_vida,Esperança de vida,83.63,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 GIB,Gibraltar,homicidios,Homicídios,3.2002,2010,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 GIB,Gibraltar,tfr,Filhos por mulher,1.885,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
@@ -23,4 +24,5 @@ GIB,Gibraltar,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,
 GIB,Gibraltar,populacao,População (milhões de habitantes),0.0401,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 GIB,Gibraltar,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),60.9748,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 GIB,Gibraltar,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),16.1484,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+GIB,Gibraltar,populacao_urbana,População a viver em cidades (%),100.0,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 GIB,Gibraltar,renovaveis,Energia renovável (% do consumo final),0.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

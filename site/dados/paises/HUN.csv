@@ -40,6 +40,10 @@ HUN,Hungria,movel,Telemóveis,104.5806,2024,medido,Banco Mundial WDI (IT.CEL.SET
 HUN,Hungria,internet,Utilizadores de internet,93.779,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 HUN,Hungria,produtividade,Crescimento da produtividade,1.1175,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 HUN,Hungria,pefa,Qualidade das estatísticas oficiais (Banco Mundial),87.8717,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+HUN,Hungria,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+HUN,Hungria,medicos,Médicos,3.456,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+HUN,Hungria,conclusao_primario,Crianças que acabam o ensino primário,108.8783,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+HUN,Hungria,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 HUN,Hungria,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),50.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 HUN,Hungria,wgi_pv,Estabilidade política,61.6505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 HUN,Hungria,wgi_rq,Qualidade das regras para empresas,63.7255,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -91,4 +95,8 @@ HUN,Hungria,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%)
 HUN,Hungria,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),9.1557,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
 HUN,Hungria,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",13.7156,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 HUN,Hungria,stress_hidrico,Água doce retirada face à disponível (%),8.1085,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+HUN,Hungria,exportacoes,Exportações de bens e serviços (% do PIB),72.6304,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+HUN,Hungria,ied_entradas,Investimento estrangeiro que entra (% do PIB),-28.3736,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+HUN,Hungria,populacao_urbana,População a viver em cidades (%),70.6937,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+HUN,Hungria,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),78.277,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 HUN,Hungria,renovaveis,Energia renovável (% do consumo final),15.3,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

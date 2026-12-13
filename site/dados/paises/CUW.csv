@@ -36,4 +36,6 @@ CUW,Curaçau,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),3.5612
 CUW,Curaçau,despesa_educacao,Despesa pública em educação (% do PIB),5.4431,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 CUW,Curaçau,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),31.5127,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 CUW,Curaçau,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+CUW,Curaçau,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.3471,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+CUW,Curaçau,populacao_urbana,População a viver em cidades (%),91.4728,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 CUW,Curaçau,renovaveis,Energia renovável (% do consumo final),2.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

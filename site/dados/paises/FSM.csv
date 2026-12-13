@@ -33,6 +33,10 @@ FSM,Micronésia,eletricidade,Acesso a eletricidade,88.9,2024,medido,Banco Mundia
 FSM,Micronésia,movel,Telemóveis,19.9886,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 FSM,Micronésia,internet,Utilizadores de internet,39.5236,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 FSM,Micronésia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),37.1033,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+FSM,Micronésia,vacinacao,Crianças vacinadas contra o sarampo,81.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+FSM,Micronésia,medicos,Médicos,0.974,2020,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+FSM,Micronésia,conclusao_primario,Crianças que acabam o ensino primário,78.8533,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+FSM,Micronésia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,35.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 FSM,Micronésia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),79.2079,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 FSM,Micronésia,wgi_pv,Estabilidade política,98.5437,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 FSM,Micronésia,wgi_rq,Qualidade das regras para empresas,21.5686,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -69,4 +73,6 @@ FSM,Micronésia,massa_monetaria,Massa monetária (M2) (% do PIB),84.8734,2021,co
 FSM,Micronésia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0178,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
 FSM,Micronésia,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),25.0856,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 FSM,Micronésia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",3.5167,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+FSM,Micronésia,exportacoes,Exportações de bens e serviços (% do PIB),22.1205,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+FSM,Micronésia,populacao_urbana,População a viver em cidades (%),22.4809,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 FSM,Micronésia,renovaveis,Energia renovável (% do consumo final),2.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

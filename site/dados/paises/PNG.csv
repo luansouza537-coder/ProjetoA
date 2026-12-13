@@ -42,6 +42,10 @@ PNG,Papua-Nova Guiné,movel,Telemóveis,38.7652,2024,medido,Banco Mundial WDI (I
 PNG,Papua-Nova Guiné,internet,Utilizadores de internet,18.8116,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 PNG,Papua-Nova Guiné,produtividade,Crescimento da produtividade,3.0159,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 PNG,Papua-Nova Guiné,pefa,Qualidade das estatísticas oficiais (Banco Mundial),43.6275,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+PNG,Papua-Nova Guiné,vacinacao,Crianças vacinadas contra o sarampo,44.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+PNG,Papua-Nova Guiné,medicos,Médicos,0.061,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+PNG,Papua-Nova Guiné,conclusao_primario,Crianças que acabam o ensino primário,82.7478,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+PNG,Papua-Nova Guiné,cozinha_limpa,Casas que cozinham com gás ou eletricidade,12.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 PNG,Papua-Nova Guiné,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),44.0594,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 PNG,Papua-Nova Guiné,wgi_pv,Estabilidade política,23.7864,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 PNG,Papua-Nova Guiné,wgi_rq,Qualidade das regras para empresas,29.902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -89,4 +93,7 @@ PNG,Papua-Nova Guiné,ajuda_externa,Ajuda externa recebida (% do rendimento naci
 PNG,Papua-Nova Guiné,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),10.2481,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 PNG,Papua-Nova Guiné,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",14.1118,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 PNG,Papua-Nova Guiné,stress_hidrico,Água doce retirada face à disponível (%),0.1322,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+PNG,Papua-Nova Guiné,ied_entradas,Investimento estrangeiro que entra (% do PIB),-3.6338,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+PNG,Papua-Nova Guiné,populacao_urbana,População a viver em cidades (%),15.7797,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+PNG,Papua-Nova Guiné,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),52.892,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 PNG,Papua-Nova Guiné,renovaveis,Energia renovável (% do consumo final),54.6,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

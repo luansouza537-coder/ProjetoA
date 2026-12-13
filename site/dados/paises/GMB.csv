@@ -43,6 +43,10 @@ GMB,Gâmbia,movel,Telemóveis,126.2438,2024,medido,Banco Mundial WDI (IT.CEL.SET
 GMB,Gâmbia,internet,Utilizadores de internet,49.4943,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 GMB,Gâmbia,produtividade,Crescimento da produtividade,2.8138,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 GMB,Gâmbia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),67.0138,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+GMB,Gâmbia,vacinacao,Crianças vacinadas contra o sarampo,83.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+GMB,Gâmbia,medicos,Médicos,0.09,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+GMB,Gâmbia,conclusao_primario,Crianças que acabam o ensino primário,84.1702,2025,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+GMB,Gâmbia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,3.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 GMB,Gâmbia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),44.5545,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 GMB,Gâmbia,wgi_pv,Estabilidade política,45.1456,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 GMB,Gâmbia,wgi_rq,Qualidade das regras para empresas,28.4314,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -92,4 +96,8 @@ GMB,Gâmbia,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura p
 GMB,Gâmbia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),30.5,2020,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 GMB,Gâmbia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",38.2652,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 GMB,Gâmbia,stress_hidrico,Água doce retirada face à disponível (%),2.2097,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+GMB,Gâmbia,exportacoes,Exportações de bens e serviços (% do PIB),12.7304,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+GMB,Gâmbia,ied_entradas,Investimento estrangeiro que entra (% do PIB),10.5535,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+GMB,Gâmbia,populacao_urbana,População a viver em cidades (%),64.9885,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+GMB,Gâmbia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),48.698,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 GMB,Gâmbia,renovaveis,Energia renovável (% do consumo final),47.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

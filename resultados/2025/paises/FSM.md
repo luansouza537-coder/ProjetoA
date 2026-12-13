@@ -1,12 +1,12 @@
-# Micronesia, Fed. Sts. — Análise de país (método v7.6)
+# Micronesia, Fed. Sts. — Análise de país (método v7.7)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.6 · Classificação: Moderado · Score: 65,9/100 · Fit share: 53% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
+**Método: v7.7 · Classificação: Moderado · Score: 64,7/100 · Fit share: 54% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 53% < 65%)
-- Limites extremos: mínimo 41,9 · máximo 78,4 (informativos)
+- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 54% < 65%)
+- Limites extremos: mínimo 41,6 · máximo 77,6 (informativos)
 
 ## Scores por bloco
 
@@ -16,8 +16,8 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | B Preços, Moeda e Financeiro | 10,0% | 100,0 | ×1,00 — série de 5 anos em 2/6 indicadores — ×1,00 declarado | 100,0 | 58% | `████████████████████` |
 | C Fiscal | 13,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 75% | `████████████████████` |
 | D Setor Externo | 16,0% | 45,5 | ×1,00 — série de 5 anos em 2/10 indicadores — ×1,00 declarado | 45,5 | 28% ⚠ Parcial | `█████████░░░░░░░░░░░` |
-| E Trabalho e Social | 16,0% | 43,3 | ×1,00 — série de 5 anos em 7/22 indicadores — ×1,00 declarado | 43,3 | 59% | `█████████░░░░░░░░░░░` |
-| F1 Capacidade Estatal | 7,0% | 30,4 | ×1,00 — série de 5 anos em 5/11 indicadores — ×1,00 declarado | 30,4 | 47% ⚠ Parcial | `██████░░░░░░░░░░░░░░` |
+| E Trabalho e Social | 16,0% | 40,8 | ×1,00 — série de 5 anos em 9/25 indicadores — ×1,00 declarado | 40,8 | 61% | `████████░░░░░░░░░░░░` |
+| F1 Capacidade Estatal | 7,0% | 19,7 | ×1,00 — estável (+4,0 pontos) | 19,7 | 50% | `████░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 72,8 | ×1,05 — melhorando (+10,2 pontos) | 76,5 | 90% | `███████████████░░░░░` |
 | G Demografia e Migração | 10,0% | 84,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 84,2 | 85% | `█████████████████░░░` |
 | H Liberdades e direitos | 12,0% | 42,2 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 42,2 | 90% | `████████░░░░░░░░░░░░` |
@@ -106,13 +106,16 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,00 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 8 países (mesma região e rendimento); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013) |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,49 | 2025 | Observado | 0,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
-| Saúde e alimentação › Mortalidade infantil (por 1.000) | 20,30 | 2024 | Observado | 78,8 | 15% × 30% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
-| Saúde e alimentação › OOP saúde (% despesa) | 2,58 | 2023 | Observado | 100,0 | 15% × 20% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
-| Saúde e alimentação › Esperança de vida à nascença (anos) | 67,36 | 2024 | Projeção | 15,7 | 15% × 30% | Banco Mundial WDI (SP.DYN.LE00.IN) |
-| Saúde e alimentação › Subnutrição (% da população) | — | — | Excluído | — | 15% × 20% | Sem dados |
-| Educação (Matrícula + LAYS) › Matrícula no ensino superior (%) | 13,36 | 2000 | Excluído | — | 10% × 40% | Fora da janela de idade (25 anos > 3) |
-| Educação (Matrícula + LAYS) › LAYS (anos; provisório) | 7,19 | 2020 | Observado | 29,7 | 10% × 20% | Banco Mundial WDI (HD.HCI.LAYS) |
-| Educação (Matrícula + LAYS) › Anos esperados de escolaridade | 11,40 | 2025 | Observado | 27,9 | 10% × 40% | PNUD via Our World in Data (expected-years-of-schooling) |
+| Saúde e alimentação › Mortalidade infantil (por 1.000) | 20,30 | 2024 | Observado | 78,8 | 15% × 25% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
+| Saúde e alimentação › OOP saúde (% despesa) | 2,58 | 2023 | Observado | 100,0 | 15% × 15% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
+| Saúde e alimentação › Esperança de vida à nascença (anos) | 67,36 | 2024 | Projeção | 15,7 | 15% × 25% | Banco Mundial WDI (SP.DYN.LE00.IN) |
+| Saúde e alimentação › Subnutrição (% da população) | — | — | Excluído | — | 15% × 15% | Sem dados |
+| Saúde e alimentação › Vacinação contra o sarampo (% das crianças de 12–23 meses) | 81,00 | 2024 | Observado | 6,7 | 15% × 10% | OMS/UNICEF via Banco Mundial (SH.IMM.MEAS); Crianças de 12–23 meses vacinadas contra o sarampo (%) |
+| Saúde e alimentação › Médicos por 1.000 habitantes | 0,97 | 2020 | Observado | 0,0 | 15% × 10% | OMS via Banco Mundial (SH.MED.PHYS.ZS); Antigo (5 anos) |
+| Educação › Matrícula no ensino superior (%) | 13,36 | 2000 | Excluído | — | 10% × 30% | Fora da janela de idade (25 anos > 3) |
+| Educação › LAYS (anos; provisório) | 7,19 | 2020 | Observado | 29,7 | 10% × 20% | Banco Mundial WDI (HD.HCI.LAYS) |
+| Educação › Anos esperados de escolaridade | 11,40 | 2025 | Observado | 27,9 | 10% × 30% | PNUD via Our World in Data (expected-years-of-schooling) |
+| Educação › Conclusão do ensino primário (% da idade; taxa bruta) | 78,85 | 2024 | Observado | 35,4 | 10% × 20% | UNESCO via Banco Mundial (SE.PRM.CMPT.ZS); Taxa bruta de conclusão do ensino primário (pode passar de 100%) |
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 42,54 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
@@ -130,9 +133,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Capacidade de implementação (PEFA + WGI GE) › Qualidade das estatísticas (SPI do Banco Mundial, 0–100; substitui o PEFA) | 37,10 | 2024 | Derivado (substituição) | 0,0 | 30% × 50% | Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL); Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas |
 | Capacidade de implementação (PEFA + WGI GE) › WGI Government Effectiveness (percentil) | 45,10 | 2025 | Derivado (método) | 27,5 | 30% × 50% | Banco Mundial WGI (GOV_WGI_GE.EST) |
 | Execução do investimento de capital (%) | — | — | Excluído | — | 10% | Sem dados |
-| Infraestrutura básica › Acesso a água potável (%) | 89,88 | 2020 | Excluído | — | 20% × 34% | Fora da janela de idade (5 anos > 3) |
-| Infraestrutura básica › Acesso a saneamento (%) | 90,45 | 2020 | Excluído | — | 20% × 33% | Fora da janela de idade (5 anos > 3) |
-| Infraestrutura básica › Acesso a eletricidade (%) | 88,90 | 2024 | Observado | 69,5 | 20% × 33% | Banco Mundial WDI (EG.ELC.ACCS.ZS) |
+| Infraestrutura básica › Acesso a água potável (%) | 89,88 | 2020 | Excluído | — | 20% × 25% | Fora da janela de idade (5 anos > 3) |
+| Infraestrutura básica › Acesso a saneamento (%) | 90,45 | 2020 | Excluído | — | 20% × 25% | Fora da janela de idade (5 anos > 3) |
+| Infraestrutura básica › Acesso a eletricidade (%) | 88,90 | 2024 | Observado | 69,5 | 20% × 25% | Banco Mundial WDI (EG.ELC.ACCS.ZS) |
+| Infraestrutura básica › Acesso a gás ou eletricidade para cozinhar (%) | 35,00 | 2024 | Observado | 0,0 | 20% × 25% | OMS via Banco Mundial (EG.CFT.ACCS.ZS); População que cozinha com gás, eletricidade ou outros combustíveis limpos (%) |
 | Digitalização › Assinaturas móveis por 100 hab. | 19,99 | 2022 | Observado | 0,0 | 15% × 34% | Banco Mundial WDI (IT.CEL.SETS.P2) |
 | Digitalização › Utilizadores de internet (%) | 39,52 | 2024 | Observado | 23,8 | 15% × 33% | Banco Mundial WDI (IT.NET.USER.ZS) |
 | Digitalização › EGDI (0–1) | — | — | Excluído | — | 15% × 33% | Sem dados |

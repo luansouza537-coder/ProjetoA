@@ -39,6 +39,10 @@ AFG,Afeganistão,movel,Telemóveis,60.0991,2024,medido,Banco Mundial WDI (IT.CEL
 AFG,Afeganistão,internet,Utilizadores de internet,16.095,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 AFG,Afeganistão,produtividade,Crescimento da produtividade,-1.8213,2024,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 AFG,Afeganistão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),54.3862,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+AFG,Afeganistão,vacinacao,Crianças vacinadas contra o sarampo,55.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+AFG,Afeganistão,medicos,Médicos,0.317,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+AFG,Afeganistão,conclusao_primario,Crianças que acabam o ensino primário,90.3076,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+AFG,Afeganistão,cozinha_limpa,Casas que cozinham com gás ou eletricidade,30.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 AFG,Afeganistão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),0.495,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 AFG,Afeganistão,wgi_pv,Estabilidade política,3.3981,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 AFG,Afeganistão,wgi_rq,Qualidade das regras para empresas,6.8627,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -89,4 +93,8 @@ AFG,Afeganistão,conta_bancaria,Adultos com conta bancária ou de dinheiro móve
 AFG,Afeganistão,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),44.6,2022,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
 AFG,Afeganistão,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",37.9483,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 AFG,Afeganistão,stress_hidrico,Água doce retirada face à disponível (%),54.757,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+AFG,Afeganistão,exportacoes,Exportações de bens e serviços (% do PIB),15.7028,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+AFG,Afeganistão,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.1445,2021,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+AFG,Afeganistão,populacao_urbana,População a viver em cidades (%),25.9402,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+AFG,Afeganistão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),38.448,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 AFG,Afeganistão,renovaveis,Energia renovável (% do consumo final),20.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

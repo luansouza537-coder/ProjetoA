@@ -43,6 +43,10 @@ GHA,Gana,movel,Telemóveis,113.648,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2
 GHA,Gana,internet,Utilizadores de internet,72.1757,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 GHA,Gana,produtividade,Crescimento da produtividade,4.515,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 GHA,Gana,pefa,Qualidade das estatísticas oficiais (Banco Mundial),65.7383,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+GHA,Gana,vacinacao,Crianças vacinadas contra o sarampo,90.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+GHA,Gana,medicos,Médicos,0.266,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+GHA,Gana,conclusao_primario,Crianças que acabam o ensino primário,97.502,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+GHA,Gana,cozinha_limpa,Casas que cozinham com gás ou eletricidade,35.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 GHA,Gana,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),60.8911,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 GHA,Gana,wgi_pv,Estabilidade política,46.6019,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 GHA,Gana,wgi_rq,Qualidade das regras para empresas,45.5882,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -93,4 +97,8 @@ GHA,Gana,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),81
 GHA,Gana,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),17.4,2022,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
 GHA,Gana,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",28.1436,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 GHA,Gana,stress_hidrico,Água doce retirada face à disponível (%),6.3147,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+GHA,Gana,exportacoes,Exportações de bens e serviços (% do PIB),35.0558,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+GHA,Gana,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.6708,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+GHA,Gana,populacao_urbana,População a viver em cidades (%),58.9247,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+GHA,Gana,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),60.432,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 GHA,Gana,renovaveis,Energia renovável (% do consumo final),39.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

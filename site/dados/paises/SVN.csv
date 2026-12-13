@@ -38,6 +38,10 @@ SVN,Eslovénia,movel,Telemóveis,130.8609,2024,medido,Banco Mundial WDI (IT.CEL.
 SVN,Eslovénia,internet,Utilizadores de internet,90.7636,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 SVN,Eslovénia,produtividade,Crescimento da produtividade,0.7454,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 SVN,Eslovénia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),91.0867,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+SVN,Eslovénia,vacinacao,Crianças vacinadas contra o sarampo,95.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+SVN,Eslovénia,medicos,Médicos,3.367,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+SVN,Eslovénia,conclusao_primario,Crianças que acabam o ensino primário,97.4239,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+SVN,Eslovénia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,98.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 SVN,Eslovénia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),84.6535,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 SVN,Eslovénia,wgi_pv,Estabilidade política,75.7282,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 SVN,Eslovénia,wgi_rq,Qualidade das regras para empresas,77.451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -87,4 +91,8 @@ SVN,Eslovénia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler 
 SVN,Eslovénia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),20.6,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 SVN,Eslovénia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",12.5551,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 SVN,Eslovénia,stress_hidrico,Água doce retirada face à disponível (%),5.5916,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+SVN,Eslovénia,exportacoes,Exportações de bens e serviços (% do PIB),78.6395,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+SVN,Eslovénia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.2608,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+SVN,Eslovénia,populacao_urbana,População a viver em cidades (%),55.9907,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+SVN,Eslovénia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),76.155,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 SVN,Eslovénia,renovaveis,Energia renovável (% do consumo final),23.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -44,6 +44,10 @@ ZMB,Zâmbia,movel,Telemóveis,108.7048,2024,medido,Banco Mundial WDI (IT.CEL.SET
 ZMB,Zâmbia,internet,Utilizadores de internet,17.101,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 ZMB,Zâmbia,produtividade,Crescimento da produtividade,0.0613,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 ZMB,Zâmbia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),64.1683,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+ZMB,Zâmbia,vacinacao,Crianças vacinadas contra o sarampo,88.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+ZMB,Zâmbia,medicos,Médicos,0.324,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+ZMB,Zâmbia,conclusao_primario,Crianças que acabam o ensino primário,81.8271,2013,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+ZMB,Zâmbia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,10.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 ZMB,Zâmbia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),42.0792,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 ZMB,Zâmbia,wgi_pv,Estabilidade política,41.7476,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 ZMB,Zâmbia,wgi_rq,Qualidade das regras para empresas,35.7843,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -96,4 +100,8 @@ ZMB,Zâmbia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um 
 ZMB,Zâmbia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),39.1,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 ZMB,Zâmbia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",20.243,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 ZMB,Zâmbia,stress_hidrico,Água doce retirada face à disponível (%),2.8355,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+ZMB,Zâmbia,exportacoes,Exportações de bens e serviços (% do PIB),34.9819,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+ZMB,Zâmbia,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.4761,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+ZMB,Zâmbia,populacao_urbana,População a viver em cidades (%),45.9172,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+ZMB,Zâmbia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),62.247,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 ZMB,Zâmbia,renovaveis,Energia renovável (% do consumo final),83.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

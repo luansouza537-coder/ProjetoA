@@ -43,6 +43,10 @@ AGO,Angola,movel,Telemóveis,69.7039,2024,medido,Banco Mundial WDI (IT.CEL.SETS.
 AGO,Angola,internet,Utilizadores de internet,40.7048,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 AGO,Angola,produtividade,Crescimento da produtividade,-0.1396,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 AGO,Angola,pefa,Qualidade das estatísticas oficiais (Banco Mundial),58.1521,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+AGO,Angola,vacinacao,Crianças vacinadas contra o sarampo,53.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+AGO,Angola,medicos,Médicos,0.244,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+AGO,Angola,conclusao_primario,Crianças que acabam o ensino primário,47.8557,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+AGO,Angola,cozinha_limpa,Casas que cozinham com gás ou eletricidade,56.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 AGO,Angola,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),26.7327,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 AGO,Angola,wgi_pv,Estabilidade política,28.6408,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 AGO,Angola,wgi_rq,Qualidade das regras para empresas,23.0392,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -90,4 +94,8 @@ AGO,Angola,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),0.150
 AGO,Angola,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),16.6945,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 AGO,Angola,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",19.9076,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 AGO,Angola,stress_hidrico,Água doce retirada face à disponível (%),1.8719,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+AGO,Angola,exportacoes,Exportações de bens e serviços (% do PIB),22.9778,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+AGO,Angola,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.8141,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+AGO,Angola,populacao_urbana,População a viver em cidades (%),71.4616,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+AGO,Angola,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),75.71,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 AGO,Angola,renovaveis,Energia renovável (% do consumo final),52.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

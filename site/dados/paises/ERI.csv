@@ -33,6 +33,10 @@ ERI,Eritreia,saneamento,Acesso a saneamento,11.94,2016,medido,Banco Mundial WDI 
 ERI,Eritreia,eletricidade,Acesso a eletricidade,55.3,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
 ERI,Eritreia,movel,Telemóveis,59.1248,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 ERI,Eritreia,internet,Utilizadores de internet,14.3494,2020,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+ERI,Eritreia,vacinacao,Crianças vacinadas contra o sarampo,93.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+ERI,Eritreia,medicos,Médicos,0.088,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+ERI,Eritreia,conclusao_primario,Crianças que acabam o ensino primário,61.2794,2022,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+ERI,Eritreia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,21.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 ERI,Eritreia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),0.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 ERI,Eritreia,wgi_pv,Estabilidade política,22.3301,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 ERI,Eritreia,wgi_rq,Qualidade das regras para empresas,0.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -69,4 +73,6 @@ ERI,Eritreia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),22.0,201
 ERI,Eritreia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.22,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
 ERI,Eritreia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",33.6568,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 ERI,Eritreia,stress_hidrico,Água doce retirada face à disponível (%),11.1751,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+ERI,Eritreia,populacao_urbana,População a viver em cidades (%),34.5405,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+ERI,Eritreia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),80.902,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 ERI,Eritreia,renovaveis,Energia renovável (% do consumo final),80.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

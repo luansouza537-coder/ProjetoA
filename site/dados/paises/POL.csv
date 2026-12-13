@@ -39,6 +39,10 @@ POL,Polónia,movel,Telemóveis,138.0162,2024,medido,Banco Mundial WDI (IT.CEL.SE
 POL,Polónia,internet,Utilizadores de internet,88.585,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 POL,Polónia,produtividade,Crescimento da produtividade,4.2941,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 POL,Polónia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),91.1063,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+POL,Polónia,vacinacao,Crianças vacinadas contra o sarampo,92.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+POL,Polónia,medicos,Médicos,4.031,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+POL,Polónia,conclusao_primario,Crianças que acabam o ensino primário,94.6804,2019,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+POL,Polónia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,98.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 POL,Polónia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),75.7426,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 POL,Polónia,wgi_pv,Estabilidade política,68.4466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 POL,Polónia,wgi_rq,Qualidade das regras para empresas,79.902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -90,4 +94,8 @@ POL,Polónia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um
 POL,Polónia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),22.9,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 POL,Polónia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",16.5226,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 POL,Polónia,stress_hidrico,Água doce retirada face à disponível (%),32.4853,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+POL,Polónia,exportacoes,Exportações de bens e serviços (% do PIB),49.9506,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+POL,Polónia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.0222,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+POL,Polónia,populacao_urbana,População a viver em cidades (%),60.0853,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+POL,Polónia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),75.019,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 POL,Polónia,renovaveis,Energia renovável (% do consumo final),15.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

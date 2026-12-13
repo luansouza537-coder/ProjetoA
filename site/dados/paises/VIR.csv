@@ -38,4 +38,7 @@ VIR,Ilhas Virgens dos EUA,banda_larga,Internet fixa de banda larga (assinaturas 
 VIR,Ilhas Virgens dos EUA,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0019,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
 VIR,Ilhas Virgens dos EUA,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.2054,2020,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
 VIR,Ilhas Virgens dos EUA,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",6.7926,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+VIR,Ilhas Virgens dos EUA,exportacoes,Exportações de bens e serviços (% do PIB),97.3673,2022,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+VIR,Ilhas Virgens dos EUA,populacao_urbana,População a viver em cidades (%),95.3886,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+VIR,Ilhas Virgens dos EUA,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),67.81,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 VIR,Ilhas Virgens dos EUA,renovaveis,Energia renovável (% do consumo final),5.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

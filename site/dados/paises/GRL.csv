@@ -38,4 +38,6 @@ GRL,Gronelândia,banda_larga,Internet fixa de banda larga (assinaturas por 100 h
 GRL,Gronelândia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),10.4529,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
 GRL,Gronelândia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2020,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
 GRL,Gronelândia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",1.6363,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+GRL,Gronelândia,exportacoes,Exportações de bens e serviços (% do PIB),40.7986,2023,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+GRL,Gronelândia,populacao_urbana,População a viver em cidades (%),88.574,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 GRL,Gronelândia,renovaveis,Energia renovável (% do consumo final),11.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

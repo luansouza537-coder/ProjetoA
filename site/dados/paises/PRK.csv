@@ -13,6 +13,10 @@ PRK,Coreia do Norte,saneamento,Acesso a saneamento,84.8185,2023,medido,Banco Mun
 PRK,Coreia do Norte,eletricidade,Acesso a eletricidade,61.4,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
 PRK,Coreia do Norte,movel,Telemóveis,24.1311,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 PRK,Coreia do Norte,internet,Utilizadores de internet,0.0,2004,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+PRK,Coreia do Norte,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+PRK,Coreia do Norte,medicos,Médicos,3.628,2017,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+PRK,Coreia do Norte,conclusao_primario,Crianças que acabam o ensino primário,97.0886,2009,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+PRK,Coreia do Norte,cozinha_limpa,Casas que cozinham com gás ou eletricidade,22.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 PRK,Coreia do Norte,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),0.9901,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 PRK,Coreia do Norte,wgi_pv,Estabilidade política,46.1165,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 PRK,Coreia do Norte,wgi_rq,Qualidade das regras para empresas,0.4902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -43,4 +47,6 @@ PRK,Coreia do Norte,mulheres_parlamento,Mulheres no parlamento (% dos lugares),1
 PRK,Coreia do Norte,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.4997,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
 PRK,Coreia do Norte,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",21.7761,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 PRK,Coreia do Norte,stress_hidrico,Água doce retirada face à disponível (%),27.7405,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+PRK,Coreia do Norte,populacao_urbana,População a viver em cidades (%),64.1898,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+PRK,Coreia do Norte,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),89.274,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 PRK,Coreia do Norte,renovaveis,Energia renovável (% do consumo final),14.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

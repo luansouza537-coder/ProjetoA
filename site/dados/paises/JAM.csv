@@ -39,6 +39,10 @@ JAM,Jamaica,movel,Telemóveis,117.6939,2024,medido,Banco Mundial WDI (IT.CEL.SET
 JAM,Jamaica,internet,Utilizadores de internet,90.1087,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 JAM,Jamaica,produtividade,Crescimento da produtividade,-0.3944,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 JAM,Jamaica,pefa,Qualidade das estatísticas oficiais (Banco Mundial),73.4679,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+JAM,Jamaica,vacinacao,Crianças vacinadas contra o sarampo,94.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+JAM,Jamaica,medicos,Médicos,0.46,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+JAM,Jamaica,conclusao_primario,Crianças que acabam o ensino primário,83.6359,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+JAM,Jamaica,cozinha_limpa,Casas que cozinham com gás ou eletricidade,93.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 JAM,Jamaica,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),69.802,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 JAM,Jamaica,wgi_pv,Estabilidade política,63.1068,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 JAM,Jamaica,wgi_rq,Qualidade das regras para empresas,55.3922,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -89,4 +93,7 @@ JAM,Jamaica,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%)
 JAM,Jamaica,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),29.6,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 JAM,Jamaica,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",21.6535,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 JAM,Jamaica,stress_hidrico,Água doce retirada face à disponível (%),12.3828,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+JAM,Jamaica,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.2472,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+JAM,Jamaica,populacao_urbana,População a viver em cidades (%),59.4254,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+JAM,Jamaica,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),73.966,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 JAM,Jamaica,renovaveis,Energia renovável (% do consumo final),10.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

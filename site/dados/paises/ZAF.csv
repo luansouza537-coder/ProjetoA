@@ -44,6 +44,10 @@ ZAF,África do Sul,movel,Telemóveis,179.3363,2024,medido,Banco Mundial WDI (IT.
 ZAF,África do Sul,internet,Utilizadores de internet,78.3576,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 ZAF,África do Sul,produtividade,Crescimento da produtividade,-0.119,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 ZAF,África do Sul,pefa,Qualidade das estatísticas oficiais (Banco Mundial),81.2879,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+ZAF,África do Sul,vacinacao,Crianças vacinadas contra o sarampo,76.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+ZAF,África do Sul,medicos,Médicos,0.794,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+ZAF,África do Sul,conclusao_primario,Crianças que acabam o ensino primário,95.3327,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+ZAF,África do Sul,cozinha_limpa,Casas que cozinham com gás ou eletricidade,90.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 ZAF,África do Sul,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),73.2673,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 ZAF,África do Sul,wgi_pv,Estabilidade política,31.5534,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 ZAF,África do Sul,wgi_rq,Qualidade das regras para empresas,51.9608,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -98,4 +102,8 @@ ZAF,África do Sul,pobreza_aprendizagem,Crianças de 10 anos que não conseguem 
 ZAF,África do Sul,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),42.1,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 ZAF,África do Sul,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",27.7247,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 ZAF,África do Sul,stress_hidrico,Água doce retirada face à disponível (%),67.5953,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+ZAF,África do Sul,exportacoes,Exportações de bens e serviços (% do PIB),31.4102,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+ZAF,África do Sul,ied_entradas,Investimento estrangeiro que entra (% do PIB),-0.5058,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+ZAF,África do Sul,populacao_urbana,População a viver em cidades (%),63.8154,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+ZAF,África do Sul,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),60.572,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 ZAF,África do Sul,renovaveis,Energia renovável (% do consumo final),9.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

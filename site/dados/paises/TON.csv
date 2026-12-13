@@ -42,6 +42,10 @@ TON,Tonga,movel,Telemóveis,61.7258,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P
 TON,Tonga,internet,Utilizadores de internet,67.4417,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 TON,Tonga,produtividade,Crescimento da produtividade,3.3054,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 TON,Tonga,pefa,Qualidade das estatísticas oficiais (Banco Mundial),63.2033,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+TON,Tonga,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+TON,Tonga,medicos,Médicos,1.014,2021,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+TON,Tonga,conclusao_primario,Crianças que acabam o ensino primário,108.0812,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+TON,Tonga,cozinha_limpa,Casas que cozinham com gás ou eletricidade,91.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 TON,Tonga,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),75.2475,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 TON,Tonga,wgi_pv,Estabilidade política,93.6893,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 TON,Tonga,wgi_rq,Qualidade das regras para empresas,43.6275,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -86,4 +90,8 @@ TON,Tonga,alta_tecnologia,Exportações de alta tecnologia (% das exportações 
 TON,Tonga,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),2.2,2019,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
 TON,Tonga,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),22.0,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 TON,Tonga,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",4.6892,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+TON,Tonga,exportacoes,Exportações de bens e serviços (% do PIB),16.8991,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+TON,Tonga,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.6351,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+TON,Tonga,populacao_urbana,População a viver em cidades (%),21.1561,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+TON,Tonga,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),52.17,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 TON,Tonga,renovaveis,Energia renovável (% do consumo final),2.3,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

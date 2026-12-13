@@ -41,6 +41,10 @@ SLB,Ilhas Salomão,movel,Telemóveis,62.0735,2022,medido,Banco Mundial WDI (IT.C
 SLB,Ilhas Salomão,internet,Utilizadores de internet,29.0407,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 SLB,Ilhas Salomão,produtividade,Crescimento da produtividade,0.5195,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 SLB,Ilhas Salomão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),51.0317,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+SLB,Ilhas Salomão,vacinacao,Crianças vacinadas contra o sarampo,78.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+SLB,Ilhas Salomão,medicos,Médicos,0.238,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+SLB,Ilhas Salomão,conclusao_primario,Crianças que acabam o ensino primário,70.4538,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+SLB,Ilhas Salomão,cozinha_limpa,Casas que cozinham com gás ou eletricidade,14.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 SLB,Ilhas Salomão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),71.2871,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 SLB,Ilhas Salomão,wgi_pv,Estabilidade política,69.9029,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 SLB,Ilhas Salomão,wgi_rq,Qualidade das regras para empresas,14.2157,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -87,4 +91,8 @@ SLB,Ilhas Salomão,poupanca,Poupança nacional (% do PIB),1.0808,2024,contexto (
 SLB,Ilhas Salomão,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",18.395,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
 SLB,Ilhas Salomão,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),15.9122,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 SLB,Ilhas Salomão,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",9.7664,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+SLB,Ilhas Salomão,exportacoes,Exportações de bens e serviços (% do PIB),40.5685,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+SLB,Ilhas Salomão,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.8452,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+SLB,Ilhas Salomão,populacao_urbana,População a viver em cidades (%),31.3093,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+SLB,Ilhas Salomão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),85.84,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 SLB,Ilhas Salomão,renovaveis,Energia renovável (% do consumo final),50.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

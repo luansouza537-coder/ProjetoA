@@ -44,6 +44,10 @@ DOM,República Dominicana,movel,Telemóveis,93.7096,2024,medido,Banco Mundial WD
 DOM,República Dominicana,internet,Utilizadores de internet,91.0022,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 DOM,República Dominicana,produtividade,Crescimento da produtividade,0.2438,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 DOM,República Dominicana,pefa,Qualidade das estatísticas oficiais (Banco Mundial),75.2158,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+DOM,República Dominicana,vacinacao,Crianças vacinadas contra o sarampo,89.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+DOM,República Dominicana,medicos,Médicos,2.426,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+DOM,República Dominicana,conclusao_primario,Crianças que acabam o ensino primário,89.9788,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+DOM,República Dominicana,cozinha_limpa,Casas que cozinham com gás ou eletricidade,93.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 DOM,República Dominicana,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),60.396,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 DOM,República Dominicana,wgi_pv,Estabilidade política,66.5049,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 DOM,República Dominicana,wgi_rq,Qualidade das regras para empresas,61.2745,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -96,4 +100,8 @@ DOM,República Dominicana,desnutricao_cronica,Crianças com menos de 5 anos com 
 DOM,República Dominicana,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),29.5,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 DOM,República Dominicana,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",13.5128,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 DOM,República Dominicana,stress_hidrico,Água doce retirada face à disponível (%),39.5533,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+DOM,República Dominicana,exportacoes,Exportações de bens e serviços (% do PIB),23.6399,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+DOM,República Dominicana,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.8607,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+DOM,República Dominicana,populacao_urbana,População a viver em cidades (%),72.5177,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+DOM,República Dominicana,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),69.699,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 DOM,República Dominicana,renovaveis,Energia renovável (% do consumo final),14.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

@@ -43,6 +43,10 @@ UKR,Ucrânia,movel,Telemóveis,133.3801,2023,medido,Banco Mundial WDI (IT.CEL.SE
 UKR,Ucrânia,internet,Utilizadores de internet,82.4749,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 UKR,Ucrânia,produtividade,Crescimento da produtividade,5.4361,2021,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 UKR,Ucrânia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),75.9971,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+UKR,Ucrânia,vacinacao,Crianças vacinadas contra o sarampo,91.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+UKR,Ucrânia,medicos,Médicos,3.531,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+UKR,Ucrânia,conclusao_primario,Crianças que acabam o ensino primário,94.5724,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+UKR,Ucrânia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,97.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 UKR,Ucrânia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),48.5149,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 UKR,Ucrânia,wgi_pv,Estabilidade política,32.5243,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 UKR,Ucrânia,wgi_rq,Qualidade das regras para empresas,42.6471,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -95,4 +99,8 @@ UKR,Ucrânia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%
 UKR,Ucrânia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),21.7,2020,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 UKR,Ucrânia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",14.8547,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 UKR,Ucrânia,stress_hidrico,Água doce retirada face à disponível (%),6.2981,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+UKR,Ucrânia,exportacoes,Exportações de bens e serviços (% do PIB),25.3335,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+UKR,Ucrânia,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.7576,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+UKR,Ucrânia,populacao_urbana,População a viver em cidades (%),69.5955,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+UKR,Ucrânia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.814,2021,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 UKR,Ucrânia,renovaveis,Energia renovável (% do consumo final),8.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

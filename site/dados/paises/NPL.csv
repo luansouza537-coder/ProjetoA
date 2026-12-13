@@ -42,6 +42,10 @@ NPL,Nepal,movel,Telemóveis,99.8471,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P
 NPL,Nepal,internet,Utilizadores de internet,46.3219,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 NPL,Nepal,produtividade,Crescimento da produtividade,4.1408,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 NPL,Nepal,pefa,Qualidade das estatísticas oficiais (Banco Mundial),60.3679,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+NPL,Nepal,vacinacao,Crianças vacinadas contra o sarampo,97.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+NPL,Nepal,medicos,Médicos,1.011,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+NPL,Nepal,conclusao_primario,Crianças que acabam o ensino primário,109.4352,2025,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+NPL,Nepal,cozinha_limpa,Casas que cozinham com gás ou eletricidade,45.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 NPL,Nepal,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),46.0396,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 NPL,Nepal,wgi_pv,Estabilidade política,28.1553,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 NPL,Nepal,wgi_rq,Qualidade das regras para empresas,27.451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -93,4 +97,8 @@ NPL,Nepal,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura par
 NPL,Nepal,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),24.2,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 NPL,Nepal,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",53.2003,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 NPL,Nepal,stress_hidrico,Água doce retirada face à disponível (%),8.3118,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+NPL,Nepal,exportacoes,Exportações de bens e serviços (% do PIB),8.8276,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+NPL,Nepal,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.0957,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+NPL,Nepal,populacao_urbana,População a viver em cidades (%),66.9994,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+NPL,Nepal,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),41.892,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 NPL,Nepal,renovaveis,Energia renovável (% do consumo final),73.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

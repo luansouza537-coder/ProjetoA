@@ -43,6 +43,10 @@ MDG,Madagáscar,movel,Telemóveis,75.4563,2023,medido,Banco Mundial WDI (IT.CEL.
 MDG,Madagáscar,internet,Utilizadores de internet,18.6779,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 MDG,Madagáscar,produtividade,Crescimento da produtividade,0.0015,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 MDG,Madagáscar,pefa,Qualidade das estatísticas oficiais (Banco Mundial),57.4971,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+MDG,Madagáscar,vacinacao,Crianças vacinadas contra o sarampo,46.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+MDG,Madagáscar,medicos,Médicos,0.172,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+MDG,Madagáscar,conclusao_primario,Crianças que acabam o ensino primário,60.7107,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+MDG,Madagáscar,cozinha_limpa,Casas que cozinham com gás ou eletricidade,2.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 MDG,Madagáscar,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),35.1485,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 MDG,Madagáscar,wgi_pv,Estabilidade política,25.2427,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 MDG,Madagáscar,wgi_rq,Qualidade das regras para empresas,18.6275,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -94,4 +98,8 @@ MDG,Madagáscar,desnutricao_cronica,Crianças com menos de 5 anos com baixa altu
 MDG,Madagáscar,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),29.6,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 MDG,Madagáscar,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",12.3866,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 MDG,Madagáscar,stress_hidrico,Água doce retirada face à disponível (%),11.2615,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+MDG,Madagáscar,exportacoes,Exportações de bens e serviços (% do PIB),21.3333,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+MDG,Madagáscar,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.5309,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+MDG,Madagáscar,populacao_urbana,População a viver em cidades (%),32.9017,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+MDG,Madagáscar,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),86.886,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 MDG,Madagáscar,renovaveis,Energia renovável (% do consumo final),83.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),

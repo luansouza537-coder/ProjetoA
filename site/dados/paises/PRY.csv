@@ -44,6 +44,10 @@ PRY,Paraguai,movel,Telemóveis,126.6055,2023,medido,Banco Mundial WDI (IT.CEL.SE
 PRY,Paraguai,internet,Utilizadores de internet,81.5781,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 PRY,Paraguai,produtividade,Crescimento da produtividade,4.1082,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 PRY,Paraguai,pefa,Qualidade das estatísticas oficiais (Banco Mundial),74.2079,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+PRY,Paraguai,vacinacao,Crianças vacinadas contra o sarampo,90.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+PRY,Paraguai,medicos,Médicos,3.893,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+PRY,Paraguai,conclusao_primario,Crianças que acabam o ensino primário,88.7082,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+PRY,Paraguai,cozinha_limpa,Casas que cozinham com gás ou eletricidade,76.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 PRY,Paraguai,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),47.5248,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 PRY,Paraguai,wgi_pv,Estabilidade política,50.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 PRY,Paraguai,wgi_rq,Qualidade das regras para empresas,53.4314,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
@@ -97,4 +101,8 @@ PRY,Paraguai,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um
 PRY,Paraguai,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),35.0,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 PRY,Paraguai,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",15.328,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 PRY,Paraguai,stress_hidrico,Água doce retirada face à disponível (%),1.8354,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+PRY,Paraguai,exportacoes,Exportações de bens e serviços (% do PIB),37.178,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+PRY,Paraguai,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.3953,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+PRY,Paraguai,populacao_urbana,População a viver em cidades (%),70.3898,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+PRY,Paraguai,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),73.949,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 PRY,Paraguai,renovaveis,Energia renovável (% do consumo final),58.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
