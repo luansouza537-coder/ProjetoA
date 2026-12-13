@@ -33,6 +33,8 @@
   const paises = json("dados-paises");
   const areas = json("dados-areas");
 
+  const band = p => p.f ? `<img class="bandeira-peq" src="bandeiras/${p.i}.svg" alt="" width="20" height="15" loading="lazy">` : "";
+
   // ---- explorar
   const lista = $("#ranking");
   if (lista && paises) {
@@ -53,7 +55,7 @@
       lista.innerHTML = ls.map((p, i) => {
         const v = val(p);
         return `<li><a href="paises/${p.i}.html"><span class="r-pos">${o === "s" ? pos.get(p.i) : i + 1}</span>` +
-          `<span class="r-nome">${esc(p.n)}<small>${esc(p.r)}${p.mt ? " · " + esc(p.mt) : ""}${p.d ? " · dados limitados" : ""}</small></span><span>${selo(p.c)}</span>` +
+          `<span class="r-nome">${band(p)}${esc(p.n)}<small>${esc(p.r)}${p.mt ? " · " + esc(p.mt) : ""}${p.d ? " · dados limitados" : ""}</small></span><span>${selo(p.c)}</span>` +
           `<span class="r-barra"><span class="barra ${o === "s" ? "" : leitura(v)}"><i style="width:${v}%"></i></span></span>` +
           `<span class="r-nota">${num(v)}</span></a></li>`;
       }).join("");
@@ -83,7 +85,7 @@
       const melhorDe = xs => { const ok = xs.map((x, k) => [x, k]).filter(([x]) => x != null);
         return n > 1 && ok.length > 1 ? ok.sort((a, b) => b[0] - a[0])[0][1] : -1; };
       let h = `<div class="cmp-linha cmp-cab" style="--n:${n}"><div>País</div>` +
-        esc_.map(p => `<div><a href="paises/${p.i}.html">${esc(p.n)}</a></div>`).join("") + "</div>";
+        esc_.map(p => `<div><a href="paises/${p.i}.html">${band(p)}${esc(p.n)}</a></div>`).join("") + "</div>";
       h += linha("Classe", esc_.map(p => selo(p.c)), -1);
       const ss = esc_.map(p => p.s);
       h += linha("<strong>Nota geral</strong>", ss.map(s => `<strong>${num(s)}</strong><span class="barra"><i style="width:${s || 0}%"></i></span>`), melhorDe(ss));

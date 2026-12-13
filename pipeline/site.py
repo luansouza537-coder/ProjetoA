@@ -362,7 +362,8 @@ não é aconselhamento de investimento. Última atualização do site: {ATUALIZA
 cada ficha diz o ano de cada número).</p>
 <p><a href="{raiz}metodo.html">Como funciona</a> · <a href="{raiz}validacao.html">O método é fiável?</a> ·
 <a href="{raiz}mudou.html">O que mudou</a> · <a href="{raiz}explorar.html#descargas">Descarregar os dados</a> ·
-Dados: Banco Mundial, FMI, OMS, OIT, UCDP (Uppsala), Bank of Canada / Bank of England e Our World in Data.</p>
+Dados: Banco Mundial, FMI, OMS, OIT, UCDP (Uppsala), Bank of Canada / Bank of England e Our World in Data.
+Mapas: Natural Earth (domínio público). Bandeiras: flag-icons (licença MIT).</p>
 </div></footer>
 <script src="{raiz}app.js" defer></script>
 </body>
@@ -740,7 +741,8 @@ def dados_json(linhas) -> str:
                     "s": _f(l["score"]) if l["classificado"] else None, "c": l["classe_final"] if l["classificado"] else "",
                     "k": CLASSES.index(l["base"]) if l["base"] else None,
                     "b": {**{b: _f(l[f"bloco_{b}"]) for b in AREAS}, **(l.get("leit") or {})},
-                    "d": 1 if l.get("dados_limitados") else 0, "m": (l.get("rumo") or [""])[0], "mt": rumo_curto(l.get("rumo"))})
+                    "d": 1 if l.get("dados_limitados") else 0, "m": (l.get("rumo") or [""])[0], "mt": rumo_curto(l.get("rumo")),
+                    "f": 1 if (RAIZ_SITE[0] / "dados" / "bandeiras" / f'{l["iso3"]}.svg').exists() else 0})
     return json.dumps(out, ensure_ascii=False)
 
 
@@ -1123,6 +1125,7 @@ def notas_dados(entrada: dict | None) -> str:
             'Ver <a href="../metodo.html#revisao">como revemos os dados</a>.</p></div>')
 
 
+RAIZ_SITE = [pathlib.Path(".")]   # raiz do projeto, preenchida por gerar()
 ATUALIZADO = ["—"]          # data do último cálculo do site, preenchida por gerar()
 OSCILACAO_GERAL = [2.6]     # mudança anual mediana da nota em todos os países, preenchida por gerar()
 
@@ -1308,13 +1311,87 @@ def risco_bancario_html(rb: dict | None, nome: str) -> str:
             f'<span class="menor">({_n(rb["indice"], 0)} em 100)</span></p>{hist}{nota_media}<ul>{itens}</ul>{porque}</div>')
 
 
+# ---------------------------------------------------------------- mapa de localização e bandeira (fichas)
+
+_NUM = re.compile(r"-?\d+(?:\.\d+)?")
+
+
+@functools.lru_cache(maxsize=2)
+def _geo(raiz: str):
+    """Contornos de cada país partidos em polígonos com a sua caixa, e as coordenadas das capitais."""
+    m = json.loads((pathlib.Path(raiz) / "dados" / "mapa_mundo.json").read_text(encoding="utf-8"))
+    pols = {}
+    for iso, d in m["paises"].items():
+        lst = []
+        for parte in d.split("M")[1:]:
+            v = [float(x) for x in _NUM.findall(parte)]
+            xs, ys = v[0::2], v[1::2]
+            lst.append(("M" + parte, (min(xs), min(ys), max(xs), max(ys))))
+        pols[iso] = lst
+    f = pathlib.Path(raiz) / "dados" / "paises_geo.json"
+    capitais = json.loads(f.read_text(encoding="utf-8"))["paises"] if f.exists() else {}
+    return pols, capitais
+
+
+def _projetar(lat: float, lon: float) -> tuple[float, float]:
+    from .mapa import equal_earth
+    x, y = equal_earth(lon, lat)
+    return x * 160, -y * 160                    # a mesma escala de dados/mapa_mundo.json
+
+
+def mapa_local(raiz: pathlib.Path, iso: str, nome: str, classe_css: str) -> str:
+    """Mapa pequeno com o país destacado (ou um ponto na capital, se for pequeno demais para o mapa 1:110m) e os
+    vizinhos a cinzento. Só leva os contornos que caem dentro da janela, para a página não ficar pesada."""
+    if not (raiz / "dados" / "mapa_mundo.json").exists():
+        return ""
+    pols, capitais = _geo(str(raiz))
+    cap = capitais.get(iso) or {}
+    ponto = None
+    if iso in pols:
+        # centra no maior polígono (o território principal: sem o Alasca, a Guiana Francesa ou ilhas distantes)
+        _, (x0, y0, x1, y1) = max(pols[iso], key=lambda p: (p[1][2] - p[1][0]) * (p[1][3] - p[1][1]))
+    elif cap.get("lat") is not None:
+        ponto = _projetar(cap["lat"], cap["lon"])
+        x0 = x1 = ponto[0]
+        y0 = y1 = ponto[1]
+    else:
+        return ""
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    w = max((x1 - x0) * 2.2, (y1 - y0) * 1.5 * 2, 120.0)
+    h = w / 2
+    vx0, vy0, vx1, vy1 = cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2
+    outros, proprio = [], []
+    for i, lst in pols.items():
+        for d, (a0, b0, a1, b1) in lst:
+            if a1 < vx0 or a0 > vx1 or b1 < vy0 or b0 > vy1:
+                continue
+            (proprio if i == iso else outros).append(d)
+    marca = ""
+    if ponto:
+        r = w / 60
+        marca = (f'<circle class="{classe_css}" cx="{ponto[0]:.1f}" cy="{ponto[1]:.1f}" r="{r:.2f}"/>'
+                 f'<circle class="mapa-anel" cx="{ponto[0]:.1f}" cy="{ponto[1]:.1f}" r="{r * 2.2:.2f}"/>')
+    legenda = "Pequeno demais para o contorno aparecer a esta escala: o ponto marca a capital." if ponto else ""
+    return (f'<figure class="mapa-local"><svg viewBox="{vx0:.1f} {vy0:.1f} {w:.1f} {h:.1f}" role="img" '
+            f'aria-label="Localização de {html.escape(nome)} no mapa">'
+            f'<path class="mapa-viz" d="{"".join(outros)}"/>'
+            + (f'<path class="{classe_css}" d="{"".join(proprio)}"/>' if proprio else "")
+            + marca + "</svg>" + (f"<figcaption>{legenda}</figcaption>" if legenda else "") + "</figure>")
+
+
+def bandeira(raiz: pathlib.Path, iso: str, prefixo: str = "../") -> str:
+    if not (raiz / "dados" / "bandeiras" / f"{iso}.svg").exists():
+        return ""
+    return f'<img class="bandeira" src="{prefixo}bandeiras/{iso}.svg" alt="" width="48" height="36">'
+
+
 def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, med_outros=None) -> str:
     nome = l["nome_pt"]
     res = {**r["central"]["blocos"], **(r.get("coesao") or {}).get("blocos", {})}
     folhas = {bl.id: [f for ln in bl.linhas for f in ln.folhas if f.estado == "ok" and f.score is not None]
               for bl in r["blocos"]}
     cab = (f'<p class="migalhas"><a href="../index.html">Início</a> › <a href="../explorar.html">Explorar</a> › {html.escape(nome)}</p>'
-           f'<h1>{html.escape(nome)}</h1>'
+           f'<h1 class="pais-titulo">{bandeira(RAIZ_SITE[0], l["iso3"])}<span>{html.escape(nome)}</span></h1>'
            f'<p class="menor">{html.escape(l["regiao_pt"])} · rendimento {l["rend_pt"].lower()}'
            + (f' · regime: <span title="Classificação Regimes of the World (V-Dem), {regime[1]}">{REGIME_TXT[regime[0]]}</span>'
               if regime else "")
@@ -1335,7 +1412,8 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
         alerta = ("" if not graves else '<div class="avisos grave"><h2>Alertas graves</h2><ul>'
                   + "".join(f'<li class="aviso-forte">{VETO_TXT.get(v["id"], v["nome"])}</li>' for v in graves)
                   + "</ul></div>")
-        corpo = (cab + '<div class="caixa-info"><h2>Sem dados suficientes para dar uma nota</h2>' + explica + "</div>"
+        corpo = (cab + mapa_local(RAIZ_SITE[0], l["iso3"], nome, "mna")
+                 + '<div class="caixa-info"><h2>Sem dados suficientes para dar uma nota</h2>' + explica + "</div>"
                  + alerta + risco_bancario_html(l.get("rb"), nome) + notas_dados(entrada)
                  + '<h2>O que se sabe</h2><div class="areas-ficha">'
                  + "".join(cartao_area(b, None, res.get(b), folhas.get(b, [])) for b in AREAS if b in res)
@@ -1356,7 +1434,9 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
     topo = (f'<div class="pais-topo"><div class="pais-nota"><div class="nota-grande">{_n(score, 0)}</div>'
             f'<div class="menor">nota em 100</div>{margem_txt(r, l["classe_final"])}</div><div class="pais-classe">{selo(l["classe_final"], True)}'
             f'<p class="menor">{l["pos"]}.º de {l["_total"]} países</p>'
-            + (f'<p class="rumo">Rumo: {rumo_curto(l["rumo"])}</p>' if l.get("rumo") else "") + '</div></div>'
+            + (f'<p class="rumo">Rumo: {rumo_curto(l["rumo"])}</p>' if l.get("rumo") else "") + '</div>'
+            + mapa_local(RAIZ_SITE[0], l["iso3"], nome, f'm{CLASSES.index(l["base"])}' if l.get("base") in CLASSES else "mna")
+            + '</div>'
             + (f'<p class="fronteira">↔ {limite}</p>' if limite else ""))
     resumo = f'<p class="resumo">{resumo_texto(l, r, hist, med_reg, HIST_AREAS.get(l["iso3"]))}</p>'
     avisos = ""
@@ -1727,6 +1807,7 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
              "novembro", "dezembro"]
     ATUALIZADO[0] = f"{hoje_d.day} de {MESES[hoje_d.month - 1]} de {hoje_d.year}"
+    RAIZ_SITE[0] = raiz
     res = raiz / "resultados"
     anos = sorted(int(p.name) for p in res.iterdir() if p.is_dir() and p.name.isdigit() and (p / "resumo.csv").exists())
     ano = ano or anos[-1]
@@ -1756,6 +1837,8 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     for d in ("paises", "backtest", "metodo"):
         (saida / d).mkdir(parents=True)
     estaticos = pathlib.Path(__file__).parent / "site_estatico"
+    if (raiz / "dados" / "bandeiras").exists():
+        shutil.copytree(raiz / "dados" / "bandeiras", saida / "bandeiras", dirs_exist_ok=True)
     for f in estaticos.iterdir():
         shutil.copy(f, saida / f.name)
     (saida / "index.html").write_text(pagina_inicio(raiz, linhas, ok, ano, taxas), encoding="utf-8")
