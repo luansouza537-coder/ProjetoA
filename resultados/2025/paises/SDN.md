@@ -1,9 +1,9 @@
-# Sudan — Análise de país (método v7.3)
+# Sudan — Análise de país (método v7.4)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.3 · Classificação: Crítico · Score: 24,6/100 · Fit share: 62% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
+**Método: v7.4 · Classificação: Crítico · Score: 24,6/100 · Fit share: 62% · Vetos: 1 macro + 2 existencial · Incerteza: ±15 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 17,2 · máximo 48,9 (informativos)
@@ -36,6 +36,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Conflito armado ativo | existencial | guerra | guerra (≥1.000 mortes/ano) ou controlo territorial | **Sim** |  |  |
 | Default / debt distress | existencial | default | incumprimento, atrasados, reestruturação ou DSA «em distress» | **Sim** |  |  |
 | Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | — | 10,0 | Não verificável |  | Sem dado válido |
+| Crédito a subir depressa: > 20 p.p. do PIB em 5 anos | alerta | — | 20,0 | Não verificável |  | Sem dado válido |
 
 Teste de funcionalidade do Estado (5.2): **indeterminado**
 

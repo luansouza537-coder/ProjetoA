@@ -1,9 +1,9 @@
-# Uruguay — Análise de país (método v7.3)
+# Uruguay — Análise de país (método v7.4)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v7.3 · Classificação: Forte · Score: 76,8/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.4 · Classificação: Forte · Score: 76,8/100 · Fit share: 77% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Forte; faixa Moderado a Forte
 - Limites extremos: mínimo 63,6 · máximo 81,1 (informativos)
@@ -36,6 +36,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
 | Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | 3,9 | 10,0 | Não |  |  |
+| Crédito a subir depressa: > 20 p.p. do PIB em 5 anos | alerta | 2,9 | 20,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

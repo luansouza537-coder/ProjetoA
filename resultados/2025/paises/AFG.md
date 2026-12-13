@@ -1,9 +1,9 @@
-# Afghanistan — Análise de país (método v7.3)
+# Afghanistan — Análise de país (método v7.4)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.3 · Classificação: Frágil · Score: 31,4/100 · Fit share: 63% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
+**Método: v7.4 · Classificação: Frágil · Score: 31,4/100 · Fit share: 63% · Vetos: 0 macro + 0 existencial · Incerteza: ±15 · Confiança: Baixa**
 
 - Classe central: Frágil; faixa Crítico a Intermédio — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 22,4 · máximo 52,0 (informativos)
@@ -36,6 +36,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Conflito armado ativo | existencial | baixa_intensidade | guerra (≥1.000 mortes/ano) ou controlo territorial | Não | ⚠ | Conflito de baixa intensidade (UCDP 25–999): alerta qualitativo |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
 | Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | — | 10,0 | Não verificável |  | Sem dado válido |
+| Crédito a subir depressa: > 20 p.p. do PIB em 5 anos | alerta | — | 20,0 | Não verificável |  | Sem dado válido |
 
 ## Folha de cálculo por bloco (Passo 3)
 

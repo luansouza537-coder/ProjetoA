@@ -4,7 +4,7 @@
 
 Fora da base: Taiwan, Vaticano, Ilhas Cook, Niuê, Sara Ocidental — o Banco Mundial não os cobre; só com dados manuais.
 
-Dados usados (fit share) nos classificados: mínimo 41%, mediana 78%, máximo 84%. 11% do peso do método (v7.3) ainda não tem fonte automática.
+Dados usados (fit share) nos classificados: mínimo 41%, mediana 78%, máximo 84%. 11% do peso do método (v7.4) ainda não tem fonte automática.
 
 ## Países sem classificação
 

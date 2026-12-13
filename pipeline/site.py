@@ -147,6 +147,7 @@ ALERTA_TXT = {
     "conflito": "Há conflito armado de baixa intensidade no país.",
     "default": "A análise de dívida do FMI aponta risco alto.",
     "risco_bancario": "O crédito cresceu muito acima da tendência: risco de crise bancária nos próximos anos.",
+    "credito_rapido": "O crédito à economia subiu mais de 20 pontos do PIB em 5 anos: risco de crise bancária nos próximos anos.",
 }
 FAQ = [
     ("De onde vêm os dados?",
@@ -283,12 +284,19 @@ def carregar(raiz: pathlib.Path, ano: int):
     for pos, l in enumerate(ok, 1):
         l["pos"] = pos
     hist = {}
+    HIST_AREAS.clear()
     hp = raiz / "resultados" / "historico.csv"
     if hp.exists():
         with open(hp, encoding="utf-8") as f:
             for r in csv.DictReader(f):
                 hist.setdefault(r["iso3"], []).append((int(r["ano"]), _f(r["score"]), r["classe"]))
+                for b in AREAS:
+                    if r.get(f"bloco_{b}"):
+                        HIST_AREAS.setdefault(r["iso3"], {}).setdefault(b, []).append((int(r["ano"]), float(r[f"bloco_{b}"])))
     return linhas, ok, hist
+
+
+HIST_AREAS: dict[str, dict[str, list]] = {}      # {iso: {área: [(ano, nota)]}}, preenchido por carregar()
 
 
 def medias(linhas, chave) -> dict:
@@ -534,48 +542,142 @@ def grafico_historico(hist) -> str:
               f"<thead><tr><th>Ano</th><th>Nota</th><th>Classe</th></tr></thead><tbody>{tabela}</tbody></table></div></details>")
 
 
-def resumo_texto(l, r, hist) -> str:
+ANOS_ATIPICOS = {2020, 2021}     # pandemia: não servem de ponto de partida para comparar
+
+
+def _variacao(pts: list, ano_ref: int, anos: int = 5):
+    """(ano de partida, diferença) entre o valor de há `anos` anos e o último. Se esse ano for da pandemia,
+    compara com o último ano anterior (2019); exige dado no ano de partida ou até 2 anos antes."""
+    pts = {a: v for a, v in pts if v is not None and a <= ano_ref}
+    if len(pts) < 2:
+        return None
+    ult = max(pts)
+    alvo = ano_ref - anos
+    while alvo in ANOS_ATIPICOS:
+        alvo -= 1
+    cand = [a for a in pts if alvo - 2 <= a <= alvo and a not in ANOS_ATIPICOS]
+    if not cand or max(cand) >= ult:
+        return None
+    a0 = max(cand)
+    return a0, pts[ult] - pts[a0]
+
+
+REGIAO_COM_ARTIGO = {
+    "Ásia Oriental e Pacífico": "da Ásia Oriental e Pacífico", "Europa e Ásia Central": "da Europa e Ásia Central",
+    "América Latina e Caraíbas": "da América Latina e Caraíbas", "Médio Oriente e Norte de África": "do Médio Oriente e Norte de África",
+    "América do Norte": "da América do Norte", "Ásia do Sul": "da Ásia do Sul", "África Subsariana": "da África Subsariana",
+}
+
+
+def resumo_texto(l, r, hist, med_reg: dict | None = None, hist_areas: dict | None = None) -> str:
+    """Resumo da ficha montado por regras, conforme o caso: regra da classe, comparação com a região,
+    áreas forte e fraca (com números) e o que mais mudou nos últimos 5 anos."""
+    from .paginas_extra import VETO_CURTO
     nome = l["nome_pt"]
+    nota = float(l["score"])
+    ano_ref = int(r["ano_referencia"])
     blocos = {b: v["ajustado"] for b, v in r["central"]["blocos"].items() if v["ajustado"] is not None and b in AREAS}
-    ordem = sorted(blocos.items(), key=lambda kv: -kv[1])
-    fortes = [area_min(b) for b, s in ordem if s >= 60][:2]
-    fracos = [area_min(b) for b, s in sorted(blocos.items(), key=lambda kv: kv[1]) if s < 50][:2]
     partes = []
     cls = l["classe_final"]
-    if " / " in cls:
-        partes.append(f"{nome} tem nota <strong>{_n(l['score'], 0)}</strong> em 100. A classe é <strong>{cls.replace(' / ', ' ou ')}</strong>: "
-                      "depende de o Estado continuar a funcionar normalmente apesar do conflito ou da crise que atravessa.")
-    else:
-        partes.append(f"{nome} tem nota <strong>{_n(l['score'], 0)}</strong> em 100 e está na classe <strong>{cls}</strong>. "
-                      + CLASSE_TXT[cls])
     c0 = (r.get("classificacao") or [{}])[0]
-    if c0 and c0.get("base") and c0["base"] != c0.get("final"):
+
+    # 1. a classe, quando não resulta só da nota
+    graves = [VETO_CURTO.get(v["id"], v["nome"]) for v in r["vetos"]
+              if v["estado"] == "acionado" and v["categoria"] in ("macro", "existencial")]
+    if " / " in cls:
+        partes.append(f"A classe é <strong>{cls.replace(' / ', ' ou ')}</strong>, conforme o Estado continue "
+                      f"ou não a funcionar normalmente apesar {'dos alertas graves' if len(graves) > 1 else 'do alerta grave'}"
+                      + (f" ({_lista_pt(graves)})." if graves else "."))
+    elif c0 and c0.get("base") and c0["base"] != c0.get("final"):
         motivo = []
         if c0.get("apos_teto") != c0["base"]:
             t = c0.get("teto") or ""
-            if "liberdades" in t or "governação" in t or "instituições" in t:
-                quais = [x for x, chave in (("as liberdades quase inexistentes", "liberdades"),
-                                            ("a governação muito fraca", "governação"),
-                                            ("as instituições muito fracas", "instituições")) if chave in t]
-                motivo.append(f"{' e '.join(quais)} limitam a classe a Moderado")
-            else:
-                motivo.append("uma área em situação crítica limita a classe")
+            quais = [x for x, chave in (("as liberdades quase inexistentes", "liberdades"),
+                                        ("a governação muito fraca", "governação"),
+                                        ("as instituições muito fracas", "instituições")) if chave in t]
+            motivo.append(f"{' e '.join(quais)} não {'deixam' if len(quais) > 1 or 'liberdades' in t else 'deixa'} "
+                          "passar de Moderado" if quais else "uma área em situação crítica limita a classe")
         if c0.get("apos_teto") != c0["final"]:
-            motivo.append("os alertas graves descritos abaixo baixam a classe")
-        partes.append(f"Pela nota seria {c0['base']}, mas {' e '.join(motivo)}.")
-    if fortes:
-        partes.append(f"Destaca-se em {_lista_pt(fortes)}.")
-    if fracos:
-        partes.append(f"Os pontos mais fracos são {_lista_pt(fracos)}.")
-    ant = [(a, s) for a, s, _ in hist if s is not None and a <= int(r["ano_referencia"]) - 10]
-    if ant:
-        a, s = ant[-1]
-        dif = float(l["score"]) - s
-        if abs(dif) >= 3:
-            partes.append(f"Em {a} a nota era {_n(s, 0)}: {'melhorou' if dif > 0 else 'piorou'} {_n(abs(dif), 0)} pontos.")
+            n = len(graves)
+            motivo.append(("um alerta grave: " if n == 1 else f"{['', '', 'dois', 'três', 'quatro'][min(n, 4)] or n} "
+                           "alertas graves: ") + _lista_pt(graves) if graves else "os alertas graves")
+        partes.append(f"Pela nota ({_n(nota, 0)}) seria {c0['base']}, mas fica em <strong>{cls}</strong> por causa "
+                      f"de {' e de '.join(motivo)}." if not any(m.startswith(("as ", "a ")) for m in motivo)
+                      else f"Pela nota ({_n(nota, 0)}) seria {c0['base']}, mas fica em <strong>{cls}</strong> porque "
+                      f"{' e por causa de '.join(motivo)}.")
+
+    # 2. comparação com a região
+    m = (med_reg or {}).get("score")
+    if m is not None:
+        dif = nota - m
+        regiao = REGIAO_COM_ARTIGO.get(l["regiao_pt"], "de " + l["regiao_pt"])
+        sujeito = f"Com nota {_n(nota, 0)}, fica" if not partes else "A nota fica"
+        if abs(dif) < 3:
+            partes.append(f"{sujeito.replace('fica', 'está')} em linha com a média {regiao} ({_n(m, 0)}).")
         else:
-            partes.append(f"Em {a} a nota era {_n(s, 0)}: está praticamente igual.")
+            partes.append(f"{sujeito} {_n(abs(dif), 0)} pontos {'acima' if dif > 0 else 'abaixo'} da média "
+                          f"{regiao} ({_n(m, 0)}).")
+
+    # 3. áreas forte e fraca
+    if len(blocos) >= 3:
+        ordem = sorted(blocos.items(), key=lambda kv: -kv[1])
+        (bf, vf), (bw, vw) = ordem[0], ordem[-1]
+        if vf - vw < 15:
+            partes.append(f"As áreas estão equilibradas: vão de {_n(vw, 0)} ({area_min(bw)}) a {_n(vf, 0)} ({area_min(bf)}).")
+        else:
+            partes.append(f"A área mais forte é {area_min(bf)} ({_n(vf, 0)}); a mais fraca, {area_min(bw)} ({_n(vw, 0)}).")
+
+    # 4. o que mudou nos últimos 5 anos
+    var = _variacao([(a, s) for a, s, _ in hist], ano_ref)
+    if var:
+        a0, d = var
+        desde = f"Desde {a0}" + (" (antes da pandemia)" if a0 < ano_ref - 5 and a0 + 1 in ANOS_ATIPICOS else "")
+        if abs(d) < 2:
+            partes.append(f"{desde}, a nota quase não mudou.")
+        else:
+            frase = f"{desde}, a nota {'subiu' if d > 0 else 'desceu'} {_n(abs(d), 0)} pontos"
+            mov = []
+            for b, pts in (hist_areas or {}).items():
+                vb = _variacao(pts, ano_ref)
+                if vb and (vb[1] > 0) == (d > 0) and abs(vb[1]) >= 5:
+                    mov.append((abs(vb[1]), b, vb[1]))
+            if mov:
+                _, b, vb = max(mov)
+                frase += f", sobretudo em {area_min(b)} ({'+' if vb > 0 else '−'}{_n(abs(vb), 0)})"
+            partes.append(frase + ".")
     return " ".join(partes)
+
+
+def grafico_areas(hist_areas: dict | None, ano_ref: int) -> str:
+    """Pequenos gráficos, um por área, com a nota de cada ano (escala fixa de 0 a 100)."""
+    if not hist_areas:
+        return ""
+    W, H, mt, mb = 220, 100, 8, 16
+    caixas = []
+    for b in AREAS:
+        pts = [(a, v) for a, v in (hist_areas.get(b) or []) if a <= ano_ref]
+        if len(pts) < 3:
+            continue
+        a0, a1 = pts[0][0], pts[-1][0]
+        x = lambda a: 4 + (a - a0) / max(1, a1 - a0) * (W - 40)
+        y = lambda v: mt + (100 - v) / 100 * (H - mt - mb)
+        linha = " ".join(f"{x(a):.1f},{y(v):.1f}" for a, v in pts)
+        ult = pts[-1][1]
+        var = _variacao(pts, ano_ref, 10)
+        varx = "" if not var else f' <span class="menor">{"+" if var[1] >= 0 else "−"}{_n(abs(var[1]), 0)} desde {var[0]}</span>'
+        caixas.append(
+            f'<figure class="mini"><figcaption>{AREAS[b][0]}{varx}</figcaption>'
+            f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{AREAS[b][0]}: de {_n(pts[0][1], 0)} em {a0} a {_n(ult, 0)} em {a1}">'
+            f'<line class="g" x1="4" x2="{W - 36}" y1="{y(50):.1f}" y2="{y(50):.1f}"/>'
+            f'<polyline class="linha" points="{linha}"/>'
+            f'<circle class="ponto" cx="{x(a1):.1f}" cy="{y(ult):.1f}" r="3"/>'
+            f'<text class="rot" x="{W - 30}" y="{y(ult) + 4:.1f}">{_n(ult, 0)}</text>'
+            f'<text class="ax" x="4" y="{H - 2}">{a0}</text><text class="ax" x="{W - 36}" y="{H - 2}" text-anchor="end">{a1}</text>'
+            f"</svg></figure>")
+    if not caixas:
+        return ""
+    return ('<h3 class="sub">Por área</h3><p class="menor">Linha do meio: nota 50. Todas as áreas na mesma escala, de 0 a 100.</p>'
+            f'<div class="minis">{"".join(caixas)}</div>')
 
 
 LIMITES = [(75, "Moderado", "Forte"), (55, "Intermédio", "Moderado"), (40, "Frágil", "Intermédio"), (25, "Crítico", "Frágil")]
@@ -778,7 +880,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
             f'<div class="menor">nota em 100</div>{margem_txt(r, l["classe_final"])}</div><div class="pais-classe">{selo(l["classe_final"], True)}'
             f'<p class="menor">{l["pos"]}.º de {l["_total"]} países</p></div></div>'
             + (f'<p class="fronteira">↔ {limite}</p>' if limite else ""))
-    resumo = f'<p class="resumo">{resumo_texto(l, r, hist)}</p>'
+    resumo = f'<p class="resumo">{resumo_texto(l, r, hist, med_reg, HIST_AREAS.get(l["iso3"]))}</p>'
     avisos = ""
     if vetos or alertas:
         itens = "".join(f'<li class="aviso-forte">{VETO_TXT.get(v["id"], v["nome"])}</li>' for v in vetos)
@@ -804,7 +906,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                   f'<p><a class="botao sec" href="../comparar.html?p={l["iso3"]}">Comparar {html.escape(nome)} com outro país</a></p>')
     hist_html = grafico_historico(hist)
     evol = (f"<h2>Evolução da nota</h2><p class=\"menor\">Nota calculada para cada ano com os dados disponíveis "
-            f"nesse ano.</p>{hist_html}") if hist_html else ""
+            f"nesse ano.</p>{hist_html}{grafico_areas(HIST_AREAS.get(l['iso3']), int(r['ano_referencia']))}") if hist_html else ""
     qualidade = (f'<h2>Dados disponíveis: {qual}</h2><p>Usámos dados para {_n(fs, 0)}% do que o método avalia '
                  "(nenhum país passa de 85%, porque alguns indicadores ainda não são automáticos). "
                  "O resto são indicadores por automatizar, sem dados recentes ou estimados. "
@@ -884,7 +986,9 @@ deixou de pagar, não porque deva pouco. Enquanto o incumprimento durar, o pagam
 mínima.</li>
 <li><strong>Alerta de risco bancário.</strong> Quando o crédito cresce mais de 10 pontos do PIB acima da sua
 tendência (o limite usado pelos bancos centrais), mostramos um alerta. Não muda a classe, mas nos últimos 20 anos,
-com este alerta, houve crise bancária nos 3 anos seguintes em 19% dos casos, contra 3% sem ele.</li>
+com este alerta, houve crise bancária nos 3 anos seguintes em 19% dos casos, contra 3% sem ele. Há um segundo
+alerta para quando o crédito sobe mais de 20 pontos do PIB em 5 anos, que apanha países onde a tendência não se
+consegue calcular: 18% de crises bancárias nos 3 anos seguintes, contra 4% sem ele.</li>
 <li><strong>Depender do petróleo é um risco.</strong> Quando petróleo e gás pesam mais de 20% das exportações, a
 nota das relações com o exterior desce; acima de 60%, esse indicador vale zero.</li>
 <li><strong>Crédito a mais também conta como risco.</strong> Crédito a famílias e empresas até 100% do PIB é sinal
@@ -976,8 +1080,8 @@ pique?</p>
 <p>Quanto pior a classe, mais crises — em todos os degraus. Os países Frágeis e Críticos tiveram cerca de
 <strong>7 vezes mais incumprimentos de dívida</strong> do que os Fortes e Moderados.</p>
 <h2>Um exemplo</h2>
-<p>Em 2006, a Irlanda e a Espanha tinham notas altas, mas o crédito tinha crescido muito acima do normal. A versão
-nova do método (em teste) assinala estes «booms de crédito» — e as crises bancárias chegaram em 2008. Quando esse
+<p>Em 2006, a Irlanda e a Espanha tinham notas altas, mas o crédito tinha crescido muito acima do normal. O método
+assinala hoje estes «booms de crédito» com um alerta — e as crises bancárias chegaram em 2008. Quando esse
 alerta estava ligado, houve crise bancária em 20 de cada 100 casos, contra 4 em 100 sem ele.</p>
 <h2>O que o teste não prova</h2>
 <ul>
@@ -1006,19 +1110,21 @@ def calcular_historico(raiz: pathlib.Path, anos, config) -> pathlib.Path:
     destino = raiz / "resultados" / "historico.csv"
     with open(destino, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["iso3", "ano", "score", "classe", "vetos"])
+        w.writerow(["iso3", "ano", "score", "classe", "vetos"] + [f"bloco_{b}" for b in AREAS])
         for t in anos:
             for meta, entrada in zip(paises, montar_ano(paises, t, finais, fontes, eventos, cfg)):
                 r = analisar(entrada, cfg)
                 insuf = r["score"] is None or (r["motivo_condicional"] and "dados insuficientes" in r["motivo_condicional"])
                 if insuf:
-                    w.writerow([meta["iso3"], t, "", "", ""])
+                    w.writerow([meta["iso3"], t, "", "", ""] + [""] * len(AREAS))
                     continue
                 cls = (" / ".join(dict.fromkeys(c["final"] for c in r["classificacao"])) if r["classificacao"]
                        else "Indeterminada")
                 vetos = "; ".join(v["nome"] for v in r["vetos"]
                                   if v["estado"] == "acionado" and v["categoria"] in ("macro", "existencial"))
-                w.writerow([meta["iso3"], t, round(r["score"], 1), cls, vetos])
+                bl = r["central"]["blocos"]
+                areas = ["" if bl.get(b, {}).get("ajustado") is None else round(bl[b]["ajustado"], 1) for b in AREAS]
+                w.writerow([meta["iso3"], t, round(r["score"], 1), cls, vetos] + areas)
     return destino
 
 

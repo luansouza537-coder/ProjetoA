@@ -1,9 +1,9 @@
-# Senegal — Análise de país (método v7.3)
+# Senegal — Análise de país (método v7.4)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v7.3 · Classificação: Frágil (1 veto macro) · Score: 51,8/100 · Fit share: 78% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.4 · Classificação: Frágil (1 veto macro) · Score: 51,8/100 · Fit share: 78% · Vetos: 1 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Frágil; faixa Frágil a Intermédio
 - Limites extremos: mínimo 43,7 · máximo 60,3 (informativos)
@@ -36,6 +36,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
 | Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -2,3 | 10,0 | Não |  |  |
+| Crédito a subir depressa: > 20 p.p. do PIB em 5 anos | alerta | 1,6 | 20,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

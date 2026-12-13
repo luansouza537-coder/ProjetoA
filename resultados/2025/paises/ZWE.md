@@ -1,9 +1,9 @@
-# Zimbabwe — Análise de país (método v7.3)
+# Zimbabwe — Análise de país (método v7.4)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.3 · Classificação: Crítico (2+ vetos) · Score: 36,0/100 · Fit share: 75% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
+**Método: v7.4 · Classificação: Crítico (2+ vetos) · Score: 36,0/100 · Fit share: 75% · Vetos: 2 macro + 1 existencial · Incerteza: ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 15); teto Moderado (liberdades: H < 25)
 - Limites extremos: mínimo 29,6 · máximo 47,4 (informativos)
@@ -36,6 +36,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | default | incumprimento, atrasados, reestruturação ou DSA «em distress» | **Sim** |  |  |
 | Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | 2,2 | 10,0 | Não |  |  |
+| Crédito a subir depressa: > 20 p.p. do PIB em 5 anos | alerta | 0,6 | 20,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

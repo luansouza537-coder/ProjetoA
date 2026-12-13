@@ -116,3 +116,37 @@ def test_descargas_csv(tmp_path):
     with open(tmp_path / "dados" / "paises" / "AAA.csv", encoding="utf-8-sig") as f:
         (i,) = list(csv.DictReader(f))
     assert i["descricao"] == "Inflação" and i["tipo"] == "projeção"
+
+
+# ---------------------------------------------------------------- v7.4: resumo por regras e alerta de crédito rápido
+
+from pipeline.site import _variacao, resumo_texto
+
+
+def test_variacao_evita_a_pandemia():
+    pts = [(2019, 50.0), (2020, 30.0), (2021, 35.0), (2025, 60.0)]
+    assert _variacao(pts, 2025) == (2019, 10.0)          # o ano de partida seria 2020: usa 2019
+    assert _variacao([(2023, 50.0), (2025, 60.0)], 2025) is None   # sem dado perto do ano de partida
+
+
+def _r_resumo(base="Moderado", final="Moderado", vetos=()):
+    return {"ano_referencia": 2025, "classificacao": [{"base": base, "final": final, "apos_teto": base}],
+            "central": {"blocos": {"A": {"ajustado": 80.0}, "C": {"ajustado": 40.0}, "E": {"ajustado": 60.0}}},
+            "vetos": [{"id": v, "nome": v, "estado": "acionado", "categoria": "macro"} for v in vetos]}
+
+
+def test_resumo_regiao_areas_e_tendencia():
+    l = {"nome_pt": "Aaa", "score": "62.0", "classe_final": "Moderado", "regiao_pt": "Europa e Ásia Central"}
+    hist = [(2019, 50.0, "Intermédio"), (2025, 62.0, "Moderado")]
+    t = resumo_texto(l, _r_resumo(), hist, {"score": 70.0}, {"A": [(2019, 50.0), (2025, 80.0)]})
+    assert "Com nota 62, fica 8 pontos abaixo da média da Europa e Ásia Central (70)." in t
+    assert "A área mais forte é economia e produção (80); a mais fraca, contas do Estado (40)." in t
+    assert "Desde 2019 (antes da pandemia), a nota subiu 12 pontos, sobretudo em economia e produção (+30)." in t
+
+
+def test_resumo_explica_classe_baixada_por_alerta():
+    l = {"nome_pt": "Aaa", "score": "62.0", "classe_final": "Intermédio", "regiao_pt": "África Subsariana"}
+    t = resumo_texto(l, _r_resumo("Moderado", "Intermédio", ["inflacao"]), [], {"score": 62.0})
+    assert t.startswith("Pela nota (62) seria Moderado, mas fica em <strong>Intermédio</strong> por causa de um "
+                        "alerta grave: inflação muito alta.")
+    assert "A nota está em linha com a média da África Subsariana" in t

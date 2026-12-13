@@ -1,4 +1,4 @@
-# Ranking automático — ano de referência 2025 (método v7.3)
+# Ranking automático — ano de referência 2025 (método v7.4)
 
 Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultado provisório:**
 
@@ -104,7 +104,7 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 | 91 | [India](paises/IND.md) | 63,2 | Moderado | 82% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
 | 92 | [Romania](paises/ROU.md) | 63,1 | Moderado | 79% |  |  |
 | 93 | [Georgia](paises/GEO.md) | 62,6 | Moderado | 82% |  |  |
-| 94 | [China](paises/CHN.md) | 62,5 | Intermédio | 81% | Dívida pública/PIB acima do limiar e crescente |  |
+| 94 | [China](paises/CHN.md) | 62,5 | Intermédio | 81% | Dívida pública/PIB acima do limiar e crescente | Crédito a subir depressa: > 20 p.p. do PIB em 5 anos |
 | 95 | [Hungary](paises/HUN.md) | 62,2 | Moderado | 78% |  | Dívida pública/PIB acima do limiar e crescente |
 | 96 | [Jamaica](paises/JAM.md) | 62,1 | Intermédio | 77% | Serviço da dívida/exportações > 40% | Dívida pública/PIB acima do limiar e crescente |
 | 97 | [Maldives](paises/MDV.md) | 62,1 | Intermédio | 75% | Reservas < 2 meses de importações | Dívida pública/PIB acima do limiar e crescente; Reservas < 2 meses de importações |
@@ -121,7 +121,7 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 | 108 | [North Macedonia](paises/MKD.md) | 60,4 | Moderado | 82% |  | Dívida pública/PIB acima do limiar e crescente |
 | 109 | [Solomon Islands](paises/SLB.md) | 60,2 | Moderado | 74% |  |  |
 | 110 | [Serbia](paises/SRB.md) | 60,0 | Moderado | 78% |  |  |
-| 111 | [Timor-Leste](paises/TLS.md) | 60,0 | Moderado | 75% |  | Risco bancário: crédito > 10 p.p. do PIB acima da tendência |
+| 111 | [Timor-Leste](paises/TLS.md) | 60,0 | Moderado | 75% |  | Risco bancário: crédito > 10 p.p. do PIB acima da tendência; Crédito a subir depressa: > 20 p.p. do PIB em 5 anos |
 | 112 | [Nicaragua](paises/NIC.md) | 59,9 | Moderado | 79% |  |  |
 | 113 | [Cambodia](paises/KHM.md) | 59,8 | Moderado | 79% |  | Conflito armado ativo |
 | 114 | [Lesotho](paises/LSO.md) | 59,3 | Moderado | 78% |  | Dívida pública/PIB acima do limiar e crescente |
@@ -186,7 +186,7 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 | 173 | [Ethiopia](paises/ETH.md) | 40,4 | Crítico | 76% | Conflito armado ativo; Default / debt distress; Reservas < 2 meses de importações; EMP > 2 dp |  |
 | 174 | [Ukraine](paises/UKR.md) | 40,4 | Crítico | 78% | Conflito armado ativo; Default / debt distress; Dívida pública/PIB acima do limiar e crescente |  |
 | 175 | [Togo](paises/TGO.md) | 40,0 | Intermédio | 72% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
-| 176 | [Burundi](paises/BDI.md) | 39,0 | Crítico | 76% | Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão; EMP > 2 dp |  |
+| 176 | [Burundi](paises/BDI.md) | 39,0 | Crítico | 76% | Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão; EMP > 2 dp | Crédito a subir depressa: > 20 p.p. do PIB em 5 anos |
 | 177 | [Sierra Leone](paises/SLE.md) | 38,7 | Crítico | 75% | Default / debt distress; Reservas < 2 meses de importações; EMP > 2 dp | Dívida pública/PIB acima do limiar e crescente |
 | 178 | [Guinea](paises/GIN.md) | 38,6 | Frágil | 70% | Reservas < 2 meses de importações |  |
 | 179 | [Malawi](paises/MWI.md) | 37,4 | Crítico | 72% | Default / debt distress; Dívida pública/PIB acima do limiar e crescente; Inflação > 25% ou deflação persistente com recessão |  |

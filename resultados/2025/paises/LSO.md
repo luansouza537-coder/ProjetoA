@@ -1,9 +1,9 @@
-# Lesotho — Análise de país (método v7.3)
+# Lesotho — Análise de país (método v7.4)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v7.3 · Classificação: Moderado · Score: 59,3/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
+**Método: v7.4 · Classificação: Moderado · Score: 59,3/100 · Fit share: 78% · Vetos: 0 macro + 0 existencial · Incerteza: ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado
 - Limites extremos: mínimo 50,7 · máximo 65,8 (informativos)
@@ -36,6 +36,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controlo territorial | Não |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
 | Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | 0,5 | 10,0 | Não |  |  |
+| Crédito a subir depressa: > 20 p.p. do PIB em 5 anos | alerta | 3,0 | 20,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 

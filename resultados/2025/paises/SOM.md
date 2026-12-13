@@ -1,9 +1,9 @@
-# Somalia, Fed. Rep. — Análise de país (método v7.3)
+# Somalia, Fed. Rep. — Análise de país (método v7.4)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v7.3 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 31,6/100 · Fit share: 58% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: —**
+**Método: v7.4 · Classificação: Indeterminada — dados insuficientes (sem dados económicos centrais) · Score: 31,6/100 · Fit share: 58% · Vetos: 0 macro + 1 existencial · Incerteza: ±15 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 31,6. Cenário pessimista: 21,4. Cenário optimista: 56,6.
 
@@ -35,6 +35,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Conflito armado ativo | existencial | guerra | guerra (≥1.000 mortes/ano) ou controlo territorial | **Sim** |  |  |
 | Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
 | Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | — | 10,0 | Não verificável |  | Sem dado válido |
+| Crédito a subir depressa: > 20 p.p. do PIB em 5 anos | alerta | 3,0 | 20,0 | Não |  |  |
 
 Teste de funcionalidade do Estado (5.2): **indeterminado**
 

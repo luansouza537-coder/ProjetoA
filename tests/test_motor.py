@@ -428,3 +428,24 @@ def test_v72_grupo_da_uniao_monetaria_e_alerta_bancario_nao_muda_classe():
     alerta = next(v for v in com["vetos"] if v["id"] == "risco_bancario")
     assert alerta["estado"] == "acionado" and alerta["categoria"] == "alerta"
     assert com["classificacao"] == sem["classificacao"] and com["n_macro"] == sem["n_macro"]
+
+
+def test_v74_alerta_credito_rapido_usa_a_subida_em_5_anos():
+    import pathlib
+    raiz = pathlib.Path(__file__).resolve().parent.parent
+    cfg = carregar_config(raiz / "config" / "v7.4.yaml")
+    base = {"pais": "X", "iso3": "XXX", "regiao": "", "ano_referencia": 2025, "perfis": ["P4"], "grupo_rendimento": "alto",
+            "acesso_mercado": True, "divida_predominante_fx": False, "teste_funcionalidade": {},
+            "eventos": {"conflito": "nenhum", "default": "nenhum"}}
+
+    def alerta(valor, v5):
+        e = {**base, "dados": {"credito_privado": {"valor": valor, "valor_5a": v5, "tipo": "observado", "ano": 2025,
+                                                   "fonte": "BM"}}}
+        r = analisar(e, cfg)
+        return next(v for v in r["vetos"] if v["id"] == "credito_rapido")
+    assert alerta(90.0, 65.0)["estado"] == "acionado"       # +25 p.p.
+    assert alerta(90.0, 80.0)["estado"] == "nao"            # +10 p.p.
+    assert alerta(90.0, None)["estado"] == "nao_verificavel"
+    r = analisar({**base, "dados": {"credito_privado": {"valor": 90.0, "valor_5a": 60.0, "tipo": "observado",
+                                                         "ano": 2025, "fonte": "BM"}}}, cfg)
+    assert r["n_macro"] == 0                                 # alerta: não conta como veto

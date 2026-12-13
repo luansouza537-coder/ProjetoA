@@ -1,11 +1,12 @@
-# Sistema de Análise de País — v7.3
+# Sistema de Análise de País — v7.4
 
 Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, fit share e classificação. Inclui um motor de cálculo em Python.
 
 | Pasta | Conteúdo |
 |---|---|
 | `docs/` | Documento do método v6.7 (`.md`, `.pdf`, `.html`) |
-| `config/v7.3.yaml` | Versão oficial: v7.2 + taxa de suicídio (janela periódica) e pobreza multidimensional (PNUD/OPHI) com dados (ver `docs/alteracoes_v7.3.md`) |
+| `config/v7.4.yaml` | Versão oficial: v7.3 + alerta de crédito a subir depressa (> 20 p.p. do PIB em 5 anos; ver `docs/alteracoes_v7.4.md`) |
+| `config/v7.3.yaml` | v7.2 + taxa de suicídio (janela periódica) e pobreza multidimensional (PNUD/OPHI) com dados (ver `docs/alteracoes_v7.3.md`) |
 | `config/v7.2.yaml` | v7.1 + dívida em moeda estrangeira detetada, limiar de dívida de 70% na UEMOA e CEMAC, serviço da dívida com nota mínima em default e alerta de risco bancário (ver `docs/alteracoes_v7.2.md`) |
 | `config/v7.1.yaml` | v7.0 + anos esperados de escolaridade, subnutrição, SPAR da OMS, Índice de Perceção da Corrupção e dependência de cereais (ver `docs/alteracoes_v7.1.md`) |
 | `config/v7.0.yaml` | v6.9 + pressão cambial (EMP), dívida das famílias e de curto prazo, proteção social, IDH-D, esperança de vida, direitos laborais (OIT) e homicídios (ver `docs/alteracoes_v7.0.md`) |
@@ -24,7 +25,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `dados/correcoes.yaml` | Correções manuais aos dados das fontes (anular, substituir ou assinalar), com o motivo |
 | `dados/validacao_revista.yaml` | Anomalias da validação automática já revistas à mão |
 | `pipeline/validacao.yaml` | Regras da validação automática (limites, quebras de série, cruzamento de fontes) |
-| `tests/` | 105 testes (motor, pipeline, correções da auditoria e da revisão de dados, mudança de ano, páginas «O que mudou», margem, CSV, países âncora sintéticos) |
+| `tests/` | 109 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas «O que mudou», margem, CSV, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
 
 ## Instalação
@@ -106,7 +107,7 @@ Num default, conta como novo episódio em `crises.csv` a entrada em default, um 
 só com dados até esse ano e verifica se começa uma crise nova nos 3 anos seguintes. Resultados em
 `resultados/backtest/v<versão>/` e conclusões em `docs/backtest_conclusoes.md`.
 
-Resumo (v7.3, versão oficial; a v7.0, a v7.1 e a v7.2 dão o mesmo): AUC 0,75 para default e 0,72 para default ou crise cambial (0,69 na v6.8); só 0,7% dos
+Resumo (v7.4, versão oficial; da v7.0 à v7.3 dá o mesmo): AUC 0,75 para default e 0,72 para default ou crise cambial (0,69 na v6.8); só 0,7% dos
 país-anos Fortes tiveram default ou crise cambial nos 3 anos seguintes (1,2% na v6.8). O alerta de risco
 bancário da v7.2 (credit gap > 10 p.p.) não muda a classe, mas quando está ligado houve crise bancária nos 3 anos
 seguintes em 18,8% dos casos, contra 3,2% sem ele.
