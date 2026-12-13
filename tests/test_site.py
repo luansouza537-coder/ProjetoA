@@ -180,3 +180,24 @@ def test_risco_bancario_na_ficha_e_significado_da_classe():
     t = site.significado_classe("Moderado")
     assert "5 em cada 100" in t and "Forte: 1 em cada 100" in t and "Crítico: 35 em cada 100" in t
     site.CALIBRACAO.clear()
+
+
+def test_mudancas_razoes_no_sentido_certo():
+    rot = {"Inflação": "inflação muito alta"}
+    a = {"YEM": {"iso3": "YEM", "score": "27", "classe_final": "Frágil", "vetos_macro": "Inflação"},
+         "LUX": {"iso3": "LUX", "score": "76", "classe_final": "Forte", "vetos_macro": ""}}
+    d = {"YEM": {"iso3": "YEM", "score": "24", "classe_final": "Crítico", "vetos_macro": ""},
+         "LUX": {"iso3": "LUX", "score": "72", "classe_final": "Moderado", "vetos_macro": ""}}
+    ms = {m["iso3"]: m for m in px.mudancas(a, d, rot)}
+    assert ms["YEM"]["sentido"] == -1
+    assert not any("deixou de ter" in r for r in ms["YEM"]["razoes"])         # perder um alerta não explica descer
+    assert "a nota desceu abaixo de 25, o limite de Frágil" in ms["YEM"]["razoes"]
+    assert "a nota desceu abaixo de 75, o limite de Forte" in ms["LUX"]["razoes"]
+
+
+def test_alerta_divida_diz_se_esta_acima_ou_perto():
+    from pipeline.site import alerta_txt
+    acima = alerta_txt({"id": "divida", "nome": "x", "valor": 124.4, "limiar": 90.0, "nota": "variação 5 anos -8 p.p."})
+    assert "acima do nível preocupante" in acima and "124%" in acima and "seguro" not in acima
+    perto = alerta_txt({"id": "divida", "nome": "x", "valor": 89.7, "limiar": 90.0, "nota": ""})
+    assert "perto do nível preocupante" in perto and "89,7%" in perto

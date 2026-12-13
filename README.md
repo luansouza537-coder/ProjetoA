@@ -111,10 +111,12 @@ Num default, conta como novo episódio em `crises.csv` a entrada em default, um 
 só com dados até esse ano e verifica se começa uma crise nova nos 3 anos seguintes. Resultados em
 `resultados/backtest/v<versão>/` e conclusões em `docs/backtest_conclusoes.md`.
 
-Resumo (v7.7, versão oficial; da v7.0 à v7.6 dá o mesmo): AUC 0,75 para default e 0,72 para default ou crise cambial (0,69 na v6.8); só 0,7% dos
-país-anos Fortes tiveram default ou crise cambial nos 3 anos seguintes (1,2% na v6.8). O alerta de risco
-bancário da v7.2 (credit gap > 10 p.p.) não muda a classe, mas quando está ligado houve crise bancária nos 3 anos
-seguintes em 18,8% dos casos, contra 3,2% sem ele.
+Resumo (v7.7, versão oficial): AUC 0,75 para default, 0,71 para crise cambial e 0,72 para default ou crise cambial
+(0,69 na v6.8; da v7.0 à v7.6 varia entre 0,71 e 0,72); 0,8% dos país-anos Fortes tiveram default ou crise cambial nos
+3 anos seguintes, contra 35% dos Críticos. A nota não antecipa crises bancárias (15,7% dos Fortes tiveram uma). O
+alerta de risco bancário da v7.2 (credit gap > 10 p.p.) não muda a classe, mas quando está ligado houve crise bancária
+nos 3 anos seguintes em 18,8% dos casos, contra 3,2% sem ele; o índice de risco bancário à parte da nota
+(`pipeline/risco_bancario.py`) tem AUC de 0,78 para crises bancárias.
 
 Resumo (v6.7): AUC 0,75 para default e 0,69 para crise cambial; taxa de default ou crise cambial em 3 anos de
 2,9% nos Fortes contra 40% nos Críticos. O score não antecipa crises bancárias; o veto de boom de crédito da

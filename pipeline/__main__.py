@@ -182,9 +182,24 @@ def correr(ano: int, config: str, apenas: list[str] | None, forcar: bool):
     print(f"{len(linhas)} países · resultados em {pasta_res}")
 
 
+def _publicado(caminho: pathlib.Path) -> str | None:
+    """Conteúdo do ficheiro na versão publicada (o último commit), ou None fora de um repositório git."""
+    import subprocess
+    try:
+        rel = caminho.resolve().relative_to(RAIZ.resolve()).as_posix()
+        r = subprocess.run(["git", "-C", str(RAIZ), "show", f"HEAD:{rel}"], capture_output=True, timeout=30)
+    except (ValueError, OSError, subprocess.SubprocessError):
+        return None
+    return r.stdout.decode("utf-8") if r.returncode == 0 else None
+
+
 def guardar_anterior(pasta_res: pathlib.Path, linhas: list[dict]):
     """Antes de reescrever resumo.csv, guarda a versão publicada em resumo_anterior.csv (para a página «O que mudou»),
-    mas só se os resultados mudaram — uma atualização mensal sem novidades não apaga a comparação."""
+    mas só se os resultados mudaram — uma atualização mensal sem novidades não apaga a comparação.
+
+    «Publicada» é a do último commit (o que está no site), não a do disco: uma corrida de teste que não chegou a ser
+    publicada não pode passar a ser a referência. Se os resultados voltam a ser os publicados, a comparação
+    publicada é reposta."""
     import datetime as dt
     import io
     import re
@@ -195,14 +210,19 @@ def guardar_anterior(pasta_res: pathlib.Path, linhas: list[dict]):
     w = csv.DictWriter(novo, fieldnames=list(linhas[0]), lineterminator="\r\n")
     w.writeheader()
     w.writerows(sorted(linhas, key=lambda l: (l["score"] is None, -(l["score"] or 0))))
-    antigo = atual.read_text(encoding="utf-8")
+    publicado = _publicado(atual)
+    antigo = publicado if publicado is not None else atual.read_text(encoding="utf-8")
     if antigo.replace("\r\n", "\n") == novo.getvalue().replace("\r\n", "\n"):
+        for nome in ("resumo_anterior.csv", "resumo_anterior.yaml"):     # desfazer corridas de teste
+            if (txt := _publicado(pasta_res / nome)) is not None:
+                (pasta_res / nome).write_text(txt, encoding="utf-8")
         return
     rk = pasta_res / "ranking.md"
-    versao = (m.group(1) if rk.exists() and (m := re.search(r"método v([\w.\-]+)\)", rk.read_text(encoding="utf-8")))
-              else "?")
+    texto_rk = _publicado(rk) if publicado is not None else (rk.read_text(encoding="utf-8") if rk.exists() else None)
+    versao = m.group(1) if texto_rk and (m := re.search(r"método v([\w.\-]+)\)", texto_rk)) else "?"
     gerado = RAIZ / "site" / "gerado.txt"         # data da última publicação (a data do ficheiro muda com o checkout)
-    m = re.search(r"gerado em ([\d-]+)", gerado.read_text(encoding="utf-8")) if gerado.exists() else None
+    texto_g = _publicado(gerado) if publicado is not None else (gerado.read_text(encoding="utf-8") if gerado.exists() else None)
+    m = re.search(r"gerado em ([\d-]+)", texto_g) if texto_g else None
     data = m.group(1) if m else dt.date.fromtimestamp(atual.stat().st_mtime).isoformat()
     (pasta_res / "resumo_anterior.csv").write_text(antigo, encoding="utf-8")
     (pasta_res / "resumo_anterior.yaml").write_text(yaml.safe_dump({"data": data, "versao": versao}), encoding="utf-8")

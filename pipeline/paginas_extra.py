@@ -12,6 +12,7 @@ from .site import AREAS, CLASSES, INDIC, NOME_SITE, _f, _n, classe_base, pagina,
 
 LIMIAR_NOTA = 3.0      # variação da nota (pontos) que conta como mudança mesmo sem mudar de classe
 LIMIAR_AREA = 3.0      # variação de uma área que se mostra como razão
+CORTES = {"Forte": 75, "Moderado": 55, "Intermédio": 40, "Frágil": 25}     # nota mínima de cada classe
 VETO_CURTO = {
     "divida": "dívida pública alta e a subir", "inflacao": "inflação muito alta", "reservas": "reservas muito baixas",
     "emp": "moeda sob forte pressão", "servico_divida": "pagamento da dívida externa acima de 40% das exportações",
@@ -61,10 +62,21 @@ def mudancas(antes: dict[str, dict], depois: dict[str, dict], rotulos: dict | No
         elif ca is not None and cd is None:
             razoes.append("deixou de ter dados suficientes para uma nota")
         rot = rotulos or {}
-        if novos := sorted(rot.get(v, v) for v in _vetos(d) - _vetos(a)):
+        sentido = _sentido(ca, cd, delta)
+        novos = sorted(rot.get(v, v) for v in _vetos(d) - _vetos(a))
+        saiu = sorted(rot.get(v, v) for v in _vetos(a) - _vetos(d))
+        # Só as razões que vão no sentido da mudança: perder um alerta não explica uma descida (e vice-versa),
+        # salvo quando um alerta foi trocado por outro.
+        if novos and (sentido != 1 or saiu):
             razoes.append("novo alerta grave: " + ", ".join(novos))
-        if saiu := sorted(rot.get(v, v) for v in _vetos(a) - _vetos(d)):
+        if saiu and (sentido != -1 or novos):
             razoes.append("deixou de ter o alerta grave: " + ", ".join(saiu))
+        explica = (novos and sentido == -1) or (saiu and sentido == 1)
+        if ca and cd and ca != cd and sa is not None and sd is not None and not explica:
+            if sentido == -1 and CORTES.get(ca) is not None and sd < CORTES[ca] <= sa:
+                razoes.append(f"a nota desceu abaixo de {CORTES[ca]}, o limite de {ca}")
+            elif sentido == 1 and CORTES.get(cd) is not None and sa < CORTES[cd] <= sd:
+                razoes.append(f"a nota chegou a {CORTES[cd]}, o limite de {cd}")
         areas = []
         for b in AREAS:
             xa, xd = _f(a.get(f"bloco_{b}")), _f(d.get(f"bloco_{b}"))
@@ -78,8 +90,7 @@ def mudancas(antes: dict[str, dict], depois: dict[str, dict], rotulos: dict | No
             razoes.append(f"estava perto do limite da classe (nota {'+' if delta > 0 else '−'}{_n(abs(delta), 1)})")
             razoes += [t for _, t in areas[:1]]
         out.append({"iso3": iso, "classe_antes": ca, "classe_depois": cd, "nota_antes": sa, "nota_depois": sd,
-                    "delta": delta, "razoes": razoes,
-                    "sentido": _sentido(ca, cd, delta)})
+                    "delta": delta, "razoes": razoes, "sentido": sentido})
     return sorted(out, key=lambda m: (m["classe_antes"] == m["classe_depois"], -abs(m["delta"] or 100)))
 
 
@@ -101,7 +112,7 @@ def mudancas_ano(historico: pathlib.Path, ano: int, rotulos: dict | None = None)
         for r in csv.DictReader(f):
             linha = {"iso3": r["iso3"], "score": r["score"],
                      "classe_final": r["classe"] if r["score"] else "Indeterminada — dados insuficientes",
-                     "vetos_macro": r.get("vetos", "")}
+                     "vetos_macro": r.get("vetos", ""), **{k: v for k, v in r.items() if k.startswith("bloco_")}}
             if int(r["ano"]) == ano - 1:
                 antes[r["iso3"]] = linha
             elif int(r["ano"]) == ano:
@@ -152,8 +163,7 @@ def pagina_mudou(ms_atual, meta_anterior, ms_ano, ano, nomes) -> str:
     else:
         bloco_atual = "<h2>Desde a atualização anterior</h2><p>Ainda não há uma atualização anterior para comparar.</p>"
     bloco_ano = (f'<h2>De {ano - 1} para {ano}</h2><p class="menor">Nota calculada com o mesmo método para os dois anos, '
-                 f'com os dados disponíveis em cada um. {resumo(ms_ano)}. Aqui só se mostram as mudanças nos alertas '
-                 'graves; o detalhe por área está na ficha de cada país.</p>' + _tabela_mudancas(ms_ano, nomes))
+                 f'com os dados disponíveis em cada um. {resumo(ms_ano)}.</p>' + _tabela_mudancas(ms_ano, nomes))
     corpo = (f'<section class="faixa secao"><h1>O que mudou</h1><p class="lead">Os países que mudaram de classe ou cuja '
              f'nota variou {_n(LIMIAR_NOTA, 0)} pontos ou mais. ▲ melhorou · ▼ piorou.</p>{bloco_atual}{bloco_ano}</section>')
     return pagina(f"O que mudou — {NOME_SITE}", corpo, ativo="mudou",

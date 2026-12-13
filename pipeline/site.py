@@ -137,7 +137,7 @@ INDIC = {
     "saldo_migratorio": ("Saldo migratório", "{v}% da população por ano", 2),
 }
 VETO_TXT = {
-    "divida": "A dívida pública está acima do nível considerado seguro e continua a subir.",
+    "divida": "A dívida pública está acima do nível preocupante para este tipo de país e continua a subir.",
     "inflacao": "A inflação está muito alta (acima de 25% ao ano).",
     "reservas": "As reservas em moeda estrangeira cobrem menos de 2 meses de importações.",
     "emp": "A moeda está sob forte pressão.",
@@ -146,7 +146,7 @@ VETO_TXT = {
     "default": "O país está em incumprimento da dívida (default).",
 }
 ALERTA_TXT = {
-    "divida": "A dívida pública está perto do nível considerado seguro.",
+    "divida": "A dívida pública está perto do nível preocupante, ou acima dele mas sem estar a subir.",
     "inflacao": "A inflação está perto do limite de alerta.",
     "reservas": "As reservas em moeda estrangeira estão perto do mínimo recomendado.",
     "servico_divida": "O pagamento da dívida externa está perto do limite de alerta.",
@@ -155,12 +155,38 @@ ALERTA_TXT = {
     "risco_bancario": "O crédito cresceu muito acima da tendência: risco de crise bancária nos próximos anos.",
     "credito_rapido": "O crédito à economia subiu mais de 20 pontos do PIB em 5 anos: risco de crise bancária nos próximos anos.",
 }
+def alerta_txt(v: dict) -> str:
+    """Texto de um aviso «a acompanhar» (alerta grave perto do limite, ou acima dele sem a condição completa),
+    com os valores do país."""
+    val, lim = v.get("valor"), v.get("limiar")
+    num = isinstance(val, (int, float)) and isinstance(lim, (int, float))
+    if v["id"] == "divida" and num:
+        if val > lim:
+            tend = ("não há dados para ver se está a subir" if "não verificável" in (v.get("nota") or "")
+                    else "não está a subir depressa")
+            return (f"A dívida pública ({_n(val, 0)}% do PIB) está acima do nível preocupante para este tipo de país "
+                    f"({_n(lim, 0)}%), mas {tend} — por isso ainda não é um alerta grave.")
+        casas = 1 if lim - val < 1 else 0          # 89,7 contra 90: não escrever «90% perto de 90%»
+        return (f"A dívida pública ({_n(val, casas)}% do PIB) está perto do nível preocupante para este tipo de país "
+                f"({_n(lim, 0)}%).")
+    if v["id"] == "inflacao" and num:
+        return f"A inflação ({_n(val, 1)}%) está perto do limite de alerta grave ({_n(lim, 0)}%)."
+    if v["id"] == "reservas" and num:
+        return (f"As reservas em moeda estrangeira ({_n(val, 1)} meses de importações) estão perto do mínimo de alerta "
+                f"({_n(lim, 0)} meses).")
+    if v["id"] == "servico_divida" and num:
+        return (f"O pagamento da dívida externa ({_n(val, 0)}% das exportações) está perto do limite de alerta grave "
+                f"({_n(lim, 0)}%).")
+    return ALERTA_TXT.get(v["id"], v["nome"] + " (perto do limite)")
+
+
 FAQ = [
     ("De onde vêm os dados?",
-     "De fontes públicas e gratuitas: Banco Mundial, Fundo Monetário Internacional, Universidade de Uppsala "
-     "(conflitos armados), Bank of Canada / Bank of England (incumprimentos de dívida) e, via Our World in Data, "
-     "V-Dem, Freedom House e Repórteres Sem Fronteiras (democracia e liberdades). Os dados são atualizados "
-     "todos os meses."),
+     "De fontes públicas e gratuitas: Banco Mundial, Fundo Monetário Internacional, Organização Mundial da Saúde, "
+     "UNESCO, Organização Internacional do Trabalho, Universidade de Uppsala (conflitos armados), Bank of Canada / "
+     "Bank of England (incumprimentos de dívida) e, via Our World in Data, V-Dem, Freedom House, Repórteres Sem "
+     "Fronteiras, Transparência Internacional e PNUD. O site é recalculado todos os meses com o que cada fonte "
+     "publicou; a maioria das fontes atualiza os seus dados uma vez por ano."),
     ("A nota é uma previsão?",
      "Não. É um retrato do estado do país hoje, área a área. Testámos o método nos anos de 2005 a 2021: os países "
      "com nota baixa tiveram muito mais crises de dívida e de moeda nos três anos seguintes."),
@@ -175,10 +201,12 @@ FAQ = [
      "Porque a nota não mede só dinheiro. Um país muito rico pode ter contas públicas e reservas excelentes e, mesmo "
      "assim, não ter eleições livres, imprensa livre ou direitos políticos. Esses países ficam no máximo em "
      "Moderado: o retrato fica incompleto sem as liberdades, e a riqueza que depende de um só produto (como o "
-     "petróleo) também é um risco."),
+     "petróleo) também é um risco. O mesmo limite vale para países com dados para menos de 65% do que o método "
+     "avalia (muitos microestados): sem ver as áreas que faltam, não se pode concluir que são sólidos."),
     ("De quando são os dados?",
-     "Usamos o dado mais recente de cada indicador. Na ficha de cada país, em «Ver detalhes técnicos», está o ano "
-     "e a fonte de cada número."),
+     "Usamos o dado mais recente de cada indicador, desde que não seja antigo demais (2 anos para os dados "
+     "económicos, 3 a 6 para os índices e inquéritos; os mais antigos ficam de fora). Na ficha de cada país, em "
+     "«Ver detalhes técnicos», está o ano e a fonte de cada número."),
 ]
 
 
@@ -264,7 +292,7 @@ def pagina(titulo: str, corpo: str, raiz: str = "", ativo: str = "", descricao: 
 não é aconselhamento de investimento.</p>
 <p><a href="{raiz}metodo.html">Como funciona</a> · <a href="{raiz}validacao.html">O método é fiável?</a> ·
 <a href="{raiz}mudou.html">O que mudou</a> · <a href="{raiz}explorar.html#descargas">Descarregar os dados</a> ·
-Dados: Banco Mundial, FMI, UCDP (Uppsala), Bank of Canada / Bank of England.</p>
+Dados: Banco Mundial, FMI, OMS, OIT, UCDP (Uppsala), Bank of Canada / Bank of England e Our World in Data.</p>
 </div></footer>
 <script src="{raiz}app.js" defer></script>
 </body>
@@ -393,7 +421,7 @@ def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
 <p class="sobretitulo">Dados de {ano} · {len(ok)} países com nota · atualizado todos os meses</p>
 <h1>Como está cada país, medido com dados públicos</h1>
 <p class="abertura-txt">Uma nota de 0 a 100 e uma classe para cada país, calculadas com as mesmas regras para todos a
-partir de cerca de 70 indicadores do Banco Mundial, do FMI e de outras fontes abertas. Cada ficha mostra o que pesa
+partir de cerca de 80 indicadores do Banco Mundial, do FMI, da OMS, da ONU e de outras fontes abertas. Cada ficha mostra o que pesa
 na nota, de onde vem cada número e o que falta.</p>
 <form class="procura" role="search" data-procura>
 <label for="procura" class="sr">Procurar um país</label>
@@ -410,7 +438,7 @@ na nota, de onde vem cada número e o que falta.</p>
 <h2>O mundo em {ano}</h2>
 {legenda_classes(contagem)}
 <div class="mapa-caixa">{mapa}</div>
-<p class="menor">Não aparecem no mapa: {", ".join(f'<a href="paises/{l["iso3"]}.html">{html.escape(l["nome_pt"])}</a>' for l in fora)}.</p>
+<p class="menor">Pequenos demais para o mapa (têm nota, veja a ficha): {", ".join(f'<a href="paises/{l["iso3"]}.html">{html.escape(l["nome_pt"])}</a>' for l in fora)}.</p>
 </section>
 
 <section class="faixa secao">
@@ -424,8 +452,10 @@ na nota, de onde vem cada número e o que falta.</p>
 
 <section class="faixa secao">
 <h2>As classes</h2>
-<p class="lead">A classe segue a nota, com uma exceção: guerra, dívida em incumprimento, inflação acima de 25% ou
-reservas quase esgotadas baixam a classe, seja qual for a nota.</p>
+<p class="lead">A classe segue a nota, com exceções. Um alerta grave — guerra, dívida em incumprimento, inflação
+acima de 25%, reservas quase esgotadas, dívida pública alta e a subir, pagamento da dívida externa acima de 40% das
+exportações ou moeda sob forte pressão — baixa a classe um degrau; dois ou mais levam a Crítico. E um país não passa
+de Moderado sem liberdades e justiça mínimas, ou com dados para menos de 65% do que o método avalia.</p>
 <div class="escala" aria-hidden="true">{escala}</div>
 <div class="escala-rot" aria-hidden="true">{escala_rot}</div>
 <div class="tabela"><table class="classes-tab"><thead><tr><th>Classe</th><th class="num">Nota</th><th>O que quer dizer</th>
@@ -854,7 +884,8 @@ def calibracao(painel: pathlib.Path) -> dict:
     from .risco_bancario import NIVEIS
     with open(painel, encoding="utf-8") as f:
         ls = list(csv.DictReader(f))
-    out = {"classe": {}, "rb": {}, "anos": None, "anos_rb": None}
+    out = {"classe": {}, "rb": {}, "anos": None, "anos_rb": None, "vezes_default": None, "alerta_credito": None,
+           "exemplo_2006": {}}
     q = [l for l in ls if l["qualquer"] in ("0", "1")]
     if q:
         out["anos"] = (min(int(l["ano"]) for l in q), max(int(l["ano"]) for l in q))
@@ -862,6 +893,24 @@ def calibracao(painel: pathlib.Path) -> dict:
         sub = [l for l in q if l["classe"] == c]
         if sub:
             out["classe"][c] = (100 * sum(l["qualquer"] == "1" for l in sub) / len(sub), len(sub))
+    d = [l for l in ls if l["default"] in ("0", "1")]
+    alto = [l for l in d if l["classe"] in ("Frágil", "Crítico")]
+    bom = [l for l in d if l["classe"] in ("Forte", "Moderado")]
+    if alto and bom and any(l["default"] == "1" for l in bom):
+        ta = sum(l["default"] == "1" for l in alto) / len(alto)
+        tb = sum(l["default"] == "1" for l in bom) / len(bom)
+        out["vezes_default"] = ta / tb
+    bb = [l for l in ls if l["bancaria"] in ("0", "1")]
+    alertas = {"risco_bancario", "credito_rapido"}
+    com = [l for l in bb if alertas & set((l.get("vetos_macro") or "").split(";"))]
+    sem = [l for l in bb if not alertas & set((l.get("vetos_macro") or "").split(";"))]
+    if com and sem:
+        out["alerta_credito"] = (100 * sum(l["bancaria"] == "1" for l in com) / len(com),
+                                 100 * sum(l["bancaria"] == "1" for l in sem) / len(sem))
+    for l in ls:
+        if l["iso3"] in ("IRL", "ESP") and l["ano"] == "2006":
+            out["exemplo_2006"][l["iso3"]] = (float(l["score"]), l["classe"],
+                                              bool(alertas & set((l.get("vetos_macro") or "").split(";"))))
     b = [l for l in ls if l.get("risco_bancario") not in (None, "") and l["bancaria"] in ("0", "1")]
     if b:
         out["anos_rb"] = (min(int(l["ano"]) for l in b), max(int(l["ano"]) for l in b))
@@ -967,11 +1016,13 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
             + (f'<p class="fronteira">↔ {limite}</p>' if limite else ""))
     resumo = f'<p class="resumo">{resumo_texto(l, r, hist, med_reg, HIST_AREAS.get(l["iso3"]))}</p>'
     avisos = ""
-    if vetos or alertas:
-        itens = "".join(f'<li class="aviso-forte">{VETO_TXT.get(v["id"], v["nome"])}</li>' for v in vetos)
-        itens += "".join(f'<li>{ALERTA_TXT.get(v["id"], v["nome"] + " (perto do limite)")}</li>' for v in alertas)
-        avisos = (f'<div class="avisos{" grave" if vetos else ""}"><h2>{"Alertas graves" if vetos else "A acompanhar"}</h2>'
-                  f'<ul>{itens}</ul></div>')
+    if vetos:
+        avisos += ('<div class="avisos grave"><h2>Alertas graves</h2><ul>'
+                   + "".join(f'<li class="aviso-forte">{VETO_TXT.get(v["id"], v["nome"])}</li>' for v in vetos)
+                   + "</ul></div>")
+    if alertas:
+        avisos += ('<div class="avisos"><h2>A acompanhar</h2><ul>'
+                   + "".join(f'<li>{alerta_txt(v)}</li>' for v in alertas) + "</ul></div>")
     areas = "".join(cartao_area(b, None, res.get(b), folhas.get(b, [])) for b in AREAS if b in res)
     linhas_cmp = []
     for b in AREAS:
@@ -1024,10 +1075,10 @@ def pagina_metodo(cfg, versao, versao_doc=None) -> str:
 <h1>Como funciona</h1>
 <p class="lead">Em quatro passos, com as mesmas regras para todos os países.</p>
 <ol class="passos">
-<li><strong>Recolher dados públicos.</strong> Cerca de 70 indicadores do Banco Mundial, do FMI e do Our World in Data
-(V-Dem, Freedom House, FAO, OMS, entre outros), mais as bases de
-conflitos armados (Universidade de Uppsala) e de incumprimentos de dívida (Bank of Canada / Bank of England).
-Atualizados todos os meses.</li>
+<li><strong>Recolher dados públicos.</strong> Cerca de 80 indicadores do Banco Mundial (que reúne também dados da
+OMS, da UNESCO e da OIT), do FMI e do Our World in Data (V-Dem, Freedom House, FAO, PNUD, entre outros), mais as
+bases de conflitos armados (Universidade de Uppsala) e de incumprimentos de dívida (Bank of Canada / Bank of
+England). O site é recalculado todos os meses; a maioria das fontes atualiza os dados uma vez por ano.</li>
 <li><strong>Dar uma nota a cada indicador.</strong> Cada indicador tem um nível bom e um nível preocupante. Por
 exemplo, inflação até 5% vale 100; a partir de 10% vale 0; entre os dois, a nota desce aos poucos.</li>
 <li><strong>Juntar por área e no total.</strong> Os indicadores formam nove áreas, e as áreas formam a nota geral,
@@ -1036,9 +1087,10 @@ com estes pesos:</li>
 <div class="tabela"><table><thead><tr><th>Área</th><th>O que mede</th><th class="num">Peso</th></tr></thead>
 <tbody>{pesos}</tbody></table></div>
 <ol class="passos" start="4">
-<li><strong>Aplicar os alertas graves.</strong> Algumas situações baixam a classe seja qual for a nota: guerra,
+<li><strong>Aplicar os alertas graves.</strong> Algumas situações baixam a classe um degrau, seja qual for a nota
+(dois ou mais levam a Crítico): guerra,
 dívida em incumprimento, inflação acima de 25%, reservas abaixo de 2 meses de importações, forte pressão sobre a
-moeda, dívida pública acima do nível seguro e a subir, ou pagamento da dívida externa acima de 40% das exportações.</li>
+moeda, dívida pública acima do nível preocupante e a subir, ou pagamento da dívida externa acima de 40% das exportações.</li>
 </ol>
 <h2>As classes</h2>
 <div class="tabela"><table><thead><tr><th>Classe</th><th>Nota</th><th>O que quer dizer</th></tr></thead><tbody>
@@ -1080,7 +1132,7 @@ limite de dívida preocupante é 70% do PIB, o critério de convergência das pr
 deixou de pagar, não porque deva pouco. Enquanto o incumprimento durar, o pagamento da dívida externa fica com a nota
 mínima.</li>
 <li><strong>Alerta de risco bancário.</strong> Quando o crédito cresce mais de 10 pontos do PIB acima da sua
-tendência (o limite usado pelos bancos centrais), mostramos um alerta. Não muda a classe, mas nos últimos 20 anos,
+tendência (o limite usado pelos bancos centrais), mostramos um alerta. Não muda a classe, mas entre 2005 e 2014,
 com este alerta, houve crise bancária nos 3 anos seguintes em 19% dos casos, contra 3% sem ele. Há um segundo
 alerta para quando o crédito sobe mais de 20 pontos do PIB em 5 anos, que apanha países onde a tendência não se
 consegue calcular: 18% de crises bancárias nos 3 anos seguintes, contra 4% sem ele.</li>
@@ -1090,6 +1142,9 @@ nota das relações com o exterior desce; acima de 60%, esse indicador vale zero
 de um sistema financeiro desenvolvido; muito acima disso, é endividamento excessivo.</li>
 <li><strong>Desemprego baixo não chega.</strong> Onde muita gente trabalha por conta própria ou sem contrato, o
 desemprego oficial é enganador — por isso também medimos o emprego precário.</li>
+<li><strong>Saúde, escola e casa, não só dinheiro.</strong> As condições de vida incluem também as crianças
+vacinadas contra o sarampo, os médicos por habitante e quantas crianças acabam o ensino primário; as
+infraestruturas incluem as casas que cozinham com gás ou eletricidade em vez de lenha ou carvão.</li>
 </ul>
 <h2 id="revisao">Como revemos os dados</h2>
 <p>As fontes oficiais também erram: quebras de série, projeções apresentadas como dados medidos e bases que só
@@ -1144,7 +1199,7 @@ investimento.</p>
 <li><a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.html">Documento do método v{versao_doc}</a>
 (<a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.pdf">PDF</a>) — para quem quer todos os detalhes.
 {"" if versao_doc == versao else f"O site usa a versão {versao}, que acrescenta ao documento as alterações descritas acima em «Regras de justiça»."}</li>
-<li><a href="validacao.html">O método é fiável?</a> — o teste com 20 anos de dados.</li>
+<li><a href="validacao.html">O método é fiável?</a> — o teste com os dados de 2005 a 2021.</li>
 </ul>
 </section>
 """
@@ -1172,28 +1227,49 @@ def grafico_taxas(taxas) -> str:
     return f'<div class="hbars" role="img" aria-label="{desc}">{linhas}</div>'
 
 
-def pagina_validacao(raiz, taxas) -> str:
+def pagina_validacao(raiz, taxas, versao: str | None = None) -> str:
     pasta = raiz / "resultados" / "backtest"
-    rel = [f'<li><a href="backtest/{v.name}.html">Relatório técnico — método {v.name}</a></li>'
-           for v in sorted(pasta.iterdir()) if (v / "backtest.md").exists()] if pasta.exists() else []
+
+    def rotulo(nome):
+        if nome == f"v{versao}":
+            return " (versão em uso)"
+        return " (rascunho, não publicado)" if "rascunho" in nome else ""
+    rel = [f'<li><a href="backtest/{v.name}.html">Relatório técnico — método {v.name}</a>{rotulo(v.name)}</li>'
+           for v in sorted(pasta.iterdir(), key=lambda v: (v.name != f"v{versao}", v.name))
+           if (v / "backtest.md").exists()] if pasta.exists() else []
     grafico = grafico_taxas(taxas) if taxas else ""
+    conclusao = ""
+    if taxas:
+        ps = [p for _, p, _, n in taxas if n]
+        sobe = all(a < b for a, b in zip(ps, ps[1:]))
+        conclusao = ("<p>Quanto pior a classe, mais crises — em todos os degraus." if sobe else
+                     "<p>De forma geral, quanto pior a classe, mais crises (nem sempre degrau a degrau).")
+        if CALIBRACAO.get("vezes_default"):
+            conclusao += (f" Os países Frágeis e Críticos tiveram cerca de <strong>{_n(CALIBRACAO['vezes_default'], 0)} "
+                          "vezes mais incumprimentos de dívida</strong> do que os Fortes e Moderados.")
+        conclusao += "</p>"
+    exemplo = ""
+    ex, al = CALIBRACAO.get("exemplo_2006") or {}, CALIBRACAO.get("alerta_credito")
+    if al and all(ex.get(i, (0, "", False))[2] for i in ("IRL", "ESP")):
+        exemplo = (f"<h2>Um exemplo</h2><p>Em 2006, a Irlanda ({ex['IRL'][1]}, nota {_n(ex['IRL'][0], 0)}) e a Espanha "
+                   f"({ex['ESP'][1]}, nota {_n(ex['ESP'][0], 0)}) tinham notas altas, mas o crédito tinha crescido muito "
+                   "acima do normal. O método assinala hoje estes «booms de crédito» com um alerta — e as crises "
+                   "bancárias chegaram em 2008. Quando o alerta estava ligado, houve crise bancária em "
+                   f"{_n(al[0], 0)} de cada 100 casos, contra {_n(al[1], 0)} em 100 sem ele. Por isso cada ficha mostra "
+                   'também um <a href="metodo.html#risco-bancario">risco de crise bancária</a>, à parte da nota.</p>')
     corpo = f"""
 <section class="faixa secao estreito">
 <h1>O método é fiável?</h1>
-<p class="lead">Uma nota só é útil se medir algo real. Por isso testámos o método com 20 anos de dados.</p>
+<p class="lead">Uma nota só é útil se medir algo real. Por isso testámos o método com os dados de 2005 a 2021.</p>
 <h2>Como testámos</h2>
-<p>Calculámos a nota de cada país em cada ano de 2005 a 2021, usando <strong>só os dados que existiam até esse
-ano</strong>. Depois vimos o que aconteceu nos 3 anos seguintes: o país deixou de pagar a dívida? A moeda caiu a
+<p>Calculámos a nota de cada país em cada ano de 2005 a 2021, usando <strong>só dados desse ano ou de anos
+anteriores</strong> (nas versões revistas de hoje — ver os limites abaixo). Depois vimos o que aconteceu nos 3 anos seguintes: o país deixou de pagar a dívida? A moeda caiu a
 pique?</p>
 <h2>O resultado</h2>
 <p>Quantos países de cada classe tiveram uma crise de dívida ou de moeda nos 3 anos seguintes:</p>
 {grafico}
-<p>Quanto pior a classe, mais crises — em todos os degraus. Os países Frágeis e Críticos tiveram cerca de
-<strong>7 vezes mais incumprimentos de dívida</strong> do que os Fortes e Moderados.</p>
-<h2>Um exemplo</h2>
-<p>Em 2006, a Irlanda e a Espanha tinham notas altas, mas o crédito tinha crescido muito acima do normal. O método
-assinala hoje estes «booms de crédito» com um alerta — e as crises bancárias chegaram em 2008. Quando esse
-alerta estava ligado, houve crise bancária em 20 de cada 100 casos, contra 4 em 100 sem ele.</p>
+{conclusao}
+{exemplo}
 <h2>O que o teste não prova</h2>
 <ul>
 <li>Usámos os dados corrigidos de hoje, não os que se conheciam na altura: o resultado real seria um pouco pior.</li>
@@ -1276,16 +1352,16 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     docs = sorted((raiz / "docs").glob("Sistema_de_Analise_de_Pais_v*.pdf"))
     versao_doc = re.search(r"_v([\d.]+)\.pdf$", docs[-1].name).group(1) if docs else versao
     (saida / "metodo.html").write_text(pagina_metodo(cfg, versao, versao_doc), encoding="utf-8")
-    (saida / "validacao.html").write_text(pagina_validacao(raiz, taxas), encoding="utf-8")
+    CALIBRACAO.clear()
+    if p_of.exists():
+        CALIBRACAO.update(calibracao(p_of))
+    (saida / "validacao.html").write_text(pagina_validacao(raiz, taxas, versao), encoding="utf-8")
     auto = raiz / "dados" / "auto" / str(ano)
     entradas = {l["iso3"]: yaml.safe_load((auto / f"{l['iso3']}.yaml").read_text(encoding="utf-8")) for l in linhas}
     med_outros = medianas_outros(linhas, entradas)
     from .risco_bancario import calcular as risco_bancario
     for l in linhas:
         l["rb"] = risco_bancario(entradas[l["iso3"]].get("dados") or {}, ano)
-    CALIBRACAO.clear()
-    if p_of.exists():
-        CALIBRACAO.update(calibracao(p_of))
     margens = {}
     for l in linhas:
         md = (res / str(ano) / "paises" / f"{l['iso3']}.md").read_text(encoding="utf-8")
