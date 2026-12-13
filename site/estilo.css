@@ -113,7 +113,8 @@ nav a[aria-current="page"]::before { color: var(--azul-pervinca); }
   display: inline-flex; align-items: center; gap: var(--e-8);
   transition: background-color var(--transicao), border-color var(--transicao); }
 .botao:hover, .procura button:hover { background: var(--azul-cobalto); border-color: var(--azul-cobalto); color: var(--texto-forte); }
-.botao.sec { background: transparent; border-color: var(--azul-pervinca); color: var(--texto-forte); margin-left: var(--e-8); }
+.botao.sec { background: transparent; border-color: var(--azul-pervinca); color: var(--texto-forte); }
+.botao + .botao { margin-left: var(--e-8); }
 .botao.sec:hover { background: var(--sup-3); }
 .botoes { display: flex; flex-wrap: wrap; gap: var(--e-8); align-items: center; }
 .botoes .botao.sec { margin-left: 0; }
@@ -355,7 +356,7 @@ thead th { border-bottom: 1px solid var(--fio-forte); }
 th, td { text-align: left; padding: var(--e-8) var(--e-12) var(--e-8) 0; border-bottom: 1px solid var(--fio); vertical-align: top; }
 th { font: 400 var(--t-legenda)/1.25 var(--fonte-mono); text-transform: uppercase; color: var(--texto-2); }
 tbody th { font: 700 var(--t-pequeno)/1.5 var(--fonte); text-transform: none; color: var(--texto-forte); }
-td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 tbody tr { transition: background-color var(--transicao); }
 tbody tr:hover { background: var(--sup-2); }
 table.cmp th[scope="row"] { color: var(--texto); font-weight: 400; }
@@ -367,7 +368,8 @@ pre code { display: block; padding: var(--e-12); overflow-x: auto; }
 .hbars { display: grid; gap: var(--e-12); margin: var(--e-16) 0; max-width: 680px; }
 .hbar { display: grid; grid-template-columns: 130px 1fr 92px; gap: var(--e-12); align-items: center; }
 .hbar-trilho { height: 12px; background: var(--sup-2); }
-.hbar-trilho i { display: block; height: 100%; background: var(--azul-pervinca); min-width: 3px; }
+.hbar-trilho i { display: block; height: 100%; min-width: 3px; }
+.hbar-trilho i:not([class]) { background: var(--azul-pervinca); }
 .hbar-val { font-variant-numeric: tabular-nums; text-align: right; font-weight: 700; color: var(--texto-forte); }
 .passos li { margin-bottom: var(--e-12); }
 
@@ -418,12 +420,14 @@ h3.sub { font-size: var(--t-sub); margin: var(--e-32) 0 var(--e-4); }
   .hbar { grid-template-columns: 105px 1fr 76px; gap: var(--e-8); }
   .cmp-linha { grid-template-columns: 110px repeat(var(--n), minmax(0, 1fr)); font-size: var(--t-pequeno); }
   .cmp-linha > div { padding: var(--e-8) 6px; }
-  .botao.sec { margin: var(--e-8) 0 0; }
+  .botao + .botao { margin: var(--e-8) 0 0; }
   .topo-in { padding-top: var(--e-12); padding-bottom: var(--e-8); gap: var(--e-4); }
   nav { width: 100%; justify-content: space-between; gap: 0; }
-  nav a { font-size: var(--t-legenda); }
+  nav a { font-size: var(--t-legenda); min-height: 44px; display: inline-flex; align-items: center; }
   nav a::before { margin-right: 3px; }
   table.cmp { font-size: var(--t-nav); }
+  td.num { white-space: normal; }
+  table.classes-tab td.num { white-space: nowrap; }
   .minis { grid-template-columns: 1fr 1fr; gap: var(--e-8); }
   .mini { padding: var(--e-12); }
   .mini figcaption { font-size: var(--t-nav); }

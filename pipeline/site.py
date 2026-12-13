@@ -1169,7 +1169,7 @@ moeda, dívida pública acima do nível preocupante e a subir, ou pagamento da d
 </ol>
 <h2>As classes</h2>
 <div class="tabela"><table><thead><tr><th>Classe</th><th>Nota</th><th>O que quer dizer</th></tr></thead><tbody>
-{"".join(f'<tr><td>{selo(c)}</td><td>{lim}</td><td>{CLASSE_TXT[c]}</td></tr>' for c, lim in zip(CLASSES, ["75 a 100", "55 a 75", "40 a 55", "25 a 40", "0 a 25"]))}
+{"".join(f'<tr><td>{selo(c)}</td><td class="num">{lim}</td><td>{CLASSE_TXT[c]}</td></tr>' for c, lim in zip(CLASSES, ["75 a 100", "55 a 75", "40 a 55", "25 a 40", "0 a 25"]))}
 </tbody></table></div>
 <h2>Regras de justiça</h2>
 <ul>
@@ -1299,7 +1299,7 @@ def grafico_taxas(taxas) -> str:
     mx = max(t[1] for t in taxas) or 1
     linhas = "".join(
         f'<div class="hbar" title="{c}: {_n(p)}% ({k} de {n} casos)"><div class="hbar-rot">{selo(c)}</div>'
-        f'<div class="hbar-trilho"><i style="width:{100 * p / mx:.1f}%"></i></div>'
+        f'<div class="hbar-trilho"><i class="m{CLASSES.index(c)}b" style="width:{100 * p / mx:.1f}%"></i></div>'
         f'<div class="hbar-val">{_n(p, 0)} em 100</div></div>' for c, p, k, n in taxas)
     desc = "; ".join(f"{c}: {_n(p, 0)} em cada 100" for c, p, _, _ in taxas)
     return f'<div class="hbars" role="img" aria-label="{desc}">{linhas}</div>'
