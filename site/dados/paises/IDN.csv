@@ -6,10 +6,10 @@ IDN,Indonésia,producao_industrial,Crescimento da indústria,3.7104,2025,substit
 IDN,Indonésia,emprego_agricultura,Emprego na agricultura,27.2969,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 IDN,Indonésia,va_manufatura,Peso da indústria transformadora,19.0651,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 IDN,Indonésia,inflacao_ipc,Inflação,1.9,2025,medido,FMI WEO (PCPIPCH),
-IDN,Indonésia,juros_reais,Juros reais,5.9908,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+IDN,Indonésia,juros_reais,"Juros, descontada a inflação",5.9908,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 IDN,Indonésia,credito_privado,Crédito a famílias e empresas,36.2833,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 IDN,Indonésia,npl,Crédito malparado,1.9158,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-IDN,Indonésia,credit_gap,Crédito acima da tendência (credit gap),-1.013,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+IDN,Indonésia,credit_gap,Crédito acima do ritmo habitual,-1.013,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 IDN,Indonésia,capital_bancario,capital_bancario,13.0098,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 IDN,Indonésia,saldo_fiscal,Saldo do orçamento antes de juros,-0.7573,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 IDN,Indonésia,receita,Receita do Estado,13.2778,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ IDN,Indonésia,desemprego,Desemprego,3.237,2025,medido,Banco Mundial WDI (SL.UEM
 IDN,Indonésia,informalidade,Emprego precário (por conta própria ou familiar),49.9564,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 IDN,Indonésia,neet,Jovens sem estudar nem trabalhar,21.569,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 IDN,Indonésia,informalidade_oit,Emprego informal (sem contrato nem proteção social),88.291,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-IDN,Indonésia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.344,2025,medido,Banco Mundial WDI (SI.POV.GINI),
+IDN,Indonésia,gini,Desigualdade de rendimentos,0.344,2025,medido,Banco Mundial WDI (SI.POV.GINI),
 IDN,Indonésia,pobreza_monetaria,Pobreza extrema,3.7,2025,medido,Banco Mundial WDI (SI.POV.DDAY),
 IDN,Indonésia,mortalidade_infantil,Mortalidade infantil,15.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 IDN,Indonésia,oop_saude,Saúde paga do próprio bolso,31.0837,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

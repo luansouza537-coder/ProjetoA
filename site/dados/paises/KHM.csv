@@ -8,7 +8,7 @@ KHM,Camboja,va_manufatura,Peso da indústria transformadora,29.0235,2025,medido,
 KHM,Camboja,inflacao_ipc,Inflação,2.5,2025,medido,FMI WEO (PCPIPCH),
 KHM,Camboja,credito_privado,Crédito a famílias e empresas,120.6835,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 KHM,Camboja,npl,Crédito malparado,6.5632,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-KHM,Camboja,credit_gap,Crédito acima da tendência (credit gap),-7.3513,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+KHM,Camboja,credit_gap,Crédito acima do ritmo habitual,-7.3513,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 KHM,Camboja,capital_bancario,capital_bancario,14.3604,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 KHM,Camboja,saldo_fiscal,Saldo do orçamento antes de juros,-0.7247,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 KHM,Camboja,receita,Receita do Estado,15.042,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -75,7 +75,7 @@ KHM,Camboja,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our W
 KHM,Camboja,tfr,Filhos por mulher,2.548,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 KHM,Camboja,dependencia_idosos,População com 65 ou mais anos,6.3771,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 KHM,Camboja,saldo_migratorio,Saldo migratório,-0.1763,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-KHM,Camboja,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KHM,Camboja,gini,Desigualdade de rendimentos,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KHM,Camboja,pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KHM,Camboja,populacao,População (milhões de habitantes),17.848,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 KHM,Camboja,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),51.2671,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

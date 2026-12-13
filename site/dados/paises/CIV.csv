@@ -6,10 +6,10 @@ CIV,Costa do Marfim,producao_industrial,Crescimento da indústria,6.6895,2025,su
 CIV,Costa do Marfim,emprego_agricultura,Emprego na agricultura,45.3665,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 CIV,Costa do Marfim,va_manufatura,Peso da indústria transformadora,12.2868,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 CIV,Costa do Marfim,inflacao_ipc,Inflação,0.1,2025,medido,FMI WEO (PCPIPCH),
-CIV,Costa do Marfim,reer_desvio,Desvio da taxa de câmbio real face à média,4.467,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-CIV,Costa do Marfim,juros_reais,Juros reais,6.5521,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+CIV,Costa do Marfim,reer_desvio,Moeda cara ou barata face ao habitual,4.467,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+CIV,Costa do Marfim,juros_reais,"Juros, descontada a inflação",6.5521,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 CIV,Costa do Marfim,credito_privado,Crédito a famílias e empresas,22.6767,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-CIV,Costa do Marfim,credit_gap,Crédito acima da tendência (credit gap),0.1216,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+CIV,Costa do Marfim,credit_gap,Crédito acima do ritmo habitual,0.1216,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 CIV,Costa do Marfim,saldo_fiscal,Saldo do orçamento antes de juros,-0.2027,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 CIV,Costa do Marfim,receita,Receita do Estado,17.0085,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 CIV,Costa do Marfim,juros_receita,Juros da dívida pública,16.2841,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -25,7 +25,7 @@ CIV,Costa do Marfim,desemprego,Desemprego,2.323,2025,medido,Banco Mundial WDI (S
 CIV,Costa do Marfim,informalidade,Emprego precário (por conta própria ou familiar),69.4314,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 CIV,Costa do Marfim,neet,Jovens sem estudar nem trabalhar,18.834,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 CIV,Costa do Marfim,informalidade_oit,Emprego informal (sem contrato nem proteção social),69.4314,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-CIV,Costa do Marfim,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.353,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+CIV,Costa do Marfim,gini,Desigualdade de rendimentos,0.353,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 CIV,Costa do Marfim,pobreza_monetaria,Pobreza extrema,20.8,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 CIV,Costa do Marfim,mortalidade_infantil,Mortalidade infantil,44.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 CIV,Costa do Marfim,oop_saude,Saúde paga do próprio bolso,31.9931,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -6,11 +6,11 @@ BOL,Bolívia,producao_industrial,Crescimento da indústria,-2.7543,2024,substitu
 BOL,Bolívia,emprego_agricultura,Emprego na agricultura,24.7144,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 BOL,Bolívia,va_manufatura,Peso da indústria transformadora,13.0662,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 BOL,Bolívia,inflacao_ipc,Inflação,19.5,2025,medido,FMI WEO (PCPIPCH),
-BOL,Bolívia,reer_desvio,Desvio da taxa de câmbio real face à média,21.9452,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-BOL,Bolívia,juros_reais,Juros reais,-8.1115,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BOL,Bolívia,reer_desvio,Moeda cara ou barata face ao habitual,21.9452,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+BOL,Bolívia,juros_reais,"Juros, descontada a inflação",-8.1115,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 BOL,Bolívia,credito_privado,Crédito a famílias e empresas,51.7524,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 BOL,Bolívia,npl,Crédito malparado,3.1442,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-BOL,Bolívia,credit_gap,Crédito acima da tendência (credit gap),-7.8498,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BOL,Bolívia,credit_gap,Crédito acima do ritmo habitual,-7.8498,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 BOL,Bolívia,capital_bancario,capital_bancario,7.0424,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 BOL,Bolívia,saldo_fiscal,Saldo do orçamento antes de juros,-8.8452,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 BOL,Bolívia,receita,Receita do Estado,16.7846,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -28,7 +28,7 @@ BOL,Bolívia,desemprego,Desemprego,2.967,2025,medido,Banco Mundial WDI (SL.UEM.T
 BOL,Bolívia,informalidade,Emprego precário (por conta própria ou familiar),62.6904,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BOL,Bolívia,neet,Jovens sem estudar nem trabalhar,7.957,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 BOL,Bolívia,informalidade_oit,Emprego informal (sem contrato nem proteção social),85.605,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-BOL,Bolívia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.409,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+BOL,Bolívia,gini,Desigualdade de rendimentos,0.409,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 BOL,Bolívia,pobreza_monetaria,Pobreza extrema,2.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 BOL,Bolívia,mortalidade_infantil,Mortalidade infantil,14.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BOL,Bolívia,oop_saude,Saúde paga do próprio bolso,27.3155,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

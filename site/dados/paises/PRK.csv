@@ -40,7 +40,7 @@ PRK,Coreia do Norte,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) v
 PRK,Coreia do Norte,tfr,Filhos por mulher,1.784,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 PRK,Coreia do Norte,dependencia_idosos,População com 65 ou mais anos,12.7101,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 PRK,Coreia do Norte,saldo_migratorio,Saldo migratório,-0.0105,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-PRK,Coreia do Norte,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+PRK,Coreia do Norte,gini,Desigualdade de rendimentos,0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 PRK,Coreia do Norte,pobreza_monetaria,Pobreza extrema,38.6,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 PRK,Coreia do Norte,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 PRK,Coreia do Norte,populacao,População (milhões de habitantes),26.571,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),

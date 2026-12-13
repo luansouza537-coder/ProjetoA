@@ -6,10 +6,10 @@ THA,Tailândia,producao_industrial,Crescimento da indústria,0.807,2025,substitu
 THA,Tailândia,emprego_agricultura,Emprego na agricultura,28.5567,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 THA,Tailândia,va_manufatura,Peso da indústria transformadora,23.7436,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 THA,Tailândia,inflacao_ipc,Inflação,-0.1,2025,medido,FMI WEO (PCPIPCH),
-THA,Tailândia,juros_reais,Juros reais,5.909,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+THA,Tailândia,juros_reais,"Juros, descontada a inflação",5.909,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 THA,Tailândia,credito_privado,Crédito a famílias e empresas,143.0801,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 THA,Tailândia,npl,Crédito malparado,2.8154,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-THA,Tailândia,credit_gap,Crédito acima da tendência (credit gap),-14.2732,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+THA,Tailândia,credit_gap,Crédito acima do ritmo habitual,-14.2732,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 THA,Tailândia,capital_bancario,capital_bancario,11.1256,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 THA,Tailândia,saldo_fiscal,Saldo do orçamento antes de juros,-0.5715,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 THA,Tailândia,receita,Receita do Estado,21.0592,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ THA,Tailândia,desemprego,Desemprego,0.781,2025,medido,Banco Mundial WDI (SL.UEM
 THA,Tailândia,informalidade,Emprego precário (por conta própria ou familiar),47.9825,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 THA,Tailândia,neet,Jovens sem estudar nem trabalhar,12.409,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 THA,Tailândia,informalidade_oit,Emprego informal (sem contrato nem proteção social),63.168,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-THA,Tailândia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.333,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+THA,Tailândia,gini,Desigualdade de rendimentos,0.333,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 THA,Tailândia,pobreza_monetaria,Pobreza extrema,0.0,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 THA,Tailândia,mortalidade_infantil,Mortalidade infantil,7.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 THA,Tailândia,oop_saude,Saúde paga do próprio bolso,9.934,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

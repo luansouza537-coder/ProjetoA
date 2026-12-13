@@ -6,11 +6,11 @@ FJI,Fiji,producao_industrial,Crescimento da indústria,2.6259,2025,substituto (i
 FJI,Fiji,emprego_agricultura,Emprego na agricultura,35.6391,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 FJI,Fiji,va_manufatura,Peso da indústria transformadora,9.1353,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 FJI,Fiji,inflacao_ipc,Inflação,-1.4,2025,medido,FMI WEO (PCPIPCH),
-FJI,Fiji,reer_desvio,Desvio da taxa de câmbio real face à média,3.6918,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-FJI,Fiji,juros_reais,Juros reais,-1.4542,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+FJI,Fiji,reer_desvio,Moeda cara ou barata face ao habitual,3.6918,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+FJI,Fiji,juros_reais,"Juros, descontada a inflação",-1.4542,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 FJI,Fiji,credito_privado,Crédito a famílias e empresas,118.9589,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 FJI,Fiji,npl,Crédito malparado,8.484,2021,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-FJI,Fiji,credit_gap,Crédito acima da tendência (credit gap),-5.1626,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+FJI,Fiji,credit_gap,Crédito acima do ritmo habitual,-5.1626,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 FJI,Fiji,capital_bancario,capital_bancario,10.7835,2021,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 FJI,Fiji,saldo_fiscal,Saldo do orçamento antes de juros,1.3278,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 FJI,Fiji,receita,Receita do Estado,28.4891,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ FJI,Fiji,desemprego,Desemprego,5.347,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.
 FJI,Fiji,informalidade,Emprego precário (por conta própria ou familiar),32.7871,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 FJI,Fiji,neet,Jovens sem estudar nem trabalhar,20.786,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 FJI,Fiji,informalidade_oit,Emprego informal (sem contrato nem proteção social),45.702,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-FJI,Fiji,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+FJI,Fiji,gini,Desigualdade de rendimentos,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 FJI,Fiji,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 FJI,Fiji,mortalidade_infantil,Mortalidade infantil,23.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 FJI,Fiji,oop_saude,Saúde paga do próprio bolso,8.3142,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

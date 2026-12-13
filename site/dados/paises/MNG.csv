@@ -6,10 +6,10 @@ MNG,Mongólia,producao_industrial,Crescimento da indústria,10.9766,2025,substit
 MNG,Mongólia,emprego_agricultura,Emprego na agricultura,27.0039,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 MNG,Mongólia,va_manufatura,Peso da indústria transformadora,5.8752,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 MNG,Mongólia,inflacao_ipc,Inflação,8.6,2025,medido,FMI WEO (PCPIPCH),
-MNG,Mongólia,juros_reais,Juros reais,1.3867,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MNG,Mongólia,juros_reais,"Juros, descontada a inflação",1.3867,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 MNG,Mongólia,credito_privado,Crédito a famílias e empresas,44.9059,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 MNG,Mongólia,npl,Crédito malparado,3.4515,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-MNG,Mongólia,credit_gap,Crédito acima da tendência (credit gap),-7.0351,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MNG,Mongólia,credit_gap,Crédito acima do ritmo habitual,-7.0351,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 MNG,Mongólia,capital_bancario,capital_bancario,9.0909,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 MNG,Mongólia,saldo_fiscal,Saldo do orçamento antes de juros,3.7768,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 MNG,Mongólia,receita,Receita do Estado,36.892,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ MNG,Mongólia,desemprego,Desemprego,5.233,2025,medido,Banco Mundial WDI (SL.UEM.
 MNG,Mongólia,informalidade,Emprego precário (por conta própria ou familiar),38.3697,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MNG,Mongólia,neet,Jovens sem estudar nem trabalhar,9.025,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MNG,Mongólia,informalidade_oit,Emprego informal (sem contrato nem proteção social),37.24,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MNG,Mongólia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.314,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+MNG,Mongólia,gini,Desigualdade de rendimentos,0.314,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 MNG,Mongólia,pobreza_monetaria,Pobreza extrema,0.4,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
 MNG,Mongólia,mortalidade_infantil,Mortalidade infantil,11.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MNG,Mongólia,oop_saude,Saúde paga do próprio bolso,48.7992,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

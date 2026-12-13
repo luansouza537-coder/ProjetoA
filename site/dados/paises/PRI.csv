@@ -44,7 +44,7 @@ PRI,Porto Rico,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,triangulado,Im
 PRI,Porto Rico,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 PRI,Porto Rico,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 PRI,Porto Rico,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-PRI,Porto Rico,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+PRI,Porto Rico,gini,Desigualdade de rendimentos,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 PRI,Porto Rico,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 PRI,Porto Rico,populacao,População (milhões de habitantes),3.1848,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 PRI,Porto Rico,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),129.3685,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

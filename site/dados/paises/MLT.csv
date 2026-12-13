@@ -6,11 +6,11 @@ MLT,Malta,producao_industrial,Crescimento da indústria,0.5071,2025,substituto (
 MLT,Malta,emprego_agricultura,Emprego na agricultura,0.8765,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 MLT,Malta,va_manufatura,Peso da indústria transformadora,5.3415,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 MLT,Malta,inflacao_ipc,Inflação,2.4,2025,medido,FMI WEO (PCPIPCH),
-MLT,Malta,reer_desvio,Desvio da taxa de câmbio real face à média,4.5259,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-MLT,Malta,juros_reais,Juros reais,2.3958,2013,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MLT,Malta,reer_desvio,Moeda cara ou barata face ao habitual,4.5259,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+MLT,Malta,juros_reais,"Juros, descontada a inflação",2.3958,2013,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 MLT,Malta,credito_privado,Crédito a famílias e empresas,61.7437,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 MLT,Malta,npl,Crédito malparado,2.0116,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-MLT,Malta,credit_gap,Crédito acima da tendência (credit gap),-3.0343,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MLT,Malta,credit_gap,Crédito acima do ritmo habitual,-3.0343,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 MLT,Malta,capital_bancario,capital_bancario,8.0241,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 MLT,Malta,saldo_fiscal,Saldo do orçamento antes de juros,-0.9962,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 MLT,Malta,receita,Receita do Estado,34.6816,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ MLT,Malta,desemprego,Desemprego,2.896,2025,medido,Banco Mundial WDI (SL.UEM.TOTL
 MLT,Malta,informalidade,Emprego precário (por conta própria ou familiar),10.0734,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MLT,Malta,neet,Jovens sem estudar nem trabalhar,8.357,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MLT,Malta,informalidade_oit,Emprego informal (sem contrato nem proteção social),10.0734,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-MLT,Malta,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.318,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+MLT,Malta,gini,Desigualdade de rendimentos,0.318,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 MLT,Malta,pobreza_monetaria,Pobreza extrema,0.4,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 MLT,Malta,mortalidade_infantil,Mortalidade infantil,4.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MLT,Malta,oop_saude,Saúde paga do próprio bolso,30.9257,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

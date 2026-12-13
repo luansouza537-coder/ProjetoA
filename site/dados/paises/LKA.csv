@@ -6,10 +6,10 @@ LKA,Sri Lanca,producao_industrial,Crescimento da indústria,7.7937,2025,substitu
 LKA,Sri Lanca,emprego_agricultura,Emprego na agricultura,25.8568,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 LKA,Sri Lanca,va_manufatura,Peso da indústria transformadora,17.1159,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 LKA,Sri Lanca,inflacao_ipc,Inflação,-0.5,2025,medido,FMI WEO (PCPIPCH),
-LKA,Sri Lanca,juros_reais,Juros reais,7.0989,2019,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+LKA,Sri Lanca,juros_reais,"Juros, descontada a inflação",7.0989,2019,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 LKA,Sri Lanca,credito_privado,Crédito a famílias e empresas,47.0085,2019,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 LKA,Sri Lanca,npl,Crédito malparado,9.8722,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-LKA,Sri Lanca,credit_gap,Crédito acima da tendência (credit gap),3.6225,2019,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+LKA,Sri Lanca,credit_gap,Crédito acima do ritmo habitual,3.6225,2019,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 LKA,Sri Lanca,capital_bancario,capital_bancario,6.9197,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 LKA,Sri Lanca,saldo_fiscal,Saldo do orçamento antes de juros,5.3611,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 LKA,Sri Lanca,receita,Receita do Estado,16.7493,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ LKA,Sri Lanca,desemprego,Desemprego,4.005,2025,medido,Banco Mundial WDI (SL.UEM.
 LKA,Sri Lanca,informalidade,Emprego precário (por conta própria ou familiar),39.2438,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LKA,Sri Lanca,neet,Jovens sem estudar nem trabalhar,17.234,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LKA,Sri Lanca,informalidade_oit,Emprego informal (sem contrato nem proteção social),64.358,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LKA,Sri Lanca,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+LKA,Sri Lanca,gini,Desigualdade de rendimentos,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 LKA,Sri Lanca,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 LKA,Sri Lanca,mortalidade_infantil,Mortalidade infantil,5.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LKA,Sri Lanca,oop_saude,Saúde paga do próprio bolso,54.8107,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -6,11 +6,11 @@ RUS,Rússia,producao_industrial,Crescimento da indústria,1.0928,2025,substituto
 RUS,Rússia,emprego_agricultura,Emprego na agricultura,5.109,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 RUS,Rússia,va_manufatura,Peso da indústria transformadora,13.6558,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 RUS,Rússia,inflacao_ipc,Inflação,8.7,2025,medido,FMI WEO (PCPIPCH),
-RUS,Rússia,reer_desvio,Desvio da taxa de câmbio real face à média,8.7733,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-RUS,Rússia,juros_reais,Juros reais,5.8197,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+RUS,Rússia,reer_desvio,Moeda cara ou barata face ao habitual,8.7733,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+RUS,Rússia,juros_reais,"Juros, descontada a inflação",5.8197,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 RUS,Rússia,credito_privado,Crédito a famílias e empresas,54.6422,2021,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 RUS,Rússia,npl,Crédito malparado,4.5069,2023,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-RUS,Rússia,credit_gap,Crédito acima da tendência (credit gap),-6.1425,2021,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+RUS,Rússia,credit_gap,Crédito acima do ritmo habitual,-6.1425,2021,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 RUS,Rússia,capital_bancario,capital_bancario,8.0828,2023,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 RUS,Rússia,saldo_fiscal,Saldo do orçamento antes de juros,-3.6481,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 RUS,Rússia,receita,Receita do Estado,35.272,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -28,7 +28,7 @@ RUS,Rússia,desemprego,Desemprego,2.133,2025,medido,Banco Mundial WDI (SL.UEM.TO
 RUS,Rússia,informalidade,Emprego precário (por conta própria ou familiar),4.9311,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 RUS,Rússia,neet,Jovens sem estudar nem trabalhar,6.682,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 RUS,Rússia,informalidade_oit,Emprego informal (sem contrato nem proteção social),19.226,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-RUS,Rússia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.33,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+RUS,Rússia,gini,Desigualdade de rendimentos,0.33,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 RUS,Rússia,pobreza_monetaria,Pobreza extrema,0.1,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 RUS,Rússia,mortalidade_infantil,Mortalidade infantil,4.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 RUS,Rússia,oop_saude,Saúde paga do próprio bolso,28.3942,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

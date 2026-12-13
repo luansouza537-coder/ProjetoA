@@ -6,11 +6,11 @@ MKD,Macedónia do Norte,producao_industrial,Crescimento da indústria,5.3881,202
 MKD,Macedónia do Norte,emprego_agricultura,Emprego na agricultura,8.5027,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 MKD,Macedónia do Norte,va_manufatura,Peso da indústria transformadora,14.326,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 MKD,Macedónia do Norte,inflacao_ipc,Inflação,4.1,2025,medido,FMI WEO (PCPIPCH),
-MKD,Macedónia do Norte,reer_desvio,Desvio da taxa de câmbio real face à média,11.0478,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-MKD,Macedónia do Norte,juros_reais,Juros reais,0.7529,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MKD,Macedónia do Norte,reer_desvio,Moeda cara ou barata face ao habitual,11.0478,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+MKD,Macedónia do Norte,juros_reais,"Juros, descontada a inflação",0.7529,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 MKD,Macedónia do Norte,credito_privado,Crédito a famílias e empresas,56.3426,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 MKD,Macedónia do Norte,npl,Crédito malparado,1.9399,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-MKD,Macedónia do Norte,credit_gap,Crédito acima da tendência (credit gap),-2.2917,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MKD,Macedónia do Norte,credit_gap,Crédito acima do ritmo habitual,-2.2917,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 MKD,Macedónia do Norte,capital_bancario,capital_bancario,12.3055,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 MKD,Macedónia do Norte,saldo_fiscal,Saldo do orçamento antes de juros,-2.1043,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 MKD,Macedónia do Norte,receita,Receita do Estado,32.1659,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -28,7 +28,7 @@ MKD,Macedónia do Norte,desemprego,Desemprego,12.256,2025,medido,Banco Mundial W
 MKD,Macedónia do Norte,informalidade,Emprego precário (por conta própria ou familiar),12.3359,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MKD,Macedónia do Norte,neet,Jovens sem estudar nem trabalhar,19.482,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MKD,Macedónia do Norte,informalidade_oit,Emprego informal (sem contrato nem proteção social),11.961,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MKD,Macedónia do Norte,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.274,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MKD,Macedónia do Norte,gini,Desigualdade de rendimentos,0.274,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MKD,Macedónia do Norte,pobreza_monetaria,Pobreza extrema,0.3,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MKD,Macedónia do Norte,mortalidade_infantil,Mortalidade infantil,2.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MKD,Macedónia do Norte,oop_saude,Saúde paga do próprio bolso,39.5721,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -6,9 +6,9 @@ MRT,Mauritânia,producao_industrial,Crescimento da indústria,2.8021,2025,substi
 MRT,Mauritânia,emprego_agricultura,Emprego na agricultura,32.1227,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 MRT,Mauritânia,va_manufatura,Peso da indústria transformadora,4.6281,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 MRT,Mauritânia,inflacao_ipc,Inflação,1.6,2025,medido,FMI WEO (PCPIPCH),
-MRT,Mauritânia,juros_reais,Juros reais,15.1757,2017,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MRT,Mauritânia,juros_reais,"Juros, descontada a inflação",15.1757,2017,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 MRT,Mauritânia,credito_privado,Crédito a famílias e empresas,22.7235,2019,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-MRT,Mauritânia,credit_gap,Crédito acima da tendência (credit gap),0.883,2019,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MRT,Mauritânia,credit_gap,Crédito acima do ritmo habitual,0.883,2019,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 MRT,Mauritânia,saldo_fiscal,Saldo do orçamento antes de juros,0.4376,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 MRT,Mauritânia,receita,Receita do Estado,22.5284,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 MRT,Mauritânia,juros_receita,Juros da dívida pública,3.2375,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -24,7 +24,7 @@ MRT,Mauritânia,desemprego,Desemprego,10.319,2025,medido,Banco Mundial WDI (SL.U
 MRT,Mauritânia,informalidade,Emprego precário (por conta própria ou familiar),53.3486,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MRT,Mauritânia,neet,Jovens sem estudar nem trabalhar,26.694,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MRT,Mauritânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),91.635,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MRT,Mauritânia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MRT,Mauritânia,gini,Desigualdade de rendimentos,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MRT,Mauritânia,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MRT,Mauritânia,mortalidade_infantil,Mortalidade infantil,30.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MRT,Mauritânia,oop_saude,Saúde paga do próprio bolso,43.7737,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

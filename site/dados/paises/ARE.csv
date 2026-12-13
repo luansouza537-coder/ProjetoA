@@ -8,7 +8,7 @@ ARE,Emirados Árabes Unidos,va_manufatura,Peso da indústria transformadora,9.37
 ARE,Emirados Árabes Unidos,inflacao_ipc,Inflação,1.3,2025,medido,FMI WEO (PCPIPCH),
 ARE,Emirados Árabes Unidos,credito_privado,Crédito a famílias e empresas,65.4574,2022,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 ARE,Emirados Árabes Unidos,npl,Crédito malparado,4.1372,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-ARE,Emirados Árabes Unidos,credit_gap,Crédito acima da tendência (credit gap),-16.2262,2022,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ARE,Emirados Árabes Unidos,credit_gap,Crédito acima do ritmo habitual,-16.2262,2022,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 ARE,Emirados Árabes Unidos,capital_bancario,capital_bancario,11.278,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 ARE,Emirados Árabes Unidos,saldo_fiscal,Saldo do orçamento antes de juros,4.6261,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 ARE,Emirados Árabes Unidos,receita,Receita do Estado,25.7593,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -23,7 +23,7 @@ ARE,Emirados Árabes Unidos,desemprego,Desemprego,2.174,2025,medido,Banco Mundia
 ARE,Emirados Árabes Unidos,informalidade,Emprego precário (por conta própria ou familiar),1.5011,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ARE,Emirados Árabes Unidos,neet,Jovens sem estudar nem trabalhar,7.457,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ARE,Emirados Árabes Unidos,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.975,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-ARE,Emirados Árabes Unidos,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+ARE,Emirados Árabes Unidos,gini,Desigualdade de rendimentos,0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 ARE,Emirados Árabes Unidos,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 ARE,Emirados Árabes Unidos,mortalidade_infantil,Mortalidade infantil,3.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ARE,Emirados Árabes Unidos,oop_saude,Saúde paga do próprio bolso,9.6662,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

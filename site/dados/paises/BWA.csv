@@ -6,10 +6,10 @@ BWA,Botsuana,producao_industrial,Crescimento da indústria,-7.784,2025,substitut
 BWA,Botsuana,emprego_agricultura,Emprego na agricultura,18.0285,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 BWA,Botsuana,va_manufatura,Peso da indústria transformadora,5.6912,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 BWA,Botsuana,inflacao_ipc,Inflação,2.8,2025,medido,FMI WEO (PCPIPCH),
-BWA,Botsuana,juros_reais,Juros reais,4.2432,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BWA,Botsuana,juros_reais,"Juros, descontada a inflação",4.2432,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 BWA,Botsuana,credito_privado,Crédito a famílias e empresas,33.2275,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 BWA,Botsuana,npl,Crédito malparado,3.317,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-BWA,Botsuana,credit_gap,Crédito acima da tendência (credit gap),-3.0324,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BWA,Botsuana,credit_gap,Crédito acima do ritmo habitual,-3.0324,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 BWA,Botsuana,capital_bancario,capital_bancario,9.4772,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 BWA,Botsuana,saldo_fiscal,Saldo do orçamento antes de juros,-4.8645,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 BWA,Botsuana,receita,Receita do Estado,25.5154,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ BWA,Botsuana,desemprego,Desemprego,24.477,2025,medido,Banco Mundial WDI (SL.UEM.
 BWA,Botsuana,informalidade,Emprego precário (por conta própria ou familiar),25.6101,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BWA,Botsuana,neet,Jovens sem estudar nem trabalhar,37.998,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 BWA,Botsuana,informalidade_oit,Emprego informal (sem contrato nem proteção social),75.582,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-BWA,Botsuana,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+BWA,Botsuana,gini,Desigualdade de rendimentos,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
 BWA,Botsuana,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
 BWA,Botsuana,mortalidade_infantil,Mortalidade infantil,32.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BWA,Botsuana,oop_saude,Saúde paga do próprio bolso,4.2587,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -6,11 +6,11 @@ DZA,Argélia,producao_industrial,Crescimento da indústria,3.5905,2025,substitut
 DZA,Argélia,emprego_agricultura,Emprego na agricultura,9.4846,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 DZA,Argélia,va_manufatura,Peso da indústria transformadora,9.4546,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 DZA,Argélia,inflacao_ipc,Inflação,1.4,2025,medido,FMI WEO (PCPIPCH),
-DZA,Argélia,reer_desvio,Desvio da taxa de câmbio real face à média,9.25,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-DZA,Argélia,juros_reais,Juros reais,7.1596,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+DZA,Argélia,reer_desvio,Moeda cara ou barata face ao habitual,9.25,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+DZA,Argélia,juros_reais,"Juros, descontada a inflação",7.1596,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 DZA,Argélia,credito_privado,Crédito a famílias e empresas,19.5914,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 DZA,Argélia,npl,Crédito malparado,20.6808,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-DZA,Argélia,credit_gap,Crédito acima da tendência (credit gap),-2.9485,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+DZA,Argélia,credit_gap,Crédito acima do ritmo habitual,-2.9485,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 DZA,Argélia,capital_bancario,capital_bancario,9.1059,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 DZA,Argélia,saldo_fiscal,Saldo do orçamento antes de juros,-8.6779,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 DZA,Argélia,receita,Receita do Estado,26.3085,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -28,7 +28,7 @@ DZA,Argélia,desemprego,Desemprego,11.633,2025,medido,Banco Mundial WDI (SL.UEM.
 DZA,Argélia,informalidade,Emprego precário (por conta própria ou familiar),25.5565,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 DZA,Argélia,neet,Jovens sem estudar nem trabalhar,36.932,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 DZA,Argélia,informalidade_oit,Emprego informal (sem contrato nem proteção social),25.5565,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-DZA,Argélia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
+DZA,Argélia,gini,Desigualdade de rendimentos,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
 DZA,Argélia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
 DZA,Argélia,mortalidade_infantil,Mortalidade infantil,19.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 DZA,Argélia,oop_saude,Saúde paga do próprio bolso,45.0022,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

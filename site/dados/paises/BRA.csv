@@ -6,11 +6,11 @@ BRA,Brasil,producao_industrial,Crescimento da indústria,1.4454,2025,substituto 
 BRA,Brasil,emprego_agricultura,Emprego na agricultura,7.6278,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 BRA,Brasil,va_manufatura,Peso da indústria transformadora,11.7723,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 BRA,Brasil,inflacao_ipc,Inflação,5.0,2025,medido,FMI WEO (PCPIPCH),
-BRA,Brasil,reer_desvio,Desvio da taxa de câmbio real face à média,10.0685,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-BRA,Brasil,juros_reais,Juros reais,37.4604,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BRA,Brasil,reer_desvio,Moeda cara ou barata face ao habitual,10.0685,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+BRA,Brasil,juros_reais,"Juros, descontada a inflação",37.4604,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 BRA,Brasil,credito_privado,Crédito a famílias e empresas,75.103,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 BRA,Brasil,npl,Crédito malparado,3.8776,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-BRA,Brasil,credit_gap,Crédito acima da tendência (credit gap),0.1317,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BRA,Brasil,credit_gap,Crédito acima do ritmo habitual,0.1317,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 BRA,Brasil,capital_bancario,capital_bancario,8.3463,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 BRA,Brasil,saldo_fiscal,Saldo do orçamento antes de juros,-0.1344,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 BRA,Brasil,receita,Receita do Estado,39.506,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -28,7 +28,7 @@ BRA,Brasil,desemprego,Desemprego,5.97,2025,medido,Banco Mundial WDI (SL.UEM.TOTL
 BRA,Brasil,informalidade,Emprego precário (por conta própria ou familiar),26.085,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BRA,Brasil,neet,Jovens sem estudar nem trabalhar,18.702,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 BRA,Brasil,informalidade_oit,Emprego informal (sem contrato nem proteção social),35.615,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-BRA,Brasil,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.503,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+BRA,Brasil,gini,Desigualdade de rendimentos,0.503,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 BRA,Brasil,pobreza_monetaria,Pobreza extrema,3.0,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 BRA,Brasil,mortalidade_infantil,Mortalidade infantil,12.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BRA,Brasil,oop_saude,Saúde paga do próprio bolso,26.2307,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

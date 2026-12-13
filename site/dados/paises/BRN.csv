@@ -6,10 +6,10 @@ BRN,Brunei,producao_industrial,Crescimento da indústria,1.907,2025,substituto (
 BRN,Brunei,emprego_agricultura,Emprego na agricultura,1.2011,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 BRN,Brunei,va_manufatura,Peso da indústria transformadora,9.9346,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 BRN,Brunei,inflacao_ipc,Inflação,-0.3,2025,medido,FMI WEO (PCPIPCH),
-BRN,Brunei,juros_reais,Juros reais,10.7456,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BRN,Brunei,juros_reais,"Juros, descontada a inflação",10.7456,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 BRN,Brunei,credito_privado,Crédito a famílias e empresas,40.1477,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 BRN,Brunei,npl,Crédito malparado,2.8188,2022,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-BRN,Brunei,credit_gap,Crédito acima da tendência (credit gap),4.0219,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BRN,Brunei,credit_gap,Crédito acima do ritmo habitual,4.0219,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 BRN,Brunei,capital_bancario,capital_bancario,9.7354,2022,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 BRN,Brunei,saldo_fiscal,Saldo do orçamento antes de juros,-17.6813,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 BRN,Brunei,receita,Receita do Estado,15.1804,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -68,7 +68,7 @@ BRN,Brunei,saldo_migratorio,Saldo migratório,0.0,2025,projeção,Banco Mundial 
 BRN,Brunei,democracia,"Democracia (V-Dem, 0 a 100)",36.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 BRN,Brunei,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",40.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 BRN,Brunei,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.1,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-BRN,Brunei,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+BRN,Brunei,gini,Desigualdade de rendimentos,0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 BRN,Brunei,pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 BRN,Brunei,populacao,População (milhões de habitantes),0.4663,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 BRN,Brunei,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),15.032,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

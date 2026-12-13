@@ -5,10 +5,10 @@ SYC,Seicheles,fbkf,Investimento,18.7112,2025,medido,Banco Mundial WDI (NE.GDI.FT
 SYC,Seicheles,producao_industrial,Crescimento da indústria,12.9873,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 SYC,Seicheles,va_manufatura,Peso da indústria transformadora,5.4081,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 SYC,Seicheles,inflacao_ipc,Inflação,0.3,2025,medido,FMI WEO (PCPIPCH),
-SYC,Seicheles,juros_reais,Juros reais,7.0658,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+SYC,Seicheles,juros_reais,"Juros, descontada a inflação",7.0658,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 SYC,Seicheles,credito_privado,Crédito a famílias e empresas,24.5166,2016,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 SYC,Seicheles,npl,Crédito malparado,4.7053,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-SYC,Seicheles,credit_gap,Crédito acima da tendência (credit gap),-1.2691,2016,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SYC,Seicheles,credit_gap,Crédito acima do ritmo habitual,-1.2691,2016,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SYC,Seicheles,capital_bancario,capital_bancario,7.3347,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 SYC,Seicheles,saldo_fiscal,Saldo do orçamento antes de juros,1.5098,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 SYC,Seicheles,receita,Receita do Estado,31.5494,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -21,7 +21,7 @@ SYC,Seicheles,ied_liquido,Investimento estrangeiro líquido,11.9753,2025,medido,
 SYC,Seicheles,remessas,Dinheiro enviado por emigrantes,0.5239,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 SYC,Seicheles,neet,Jovens sem estudar nem trabalhar,17.796,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 SYC,Seicheles,informalidade_oit,Emprego informal (sem contrato nem proteção social),8.911,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-SYC,Seicheles,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+SYC,Seicheles,gini,Desigualdade de rendimentos,0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 SYC,Seicheles,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 SYC,Seicheles,mortalidade_infantil,Mortalidade infantil,12.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SYC,Seicheles,oop_saude,Saúde paga do próprio bolso,27.9594,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

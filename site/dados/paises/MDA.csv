@@ -6,11 +6,11 @@ MDA,Moldávia,producao_industrial,Crescimento da indústria,4.229,2025,substitut
 MDA,Moldávia,emprego_agricultura,Emprego na agricultura,50.502,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 MDA,Moldávia,va_manufatura,Peso da indústria transformadora,7.409,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 MDA,Moldávia,inflacao_ipc,Inflação,7.8,2025,medido,FMI WEO (PCPIPCH),
-MDA,Moldávia,reer_desvio,Desvio da taxa de câmbio real face à média,38.9382,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-MDA,Moldávia,juros_reais,Juros reais,2.2768,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MDA,Moldávia,reer_desvio,Moeda cara ou barata face ao habitual,38.9382,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+MDA,Moldávia,juros_reais,"Juros, descontada a inflação",2.2768,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 MDA,Moldávia,credito_privado,Crédito a famílias e empresas,33.5939,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 MDA,Moldávia,npl,Crédito malparado,4.1738,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-MDA,Moldávia,credit_gap,Crédito acima da tendência (credit gap),3.6184,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MDA,Moldávia,credit_gap,Crédito acima do ritmo habitual,3.6184,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 MDA,Moldávia,capital_bancario,capital_bancario,11.6405,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 MDA,Moldávia,saldo_fiscal,Saldo do orçamento antes de juros,-2.6066,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 MDA,Moldávia,receita,Receita do Estado,35.5347,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -28,7 +28,7 @@ MDA,Moldávia,desemprego,Desemprego,1.505,2025,medido,Banco Mundial WDI (SL.UEM.
 MDA,Moldávia,informalidade,Emprego precário (por conta própria ou familiar),58.6194,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MDA,Moldávia,neet,Jovens sem estudar nem trabalhar,9.052,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MDA,Moldávia,informalidade_oit,Emprego informal (sem contrato nem proteção social),55.368,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MDA,Moldávia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.268,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+MDA,Moldávia,gini,Desigualdade de rendimentos,0.268,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 MDA,Moldávia,pobreza_monetaria,Pobreza extrema,0.0,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 MDA,Moldávia,mortalidade_infantil,Mortalidade infantil,15.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MDA,Moldávia,oop_saude,Saúde paga do próprio bolso,27.4689,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

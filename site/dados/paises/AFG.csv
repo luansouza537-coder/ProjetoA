@@ -6,10 +6,10 @@ AFG,Afeganistão,producao_industrial,Crescimento da indústria,1.8917,2024,subst
 AFG,Afeganistão,emprego_agricultura,Emprego na agricultura,51.629,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 AFG,Afeganistão,va_manufatura,Peso da indústria transformadora,8.4178,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 AFG,Afeganistão,inflacao_ipc,Inflação,3.6,2025,medido,FMI WEO (PCPIPCH),
-AFG,Afeganistão,juros_reais,Juros reais,12.1412,2017,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+AFG,Afeganistão,juros_reais,"Juros, descontada a inflação",12.1412,2017,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 AFG,Afeganistão,credito_privado,Crédito a famílias e empresas,3.0966,2020,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 AFG,Afeganistão,npl,Crédito malparado,8.8867,2018,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-AFG,Afeganistão,credit_gap,Crédito acima da tendência (credit gap),0.4929,2020,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+AFG,Afeganistão,credit_gap,Crédito acima do ritmo habitual,0.4929,2020,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 AFG,Afeganistão,saldo_fiscal,Saldo do orçamento antes de juros,-0.4917,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 AFG,Afeganistão,receita,Receita do Estado,20.3949,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 AFG,Afeganistão,juros_receita,Juros da dívida pública,0.2257,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -75,7 +75,7 @@ AFG,Afeganistão,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via 
 AFG,Afeganistão,tfr,Filhos por mulher,4.761,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 AFG,Afeganistão,dependencia_idosos,População com 65 ou mais anos,2.4256,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 AFG,Afeganistão,saldo_migratorio,Saldo migratório,-0.1697,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-AFG,Afeganistão,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+AFG,Afeganistão,gini,Desigualdade de rendimentos,0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 AFG,Afeganistão,pobreza_monetaria,Pobreza extrema,38.6,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 AFG,Afeganistão,populacao,População (milhões de habitantes),43.8441,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 AFG,Afeganistão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),17.7785,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

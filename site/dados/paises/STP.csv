@@ -6,10 +6,10 @@ STP,São Tomé e Príncipe,producao_industrial,Crescimento da indústria,0.8349,
 STP,São Tomé e Príncipe,emprego_agricultura,Emprego na agricultura,12.0607,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 STP,São Tomé e Príncipe,va_manufatura,Peso da indústria transformadora,0.5944,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 STP,São Tomé e Príncipe,inflacao_ipc,Inflação,0.9,2025,medido,FMI WEO (PCPIPCH),
-STP,São Tomé e Príncipe,juros_reais,Juros reais,5.1866,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+STP,São Tomé e Príncipe,juros_reais,"Juros, descontada a inflação",5.1866,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 STP,São Tomé e Príncipe,credito_privado,Crédito a famílias e empresas,7.8163,2023,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 STP,São Tomé e Príncipe,npl,Crédito malparado,4.8118,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-STP,São Tomé e Príncipe,credit_gap,Crédito acima da tendência (credit gap),-14.727,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+STP,São Tomé e Príncipe,credit_gap,Crédito acima do ritmo habitual,-14.727,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 STP,São Tomé e Príncipe,capital_bancario,capital_bancario,16.6813,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 STP,São Tomé e Príncipe,saldo_fiscal,Saldo do orçamento antes de juros,-2.8437,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 STP,São Tomé e Príncipe,receita,Receita do Estado,18.6353,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ STP,São Tomé e Príncipe,desemprego,Desemprego,9.132,2025,medido,Banco Mundial
 STP,São Tomé e Príncipe,informalidade,Emprego precário (por conta própria ou familiar),34.99,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 STP,São Tomé e Príncipe,neet,Jovens sem estudar nem trabalhar,26.694,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 STP,São Tomé e Príncipe,informalidade_oit,Emprego informal (sem contrato nem proteção social),34.99,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-STP,São Tomé e Príncipe,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+STP,São Tomé e Príncipe,gini,Desigualdade de rendimentos,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 STP,São Tomé e Príncipe,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 STP,São Tomé e Príncipe,mortalidade_infantil,Mortalidade infantil,9.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 STP,São Tomé e Príncipe,oop_saude,Saúde paga do próprio bolso,16.6631,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

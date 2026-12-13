@@ -6,9 +6,9 @@ HTI,Haiti,producao_industrial,Crescimento da indústria,-5.1125,2025,substituto 
 HTI,Haiti,emprego_agricultura,Emprego na agricultura,46.6145,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 HTI,Haiti,va_manufatura,Peso da indústria transformadora,20.203,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 HTI,Haiti,inflacao_ipc,Inflação,28.3,2025,medido,FMI WEO (PCPIPCH),
-HTI,Haiti,juros_reais,Juros reais,-15.9129,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+HTI,Haiti,juros_reais,"Juros, descontada a inflação",-15.9129,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 HTI,Haiti,credito_privado,Crédito a famílias e empresas,3.2083,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),"Aviso: queda brusca em 2025, em plena crise de segurança; causa por confirmar"
-HTI,Haiti,credit_gap,Crédito acima da tendência (credit gap),-3.2941,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+HTI,Haiti,credit_gap,Crédito acima do ritmo habitual,-3.2941,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 HTI,Haiti,saldo_fiscal,Saldo do orçamento antes de juros,0.0002,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 HTI,Haiti,receita,Receita do Estado,5.1151,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 HTI,Haiti,juros_receita,Juros da dívida pública,5.607,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -24,7 +24,7 @@ HTI,Haiti,desemprego,Desemprego,14.944,2025,medido,Banco Mundial WDI (SL.UEM.TOT
 HTI,Haiti,informalidade,Emprego precário (por conta própria ou familiar),76.0359,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 HTI,Haiti,neet,Jovens sem estudar nem trabalhar,29.025,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
 HTI,Haiti,informalidade_oit,Emprego informal (sem contrato nem proteção social),76.0359,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-HTI,Haiti,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
+HTI,Haiti,gini,Desigualdade de rendimentos,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
 HTI,Haiti,pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
 HTI,Haiti,mortalidade_infantil,Mortalidade infantil,39.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 HTI,Haiti,oop_saude,Saúde paga do próprio bolso,52.4041,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

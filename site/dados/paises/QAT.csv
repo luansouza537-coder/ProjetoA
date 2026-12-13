@@ -5,9 +5,9 @@ QAT,Catar,producao_industrial,Crescimento da indústria,1.988,2025,substituto (i
 QAT,Catar,emprego_agricultura,Emprego na agricultura,1.6204,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 QAT,Catar,va_manufatura,Peso da indústria transformadora,7.8789,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 QAT,Catar,inflacao_ipc,Inflação,0.6,2025,medido,FMI WEO (PCPIPCH),
-QAT,Catar,juros_reais,Juros reais,8.161,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+QAT,Catar,juros_reais,"Juros, descontada a inflação",8.161,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 QAT,Catar,credito_privado,Crédito a famílias e empresas,126.7546,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-QAT,Catar,credit_gap,Crédito acima da tendência (credit gap),2.3694,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+QAT,Catar,credit_gap,Crédito acima do ritmo habitual,2.3694,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 QAT,Catar,saldo_fiscal,Saldo do orçamento antes de juros,0.3502,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 QAT,Catar,receita,Receita do Estado,26.8314,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 QAT,Catar,juros_receita,Juros da dívida pública,4.8667,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -21,7 +21,7 @@ QAT,Catar,dep_energia,Energia importada,-395.4524,2024,medido,Banco Mundial WDI 
 QAT,Catar,desemprego,Desemprego,0.13,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 QAT,Catar,informalidade,Emprego precário (por conta própria ou familiar),0.456,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 QAT,Catar,informalidade_oit,Emprego informal (sem contrato nem proteção social),0.456,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-QAT,Catar,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+QAT,Catar,gini,Desigualdade de rendimentos,0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 QAT,Catar,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 QAT,Catar,mortalidade_infantil,Mortalidade infantil,4.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 QAT,Catar,oop_saude,Saúde paga do próprio bolso,7.4295,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -8,7 +8,7 @@ ECU,Equador,va_manufatura,Peso da indústria transformadora,13.236,2025,medido,B
 ECU,Equador,inflacao_ipc,Inflação,0.7,2025,medido,FMI WEO (PCPIPCH),
 ECU,Equador,credito_privado,Crédito a famílias e empresas,58.8743,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 ECU,Equador,npl,Crédito malparado,4.452,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-ECU,Equador,credit_gap,Crédito acima da tendência (credit gap),4.1131,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ECU,Equador,credit_gap,Crédito acima do ritmo habitual,4.1131,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 ECU,Equador,capital_bancario,capital_bancario,10.8504,2020,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 ECU,Equador,saldo_fiscal,Saldo do orçamento antes de juros,-1.6561,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 ECU,Equador,receita,Receita do Estado,35.5663,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ ECU,Equador,desemprego,Desemprego,3.308,2025,medido,Banco Mundial WDI (SL.UEM.TO
 ECU,Equador,informalidade,Emprego precário (por conta própria ou familiar),50.1185,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ECU,Equador,neet,Jovens sem estudar nem trabalhar,17.719,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ECU,Equador,informalidade_oit,Emprego informal (sem contrato nem proteção social),68.45,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-ECU,Equador,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.459,2025,medido,Banco Mundial WDI (SI.POV.GINI),
+ECU,Equador,gini,Desigualdade de rendimentos,0.459,2025,medido,Banco Mundial WDI (SI.POV.GINI),
 ECU,Equador,pobreza_monetaria,Pobreza extrema,3.4,2025,medido,Banco Mundial WDI (SI.POV.DDAY),
 ECU,Equador,mortalidade_infantil,Mortalidade infantil,10.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ECU,Equador,oop_saude,Saúde paga do próprio bolso,30.8885,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

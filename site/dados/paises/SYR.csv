@@ -6,7 +6,7 @@ SYR,Síria,producao_industrial,Crescimento da indústria,-13.3864,2022,substitut
 SYR,Síria,emprego_agricultura,Emprego na agricultura,16.2968,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 SYR,Síria,inflacao_ipc,Inflação,4.4,2010,medido,FMI WEO (PCPIPCH),
 SYR,Síria,credito_privado,Crédito a famílias e empresas,20.7425,2011,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-SYR,Síria,credit_gap,Crédito acima da tendência (credit gap),2.1837,2011,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SYR,Síria,credit_gap,Crédito acima do ritmo habitual,2.1837,2011,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SYR,Síria,saldo_fiscal,Saldo do orçamento antes de juros,-7.2554,2010,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 SYR,Síria,receita,Receita do Estado,20.8478,2010,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 SYR,Síria,juros_receita,Juros da dívida pública,2.5646,2010,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -22,7 +22,7 @@ SYR,Síria,dep_energia,Energia importada,42.3304,2024,medido,Banco Mundial WDI (
 SYR,Síria,desemprego,Desemprego,13.569,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 SYR,Síria,informalidade,Emprego precário (por conta própria ou familiar),38.8641,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SYR,Síria,informalidade_oit,Emprego informal (sem contrato nem proteção social),38.8641,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-SYR,Síria,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.264,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+SYR,Síria,gini,Desigualdade de rendimentos,0.264,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 SYR,Síria,pobreza_monetaria,Pobreza extrema,18.0,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
 SYR,Síria,mortalidade_infantil,Mortalidade infantil,17.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SYR,Síria,oop_saude,Saúde paga do próprio bolso,72.4008,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

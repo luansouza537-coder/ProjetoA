@@ -6,10 +6,10 @@ TJK,Tajiquistão,producao_industrial,Crescimento da indústria,7.0265,2024,subst
 TJK,Tajiquistão,emprego_agricultura,Emprego na agricultura,43.2727,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 TJK,Tajiquistão,va_manufatura,Peso da indústria transformadora,13.2365,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 TJK,Tajiquistão,inflacao_ipc,Inflação,3.4,2025,medido,FMI WEO (PCPIPCH),
-TJK,Tajiquistão,juros_reais,Juros reais,19.189,2019,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+TJK,Tajiquistão,juros_reais,"Juros, descontada a inflação",19.189,2019,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 TJK,Tajiquistão,credito_privado,Crédito a famílias e empresas,12.2229,2023,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 TJK,Tajiquistão,npl,Crédito malparado,13.6547,2021,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-TJK,Tajiquistão,credit_gap,Crédito acima da tendência (credit gap),-0.5879,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+TJK,Tajiquistão,credit_gap,Crédito acima do ritmo habitual,-0.5879,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 TJK,Tajiquistão,capital_bancario,capital_bancario,20.9223,2021,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 TJK,Tajiquistão,saldo_fiscal,Saldo do orçamento antes de juros,1.0004,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 TJK,Tajiquistão,receita,Receita do Estado,31.3932,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ TJK,Tajiquistão,desemprego,Desemprego,6.931,2025,medido,Banco Mundial WDI (SL.U
 TJK,Tajiquistão,informalidade,Emprego precário (por conta própria ou familiar),27.9775,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 TJK,Tajiquistão,neet,Jovens sem estudar nem trabalhar,25.781,2025,triangulado,Imputação prudente: percentil 25 de 35 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 TJK,Tajiquistão,informalidade_oit,Emprego informal (sem contrato nem proteção social),27.9775,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-TJK,Tajiquistão,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.361,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+TJK,Tajiquistão,gini,Desigualdade de rendimentos,0.361,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 TJK,Tajiquistão,pobreza_monetaria,Pobreza extrema,6.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 TJK,Tajiquistão,mortalidade_infantil,Mortalidade infantil,23.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 TJK,Tajiquistão,oop_saude,Saúde paga do próprio bolso,62.361,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

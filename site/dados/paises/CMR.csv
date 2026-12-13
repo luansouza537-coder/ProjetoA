@@ -6,10 +6,10 @@ CMR,Camarões,producao_industrial,Crescimento da indústria,3.0297,2025,substitu
 CMR,Camarões,emprego_agricultura,Emprego na agricultura,41.854,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 CMR,Camarões,va_manufatura,Peso da indústria transformadora,14.5674,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 CMR,Camarões,inflacao_ipc,Inflação,3.5,2025,medido,FMI WEO (PCPIPCH),
-CMR,Camarões,reer_desvio,Desvio da taxa de câmbio real face à média,14.1064,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+CMR,Camarões,reer_desvio,Moeda cara ou barata face ao habitual,14.1064,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
 CMR,Camarões,credito_privado,Crédito a famílias e empresas,14.0911,2019,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 CMR,Camarões,npl,Crédito malparado,12.886,2023,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-CMR,Camarões,credit_gap,Crédito acima da tendência (credit gap),0.0192,2019,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+CMR,Camarões,credit_gap,Crédito acima do ritmo habitual,0.0192,2019,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 CMR,Camarões,capital_bancario,capital_bancario,6.6466,2023,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 CMR,Camarões,saldo_fiscal,Saldo do orçamento antes de juros,-1.008,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 CMR,Camarões,receita,Receita do Estado,14.6633,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ CMR,Camarões,desemprego,Desemprego,3.602,2025,medido,Banco Mundial WDI (SL.UEM.
 CMR,Camarões,informalidade,Emprego precário (por conta própria ou familiar),67.5592,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 CMR,Camarões,neet,Jovens sem estudar nem trabalhar,23.223,2021,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 CMR,Camarões,informalidade_oit,Emprego informal (sem contrato nem proteção social),67.5592,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-CMR,Camarões,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.422,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+CMR,Camarões,gini,Desigualdade de rendimentos,0.422,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 CMR,Camarões,pobreza_monetaria,Pobreza extrema,26.7,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 CMR,Camarões,mortalidade_infantil,Mortalidade infantil,40.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 CMR,Camarões,oop_saude,Saúde paga do próprio bolso,67.6512,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

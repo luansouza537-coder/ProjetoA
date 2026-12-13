@@ -5,11 +5,11 @@ VCT,São Vicente e Granadinas,producao_industrial,Crescimento da indústria,-0.6
 VCT,São Vicente e Granadinas,emprego_agricultura,Emprego na agricultura,9.0748,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 VCT,São Vicente e Granadinas,va_manufatura,Peso da indústria transformadora,3.9341,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 VCT,São Vicente e Granadinas,inflacao_ipc,Inflação,0.9,2025,medido,FMI WEO (PCPIPCH),
-VCT,São Vicente e Granadinas,reer_desvio,Desvio da taxa de câmbio real face à média,0.7977,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-VCT,São Vicente e Granadinas,juros_reais,Juros reais,2.0474,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+VCT,São Vicente e Granadinas,reer_desvio,Moeda cara ou barata face ao habitual,0.7977,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+VCT,São Vicente e Granadinas,juros_reais,"Juros, descontada a inflação",2.0474,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 VCT,São Vicente e Granadinas,credito_privado,Crédito a famílias e empresas,36.5669,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 VCT,São Vicente e Granadinas,npl,Crédito malparado,4.4794,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-VCT,São Vicente e Granadinas,credit_gap,Crédito acima da tendência (credit gap),-4.4743,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+VCT,São Vicente e Granadinas,credit_gap,Crédito acima do ritmo habitual,-4.4743,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 VCT,São Vicente e Granadinas,capital_bancario,capital_bancario,7.4671,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 VCT,São Vicente e Granadinas,saldo_fiscal,Saldo do orçamento antes de juros,-9.861,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 VCT,São Vicente e Granadinas,receita,Receita do Estado,28.3995,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -68,7 +68,7 @@ VCT,São Vicente e Granadinas,democracia,"Democracia (V-Dem, 0 a 100)",37.6,2025
 VCT,São Vicente e Granadinas,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",70.6,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 VCT,São Vicente e Granadinas,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",72.2,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 VCT,São Vicente e Granadinas,rsf,Liberdade de imprensa (RSF; 0 = mais livre),38.45,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-VCT,São Vicente e Granadinas,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+VCT,São Vicente e Granadinas,gini,Desigualdade de rendimentos,0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 VCT,São Vicente e Granadinas,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 VCT,São Vicente e Granadinas,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 VCT,São Vicente e Granadinas,populacao,População (milhões de habitantes),0.0999,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),

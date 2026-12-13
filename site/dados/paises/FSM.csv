@@ -4,10 +4,10 @@ FSM,Micronésia,pib_pc_ppp,Rendimento médio por pessoa,4604.3954,2025,medido,Ba
 FSM,Micronésia,producao_industrial,Crescimento da indústria,19.1017,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 FSM,Micronésia,va_manufatura,Peso da indústria transformadora,0.4807,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 FSM,Micronésia,inflacao_ipc,Inflação,2.8,2025,medido,FMI WEO (PCPIPCH),
-FSM,Micronésia,juros_reais,Juros reais,10.5665,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+FSM,Micronésia,juros_reais,"Juros, descontada a inflação",10.5665,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 FSM,Micronésia,credito_privado,Crédito a famílias e empresas,23.4274,2021,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 FSM,Micronésia,npl,Crédito malparado,2.7666,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-FSM,Micronésia,credit_gap,Crédito acima da tendência (credit gap),1.8858,2021,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+FSM,Micronésia,credit_gap,Crédito acima do ritmo habitual,1.8858,2021,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 FSM,Micronésia,capital_bancario,capital_bancario,5.8524,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 FSM,Micronésia,saldo_fiscal,Saldo do orçamento antes de juros,0.5985,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 FSM,Micronésia,receita,Receita do Estado,59.9906,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -19,7 +19,7 @@ FSM,Micronésia,reservas_meses,Reservas em moeda estrangeira,5.2823,2014,medido,
 FSM,Micronésia,ied_liquido,Investimento estrangeiro líquido,6.5573,2014,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
 FSM,Micronésia,remessas,Dinheiro enviado por emigrantes,7.3857,2014,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 FSM,Micronésia,neet,Jovens sem estudar nem trabalhar,34.349,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
-FSM,Micronésia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+FSM,Micronésia,gini,Desigualdade de rendimentos,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
 FSM,Micronésia,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
 FSM,Micronésia,mortalidade_infantil,Mortalidade infantil,20.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 FSM,Micronésia,oop_saude,Saúde paga do próprio bolso,2.5811,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

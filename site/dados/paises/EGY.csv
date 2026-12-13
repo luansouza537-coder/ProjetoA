@@ -6,9 +6,9 @@ EGY,Egito,producao_industrial,Crescimento da indústria,4.5972,2025,substituto (
 EGY,Egito,emprego_agricultura,Emprego na agricultura,17.5246,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 EGY,Egito,va_manufatura,Peso da indústria transformadora,14.4989,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 EGY,Egito,inflacao_ipc,Inflação,20.4,2025,medido,FMI WEO (PCPIPCH),
-EGY,Egito,juros_reais,Juros reais,-7.031,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+EGY,Egito,juros_reais,"Juros, descontada a inflação",-7.031,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 EGY,Egito,credito_privado,Crédito a famílias e empresas,25.8412,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-EGY,Egito,credit_gap,Crédito acima da tendência (credit gap),1.8547,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+EGY,Egito,credit_gap,Crédito acima do ritmo habitual,1.8547,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 EGY,Egito,saldo_fiscal,Saldo do orçamento antes de juros,3.2648,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 EGY,Egito,receita,Receita do Estado,16.115,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 EGY,Egito,juros_receita,Juros da dívida pública,60.9354,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -25,7 +25,7 @@ EGY,Egito,desemprego,Desemprego,6.781,2025,medido,Banco Mundial WDI (SL.UEM.TOTL
 EGY,Egito,informalidade,Emprego precário (por conta própria ou familiar),23.9436,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 EGY,Egito,neet,Jovens sem estudar nem trabalhar,23.776,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 EGY,Egito,informalidade_oit,Emprego informal (sem contrato nem proteção social),77.74,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-EGY,Egito,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.285,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+EGY,Egito,gini,Desigualdade de rendimentos,0.285,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 EGY,Egito,pobreza_monetaria,Pobreza extrema,1.4,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 EGY,Egito,mortalidade_infantil,Mortalidade infantil,20.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 EGY,Egito,oop_saude,Saúde paga do próprio bolso,57.1951,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

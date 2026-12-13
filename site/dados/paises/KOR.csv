@@ -6,11 +6,11 @@ KOR,Coreia do Sul,producao_industrial,Crescimento da indústria,0.1898,2025,subs
 KOR,Coreia do Sul,emprego_agricultura,Emprego na agricultura,5.1038,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 KOR,Coreia do Sul,va_manufatura,Peso da indústria transformadora,27.4263,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 KOR,Coreia do Sul,inflacao_ipc,Inflação,2.1,2025,medido,FMI WEO (PCPIPCH),
-KOR,Coreia do Sul,reer_desvio,Desvio da taxa de câmbio real face à média,5.4472,2021,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-KOR,Coreia do Sul,juros_reais,Juros reais,1.034,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+KOR,Coreia do Sul,reer_desvio,Moeda cara ou barata face ao habitual,5.4472,2021,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+KOR,Coreia do Sul,juros_reais,"Juros, descontada a inflação",1.034,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 KOR,Coreia do Sul,credito_privado,Crédito a famílias e empresas,160.3472,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 KOR,Coreia do Sul,npl,Crédito malparado,0.2637,2023,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-KOR,Coreia do Sul,credit_gap,Crédito acima da tendência (credit gap),-2.7927,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+KOR,Coreia do Sul,credit_gap,Crédito acima do ritmo habitual,-2.7927,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 KOR,Coreia do Sul,capital_bancario,capital_bancario,6.29,2023,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 KOR,Coreia do Sul,saldo_fiscal,Saldo do orçamento antes de juros,-2.0309,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 KOR,Coreia do Sul,receita,Receita do Estado,33.6101,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ KOR,Coreia do Sul,desemprego,Desemprego,2.683,2025,medido,Banco Mundial WDI (SL.
 KOR,Coreia do Sul,informalidade,Emprego precário (por conta própria ou familiar),17.6868,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 KOR,Coreia do Sul,neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2002)
 KOR,Coreia do Sul,informalidade_oit,Emprego informal (sem contrato nem proteção social),17.6868,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-KOR,Coreia do Sul,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.329,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+KOR,Coreia do Sul,gini,Desigualdade de rendimentos,0.329,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 KOR,Coreia do Sul,pobreza_monetaria,Pobreza extrema,0.1,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 KOR,Coreia do Sul,mortalidade_infantil,Mortalidade infantil,2.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 KOR,Coreia do Sul,oop_saude,Saúde paga do próprio bolso,33.7382,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -4,11 +4,11 @@ ATG,Antígua e Barbuda,pib_pc_ppp,Rendimento médio por pessoa,35832.4795,2025,m
 ATG,Antígua e Barbuda,producao_industrial,Crescimento da indústria,10.616,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 ATG,Antígua e Barbuda,va_manufatura,Peso da indústria transformadora,2.4371,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 ATG,Antígua e Barbuda,inflacao_ipc,Inflação,1.4,2025,medido,FMI WEO (PCPIPCH),
-ATG,Antígua e Barbuda,reer_desvio,Desvio da taxa de câmbio real face à média,0.2189,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-ATG,Antígua e Barbuda,juros_reais,Juros reais,3.3066,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ATG,Antígua e Barbuda,reer_desvio,Moeda cara ou barata face ao habitual,0.2189,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+ATG,Antígua e Barbuda,juros_reais,"Juros, descontada a inflação",3.3066,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 ATG,Antígua e Barbuda,credito_privado,Crédito a famílias e empresas,37.4184,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 ATG,Antígua e Barbuda,npl,Crédito malparado,3.3504,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-ATG,Antígua e Barbuda,credit_gap,Crédito acima da tendência (credit gap),-2.2077,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ATG,Antígua e Barbuda,credit_gap,Crédito acima do ritmo habitual,-2.2077,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 ATG,Antígua e Barbuda,capital_bancario,capital_bancario,12.7765,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 ATG,Antígua e Barbuda,saldo_fiscal,Saldo do orçamento antes de juros,4.8585,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 ATG,Antígua e Barbuda,receita,Receita do Estado,22.3997,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -60,7 +60,7 @@ ATG,Antígua e Barbuda,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,triang
 ATG,Antígua e Barbuda,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ATG,Antígua e Barbuda,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ATG,Antígua e Barbuda,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-ATG,Antígua e Barbuda,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+ATG,Antígua e Barbuda,gini,Desigualdade de rendimentos,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ATG,Antígua e Barbuda,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ATG,Antígua e Barbuda,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ATG,Antígua e Barbuda,populacao,População (milhões de habitantes),0.0942,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),

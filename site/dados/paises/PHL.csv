@@ -6,11 +6,11 @@ PHL,Filipinas,producao_industrial,Crescimento da indústria,1.7063,2025,substitu
 PHL,Filipinas,emprego_agricultura,Emprego na agricultura,20.4879,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 PHL,Filipinas,va_manufatura,Peso da indústria transformadora,15.3303,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 PHL,Filipinas,inflacao_ipc,Inflação,1.7,2025,medido,FMI WEO (PCPIPCH),
-PHL,Filipinas,reer_desvio,Desvio da taxa de câmbio real face à média,3.388,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-PHL,Filipinas,juros_reais,Juros reais,6.3545,2019,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+PHL,Filipinas,reer_desvio,Moeda cara ou barata face ao habitual,3.388,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+PHL,Filipinas,juros_reais,"Juros, descontada a inflação",6.3545,2019,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 PHL,Filipinas,credito_privado,Crédito a famílias e empresas,52.1343,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 PHL,Filipinas,npl,Crédito malparado,3.0186,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-PHL,Filipinas,credit_gap,Crédito acima da tendência (credit gap),0.2123,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+PHL,Filipinas,credit_gap,Crédito acima do ritmo habitual,0.2123,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 PHL,Filipinas,capital_bancario,capital_bancario,9.222,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 PHL,Filipinas,saldo_fiscal,Saldo do orçamento antes de juros,-1.6877,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 PHL,Filipinas,receita,Receita do Estado,20.1138,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -28,7 +28,7 @@ PHL,Filipinas,desemprego,Desemprego,2.235,2025,medido,Banco Mundial WDI (SL.UEM.
 PHL,Filipinas,informalidade,Emprego precário (por conta própria ou familiar),33.6221,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 PHL,Filipinas,neet,Jovens sem estudar nem trabalhar,16.459,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 PHL,Filipinas,informalidade_oit,Emprego informal (sem contrato nem proteção social),33.6221,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-PHL,Filipinas,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.393,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+PHL,Filipinas,gini,Desigualdade de rendimentos,0.393,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 PHL,Filipinas,pobreza_monetaria,Pobreza extrema,5.3,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 PHL,Filipinas,mortalidade_infantil,Mortalidade infantil,21.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 PHL,Filipinas,oop_saude,Saúde paga do próprio bolso,44.3601,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

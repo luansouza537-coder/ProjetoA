@@ -5,9 +5,9 @@ YEM,Iémen,fbkf,Investimento,6.1767,2018,medido,Banco Mundial WDI (NE.GDI.FTOT.Z
 YEM,Iémen,producao_industrial,Crescimento da indústria,-1.1171,2018,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 YEM,Iémen,emprego_agricultura,Emprego na agricultura,31.6169,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 YEM,Iémen,inflacao_ipc,Inflação,20.2,2025,medido,FMI WEO (PCPIPCH),
-YEM,Iémen,juros_reais,Juros reais,11.7888,2013,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+YEM,Iémen,juros_reais,"Juros, descontada a inflação",11.7888,2013,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 YEM,Iémen,credito_privado,Crédito a famílias e empresas,5.6367,2013,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-YEM,Iémen,credit_gap,Crédito acima da tendência (credit gap),-0.9523,2013,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+YEM,Iémen,credit_gap,Crédito acima do ritmo habitual,-0.9523,2013,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 YEM,Iémen,saldo_fiscal,Saldo do orçamento antes de juros,0.8951,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 YEM,Iémen,receita,Receita do Estado,13.4205,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 YEM,Iémen,juros_receita,Juros da dívida pública,35.7819,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -23,7 +23,7 @@ YEM,Iémen,desemprego,Desemprego,17.322,2025,medido,Banco Mundial WDI (SL.UEM.TO
 YEM,Iémen,informalidade,Emprego precário (por conta própria ou familiar),45.5904,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 YEM,Iémen,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
 YEM,Iémen,informalidade_oit,Emprego informal (sem contrato nem proteção social),45.5904,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-YEM,Iémen,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+YEM,Iémen,gini,Desigualdade de rendimentos,0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
 YEM,Iémen,pobreza_monetaria,Pobreza extrema,38.6,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
 YEM,Iémen,mortalidade_infantil,Mortalidade infantil,33.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 YEM,Iémen,oop_saude,Saúde paga do próprio bolso,69.1257,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -6,11 +6,11 @@ PNG,Papua-Nova Guiné,producao_industrial,Crescimento da indústria,3.6559,2024,
 PNG,Papua-Nova Guiné,emprego_agricultura,Emprego na agricultura,36.8625,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 PNG,Papua-Nova Guiné,va_manufatura,Peso da indústria transformadora,1.6473,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 PNG,Papua-Nova Guiné,inflacao_ipc,Inflação,4.4,2025,medido,FMI WEO (PCPIPCH),
-PNG,Papua-Nova Guiné,reer_desvio,Desvio da taxa de câmbio real face à média,7.1763,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-PNG,Papua-Nova Guiné,juros_reais,Juros reais,4.859,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+PNG,Papua-Nova Guiné,reer_desvio,Moeda cara ou barata face ao habitual,7.1763,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+PNG,Papua-Nova Guiné,juros_reais,"Juros, descontada a inflação",4.859,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 PNG,Papua-Nova Guiné,credito_privado,Crédito a famílias e empresas,15.7359,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 PNG,Papua-Nova Guiné,npl,Crédito malparado,5.4189,2023,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-PNG,Papua-Nova Guiné,credit_gap,Crédito acima da tendência (credit gap),-1.7745,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+PNG,Papua-Nova Guiné,credit_gap,Crédito acima do ritmo habitual,-1.7745,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 PNG,Papua-Nova Guiné,capital_bancario,capital_bancario,12.3412,2023,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 PNG,Papua-Nova Guiné,saldo_fiscal,Saldo do orçamento antes de juros,0.3585,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 PNG,Papua-Nova Guiné,receita,Receita do Estado,17.0235,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ PNG,Papua-Nova Guiné,desemprego,Desemprego,2.571,2025,medido,Banco Mundial WDI 
 PNG,Papua-Nova Guiné,informalidade,Emprego precário (por conta própria ou familiar),71.1551,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 PNG,Papua-Nova Guiné,neet,Jovens sem estudar nem trabalhar,27.69,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 PNG,Papua-Nova Guiné,informalidade_oit,Emprego informal (sem contrato nem proteção social),71.1551,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-PNG,Papua-Nova Guiné,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2009)
+PNG,Papua-Nova Guiné,gini,Desigualdade de rendimentos,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2009)
 PNG,Papua-Nova Guiné,pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2009)
 PNG,Papua-Nova Guiné,mortalidade_infantil,Mortalidade infantil,31.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 PNG,Papua-Nova Guiné,oop_saude,Saúde paga do próprio bolso,8.5541,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

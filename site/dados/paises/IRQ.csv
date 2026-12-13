@@ -6,10 +6,10 @@ IRQ,Iraque,producao_industrial,Crescimento da indústria,-6.4789,2025,substituto
 IRQ,Iraque,emprego_agricultura,Emprego na agricultura,8.1687,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 IRQ,Iraque,va_manufatura,Peso da indústria transformadora,3.9965,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 IRQ,Iraque,inflacao_ipc,Inflação,0.3,2025,medido,FMI WEO (PCPIPCH),
-IRQ,Iraque,juros_reais,Juros reais,57.6259,2015,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+IRQ,Iraque,juros_reais,"Juros, descontada a inflação",57.6259,2015,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 IRQ,Iraque,credito_privado,Crédito a famílias e empresas,13.9914,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 IRQ,Iraque,npl,Crédito malparado,16.5398,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-IRQ,Iraque,credit_gap,Crédito acima da tendência (credit gap),0.7378,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+IRQ,Iraque,credit_gap,Crédito acima do ritmo habitual,0.7378,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 IRQ,Iraque,capital_bancario,capital_bancario,13.8615,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 IRQ,Iraque,saldo_fiscal,Saldo do orçamento antes de juros,-5.7162,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 IRQ,Iraque,receita,Receita do Estado,36.3247,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ IRQ,Iraque,desemprego,Desemprego,15.485,2025,medido,Banco Mundial WDI (SL.UEM.TO
 IRQ,Iraque,informalidade,Emprego precário (por conta própria ou familiar),27.1406,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 IRQ,Iraque,neet,Jovens sem estudar nem trabalhar,36.932,2021,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 IRQ,Iraque,informalidade_oit,Emprego informal (sem contrato nem proteção social),27.1406,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-IRQ,Iraque,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.298,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+IRQ,Iraque,gini,Desigualdade de rendimentos,0.298,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 IRQ,Iraque,pobreza_monetaria,Pobreza extrema,0.5,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 IRQ,Iraque,mortalidade_infantil,Mortalidade infantil,20.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 IRQ,Iraque,oop_saude,Saúde paga do próprio bolso,53.9824,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

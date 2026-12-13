@@ -6,11 +6,11 @@ MEX,México,producao_industrial,Crescimento da indústria,-1.2654,2025,substitut
 MEX,México,emprego_agricultura,Emprego na agricultura,11.4004,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 MEX,México,va_manufatura,Peso da indústria transformadora,19.9757,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 MEX,México,inflacao_ipc,Inflação,3.8,2025,medido,FMI WEO (PCPIPCH),
-MEX,México,reer_desvio,Desvio da taxa de câmbio real face à média,11.4714,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-MEX,México,juros_reais,Juros reais,3.971,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MEX,México,reer_desvio,Moeda cara ou barata face ao habitual,11.4714,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+MEX,México,juros_reais,"Juros, descontada a inflação",3.971,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 MEX,México,credito_privado,Crédito a famílias e empresas,35.5021,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 MEX,México,npl,Crédito malparado,2.1706,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-MEX,México,credit_gap,Crédito acima da tendência (credit gap),-2.0954,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MEX,México,credit_gap,Crédito acima do ritmo habitual,-2.0954,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 MEX,México,capital_bancario,capital_bancario,10.4993,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 MEX,México,saldo_fiscal,Saldo do orçamento antes de juros,1.2422,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 MEX,México,receita,Receita do Estado,24.9787,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -28,7 +28,7 @@ MEX,México,desemprego,Desemprego,2.673,2025,medido,Banco Mundial WDI (SL.UEM.TO
 MEX,México,informalidade,Emprego precário (por conta própria ou familiar),25.31,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MEX,México,neet,Jovens sem estudar nem trabalhar,16.175,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MEX,México,informalidade_oit,Emprego informal (sem contrato nem proteção social),56.878,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MEX,México,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.426,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+MEX,México,gini,Desigualdade de rendimentos,0.426,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 MEX,México,pobreza_monetaria,Pobreza extrema,1.6,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 MEX,México,mortalidade_infantil,Mortalidade infantil,12.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MEX,México,oop_saude,Saúde paga do próprio bolso,41.2357,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

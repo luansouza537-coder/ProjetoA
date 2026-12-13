@@ -6,11 +6,11 @@ PRY,Paraguai,producao_industrial,Crescimento da indústria,6.8561,2025,substitut
 PRY,Paraguai,emprego_agricultura,Emprego na agricultura,15.9654,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 PRY,Paraguai,va_manufatura,Peso da indústria transformadora,19.4274,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 PRY,Paraguai,inflacao_ipc,Inflação,4.0,2025,medido,FMI WEO (PCPIPCH),
-PRY,Paraguai,reer_desvio,Desvio da taxa de câmbio real face à média,0.6298,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-PRY,Paraguai,juros_reais,Juros reais,3.7583,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+PRY,Paraguai,reer_desvio,Moeda cara ou barata face ao habitual,0.6298,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+PRY,Paraguai,juros_reais,"Juros, descontada a inflação",3.7583,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 PRY,Paraguai,credito_privado,Crédito a famílias e empresas,55.7026,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 PRY,Paraguai,npl,Crédito malparado,2.2166,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-PRY,Paraguai,credit_gap,Crédito acima da tendência (credit gap),-0.7795,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+PRY,Paraguai,credit_gap,Crédito acima do ritmo habitual,-0.7795,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 PRY,Paraguai,capital_bancario,capital_bancario,9.0577,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 PRY,Paraguai,saldo_fiscal,Saldo do orçamento antes de juros,0.2183,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 PRY,Paraguai,receita,Receita do Estado,18.1047,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -28,7 +28,7 @@ PRY,Paraguai,desemprego,Desemprego,4.803,2025,medido,Banco Mundial WDI (SL.UEM.T
 PRY,Paraguai,informalidade,Emprego precário (por conta própria ou familiar),36.0858,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 PRY,Paraguai,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 PRY,Paraguai,informalidade_oit,Emprego informal (sem contrato nem proteção social),64.499,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-PRY,Paraguai,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.442,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+PRY,Paraguai,gini,Desigualdade de rendimentos,0.442,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 PRY,Paraguai,pobreza_monetaria,Pobreza extrema,2.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 PRY,Paraguai,mortalidade_infantil,Mortalidade infantil,14.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 PRY,Paraguai,oop_saude,Saúde paga do próprio bolso,36.3229,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

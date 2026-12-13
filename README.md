@@ -30,7 +30,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `dados/correcoes.yaml` | Correções manuais aos dados das fontes (anular, substituir ou assinalar), com o motivo |
 | `dados/validacao_revista.yaml` | Anomalias da validação automática já revistas à mão |
 | `pipeline/validacao.yaml` | Regras da validação automática (limites, quebras de série, cruzamento de fontes) |
-| `tests/` | 125 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas «O que mudou», margem, CSV, países âncora sintéticos) |
+| `tests/` | 126 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas «O que mudou», margem, CSV, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
 
 ## Instalação

@@ -6,11 +6,11 @@ HRV,Croácia,producao_industrial,Crescimento da indústria,4.3246,2025,substitut
 HRV,Croácia,emprego_agricultura,Emprego na agricultura,4.3277,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 HRV,Croácia,va_manufatura,Peso da indústria transformadora,10.1436,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 HRV,Croácia,inflacao_ipc,Inflação,4.4,2025,medido,FMI WEO (PCPIPCH),
-HRV,Croácia,reer_desvio,Desvio da taxa de câmbio real face à média,5.3392,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-HRV,Croácia,juros_reais,Juros reais,8.4393,2014,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+HRV,Croácia,reer_desvio,Moeda cara ou barata face ao habitual,5.3392,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+HRV,Croácia,juros_reais,"Juros, descontada a inflação",8.4393,2014,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 HRV,Croácia,credito_privado,Crédito a famílias e empresas,46.8611,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 HRV,Croácia,npl,Crédito malparado,2.7975,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-HRV,Croácia,credit_gap,Crédito acima da tendência (credit gap),-8.2775,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+HRV,Croácia,credit_gap,Crédito acima do ritmo habitual,-8.2775,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 HRV,Croácia,capital_bancario,capital_bancario,8.6372,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 HRV,Croácia,saldo_fiscal,Saldo do orçamento antes de juros,-1.9718,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 HRV,Croácia,receita,Receita do Estado,47.0544,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ HRV,Croácia,desemprego,Desemprego,5.002,2025,medido,Banco Mundial WDI (SL.UEM.T
 HRV,Croácia,informalidade,Emprego precário (por conta própria ou familiar),6.346,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 HRV,Croácia,neet,Jovens sem estudar nem trabalhar,8.971,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 HRV,Croácia,informalidade_oit,Emprego informal (sem contrato nem proteção social),14.816,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-HRV,Croácia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.301,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+HRV,Croácia,gini,Desigualdade de rendimentos,0.301,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 HRV,Croácia,pobreza_monetaria,Pobreza extrema,0.3,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 HRV,Croácia,mortalidade_infantil,Mortalidade infantil,4.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 HRV,Croácia,oop_saude,Saúde paga do próprio bolso,9.3774,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

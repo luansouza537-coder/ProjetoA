@@ -6,10 +6,10 @@ CAF,República Centro-Africana,producao_industrial,Crescimento da indústria,10.
 CAF,República Centro-Africana,emprego_agricultura,Emprego na agricultura,66.0601,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 CAF,República Centro-Africana,va_manufatura,Peso da indústria transformadora,17.9512,2023,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 CAF,República Centro-Africana,inflacao_ipc,Inflação,1.0,2025,medido,FMI WEO (PCPIPCH),
-CAF,República Centro-Africana,reer_desvio,Desvio da taxa de câmbio real face à média,3.4777,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+CAF,República Centro-Africana,reer_desvio,Moeda cara ou barata face ao habitual,3.4777,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
 CAF,República Centro-Africana,credito_privado,Crédito a famílias e empresas,13.0386,2022,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 CAF,República Centro-Africana,npl,Crédito malparado,16.2214,2023,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-CAF,República Centro-Africana,credit_gap,Crédito acima da tendência (credit gap),-0.2136,2022,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+CAF,República Centro-Africana,credit_gap,Crédito acima do ritmo habitual,-0.2136,2022,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 CAF,República Centro-Africana,capital_bancario,capital_bancario,11.1229,2023,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 CAF,República Centro-Africana,saldo_fiscal,Saldo do orçamento antes de juros,-3.073,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 CAF,República Centro-Africana,receita,Receita do Estado,10.7235,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -22,7 +22,7 @@ CAF,República Centro-Africana,servico_divida,Pagamento da dívida externa,13.16
 CAF,República Centro-Africana,desemprego,Desemprego,6.251,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 CAF,República Centro-Africana,informalidade,Emprego precário (por conta própria ou familiar),79.4222,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 CAF,República Centro-Africana,informalidade_oit,Emprego informal (sem contrato nem proteção social),79.4222,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-CAF,República Centro-Africana,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.43,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+CAF,República Centro-Africana,gini,Desigualdade de rendimentos,0.43,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 CAF,República Centro-Africana,pobreza_monetaria,Pobreza extrema,71.6,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 CAF,República Centro-Africana,mortalidade_infantil,Mortalidade infantil,58.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 CAF,República Centro-Africana,oop_saude,Saúde paga do próprio bolso,45.023,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

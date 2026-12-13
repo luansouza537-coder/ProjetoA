@@ -5,9 +5,9 @@ LBR,Libéria,producao_industrial,Crescimento da indústria,10.7699,2025,substitu
 LBR,Libéria,emprego_agricultura,Emprego na agricultura,41.1209,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 LBR,Libéria,va_manufatura,Peso da indústria transformadora,2.277,2011,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 LBR,Libéria,inflacao_ipc,Inflação,8.3,2025,medido,FMI WEO (PCPIPCH),
-LBR,Libéria,juros_reais,Juros reais,8.1073,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+LBR,Libéria,juros_reais,"Juros, descontada a inflação",8.1073,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 LBR,Libéria,credito_privado,Crédito a famílias e empresas,17.2121,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-LBR,Libéria,credit_gap,Crédito acima da tendência (credit gap),-0.4213,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+LBR,Libéria,credit_gap,Crédito acima do ritmo habitual,-0.4213,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 LBR,Libéria,saldo_fiscal,Saldo do orçamento antes de juros,-0.4298,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 LBR,Libéria,receita,Receita do Estado,20.8629,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 LBR,Libéria,juros_receita,Juros da dívida pública,8.0219,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -22,7 +22,7 @@ LBR,Libéria,desemprego,Desemprego,2.884,2025,medido,Banco Mundial WDI (SL.UEM.T
 LBR,Libéria,informalidade,Emprego precário (por conta própria ou familiar),76.8506,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LBR,Libéria,neet,Jovens sem estudar nem trabalhar,46.529,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 LBR,Libéria,informalidade_oit,Emprego informal (sem contrato nem proteção social),76.8506,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-LBR,Libéria,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+LBR,Libéria,gini,Desigualdade de rendimentos,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 LBR,Libéria,pobreza_monetaria,Pobreza extrema,85.3,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 LBR,Libéria,mortalidade_infantil,Mortalidade infantil,63.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LBR,Libéria,oop_saude,Saúde paga do próprio bolso,63.2389,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -327,7 +327,8 @@ table.classes-tab td:first-child, table.classes-tab td.num { white-space: nowrap
 .indicadores li { display: grid; grid-template-columns: 1fr auto; gap: 2px var(--e-12); padding: var(--e-8) 0; border-top: 1px solid var(--fio); font-size: var(--t-pequeno); }
 .ind-nome { color: var(--texto-2); }
 .ind-valor { grid-column: 1; font-weight: 700; color: var(--texto-forte); }
-.indicadores .tag { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+.indicadores .tag { grid-column: 2; grid-row: 1 / span 3; align-self: center; }
+.ind-leigo { grid-column: 1; color: var(--texto-2); }
 .hist { width: 100%; max-width: 760px; height: auto; display: block; }
 .hist .g { stroke: var(--fio); stroke-width: 1; }
 .hist .gl, .hist .ax { fill: var(--texto-2); font-size: 10px; font-family: var(--fonte-mono); }
@@ -451,7 +452,7 @@ h3.sub { font-size: var(--t-sub); margin: var(--e-32) 0 var(--e-4); }
 }
 
 /* documento técnico: tabela de indicadores em blocos no telemóvel */
-.tecnico-tab .linha-grupo th { padding-top: var(--e-16); color: var(--texto-forte); font: var(--peso-forte) var(--t-pequeno)/1.25 var(--fonte); text-transform: none; letter-spacing: var(--tr-pequeno); }
+.linha-grupo th { padding-top: var(--e-16); color: var(--texto-forte); font: 700 var(--t-pequeno)/1.25 var(--fonte); text-transform: none; letter-spacing: -0.02em; }
 @media (max-width: 720px) {
   .tecnico-tab thead { display: none; }
   .tecnico-tab, .tecnico-tab tbody, .tecnico-tab tr, .tecnico-tab td, .tecnico-tab th { display: block; width: auto; }
@@ -460,3 +461,11 @@ h3.sub { font-size: var(--t-sub); margin: var(--e-32) 0 var(--e-4); }
   .tecnico-tab td.num { text-align: left; }
   .opc { display: none; }
 }
+
+/* duas leituras da nota (ficha) */
+.leituras { margin: var(--e-32) 0; }
+.leituras-par { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e-16); margin: var(--e-16) 0; }
+.leituras-par > div { background: var(--sup-2); border: 1px solid var(--fio); border-radius: var(--raio); padding: var(--e-24); }
+.leitura-n { margin: var(--e-16) 0 var(--e-8); }
+.outros td.num { white-space: nowrap; }
+@media (max-width: 720px) { .leituras-par { grid-template-columns: 1fr; } }

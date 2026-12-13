@@ -6,9 +6,9 @@ SUR,Suriname,producao_industrial,Crescimento da indústria,2.2812,2024,substitut
 SUR,Suriname,emprego_agricultura,Emprego na agricultura,6.9752,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 SUR,Suriname,va_manufatura,Peso da indústria transformadora,19.8289,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 SUR,Suriname,inflacao_ipc,Inflação,9.2,2025,medido,FMI WEO (PCPIPCH),
-SUR,Suriname,juros_reais,Juros reais,1.334,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+SUR,Suriname,juros_reais,"Juros, descontada a inflação",1.334,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 SUR,Suriname,credito_privado,Crédito a famílias e empresas,20.2666,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-SUR,Suriname,credit_gap,Crédito acima da tendência (credit gap),-1.5459,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SUR,Suriname,credit_gap,Crédito acima do ritmo habitual,-1.5459,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SUR,Suriname,saldo_fiscal,Saldo do orçamento antes de juros,-4.5563,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 SUR,Suriname,receita,Receita do Estado,29.4053,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 SUR,Suriname,juros_receita,Juros da dívida pública,12.899,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -25,7 +25,7 @@ SUR,Suriname,desemprego,Desemprego,7.834,2025,medido,Banco Mundial WDI (SL.UEM.T
 SUR,Suriname,informalidade,Emprego precário (por conta própria ou familiar),18.3763,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SUR,Suriname,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 SUR,Suriname,informalidade_oit,Emprego informal (sem contrato nem proteção social),18.3763,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-SUR,Suriname,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.392,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+SUR,Suriname,gini,Desigualdade de rendimentos,0.392,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 SUR,Suriname,pobreza_monetaria,Pobreza extrema,2.2,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
 SUR,Suriname,mortalidade_infantil,Mortalidade infantil,14.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SUR,Suriname,oop_saude,Saúde paga do próprio bolso,19.7167,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

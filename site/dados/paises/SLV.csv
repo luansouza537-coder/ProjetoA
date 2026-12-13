@@ -8,7 +8,7 @@ SLV,Salvador,va_manufatura,Peso da indústria transformadora,12.6737,2025,medido
 SLV,Salvador,inflacao_ipc,Inflação,0.3,2025,medido,FMI WEO (PCPIPCH),
 SLV,Salvador,credito_privado,Crédito a famílias e empresas,64.3701,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 SLV,Salvador,npl,Crédito malparado,1.7098,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-SLV,Salvador,credit_gap,Crédito acima da tendência (credit gap),-0.0949,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SLV,Salvador,credit_gap,Crédito acima do ritmo habitual,-0.0949,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SLV,Salvador,capital_bancario,capital_bancario,8.3811,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 SLV,Salvador,saldo_fiscal,Saldo do orçamento antes de juros,1.9223,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 SLV,Salvador,receita,Receita do Estado,27.8303,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ SLV,Salvador,desemprego,Desemprego,3.303,2025,medido,Banco Mundial WDI (SL.UEM.T
 SLV,Salvador,informalidade,Emprego precário (por conta própria ou familiar),30.8231,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SLV,Salvador,neet,Jovens sem estudar nem trabalhar,19.093,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 SLV,Salvador,informalidade_oit,Emprego informal (sem contrato nem proteção social),63.626,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-SLV,Salvador,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.398,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+SLV,Salvador,gini,Desigualdade de rendimentos,0.398,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 SLV,Salvador,pobreza_monetaria,Pobreza extrema,4.6,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 SLV,Salvador,mortalidade_infantil,Mortalidade infantil,8.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SLV,Salvador,oop_saude,Saúde paga do próprio bolso,32.4944,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

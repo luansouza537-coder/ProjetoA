@@ -59,7 +59,7 @@ TKM,Turquemenistão,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) v
 TKM,Turquemenistão,tfr,Filhos por mulher,2.661,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 TKM,Turquemenistão,dependencia_idosos,População com 65 ou mais anos,4.8078,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 TKM,Turquemenistão,saldo_migratorio,Saldo migratório,0.1741,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-TKM,Turquemenistão,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.274,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+TKM,Turquemenistão,gini,Desigualdade de rendimentos,0.274,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 TKM,Turquemenistão,pobreza_monetaria,Pobreza extrema,0.3,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 TKM,Turquemenistão,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 TKM,Turquemenistão,populacao,População (milhões de habitantes),7.6188,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),

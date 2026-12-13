@@ -6,7 +6,7 @@ SOM,Somália,emprego_agricultura,Emprego na agricultura,30.0286,2025,medido,Banc
 SOM,Somália,inflacao_ipc,Inflação,3.7,2025,medido,FMI WEO (PCPIPCH),
 SOM,Somália,credito_privado,Crédito a famílias e empresas,5.431,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 SOM,Somália,npl,Crédito malparado,2.6451,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-SOM,Somália,credit_gap,Crédito acima da tendência (credit gap),3.1256,1989,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SOM,Somália,credit_gap,Crédito acima do ritmo habitual,3.1256,1989,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SOM,Somália,capital_bancario,capital_bancario,11.7592,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 SOM,Somália,receita,Receita do Estado,7.037,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 SOM,Somália,juros_receita,Juros da dívida pública,0.6381,2024,substituto (indicador parecido),Banco Mundial WDI (GC.XPN.INTP.RV.ZS),"Juros pagos pelo governo central em % da receita (Banco Mundial), por falta do dado do FMI para as administrações públicas"
@@ -59,7 +59,7 @@ SOM,Somália,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our 
 SOM,Somália,tfr,Filhos por mulher,6.013,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 SOM,Somália,dependencia_idosos,População com 65 ou mais anos,2.6175,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 SOM,Somália,saldo_migratorio,Saldo migratório,0.0614,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-SOM,Somália,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+SOM,Somália,gini,Desigualdade de rendimentos,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SOM,Somália,pobreza_monetaria,Pobreza extrema,85.3,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SOM,Somália,populacao,População (milhões de habitantes),19.6547,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 SOM,Somália,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),12.9952,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

@@ -6,11 +6,11 @@ GMB,Gâmbia,producao_industrial,Crescimento da indústria,6.0,2025,substituto (i
 GMB,Gâmbia,emprego_agricultura,Emprego na agricultura,27.5541,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 GMB,Gâmbia,va_manufatura,Peso da indústria transformadora,1.4543,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 GMB,Gâmbia,inflacao_ipc,Inflação,7.9,2025,medido,FMI WEO (PCPIPCH),
-GMB,Gâmbia,reer_desvio,Desvio da taxa de câmbio real face à média,9.247,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-GMB,Gâmbia,juros_reais,Juros reais,13.0799,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+GMB,Gâmbia,reer_desvio,Moeda cara ou barata face ao habitual,9.247,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+GMB,Gâmbia,juros_reais,"Juros, descontada a inflação",13.0799,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 GMB,Gâmbia,credito_privado,Crédito a famílias e empresas,9.404,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 GMB,Gâmbia,npl,Crédito malparado,4.5577,2022,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-GMB,Gâmbia,credit_gap,Crédito acima da tendência (credit gap),0.4378,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GMB,Gâmbia,credit_gap,Crédito acima do ritmo habitual,0.4378,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 GMB,Gâmbia,capital_bancario,capital_bancario,12.1461,2022,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 GMB,Gâmbia,saldo_fiscal,Saldo do orçamento antes de juros,-1.6335,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 GMB,Gâmbia,receita,Receita do Estado,22.8502,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ GMB,Gâmbia,desemprego,Desemprego,6.521,2025,medido,Banco Mundial WDI (SL.UEM.TO
 GMB,Gâmbia,informalidade,Emprego precário (por conta própria ou familiar),63.5087,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 GMB,Gâmbia,neet,Jovens sem estudar nem trabalhar,36.465,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 GMB,Gâmbia,informalidade_oit,Emprego informal (sem contrato nem proteção social),84.055,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-GMB,Gâmbia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.388,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+GMB,Gâmbia,gini,Desigualdade de rendimentos,0.388,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 GMB,Gâmbia,pobreza_monetaria,Pobreza extrema,22.0,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
 GMB,Gâmbia,mortalidade_infantil,Mortalidade infantil,32.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GMB,Gâmbia,oop_saude,Saúde paga do próprio bolso,33.7827,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

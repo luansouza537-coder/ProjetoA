@@ -6,11 +6,11 @@ AUS,Austrália,producao_industrial,Crescimento da indústria,-0.5843,2025,substi
 AUS,Austrália,emprego_agricultura,Emprego na agricultura,2.1761,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 AUS,Austrália,va_manufatura,Peso da indústria transformadora,5.3171,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 AUS,Austrália,inflacao_ipc,Inflação,2.8,2025,medido,FMI WEO (PCPIPCH),
-AUS,Austrália,reer_desvio,Desvio da taxa de câmbio real face à média,0.0896,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-AUS,Austrália,juros_reais,Juros reais,1.5698,2019,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+AUS,Austrália,reer_desvio,Moeda cara ou barata face ao habitual,0.0896,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+AUS,Austrália,juros_reais,"Juros, descontada a inflação",1.5698,2019,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 AUS,Austrália,credito_privado,Crédito a famílias e empresas,133.7926,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 AUS,Austrália,npl,Crédito malparado,1.0018,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-AUS,Austrália,credit_gap,Crédito acima da tendência (credit gap),-7.3277,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+AUS,Austrália,credit_gap,Crédito acima do ritmo habitual,-7.3277,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 AUS,Austrália,capital_bancario,capital_bancario,5.5709,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 AUS,Austrália,saldo_fiscal,Saldo do orçamento antes de juros,-1.9385,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 AUS,Austrália,receita,Receita do Estado,36.6737,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ AUS,Austrália,desemprego,Desemprego,4.09,2025,medido,Banco Mundial WDI (SL.UEM.
 AUS,Austrália,informalidade,Emprego precário (por conta própria ou familiar),9.1249,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 AUS,Austrália,neet,Jovens sem estudar nem trabalhar,8.397,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 AUS,Austrália,informalidade_oit,Emprego informal (sem contrato nem proteção social),9.1249,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-AUS,Austrália,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.338,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+AUS,Austrália,gini,Desigualdade de rendimentos,0.338,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 AUS,Austrália,pobreza_monetaria,Pobreza extrema,0.9,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
 AUS,Austrália,mortalidade_infantil,Mortalidade infantil,3.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 AUS,Austrália,oop_saude,Saúde paga do próprio bolso,15.849,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

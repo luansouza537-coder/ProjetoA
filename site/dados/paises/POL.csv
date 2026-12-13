@@ -6,10 +6,10 @@ POL,Polónia,producao_industrial,Crescimento da indústria,2.7392,2025,substitut
 POL,Polónia,emprego_agricultura,Emprego na agricultura,6.2226,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 POL,Polónia,va_manufatura,Peso da indústria transformadora,15.0457,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 POL,Polónia,inflacao_ipc,Inflação,3.6,2025,medido,FMI WEO (PCPIPCH),
-POL,Polónia,reer_desvio,Desvio da taxa de câmbio real face à média,22.5624,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+POL,Polónia,reer_desvio,Moeda cara ou barata face ao habitual,22.5624,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
 POL,Polónia,credito_privado,Crédito a famílias e empresas,33.5858,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 POL,Polónia,npl,Crédito malparado,1.591,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-POL,Polónia,credit_gap,Crédito acima da tendência (credit gap),-13.519,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+POL,Polónia,credit_gap,Crédito acima do ritmo habitual,-13.519,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 POL,Polónia,capital_bancario,capital_bancario,6.1242,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 POL,Polónia,saldo_fiscal,Saldo do orçamento antes de juros,-4.7497,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 POL,Polónia,receita,Receita do Estado,43.5999,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -25,7 +25,7 @@ POL,Polónia,desemprego,Desemprego,2.976,2025,medido,Banco Mundial WDI (SL.UEM.T
 POL,Polónia,informalidade,Emprego precário (por conta própria ou familiar),14.9788,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 POL,Polónia,neet,Jovens sem estudar nem trabalhar,10.088,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 POL,Polónia,informalidade_oit,Emprego informal (sem contrato nem proteção social),14.351,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-POL,Polónia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.285,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+POL,Polónia,gini,Desigualdade de rendimentos,0.285,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 POL,Polónia,pobreza_monetaria,Pobreza extrema,0.2,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 POL,Polónia,mortalidade_infantil,Mortalidade infantil,3.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 POL,Polónia,oop_saude,Saúde paga do próprio bolso,16.2053,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -6,10 +6,10 @@ SVK,Eslováquia,producao_industrial,Crescimento da indústria,0.9411,2025,substi
 SVK,Eslováquia,emprego_agricultura,Emprego na agricultura,2.163,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 SVK,Eslováquia,va_manufatura,Peso da indústria transformadora,16.1944,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 SVK,Eslováquia,inflacao_ipc,Inflação,4.2,2025,medido,FMI WEO (PCPIPCH),
-SVK,Eslováquia,reer_desvio,Desvio da taxa de câmbio real face à média,12.4316,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+SVK,Eslováquia,reer_desvio,Moeda cara ou barata face ao habitual,12.4316,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
 SVK,Eslováquia,credito_privado,Crédito a famílias e empresas,59.6509,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 SVK,Eslováquia,npl,Crédito malparado,1.9503,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-SVK,Eslováquia,credit_gap,Crédito acima da tendência (credit gap),-5.5958,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SVK,Eslováquia,credit_gap,Crédito acima do ritmo habitual,-5.5958,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SVK,Eslováquia,capital_bancario,capital_bancario,7.4594,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 SVK,Eslováquia,saldo_fiscal,Saldo do orçamento antes de juros,-3.3404,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 SVK,Eslováquia,receita,Receita do Estado,43.4949,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -25,7 +25,7 @@ SVK,Eslováquia,desemprego,Desemprego,5.359,2025,medido,Banco Mundial WDI (SL.UE
 SVK,Eslováquia,informalidade,Emprego precário (por conta própria ou familiar),11.7598,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SVK,Eslováquia,neet,Jovens sem estudar nem trabalhar,8.017,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 SVK,Eslováquia,informalidade_oit,Emprego informal (sem contrato nem proteção social),6.247,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-SVK,Eslováquia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.238,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+SVK,Eslováquia,gini,Desigualdade de rendimentos,0.238,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 SVK,Eslováquia,pobreza_monetaria,Pobreza extrema,0.5,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 SVK,Eslováquia,mortalidade_infantil,Mortalidade infantil,5.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SVK,Eslováquia,oop_saude,Saúde paga do próprio bolso,20.1531,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

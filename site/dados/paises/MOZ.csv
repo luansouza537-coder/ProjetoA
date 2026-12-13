@@ -5,10 +5,10 @@ MOZ,Moçambique,producao_industrial,Crescimento da indústria,-0.6399,2025,subst
 MOZ,Moçambique,emprego_agricultura,Emprego na agricultura,73.0061,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 MOZ,Moçambique,va_manufatura,Peso da indústria transformadora,6.1891,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 MOZ,Moçambique,inflacao_ipc,Inflação,4.4,2025,medido,FMI WEO (PCPIPCH),
-MOZ,Moçambique,juros_reais,Juros reais,18.7492,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MOZ,Moçambique,juros_reais,"Juros, descontada a inflação",18.7492,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 MOZ,Moçambique,credito_privado,Crédito a famílias e empresas,18.2535,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 MOZ,Moçambique,npl,Crédito malparado,7.4713,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-MOZ,Moçambique,credit_gap,Crédito acima da tendência (credit gap),-4.8435,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MOZ,Moçambique,credit_gap,Crédito acima do ritmo habitual,-4.8435,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 MOZ,Moçambique,capital_bancario,capital_bancario,12.8836,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 MOZ,Moçambique,saldo_fiscal,Saldo do orçamento antes de juros,-0.476,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 MOZ,Moçambique,receita,Receita do Estado,25.744,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ MOZ,Moçambique,desemprego,Desemprego,6.628,2025,medido,Banco Mundial WDI (SL.UE
 MOZ,Moçambique,informalidade,Emprego precário (por conta própria ou familiar),83.6849,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MOZ,Moçambique,neet,Jovens sem estudar nem trabalhar,19.239,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MOZ,Moçambique,informalidade_oit,Emprego informal (sem contrato nem proteção social),83.6849,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-MOZ,Moçambique,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.496,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+MOZ,Moçambique,gini,Desigualdade de rendimentos,0.496,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 MOZ,Moçambique,pobreza_monetaria,Pobreza extrema,81.4,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
 MOZ,Moçambique,mortalidade_infantil,Mortalidade infantil,43.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MOZ,Moçambique,oop_saude,Saúde paga do próprio bolso,10.3707,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

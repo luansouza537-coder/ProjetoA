@@ -6,10 +6,10 @@ SAU,Arábia Saudita,producao_industrial,Crescimento da indústria,3.0319,2025,su
 SAU,Arábia Saudita,emprego_agricultura,Emprego na agricultura,2.4987,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 SAU,Arábia Saudita,va_manufatura,Peso da indústria transformadora,15.8167,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 SAU,Arábia Saudita,inflacao_ipc,Inflação,2.0,2025,medido,FMI WEO (PCPIPCH),
-SAU,Arábia Saudita,reer_desvio,Desvio da taxa de câmbio real face à média,2.8195,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+SAU,Arábia Saudita,reer_desvio,Moeda cara ou barata face ao habitual,2.8195,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
 SAU,Arábia Saudita,credito_privado,Crédito a famílias e empresas,50.1376,2017,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 SAU,Arábia Saudita,npl,Crédito malparado,1.0378,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-SAU,Arábia Saudita,credit_gap,Crédito acima da tendência (credit gap),0.9673,2017,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SAU,Arábia Saudita,credit_gap,Crédito acima do ritmo habitual,0.9673,2017,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SAU,Arábia Saudita,capital_bancario,capital_bancario,13.8606,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 SAU,Arábia Saudita,saldo_fiscal,Saldo do orçamento antes de juros,-5.58,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 SAU,Arábia Saudita,receita,Receita do Estado,23.2727,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -71,7 +71,7 @@ SAU,Arábia Saudita,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) v
 SAU,Arábia Saudita,tfr,Filhos por mulher,2.308,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 SAU,Arábia Saudita,dependencia_idosos,População com 65 ou mais anos,3.0568,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 SAU,Arábia Saudita,saldo_migratorio,Saldo migratório,0.3238,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-SAU,Arábia Saudita,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+SAU,Arábia Saudita,gini,Desigualdade de rendimentos,0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SAU,Arábia Saudita,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SAU,Arábia Saudita,populacao,População (milhões de habitantes),36.9736,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 SAU,Arábia Saudita,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1276.9429,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

@@ -6,11 +6,11 @@ WSM,Samoa,producao_industrial,Crescimento da indústria,6.068,2025,substituto (i
 WSM,Samoa,emprego_agricultura,Emprego na agricultura,26.8774,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 WSM,Samoa,va_manufatura,Peso da indústria transformadora,4.9248,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 WSM,Samoa,inflacao_ipc,Inflação,1.8,2025,medido,FMI WEO (PCPIPCH),
-WSM,Samoa,reer_desvio,Desvio da taxa de câmbio real face à média,7.7987,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-WSM,Samoa,juros_reais,Juros reais,2.0879,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+WSM,Samoa,reer_desvio,Moeda cara ou barata face ao habitual,7.7987,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+WSM,Samoa,juros_reais,"Juros, descontada a inflação",2.0879,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 WSM,Samoa,credito_privado,Crédito a famílias e empresas,65.4823,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 WSM,Samoa,npl,Crédito malparado,4.2023,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-WSM,Samoa,credit_gap,Crédito acima da tendência (credit gap),-19.9501,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+WSM,Samoa,credit_gap,Crédito acima do ritmo habitual,-19.9501,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 WSM,Samoa,capital_bancario,capital_bancario,9.8075,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 WSM,Samoa,receita,Receita do Estado,31.0773,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 WSM,Samoa,juros_receita,Juros da dívida pública,1.2444,2023,substituto (indicador parecido),Banco Mundial WDI (GC.XPN.INTP.RV.ZS),"Juros pagos pelo governo central em % da receita (Banco Mundial), por falta do dado do FMI para as administrações públicas"
@@ -26,7 +26,7 @@ WSM,Samoa,desemprego,Desemprego,4.996,2025,medido,Banco Mundial WDI (SL.UEM.TOTL
 WSM,Samoa,informalidade,Emprego precário (por conta própria ou familiar),41.6433,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 WSM,Samoa,neet,Jovens sem estudar nem trabalhar,30.09,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 WSM,Samoa,informalidade_oit,Emprego informal (sem contrato nem proteção social),41.6433,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-WSM,Samoa,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+WSM,Samoa,gini,Desigualdade de rendimentos,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
 WSM,Samoa,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
 WSM,Samoa,mortalidade_infantil,Mortalidade infantil,12.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 WSM,Samoa,oop_saude,Saúde paga do próprio bolso,13.4197,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

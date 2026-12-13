@@ -6,10 +6,10 @@ DEU,Alemanha,producao_industrial,Crescimento da indústria,-1.0765,2025,substitu
 DEU,Alemanha,emprego_agricultura,Emprego na agricultura,1.071,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 DEU,Alemanha,va_manufatura,Peso da indústria transformadora,17.6132,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 DEU,Alemanha,inflacao_ipc,Inflação,2.3,2025,medido,FMI WEO (PCPIPCH),
-DEU,Alemanha,reer_desvio,Desvio da taxa de câmbio real face à média,3.3602,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+DEU,Alemanha,reer_desvio,Moeda cara ou barata face ao habitual,3.3602,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
 DEU,Alemanha,credito_privado,Crédito a famílias e empresas,77.2535,2023,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 DEU,Alemanha,npl,Crédito malparado,1.8906,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-DEU,Alemanha,credit_gap,Crédito acima da tendência (credit gap),2.4154,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+DEU,Alemanha,credit_gap,Crédito acima do ritmo habitual,2.4154,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 DEU,Alemanha,capital_bancario,capital_bancario,7.4889,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 DEU,Alemanha,saldo_fiscal,Saldo do orçamento antes de juros,-2.0589,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 DEU,Alemanha,receita,Receita do Estado,47.1982,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -25,7 +25,7 @@ DEU,Alemanha,desemprego,Desemprego,3.711,2025,medido,Banco Mundial WDI (SL.UEM.T
 DEU,Alemanha,informalidade,Emprego precário (por conta própria ou familiar),4.3442,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 DEU,Alemanha,neet,Jovens sem estudar nem trabalhar,8.198,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 DEU,Alemanha,informalidade_oit,Emprego informal (sem contrato nem proteção social),4.3442,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-DEU,Alemanha,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.337,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+DEU,Alemanha,gini,Desigualdade de rendimentos,0.337,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 DEU,Alemanha,pobreza_monetaria,Pobreza extrema,0.7,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
 DEU,Alemanha,mortalidade_infantil,Mortalidade infantil,3.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 DEU,Alemanha,oop_saude,Saúde paga do próprio bolso,10.7067,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

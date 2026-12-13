@@ -6,9 +6,9 @@ SSD,Sudão do Sul,producao_industrial,Crescimento da indústria,-36.7818,2015,su
 SSD,Sudão do Sul,emprego_agricultura,Emprego na agricultura,63.7605,2023,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 SSD,Sudão do Sul,va_manufatura,Peso da indústria transformadora,3.5343,2015,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 SSD,Sudão do Sul,inflacao_ipc,Inflação,97.6,2025,medido,FMI WEO (PCPIPCH),
-SSD,Sudão do Sul,juros_reais,Juros reais,-54.9959,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+SSD,Sudão do Sul,juros_reais,"Juros, descontada a inflação",-54.9959,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 SSD,Sudão do Sul,credito_privado,Crédito a famílias e empresas,3.2425,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-SSD,Sudão do Sul,credit_gap,Crédito acima da tendência (credit gap),-0.6138,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SSD,Sudão do Sul,credit_gap,Crédito acima do ritmo habitual,-0.6138,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SSD,Sudão do Sul,saldo_fiscal,Saldo do orçamento antes de juros,4.6809,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 SSD,Sudão do Sul,receita,Receita do Estado,21.3743,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 SSD,Sudão do Sul,juros_receita,Juros da dívida pública,6.4995,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -23,7 +23,7 @@ SSD,Sudão do Sul,desemprego,Desemprego,12.374,2023,medido,Banco Mundial WDI (SL
 SSD,Sudão do Sul,informalidade,Emprego precário (por conta própria ou familiar),80.263,2023,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SSD,Sudão do Sul,neet,Jovens sem estudar nem trabalhar,46.529,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2008)
 SSD,Sudão do Sul,informalidade_oit,Emprego informal (sem contrato nem proteção social),80.263,2023,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-SSD,Sudão do Sul,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+SSD,Sudão do Sul,gini,Desigualdade de rendimentos,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 SSD,Sudão do Sul,pobreza_monetaria,Pobreza extrema,85.3,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 SSD,Sudão do Sul,mortalidade_infantil,Mortalidade infantil,71.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SSD,Sudão do Sul,oop_saude,Saúde paga do próprio bolso,27.1448,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -5,10 +5,10 @@ BRB,Barbados,producao_industrial,Crescimento da indústria,5.0987,2024,substitut
 BRB,Barbados,emprego_agricultura,Emprego na agricultura,1.2453,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 BRB,Barbados,va_manufatura,Peso da indústria transformadora,4.9496,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 BRB,Barbados,inflacao_ipc,Inflação,0.9,2025,medido,FMI WEO (PCPIPCH),
-BRB,Barbados,juros_reais,Juros reais,8.2199,2022,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BRB,Barbados,juros_reais,"Juros, descontada a inflação",8.2199,2022,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 BRB,Barbados,credito_privado,Crédito a famílias e empresas,59.7308,2023,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 BRB,Barbados,npl,Crédito malparado,5.8443,2022,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-BRB,Barbados,credit_gap,Crédito acima da tendência (credit gap),-9.5999,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BRB,Barbados,credit_gap,Crédito acima do ritmo habitual,-9.5999,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 BRB,Barbados,capital_bancario,capital_bancario,11.2319,2022,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 BRB,Barbados,saldo_fiscal,Saldo do orçamento antes de juros,4.2016,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 BRB,Barbados,receita,Receita do Estado,26.8729,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -22,7 +22,7 @@ BRB,Barbados,desemprego,Desemprego,6.524,2025,medido,Banco Mundial WDI (SL.UEM.T
 BRB,Barbados,informalidade,Emprego precário (por conta própria ou familiar),18.8021,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BRB,Barbados,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 BRB,Barbados,informalidade_oit,Emprego informal (sem contrato nem proteção social),18.8021,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-BRB,Barbados,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+BRB,Barbados,gini,Desigualdade de rendimentos,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 BRB,Barbados,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 BRB,Barbados,mortalidade_infantil,Mortalidade infantil,9.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BRB,Barbados,oop_saude,Saúde paga do próprio bolso,49.4934,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

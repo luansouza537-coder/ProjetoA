@@ -6,9 +6,9 @@ ZWE,Zimbabué,producao_industrial,Crescimento da indústria,7.7802,2025,substitu
 ZWE,Zimbabué,emprego_agricultura,Emprego na agricultura,54.3115,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 ZWE,Zimbabué,va_manufatura,Peso da indústria transformadora,14.9081,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 ZWE,Zimbabué,inflacao_ipc,Inflação,81.4,2025,medido,FMI WEO (PCPIPCH),
-ZWE,Zimbabué,juros_reais,Juros reais,-20.0745,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ZWE,Zimbabué,juros_reais,"Juros, descontada a inflação",-20.0745,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 ZWE,Zimbabué,credito_privado,Crédito a famílias e empresas,6.4777,2023,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-ZWE,Zimbabué,credit_gap,Crédito acima da tendência (credit gap),2.1944,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ZWE,Zimbabué,credit_gap,Crédito acima do ritmo habitual,2.1944,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 ZWE,Zimbabué,saldo_fiscal,Saldo do orçamento antes de juros,0.6433,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 ZWE,Zimbabué,receita,Receita do Estado,14.3232,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 ZWE,Zimbabué,juros_receita,Juros da dívida pública,3.6209,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -25,7 +25,7 @@ ZWE,Zimbabué,desemprego,Desemprego,9.293,2025,medido,Banco Mundial WDI (SL.UEM.
 ZWE,Zimbabué,informalidade,Emprego precário (por conta própria ou familiar),68.2139,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ZWE,Zimbabué,neet,Jovens sem estudar nem trabalhar,28.821,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ZWE,Zimbabué,informalidade_oit,Emprego informal (sem contrato nem proteção social),84.306,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-ZWE,Zimbabué,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+ZWE,Zimbabué,gini,Desigualdade de rendimentos,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 ZWE,Zimbabué,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 ZWE,Zimbabué,mortalidade_infantil,Mortalidade infantil,62.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ZWE,Zimbabué,oop_saude,Saúde paga do próprio bolso,10.6348,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -6,10 +6,10 @@ MDV,Maldivas,producao_industrial,Crescimento da indústria,7.7749,2025,substitut
 MDV,Maldivas,emprego_agricultura,Emprego na agricultura,11.3051,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 MDV,Maldivas,va_manufatura,Peso da indústria transformadora,1.7873,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 MDV,Maldivas,inflacao_ipc,Inflação,3.5,2025,medido,FMI WEO (PCPIPCH),
-MDV,Maldivas,juros_reais,Juros reais,8.074,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MDV,Maldivas,juros_reais,"Juros, descontada a inflação",8.074,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 MDV,Maldivas,credito_privado,Crédito a famílias e empresas,36.4396,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 MDV,Maldivas,npl,Crédito malparado,5.6945,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-MDV,Maldivas,credit_gap,Crédito acima da tendência (credit gap),-1.6941,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MDV,Maldivas,credit_gap,Crédito acima do ritmo habitual,-1.6941,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 MDV,Maldivas,capital_bancario,capital_bancario,17.4228,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 MDV,Maldivas,saldo_fiscal,Saldo do orçamento antes de juros,0.3884,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 MDV,Maldivas,receita,Receita do Estado,33.3408,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ MDV,Maldivas,desemprego,Desemprego,4.514,2025,medido,Banco Mundial WDI (SL.UEM.T
 MDV,Maldivas,informalidade,Emprego precário (por conta própria ou familiar),16.9072,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MDV,Maldivas,neet,Jovens sem estudar nem trabalhar,24.686,2025,triangulado,Imputação prudente: percentil 25 de 43 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MDV,Maldivas,informalidade_oit,Emprego informal (sem contrato nem proteção social),51.026,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MDV,Maldivas,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MDV,Maldivas,gini,Desigualdade de rendimentos,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MDV,Maldivas,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MDV,Maldivas,mortalidade_infantil,Mortalidade infantil,4.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MDV,Maldivas,oop_saude,Saúde paga do próprio bolso,18.0489,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

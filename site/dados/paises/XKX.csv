@@ -3,10 +3,10 @@ XKX,Kosovo,pib_pc_ppp,Rendimento médio por pessoa,19263.3269,2025,medido,Banco 
 XKX,Kosovo,fbkf,Investimento,31.6454,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 XKX,Kosovo,producao_industrial,Crescimento da indústria,1.8113,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 XKX,Kosovo,va_manufatura,Peso da indústria transformadora,12.5372,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-XKX,Kosovo,juros_reais,Juros reais,5.079,2018,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+XKX,Kosovo,juros_reais,"Juros, descontada a inflação",5.079,2018,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 XKX,Kosovo,credito_privado,Crédito a famílias e empresas,65.6185,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 XKX,Kosovo,npl,Crédito malparado,2.0307,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-XKX,Kosovo,credit_gap,Crédito acima da tendência (credit gap),6.8355,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+XKX,Kosovo,credit_gap,Crédito acima do ritmo habitual,6.8355,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 XKX,Kosovo,capital_bancario,capital_bancario,9.6999,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 XKX,Kosovo,balanca_comercial,Exportações menos importações,-30.2867,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
 XKX,Kosovo,reservas_meses,Reservas em moeda estrangeira,1.817,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
@@ -15,7 +15,7 @@ XKX,Kosovo,servico_divida,Pagamento da dívida externa,7.3042,2025,medido,Banco 
 XKX,Kosovo,ied_liquido,Investimento estrangeiro líquido,6.6728,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
 XKX,Kosovo,remessas,Dinheiro enviado por emigrantes,17.3097,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 XKX,Kosovo,neet,Jovens sem estudar nem trabalhar,30.04,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
-XKX,Kosovo,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.383,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+XKX,Kosovo,gini,Desigualdade de rendimentos,0.383,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 XKX,Kosovo,pobreza_monetaria,Pobreza extrema,10.0,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
 XKX,Kosovo,mortalidade_infantil,Mortalidade infantil,8.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 XKX,Kosovo,casamento_infantil,Casamento antes dos 18 anos,4.0,2020,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),

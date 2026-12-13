@@ -6,11 +6,11 @@ COL,Colômbia,producao_industrial,Crescimento da indústria,-0.6815,2025,substit
 COL,Colômbia,emprego_agricultura,Emprego na agricultura,14.1576,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 COL,Colômbia,va_manufatura,Peso da indústria transformadora,9.8953,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 COL,Colômbia,inflacao_ipc,Inflação,5.1,2025,medido,FMI WEO (PCPIPCH),
-COL,Colômbia,reer_desvio,Desvio da taxa de câmbio real face à média,7.1208,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-COL,Colômbia,juros_reais,Juros reais,8.4315,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+COL,Colômbia,reer_desvio,Moeda cara ou barata face ao habitual,7.1208,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+COL,Colômbia,juros_reais,"Juros, descontada a inflação",8.4315,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 COL,Colômbia,credito_privado,Crédito a famílias e empresas,39.8565,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 COL,Colômbia,npl,Crédito malparado,2.9647,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-COL,Colômbia,credit_gap,Crédito acima da tendência (credit gap),-7.1803,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+COL,Colômbia,credit_gap,Crédito acima do ritmo habitual,-7.1803,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 COL,Colômbia,capital_bancario,capital_bancario,10.143,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 COL,Colômbia,saldo_fiscal,Saldo do orçamento antes de juros,-3.4563,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 COL,Colômbia,receita,Receita do Estado,27.4385,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -28,7 +28,7 @@ COL,Colômbia,desemprego,Desemprego,8.29,2025,medido,Banco Mundial WDI (SL.UEM.T
 COL,Colômbia,informalidade,Emprego precário (por conta própria ou familiar),42.9606,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 COL,Colômbia,neet,Jovens sem estudar nem trabalhar,21.982,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 COL,Colômbia,informalidade_oit,Emprego informal (sem contrato nem proteção social),56.012,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-COL,Colômbia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.544,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+COL,Colômbia,gini,Desigualdade de rendimentos,0.544,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 COL,Colômbia,pobreza_monetaria,Pobreza extrema,8.5,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 COL,Colômbia,mortalidade_infantil,Mortalidade infantil,10.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 COL,Colômbia,oop_saude,Saúde paga do próprio bolso,14.7374,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

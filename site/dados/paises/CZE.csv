@@ -6,11 +6,11 @@ CZE,Chéquia,producao_industrial,Crescimento da indústria,1.9159,2025,substitut
 CZE,Chéquia,emprego_agricultura,Emprego na agricultura,2.7089,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 CZE,Chéquia,va_manufatura,Peso da indústria transformadora,19.4223,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 CZE,Chéquia,inflacao_ipc,Inflação,2.5,2025,medido,FMI WEO (PCPIPCH),
-CZE,Chéquia,reer_desvio,Desvio da taxa de câmbio real face à média,18.8012,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-CZE,Chéquia,juros_reais,Juros reais,1.1165,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+CZE,Chéquia,reer_desvio,Moeda cara ou barata face ao habitual,18.8012,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+CZE,Chéquia,juros_reais,"Juros, descontada a inflação",1.1165,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 CZE,Chéquia,credito_privado,Crédito a famílias e empresas,48.0207,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 CZE,Chéquia,npl,Crédito malparado,1.1074,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-CZE,Chéquia,credit_gap,Crédito acima da tendência (credit gap),-2.7449,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+CZE,Chéquia,credit_gap,Crédito acima do ritmo habitual,-2.7449,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 CZE,Chéquia,capital_bancario,capital_bancario,5.893,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 CZE,Chéquia,saldo_fiscal,Saldo do orçamento antes de juros,-1.473,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 CZE,Chéquia,receita,Receita do Estado,40.9665,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ CZE,Chéquia,desemprego,Desemprego,2.825,2025,medido,Banco Mundial WDI (SL.UEM.T
 CZE,Chéquia,informalidade,Emprego precário (por conta própria ou familiar),13.4986,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 CZE,Chéquia,neet,Jovens sem estudar nem trabalhar,4.89,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 CZE,Chéquia,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.342,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-CZE,Chéquia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.257,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+CZE,Chéquia,gini,Desigualdade de rendimentos,0.257,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 CZE,Chéquia,pobreza_monetaria,Pobreza extrema,0.0,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 CZE,Chéquia,mortalidade_infantil,Mortalidade infantil,2.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 CZE,Chéquia,oop_saude,Saúde paga do próprio bolso,14.0639,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

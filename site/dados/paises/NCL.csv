@@ -34,7 +34,7 @@ NCL,Nova Caledónia,direitos_fh,"Direitos políticos e liberdades civis (Freedom
 NCL,Nova Caledónia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",40.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 NCL,Nova Caledónia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.1,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 NCL,Nova Caledónia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.44,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-NCL,Nova Caledónia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+NCL,Nova Caledónia,gini,Desigualdade de rendimentos,0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 NCL,Nova Caledónia,pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 NCL,Nova Caledónia,populacao,População (milhões de habitantes),0.2953,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 NCL,Nova Caledónia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),8.5489,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

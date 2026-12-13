@@ -6,10 +6,10 @@ IND,Índia,producao_industrial,Crescimento da indústria,8.7778,2025,substituto 
 IND,Índia,emprego_agricultura,Emprego na agricultura,41.6251,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 IND,Índia,va_manufatura,Peso da indústria transformadora,13.4711,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 IND,Índia,inflacao_ipc,Inflação,2.0,2025,medido,FMI WEO (PCPIPCH),
-IND,Índia,juros_reais,Juros reais,5.555,2022,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+IND,Índia,juros_reais,"Juros, descontada a inflação",5.555,2022,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 IND,Índia,credito_privado,Crédito a famílias e empresas,44.0305,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 IND,Índia,npl,Crédito malparado,2.0628,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-IND,Índia,credit_gap,Crédito acima da tendência (credit gap),1.7133,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+IND,Índia,credit_gap,Crédito acima do ritmo habitual,1.7133,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 IND,Índia,capital_bancario,capital_bancario,8.5179,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 IND,Índia,saldo_fiscal,Saldo do orçamento antes de juros,-2.2368,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 IND,Índia,receita,Receita do Estado,20.8684,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ IND,Índia,desemprego,Desemprego,4.219,2025,medido,Banco Mundial WDI (SL.UEM.TOT
 IND,Índia,informalidade,Emprego precário (por conta própria ou familiar),71.584,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 IND,Índia,neet,Jovens sem estudar nem trabalhar,25.554,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 IND,Índia,informalidade_oit,Emprego informal (sem contrato nem proteção social),87.197,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-IND,Índia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.23,2023,medido,Banco Mundial WDI (SI.POV.GINI),Aviso: Gini calculado sobre o consumo e não sobre o rendimento: subestima a desigualdade face aos outros países
+IND,Índia,gini,Desigualdade de rendimentos,0.23,2023,medido,Banco Mundial WDI (SI.POV.GINI),Aviso: Gini calculado sobre o consumo e não sobre o rendimento: subestima a desigualdade face aos outros países
 IND,Índia,pobreza_monetaria,Pobreza extrema,2.6,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 IND,Índia,mortalidade_infantil,Mortalidade infantil,23.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 IND,Índia,oop_saude,Saúde paga do próprio bolso,43.8851,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

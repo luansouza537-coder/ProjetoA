@@ -50,7 +50,7 @@ CUB,Cuba,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our Worl
 CUB,Cuba,tfr,Filhos por mulher,1.445,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 CUB,Cuba,dependencia_idosos,População com 65 ou mais anos,17.035,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 CUB,Cuba,saldo_migratorio,Saldo migratório,-0.1077,2021,calculado pelo método,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),"Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024); Valores de 2022–2025 anulados na revisão de dados: série modelada da ONU (−0,2% por ano) que ignora o êxodo de 2022–2024, estimado em mais de 1 milhão de pessoas"
-CUB,Cuba,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+CUB,Cuba,gini,Desigualdade de rendimentos,0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 CUB,Cuba,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 CUB,Cuba,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 CUB,Cuba,populacao,População (milhões de habitantes),10.9372,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),

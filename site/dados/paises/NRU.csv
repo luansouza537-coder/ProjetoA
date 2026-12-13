@@ -11,7 +11,7 @@ NRU,Nauru,ied_liquido,Investimento estrangeiro líquido,-2.687,2024,medido,Banco
 NRU,Nauru,remessas,Dinheiro enviado por emigrantes,1.3317,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 NRU,Nauru,neet,Jovens sem estudar nem trabalhar,50.41,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 NRU,Nauru,informalidade_oit,Emprego informal (sem contrato nem proteção social),35.344,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-NRU,Nauru,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
+NRU,Nauru,gini,Desigualdade de rendimentos,0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
 NRU,Nauru,pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
 NRU,Nauru,mortalidade_infantil,Mortalidade infantil,7.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 NRU,Nauru,oop_saude,Saúde paga do próprio bolso,0.7317,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

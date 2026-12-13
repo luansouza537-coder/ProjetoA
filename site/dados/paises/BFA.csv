@@ -6,9 +6,9 @@ BFA,Burquina Faso,producao_industrial,Crescimento da indústria,3.6813,2025,subs
 BFA,Burquina Faso,emprego_agricultura,Emprego na agricultura,51.7754,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 BFA,Burquina Faso,va_manufatura,Peso da indústria transformadora,6.6176,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 BFA,Burquina Faso,inflacao_ipc,Inflação,-0.5,2025,medido,FMI WEO (PCPIPCH),
-BFA,Burquina Faso,juros_reais,Juros reais,6.1302,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BFA,Burquina Faso,juros_reais,"Juros, descontada a inflação",6.1302,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 BFA,Burquina Faso,credito_privado,Crédito a famílias e empresas,22.7195,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-BFA,Burquina Faso,credit_gap,Crédito acima da tendência (credit gap),-8.0205,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BFA,Burquina Faso,credit_gap,Crédito acima do ritmo habitual,-8.0205,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 BFA,Burquina Faso,saldo_fiscal,Saldo do orçamento antes de juros,0.7212,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 BFA,Burquina Faso,receita,Receita do Estado,23.5596,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 BFA,Burquina Faso,juros_receita,Juros da dívida pública,9.4921,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -23,7 +23,7 @@ BFA,Burquina Faso,desemprego,Desemprego,3.477,2025,medido,Banco Mundial WDI (SL.
 BFA,Burquina Faso,informalidade,Emprego precário (por conta própria ou familiar),80.5552,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BFA,Burquina Faso,neet,Jovens sem estudar nem trabalhar,24.473,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 BFA,Burquina Faso,informalidade_oit,Emprego informal (sem contrato nem proteção social),94.73,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-BFA,Burquina Faso,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.374,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+BFA,Burquina Faso,gini,Desigualdade de rendimentos,0.374,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 BFA,Burquina Faso,pobreza_monetaria,Pobreza extrema,42.1,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 BFA,Burquina Faso,mortalidade_infantil,Mortalidade infantil,43.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BFA,Burquina Faso,oop_saude,Saúde paga do próprio bolso,43.822,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

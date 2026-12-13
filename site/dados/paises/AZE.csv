@@ -6,10 +6,10 @@ AZE,Azerbaijão,producao_industrial,Crescimento da indústria,-0.7584,2025,subst
 AZE,Azerbaijão,emprego_agricultura,Emprego na agricultura,34.2268,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 AZE,Azerbaijão,va_manufatura,Peso da indústria transformadora,5.9798,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 AZE,Azerbaijão,inflacao_ipc,Inflação,5.6,2025,medido,FMI WEO (PCPIPCH),
-AZE,Azerbaijão,juros_reais,Juros reais,14.6787,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+AZE,Azerbaijão,juros_reais,"Juros, descontada a inflação",14.6787,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 AZE,Azerbaijão,credito_privado,Crédito a famílias e empresas,24.8606,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 AZE,Azerbaijão,npl,Crédito malparado,1.9832,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-AZE,Azerbaijão,credit_gap,Crédito acima da tendência (credit gap),-2.3395,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+AZE,Azerbaijão,credit_gap,Crédito acima do ritmo habitual,-2.3395,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 AZE,Azerbaijão,capital_bancario,capital_bancario,8.6556,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 AZE,Azerbaijão,saldo_fiscal,Saldo do orçamento antes de juros,3.3355,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 AZE,Azerbaijão,receita,Receita do Estado,37.1472,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ AZE,Azerbaijão,desemprego,Desemprego,5.457,2025,medido,Banco Mundial WDI (SL.UE
 AZE,Azerbaijão,informalidade,Emprego precário (por conta própria ou familiar),53.8408,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 AZE,Azerbaijão,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
 AZE,Azerbaijão,informalidade_oit,Emprego informal (sem contrato nem proteção social),53.8408,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-AZE,Azerbaijão,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.274,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2005)
+AZE,Azerbaijão,gini,Desigualdade de rendimentos,0.274,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2005)
 AZE,Azerbaijão,pobreza_monetaria,Pobreza extrema,0.3,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2005)
 AZE,Azerbaijão,mortalidade_infantil,Mortalidade infantil,12.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 AZE,Azerbaijão,oop_saude,Saúde paga do próprio bolso,64.6321,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

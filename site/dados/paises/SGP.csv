@@ -6,11 +6,11 @@ SGP,Singapura,producao_industrial,Crescimento da indústria,7.5798,2025,substitu
 SGP,Singapura,emprego_agricultura,Emprego na agricultura,0.0954,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 SGP,Singapura,va_manufatura,Peso da indústria transformadora,17.4296,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 SGP,Singapura,inflacao_ipc,Inflação,0.9,2025,medido,FMI WEO (PCPIPCH),
-SGP,Singapura,reer_desvio,Desvio da taxa de câmbio real face à média,11.5013,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-SGP,Singapura,juros_reais,Juros reais,-5.2069,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+SGP,Singapura,reer_desvio,Moeda cara ou barata face ao habitual,11.5013,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+SGP,Singapura,juros_reais,"Juros, descontada a inflação",-5.2069,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 SGP,Singapura,credito_privado,Crédito a famílias e empresas,128.4329,2020,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 SGP,Singapura,npl,Crédito malparado,1.3064,2019,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-SGP,Singapura,credit_gap,Crédito acima da tendência (credit gap),3.4657,2020,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SGP,Singapura,credit_gap,Crédito acima do ritmo habitual,3.4657,2020,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SGP,Singapura,capital_bancario,capital_bancario,8.24,2019,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 SGP,Singapura,receita,Receita do Estado,19.6839,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 SGP,Singapura,juros_receita,Juros da dívida pública,0.4738,2024,substituto (indicador parecido),Banco Mundial WDI (GC.XPN.INTP.RV.ZS),"Juros pagos pelo governo central em % da receita (Banco Mundial), por falta do dado do FMI para as administrações públicas"
@@ -70,7 +70,7 @@ SGP,Singapura,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our
 SGP,Singapura,tfr,Filhos por mulher,0.97,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 SGP,Singapura,dependencia_idosos,População com 65 ou mais anos,14.211,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 SGP,Singapura,saldo_migratorio,Saldo migratório,0.2764,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-SGP,Singapura,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+SGP,Singapura,gini,Desigualdade de rendimentos,0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SGP,Singapura,pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 SGP,Singapura,populacao,População (milhões de habitantes),6.1112,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 SGP,Singapura,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),603.8695,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

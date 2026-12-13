@@ -6,9 +6,9 @@ GNB,Guiné-Bissau,producao_industrial,Crescimento da indústria,6.5584,2025,subs
 GNB,Guiné-Bissau,emprego_agricultura,Emprego na agricultura,61.0726,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 GNB,Guiné-Bissau,va_manufatura,Peso da indústria transformadora,8.5995,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 GNB,Guiné-Bissau,inflacao_ipc,Inflação,0.9,2025,medido,FMI WEO (PCPIPCH),
-GNB,Guiné-Bissau,juros_reais,Juros reais,2.5091,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+GNB,Guiné-Bissau,juros_reais,"Juros, descontada a inflação",2.5091,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 GNB,Guiné-Bissau,credito_privado,Crédito a famílias e empresas,9.9872,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-GNB,Guiné-Bissau,credit_gap,Crédito acima da tendência (credit gap),-3.7949,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GNB,Guiné-Bissau,credit_gap,Crédito acima do ritmo habitual,-3.7949,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 GNB,Guiné-Bissau,saldo_fiscal,Saldo do orçamento antes de juros,-2.9479,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 GNB,Guiné-Bissau,receita,Receita do Estado,12.7681,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 GNB,Guiné-Bissau,juros_receita,Juros da dívida pública,29.188,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -23,7 +23,7 @@ GNB,Guiné-Bissau,desemprego,Desemprego,2.673,2025,medido,Banco Mundial WDI (SL.
 GNB,Guiné-Bissau,informalidade,Emprego precário (por conta própria ou familiar),74.944,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 GNB,Guiné-Bissau,neet,Jovens sem estudar nem trabalhar,13.201,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 GNB,Guiné-Bissau,informalidade_oit,Emprego informal (sem contrato nem proteção social),74.944,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-GNB,Guiné-Bissau,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.334,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+GNB,Guiné-Bissau,gini,Desigualdade de rendimentos,0.334,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 GNB,Guiné-Bissau,pobreza_monetaria,Pobreza extrema,39.9,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 GNB,Guiné-Bissau,mortalidade_infantil,Mortalidade infantil,42.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GNB,Guiné-Bissau,oop_saude,Saúde paga do próprio bolso,61.5588,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

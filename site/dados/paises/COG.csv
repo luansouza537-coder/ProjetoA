@@ -8,7 +8,7 @@ COG,Congo (Rep.),va_manufatura,Peso da indústria transformadora,12.8532,2020,me
 COG,Congo (Rep.),inflacao_ipc,Inflação,2.6,2025,medido,FMI WEO (PCPIPCH),
 COG,Congo (Rep.),credito_privado,Crédito a famílias e empresas,13.79,2023,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 COG,Congo (Rep.),npl,Crédito malparado,15.2215,2023,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-COG,Congo (Rep.),credit_gap,Crédito acima da tendência (credit gap),-1.2428,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+COG,Congo (Rep.),credit_gap,Crédito acima do ritmo habitual,-1.2428,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 COG,Congo (Rep.),capital_bancario,capital_bancario,8.8647,2023,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 COG,Congo (Rep.),saldo_fiscal,Saldo do orçamento antes de juros,4.1959,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 COG,Congo (Rep.),receita,Receita do Estado,24.7177,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ COG,Congo (Rep.),desemprego,Desemprego,19.876,2025,medido,Banco Mundial WDI (SL.
 COG,Congo (Rep.),informalidade,Emprego precário (por conta própria ou familiar),75.8942,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 COG,Congo (Rep.),neet,Jovens sem estudar nem trabalhar,26.694,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2009)
 COG,Congo (Rep.),informalidade_oit,Emprego informal (sem contrato nem proteção social),75.8942,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-COG,Congo (Rep.),gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
+COG,Congo (Rep.),gini,Desigualdade de rendimentos,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
 COG,Congo (Rep.),pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
 COG,Congo (Rep.),mortalidade_infantil,Mortalidade infantil,27.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 COG,Congo (Rep.),oop_saude,Saúde paga do próprio bolso,27.9707,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

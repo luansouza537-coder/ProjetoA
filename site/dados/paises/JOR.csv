@@ -6,10 +6,10 @@ JOR,Jordânia,producao_industrial,Crescimento da indústria,4.2953,2025,substitu
 JOR,Jordânia,emprego_agricultura,Emprego na agricultura,3.1157,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 JOR,Jordânia,va_manufatura,Peso da indústria transformadora,17.3719,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 JOR,Jordânia,inflacao_ipc,Inflação,1.8,2025,medido,FMI WEO (PCPIPCH),
-JOR,Jordânia,juros_reais,Juros reais,5.754,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+JOR,Jordânia,juros_reais,"Juros, descontada a inflação",5.754,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 JOR,Jordânia,credito_privado,Crédito a famílias e empresas,71.3096,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 JOR,Jordânia,npl,Crédito malparado,6.8718,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-JOR,Jordânia,credit_gap,Crédito acima da tendência (credit gap),-0.4864,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+JOR,Jordânia,credit_gap,Crédito acima do ritmo habitual,-0.4864,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 JOR,Jordânia,capital_bancario,capital_bancario,10.494,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 JOR,Jordânia,saldo_fiscal,Saldo do orçamento antes de juros,-0.5664,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 JOR,Jordânia,receita,Receita do Estado,27.3817,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ JOR,Jordânia,desemprego,Desemprego,16.535,2025,medido,Banco Mundial WDI (SL.UEM
 JOR,Jordânia,informalidade,Emprego precário (por conta própria ou familiar),7.8571,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 JOR,Jordânia,neet,Jovens sem estudar nem trabalhar,29.39,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 JOR,Jordânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),54.223,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-JOR,Jordânia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
+JOR,Jordânia,gini,Desigualdade de rendimentos,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
 JOR,Jordânia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
 JOR,Jordânia,mortalidade_infantil,Mortalidade infantil,12.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 JOR,Jordânia,oop_saude,Saúde paga do próprio bolso,34.4679,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

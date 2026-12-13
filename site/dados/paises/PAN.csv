@@ -6,10 +6,10 @@ PAN,Panamá,producao_industrial,Crescimento da indústria,2.4838,2025,substituto
 PAN,Panamá,emprego_agricultura,Emprego na agricultura,16.0402,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 PAN,Panamá,va_manufatura,Peso da indústria transformadora,4.7965,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 PAN,Panamá,inflacao_ipc,Inflação,-0.1,2025,medido,FMI WEO (PCPIPCH),
-PAN,Panamá,juros_reais,Juros reais,4.6104,2022,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+PAN,Panamá,juros_reais,"Juros, descontada a inflação",4.6104,2022,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 PAN,Panamá,credito_privado,Crédito a famílias e empresas,75.4712,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 PAN,Panamá,npl,Crédito malparado,2.388,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-PAN,Panamá,credit_gap,Crédito acima da tendência (credit gap),-6.5919,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+PAN,Panamá,credit_gap,Crédito acima do ritmo habitual,-6.5919,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 PAN,Panamá,capital_bancario,capital_bancario,12.923,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 PAN,Panamá,saldo_fiscal,Saldo do orçamento antes de juros,-0.6813,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 PAN,Panamá,receita,Receita do Estado,17.2606,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -25,7 +25,7 @@ PAN,Panamá,desemprego,Desemprego,8.36,2025,medido,Banco Mundial WDI (SL.UEM.TOT
 PAN,Panamá,informalidade,Emprego precário (por conta própria ou familiar),37.8732,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 PAN,Panamá,neet,Jovens sem estudar nem trabalhar,15.089,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 PAN,Panamá,informalidade_oit,Emprego informal (sem contrato nem proteção social),55.729,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-PAN,Panamá,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+PAN,Panamá,gini,Desigualdade de rendimentos,0.497,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 PAN,Panamá,pobreza_monetaria,Pobreza extrema,3.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 PAN,Panamá,mortalidade_infantil,Mortalidade infantil,12.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 PAN,Panamá,oop_saude,Saúde paga do próprio bolso,40.455,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

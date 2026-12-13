@@ -6,10 +6,10 @@ KEN,Quénia,producao_industrial,Crescimento da indústria,4.7003,2025,substituto
 KEN,Quénia,emprego_agricultura,Emprego na agricultura,45.7884,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 KEN,Quénia,va_manufatura,Peso da indústria transformadora,7.1226,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 KEN,Quénia,inflacao_ipc,Inflação,4.1,2025,medido,FMI WEO (PCPIPCH),
-KEN,Quénia,juros_reais,Juros reais,13.0154,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+KEN,Quénia,juros_reais,"Juros, descontada a inflação",13.0154,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 KEN,Quénia,credito_privado,Crédito a famílias e empresas,29.3642,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 KEN,Quénia,npl,Crédito malparado,13.573,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-KEN,Quénia,credit_gap,Crédito acima da tendência (credit gap),-3.0466,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+KEN,Quénia,credit_gap,Crédito acima do ritmo habitual,-3.0466,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 KEN,Quénia,capital_bancario,capital_bancario,11.6896,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 KEN,Quénia,saldo_fiscal,Saldo do orçamento antes de juros,-1.0434,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 KEN,Quénia,receita,Receita do Estado,17.482,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ KEN,Quénia,desemprego,Desemprego,5.449,2025,medido,Banco Mundial WDI (SL.UEM.TO
 KEN,Quénia,informalidade,Emprego precário (por conta própria ou familiar),63.8262,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 KEN,Quénia,neet,Jovens sem estudar nem trabalhar,18.503,2021,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 KEN,Quénia,informalidade_oit,Emprego informal (sem contrato nem proteção social),63.8262,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-KEN,Quénia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+KEN,Quénia,gini,Desigualdade de rendimentos,0.385,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 KEN,Quénia,pobreza_monetaria,Pobreza extrema,45.5,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
 KEN,Quénia,mortalidade_infantil,Mortalidade infantil,34.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 KEN,Quénia,oop_saude,Saúde paga do próprio bolso,24.2457,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

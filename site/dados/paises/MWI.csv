@@ -5,11 +5,11 @@ MWI,Maláui,producao_industrial,Crescimento da indústria,2.0,2025,substituto (i
 MWI,Maláui,emprego_agricultura,Emprego na agricultura,64.9775,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 MWI,Maláui,va_manufatura,Peso da indústria transformadora,10.9708,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 MWI,Maláui,inflacao_ipc,Inflação,28.4,2025,medido,FMI WEO (PCPIPCH),
-MWI,Maláui,reer_desvio,Desvio da taxa de câmbio real face à média,21.3374,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-MWI,Maláui,juros_reais,Juros reais,9.9643,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MWI,Maláui,reer_desvio,Moeda cara ou barata face ao habitual,21.3374,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+MWI,Maláui,juros_reais,"Juros, descontada a inflação",9.9643,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 MWI,Maláui,credito_privado,Crédito a famílias e empresas,7.9103,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 MWI,Maláui,npl,Crédito malparado,5.0955,2023,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-MWI,Maláui,credit_gap,Crédito acima da tendência (credit gap),-0.8403,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MWI,Maláui,credit_gap,Crédito acima do ritmo habitual,-0.8403,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 MWI,Maláui,capital_bancario,capital_bancario,8.2322,2023,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 MWI,Maláui,saldo_fiscal,Saldo do orçamento antes de juros,-2.8395,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 MWI,Maláui,receita,Receita do Estado,18.8008,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ MWI,Maláui,desemprego,Desemprego,5.072,2025,medido,Banco Mundial WDI (SL.UEM.TO
 MWI,Maláui,informalidade,Emprego precário (por conta própria ou familiar),59.9074,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MWI,Maláui,neet,Jovens sem estudar nem trabalhar,39.419,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MWI,Maláui,informalidade_oit,Emprego informal (sem contrato nem proteção social),92.554,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MWI,Maláui,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MWI,Maláui,gini,Desigualdade de rendimentos,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MWI,Maláui,pobreza_monetaria,Pobreza extrema,85.3,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MWI,Maláui,mortalidade_infantil,Mortalidade infantil,38.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MWI,Maláui,oop_saude,Saúde paga do próprio bolso,12.0029,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

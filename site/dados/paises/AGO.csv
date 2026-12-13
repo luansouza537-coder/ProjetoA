@@ -6,10 +6,10 @@ AGO,Angola,producao_industrial,Crescimento da indústria,1.8439,2025,substituto 
 AGO,Angola,emprego_agricultura,Emprego na agricultura,51.9494,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 AGO,Angola,va_manufatura,Peso da indústria transformadora,6.7926,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 AGO,Angola,inflacao_ipc,Inflação,20.2,2025,medido,FMI WEO (PCPIPCH),
-AGO,Angola,juros_reais,Juros reais,-0.9317,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+AGO,Angola,juros_reais,"Juros, descontada a inflação",-0.9317,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 AGO,Angola,credito_privado,Crédito a famílias e empresas,6.5809,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 AGO,Angola,npl,Crédito malparado,14.1308,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-AGO,Angola,credit_gap,Crédito acima da tendência (credit gap),-4.0115,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+AGO,Angola,credit_gap,Crédito acima do ritmo habitual,-4.0115,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 AGO,Angola,capital_bancario,capital_bancario,11.9501,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 AGO,Angola,saldo_fiscal,Saldo do orçamento antes de juros,-0.3454,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 AGO,Angola,receita,Receita do Estado,14.9264,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ AGO,Angola,desemprego,Desemprego,14.108,2025,medido,Banco Mundial WDI (SL.UEM.TO
 AGO,Angola,informalidade,Emprego precário (por conta própria ou familiar),66.2666,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 AGO,Angola,neet,Jovens sem estudar nem trabalhar,24.903,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 AGO,Angola,informalidade_oit,Emprego informal (sem contrato nem proteção social),94.488,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-AGO,Angola,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+AGO,Angola,gini,Desigualdade de rendimentos,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 AGO,Angola,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 AGO,Angola,mortalidade_infantil,Mortalidade infantil,32.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 AGO,Angola,oop_saude,Saúde paga do próprio bolso,32.5467,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -5,11 +5,11 @@ BDI,Burundi,producao_industrial,Crescimento da indústria,3.0104,2025,substituto
 BDI,Burundi,emprego_agricultura,Emprego na agricultura,85.3411,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 BDI,Burundi,va_manufatura,Peso da indústria transformadora,13.099,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 BDI,Burundi,inflacao_ipc,Inflação,34.0,2025,medido,FMI WEO (PCPIPCH),
-BDI,Burundi,reer_desvio,Desvio da taxa de câmbio real face à média,42.8502,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-BDI,Burundi,juros_reais,Juros reais,-4.9485,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BDI,Burundi,reer_desvio,Moeda cara ou barata face ao habitual,42.8502,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+BDI,Burundi,juros_reais,"Juros, descontada a inflação",-4.9485,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 BDI,Burundi,credito_privado,Crédito a famílias e empresas,38.5432,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 BDI,Burundi,npl,Crédito malparado,3.848,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-BDI,Burundi,credit_gap,Crédito acima da tendência (credit gap),5.8244,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BDI,Burundi,credit_gap,Crédito acima do ritmo habitual,5.8244,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 BDI,Burundi,capital_bancario,capital_bancario,10.0338,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 BDI,Burundi,saldo_fiscal,Saldo do orçamento antes de juros,-1.8457,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 BDI,Burundi,receita,Receita do Estado,16.5474,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -25,7 +25,7 @@ BDI,Burundi,desemprego,Desemprego,0.922,2025,medido,Banco Mundial WDI (SL.UEM.TO
 BDI,Burundi,informalidade,Emprego precário (por conta própria ou familiar),83.6641,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BDI,Burundi,neet,Jovens sem estudar nem trabalhar,11.167,2020,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 BDI,Burundi,informalidade_oit,Emprego informal (sem contrato nem proteção social),83.6641,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-BDI,Burundi,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.375,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+BDI,Burundi,gini,Desigualdade de rendimentos,0.375,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 BDI,Burundi,pobreza_monetaria,Pobreza extrema,74.2,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
 BDI,Burundi,mortalidade_infantil,Mortalidade infantil,30.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BDI,Burundi,oop_saude,Saúde paga do próprio bolso,24.4898,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -8,7 +8,7 @@ SVN,Eslovénia,va_manufatura,Peso da indústria transformadora,18.6047,2025,medi
 SVN,Eslovénia,inflacao_ipc,Inflação,2.5,2025,medido,FMI WEO (PCPIPCH),
 SVN,Eslovénia,credito_privado,Crédito a famílias e empresas,35.4165,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 SVN,Eslovénia,npl,Crédito malparado,2.3749,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-SVN,Eslovénia,credit_gap,Crédito acima da tendência (credit gap),-6.6626,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SVN,Eslovénia,credit_gap,Crédito acima do ritmo habitual,-6.6626,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SVN,Eslovénia,capital_bancario,capital_bancario,10.3204,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 SVN,Eslovénia,saldo_fiscal,Saldo do orçamento antes de juros,-1.6934,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 SVN,Eslovénia,receita,Receita do Estado,46.6235,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -24,7 +24,7 @@ SVN,Eslovénia,desemprego,Desemprego,3.175,2025,medido,Banco Mundial WDI (SL.UEM
 SVN,Eslovénia,informalidade,Emprego precário (por conta própria ou familiar),10.6054,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SVN,Eslovénia,neet,Jovens sem estudar nem trabalhar,6.825,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 SVN,Eslovénia,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.345,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-SVN,Eslovénia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.247,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+SVN,Eslovénia,gini,Desigualdade de rendimentos,0.247,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 SVN,Eslovénia,pobreza_monetaria,Pobreza extrema,0.0,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 SVN,Eslovénia,mortalidade_infantil,Mortalidade infantil,1.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SVN,Eslovénia,oop_saude,Saúde paga do próprio bolso,11.745,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

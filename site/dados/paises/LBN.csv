@@ -6,10 +6,10 @@ LBN,Líbano,producao_industrial,Crescimento da indústria,-5.8473,2024,substitut
 LBN,Líbano,emprego_agricultura,Emprego na agricultura,3.513,2023,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 LBN,Líbano,va_manufatura,Peso da indústria transformadora,1.4268,2021,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 LBN,Líbano,inflacao_ipc,Inflação,14.6,2025,medido,FMI WEO (PCPIPCH),
-LBN,Líbano,juros_reais,Juros reais,6.166,2019,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+LBN,Líbano,juros_reais,"Juros, descontada a inflação",6.166,2019,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 LBN,Líbano,credito_privado,Crédito a famílias e empresas,106.5677,2017,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 LBN,Líbano,npl,Crédito malparado,15.1938,2019,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-LBN,Líbano,credit_gap,Crédito acima da tendência (credit gap),5.5022,2017,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+LBN,Líbano,credit_gap,Crédito acima do ritmo habitual,5.5022,2017,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 LBN,Líbano,capital_bancario,capital_bancario,8.5631,2019,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 LBN,Líbano,saldo_fiscal,Saldo do orçamento antes de juros,3.9098,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 LBN,Líbano,receita,Receita do Estado,18.7506,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ LBN,Líbano,desemprego,Desemprego,10.985,2023,medido,Banco Mundial WDI (SL.UEM.T
 LBN,Líbano,informalidade,Emprego precário (por conta própria ou familiar),19.3941,2023,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LBN,Líbano,neet,Jovens sem estudar nem trabalhar,28.524,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 LBN,Líbano,informalidade_oit,Emprego informal (sem contrato nem proteção social),19.3941,2023,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-LBN,Líbano,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.355,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+LBN,Líbano,gini,Desigualdade de rendimentos,0.355,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 LBN,Líbano,pobreza_monetaria,Pobreza extrema,5.8,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
 LBN,Líbano,mortalidade_infantil,Mortalidade infantil,15.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LBN,Líbano,oop_saude,Saúde paga do próprio bolso,29.7013,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

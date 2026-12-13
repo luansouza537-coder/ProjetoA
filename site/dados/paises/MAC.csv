@@ -6,10 +6,10 @@ MAC,"Macau, RAE da China",producao_industrial,Crescimento da indústria,-6.0368,
 MAC,"Macau, RAE da China",emprego_agricultura,Emprego na agricultura,0.3738,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 MAC,"Macau, RAE da China",va_manufatura,Peso da indústria transformadora,0.6467,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 MAC,"Macau, RAE da China",inflacao_ipc,Inflação,0.3,2025,medido,FMI WEO (PCPIPCH),
-MAC,"Macau, RAE da China",juros_reais,Juros reais,4.9693,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MAC,"Macau, RAE da China",juros_reais,"Juros, descontada a inflação",4.9693,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 MAC,"Macau, RAE da China",credito_privado,Crédito a famílias e empresas,117.0511,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 MAC,"Macau, RAE da China",npl,Crédito malparado,4.4345,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-MAC,"Macau, RAE da China",credit_gap,Crédito acima da tendência (credit gap),-66.632,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MAC,"Macau, RAE da China",credit_gap,Crédito acima do ritmo habitual,-66.632,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 MAC,"Macau, RAE da China",capital_bancario,capital_bancario,3.7409,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 MAC,"Macau, RAE da China",saldo_fiscal,Saldo do orçamento antes de juros,-37.1388,2022,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 MAC,"Macau, RAE da China",receita,Receita do Estado,32.2215,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -54,7 +54,7 @@ MAC,"Macau, RAE da China",direitos_fh,"Direitos políticos e liberdades civis (F
 MAC,"Macau, RAE da China",expressao,"Liberdade de expressão (V-Dem, 0 a 100)",40.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MAC,"Macau, RAE da China",mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.1,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MAC,"Macau, RAE da China",rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.44,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-MAC,"Macau, RAE da China",gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+MAC,"Macau, RAE da China",gini,Desigualdade de rendimentos,0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MAC,"Macau, RAE da China",pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 MAC,"Macau, RAE da China",populacao,População (milhões de habitantes),0.6859,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 MAC,"Macau, RAE da China",pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),52.061,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

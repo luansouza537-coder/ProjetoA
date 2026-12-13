@@ -6,11 +6,11 @@ ARM,Arménia,producao_industrial,Crescimento da indústria,9.3,2025,substituto (
 ARM,Arménia,emprego_agricultura,Emprego na agricultura,26.9716,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 ARM,Arménia,va_manufatura,Peso da indústria transformadora,10.992,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 ARM,Arménia,inflacao_ipc,Inflação,3.3,2025,medido,FMI WEO (PCPIPCH),
-ARM,Arménia,reer_desvio,Desvio da taxa de câmbio real face à média,30.7674,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-ARM,Arménia,juros_reais,Juros reais,9.8601,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ARM,Arménia,reer_desvio,Moeda cara ou barata face ao habitual,30.7674,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+ARM,Arménia,juros_reais,"Juros, descontada a inflação",9.8601,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 ARM,Arménia,credito_privado,Crédito a famílias e empresas,70.5397,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 ARM,Arménia,npl,Crédito malparado,1.1256,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-ARM,Arménia,credit_gap,Crédito acima da tendência (credit gap),0.9329,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ARM,Arménia,credit_gap,Crédito acima do ritmo habitual,0.9329,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 ARM,Arménia,capital_bancario,capital_bancario,14.0898,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 ARM,Arménia,saldo_fiscal,Saldo do orçamento antes de juros,-0.6506,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 ARM,Arménia,receita,Receita do Estado,25.4479,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -28,7 +28,7 @@ ARM,Arménia,desemprego,Desemprego,12.871,2025,medido,Banco Mundial WDI (SL.UEM.
 ARM,Arménia,informalidade,Emprego precário (por conta própria ou familiar),32.8483,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ARM,Arménia,neet,Jovens sem estudar nem trabalhar,20.177,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ARM,Arménia,informalidade_oit,Emprego informal (sem contrato nem proteção social),32.8483,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-ARM,Arménia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.274,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+ARM,Arménia,gini,Desigualdade de rendimentos,0.274,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 ARM,Arménia,pobreza_monetaria,Pobreza extrema,0.8,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 ARM,Arménia,mortalidade_infantil,Mortalidade infantil,8.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ARM,Arménia,oop_saude,Saúde paga do próprio bolso,80.472,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

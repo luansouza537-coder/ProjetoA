@@ -6,10 +6,10 @@ GTM,Guatemala,producao_industrial,Crescimento da indústria,4.2952,2025,substitu
 GTM,Guatemala,emprego_agricultura,Emprego na agricultura,29.0528,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 GTM,Guatemala,va_manufatura,Peso da indústria transformadora,13.1944,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 GTM,Guatemala,inflacao_ipc,Inflação,1.6,2025,medido,FMI WEO (PCPIPCH),
-GTM,Guatemala,juros_reais,Juros reais,9.1564,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+GTM,Guatemala,juros_reais,"Juros, descontada a inflação",9.1564,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 GTM,Guatemala,credito_privado,Crédito a famílias e empresas,37.2349,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 GTM,Guatemala,npl,Crédito malparado,2.3505,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-GTM,Guatemala,credit_gap,Crédito acima da tendência (credit gap),-1.4085,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GTM,Guatemala,credit_gap,Crédito acima do ritmo habitual,-1.4085,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 GTM,Guatemala,capital_bancario,capital_bancario,6.9929,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 GTM,Guatemala,saldo_fiscal,Saldo do orçamento antes de juros,-0.2912,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 GTM,Guatemala,receita,Receita do Estado,12.5952,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ GTM,Guatemala,desemprego,Desemprego,2.604,2025,medido,Banco Mundial WDI (SL.UEM.
 GTM,Guatemala,informalidade,Emprego precário (por conta própria ou familiar),36.161,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 GTM,Guatemala,neet,Jovens sem estudar nem trabalhar,22.254,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 GTM,Guatemala,informalidade_oit,Emprego informal (sem contrato nem proteção social),73.518,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-GTM,Guatemala,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.452,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+GTM,Guatemala,gini,Desigualdade de rendimentos,0.452,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 GTM,Guatemala,pobreza_monetaria,Pobreza extrema,9.7,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 GTM,Guatemala,mortalidade_infantil,Mortalidade infantil,17.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GTM,Guatemala,oop_saude,Saúde paga do próprio bolso,57.1818,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

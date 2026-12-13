@@ -8,7 +8,7 @@ LTU,Lituânia,va_manufatura,Peso da indústria transformadora,13.1338,2025,medid
 LTU,Lituânia,inflacao_ipc,Inflação,3.4,2025,medido,FMI WEO (PCPIPCH),
 LTU,Lituânia,credito_privado,Crédito a famílias e empresas,35.7017,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 LTU,Lituânia,npl,Crédito malparado,0.7936,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-LTU,Lituânia,credit_gap,Crédito acima da tendência (credit gap),-4.0933,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+LTU,Lituânia,credit_gap,Crédito acima do ritmo habitual,-4.0933,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 LTU,Lituânia,capital_bancario,capital_bancario,6.0317,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 LTU,Lituânia,saldo_fiscal,Saldo do orçamento antes de juros,-1.4638,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 LTU,Lituânia,receita,Receita do Estado,39.4083,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -24,7 +24,7 @@ LTU,Lituânia,desemprego,Desemprego,6.731,2025,medido,Banco Mundial WDI (SL.UEM.
 LTU,Lituânia,informalidade,Emprego precário (por conta própria ou familiar),10.356,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LTU,Lituânia,neet,Jovens sem estudar nem trabalhar,12.498,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LTU,Lituânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),4.493,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LTU,Lituânia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.36,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+LTU,Lituânia,gini,Desigualdade de rendimentos,0.36,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 LTU,Lituânia,pobreza_monetaria,Pobreza extrema,1.1,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 LTU,Lituânia,mortalidade_infantil,Mortalidade infantil,2.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LTU,Lituânia,oop_saude,Saúde paga do próprio bolso,31.4253,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

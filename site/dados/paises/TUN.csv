@@ -6,9 +6,9 @@ TUN,Tunísia,producao_industrial,Crescimento da indústria,2.8552,2025,substitut
 TUN,Tunísia,emprego_agricultura,Emprego na agricultura,12.4585,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 TUN,Tunísia,va_manufatura,Peso da indústria transformadora,14.7949,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 TUN,Tunísia,inflacao_ipc,Inflação,5.3,2025,medido,FMI WEO (PCPIPCH),
-TUN,Tunísia,reer_desvio,Desvio da taxa de câmbio real face à média,11.5501,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+TUN,Tunísia,reer_desvio,Moeda cara ou barata face ao habitual,11.5501,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
 TUN,Tunísia,credito_privado,Crédito a famílias e empresas,57.6858,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-TUN,Tunísia,credit_gap,Crédito acima da tendência (credit gap),-6.7286,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+TUN,Tunísia,credit_gap,Crédito acima do ritmo habitual,-6.7286,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 TUN,Tunísia,saldo_fiscal,Saldo do orçamento antes de juros,-1.5072,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 TUN,Tunísia,receita,Receita do Estado,28.955,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 TUN,Tunísia,juros_receita,Juros da dívida pública,12.9962,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -25,7 +25,7 @@ TUN,Tunísia,desemprego,Desemprego,15.108,2025,medido,Banco Mundial WDI (SL.UEM.
 TUN,Tunísia,informalidade,Emprego precário (por conta própria ou familiar),17.9408,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 TUN,Tunísia,neet,Jovens sem estudar nem trabalhar,22.648,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 TUN,Tunísia,informalidade_oit,Emprego informal (sem contrato nem proteção social),17.9408,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-TUN,Tunísia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.337,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+TUN,Tunísia,gini,Desigualdade de rendimentos,0.337,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 TUN,Tunísia,pobreza_monetaria,Pobreza extrema,0.7,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 TUN,Tunísia,mortalidade_infantil,Mortalidade infantil,9.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 TUN,Tunísia,oop_saude,Saúde paga do próprio bolso,37.9398,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

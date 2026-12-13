@@ -6,10 +6,10 @@ NAM,Namíbia,producao_industrial,Crescimento da indústria,-3.0678,2025,substitu
 NAM,Namíbia,emprego_agricultura,Emprego na agricultura,22.3382,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 NAM,Namíbia,va_manufatura,Peso da indústria transformadora,10.0163,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 NAM,Namíbia,inflacao_ipc,Inflação,3.5,2025,medido,FMI WEO (PCPIPCH),
-NAM,Namíbia,juros_reais,Juros reais,6.3803,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+NAM,Namíbia,juros_reais,"Juros, descontada a inflação",6.3803,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 NAM,Namíbia,credito_privado,Crédito a famílias e empresas,55.0558,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 NAM,Namíbia,npl,Crédito malparado,4.3239,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-NAM,Namíbia,credit_gap,Crédito acima da tendência (credit gap),-11.1361,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+NAM,Namíbia,credit_gap,Crédito acima do ritmo habitual,-11.1361,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 NAM,Namíbia,capital_bancario,capital_bancario,11.0554,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 NAM,Namíbia,saldo_fiscal,Saldo do orçamento antes de juros,-0.7014,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 NAM,Namíbia,receita,Receita do Estado,32.8432,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -25,7 +25,7 @@ NAM,Namíbia,desemprego,Desemprego,19.291,2025,medido,Banco Mundial WDI (SL.UEM.
 NAM,Namíbia,informalidade,Emprego precário (por conta própria ou familiar),29.9362,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 NAM,Namíbia,neet,Jovens sem estudar nem trabalhar,31.61,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 NAM,Namíbia,informalidade_oit,Emprego informal (sem contrato nem proteção social),29.9362,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-NAM,Namíbia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+NAM,Namíbia,gini,Desigualdade de rendimentos,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
 NAM,Namíbia,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
 NAM,Namíbia,mortalidade_infantil,Mortalidade infantil,36.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 NAM,Namíbia,oop_saude,Saúde paga do próprio bolso,7.4917,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

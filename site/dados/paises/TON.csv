@@ -6,10 +6,10 @@ TON,Tonga,producao_industrial,Crescimento da indústria,28.2808,2024,substituto 
 TON,Tonga,emprego_agricultura,Emprego na agricultura,23.6094,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 TON,Tonga,va_manufatura,Peso da indústria transformadora,5.5395,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 TON,Tonga,inflacao_ipc,Inflação,3.1,2025,medido,FMI WEO (PCPIPCH),
-TON,Tonga,juros_reais,Juros reais,4.4725,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+TON,Tonga,juros_reais,"Juros, descontada a inflação",4.4725,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 TON,Tonga,credito_privado,Crédito a famílias e empresas,34.1086,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 TON,Tonga,npl,Crédito malparado,13.471,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-TON,Tonga,credit_gap,Crédito acima da tendência (credit gap),-0.3006,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+TON,Tonga,credit_gap,Crédito acima do ritmo habitual,-0.3006,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 TON,Tonga,capital_bancario,capital_bancario,15.0846,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 TON,Tonga,saldo_fiscal,Saldo do orçamento antes de juros,1.5961,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 TON,Tonga,receita,Receita do Estado,49.0243,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ TON,Tonga,desemprego,Desemprego,2.008,2025,medido,Banco Mundial WDI (SL.UEM.TOTL
 TON,Tonga,informalidade,Emprego precário (por conta própria ou familiar),33.6965,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 TON,Tonga,neet,Jovens sem estudar nem trabalhar,25.611,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 TON,Tonga,informalidade_oit,Emprego informal (sem contrato nem proteção social),33.6965,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-TON,Tonga,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.271,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+TON,Tonga,gini,Desigualdade de rendimentos,0.271,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 TON,Tonga,pobreza_monetaria,Pobreza extrema,0.4,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 TON,Tonga,mortalidade_infantil,Mortalidade infantil,7.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 TON,Tonga,oop_saude,Saúde paga do próprio bolso,5.8638,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

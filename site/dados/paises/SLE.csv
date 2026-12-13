@@ -6,10 +6,10 @@ SLE,Serra Leoa,producao_industrial,Crescimento da indústria,2.9006,2025,substit
 SLE,Serra Leoa,emprego_agricultura,Emprego na agricultura,44.4935,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 SLE,Serra Leoa,va_manufatura,Peso da indústria transformadora,6.9578,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 SLE,Serra Leoa,inflacao_ipc,Inflação,7.6,2025,medido,FMI WEO (PCPIPCH),
-SLE,Serra Leoa,reer_desvio,Desvio da taxa de câmbio real face à média,4.1391,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-SLE,Serra Leoa,juros_reais,Juros reais,18.2715,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+SLE,Serra Leoa,reer_desvio,Moeda cara ou barata face ao habitual,4.1391,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+SLE,Serra Leoa,juros_reais,"Juros, descontada a inflação",18.2715,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 SLE,Serra Leoa,credito_privado,Crédito a famílias e empresas,5.5042,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-SLE,Serra Leoa,credit_gap,Crédito acima da tendência (credit gap),1.2178,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SLE,Serra Leoa,credit_gap,Crédito acima do ritmo habitual,1.2178,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SLE,Serra Leoa,saldo_fiscal,Saldo do orçamento antes de juros,0.4425,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 SLE,Serra Leoa,receita,Receita do Estado,12.8011,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 SLE,Serra Leoa,juros_receita,Juros da dívida pública,35.9782,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -25,7 +25,7 @@ SLE,Serra Leoa,desemprego,Desemprego,3.15,2025,medido,Banco Mundial WDI (SL.UEM.
 SLE,Serra Leoa,informalidade,Emprego precário (por conta própria ou familiar),86.0384,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SLE,Serra Leoa,neet,Jovens sem estudar nem trabalhar,46.529,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 SLE,Serra Leoa,informalidade_oit,Emprego informal (sem contrato nem proteção social),86.0384,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-SLE,Serra Leoa,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+SLE,Serra Leoa,gini,Desigualdade de rendimentos,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 SLE,Serra Leoa,pobreza_monetaria,Pobreza extrema,85.3,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 SLE,Serra Leoa,mortalidade_infantil,Mortalidade infantil,54.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SLE,Serra Leoa,oop_saude,Saúde paga do próprio bolso,54.4692,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

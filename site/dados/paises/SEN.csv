@@ -6,9 +6,9 @@ SEN,Senegal,producao_industrial,Crescimento da indústria,16.6835,2025,substitut
 SEN,Senegal,emprego_agricultura,Emprego na agricultura,29.5764,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 SEN,Senegal,va_manufatura,Peso da indústria transformadora,13.2025,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 SEN,Senegal,inflacao_ipc,Inflação,1.4,2025,medido,FMI WEO (PCPIPCH),
-SEN,Senegal,juros_reais,Juros reais,4.2983,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+SEN,Senegal,juros_reais,"Juros, descontada a inflação",4.2983,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 SEN,Senegal,credito_privado,Crédito a famílias e empresas,30.884,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-SEN,Senegal,credit_gap,Crédito acima da tendência (credit gap),-2.2769,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SEN,Senegal,credit_gap,Crédito acima do ritmo habitual,-2.2769,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SEN,Senegal,saldo_fiscal,Saldo do orçamento antes de juros,-1.3888,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 SEN,Senegal,receita,Receita do Estado,20.7896,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 SEN,Senegal,juros_receita,Juros da dívida pública,24.3029,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -24,7 +24,7 @@ SEN,Senegal,desemprego,Desemprego,2.735,2025,medido,Banco Mundial WDI (SL.UEM.TO
 SEN,Senegal,informalidade,Emprego precário (por conta própria ou familiar),62.9816,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SEN,Senegal,neet,Jovens sem estudar nem trabalhar,34.271,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 SEN,Senegal,informalidade_oit,Emprego informal (sem contrato nem proteção social),90.546,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-SEN,Senegal,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.362,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+SEN,Senegal,gini,Desigualdade de rendimentos,0.362,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 SEN,Senegal,pobreza_monetaria,Pobreza extrema,17.9,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 SEN,Senegal,mortalidade_infantil,Mortalidade infantil,28.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SEN,Senegal,oop_saude,Saúde paga do próprio bolso,44.3256,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

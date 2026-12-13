@@ -515,3 +515,17 @@ def test_porque_classe_e_limites_em_o_que_mudou():
     m = mudancas(antes, depois, {v: "dívida pública alta e a subir"})[0]
     assert m["razoes"][:2] == ["a nota desceu abaixo de 55, o limite de Moderado",
                                "mantém o alerta grave «dívida pública alta e a subir», que baixa a classe"]
+
+
+def test_frases_simples_e_duas_leituras():
+    from pipeline import site
+    assert site.frase_leigo("emp", 0.1, "bom") == "a moeda está estável"
+    assert site.frase_leigo("juros_receita", 18.5, "fraco") == "de cada 100 cobrados pelo Estado, 18 vão para juros da dívida"
+    assert site.frase_leigo("saldo_fiscal", -0.1, "bom").startswith("sem contar os juros, o orçamento está quase")
+    assert site.frase_leigo("emp", "x", "bom") == "" and site.frase_leigo("desconhecido", 1, "bom") == ""
+    f = RAIZ / "dados" / "auto" / "2025" / "BRA.yaml"
+    if not f.exists():
+        pytest.skip("sem dados descarregados")
+    r = analisar(yaml.safe_load(f.read_text(encoding="utf-8")), carregar_config(RAIZ / "config" / "v7.9.yaml"))
+    lt = site.leituras(r)
+    assert min(lt["eco"], lt["soc"]) <= r["score"] <= max(lt["eco"], lt["soc"])    # a nota fica entre as duas

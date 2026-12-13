@@ -4,11 +4,11 @@ GRD,Granada,pib_pc_ppp,Rendimento médio por pessoa,21345.9653,2025,medido,Banco
 GRD,Granada,producao_industrial,Crescimento da indústria,10.847,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 GRD,Granada,va_manufatura,Peso da indústria transformadora,3.2958,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 GRD,Granada,inflacao_ipc,Inflação,0.6,2025,medido,FMI WEO (PCPIPCH),
-GRD,Granada,reer_desvio,Desvio da taxa de câmbio real face à média,6.558,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-GRD,Granada,juros_reais,Juros reais,6.1621,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+GRD,Granada,reer_desvio,Moeda cara ou barata face ao habitual,6.558,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+GRD,Granada,juros_reais,"Juros, descontada a inflação",6.1621,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 GRD,Granada,credito_privado,Crédito a famílias e empresas,57.5351,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 GRD,Granada,npl,Crédito malparado,4.0881,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-GRD,Granada,credit_gap,Crédito acima da tendência (credit gap),3.4955,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GRD,Granada,credit_gap,Crédito acima do ritmo habitual,3.4955,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 GRD,Granada,capital_bancario,capital_bancario,11.237,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 GRD,Granada,saldo_fiscal,Saldo do orçamento antes de juros,-1.5315,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 GRD,Granada,receita,Receita do Estado,32.9433,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -22,7 +22,7 @@ GRD,Granada,ied_liquido,Investimento estrangeiro líquido,12.2721,2025,medido,Ba
 GRD,Granada,remessas,Dinheiro enviado por emigrantes,3.3452,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 GRD,Granada,neet,Jovens sem estudar nem trabalhar,20.092,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 GRD,Granada,informalidade_oit,Emprego informal (sem contrato nem proteção social),48.048,2023,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-GRD,Granada,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+GRD,Granada,gini,Desigualdade de rendimentos,0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 GRD,Granada,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 GRD,Granada,mortalidade_infantil,Mortalidade infantil,16.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GRD,Granada,oop_saude,Saúde paga do próprio bolso,48.4813,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

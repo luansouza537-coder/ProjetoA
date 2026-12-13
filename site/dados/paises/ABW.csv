@@ -4,9 +4,9 @@ ABW,Aruba,pib_pc_ppp,Rendimento médio por pessoa,51712.1531,2024,medido,Banco M
 ABW,Aruba,producao_industrial,Crescimento da indústria,0.6249,2023,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 ABW,Aruba,va_manufatura,Peso da indústria transformadora,2.3556,2023,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 ABW,Aruba,inflacao_ipc,Inflação,0.1,2025,medido,FMI WEO (PCPIPCH),
-ABW,Aruba,juros_reais,Juros reais,2.8822,2023,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ABW,Aruba,juros_reais,"Juros, descontada a inflação",2.8822,2023,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 ABW,Aruba,credito_privado,Crédito a famílias e empresas,58.0464,2023,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-ABW,Aruba,credit_gap,Crédito acima da tendência (credit gap),-7.1986,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ABW,Aruba,credit_gap,Crédito acima do ritmo habitual,-7.1986,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 ABW,Aruba,saldo_fiscal,Saldo do orçamento antes de juros,7.7365,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 ABW,Aruba,receita,Receita do Estado,25.055,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 ABW,Aruba,juros_receita,Juros da dívida pública,15.0477,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -43,7 +43,7 @@ ABW,Aruba,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 
 ABW,Aruba,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ABW,Aruba,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ABW,Aruba,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-ABW,Aruba,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+ABW,Aruba,gini,Desigualdade de rendimentos,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ABW,Aruba,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ABW,Aruba,informalidade_oit,Emprego informal (sem contrato nem proteção social),36.11,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 ABW,Aruba,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

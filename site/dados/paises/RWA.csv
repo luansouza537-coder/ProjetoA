@@ -6,10 +6,10 @@ RWA,Ruanda,producao_industrial,Crescimento da indústria,11.1511,2025,substituto
 RWA,Ruanda,emprego_agricultura,Emprego na agricultura,35.0514,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 RWA,Ruanda,va_manufatura,Peso da indústria transformadora,8.3162,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 RWA,Ruanda,inflacao_ipc,Inflação,7.0,2025,medido,FMI WEO (PCPIPCH),
-RWA,Ruanda,juros_reais,Juros reais,7.2803,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+RWA,Ruanda,juros_reais,"Juros, descontada a inflação",7.2803,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 RWA,Ruanda,credito_privado,Crédito a famílias e empresas,22.0867,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 RWA,Ruanda,npl,Crédito malparado,4.1843,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-RWA,Ruanda,credit_gap,Crédito acima da tendência (credit gap),-2.1969,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+RWA,Ruanda,credit_gap,Crédito acima do ritmo habitual,-2.1969,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 RWA,Ruanda,capital_bancario,capital_bancario,12.3846,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 RWA,Ruanda,saldo_fiscal,Saldo do orçamento antes de juros,-2.1174,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 RWA,Ruanda,receita,Receita do Estado,18.908,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ RWA,Ruanda,desemprego,Desemprego,11.363,2025,medido,Banco Mundial WDI (SL.UEM.TO
 RWA,Ruanda,informalidade,Emprego precário (por conta própria ou familiar),39.3559,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 RWA,Ruanda,neet,Jovens sem estudar nem trabalhar,15.286,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 RWA,Ruanda,informalidade_oit,Emprego informal (sem contrato nem proteção social),90.055,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-RWA,Ruanda,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.394,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+RWA,Ruanda,gini,Desigualdade de rendimentos,0.394,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 RWA,Ruanda,pobreza_monetaria,Pobreza extrema,38.6,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 RWA,Ruanda,mortalidade_infantil,Mortalidade infantil,29.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 RWA,Ruanda,oop_saude,Saúde paga do próprio bolso,4.1,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

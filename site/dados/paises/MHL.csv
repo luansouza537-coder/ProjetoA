@@ -15,7 +15,7 @@ MHL,Ilhas Marshall,ied_liquido,Investimento estrangeiro líquido,4.6873,2024,med
 MHL,Ilhas Marshall,remessas,Dinheiro enviado por emigrantes,23.4766,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 MHL,Ilhas Marshall,neet,Jovens sem estudar nem trabalhar,39.972,2021,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MHL,Ilhas Marshall,informalidade_oit,Emprego informal (sem contrato nem proteção social),32.575,2021,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MHL,Ilhas Marshall,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MHL,Ilhas Marshall,gini,Desigualdade de rendimentos,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MHL,Ilhas Marshall,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 MHL,Ilhas Marshall,mortalidade_infantil,Mortalidade infantil,22.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MHL,Ilhas Marshall,oop_saude,Saúde paga do próprio bolso,1.0529,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

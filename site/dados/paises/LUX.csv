@@ -6,10 +6,10 @@ LUX,Luxemburgo,producao_industrial,Crescimento da indústria,-4.8082,2025,substi
 LUX,Luxemburgo,emprego_agricultura,Emprego na agricultura,0.8782,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 LUX,Luxemburgo,va_manufatura,Peso da indústria transformadora,3.7231,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 LUX,Luxemburgo,inflacao_ipc,Inflação,2.5,2025,medido,FMI WEO (PCPIPCH),
-LUX,Luxemburgo,reer_desvio,Desvio da taxa de câmbio real face à média,0.2567,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+LUX,Luxemburgo,reer_desvio,Moeda cara ou barata face ao habitual,0.2567,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
 LUX,Luxemburgo,credito_privado,Crédito a famílias e empresas,85.1436,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 LUX,Luxemburgo,npl,Crédito malparado,2.2333,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-LUX,Luxemburgo,credit_gap,Crédito acima da tendência (credit gap),-17.9369,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+LUX,Luxemburgo,credit_gap,Crédito acima do ritmo habitual,-17.9369,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 LUX,Luxemburgo,capital_bancario,capital_bancario,9.2525,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 LUX,Luxemburgo,saldo_fiscal,Saldo do orçamento antes de juros,-2.4079,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 LUX,Luxemburgo,receita,Receita do Estado,47.1076,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -25,7 +25,7 @@ LUX,Luxemburgo,desemprego,Desemprego,6.343,2025,medido,Banco Mundial WDI (SL.UEM
 LUX,Luxemburgo,informalidade,Emprego precário (por conta própria ou familiar),6.9475,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LUX,Luxemburgo,neet,Jovens sem estudar nem trabalhar,7.732,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LUX,Luxemburgo,informalidade_oit,Emprego informal (sem contrato nem proteção social),4.435,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LUX,Luxemburgo,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.336,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+LUX,Luxemburgo,gini,Desigualdade de rendimentos,0.336,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 LUX,Luxemburgo,pobreza_monetaria,Pobreza extrema,0.1,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 LUX,Luxemburgo,mortalidade_infantil,Mortalidade infantil,1.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LUX,Luxemburgo,oop_saude,Saúde paga do próprio bolso,8.5046,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

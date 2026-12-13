@@ -6,11 +6,11 @@ CHE,Suíça,producao_industrial,Crescimento da indústria,-0.5312,2025,substitut
 CHE,Suíça,emprego_agricultura,Emprego na agricultura,2.2418,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 CHE,Suíça,va_manufatura,Peso da indústria transformadora,18.9254,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 CHE,Suíça,inflacao_ipc,Inflação,0.2,2025,medido,FMI WEO (PCPIPCH),
-CHE,Suíça,reer_desvio,Desvio da taxa de câmbio real face à média,4.7434,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-CHE,Suíça,juros_reais,Juros reais,2.5274,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+CHE,Suíça,reer_desvio,Moeda cara ou barata face ao habitual,4.7434,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+CHE,Suíça,juros_reais,"Juros, descontada a inflação",2.5274,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 CHE,Suíça,credito_privado,Crédito a famílias e empresas,152.5856,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 CHE,Suíça,npl,Crédito malparado,0.7744,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-CHE,Suíça,credit_gap,Crédito acima da tendência (credit gap),-3.471,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+CHE,Suíça,credit_gap,Crédito acima do ritmo habitual,-3.471,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 CHE,Suíça,capital_bancario,capital_bancario,7.5587,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 CHE,Suíça,saldo_fiscal,Saldo do orçamento antes de juros,0.2065,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 CHE,Suíça,receita,Receita do Estado,32.0638,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ CHE,Suíça,desemprego,Desemprego,4.873,2025,medido,Banco Mundial WDI (SL.UEM.TO
 CHE,Suíça,informalidade,Emprego precário (por conta própria ou familiar),9.5971,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 CHE,Suíça,neet,Jovens sem estudar nem trabalhar,6.993,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 CHE,Suíça,informalidade_oit,Emprego informal (sem contrato nem proteção social),1.093,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-CHE,Suíça,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.335,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+CHE,Suíça,gini,Desigualdade de rendimentos,0.335,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 CHE,Suíça,pobreza_monetaria,Pobreza extrema,0.1,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 CHE,Suíça,mortalidade_infantil,Mortalidade infantil,3.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 CHE,Suíça,oop_saude,Saúde paga do próprio bolso,22.0274,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

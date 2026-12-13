@@ -6,10 +6,10 @@ PRT,Portugal,producao_industrial,Crescimento da indústria,1.3957,2025,substitut
 PRT,Portugal,emprego_agricultura,Emprego na agricultura,2.7762,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 PRT,Portugal,va_manufatura,Peso da indústria transformadora,11.2963,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 PRT,Portugal,inflacao_ipc,Inflação,2.2,2025,medido,FMI WEO (PCPIPCH),
-PRT,Portugal,reer_desvio,Desvio da taxa de câmbio real face à média,0.0683,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+PRT,Portugal,reer_desvio,Moeda cara ou barata face ao habitual,0.0683,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
 PRT,Portugal,credito_privado,Crédito a famílias e empresas,77.1182,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 PRT,Portugal,npl,Crédito malparado,2.3441,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-PRT,Portugal,credit_gap,Crédito acima da tendência (credit gap),-15.916,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+PRT,Portugal,credit_gap,Crédito acima do ritmo habitual,-15.916,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 PRT,Portugal,capital_bancario,capital_bancario,7.5306,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 PRT,Portugal,saldo_fiscal,Saldo do orçamento antes de juros,2.4046,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 PRT,Portugal,receita,Receita do Estado,43.3578,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -25,7 +25,7 @@ PRT,Portugal,desemprego,Desemprego,6.164,2025,medido,Banco Mundial WDI (SL.UEM.T
 PRT,Portugal,informalidade,Emprego precário (por conta própria ou familiar),9.657,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 PRT,Portugal,neet,Jovens sem estudar nem trabalhar,6.913,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 PRT,Portugal,informalidade_oit,Emprego informal (sem contrato nem proteção social),2.328,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-PRT,Portugal,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.339,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+PRT,Portugal,gini,Desigualdade de rendimentos,0.339,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 PRT,Portugal,pobreza_monetaria,Pobreza extrema,0.4,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 PRT,Portugal,mortalidade_infantil,Mortalidade infantil,2.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 PRT,Portugal,oop_saude,Saúde paga do próprio bolso,28.1935,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

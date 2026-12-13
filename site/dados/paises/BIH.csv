@@ -6,10 +6,10 @@ BIH,Bósnia e Herzegovina,producao_industrial,Crescimento da indústria,-2.0068,
 BIH,Bósnia e Herzegovina,emprego_agricultura,Emprego na agricultura,16.709,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 BIH,Bósnia e Herzegovina,va_manufatura,Peso da indústria transformadora,12.028,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 BIH,Bósnia e Herzegovina,inflacao_ipc,Inflação,4.0,2025,medido,FMI WEO (PCPIPCH),
-BIH,Bósnia e Herzegovina,juros_reais,Juros reais,1.0511,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BIH,Bósnia e Herzegovina,juros_reais,"Juros, descontada a inflação",1.0511,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 BIH,Bósnia e Herzegovina,credito_privado,Crédito a famílias e empresas,50.5144,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 BIH,Bósnia e Herzegovina,npl,Crédito malparado,3.1522,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-BIH,Bósnia e Herzegovina,credit_gap,Crédito acima da tendência (credit gap),-3.2064,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BIH,Bósnia e Herzegovina,credit_gap,Crédito acima do ritmo habitual,-3.2064,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 BIH,Bósnia e Herzegovina,capital_bancario,capital_bancario,10.6451,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 BIH,Bósnia e Herzegovina,saldo_fiscal,Saldo do orçamento antes de juros,-1.5489,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 BIH,Bósnia e Herzegovina,receita,Receita do Estado,41.6456,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ BIH,Bósnia e Herzegovina,desemprego,Desemprego,11.037,2025,medido,Banco Mundial
 BIH,Bósnia e Herzegovina,informalidade,Emprego precário (por conta própria ou familiar),18.1102,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BIH,Bósnia e Herzegovina,neet,Jovens sem estudar nem trabalhar,14.475,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 BIH,Bósnia e Herzegovina,informalidade_oit,Emprego informal (sem contrato nem proteção social),14.098,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-BIH,Bósnia e Herzegovina,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.303,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+BIH,Bósnia e Herzegovina,gini,Desigualdade de rendimentos,0.303,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 BIH,Bósnia e Herzegovina,pobreza_monetaria,Pobreza extrema,0.3,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 BIH,Bósnia e Herzegovina,mortalidade_infantil,Mortalidade infantil,5.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BIH,Bósnia e Herzegovina,oop_saude,Saúde paga do próprio bolso,30.9606,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

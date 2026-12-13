@@ -4,11 +4,11 @@ KNA,São Cristóvão e Neves,pib_pc_ppp,Rendimento médio por pessoa,36777.2627,
 KNA,São Cristóvão e Neves,producao_industrial,Crescimento da indústria,2.502,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 KNA,São Cristóvão e Neves,va_manufatura,Peso da indústria transformadora,3.9587,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 KNA,São Cristóvão e Neves,inflacao_ipc,Inflação,0.8,2025,medido,FMI WEO (PCPIPCH),
-KNA,São Cristóvão e Neves,reer_desvio,Desvio da taxa de câmbio real face à média,6.8269,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-KNA,São Cristóvão e Neves,juros_reais,Juros reais,3.7379,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+KNA,São Cristóvão e Neves,reer_desvio,Moeda cara ou barata face ao habitual,6.8269,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+KNA,São Cristóvão e Neves,juros_reais,"Juros, descontada a inflação",3.7379,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 KNA,São Cristóvão e Neves,credito_privado,Crédito a famílias e empresas,65.0318,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 KNA,São Cristóvão e Neves,npl,Crédito malparado,15.8318,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-KNA,São Cristóvão e Neves,credit_gap,Crédito acima da tendência (credit gap),3.3514,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+KNA,São Cristóvão e Neves,credit_gap,Crédito acima do ritmo habitual,3.3514,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 KNA,São Cristóvão e Neves,capital_bancario,capital_bancario,13.0708,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 KNA,São Cristóvão e Neves,saldo_fiscal,Saldo do orçamento antes de juros,-10.4597,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 KNA,São Cristóvão e Neves,receita,Receita do Estado,30.8658,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -55,7 +55,7 @@ KNA,São Cristóvão e Neves,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,
 KNA,São Cristóvão e Neves,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KNA,São Cristóvão e Neves,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KNA,São Cristóvão e Neves,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-KNA,São Cristóvão e Neves,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+KNA,São Cristóvão e Neves,gini,Desigualdade de rendimentos,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KNA,São Cristóvão e Neves,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KNA,São Cristóvão e Neves,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 KNA,São Cristóvão e Neves,informalidade_oit,Emprego informal (sem contrato nem proteção social),36.11,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos

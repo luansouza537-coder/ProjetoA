@@ -6,10 +6,10 @@ GIN,Guiné,producao_industrial,Crescimento da indústria,10.7676,2025,substituto
 GIN,Guiné,emprego_agricultura,Emprego na agricultura,47.3584,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 GIN,Guiné,va_manufatura,Peso da indústria transformadora,12.7454,2022,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 GIN,Guiné,inflacao_ipc,Inflação,3.1,2025,medido,FMI WEO (PCPIPCH),
-GIN,Guiné,juros_reais,Juros reais,10.931,2001,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+GIN,Guiné,juros_reais,"Juros, descontada a inflação",10.931,2001,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 GIN,Guiné,credito_privado,Crédito a famílias e empresas,10.574,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 GIN,Guiné,npl,Crédito malparado,6.6901,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-GIN,Guiné,credit_gap,Crédito acima da tendência (credit gap),-0.9006,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GIN,Guiné,credit_gap,Crédito acima do ritmo habitual,-0.9006,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 GIN,Guiné,capital_bancario,capital_bancario,11.3531,2021,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 GIN,Guiné,saldo_fiscal,Saldo do orçamento antes de juros,-5.4333,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 GIN,Guiné,receita,Receita do Estado,12.5489,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ GIN,Guiné,desemprego,Desemprego,5.163,2025,medido,Banco Mundial WDI (SL.UEM.TOT
 GIN,Guiné,informalidade,Emprego precário (por conta própria ou familiar),79.1688,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 GIN,Guiné,neet,Jovens sem estudar nem trabalhar,26.694,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 GIN,Guiné,informalidade_oit,Emprego informal (sem contrato nem proteção social),79.1688,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-GIN,Guiné,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+GIN,Guiné,gini,Desigualdade de rendimentos,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 GIN,Guiné,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 GIN,Guiné,mortalidade_infantil,Mortalidade infantil,59.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GIN,Guiné,oop_saude,Saúde paga do próprio bolso,54.4157,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

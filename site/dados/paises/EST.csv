@@ -8,7 +8,7 @@ EST,Estónia,va_manufatura,Peso da indústria transformadora,10.7814,2025,medido
 EST,Estónia,inflacao_ipc,Inflação,4.8,2025,medido,FMI WEO (PCPIPCH),
 EST,Estónia,credito_privado,Crédito a famílias e empresas,60.5354,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 EST,Estónia,npl,Crédito malparado,1.3323,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-EST,Estónia,credit_gap,Crédito acima da tendência (credit gap),-3.0088,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+EST,Estónia,credit_gap,Crédito acima do ritmo habitual,-3.0088,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 EST,Estónia,capital_bancario,capital_bancario,8.5174,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 EST,Estónia,saldo_fiscal,Saldo do orçamento antes de juros,-1.7845,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 EST,Estónia,receita,Receita do Estado,43.1774,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -24,7 +24,7 @@ EST,Estónia,desemprego,Desemprego,8.313,2025,medido,Banco Mundial WDI (SL.UEM.T
 EST,Estónia,informalidade,Emprego precário (por conta própria ou familiar),7.0928,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 EST,Estónia,neet,Jovens sem estudar nem trabalhar,10.896,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 EST,Estónia,informalidade_oit,Emprego informal (sem contrato nem proteção social),6.104,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-EST,Estónia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.307,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+EST,Estónia,gini,Desigualdade de rendimentos,0.307,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 EST,Estónia,pobreza_monetaria,Pobreza extrema,0.3,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 EST,Estónia,mortalidade_infantil,Mortalidade infantil,1.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 EST,Estónia,oop_saude,Saúde paga do próprio bolso,21.3818,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

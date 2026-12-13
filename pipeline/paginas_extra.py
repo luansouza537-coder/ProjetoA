@@ -16,7 +16,7 @@ CORTES = {"Forte": 75, "Moderado": 55, "Intermédio": 40, "Frágil": 25}     # n
 VETO_CURTO = {
     "divida": "dívida pública alta e a subir", "inflacao": "inflação muito alta", "reservas": "reservas muito baixas",
     "emp": "moeda sob forte pressão", "servico_divida": "pagamento da dívida externa acima de 40% das exportações",
-    "conflito": "guerra", "default": "default da dívida",
+    "conflito": "guerra", "default": "deixou de pagar a dívida",
 }
 
 

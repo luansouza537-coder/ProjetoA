@@ -6,9 +6,9 @@ MLI,Mali,producao_industrial,Crescimento da indústria,0.6313,2025,substituto (i
 MLI,Mali,emprego_agricultura,Emprego na agricultura,63.0137,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 MLI,Mali,va_manufatura,Peso da indústria transformadora,7.4599,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 MLI,Mali,inflacao_ipc,Inflação,2.3,2025,medido,FMI WEO (PCPIPCH),
-MLI,Mali,juros_reais,Juros reais,3.6368,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MLI,Mali,juros_reais,"Juros, descontada a inflação",3.6368,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 MLI,Mali,credito_privado,Crédito a famílias e empresas,20.4131,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-MLI,Mali,credit_gap,Crédito acima da tendência (credit gap),-3.7568,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MLI,Mali,credit_gap,Crédito acima do ritmo habitual,-3.7568,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 MLI,Mali,saldo_fiscal,Saldo do orçamento antes de juros,-0.0351,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 MLI,Mali,receita,Receita do Estado,18.609,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 MLI,Mali,juros_receita,Juros da dívida pública,8.0228,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -23,7 +23,7 @@ MLI,Mali,desemprego,Desemprego,2.831,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.
 MLI,Mali,informalidade,Emprego precário (por conta própria ou familiar),75.76,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MLI,Mali,neet,Jovens sem estudar nem trabalhar,30.122,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MLI,Mali,informalidade_oit,Emprego informal (sem contrato nem proteção social),92.768,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MLI,Mali,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.357,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+MLI,Mali,gini,Desigualdade de rendimentos,0.357,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 MLI,Mali,pobreza_monetaria,Pobreza extrema,36.1,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 MLI,Mali,mortalidade_infantil,Mortalidade infantil,47.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MLI,Mali,oop_saude,Saúde paga do próprio bolso,47.2299,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

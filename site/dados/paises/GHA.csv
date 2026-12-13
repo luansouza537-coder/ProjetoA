@@ -6,10 +6,10 @@ GHA,Gana,producao_industrial,Crescimento da indústria,2.3046,2025,substituto (i
 GHA,Gana,emprego_agricultura,Emprego na agricultura,34.5736,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 GHA,Gana,va_manufatura,Peso da indústria transformadora,10.1065,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 GHA,Gana,inflacao_ipc,Inflação,14.2,2025,medido,FMI WEO (PCPIPCH),
-GHA,Gana,reer_desvio,Desvio da taxa de câmbio real face à média,20.1953,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+GHA,Gana,reer_desvio,Moeda cara ou barata face ao habitual,20.1953,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
 GHA,Gana,credito_privado,Crédito a famílias e empresas,7.9139,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 GHA,Gana,npl,Crédito malparado,18.9178,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-GHA,Gana,credit_gap,Crédito acima da tendência (credit gap),-3.7826,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GHA,Gana,credit_gap,Crédito acima do ritmo habitual,-3.7826,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 GHA,Gana,capital_bancario,capital_bancario,6.6024,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 GHA,Gana,saldo_fiscal,Saldo do orçamento antes de juros,2.1333,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 GHA,Gana,receita,Receita do Estado,15.681,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ GHA,Gana,desemprego,Desemprego,2.979,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.
 GHA,Gana,informalidade,Emprego precário (por conta própria ou familiar),59.9597,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 GHA,Gana,neet,Jovens sem estudar nem trabalhar,18.233,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 GHA,Gana,informalidade_oit,Emprego informal (sem contrato nem proteção social),89.952,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-GHA,Gana,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+GHA,Gana,gini,Desigualdade de rendimentos,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 GHA,Gana,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 GHA,Gana,mortalidade_infantil,Mortalidade infantil,27.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GHA,Gana,oop_saude,Saúde paga do próprio bolso,26.6772,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

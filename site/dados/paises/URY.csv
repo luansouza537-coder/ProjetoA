@@ -6,11 +6,11 @@ URY,Uruguai,producao_industrial,Crescimento da indústria,2.4967,2025,substituto
 URY,Uruguai,emprego_agricultura,Emprego na agricultura,8.0708,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 URY,Uruguai,va_manufatura,Peso da indústria transformadora,9.9574,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 URY,Uruguai,inflacao_ipc,Inflação,4.7,2025,medido,FMI WEO (PCPIPCH),
-URY,Uruguai,reer_desvio,Desvio da taxa de câmbio real face à média,10.9202,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-URY,Uruguai,juros_reais,Juros reais,5.491,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+URY,Uruguai,reer_desvio,Moeda cara ou barata face ao habitual,10.9202,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+URY,Uruguai,juros_reais,"Juros, descontada a inflação",5.491,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 URY,Uruguai,credito_privado,Crédito a famílias e empresas,30.7576,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 URY,Uruguai,npl,Crédito malparado,1.5225,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-URY,Uruguai,credit_gap,Crédito acima da tendência (credit gap),3.9183,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+URY,Uruguai,credit_gap,Crédito acima do ritmo habitual,3.9183,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 URY,Uruguai,capital_bancario,capital_bancario,10.4603,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 URY,Uruguai,saldo_fiscal,Saldo do orçamento antes de juros,-1.2799,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 URY,Uruguai,receita,Receita do Estado,28.0847,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ URY,Uruguai,desemprego,Desemprego,7.516,2025,medido,Banco Mundial WDI (SL.UEM.TO
 URY,Uruguai,informalidade,Emprego precário (por conta própria ou familiar),24.365,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 URY,Uruguai,neet,Jovens sem estudar nem trabalhar,12.623,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 URY,Uruguai,informalidade_oit,Emprego informal (sem contrato nem proteção social),32.695,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-URY,Uruguai,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.4,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+URY,Uruguai,gini,Desigualdade de rendimentos,0.4,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 URY,Uruguai,pobreza_monetaria,Pobreza extrema,0.2,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 URY,Uruguai,mortalidade_infantil,Mortalidade infantil,6.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 URY,Uruguai,oop_saude,Saúde paga do próprio bolso,17.0981,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

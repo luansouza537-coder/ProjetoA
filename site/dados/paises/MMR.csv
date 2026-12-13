@@ -5,9 +5,9 @@ MMR,Mianmar (Birmânia),producao_industrial,Crescimento da indústria,-2.3748,20
 MMR,Mianmar (Birmânia),emprego_agricultura,Emprego na agricultura,44.9546,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 MMR,Mianmar (Birmânia),va_manufatura,Peso da indústria transformadora,25.1,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 MMR,Mianmar (Birmânia),inflacao_ipc,Inflação,21.1,2025,medido,FMI WEO (PCPIPCH),
-MMR,Mianmar (Birmânia),juros_reais,Juros reais,9.0078,2020,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MMR,Mianmar (Birmânia),juros_reais,"Juros, descontada a inflação",9.0078,2020,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 MMR,Mianmar (Birmânia),credito_privado,Crédito a famílias e empresas,28.9829,2020,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-MMR,Mianmar (Birmânia),credit_gap,Crédito acima da tendência (credit gap),4.9633,2020,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MMR,Mianmar (Birmânia),credit_gap,Crédito acima do ritmo habitual,4.9633,2020,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 MMR,Mianmar (Birmânia),saldo_fiscal,Saldo do orçamento antes de juros,-2.5645,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 MMR,Mianmar (Birmânia),receita,Receita do Estado,20.2962,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 MMR,Mianmar (Birmânia),juros_receita,Juros da dívida pública,11.7172,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -23,7 +23,7 @@ MMR,Mianmar (Birmânia),desemprego,Desemprego,3.047,2025,medido,Banco Mundial WD
 MMR,Mianmar (Birmânia),informalidade,Emprego precário (por conta própria ou familiar),62.8912,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MMR,Mianmar (Birmânia),neet,Jovens sem estudar nem trabalhar,15.02,2020,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MMR,Mianmar (Birmânia),informalidade_oit,Emprego informal (sem contrato nem proteção social),62.8912,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-MMR,Mianmar (Birmânia),gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+MMR,Mianmar (Birmânia),gini,Desigualdade de rendimentos,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 MMR,Mianmar (Birmânia),pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 MMR,Mianmar (Birmânia),mortalidade_infantil,Mortalidade infantil,32.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MMR,Mianmar (Birmânia),oop_saude,Saúde paga do próprio bolso,71.1259,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -6,10 +6,10 @@ IRL,Irlanda,producao_industrial,Crescimento da indústria,27.9527,2025,substitut
 IRL,Irlanda,emprego_agricultura,Emprego na agricultura,3.8532,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 IRL,Irlanda,va_manufatura,Peso da indústria transformadora,33.9251,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 IRL,Irlanda,inflacao_ipc,Inflação,2.1,2025,medido,FMI WEO (PCPIPCH),
-IRL,Irlanda,reer_desvio,Desvio da taxa de câmbio real face à média,2.1274,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+IRL,Irlanda,reer_desvio,Moeda cara ou barata face ao habitual,2.1274,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
 IRL,Irlanda,credito_privado,Crédito a famílias e empresas,23.7845,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 IRL,Irlanda,npl,Crédito malparado,1.2277,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-IRL,Irlanda,credit_gap,Crédito acima da tendência (credit gap),0.517,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+IRL,Irlanda,credit_gap,Crédito acima do ritmo habitual,0.517,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 IRL,Irlanda,capital_bancario,capital_bancario,9.5119,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 IRL,Irlanda,saldo_fiscal,Saldo do orçamento antes de juros,2.1946,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 IRL,Irlanda,receita,Receita do Estado,24.1711,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -25,7 +25,7 @@ IRL,Irlanda,desemprego,Desemprego,4.632,2025,medido,Banco Mundial WDI (SL.UEM.TO
 IRL,Irlanda,informalidade,Emprego precário (por conta própria ou familiar),9.6377,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 IRL,Irlanda,neet,Jovens sem estudar nem trabalhar,6.372,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 IRL,Irlanda,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.419,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-IRL,Irlanda,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.29,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+IRL,Irlanda,gini,Desigualdade de rendimentos,0.29,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 IRL,Irlanda,pobreza_monetaria,Pobreza extrema,0.1,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 IRL,Irlanda,mortalidade_infantil,Mortalidade infantil,3.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 IRL,Irlanda,oop_saude,Saúde paga do próprio bolso,10.6071,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

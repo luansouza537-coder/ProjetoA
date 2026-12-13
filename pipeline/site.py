@@ -59,16 +59,16 @@ RENDIMENTO = {"alto": "Alto", "medio_alto": "Médio-alto", "medio_baixo": "Médi
 # indicador: (nome simples, formato do valor, casas decimais)
 INDIC = {
     "crescimento_pib": ("Crescimento da economia", "{v}% ao ano", 1),
-    "pib_pc_ppp": ("Rendimento médio por pessoa", "{v} dólares por ano (paridade de poder de compra)", 0),
+    "pib_pc_ppp": ("Rendimento médio por pessoa", "{v} dólares por ano, ajustados ao custo de vida", 0),
     "fbkf": ("Investimento", "{v}% do PIB", 1),
     "producao_industrial": ("Crescimento da indústria", "{v}% ao ano", 1),
     "emprego_agricultura": ("Emprego na agricultura", "{v}% dos empregos", 1),
     "va_manufatura": ("Peso da indústria transformadora", "{v}% do PIB", 1),
     "inflacao_ipc": ("Inflação", "{v}% ao ano", 1),
-    "reer_desvio": ("Desvio da taxa de câmbio real face à média", "{v}%", 1),
-    "juros_reais": ("Juros reais", "{v} pontos percentuais", 1),
+    "reer_desvio": ("Moeda cara ou barata face ao habitual", "{v}% de diferença face à média de 10 anos", 1),
+    "juros_reais": ("Juros, descontada a inflação", "{v}% ao ano", 1),
     "credito_privado": ("Crédito a famílias e empresas", "{v}% do PIB", 0),
-    "credit_gap": ("Crédito acima da tendência (credit gap)", "{v} pontos do PIB", 1),
+    "credit_gap": ("Crédito acima do ritmo habitual", "{v} pontos do PIB", 1),
     "npl": ("Crédito malparado", "{v}% dos empréstimos", 1),
     "saldo_fiscal": ("Saldo do orçamento antes de juros", "{v}% do PIB", 1),
     "receita": ("Receita do Estado", "{v}% do PIB", 1),
@@ -80,13 +80,13 @@ INDIC = {
     "divida_externa": ("Dívida externa", "{v}% do rendimento nacional", 0),
     "servico_divida": ("Pagamento da dívida externa", "{v}% das exportações", 1),
     "remessas": ("Dinheiro enviado por emigrantes", "{v}% do PIB", 1),
-    "basic_balance": ("Saldo externo básico (conta corrente + investimento estrangeiro)", "{v}% do PIB", 1),
+    "basic_balance": ("Saldo com o exterior, contando o investimento estrangeiro", "{v}% do PIB", 1),
     "ied_liquido": ("Investimento estrangeiro líquido", "{v}% do PIB", 1),
     "dep_energia": ("Energia importada", "{v}% do consumo", 0),
     "desemprego": ("Desemprego", "{v}%", 1),
     "neet": ("Jovens sem estudar nem trabalhar", "{v}%", 1),
     "informalidade": ("Emprego precário (por conta própria ou familiar)", "{v}% dos empregos", 0),
-    "gini": ("Desigualdade de rendimentos (Gini, 0 a 1)", "{v}", 2),
+    "gini": ("Desigualdade de rendimentos", "{v} (0 = todos iguais; 1 = um tem tudo)", 2),
     "pobreza_monetaria": ("Pobreza extrema", "{v}% da população", 1),
     "pobreza_multidim": ("Pobreza multidimensional (falta de saúde, educação e condições de vida)", "{v}% da população", 1),
     "mortalidade_infantil": ("Mortalidade infantil", "{v} por mil nascimentos", 1),
@@ -119,7 +119,7 @@ INDIC = {
     "mulheres_poder": ("Poder político das mulheres (V-Dem, 0 a 100)", "{v}", 0),
     "combustiveis_exportacoes": ("Peso do petróleo e gás nas exportações", "{v}% das exportações de bens", 0),
     "participacao_feminina": ("Mulheres no mercado de trabalho", "{v} por cada 100 homens", 0),
-    "emp": ("Pressão sobre a moeda", "{v} desvios face ao normal do país", 1),
+    "emp": ("Pressão sobre a moeda", "{v} (acima de 2 é pressão forte)", 1),
     "divida_familias": ("Dívida das famílias", "{v}% do PIB", 0),
     "divida_curto_prazo": ("Dívida externa a pagar num ano", "{v}% das reservas", 0),
     "protecao_social": ("Pessoas com alguma proteção social", "{v}% da população", 0),
@@ -139,6 +139,58 @@ INDIC = {
     "dependencia_idosos": ("População com 65 ou mais anos", "{v}% do total", 1),
     "saldo_migratorio": ("Saldo migratório", "{v}% da população por ano", 2),
 }
+# Frase simples por indicador técnico, conforme a leitura (bom / medio / fraco). Função (valor, leitura) -> texto.
+LEIGO = {
+    "emp": {"bom": "a moeda está estável", "medio": "a moeda está sob alguma pressão",
+            "fraco": "a moeda está a cair e as reservas a esvaziar mais do que o normal"},
+    "reer_desvio": {"bom": "a moeda está perto do seu valor habitual", "medio": "a moeda afastou-se do valor habitual",
+                    "fraco": "a moeda está muito afastada do valor habitual: risco de correção brusca"},
+    "juros_reais": lambda v, n: ("juros equilibrados: poupar compensa e o crédito não é caro demais" if n == "bom" else
+                                 "juros acima da inflação, mas altos: o crédito fica caro" if v > 4 else
+                                 "juros abaixo da inflação: quem poupa perde dinheiro"),
+    "npl": {"bom": "poucos empréstimos por pagar", "medio": "parte dos empréstimos não está a ser paga",
+            "fraco": "muitos empréstimos não estão a ser pagos: os bancos ficam frágeis"},
+    "saldo_fiscal": lambda v, n: ("o Estado cobre as despesas com o que cobra, sem contar os juros" if v >= 0 else
+                                  "sem contar os juros, o orçamento está quase equilibrado" if v > -1 else
+                                  "o Estado gasta mais do que cobra, mesmo sem contar os juros"),
+    "juros_receita": lambda v, n: f"de cada 100 cobrados pelo Estado, {_n(v, 0)} vão para juros da dívida",
+    "servico_divida": lambda v, n: f"de cada 100 ganhos com exportações, {_n(v, 0)} vão para pagar dívida externa",
+    "reservas_meses": lambda v, n: f"as reservas pagariam {_n(v, 0) if v >= 2 else _n(v, 1)} meses de importações se as exportações parassem",
+    "conta_corrente": lambda v, n: ("o país recebe do exterior mais do que gasta" if v >= 0 else
+                                    "o país gasta no exterior um pouco mais do que recebe" if n != "fraco" else
+                                    "o país gasta no exterior muito mais do que recebe e precisa de financiamento"),
+    "basic_balance": lambda v, n: ("as entradas de dinheiro do exterior cobrem as saídas" if v >= 0 else
+                                   "as saídas de dinheiro para o exterior superam as entradas"),
+    "divida_curto_prazo": lambda v, n: f"a dívida externa a pagar este ano equivale a {_n(v, 0)}% das reservas",
+    "fbkf": {"bom": "investe-se o suficiente para crescer", "medio": "investe-se pouco para crescer depressa",
+             "fraco": "investe-se muito pouco: o crescimento futuro fica limitado"},
+    "gini": {"bom": "desigualdade baixa", "medio": "desigualdade média", "fraco": "desigualdade alta"},
+    "credito_privado": lambda v, n: ("crédito em nível saudável" if n == "bom" else
+                                     "pouco crédito: famílias e empresas têm dificuldade em pedir emprestado" if v < 60 else
+                                     "muito crédito: risco de endividamento excessivo"),
+    "dependencia_idosos": {"bom": "população jovem", "medio": "a população está a envelhecer",
+                           "fraco": "população envelhecida: mais pressão sobre pensões e saúde"},
+    "tfr": lambda v, n: ("natalidade equilibrada" if n == "bom" else
+                         "poucos filhos: a população vai envelhecer e diminuir" if v < 2 else
+                         "muitos filhos: a população cresce depressa"),
+    "saldo_migratorio": lambda v, n: ("entra mais gente do que sai" if v > 0 else "sai mais gente do que entra"),
+    "rsf": {"bom": "imprensa livre", "medio": "imprensa com limitações", "fraco": "imprensa sob forte pressão"},
+    "ituc": {"bom": "direitos laborais respeitados", "medio": "violações dos direitos laborais",
+             "fraco": "os direitos laborais não são garantidos"},
+    "idh_d": {"bom": "bom desenvolvimento, bem repartido", "medio": "desenvolvimento médio ou mal repartido",
+              "fraco": "desenvolvimento baixo"},
+    "pefa": {"bom": "estatísticas oficiais fiáveis", "medio": "estatísticas oficiais com falhas",
+             "fraco": "estatísticas oficiais pouco fiáveis: os outros números merecem cautela"},
+}
+
+
+def frase_leigo(fid: str, valor, nivel: str) -> str:
+    f = LEIGO.get(fid)
+    if f is None or not isinstance(valor, (int, float)):
+        return ""
+    return f(valor, nivel) if callable(f) else f.get(nivel, "")
+
+
 VETO_TXT = {
     "divida": "A dívida pública está acima do nível preocupante para este tipo de país e continua a subir.",
     "inflacao": "A inflação está muito alta (acima de 25% ao ano).",
@@ -498,7 +550,12 @@ def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
         textura = f'<div class="heroi-ascii" aria-hidden="true"><div class="heroi-mapa"><pre>{ascii_txt}</pre>{marca}</div></div>'
 
     crises = forte_crit = ""
+    servir_risco = ("Alertas graves — guerra, dívida a subir, inflação descontrolada, reservas a esgotar — aparecem "
+                    "em cada ficha, e o método foi testado contra as crises de 2005 a 2021.")
     if taxas:
+        servir_risco = (f"Testado com os dados de 2005 a 2021: dos países com nota Forte, {_n(taxas[0][1], 0)} em cada 100 "
+                        f"tiveram uma crise de dívida ou de moeda nos 3 anos seguintes; dos Críticos, {_n(taxas[-1][1], 0)} em cada 100. "
+                        '<a href="validacao.html">Como testámos</a>.')
         crises = (f'<div class="contraste"><div><span class="rotulo">Nota Forte</span><span class="contraste-n">{_n(taxas[0][1], 0)}'
                   f'<small>em 100</small></span><span>tiveram uma crise de dívida ou de moeda nos 3 anos seguintes.</span></div>'
                   f'<div><span class="rotulo">Nota Crítico</span><span class="contraste-n">{_n(taxas[-1][1], 0)}'
@@ -528,6 +585,19 @@ na nota, de onde vem cada número e o que falta.</p>
 </div>
 </section>
 <script type="application/json" id="dados-nomes">{nomes}</script>
+
+<section class="faixa">
+<header class="cab-secao"><p class="rotulo">Para que serve</p><h2>Um retrato rápido e honesto de cada país</h2>
+<p>Para quem lê as notícias, estuda, investe ou pensa em mudar de país e quer saber se um país está sólido,
+a melhorar ou a piorar — sem ter de juntar dezenas de bases de dados.</p></header>
+<ol class="cartoes">
+<li class="cartao"><span class="area-n">01</span><h3>Perceber um país</h3><p>Não é um número solto: cada ficha mostra
+área a área o que está bem e o que está mal, de onde vem cada dado e o que falta.</p></li>
+<li class="cartao"><span class="area-n">02</span><h3>Comparar com as mesmas regras</h3><p>Os {len(ok)} países são medidos
+da mesma forma, por isso dá para pôr lado a lado o Brasil, Portugal ou a média da região.</p></li>
+<li class="cartao"><span class="area-n">03</span><h3>Ver sinais de risco a tempo</h3><p>{servir_risco}</p></li>
+</ol>
+</section>
 
 <section class="faixa">
 <header class="cab-secao"><p class="rotulo">Mapa {ano}</p><h2>O mundo em {ano}</h2>
@@ -587,25 +657,70 @@ de Moderado sem liberdades e justiça mínimas, ou com dados para menos de 65% d
 
 # ---------------------------------------------------------------- explorar e comparar
 
+LEITURAS = {"eco": ("Economia e finanças", ["A", "B", "C", "D"]),
+            "soc": ("Sociedade e instituições", ["E", "F1", "F2", "G", "H"])}
+
+
+def leituras(r: dict) -> dict[str, float | None]:
+    """As duas leituras da ficha: média das áreas económicas e das restantes, com os pesos e a cobertura do método
+    (a mesma conta da nota geral, só com metade das áreas). Não mudam a nota nem a classe."""
+    res = r["central"]["blocos"]
+    peso = {bl.id: bl.peso for bl in r["blocos"]}
+    out = {}
+    for k, (_, bs) in LEITURAS.items():
+        num = den = 0.0
+        for b in bs:
+            v = res.get(b)
+            if v and v.get("ajustado") is not None and v.get("cobertura"):
+                num += peso[b] * v["cobertura"] * v["ajustado"]
+                den += peso[b] * v["cobertura"]
+        out[k] = num / den if den else None
+    return out
+
+
+def leituras_html(lt: dict) -> str:
+    eco, soc = lt.get("eco"), lt.get("soc")
+    if eco is None or soc is None:
+        return ""
+    if eco >= 60 and soc >= 60:
+        frase = "As duas frentes estão bem: economia em ordem e uma sociedade com boas condições e instituições."
+    elif eco >= 60:
+        frase = "A economia e as finanças estão em ordem, mas a sociedade e as instituições ficam para trás."
+    elif soc >= 60:
+        frase = "Boas condições de vida e instituições, mas a economia e as finanças são mais frágeis."
+    else:
+        frase = "Fragilidades nas duas frentes: na economia e finanças e na sociedade e instituições."
+    blocos = "".join(
+        f'<div><p class="rotulo">{LEITURAS[k][0]}</p><p class="area-nota leitura-n">{_n(v, 0)}</p>'
+        f'<div class="area-barra">{barra(v, leitura(v)[1])}</div>'
+        f'<p class="menor">{"Áreas 1 a 4: economia, preços e bancos, contas do Estado, exterior." if k == "eco" else "Áreas 5 a 9: trabalho e vida, Estado, governação, população, liberdades."}</p></div>'
+        for k, v in (("eco", eco), ("soc", soc)))
+    return (f'<div class="leituras"><h2>Duas leituras da mesma nota</h2><p>{frase}</p><div class="leituras-par">{blocos}</div>'
+            '<p class="menor">As duas são médias das áreas com os mesmos pesos da nota geral. Servem para ver de onde vem a '
+            'nota; a classe continua a ser dada pela nota geral.</p></div>')
+
+
 def dados_json(linhas) -> str:
     out = []
     for l in linhas:
         out.append({"i": l["iso3"], "n": l["nome_pt"], "r": l["regiao_pt"], "g": l["rend_pt"],
                     "s": _f(l["score"]) if l["classificado"] else None, "c": l["classe_final"] if l["classificado"] else "",
                     "k": CLASSES.index(l["base"]) if l["base"] else None,
-                    "b": {b: _f(l[f"bloco_{b}"]) for b in AREAS}, "d": 1 if l.get("dados_limitados") else 0})
+                    "b": {**{b: _f(l[f"bloco_{b}"]) for b in AREAS}, **(l.get("leit") or {})},
+                    "d": 1 if l.get("dados_limitados") else 0})
     return json.dumps(out, ensure_ascii=False)
 
 
 def pagina_explorar(linhas, ano, descargas: str = "") -> str:
     opc = lambda xs: "".join(f'<option value="{html.escape(x)}">{html.escape(x)}</option>' for x in xs)
-    ordens = '<option value="s">Nota geral</option>' + "".join(
-        f'<option value="{b}">{AREAS[b][0]}</option>' for b in AREAS)
+    ordens = ('<option value="s">Nota geral</option>'
+              + "".join(f'<option value="{k}">{LEITURAS[k][0]} (áreas {"1–4" if k == "eco" else "5–9"})</option>' for k in LEITURAS)
+              + "".join(f'<option value="{b}">{AREAS[b][0]}</option>' for b in AREAS))
     corpo = f"""
 <section class="faixa secao">
 <h1>Explorar os países</h1>
-<p class="lead">Todos os países com nota em {ano}. Ordene pela nota geral ou por uma área, e filtre por região,
-classe ou rendimento.</p>
+<p class="lead">Todos os países com nota em {ano}. Ordene pela nota geral, por uma das duas leituras (economia e
+finanças; sociedade e instituições) ou por uma área, e filtre por região, classe ou rendimento.</p>
 <div class="filtros">
 <label>Procurar<input id="q" type="search" placeholder="Nome do país" autocomplete="off"></label>
 <label>Ordenar por<select id="ordem">{ordens}</select></label>
@@ -619,7 +734,7 @@ classe ou rendimento.</p>
 {descargas}
 </section>
 <script type="application/json" id="dados-paises">{dados_json(linhas)}</script>
-<script type="application/json" id="dados-areas">{json.dumps({b: AREAS[b][0] for b in AREAS}, ensure_ascii=False)}</script>
+<script type="application/json" id="dados-areas">{json.dumps({**{b: AREAS[b][0] for b in AREAS}, **{k: v[0] for k, v in LEITURAS.items()}}, ensure_ascii=False)}</script>
 """
     return pagina(f"Explorar os países — {NOME_SITE}", corpo, ativo="explorar")
 
@@ -889,8 +1004,10 @@ def cartao_area(bid, bl, res, folhas) -> str:
         lr, lc = leitura(f.score)
         if estimado(f):
             valor += ' <span class="estimado" title="Sem dado recente: estimado a partir de países parecidos">estimado</span>'
+        frase = frase_leigo(f.id, f.valor, lc)
         linhas.append(f'<li><span class="ind-nome">{nm}</span><span class="ind-valor">{valor}</span>'
-                      f'<span class="tag t-{lc}">{lr}</span></li>')
+                      + (f'<span class="ind-leigo">{html.escape(frase[:1].upper() + frase[1:])}.</span>' if frase else "")
+                      + f'<span class="tag t-{lc}">{lr}</span></li>')
     sem = "" if linhas else '<p class="menor">Ainda sem dados automáticos para esta área.</p>'
     nota = f'<span class="area-nota">{_n(s, 0)}</span>' if s is not None else '<span class="area-nota na">—</span>'
     return (f'<article class="area-ficha"><header>'
@@ -957,26 +1074,48 @@ def _fontes_outros() -> dict:
     return carregar_fontes().get("outros") or {}
 
 
+TEMAS_OUTROS = [
+    ("Pessoas e trabalho", ["populacao", "populacao_urbana", "participacao_trabalho", "desemprego_jovem", "salario_medio",
+                            "salario_minimo", "parte_salarios", "rendimento_top10", "mulheres_parlamento"]),
+    ("Educação, saúde e alimentação", ["pobreza_aprendizagem", "desnutricao_cronica", "inseguranca_alimentar",
+                                       "despesa_saude", "despesa_educacao"]),
+    ("Economia e Estado", ["pib_usd", "inflacao_dezembro", "carga_fiscal", "despesa_militar", "investigacao", "poupanca",
+                           "exportacoes", "materias_primas", "alta_tecnologia", "ied_entradas", "rendas_recursos",
+                           "ajuda_externa"]),
+    ("Bancos e dinheiro", ["conta_bancaria", "divida_privada_total", "massa_monetaria", "liquidez_bancos", "spread_juros",
+                           "bolsa"]),
+    ("Ambiente e infraestruturas", ["renovaveis", "co2_pc", "poluicao_ar", "stress_hidrico", "banda_larga"]),
+]
+
+
 def outros_html(entrada: dict | None, med_reg_outros: dict | None = None, regiao: str = "") -> str:
-    """Dados de contexto (não entram na nota), com a mediana da região para comparar."""
+    """Dados de contexto (não entram na nota), por tema, com a mediana da região na mesma unidade."""
     outros = (entrada or {}).get("outros") or {}
     if not outros:
         return ""
     meta = _fontes_outros()
     med = med_reg_outros or {}
-    linhas = []
-    for ind, spec in meta.items():
-        if ind not in outros:
-            continue
-        o, c = outros[ind], spec.get("casas", 1)
-        linhas.append(f'<tr><th scope="row">{html.escape(spec["nome"])}</th>'
-                      f'<td class="num"><strong>{_n(o["valor"], c)}</strong> <span class="menor">{html.escape(spec["unidade"])}'
-                      f'</span></td><td class="num">{_n(med.get(ind), c)}</td><td class="num menor">{o["ano"]}</td></tr>')
+    vistos = {i for _, ids in TEMAS_OUTROS for i in ids}
+    temas = TEMAS_OUTROS + [("Outros", [i for i in meta if i not in vistos])]
+    blocos = []
+    for tema, ids in temas:
+        linhas = []
+        for ind in ids:
+            if ind not in outros or ind not in meta:
+                continue
+            spec, o = meta[ind], outros[ind]
+            c = spec.get("casas", 1)
+            linhas.append(f'<tr><th scope="row">{html.escape(spec["nome"])}<br><span class="menor">em '
+                          f'{html.escape(spec["unidade"])}</span></th>'
+                          f'<td class="num"><strong>{_n(o["valor"], c)}</strong></td><td class="num">{_n(med.get(ind), c)}</td>'
+                          f'<td class="num menor">{o["ano"]}</td></tr>')
+        if linhas:
+            blocos.append(f'<tr class="linha-grupo"><th colspan="4">{tema}</th></tr>' + "".join(linhas))
     return ('<h2>Outros dados</h2><p class="menor">Informação de contexto do Banco Mundial, do FMI e da OIT. <strong>Não conta para a '
-            f'nota.</strong> Mediana: valor do meio entre os países da mesma região ({html.escape(regiao)}).</p>'
-            '<div class="tabela"><table class="cmp"><thead><tr><th>Indicador</th><th class="num">Valor</th>'
-            '<th class="num">Mediana da região</th><th class="num">Ano</th></tr></thead><tbody>'
-            + "".join(linhas) + "</tbody></table></div>")
+            f'nota.</strong> «Região» é o valor do meio entre os países da mesma região ({html.escape(regiao)}), na mesma unidade.</p>'
+            '<div class="tabela"><table class="cmp outros"><thead><tr><th>Indicador</th><th class="num">Valor</th>'
+            '<th class="num">Região</th><th class="num">Ano</th></tr></thead><tbody>'
+            + "".join(blocos) + "</tbody></table></div>")
 
 
 def medianas_outros(linhas, entradas: dict) -> dict:
@@ -1044,7 +1183,7 @@ def significado_classe(classe: str) -> str:
     a0, a1 = CALIBRACAO["anos"]
     extremos = "; ".join(f"{c}: {_em_cada_100(cal[c][0])}" for c in ("Forte", "Crítico") if c in cal and c != classe)
     return (f'<p class="significado">O que quer dizer <strong>{classe}</strong>: entre {a0} e {a1}, '
-            f'{_em_cada_100(cal[classe][0])} países nesta classe tiveram um default ou uma crise cambial nos 3 anos '
+            f'{_em_cada_100(cal[classe][0])} países nesta classe deixaram de pagar a dívida ou sofreram uma forte desvalorização da moeda nos 3 anos '
             f'seguintes{f" ({extremos})" if extremos else ""}. '
             '<a href="../validacao.html">Como medimos</a></p>')
 
@@ -1175,7 +1314,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                f'{md_para_html(md, saltar_titulo=True)}</details>')
     csv_link = (f'<p><a class="botao sec" href="../dados/paises/{l["iso3"]}.csv" download>Descarregar os dados deste país '
                 f'(CSV)</a></p>')
-    corpo = (cab + topo + resumo + significado_classe(l["classe_final"]) + avisos
+    corpo = (cab + topo + resumo + significado_classe(l["classe_final"]) + leituras_html(l.get("leit") or {}) + avisos
              + risco_bancario_html(l.get("rb"), nome) + notas_dados(entrada) + f'<h2>As áreas, uma a uma</h2><div class="areas-ficha">{areas}</div>'
              + evol + comparacao + outros_html(entrada, med_outros, l["regiao_pt"]) + qualidade + tecnico + csv_link)
     return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao pais">{corpo}</section>', raiz="../",
@@ -1271,6 +1410,9 @@ piores ficam com zero e os 10% melhores com 100. No Índice de Perceção da Cor
 sem contrato nem proteção social (OIT; onde falta, o emprego por conta própria ou familiar). A capacidade do Estado
 conta quantas pessoas fugiram do país como refugiadas (ACNUR). A igualdade de género inclui o que a lei permite às
 mulheres — trabalhar, receber o mesmo salário, herdar, abrir uma empresa (Banco Mundial).</li>
+<li><strong>Duas leituras da mesma nota.</strong> Cada ficha mostra também a média das áreas 1 a 4 («economia e
+finanças») e das áreas 5 a 9 («sociedade e instituições»), com os mesmos pesos. Um país pode ter contas em ordem e
+pobreza alta, ou boas condições de vida e dívida a mais — as duas leituras mostram isso. Não mudam a nota nem a classe.</li>
 </ul>
 <h2 id="revisao">Como revemos os dados</h2>
 <p>As fontes oficiais também erram: quebras de série, projeções apresentadas como dados medidos e bases que só
@@ -1296,7 +1438,7 @@ de cada país mostra o intervalo onde caem 90% dessas notas («provavelmente ent
 segura, a probabilidade de o país estar nela. A margem não inclui os indicadores que faltam por completo — esses
 contam na percentagem de dados disponíveis.</p>
 <h2 id="risco-bancario">Risco de crise bancária (à parte da nota)</h2>
-<p>A nota antecipa bem os defaults e as crises cambiais, mas não as crises bancárias: estas acontecem sobretudo em
+<p>A nota antecipa bem os incumprimentos de dívida (deixar de pagar) e as crises de moeda (desvalorizações fortes), mas não as crises bancárias: estas acontecem sobretudo em
 países ricos, com notas altas, quando o crédito cresce depressa demais (como em 2008). Por isso cada ficha mostra
 também um <strong>risco de crise bancária</strong>, que não conta para a nota. É a média de cinco sinais, cada um de
 0 (seguro) a 100 (risco):</p>
@@ -1500,6 +1642,8 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
         md = (res / str(ano) / "paises" / f"{l['iso3']}.md").read_text(encoding="utf-8")
         entrada = entradas[l["iso3"]]
         r = analisar(entrada, cfg)
+        if l["classificado"]:
+            l["leit"] = leituras(r)
         if l["iso3"] == "BRA" and l["classificado"]:
             exemplo = (r, l["nome_pt"])
         if l["classificado"] and r.get("monte_carlo"):

@@ -6,10 +6,10 @@ BLR,Bielorrússia,producao_industrial,Crescimento da indústria,0.2182,2025,subs
 BLR,Bielorrússia,emprego_agricultura,Emprego na agricultura,9.4784,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 BLR,Bielorrússia,va_manufatura,Peso da indústria transformadora,20.5061,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 BLR,Bielorrússia,inflacao_ipc,Inflação,6.6,2025,medido,FMI WEO (PCPIPCH),
-BLR,Bielorrússia,juros_reais,Juros reais,0.0262,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BLR,Bielorrússia,juros_reais,"Juros, descontada a inflação",0.0262,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 BLR,Bielorrússia,credito_privado,Crédito a famílias e empresas,29.173,2021,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 BLR,Bielorrússia,npl,Crédito malparado,2.2289,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-BLR,Bielorrússia,credit_gap,Crédito acima da tendência (credit gap),1.5503,2021,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BLR,Bielorrússia,credit_gap,Crédito acima do ritmo habitual,1.5503,2021,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 BLR,Bielorrússia,capital_bancario,capital_bancario,12.7392,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 BLR,Bielorrússia,saldo_fiscal,Saldo do orçamento antes de juros,1.649,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 BLR,Bielorrússia,receita,Receita do Estado,41.3251,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ BLR,Bielorrússia,desemprego,Desemprego,3.38,2025,medido,Banco Mundial WDI (SL.U
 BLR,Bielorrússia,informalidade,Emprego precário (por conta própria ou familiar),6.3268,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BLR,Bielorrússia,neet,Jovens sem estudar nem trabalhar,5.149,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),"Valores de 2024 anulados na revisão de dados: 65,7% em 2024 contra 5–8% em todos os anos anteriores: erro da série do Banco Mundial/OIT"
 BLR,Bielorrússia,informalidade_oit,Emprego informal (sem contrato nem proteção social),6.3268,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-BLR,Bielorrússia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.244,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+BLR,Bielorrússia,gini,Desigualdade de rendimentos,0.244,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 BLR,Bielorrússia,pobreza_monetaria,Pobreza extrema,0.0,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
 BLR,Bielorrússia,mortalidade_infantil,Mortalidade infantil,1.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BLR,Bielorrússia,oop_saude,Saúde paga do próprio bolso,28.4818,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

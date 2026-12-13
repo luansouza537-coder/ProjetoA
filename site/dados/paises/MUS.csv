@@ -6,10 +6,10 @@ MUS,Maurícia,producao_industrial,Crescimento da indústria,0.7004,2025,substitu
 MUS,Maurícia,emprego_agricultura,Emprego na agricultura,4.711,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 MUS,Maurícia,va_manufatura,Peso da indústria transformadora,11.2337,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 MUS,Maurícia,inflacao_ipc,Inflação,3.7,2025,medido,FMI WEO (PCPIPCH),
-MUS,Maurícia,juros_reais,Juros reais,4.8915,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MUS,Maurícia,juros_reais,"Juros, descontada a inflação",4.8915,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 MUS,Maurícia,credito_privado,Crédito a famílias e empresas,72.0328,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 MUS,Maurícia,npl,Crédito malparado,3.4505,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-MUS,Maurícia,credit_gap,Crédito acima da tendência (credit gap),-8.8944,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MUS,Maurícia,credit_gap,Crédito acima do ritmo habitual,-8.8944,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 MUS,Maurícia,capital_bancario,capital_bancario,9.0583,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 MUS,Maurícia,saldo_fiscal,Saldo do orçamento antes de juros,-0.3559,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 MUS,Maurícia,receita,Receita do Estado,26.9284,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ MUS,Maurícia,desemprego,Desemprego,5.635,2025,medido,Banco Mundial WDI (SL.UEM.
 MUS,Maurícia,informalidade,Emprego precário (por conta própria ou familiar),14.8796,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MUS,Maurícia,neet,Jovens sem estudar nem trabalhar,13.944,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MUS,Maurícia,informalidade_oit,Emprego informal (sem contrato nem proteção social),23.451,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MUS,Maurícia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+MUS,Maurícia,gini,Desigualdade de rendimentos,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 MUS,Maurícia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 MUS,Maurícia,mortalidade_infantil,Mortalidade infantil,13.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MUS,Maurícia,oop_saude,Saúde paga do próprio bolso,45.2427,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

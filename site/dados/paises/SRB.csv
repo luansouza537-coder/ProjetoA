@@ -6,9 +6,9 @@ SRB,Sérvia,producao_industrial,Crescimento da indústria,-0.3499,2025,substitut
 SRB,Sérvia,emprego_agricultura,Emprego na agricultura,18.0274,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 SRB,Sérvia,va_manufatura,Peso da indústria transformadora,12.6868,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 SRB,Sérvia,inflacao_ipc,Inflação,3.9,2025,medido,FMI WEO (PCPIPCH),
-SRB,Sérvia,juros_reais,Juros reais,-0.1824,2010,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+SRB,Sérvia,juros_reais,"Juros, descontada a inflação",-0.1824,2010,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 SRB,Sérvia,credito_privado,Crédito a famílias e empresas,35.3619,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-SRB,Sérvia,credit_gap,Crédito acima da tendência (credit gap),-4.1527,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SRB,Sérvia,credit_gap,Crédito acima do ritmo habitual,-4.1527,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 SRB,Sérvia,saldo_fiscal,Saldo do orçamento antes de juros,-0.3963,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 SRB,Sérvia,receita,Receita do Estado,40.9557,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 SRB,Sérvia,juros_receita,Juros da dívida pública,4.4396,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -25,7 +25,7 @@ SRB,Sérvia,desemprego,Desemprego,7.123,2025,medido,Banco Mundial WDI (SL.UEM.TO
 SRB,Sérvia,informalidade,Emprego precário (por conta própria ou familiar),23.8944,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SRB,Sérvia,neet,Jovens sem estudar nem trabalhar,12.725,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 SRB,Sérvia,informalidade_oit,Emprego informal (sem contrato nem proteção social),17.14,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-SRB,Sérvia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.328,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+SRB,Sérvia,gini,Desigualdade de rendimentos,0.328,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 SRB,Sérvia,pobreza_monetaria,Pobreza extrema,1.1,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 SRB,Sérvia,mortalidade_infantil,Mortalidade infantil,4.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SRB,Sérvia,oop_saude,Saúde paga do próprio bolso,32.1385,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

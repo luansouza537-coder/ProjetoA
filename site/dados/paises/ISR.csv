@@ -6,11 +6,11 @@ ISR,Israel,producao_industrial,Crescimento da indústria,-1.6422,2024,substituto
 ISR,Israel,emprego_agricultura,Emprego na agricultura,0.7597,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 ISR,Israel,va_manufatura,Peso da indústria transformadora,11.2422,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 ISR,Israel,inflacao_ipc,Inflação,3.0,2025,medido,FMI WEO (PCPIPCH),
-ISR,Israel,reer_desvio,Desvio da taxa de câmbio real face à média,4.6993,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-ISR,Israel,juros_reais,Juros reais,-1.8101,2022,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ISR,Israel,reer_desvio,Moeda cara ou barata face ao habitual,4.6993,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+ISR,Israel,juros_reais,"Juros, descontada a inflação",-1.8101,2022,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 ISR,Israel,credito_privado,Crédito a famílias e empresas,72.4744,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 ISR,Israel,npl,Crédito malparado,0.7213,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-ISR,Israel,credit_gap,Crédito acima da tendência (credit gap),3.451,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ISR,Israel,credit_gap,Crédito acima do ritmo habitual,3.451,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 ISR,Israel,capital_bancario,capital_bancario,7.3093,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 ISR,Israel,saldo_fiscal,Saldo do orçamento antes de juros,-2.0525,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 ISR,Israel,receita,Receita do Estado,38.0183,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ ISR,Israel,desemprego,Desemprego,3.489,2025,medido,Banco Mundial WDI (SL.UEM.TOT
 ISR,Israel,informalidade,Emprego precário (por conta própria ou familiar),7.7009,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ISR,Israel,neet,Jovens sem estudar nem trabalhar,15.266,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ISR,Israel,informalidade_oit,Emprego informal (sem contrato nem proteção social),7.7009,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-ISR,Israel,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.383,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+ISR,Israel,gini,Desigualdade de rendimentos,0.383,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 ISR,Israel,pobreza_monetaria,Pobreza extrema,0.4,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
 ISR,Israel,mortalidade_infantil,Mortalidade infantil,2.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ISR,Israel,oop_saude,Saúde paga do próprio bolso,20.4858,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -6,10 +6,10 @@ LVA,Letónia,producao_industrial,Crescimento da indústria,4.383,2025,substituto
 LVA,Letónia,emprego_agricultura,Emprego na agricultura,6.6637,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 LVA,Letónia,va_manufatura,Peso da indústria transformadora,9.9878,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 LVA,Letónia,inflacao_ipc,Inflação,3.8,2025,medido,FMI WEO (PCPIPCH),
-LVA,Letónia,reer_desvio,Desvio da taxa de câmbio real face à média,10.6589,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+LVA,Letónia,reer_desvio,Moeda cara ou barata face ao habitual,10.6589,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
 LVA,Letónia,credito_privado,Crédito a famílias e empresas,29.3267,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 LVA,Letónia,npl,Crédito malparado,2.4728,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-LVA,Letónia,credit_gap,Crédito acima da tendência (credit gap),-5.6743,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+LVA,Letónia,credit_gap,Crédito acima do ritmo habitual,-5.6743,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 LVA,Letónia,capital_bancario,capital_bancario,8.8905,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 LVA,Letónia,saldo_fiscal,Saldo do orçamento antes de juros,-3.0606,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 LVA,Letónia,receita,Receita do Estado,41.3183,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -25,7 +25,7 @@ LVA,Letónia,desemprego,Desemprego,6.568,2025,medido,Banco Mundial WDI (SL.UEM.T
 LVA,Letónia,informalidade,Emprego precário (por conta própria ou familiar),8.6151,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LVA,Letónia,neet,Jovens sem estudar nem trabalhar,9.121,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LVA,Letónia,informalidade_oit,Emprego informal (sem contrato nem proteção social),8.906,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LVA,Letónia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.34,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+LVA,Letónia,gini,Desigualdade de rendimentos,0.34,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 LVA,Letónia,pobreza_monetaria,Pobreza extrema,0.4,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 LVA,Letónia,mortalidade_infantil,Mortalidade infantil,2.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LVA,Letónia,oop_saude,Saúde paga do próprio bolso,35.0576,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

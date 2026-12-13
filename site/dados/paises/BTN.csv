@@ -6,10 +6,10 @@ BTN,Butão,producao_industrial,Crescimento da indústria,11.3291,2025,substituto
 BTN,Butão,emprego_agricultura,Emprego na agricultura,42.37,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 BTN,Butão,va_manufatura,Peso da indústria transformadora,6.6179,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 BTN,Butão,inflacao_ipc,Inflação,2.6,2025,medido,FMI WEO (PCPIPCH),
-BTN,Butão,juros_reais,Juros reais,8.3372,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BTN,Butão,juros_reais,"Juros, descontada a inflação",8.3372,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 BTN,Butão,credito_privado,Crédito a famílias e empresas,71.6388,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 BTN,Butão,npl,Crédito malparado,2.2223,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-BTN,Butão,credit_gap,Crédito acima da tendência (credit gap),-1.997,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BTN,Butão,credit_gap,Crédito acima do ritmo habitual,-1.997,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 BTN,Butão,capital_bancario,capital_bancario,7.8973,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 BTN,Butão,saldo_fiscal,Saldo do orçamento antes de juros,-0.7971,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 BTN,Butão,receita,Receita do Estado,27.4874,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ BTN,Butão,desemprego,Desemprego,3.227,2025,medido,Banco Mundial WDI (SL.UEM.TOT
 BTN,Butão,informalidade,Emprego precário (por conta própria ou familiar),69.0287,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BTN,Butão,neet,Jovens sem estudar nem trabalhar,15.3,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 BTN,Butão,informalidade_oit,Emprego informal (sem contrato nem proteção social),69.0287,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-BTN,Butão,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.285,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+BTN,Butão,gini,Desigualdade de rendimentos,0.285,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 BTN,Butão,pobreza_monetaria,Pobreza extrema,0.0,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
 BTN,Butão,mortalidade_infantil,Mortalidade infantil,13.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BTN,Butão,oop_saude,Saúde paga do próprio bolso,25.4628,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

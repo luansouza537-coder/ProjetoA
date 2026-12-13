@@ -6,11 +6,11 @@ UKR,Ucrânia,producao_industrial,Crescimento da indústria,-0.478,2025,substitut
 UKR,Ucrânia,emprego_agricultura,Emprego na agricultura,14.1162,2021,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 UKR,Ucrânia,va_manufatura,Peso da indústria transformadora,8.3187,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 UKR,Ucrânia,inflacao_ipc,Inflação,12.7,2025,medido,FMI WEO (PCPIPCH),
-UKR,Ucrânia,reer_desvio,Desvio da taxa de câmbio real face à média,3.8489,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-UKR,Ucrânia,juros_reais,Juros reais,4.5655,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+UKR,Ucrânia,reer_desvio,Moeda cara ou barata face ao habitual,3.8489,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+UKR,Ucrânia,juros_reais,"Juros, descontada a inflação",4.5655,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 UKR,Ucrânia,credito_privado,Crédito a famílias e empresas,16.421,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 UKR,Ucrânia,npl,Crédito malparado,13.9225,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-UKR,Ucrânia,credit_gap,Crédito acima da tendência (credit gap),-9.21,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+UKR,Ucrânia,credit_gap,Crédito acima do ritmo habitual,-9.21,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 UKR,Ucrânia,capital_bancario,capital_bancario,6.8953,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 UKR,Ucrânia,saldo_fiscal,Saldo do orçamento antes de juros,-13.593,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 UKR,Ucrânia,receita,Receita do Estado,56.5977,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -28,7 +28,7 @@ UKR,Ucrânia,desemprego,Desemprego,9.834,2021,medido,Banco Mundial WDI (SL.UEM.T
 UKR,Ucrânia,informalidade,Emprego precário (por conta própria ou familiar),19.0172,2021,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 UKR,Ucrânia,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 UKR,Ucrânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),19.0172,2021,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-UKR,Ucrânia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.256,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+UKR,Ucrânia,gini,Desigualdade de rendimentos,0.256,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 UKR,Ucrânia,pobreza_monetaria,Pobreza extrema,0.0,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
 UKR,Ucrânia,mortalidade_infantil,Mortalidade infantil,7.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 UKR,Ucrânia,oop_saude,Saúde paga do próprio bolso,45.2937,2021,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

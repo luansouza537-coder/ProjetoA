@@ -5,11 +5,11 @@ USA,Estados Unidos,fbkf,Investimento,21.3498,2024,medido,Banco Mundial WDI (NE.G
 USA,Estados Unidos,emprego_agricultura,Emprego na agricultura,1.5249,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 USA,Estados Unidos,va_manufatura,Peso da indústria transformadora,10.525,2021,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 USA,Estados Unidos,inflacao_ipc,Inflação,2.7,2025,medido,FMI WEO (PCPIPCH),
-USA,Estados Unidos,reer_desvio,Desvio da taxa de câmbio real face à média,10.3702,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-USA,Estados Unidos,juros_reais,Juros reais,-1.2557,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+USA,Estados Unidos,reer_desvio,Moeda cara ou barata face ao habitual,10.3702,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+USA,Estados Unidos,juros_reais,"Juros, descontada a inflação",-1.2557,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 USA,Estados Unidos,credito_privado,Crédito a famílias e empresas,201.2661,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 USA,Estados Unidos,npl,Crédito malparado,0.9603,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-USA,Estados Unidos,credit_gap,Crédito acima da tendência (credit gap),-1.0749,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+USA,Estados Unidos,credit_gap,Crédito acima do ritmo habitual,-1.0749,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 USA,Estados Unidos,capital_bancario,capital_bancario,9.174,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 USA,Estados Unidos,saldo_fiscal,Saldo do orçamento antes de juros,-3.8803,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 USA,Estados Unidos,receita,Receita do Estado,30.5008,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -25,7 +25,7 @@ USA,Estados Unidos,desemprego,Desemprego,4.198,2025,medido,Banco Mundial WDI (SL
 USA,Estados Unidos,informalidade,Emprego precário (por conta própria ou familiar),3.8098,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 USA,Estados Unidos,neet,Jovens sem estudar nem trabalhar,11.59,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 USA,Estados Unidos,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.8098,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-USA,Estados Unidos,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.418,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+USA,Estados Unidos,gini,Desigualdade de rendimentos,0.418,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 USA,Estados Unidos,pobreza_monetaria,Pobreza extrema,1.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 USA,Estados Unidos,mortalidade_infantil,Mortalidade infantil,5.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 USA,Estados Unidos,oop_saude,Saúde paga do próprio bolso,10.9272,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

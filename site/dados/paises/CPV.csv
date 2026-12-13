@@ -5,9 +5,9 @@ CPV,Cabo Verde,producao_industrial,Crescimento da indústria,6.3845,2025,substit
 CPV,Cabo Verde,emprego_agricultura,Emprego na agricultura,9.2452,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 CPV,Cabo Verde,va_manufatura,Peso da indústria transformadora,5.1906,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 CPV,Cabo Verde,inflacao_ipc,Inflação,2.3,2025,medido,FMI WEO (PCPIPCH),
-CPV,Cabo Verde,juros_reais,Juros reais,5.9005,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+CPV,Cabo Verde,juros_reais,"Juros, descontada a inflação",5.9005,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 CPV,Cabo Verde,credito_privado,Crédito a famílias e empresas,54.0427,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-CPV,Cabo Verde,credit_gap,Crédito acima da tendência (credit gap),-7.1761,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+CPV,Cabo Verde,credit_gap,Crédito acima do ritmo habitual,-7.1761,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 CPV,Cabo Verde,saldo_fiscal,Saldo do orçamento antes de juros,3.0692,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 CPV,Cabo Verde,receita,Receita do Estado,28.264,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 CPV,Cabo Verde,juros_receita,Juros da dívida pública,7.0976,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -23,7 +23,7 @@ CPV,Cabo Verde,desemprego,Desemprego,11.939,2025,medido,Banco Mundial WDI (SL.UE
 CPV,Cabo Verde,informalidade,Emprego precário (por conta própria ou familiar),34.2567,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 CPV,Cabo Verde,neet,Jovens sem estudar nem trabalhar,34.61,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 CPV,Cabo Verde,informalidade_oit,Emprego informal (sem contrato nem proteção social),34.2567,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-CPV,Cabo Verde,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+CPV,Cabo Verde,gini,Desigualdade de rendimentos,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
 CPV,Cabo Verde,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
 CPV,Cabo Verde,mortalidade_infantil,Mortalidade infantil,10.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 CPV,Cabo Verde,oop_saude,Saúde paga do próprio bolso,25.7399,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

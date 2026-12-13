@@ -6,9 +6,9 @@ IRN,Irão,producao_industrial,Crescimento da indústria,-4.7759,2025,substituto 
 IRN,Irão,emprego_agricultura,Emprego na agricultura,13.6239,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 IRN,Irão,va_manufatura,Peso da indústria transformadora,20.5909,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 IRN,Irão,inflacao_ipc,Inflação,50.6,2025,medido,FMI WEO (PCPIPCH),
-IRN,Irão,juros_reais,Juros reais,3.4498,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+IRN,Irão,juros_reais,"Juros, descontada a inflação",3.4498,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 IRN,Irão,credito_privado,Crédito a famílias e empresas,57.8313,2016,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-IRN,Irão,credit_gap,Crédito acima da tendência (credit gap),1.5166,2016,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+IRN,Irão,credit_gap,Crédito acima do ritmo habitual,1.5166,2016,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 IRN,Irão,saldo_fiscal,Saldo do orçamento antes de juros,-3.2892,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 IRN,Irão,receita,Receita do Estado,9.2732,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 IRN,Irão,juros_receita,Juros da dívida pública,21.6966,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -24,7 +24,7 @@ IRN,Irão,desemprego,Desemprego,8.301,2025,medido,Banco Mundial WDI (SL.UEM.TOTL
 IRN,Irão,informalidade,Emprego precário (por conta própria ou familiar),39.5226,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 IRN,Irão,neet,Jovens sem estudar nem trabalhar,24.322,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 IRN,Irão,informalidade_oit,Emprego informal (sem contrato nem proteção social),39.5226,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-IRN,Irão,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.359,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+IRN,Irão,gini,Desigualdade de rendimentos,0.359,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 IRN,Irão,pobreza_monetaria,Pobreza extrema,2.5,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 IRN,Irão,mortalidade_infantil,Mortalidade infantil,10.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 IRN,Irão,oop_saude,Saúde paga do próprio bolso,43.1453,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

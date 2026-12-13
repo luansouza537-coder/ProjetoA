@@ -6,10 +6,10 @@ ALB,Albânia,producao_industrial,Crescimento da indústria,0.9665,2025,substitut
 ALB,Albânia,emprego_agricultura,Emprego na agricultura,30.7723,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 ALB,Albânia,va_manufatura,Peso da indústria transformadora,6.0341,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 ALB,Albânia,inflacao_ipc,Inflação,2.2,2025,medido,FMI WEO (PCPIPCH),
-ALB,Albânia,juros_reais,Juros reais,3.9961,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ALB,Albânia,juros_reais,"Juros, descontada a inflação",3.9961,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 ALB,Albânia,credito_privado,Crédito a famílias e empresas,36.3963,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 ALB,Albânia,npl,Crédito malparado,3.647,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-ALB,Albânia,credit_gap,Crédito acima da tendência (credit gap),-2.6702,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ALB,Albânia,credit_gap,Crédito acima do ritmo habitual,-2.6702,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 ALB,Albânia,capital_bancario,capital_bancario,9.1941,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 ALB,Albânia,saldo_fiscal,Saldo do orçamento antes de juros,0.287,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 ALB,Albânia,receita,Receita do Estado,28.4918,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ ALB,Albânia,desemprego,Desemprego,10.926,2025,medido,Banco Mundial WDI (SL.UEM.
 ALB,Albânia,informalidade,Emprego precário (por conta própria ou familiar),46.0319,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ALB,Albânia,neet,Jovens sem estudar nem trabalhar,21.029,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ALB,Albânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),46.0319,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-ALB,Albânia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.294,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+ALB,Albânia,gini,Desigualdade de rendimentos,0.294,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 ALB,Albânia,pobreza_monetaria,Pobreza extrema,0.3,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
 ALB,Albânia,mortalidade_infantil,Mortalidade infantil,8.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ALB,Albânia,oop_saude,Saúde paga do próprio bolso,48.2746,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

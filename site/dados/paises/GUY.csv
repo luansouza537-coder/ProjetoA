@@ -6,10 +6,10 @@ GUY,Guiana,producao_industrial,Crescimento da indústria,21.342,2025,substituto 
 GUY,Guiana,emprego_agricultura,Emprego na agricultura,12.2137,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 GUY,Guiana,va_manufatura,Peso da indústria transformadora,1.8987,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 GUY,Guiana,inflacao_ipc,Inflação,3.3,2025,medido,FMI WEO (PCPIPCH),
-GUY,Guiana,reer_desvio,Desvio da taxa de câmbio real face à média,6.2324,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-GUY,Guiana,juros_reais,Juros reais,17.5552,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+GUY,Guiana,reer_desvio,Moeda cara ou barata face ao habitual,6.2324,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+GUY,Guiana,juros_reais,"Juros, descontada a inflação",17.5552,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 GUY,Guiana,credito_privado,Crédito a famílias e empresas,15.6083,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-GUY,Guiana,credit_gap,Crédito acima da tendência (credit gap),-6.072,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+GUY,Guiana,credit_gap,Crédito acima do ritmo habitual,-6.072,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 GUY,Guiana,saldo_fiscal,Saldo do orçamento antes de juros,-5.1174,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 GUY,Guiana,receita,Receita do Estado,17.9806,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 GUY,Guiana,juros_receita,Juros da dívida pública,2.3294,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -73,7 +73,7 @@ GUY,Guiana,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our Wo
 GUY,Guiana,tfr,Filhos por mulher,2.395,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 GUY,Guiana,dependencia_idosos,População com 65 ou mais anos,6.9807,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 GUY,Guiana,saldo_migratorio,Saldo migratório,-0.6091,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-GUY,Guiana,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+GUY,Guiana,gini,Desigualdade de rendimentos,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 GUY,Guiana,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
 GUY,Guiana,populacao,População (milhões de habitantes),0.836,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 GUY,Guiana,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),27.0975,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

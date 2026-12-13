@@ -6,11 +6,11 @@ BLZ,Belize,producao_industrial,Crescimento da indústria,0.9181,2025,substituto 
 BLZ,Belize,emprego_agricultura,Emprego na agricultura,16.1329,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 BLZ,Belize,va_manufatura,Peso da indústria transformadora,6.5939,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 BLZ,Belize,inflacao_ipc,Inflação,1.1,2025,medido,FMI WEO (PCPIPCH),
-BLZ,Belize,reer_desvio,Desvio da taxa de câmbio real face à média,0.823,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-BLZ,Belize,juros_reais,Juros reais,7.3428,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BLZ,Belize,reer_desvio,Moeda cara ou barata face ao habitual,0.823,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+BLZ,Belize,juros_reais,"Juros, descontada a inflação",7.3428,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 BLZ,Belize,credito_privado,Crédito a famílias e empresas,43.1059,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 BLZ,Belize,npl,Crédito malparado,3.1388,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-BLZ,Belize,credit_gap,Crédito acima da tendência (credit gap),-2.8719,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BLZ,Belize,credit_gap,Crédito acima do ritmo habitual,-2.8719,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 BLZ,Belize,capital_bancario,capital_bancario,9.6194,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 BLZ,Belize,saldo_fiscal,Saldo do orçamento antes de juros,1.2974,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 BLZ,Belize,receita,Receita do Estado,24.8878,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ BLZ,Belize,desemprego,Desemprego,8.856,2025,medido,Banco Mundial WDI (SL.UEM.TOT
 BLZ,Belize,informalidade,Emprego precário (por conta própria ou familiar),29.8422,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BLZ,Belize,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 BLZ,Belize,informalidade_oit,Emprego informal (sem contrato nem proteção social),29.8422,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-BLZ,Belize,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+BLZ,Belize,gini,Desigualdade de rendimentos,0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 BLZ,Belize,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 BLZ,Belize,mortalidade_infantil,Mortalidade infantil,10.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BLZ,Belize,oop_saude,Saúde paga do próprio bolso,26.7814,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

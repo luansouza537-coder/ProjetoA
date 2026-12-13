@@ -6,11 +6,11 @@ ROU,Roménia,producao_industrial,Crescimento da indústria,2.0547,2025,substitut
 ROU,Roménia,emprego_agricultura,Emprego na agricultura,10.9455,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 ROU,Roménia,va_manufatura,Peso da indústria transformadora,11.8243,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 ROU,Roménia,inflacao_ipc,Inflação,7.3,2025,medido,FMI WEO (PCPIPCH),
-ROU,Roménia,reer_desvio,Desvio da taxa de câmbio real face à média,15.1554,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-ROU,Roménia,juros_reais,Juros reais,0.2937,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ROU,Roménia,reer_desvio,Moeda cara ou barata face ao habitual,15.1554,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+ROU,Roménia,juros_reais,"Juros, descontada a inflação",0.2937,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 ROU,Roménia,credito_privado,Crédito a famílias e empresas,22.0718,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 ROU,Roménia,npl,Crédito malparado,3.109,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-ROU,Roménia,credit_gap,Crédito acima da tendência (credit gap),-4.0255,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ROU,Roménia,credit_gap,Crédito acima do ritmo habitual,-4.0255,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 ROU,Roménia,capital_bancario,capital_bancario,8.567,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 ROU,Roménia,saldo_fiscal,Saldo do orçamento antes de juros,-5.0301,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 ROU,Roménia,receita,Receita do Estado,32.7122,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ ROU,Roménia,desemprego,Desemprego,5.992,2025,medido,Banco Mundial WDI (SL.UEM.T
 ROU,Roménia,informalidade,Emprego precário (por conta própria ou familiar),13.0458,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ROU,Roménia,neet,Jovens sem estudar nem trabalhar,16.513,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ROU,Roménia,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.161,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-ROU,Roménia,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.298,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+ROU,Roménia,gini,Desigualdade de rendimentos,0.298,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 ROU,Roménia,pobreza_monetaria,Pobreza extrema,0.7,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 ROU,Roménia,mortalidade_infantil,Mortalidade infantil,6.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ROU,Roménia,oop_saude,Saúde paga do próprio bolso,22.9615,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -6,10 +6,10 @@ ARG,Argentina,producao_industrial,Crescimento da indústria,2.4093,2025,substitu
 ARG,Argentina,emprego_agricultura,Emprego na agricultura,7.0009,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 ARG,Argentina,va_manufatura,Peso da indústria transformadora,13.5837,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 ARG,Argentina,inflacao_ipc,Inflação,41.9,2025,medido,FMI WEO (PCPIPCH),
-ARG,Argentina,juros_reais,Juros reais,4.9826,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ARG,Argentina,juros_reais,"Juros, descontada a inflação",4.9826,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 ARG,Argentina,credito_privado,Crédito a famílias e empresas,17.5983,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 ARG,Argentina,npl,Crédito malparado,5.2931,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-ARG,Argentina,credit_gap,Crédito acima da tendência (credit gap),2.6503,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ARG,Argentina,credit_gap,Crédito acima do ritmo habitual,2.6503,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 ARG,Argentina,capital_bancario,capital_bancario,19.7112,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 ARG,Argentina,saldo_fiscal,Saldo do orçamento antes de juros,1.3204,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 ARG,Argentina,receita,Receita do Estado,30.9757,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ ARG,Argentina,desemprego,Desemprego,7.145,2025,medido,Banco Mundial WDI (SL.UEM.
 ARG,Argentina,informalidade,Emprego precário (por conta própria ou familiar),22.2689,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ARG,Argentina,neet,Jovens sem estudar nem trabalhar,15.215,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ARG,Argentina,informalidade_oit,Emprego informal (sem contrato nem proteção social),52.818,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-ARG,Argentina,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.424,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+ARG,Argentina,gini,Desigualdade de rendimentos,0.424,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 ARG,Argentina,pobreza_monetaria,Pobreza extrema,1.0,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 ARG,Argentina,mortalidade_infantil,Mortalidade infantil,8.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ARG,Argentina,oop_saude,Saúde paga do próprio bolso,24.4696,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

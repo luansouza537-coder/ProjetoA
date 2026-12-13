@@ -6,10 +6,10 @@ VNM,Vietname,producao_industrial,Crescimento da indústria,8.9457,2025,substitut
 VNM,Vietname,emprego_agricultura,Emprego na agricultura,25.0434,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 VNM,Vietname,va_manufatura,Peso da indústria transformadora,24.528,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 VNM,Vietname,inflacao_ipc,Inflação,3.3,2025,medido,FMI WEO (PCPIPCH),
-VNM,Vietname,juros_reais,Juros reais,7.0063,2023,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+VNM,Vietname,juros_reais,"Juros, descontada a inflação",7.0063,2023,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 VNM,Vietname,credito_privado,Crédito a famílias e empresas,124.9615,2022,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 VNM,Vietname,npl,Crédito malparado,4.8481,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-VNM,Vietname,credit_gap,Crédito acima da tendência (credit gap),2.5988,2022,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+VNM,Vietname,credit_gap,Crédito acima do ritmo habitual,2.5988,2022,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 VNM,Vietname,capital_bancario,capital_bancario,8.5537,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 VNM,Vietname,saldo_fiscal,Saldo do orçamento antes de juros,0.7975,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 VNM,Vietname,receita,Receita do Estado,20.9305,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -27,7 +27,7 @@ VNM,Vietname,desemprego,Desemprego,1.523,2025,medido,Banco Mundial WDI (SL.UEM.T
 VNM,Vietname,informalidade,Emprego precário (por conta própria ou familiar),51.3971,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 VNM,Vietname,neet,Jovens sem estudar nem trabalhar,10.253,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 VNM,Vietname,informalidade_oit,Emprego informal (sem contrato nem proteção social),67.032,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-VNM,Vietname,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.361,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+VNM,Vietname,gini,Desigualdade de rendimentos,0.361,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 VNM,Vietname,pobreza_monetaria,Pobreza extrema,1.6,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
 VNM,Vietname,mortalidade_infantil,Mortalidade infantil,12.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 VNM,Vietname,oop_saude,Saúde paga do próprio bolso,39.2028,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

@@ -6,11 +6,11 @@ CHL,Chile,producao_industrial,Crescimento da indústria,0.3575,2025,substituto (
 CHL,Chile,emprego_agricultura,Emprego na agricultura,6.0655,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 CHL,Chile,va_manufatura,Peso da indústria transformadora,8.9535,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 CHL,Chile,inflacao_ipc,Inflação,4.2,2025,medido,FMI WEO (PCPIPCH),
-CHL,Chile,reer_desvio,Desvio da taxa de câmbio real face à média,6.1592,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-CHL,Chile,juros_reais,Juros reais,2.5473,2018,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+CHL,Chile,reer_desvio,Moeda cara ou barata face ao habitual,6.1592,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+CHL,Chile,juros_reais,"Juros, descontada a inflação",2.5473,2018,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 CHL,Chile,credito_privado,Crédito a famílias e empresas,102.0842,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 CHL,Chile,npl,Crédito malparado,2.3999,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-CHL,Chile,credit_gap,Crédito acima da tendência (credit gap),-14.7628,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+CHL,Chile,credit_gap,Crédito acima do ritmo habitual,-14.7628,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 CHL,Chile,capital_bancario,capital_bancario,9.0573,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 CHL,Chile,saldo_fiscal,Saldo do orçamento antes de juros,-1.9816,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 CHL,Chile,receita,Receita do Estado,23.4682,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ CHL,Chile,desemprego,Desemprego,8.974,2025,medido,Banco Mundial WDI (SL.UEM.TOTL
 CHL,Chile,informalidade,Emprego precário (por conta própria ou familiar),20.9259,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 CHL,Chile,neet,Jovens sem estudar nem trabalhar,13.435,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 CHL,Chile,informalidade_oit,Emprego informal (sem contrato nem proteção social),26.368,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-CHL,Chile,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.43,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+CHL,Chile,gini,Desigualdade de rendimentos,0.43,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 CHL,Chile,pobreza_monetaria,Pobreza extrema,0.4,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 CHL,Chile,mortalidade_infantil,Mortalidade infantil,5.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 CHL,Chile,oop_saude,Saúde paga do próprio bolso,39.1479,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

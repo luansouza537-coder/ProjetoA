@@ -4,10 +4,10 @@ PSE,Territórios palestinianos,fbkf,Investimento,23.9598,2025,medido,Banco Mundi
 PSE,Territórios palestinianos,producao_industrial,Crescimento da indústria,8.0228,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 PSE,Territórios palestinianos,emprego_agricultura,Emprego na agricultura,6.3434,2022,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 PSE,Territórios palestinianos,va_manufatura,Peso da indústria transformadora,11.318,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-PSE,Territórios palestinianos,juros_reais,Juros reais,-3.1194,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+PSE,Territórios palestinianos,juros_reais,"Juros, descontada a inflação",-3.1194,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 PSE,Territórios palestinianos,credito_privado,Crédito a famílias e empresas,56.4537,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 PSE,Territórios palestinianos,npl,Crédito malparado,3.4187,2023,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-PSE,Territórios palestinianos,credit_gap,Crédito acima da tendência (credit gap),1.229,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+PSE,Territórios palestinianos,credit_gap,Crédito acima do ritmo habitual,1.229,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 PSE,Territórios palestinianos,capital_bancario,capital_bancario,8.5063,2023,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 PSE,Territórios palestinianos,balanca_comercial,Exportações menos importações,-32.3048,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
 PSE,Territórios palestinianos,reservas_meses,Reservas em moeda estrangeira,2.3482,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
@@ -17,7 +17,7 @@ PSE,Territórios palestinianos,desemprego,Desemprego,24.42,2022,medido,Banco Mun
 PSE,Territórios palestinianos,informalidade,Emprego precário (por conta própria ou familiar),18.3805,2022,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 PSE,Territórios palestinianos,neet,Jovens sem estudar nem trabalhar,25.781,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 PSE,Territórios palestinianos,informalidade_oit,Emprego informal (sem contrato nem proteção social),48.801,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-PSE,Territórios palestinianos,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.364,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+PSE,Territórios palestinianos,gini,Desigualdade de rendimentos,0.364,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 PSE,Territórios palestinianos,pobreza_monetaria,Pobreza extrema,2.1,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 PSE,Territórios palestinianos,mortalidade_infantil,Mortalidade infantil,17.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 PSE,Territórios palestinianos,oop_saude,Saúde paga do próprio bolso,42.0717,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),

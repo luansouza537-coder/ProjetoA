@@ -6,9 +6,9 @@ OMN,Omã,producao_industrial,Crescimento da indústria,1.6106,2025,substituto (i
 OMN,Omã,emprego_agricultura,Emprego na agricultura,5.9478,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 OMN,Omã,va_manufatura,Peso da indústria transformadora,9.3808,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 OMN,Omã,inflacao_ipc,Inflação,1.0,2025,medido,FMI WEO (PCPIPCH),
-OMN,Omã,juros_reais,Juros reais,-5.924,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+OMN,Omã,juros_reais,"Juros, descontada a inflação",-5.924,2021,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 OMN,Omã,credito_privado,Crédito a famílias e empresas,63.2077,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-OMN,Omã,credit_gap,Crédito acima da tendência (credit gap),-5.0607,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+OMN,Omã,credit_gap,Crédito acima do ritmo habitual,-5.0607,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 OMN,Omã,saldo_fiscal,Saldo do orçamento antes de juros,0.7476,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 OMN,Omã,receita,Receita do Estado,29.2836,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
 OMN,Omã,juros_receita,Juros da dívida pública,0.6046,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
@@ -69,7 +69,7 @@ OMN,Omã,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our Worl
 OMN,Omã,tfr,Filhos por mulher,2.508,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 OMN,Omã,dependencia_idosos,População com 65 ou mais anos,2.687,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 OMN,Omã,saldo_migratorio,Saldo migratório,2.0699,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-OMN,Omã,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+OMN,Omã,gini,Desigualdade de rendimentos,0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 OMN,Omã,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
 OMN,Omã,populacao,População (milhões de habitantes),5.4947,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 OMN,Omã,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),109.6048,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

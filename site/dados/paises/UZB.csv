@@ -6,10 +6,10 @@ UZB,Usbequistão,producao_industrial,Crescimento da indústria,8.3935,2025,subst
 UZB,Usbequistão,emprego_agricultura,Emprego na agricultura,25.1979,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 UZB,Usbequistão,va_manufatura,Peso da indústria transformadora,20.7717,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 UZB,Usbequistão,inflacao_ipc,Inflação,8.8,2025,medido,FMI WEO (PCPIPCH),
-UZB,Usbequistão,juros_reais,Juros reais,7.9462,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+UZB,Usbequistão,juros_reais,"Juros, descontada a inflação",7.9462,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
 UZB,Usbequistão,credito_privado,Crédito a famílias e empresas,31.209,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
 UZB,Usbequistão,npl,Crédito malparado,3.8879,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-UZB,Usbequistão,credit_gap,Crédito acima da tendência (credit gap),-5.3227,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+UZB,Usbequistão,credit_gap,Crédito acima do ritmo habitual,-5.3227,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
 UZB,Usbequistão,capital_bancario,capital_bancario,13.3386,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
 UZB,Usbequistão,saldo_fiscal,Saldo do orçamento antes de juros,-0.9247,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
 UZB,Usbequistão,receita,Receita do Estado,25.7222,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
@@ -26,7 +26,7 @@ UZB,Usbequistão,dep_energia,Energia importada,27.6539,2024,medido,Banco Mundial
 UZB,Usbequistão,desemprego,Desemprego,4.622,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 UZB,Usbequistão,informalidade,Emprego precário (por conta própria ou familiar),33.3154,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 UZB,Usbequistão,informalidade_oit,Emprego informal (sem contrato nem proteção social),33.3154,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-UZB,Usbequistão,gini,"Desigualdade de rendimentos (Gini, 0 a 1)",0.327,2025,medido,Banco Mundial WDI (SI.POV.GINI),
+UZB,Usbequistão,gini,Desigualdade de rendimentos,0.327,2025,medido,Banco Mundial WDI (SI.POV.GINI),
 UZB,Usbequistão,pobreza_monetaria,Pobreza extrema,2.3,2025,medido,Banco Mundial WDI (SI.POV.DDAY),
 UZB,Usbequistão,mortalidade_infantil,Mortalidade infantil,12.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 UZB,Usbequistão,oop_saude,Saúde paga do próprio bolso,64.0592,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
