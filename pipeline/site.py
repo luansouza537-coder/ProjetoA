@@ -410,14 +410,32 @@ def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
     nomes = json.dumps(sorted([[l["nome_pt"], l["iso3"]] for l in linhas]), ensure_ascii=False)
     forte_crit = ""
     if taxas:
-        forte_crit = (f"<p>Entre 2005 e 2021, {_n(taxas[0][1], 0)} em cada 100 países com nota Forte tiveram uma crise de "
-                      f"dívida ou de moeda nos 3 anos seguintes. Nos Críticos foram {_n(taxas[-1][1], 0)} em cada 100. "
+        forte_crit = ("<p>Contas feitas com a nota que cada país teria tido em cada ano entre 2005 e 2021, só com os "
+                      "dados conhecidos na altura. "
                       '<a href="validacao.html">Como testámos o método</a>.</p>'
                       "<p>As crises bancárias são outra história: acontecem sobretudo em países ricos com crédito a "
                       "crescer depressa, que têm notas altas. Por isso cada ficha mostra à parte um "
                       '<a href="metodo.html#risco-bancario">risco de crise bancária</a>, que não conta para a nota.</p>')
+    total = sum(contagem.values()) or 1
+    distrib = "".join(
+        f'<span class="m{CLASSES.index(c)}b" style="width:{contagem[c] / total * 100:.2f}%" title="{c}: {contagem[c]}"></span>'
+        for c in CLASSES)
+    distrib_rot = "".join(
+        f'<a href="explorar.html?classe={c}"><span class="leg-cor m{CLASSES.index(c)}b" aria-hidden="true"></span>'
+        f'<strong>{contagem[c]}</strong> {c}</a>' for c in CLASSES)
+    sem_nota = len(linhas) - len(ok)
+    areas_cartoes = "".join(f'<li><span class="area-n">{k:02d}</span><h3>{nome}</h3><p>{txt}</p></li>'
+                            for k, (nome, _, txt) in enumerate(AREAS.values(), 1))
+    crises = ""
+    if taxas:
+        crises = (f'<div class="contraste"><div><span class="contraste-n">{_n(taxas[0][1], 0)}<small>em 100</small></span>'
+                  f'<span>{selo("Forte")} tiveram crise de dívida ou de moeda em 3 anos</span></div>'
+                  f'<div><span class="contraste-n">{_n(taxas[-1][1], 0)}<small>em 100</small></span>'
+                  f'<span>{selo("Crítico")} tiveram crise de dívida ou de moeda em 3 anos</span></div></div>')
     corpo = f"""
-<section class="faixa abertura">
+<section class="noite">
+<div class="faixa noite-in">
+<div class="noite-txt">
 <p class="sobretitulo">Dados de {ano} · {len(ok)} países com nota · atualizado todos os meses</p>
 <h1>Como está cada país, medido com dados públicos</h1>
 <p class="abertura-txt">Uma nota de 0 a 100 e uma classe para cada país, calculadas com as mesmas regras para todos a
@@ -431,18 +449,20 @@ na nota, de onde vem cada número e o que falta.</p>
 </form>
 <p class="menor abertura-ex">Por exemplo: <a href="paises/BRA.html">Brasil</a>, <a href="paises/PRT.html">Portugal</a>,
 <a href="paises/AGO.html">Angola</a>, <a href="paises/MOZ.html">Moçambique</a>, <a href="paises/USA.html">Estados Unidos</a>.</p>
+</div>
+<div class="noite-mapa">
+<div class="distrib" role="img" aria-label="{"; ".join(f"{c}: {contagem[c]} países" for c in CLASSES)}">{distrib}</div>
+<div class="distrib-rot">{distrib_rot}</div>
+<div class="mapa-caixa">{mapa}</div>
+<p class="menor">{f"{sem_nota} territórios sem dados suficientes para ter nota (a cinzento). " if sem_nota else ""}Pequenos
+demais para o mapa (têm nota, veja a ficha): {", ".join(f'<a href="paises/{l["iso3"]}.html">{html.escape(l["nome_pt"])}</a>' for l in fora)}.</p>
+</div>
+</div>
 </section>
 <script type="application/json" id="dados-nomes">{nomes}</script>
 
 <section class="faixa secao">
-<h2>O mundo em {ano}</h2>
-{legenda_classes(contagem)}
-<div class="mapa-caixa">{mapa}</div>
-<p class="menor">Pequenos demais para o mapa (têm nota, veja a ficha): {", ".join(f'<a href="paises/{l["iso3"]}.html">{html.escape(l["nome_pt"])}</a>' for l in fora)}.</p>
-</section>
-
-<section class="faixa secao">
-<h2>Ranking</h2>
+<h2>Ranking {ano}</h2>
 {destaques}
 <p class="menor" style="margin-top:18px">Ordenar por área:</p>
 <div class="chips">{por_area}</div>
@@ -466,12 +486,13 @@ de Moderado sem liberdades e justiça mínimas, ou com dados para menos de 65% d
 <h2>O que entra na nota</h2>
 <p class="lead">Nove áreas, cada uma com nota própria de 0 a 100. A nota geral é a média ponderada das áreas
 (os pesos estão em <a href="metodo.html">Como funciona</a>).</p>
-<dl class="areas-lista">{areas}</dl>
+<ol class="areas-cartoes">{areas_cartoes}</ol>
 </section>
 
-<section class="faixa secao">
-<div class="caixa-info">
+<section class="noite noite-faixa">
+<div class="faixa secao">
 <h2>A nota antecipa crises?</h2>
+{crises}
 {forte_crit}
 </div>
 </section>
