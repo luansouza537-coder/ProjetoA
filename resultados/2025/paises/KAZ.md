@@ -1,9 +1,9 @@
-# Kazakhstan — Análise de país (método v8.0)
+# Kazakhstan — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Intermédio (1 veto macro) · Score: 63,8/100 · Fit share: 84% · Vetos: 1 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
+**Método: v8.1 · Classificação: Intermédio (1 veto macro) · Score: 63,8/100 · Fit share: 84% · Vetos: 1 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (liberdades: H < 25)
 - Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 57,5 · máximo 67,6 (informativos)
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | F1 Capacidade Estatal | 7,0% | 82,7 | ×1,05 — melhorando (+46,4 pontos) | 86,9 | 87% | `█████████████████░░░` |
 | F2 Governação e Estado de direito | 7,0% | 41,5 | ×1,00 — estável (+4,0 pontos) | 41,5 | 100% | `████████░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 68,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 68,3 | 85% | `██████████████░░░░░░` |
-| H Liberdades e direitos | 12,0% | 8,2 | ×1,00 — estável (-3,6 pontos) | 8,2 | 90% | `██░░░░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 8,4 | ×1,00 — estável (-3,2 pontos) | 8,4 | 90% | `██░░░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 23,00 | 2025 | Derivado (método) | 0,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 32,90 | 2025 | Observado | 0,0 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 27,23 | 2025 | Derivado (método) | 21,5 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 50,28 | 2021 | Derivado (substituição) | 0,0 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 68,20 | 2025 | Observado | 52,0 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 43,93 | 2025 | Derivado (substituição) | 2,5 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

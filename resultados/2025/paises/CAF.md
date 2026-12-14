@@ -1,12 +1,12 @@
-# Central African Republic — Análise de país (método v8.0)
+# Central African Republic — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Intermédio · Score: 40,3/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
+**Método: v8.1 · Classificação: Intermédio · Score: 40,5/100 · Fit share: 74% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 31,6 · máximo 53,8 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 31,7 · máximo 53,9 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 | F1 Capacidade Estatal | 7,0% | 4,2 | ×1,00 — estável (-1,1 pontos) | 4,2 | 77% | `█░░░░░░░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 1,4 | ×1,00 — estável (-0,3 pontos) | 1,4 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 9,5 | ×0,95 — deteriorando (-9,8 pontos) | 9,0 | 90% | `██░░░░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 10,7 | ×0,95 — deteriorando (-5,4 pontos) | 10,2 | 90% | `██░░░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 5,00 | 2025 | Derivado (método) | 0,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 61,30 | 2025 | Observado | 32,3 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 16,83 | 2025 | Derivado (método) | 8,5 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 41,92 | 2021 | Derivado (substituição) | 12,3 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 55,60 | 2025 | Observado | 16,0 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 51,65 | 2025 | Derivado (substituição) | 23,4 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

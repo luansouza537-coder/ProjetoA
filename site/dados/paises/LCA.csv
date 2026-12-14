@@ -70,7 +70,7 @@ LCA,Santa Lúcia,saldo_migratorio,Saldo migratório,-0.0128,2025,projeção,Banc
 LCA,Santa Lúcia,democracia,"Democracia (V-Dem, 0 a 100)",37.6,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 LCA,Santa Lúcia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",70.6,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 LCA,Santa Lúcia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",72.2,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
-LCA,Santa Lúcia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),38.45,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+LCA,Santa Lúcia,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),59.575,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 LCA,Santa Lúcia,populacao,População (milhões de habitantes),0.1801,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 LCA,Santa Lúcia,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),2.6564,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 LCA,Santa Lúcia,despesa_saude,Despesa total em saúde (% do PIB),4.7298,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),

@@ -1,12 +1,12 @@
-# Ukraine — Análise de país (método v8.0)
+# Ukraine — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Crítico (2+ vetos) · Score: 43,1/100 · Fit share: 81% · Vetos: 1 macro + 2 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
+**Método: v8.1 · Classificação: Crítico (2+ vetos) · Score: 42,5/100 · Fit share: 81% · Vetos: 1 macro + 2 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
 
-- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 35)
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 36,9 · máximo 50,8 (informativos)
+- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 36,3 · máximo 50,3 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | F1 Capacidade Estatal | 7,0% | 58,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,1 | 72% | `████████████░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 28,2 | ×1,05 — melhorando (+7,0 pontos) | 29,6 | 100% | `██████░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 14,2 | ×0,95 — deteriorando (-6,6 pontos) | 13,5 | 85% | `███░░░░░░░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 27,9 | ×0,95 — deteriorando (-23,5 pontos) | 26,5 | 90% | `█████░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 22,8 | ×0,95 — deteriorando (-34,6 pontos) | 21,6 | 90% | `████░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -174,8 +174,8 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 51,00 | 2025 | Derivado (método) | 27,5 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 41,80 | 2025 | Observado | 0,0 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 48,51 | 2025 | Derivado (método) | 48,1 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 32,96 | 2021 | Derivado (substituição) | 48,2 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 88,80 | 2025 | Observado | 100,0 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 43,62 | 2025 | Derivado (substituição) | 1,7 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

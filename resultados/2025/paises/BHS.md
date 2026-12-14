@@ -1,12 +1,12 @@
-# Bahamas, The — Análise de país (método v8.0)
+# Bahamas, The — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 64,3/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Baixa**
+**Método: v8.1 · Classificação: Moderado · Score: 64,3/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 48,6 · máximo 72,9 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 48,6 · máximo 73,0 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | F1 Capacidade Estatal | 7,0% | 80,8 | ×1,05 — melhorando (+22,5 pontos) | 84,8 | 77% | `█████████████████░░░` |
 | F2 Governação e Estado de direito | 7,0% | 69,8 | ×1,00 — estável (+1,5 pontos) | 69,8 | 100% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 28,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 28,9 | 85% | `██████░░░░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 91,7 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 91,7 | 90% | `██████████████████░░` |
+| H Liberdades e direitos | 12,0% | 91,9 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 91,9 | 90% | `██████████████████░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 90,00 | 2025 | Derivado (método) | 100,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 91,10 | 2025 | Triangulado | 100,0 | 15% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 71,78 | 2025 | Derivado (método) | 77,2 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 27,89 | 2025 | Triangulado | 68,4 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 89,50 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 68,73 | 2025 | Triangulado | 69,6 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

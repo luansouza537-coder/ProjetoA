@@ -1,12 +1,12 @@
-# Tonga — Análise de país (método v8.0)
+# Tonga — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 71,1/100 · Fit share: 75% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
+**Método: v8.1 · Classificação: Moderado · Score: 70,9/100 · Fit share: 75% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 59,7 · máximo 76,1 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 59,6 · máximo 75,9 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | F1 Capacidade Estatal | 7,0% | 71,9 | ×0,95 — deteriorando (-14,2 pontos) | 68,3 | 77% | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 72,2 | ×1,00 — estável (+0,5 pontos) | 72,2 | 90% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 57,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 57,6 | 85% | `████████████░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 49,9 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 49,9 | 90% | `██████████░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 48,8 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 48,8 | 90% | `██████████░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 79,00 | 2025 | Derivado (método) | 97,5 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 58,60 | 2025 | Triangulado | 24,6 | 15% | Imputação prudente: percentil 25 de 8 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 75,25 | 2025 | Derivado (método) | 81,6 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 24,59 | 2021 | Derivado (substituição) | 81,6 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 68,80 | 2025 | Triangulado | 53,7 | 10% | Imputação prudente: percentil 25 de 8 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 69,69 | 2021 | Derivado (substituição) | 72,1 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF convertida para a escala do V-Dem (onde o V-Dem não cobre o país); Antigo (4 anos) |
 
 ## Parecer (Passo 7)
 

@@ -1,12 +1,12 @@
-# Zimbabwe — Análise de país (método v8.0)
+# Zimbabwe — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Crítico (2+ vetos) · Score: 36,9/100 · Fit share: 77% · Vetos: 2 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
+**Método: v8.1 · Classificação: Crítico (2+ vetos) · Score: 37,1/100 · Fit share: 77% · Vetos: 2 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 30,5 · máximo 47,0 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 30,7 · máximo 47,3 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | F1 Capacidade Estatal | 7,0% | 37,6 | ×1,05 — melhorando (+19,9 pontos) | 39,5 | 87% | `████████░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 3,8 | ×1,00 — estável (-0,2 pontos) | 3,8 | 100% | `█░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 8,7 | ×0,95 — deteriorando (-6,7 pontos) | 8,3 | 90% | `██░░░░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 10,0 | ×1,00 — estável (-4,9 pontos) | 10,0 | 90% | `██░░░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 25,00 | 2025 | Derivado (método) | 0,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 41,40 | 2025 | Observado | 0,0 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 14,85 | 2025 | Derivado (método) | 6,1 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 43,12 | 2021 | Derivado (substituição) | 7,5 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 72,70 | 2025 | Observado | 64,9 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 50,23 | 2025 | Derivado (substituição) | 19,5 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

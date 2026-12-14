@@ -33,7 +33,7 @@ MCO,Mônaco,saldo_migratorio,Saldo migratório,0.2608,2025,projeção,Banco Mund
 MCO,Mônaco,democracia,"Democracia (V-Dem, 0 a 100)",64.2,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 MCO,Mônaco,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",81.0,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 MCO,Mônaco,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",85.6,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
-MCO,Mônaco,rsf,Liberdade de imprensa (RSF; 0 = mais livre),23.38,2025,triangulado,Imputação prudente: percentil 25 de 33 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+MCO,Mônaco,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),65.92,2025,triangulado,Imputação prudente: percentil 25 de 33 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 MCO,Mônaco,gini,Desigualdade de renda,0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 MCO,Mônaco,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 MCO,Mônaco,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos

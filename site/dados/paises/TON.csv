@@ -67,6 +67,7 @@ TON,Tonga,anos_escolaridade,Anos de escola esperados para uma criança,18.1796,2
 TON,Tonga,spar,"Preparação para epidemias (OMS, 0 a 100)",52.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 TON,Tonga,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",79.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 TON,Tonga,rsf,Liberdade de imprensa (RSF; 0 = mais livre),24.59,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+TON,Tonga,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),69.6871,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF convertida para a escala do V-Dem (onde o V-Dem não cobre o país)
 TON,Tonga,tfr,Filhos por mulher,3.1,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 TON,Tonga,dependencia_idosos,População com 65 ou mais anos,6.8506,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 TON,Tonga,saldo_migratorio,Saldo migratório,-2.0724,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

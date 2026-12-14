@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /revisao.html
+Sitemap: https://projeto-a-gules.vercel.app/sitemap.xml

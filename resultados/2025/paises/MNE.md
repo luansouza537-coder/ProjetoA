@@ -1,12 +1,12 @@
-# Montenegro — Análise de país (método v8.0)
+# Montenegro — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 66,0/100 · Fit share: 84% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
+**Método: v8.1 · Classificação: Moderado · Score: 66,4/100 · Fit share: 84% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 58,9 · máximo 69,7 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 59,3 · máximo 70,1 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | F1 Capacidade Estatal | 7,0% | 88,4 | ×1,05 — melhorando (+32,0 pontos) | 92,8 | 87% | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 60,5 | ×1,00 — estável (+3,6 pontos) | 60,5 | 100% | `████████████░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 47,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 47,2 | 85% | `█████████░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 69,4 | ×1,05 — melhorando (+10,1 pontos) | 72,8 | 90% | `███████████████░░░░░` |
+| H Liberdades e direitos | 12,0% | 73,0 | ×1,05 — melhorando (+13,6 pontos) | 76,7 | 90% | `███████████████░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 68,00 | 2025 | Derivado (método) | 70,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 85,30 | 2025 | Observado | 100,0 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 63,37 | 2025 | Derivado (método) | 66,7 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 34,33 | 2021 | Derivado (substituição) | 42,7 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 86,60 | 2025 | Observado | 100,0 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 70,97 | 2025 | Derivado (substituição) | 75,6 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

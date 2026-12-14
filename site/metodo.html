@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Como funciona — Raio-X dos Países</title>
 <meta name="description" content="Um retrato de cada país em dados: economia, contas públicas, sociedade, instituições e população, explicados em linguagem simples.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Raio-X dos Países">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Como funciona — Raio-X dos Países">
+<meta property="og:description" content="Um retrato de cada país em dados: economia, contas públicas, sociedade, instituições e população, explicados em linguagem simples.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d0d0d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
@@ -28,13 +35,13 @@ England). O site é recalculado quando os dados são atualizados; a maioria das 
 <li><strong>Dar uma nota a cada indicador.</strong> Cada indicador tem um nível bom e um nível preocupante. Por
 exemplo, inflação até 5% vale 100; a partir de 10% vale 0; entre os dois, a nota desce aos poucos.</li>
 <li><strong>Juntar por área e no total.</strong> Os indicadores formam nove áreas, e as áreas formam a nota geral,
-com estes pesos (<a href="sensibilidade.html">porquê estes, e o que muda com outros</a>):</li>
+com estes pesos (<a href="sensibilidade.html">por que estes, e o que muda com outros</a>):</li>
 </ol>
 <div class="tabela"><table><thead><tr><th>Área</th><th>O que mede</th><th class="num">Peso</th></tr></thead>
 <tbody><tr><td>Economia e produção</td><td>Crescimento, renda por pessoa, investimento e indústria.<span class="porque-peso">Porquê 9%: O crescimento muda muito de um ano para o outro e depende do ciclo econômico; mais peso tornava a nota mais instável.</span></td><td class="num">9%</td></tr><tr><td>Preços, moeda e bancos</td><td>Inflação, taxa de câmbio, juros e saúde do crédito.<span class="porque-peso">Porquê 10%: Sozinha, é das áreas que melhor antecipa crises de moeda. O risco de crise bancária tem um indicador à parte.</span></td><td class="num">10%</td></tr><tr><td>Contas do Estado</td><td>Saldo do orçamento, receita, dívida pública e quanto se paga de juros.<span class="porque-peso">Porquê 13%: O saldo e a dívida do Estado decidem se o país consegue pagar o que deve.</span></td><td class="num">13%</td></tr><tr><td>Relações com o exterior</td><td>Comércio, reservas em moeda estrangeira e dívida ao exterior.<span class="porque-peso">Porquê 16%: Falta de dólares é a via clássica das crises nos países emergentes, por isso tem o maior peso do lado econômico — embora, sozinha, não seja das áreas que melhor antecipa crises no teste histórico.</span></td><td class="num">16%</td></tr><tr><td>Trabalho e condições de vida</td><td>Emprego e informalidade, desigualdade, pobreza, fome, expectativa de vida, saúde, educação e igualdade de gênero.<span class="porque-peso">Porquê 16%: É o que mais diretamente importa a quem vive no país; tem o maior peso do lado social.</span></td><td class="num">16%</td></tr><tr><td>Capacidade do Estado</td><td>Eficácia do governo, segurança, refugiados e acesso a água, saneamento, eletricidade e internet.<span class="porque-peso">Porquê 7%: Parte do que mede já entra noutras áreas (os serviços básicos repetem as condições de vida), por isso pesa menos.</span></td><td class="num">7%</td></tr><tr><td>Governação e justiça</td><td>Estabilidade política, qualidade das regras, corrupção e Estado de direito.<span class="porque-peso">Porquê 7%: Sozinha, é a área que melhor antecipa crises, mas anda muito a par da renda e das liberdades. Em vez de mais peso, funciona como travão: com governação muito fraca, o país não passa de Moderado.</span></td><td class="num">7%</td></tr><tr><td>População</td><td>Filhos por mulher, envelhecimento e migração.<span class="porque-peso">Porquê 10%: O envelhecimento e a emigração pesam a prazo nas contas e no crescimento, mas não ajudam a antecipar crises de dívida ou de moeda.</span></td><td class="num">10%</td></tr><tr><td>Liberdades e direitos</td><td>Democracia, direitos políticos e civis, liberdade de expressão e de imprensa, poder político das mulheres.<span class="porque-peso">Porquê 12%: Contam por si. Também funcionam como travão: sem liberdades mínimas, o país não passa de Moderado.</span></td><td class="num">12%</td></tr></tbody></table></div>
 <p class="menor">Os pesos são uma escolha sobre o que conta para um país ser sólido, não um resultado estatístico.
 Perto de metade (48%) vai para a economia e as finanças, que antecipam as crises; o resto para as condições de vida, o Estado e
-as instituições, porque um país não é sólido só por ter as contas em ordem. Testámos pesos iguais e três alternativas: a
+as instituições, porque um país não é sólido só por ter as contas em ordem. Testamos pesos iguais e três alternativas: a
 ordem dos países quase não muda, e nenhuma alternativa antecipa melhor todos os tipos de crise
 (<a href="sensibilidade.html">ver o teste</a>).</p>
 <ol class="passos" start="4">
@@ -121,7 +128,7 @@ são atualizadas um ano depois. Por isso:</p>
 bruscos de um ano para o outro e fontes que se contradizem. Se aparecer um problema novo, o site não é atualizado
 até alguém o rever.</li>
 <li><strong>Correções à mão, sempre assinaladas.</strong> Quando um dado está comprovadamente errado, apagamo-lo ou
-corrigimo-lo, e a página do país diz o que mudou e porquê. Dados oficiais duvidosos, sem alternativa confiável, ficam
+nós o corrigimos, e a página do país diz o que mudou e por quê. Dados oficiais duvidosos, sem alternativa confiável, ficam
 com um aviso.</li>
 <li><strong>Projeções valem menos.</strong> A população, a fecundidade, a expectativa de vida e a migração dos anos
 mais recentes são projeções da ONU, não medições, e contam como dados estimados.</li>
@@ -163,7 +170,7 @@ a avaliação das finanças públicas PEFA ou a análise de risco de dívida do 
 investimento.</p>
 <h2>Documentação completa</h2>
 <ul>
-<li><a href="metodo/tecnico.html">Documento técnico v8.0</a> — todos os indicadores, pesos, escalas, fontes e
+<li><a href="metodo/tecnico.html">Documento técnico v8.1</a> — todos os indicadores, pesos, escalas, fontes e
 alertas da versão em uso, gerado a partir da configuração que calcula as notas, com um exemplo de cálculo passo a passo
 e o histórico das versões.</li>
 <li><a href="metodo/Sistema_de_Analise_de_Pais_v6.7.html">Documento original do método (v6.7)</a>

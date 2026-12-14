@@ -43,7 +43,7 @@ PRI,Porto Rico,saldo_migratorio,Saldo migratório,0.1725,2025,projeção,Banco M
 PRI,Porto Rico,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 PRI,Porto Rico,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 PRI,Porto Rico,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
-PRI,Porto Rico,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+PRI,Porto Rico,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),68.735,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 PRI,Porto Rico,gini,Desigualdade de renda,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 PRI,Porto Rico,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 PRI,Porto Rico,populacao,População (milhões de habitantes),3.1848,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),

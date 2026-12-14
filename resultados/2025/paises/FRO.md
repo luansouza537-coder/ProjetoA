@@ -1,11 +1,11 @@
-# Faroe Islands — Análise de país (método v8.0)
+# Faroe Islands — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 74,8/100 · Fit share: 19% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): — · Confiança: —**
+**Método: v8.1 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 73,8/100 · Fit share: 19% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): — · Confiança: —**
 
-Classificação indeterminada (fit share 19% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 74,8. Cenário pessimista: 24,7. Cenário optimista: 94,8.
+Classificação indeterminada (fit share 19% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 73,8. Cenário pessimista: 24,4. Cenário optimista: 94,5.
 
 ## Scores por bloco
 
@@ -19,7 +19,7 @@ Classificação indeterminada (fit share 19% < 20%; cobertura mínima falhada (b
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 3/12 indicadores — ×1,00 declarado | 63,4 | 13% ⚠ Parcial | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | — | ×1,00 — série de 5 anos em 0/5 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 91,0 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 91,0 | 90% | `██████████████████░░` |
+| H Liberdades e direitos | 12,0% | 88,3 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 88,3 | 90% | `██████████████████░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -171,8 +171,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 95,00 | 2025 | Triangulado | 100,0 | 20% | Imputação prudente: percentil 25 de 35 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 81,00 | 2025 | Triangulado | 88,6 | 15% | Imputação prudente: percentil 25 de 31 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 78,71 | 2025 | Triangulado | 85,9 | 10% | Imputação prudente: percentil 25 de 36 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 23,38 | 2025 | Triangulado | 86,5 | 10% | Imputação prudente: percentil 25 de 33 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 85,60 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 31 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 65,92 | 2025 | Triangulado | 61,9 | 10% | Imputação prudente: percentil 25 de 33 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

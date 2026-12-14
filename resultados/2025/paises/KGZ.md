@@ -1,12 +1,12 @@
-# Kyrgyz Republic — Análise de país (método v8.0)
+# Kyrgyz Republic — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 58,9/100 · Fit share: 84% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
+**Método: v8.1 · Classificação: Moderado · Score: 58,3/100 · Fit share: 84% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 52,8 · máximo 63,4 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 52,2 · máximo 62,8 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | F1 Capacidade Estatal | 7,0% | 67,8 | ×1,05 — melhorando (+31,8 pontos) | 71,2 | 87% | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 24,8 | ×1,00 — estável (+2,1 pontos) | 24,8 | 100% | `█████░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 95,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 95,9 | 85% | `███████████████████░` |
-| H Liberdades e direitos | 12,0% | 16,6 | ×0,95 — deteriorando (-7,8 pontos) | 15,8 | 90% | `███░░░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 11,1 | ×0,95 — deteriorando (-13,1 pontos) | 10,6 | 90% | `██░░░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 25,00 | 2025 | Derivado (método) | 0,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 46,90 | 2025 | Observado | 0,0 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 29,70 | 2025 | Derivado (método) | 24,6 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 30,37 | 2021 | Derivado (substituição) | 58,5 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 73,30 | 2025 | Observado | 66,6 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 46,38 | 2025 | Derivado (substituição) | 9,1 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

@@ -53,6 +53,8 @@ def escala_txt(esc: dict) -> str:
 
 
 def _serie_txt(s: dict) -> str:
+    if "series" in s:
+        return " + ".join(_serie_txt(x) for x in s["series"].values())
     nome = s.get("nome_fonte") or NOMES_FONTE.get(s.get("fonte"), s.get("fonte", ""))
     return f"{html.escape(nome)} <code>{html.escape(str(s.get('codigo', '')))}</code>"
 

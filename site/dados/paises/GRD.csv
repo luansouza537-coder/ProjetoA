@@ -65,7 +65,7 @@ GRD,Granada,saldo_migratorio,Saldo migratório,-0.1577,2025,projeção,Banco Mun
 GRD,Granada,democracia,"Democracia (V-Dem, 0 a 100)",37.6,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 GRD,Granada,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",70.6,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 GRD,Granada,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",72.2,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
-GRD,Granada,rsf,Liberdade de imprensa (RSF; 0 = mais livre),38.45,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+GRD,Granada,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),59.575,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 GRD,Granada,participacao_feminina,Mulheres no mercado de trabalho,64.8679,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 GRD,Granada,populacao,População (milhões de habitantes),0.1173,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 GRD,Granada,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),1.4202,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

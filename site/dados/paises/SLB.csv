@@ -71,12 +71,12 @@ SLB,Ilhas Salomão,dep_cereais,Cereais importados,97.5558,2024,calculado pelo m�
 SLB,Ilhas Salomão,democracia,"Democracia (V-Dem, 0 a 100)",53.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 SLB,Ilhas Salomão,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",74.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 SLB,Ilhas Salomão,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",84.0,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+SLB,Ilhas Salomão,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),69.835,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 SLB,Ilhas Salomão,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",67.5,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 SLB,Ilhas Salomão,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 SLB,Ilhas Salomão,tfr,Filhos por mulher,3.513,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 SLB,Ilhas Salomão,dependencia_idosos,População com 65 ou mais anos,3.6687,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 SLB,Ilhas Salomão,saldo_migratorio,Saldo migratório,0.1945,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-SLB,Ilhas Salomão,rsf,Liberdade de imprensa (RSF; 0 = mais livre),70.56,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 SLB,Ilhas Salomão,populacao,População (milhões de habitantes),0.8386,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 SLB,Ilhas Salomão,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),1.7496,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 SLB,Ilhas Salomão,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),23.2738,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),

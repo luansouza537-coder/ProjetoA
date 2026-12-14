@@ -1,12 +1,12 @@
-# Nepal — Análise de país (método v8.0)
+# Nepal — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 66,9/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
+**Método: v8.1 · Classificação: Moderado · Score: 67,3/100 · Fit share: 82% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (governação: F2 < 35)
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 58,6 · máximo 71,2 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 59,0 · máximo 71,6 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | F1 Capacidade Estatal | 7,0% | 62,2 | ×1,05 — melhorando (+22,5 pontos) | 65,3 | 87% | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 30,9 | ×1,00 — estável (-1,6 pontos) | 30,9 | 100% | `██████░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 91,4 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 91,4 | 85% | `██████████████████░░` |
-| H Liberdades e direitos | 12,0% | 58,6 | ×1,00 — estável (+3,0 pontos) | 58,6 | 90% | `████████████░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 62,0 | ×1,00 — estável (+3,4 pontos) | 62,0 | 90% | `████████████░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 59,00 | 2025 | Derivado (método) | 47,5 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 81,30 | 2025 | Observado | 89,4 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 46,04 | 2025 | Derivado (método) | 45,0 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 34,62 | 2021 | Derivado (substituição) | 41,5 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 79,20 | 2025 | Observado | 83,4 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 69,79 | 2025 | Derivado (substituição) | 72,4 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

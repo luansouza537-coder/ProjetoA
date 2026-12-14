@@ -46,7 +46,7 @@ NRU,Nauru,saldo_migratorio,Saldo migratório,-1.0146,2025,projeção,Banco Mundi
 NRU,Nauru,democracia,"Democracia (V-Dem, 0 a 100)",36.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 NRU,Nauru,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",40.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 NRU,Nauru,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.1,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
-NRU,Nauru,rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.44,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+NRU,Nauru,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),37.155,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 NRU,Nauru,participacao_feminina,Mulheres no mercado de trabalho,78.8617,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 NRU,Nauru,populacao,População (milhões de habitantes),0.012,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 NRU,Nauru,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),0.176,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),

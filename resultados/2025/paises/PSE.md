@@ -1,11 +1,11 @@
-# West Bank and Gaza — Análise de país (método v8.0)
+# West Bank and Gaza — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 42,1/100 · Fit share: 46% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±20 · Confiança: —**
+**Método: v8.1 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 42,3/100 · Fit share: 46% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 42,1. Cenário pessimista: 23,8. Cenário optimista: 69,2.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 42,3. Cenário pessimista: 23,9. Cenário optimista: 69,4.
 
 ## Scores por bloco
 
@@ -19,7 +19,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E
 | F1 Capacidade Estatal | 7,0% | 54,7 | ×0,95 — deteriorando (-7,7 pontos) | 52,0 | 67% | `██████████░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 17,3 | ×1,00 — estável (-3,2 pontos) | 17,3 | 90% | `███░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 69,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 69,1 | 85% | `██████████████░░░░░░` |
-| H Liberdades e direitos | 12,0% | 3,8 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 3,8 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 5,1 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 5,1 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -171,8 +171,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 18,00 | 2025 | Triangulado | 0,0 | 20% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 17,90 | 2025 | Triangulado | 0,0 | 15% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 20,79 | 2025 | Derivado (método) | 13,5 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 43,18 | 2021 | Derivado (substituição) | 7,3 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 54,70 | 2025 | Triangulado | 13,4 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 49,87 | 2021 | Derivado (substituição) | 18,6 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF convertida para a escala do V-Dem (onde o V-Dem não cobre o país); Antigo (4 anos) |
 
 ## Parecer (Passo 7)
 

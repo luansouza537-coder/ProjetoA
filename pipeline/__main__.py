@@ -28,7 +28,7 @@ from .montar import calcular_finais, montar_ano
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CACHE = RAIZ / "cache"
-CONFIG_PADRAO = "v8.0.yaml"          # versão oficial do método usada por padrão
+CONFIG_PADRAO = "v8.1.yaml"          # versão oficial do método usada por padrão
 ANO_HOJE: int | None = None          # “ano atual” dos dados; fixado por `verificar` para reproduzir um pacote antigo
 
 

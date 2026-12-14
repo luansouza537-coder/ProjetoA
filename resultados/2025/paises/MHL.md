@@ -1,12 +1,12 @@
-# Marshall Islands — Análise de país (método v8.0)
+# Marshall Islands — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 67,3/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Média**
+**Método: v8.1 · Classificação: Moderado · Score: 67,7/100 · Fit share: 58% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 58% < 65%)
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 45,3 · máximo 79,8 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 45,5 · máximo 80,1 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | F1 Capacidade Estatal | 7,0% | 57,0 | ×1,05 — melhorando (+11,2 pontos) | 59,9 | 62% | `████████████░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 72,5 | ×1,05 — melhorando (+8,0 pontos) | 76,1 | 90% | `███████████████░░░░░` |
 | G Demografia e Migração | 10,0% | 67,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 67,4 | 85% | `█████████████░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 42,0 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 42,0 | 90% | `████████░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 44,1 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 44,1 | 90% | `█████████░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 93,00 | 2025 | Derivado (método) | 100,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 58,60 | 2025 | Triangulado | 24,6 | 15% | Imputação prudente: percentil 25 de 8 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 80,20 | 2025 | Derivado (método) | 87,7 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 45,22 | 2025 | Triangulado | 0,0 | 10% | Imputação prudente: percentil 25 de 10 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 68,80 | 2025 | Triangulado | 53,7 | 10% | Imputação prudente: percentil 25 de 8 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 49,91 | 2025 | Triangulado | 18,7 | 10% | Imputação prudente: percentil 25 de 10 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

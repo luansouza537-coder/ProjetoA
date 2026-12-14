@@ -1,9 +1,9 @@
-# Puerto Rico (US) — Análise de país (método v8.0)
+# Puerto Rico (US) — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 67,2/100 · Fit share: 55% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Média**
+**Método: v8.1 · Classificação: Moderado · Score: 67,2/100 · Fit share: 55% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Média**
 
 - Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (dados: fit share 55% < 65%)
 - Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 43,2 · máximo 79,6 (informativos)
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | F1 Capacidade Estatal | 7,0% | 52,0 | ×1,05 — melhorando (+5,7 pontos) | 54,6 | 82% | `███████████░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 68,5 | ×1,00 — estável (-2,0 pontos) | 68,5 | 90% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 90,4 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 90,4 | 90% | `██████████████████░░` |
+| H Liberdades e direitos | 12,0% | 90,6 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 90,6 | 90% | `██████████████████░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 90,00 | 2025 | Triangulado | 100,0 | 20% | Imputação prudente: percentil 25 de 10 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015) |
 | Liberdade de expressão (V-Dem × 100) | 91,10 | 2025 | Triangulado | 100,0 | 15% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 62,38 | 2025 | Derivado (método) | 65,5 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 27,89 | 2025 | Triangulado | 68,4 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 89,50 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 68,73 | 2025 | Triangulado | 69,6 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

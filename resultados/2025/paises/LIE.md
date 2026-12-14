@@ -1,12 +1,12 @@
-# Liechtenstein — Análise de país (método v8.0)
+# Liechtenstein — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 76,0/100 · Fit share: 42% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±20 · Confiança: Alta**
+**Método: v8.1 · Classificação: Moderado · Score: 75,7/100 · Fit share: 42% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±20 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 42% < 65%)
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 40,8 · máximo 89,6 (informativos; obrigatórios porque o fit share < 50%)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 40,7 · máximo 89,5 (informativos; obrigatórios porque o fit share < 50%)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | F1 Capacidade Estatal | 7,0% | 93,3 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 93,3 | 67% | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 90% | `████████████████████` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 94,1 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 94,1 | 90% | `███████████████████░` |
+| H Liberdades e direitos | 12,0% | 92,6 | ×1,00 — série de 5 anos em 3/7 indicadores — ×1,00 declarado | 92,6 | 90% | `███████████████████░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 90,00 | 2025 | Derivado (método) | 100,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 81,00 | 2025 | Triangulado | 88,6 | 15% | Imputação prudente: percentil 25 de 31 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 91,58 | 2025 | Derivado (método) | 100,0 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 19,49 | 2021 | Derivado (substituição) | 100,0 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 85,60 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 31 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 75,12 | 2021 | Derivado (substituição) | 86,8 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF convertida para a escala do V-Dem (onde o V-Dem não cobre o país); Antigo (4 anos) |
 
 ## Parecer (Passo 7)
 

@@ -20,8 +20,9 @@ def test_todos_os_indicadores_existem_no_metodo():
     v71 = carregar_config(RAIZ / "config" / "v7.1.yaml")
     v77 = carregar_config(RAIZ / "config" / "v7.7.yaml")
     v79 = carregar_config(RAIZ / "config" / "v7.9.yaml")
+    v81 = carregar_config(RAIZ / "config" / "v8.1.yaml")
     for b in [*CFG["blocos"].values(), *v7["blocos"].values(), *v69["blocos"].values(), *v71["blocos"].values(),
-              *v77["blocos"].values(), *v79["blocos"].values()]:
+              *v77["blocos"].values(), *v79["blocos"].values(), *v81["blocos"].values()]:
         for lid, linha in b["indicadores"].items():
             ids |= set(linha["sub"]) if "sub" in linha else {lid}
     entradas_derivadas = {"ied_liquido", "regime"}  # entrada do Basic Balance; tipo de regime (só informativo)
@@ -529,3 +530,12 @@ def test_frases_simples_e_duas_leituras():
     r = analisar(yaml.safe_load(f.read_text(encoding="utf-8")), carregar_config(RAIZ / "config" / "v7.9.yaml"))
     lt = site.leituras(r)
     assert min(lt["eco"], lt["soc"]) <= r["score"] <= max(lt["eco"], lt["soc"])    # a nota fica entre as duas
+
+
+def test_imprensa_vdem_e_recurso_rsf():
+    from pipeline.montar import _imprensa_vdem, _rsf_para_vdem
+    s = {"censura": {2025: 2.0, 2024: 1.0}, "assedio": {2025: 1.0}, "autocensura": {2025: 0.0}}
+    assert _imprensa_vdem(s) == {2025: 65.0}                 # 50 + 15 × média(2, 1, 0); 2024 incompleto fica de fora
+    assert _imprensa_vdem({"censura": {1: 9}, "assedio": {1: 9}, "autocensura": {1: 9}}) == {1: 100.0}
+    r = _rsf_para_vdem({"rsf": {2021: 10.0, 2020: 95.0}})
+    assert round(r[2021], 2) == 85.24 and r[2020] == 0.0     # RSF baixo = imprensa livre; limitado a 0–100

@@ -1,12 +1,12 @@
-# Bolivia — Análise de país (método v8.0)
+# Bolivia — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Crítico (2+ vetos) · Score: 51,2/100 · Fit share: 84% · Vetos: 2 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
+**Método: v8.1 · Classificação: Crítico (2+ vetos) · Score: 51,1/100 · Fit share: 84% · Vetos: 2 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
 
 - Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governação: F2 < 35)
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 45,0 · máximo 55,7 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 44,9 · máximo 55,6 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | F1 Capacidade Estatal | 7,0% | 50,4 | ×1,05 — melhorando (+11,4 pontos) | 52,9 | 87% | `███████████░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 10,0 | ×1,00 — estável (-2,2 pontos) | 10,0 | 100% | `██░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 99,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 99,1 | 85% | `████████████████████` |
-| H Liberdades e direitos | 12,0% | 48,2 | ×1,05 — melhorando (+8,6 pontos) | 50,6 | 90% | `██████████░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 47,4 | ×1,05 — melhorando (+11,7 pontos) | 49,8 | 90% | `██████████░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 69,00 | 2025 | Derivado (método) | 72,5 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 68,00 | 2025 | Observado | 51,4 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 45,05 | 2025 | Derivado (método) | 43,8 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 35,47 | 2021 | Derivado (substituição) | 38,1 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 84,00 | 2025 | Observado | 97,1 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 54,48 | 2025 | Derivado (substituição) | 31,0 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

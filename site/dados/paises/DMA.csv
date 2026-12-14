@@ -59,7 +59,7 @@ DMA,Dominica,saldo_migratorio,Saldo migratório,-0.3674,2025,projeção,Banco Mu
 DMA,Dominica,democracia,"Democracia (V-Dem, 0 a 100)",37.6,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 DMA,Dominica,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",70.6,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 DMA,Dominica,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",72.2,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
-DMA,Dominica,rsf,Liberdade de imprensa (RSF; 0 = mais livre),38.45,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+DMA,Dominica,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),59.575,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 DMA,Dominica,gini,Desigualdade de renda,0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 DMA,Dominica,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 DMA,Dominica,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos

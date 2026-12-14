@@ -1,12 +1,12 @@
-# South Africa — Análise de país (método v8.0)
+# South Africa — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Intermédio (1 veto macro) · Score: 65,4/100 · Fit share: 86% · Vetos: 1 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
+**Método: v8.1 · Classificação: Intermédio (1 veto macro) · Score: 65,0/100 · Fit share: 86% · Vetos: 1 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
 - Classe central: Intermédio; faixa Intermédio a Moderado
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 59,4 · máximo 68,0 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 59,1 · máximo 67,7 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | F1 Capacidade Estatal | 7,0% | 52,4 | ×0,95 — deteriorando (-7,6 pontos) | 49,8 | 87% | `██████████░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 47,5 | ×0,95 — deteriorando (-6,1 pontos) | 45,1 | 100% | `█████████░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — todos os indicadores com série estão nos 100 — estável | 100,0 | 85% | `████████████████████` |
-| H Liberdades e direitos | 12,0% | 91,1 | ×1,00 — estável (+2,1 pontos) | 91,1 | 90% | `██████████████████░░` |
+| H Liberdades e direitos | 12,0% | 88,2 | ×1,00 — estável (+3,4 pontos) | 88,2 | 90% | `██████████████████░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 81,00 | 2025 | Derivado (método) | 100,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 83,70 | 2025 | Observado | 96,3 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 73,27 | 2025 | Derivado (método) | 79,1 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 21,59 | 2021 | Derivado (substituição) | 93,6 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 83,00 | 2025 | Observado | 94,3 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 68,05 | 2025 | Derivado (substituição) | 67,7 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

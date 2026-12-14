@@ -1,9 +1,9 @@
-# Antigua and Barbuda — Análise de país (método v8.0)
+# Antigua and Barbuda — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 75,3/100 · Fit share: 62% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Alta**
+**Método: v8.1 · Classificação: Moderado · Score: 75,3/100 · Fit share: 62% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 62% < 65%)
 - Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 54,2 · máximo 82,8 (informativos)
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | F1 Capacidade Estatal | 7,0% | 78,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 78,1 | 72% | `████████████████░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 81,9 | ×1,05 — melhorando (+6,8 pontos) | 86,0 | 90% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 46,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 46,2 | 85% | `█████████░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 91,3 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 91,3 | 90% | `██████████████████░░` |
+| H Liberdades e direitos | 12,0% | 91,5 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 91,5 | 90% | `██████████████████░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 83,00 | 2025 | Derivado (método) | 100,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 91,10 | 2025 | Triangulado | 100,0 | 15% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 68,81 | 2025 | Derivado (método) | 73,5 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 27,89 | 2025 | Triangulado | 68,4 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 89,50 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 68,73 | 2025 | Triangulado | 69,6 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

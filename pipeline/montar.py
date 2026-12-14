@@ -39,6 +39,23 @@ def _percentagem(s):
     return {t: p[t] / tot[t] * 100 for t in p if t in tot and tot[t]}
 
 
+def _imprensa_vdem(s):
+    """v8.1: liberdade de imprensa (0–100, 100 = mais livre) = 50 + 15 × média de três medidas V-Dem (escala de
+    especialistas, cerca de −3 a +3): censura do governo aos meios, assédio a jornalistas e autocensura."""
+    c, a, sc = s["censura"], s["assedio"], s["autocensura"]
+    return {t: max(0.0, min(100.0, 50 + 15 * (c[t] + a[t] + sc[t]) / 3)) for t in c if t in a and t in sc}
+
+
+# Conversão da pontuação RSF (0 = mais livre) para a escala acima, por regressão nos anos 2013–2021 em que há os
+# dois dados (1529 pares, correlação −0,86). Só usada onde o V-Dem não cobre o país.
+RSF_PARA_VDEM = (95.9, -1.066)
+
+
+def _rsf_para_vdem(s):
+    a, b = RSF_PARA_VDEM
+    return {t: max(0.0, min(100.0, a + b * v)) for t, v in s["rsf"].items()}
+
+
 def _crescimento(s):
     x = s["nivel"]
     return {t: (x[t] / x[t - 1] - 1) * 100 for t in x if t - 1 in x and x[t - 1]}
@@ -147,7 +164,8 @@ def _soma(s):
 
 
 DERIVADOS = {"dep_cereais": _dep_cereais, "emp": _emp, "soma": _soma, "credit_gap": _credit_gap, "reer_desvio": _reer_desvio, "juros_receita": _juros_receita, "ied_liquido": _ied_liquido,
-             "crescimento": _crescimento, "migracao": _migracao, "percentagem": _percentagem}
+             "crescimento": _crescimento, "migracao": _migracao, "percentagem": _percentagem,
+             "imprensa_vdem": _imprensa_vdem, "rsf_para_vdem": _rsf_para_vdem}
 
 
 def percentis_wgi(est: dict, paises: set[str]) -> dict:
@@ -234,7 +252,10 @@ def calcular_finais(fontes: dict, brutos: dict, isos: set[str], correcoes: list[
     finais = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in fontes["indicadores"].items()}
     finais[CHAVE_ALTERNATIVAS] = {ind: series_do_indicador(spec["alternativa"], brutos, isos)
                                   for ind, spec in fontes["indicadores"].items()
-                                  if spec.get("alternativa") and chave(spec["alternativa"]) in brutos}
+                                  if spec.get("alternativa") and all(
+                                      chave(s) in brutos for s in (spec["alternativa"]["series"].values()
+                                                                   if "series" in spec["alternativa"]
+                                                                   else [spec["alternativa"]]))}
     aplicar_correcoes(finais, correcoes or [])
     finais[CHAVE_QUOTA_FX] = quota_divida_externa(fontes, brutos, finais.get("divida_publica") or {})
     finais[CHAVE_OUTROS] = {ind: series_do_indicador(spec, brutos, isos) for ind, spec in (fontes.get("outros") or {}).items()

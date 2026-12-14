@@ -1,5 +1,5 @@
-# Configuração completa do método v8.0, já com as heranças resolvidas (gerada pelo site).
-versao: '8.0'
+# Configuração completa do método v8.1, já com as heranças resolvidas (gerada pelo site).
+versao: '8.1'
 ignorar_dados: []
 classes:
   Forte: 75
@@ -999,14 +999,6 @@ blocos:
           verde: 90
           vermelho: 10
         janela: indice_anual
-      rsf:
-        nome: Liberdade de imprensa (pontuação RSF; 0 = mais livre)
-        peso: 10
-        escala:
-          tipo: banda
-          verde: 20
-          vermelho: 45
-        janela: periodico
       mulheres_poder:
         nome: Empoderamento político das mulheres (V-Dem × 100)
         peso: 10
@@ -1015,6 +1007,14 @@ blocos:
           verde: 85
           vermelho: 50
         janela: indice_anual
+      imprensa:
+        nome: Liberdade de imprensa (V-Dem, 0–100)
+        peso: 10
+        escala:
+          tipo: banda
+          verde: 80
+          vermelho: 43
+        janela: periodico
 teto_instituicoes:
 - ativo: true
   bloco: F2
@@ -1035,7 +1035,7 @@ imputacao:
   - direitos_fh
   - expressao
   - mulheres_poder
-  - rsf
+  - imprensa
   - wgi_va
   - gini
   - pobreza_monetaria
@@ -1073,7 +1073,8 @@ teto_dados:
 usar_alternativas:
 - juros_receita
 - informalidade_oit
+- imprensa
 substitutos_equivalentes:
 - divida_externa
 - ituc
-- rsf
+- imprensa

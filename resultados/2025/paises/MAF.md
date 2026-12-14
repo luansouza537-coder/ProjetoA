@@ -1,11 +1,11 @@
-# St. Martin (French part) — Análise de país (método v8.0)
+# St. Martin (French part) — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 65,4/100 · Fit share: 14% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): — · Confiança: —**
+**Método: v8.1 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 65,4/100 · Fit share: 14% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): — · Confiança: —**
 
-Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 65,4. Cenário pessimista: 17,0. Cenário optimista: 91,6.
+Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (blocos com dados: G, H)). Cenário central: 65,4. Cenário pessimista: 17,0. Cenário optimista: 91,7.
 
 ## Scores por bloco
 
@@ -19,7 +19,7 @@ Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (b
 | F1 Capacidade Estatal | 7,0% | 100,0 | ×1,00 — série de 5 anos em 3/12 indicadores — ×1,00 declarado | 65,0 | 15% ⚠ Parcial | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | — | ×1,00 — série de 5 anos em 0/5 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | G Demografia e Migração | 10,0% | 34,1 | ×1,00 — estável (+3,9 pontos) | 34,1 | 85% | `███████░░░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 91,2 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 91,2 | 90% | `██████████████████░░` |
+| H Liberdades e direitos | 12,0% | 91,3 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 91,3 | 90% | `██████████████████░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -171,8 +171,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 90,00 | 2025 | Triangulado | 100,0 | 20% | Imputação prudente: percentil 25 de 10 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 91,10 | 2025 | Triangulado | 100,0 | 15% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 67,82 | 2025 | Triangulado | 72,3 | 10% | Imputação prudente: percentil 25 de 13 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 27,89 | 2025 | Triangulado | 68,4 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 89,50 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 68,73 | 2025 | Triangulado | 69,6 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

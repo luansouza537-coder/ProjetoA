@@ -1,12 +1,12 @@
-# Barbados — Análise de país (método v8.0)
+# Barbados — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 71,8/100 · Fit share: 63% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Alta**
+**Método: v8.1 · Classificação: Moderado · Score: 72,2/100 · Fit share: 64% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Alta**
 
-- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 63% < 65%)
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 50,8 · máximo 80,9 (informativos)
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 64% < 65%)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 51,1 · máximo 81,2 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | F1 Capacidade Estatal | 7,0% | 85,2 | ×1,05 — melhorando (+36,9 pontos) | 89,5 | 87% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 86,4 | ×1,00 — estável (+4,6 pontos) | 86,4 | 100% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 49,4 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 49,4 | 85% | `██████████░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 94,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 94,2 | 90% | `███████████████████░` |
+| H Liberdades e direitos | 12,0% | 96,8 | ×1,00 — estável (-0,9 pontos) | 96,8 | 90% | `███████████████████░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 94,00 | 2025 | Derivado (método) | 100,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 91,10 | 2025 | Observado | 100,0 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 84,16 | 2025 | Derivado (método) | 92,7 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 27,89 | 2025 | Triangulado | 68,4 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 89,50 | 2025 | Observado | 100,0 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 77,03 | 2025 | Derivado (substituição) | 92,0 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

@@ -68,6 +68,7 @@ BLZ,Belize,subnutricao,Pessoas subnutridas,4.4,2024,medido,FAO via Banco Mundial
 BLZ,Belize,dep_cereais,Cereais importados,22.1299,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 BLZ,Belize,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",87.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 BLZ,Belize,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.61,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+BLZ,Belize,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),66.4677,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF convertida para a escala do V-Dem (onde o V-Dem não cobre o país)
 BLZ,Belize,tfr,Filhos por mulher,2.021,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 BLZ,Belize,dependencia_idosos,População com 65 ou mais anos,5.228,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 BLZ,Belize,saldo_migratorio,Saldo migratório,0.0851,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

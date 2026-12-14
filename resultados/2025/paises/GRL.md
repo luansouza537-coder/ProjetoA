@@ -1,11 +1,11 @@
-# Greenland — Análise de país (método v8.0)
+# Greenland — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 76,4/100 · Fit share: 32% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±20 · Confiança: —**
+**Método: v8.1 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 75,7/100 · Fit share: 32% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G, H)). Cenário central: 76,4. Cenário pessimista: 33,2. Cenário optimista: 91,9.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F2, G, H)). Cenário central: 75,7. Cenário pessimista: 32,9. Cenário optimista: 91,6.
 
 ## Scores por bloco
 
@@ -19,7 +19,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F
 | F1 Capacidade Estatal | 7,0% | 95,2 | ×1,00 — série de 5 anos em 5/12 indicadores — ×1,00 declarado | 93,8 | 48% ⚠ Parcial | `███████████████████░` |
 | F2 Governação e Estado de direito | 7,0% | 93,7 | ×0,95 — deteriorando (-5,3 pontos) | 89,0 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 63,7 | ×0,95 — deteriorando (-18,8 pontos) | 60,5 | 85% | `████████████░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 92,6 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 92,6 | 90% | `███████████████████░` |
+| H Liberdades e direitos | 12,0% | 89,8 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 89,8 | 90% | `██████████████████░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -171,8 +171,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 95,00 | 2025 | Triangulado | 100,0 | 20% | Imputação prudente: percentil 25 de 35 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 81,00 | 2025 | Triangulado | 88,6 | 15% | Imputação prudente: percentil 25 de 31 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 94,06 | 2025 | Derivado (método) | 100,0 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 23,38 | 2025 | Triangulado | 86,5 | 10% | Imputação prudente: percentil 25 de 33 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 85,60 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 31 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 65,92 | 2025 | Triangulado | 61,9 | 10% | Imputação prudente: percentil 25 de 33 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

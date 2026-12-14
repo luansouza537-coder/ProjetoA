@@ -52,6 +52,7 @@ PSE,Territórios Palestinos,refugiados,Refugiados que fugiram do país,0.8926,20
 PSE,Territórios Palestinos,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),26.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 PSE,Territórios Palestinos,anos_escolaridade,Anos de escola esperados para uma criança,13.0587,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 PSE,Territórios Palestinos,rsf,Liberdade de imprensa (RSF; 0 = mais livre),43.18,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+PSE,Territórios Palestinos,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),49.8701,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF convertida para a escala do V-Dem (onde o V-Dem não cobre o país)
 PSE,Territórios Palestinos,tfr,Filhos por mulher,3.25,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 PSE,Territórios Palestinos,dependencia_idosos,População com 65 ou mais anos,3.8517,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 PSE,Territórios Palestinos,saldo_migratorio,Saldo migratório,-0.4277,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

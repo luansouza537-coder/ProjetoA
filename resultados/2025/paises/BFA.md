@@ -1,16 +1,16 @@
-# Burkina Faso — Análise de país (método v8.0)
+# Burkina Faso — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 ## Saída obrigatória
 
 Estado indeterminado — são reportados os dois resultados (4.9):
 
-- Funcional: **Método: v8.0 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 51,6/100 · Fit share: 78% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
-- Não funcional: **Método: v8.0 · Classificação: Frágil (Estado não funcional) · Score: 51,6/100 · Fit share: 78% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
+- Funcional: **Método: v8.1 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 50,4/100 · Fit share: 78% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
+- Não funcional: **Método: v8.1 · Classificação: Frágil (Estado não funcional) · Score: 50,4/100 · Fit share: 78% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 42,7 · máximo 60,7 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 41,7 · máximo 59,7 (informativos)
 
 ## Scores por bloco
 
@@ -24,7 +24,7 @@ Estado indeterminado — são reportados os dois resultados (4.9):
 | F1 Capacidade Estatal | 7,0% | 35,8 | ×1,00 — estável (-0,8 pontos) | 35,8 | 77% | `███████░░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 21,1 | ×1,00 — estável (-3,3 pontos) | 21,1 | 100% | `████░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 14,4 | ×0,95 — deteriorando (-34,8 pontos) | 13,7 | 90% | `███░░░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 4,7 | ×0,95 — deteriorando (-46,8 pontos) | 4,4 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -178,8 +178,8 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 20,00 | 2025 | Derivado (método) | 0,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 26,10 | 2025 | Observado | 0,0 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 20,30 | 2025 | Derivado (método) | 12,9 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 23,17 | 2021 | Derivado (substituição) | 87,3 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 60,20 | 2025 | Observado | 29,1 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 34,73 | 2025 | Derivado (substituição) | 0,0 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

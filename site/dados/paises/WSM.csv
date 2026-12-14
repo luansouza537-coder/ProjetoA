@@ -69,6 +69,7 @@ WSM,Samoa,spar,"Preparação para epidemias (OMS, 0 a 100)",47.0769,2024,calcula
 WSM,Samoa,subnutricao,Pessoas subnutridas,3.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 WSM,Samoa,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",84.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 WSM,Samoa,rsf,Liberdade de imprensa (RSF; 0 = mais livre),19.24,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+WSM,Samoa,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),75.3902,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF convertida para a escala do V-Dem (onde o V-Dem não cobre o país)
 WSM,Samoa,tfr,Filhos por mulher,3.801,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 WSM,Samoa,dependencia_idosos,População com 65 ou mais anos,6.0689,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 WSM,Samoa,saldo_migratorio,Saldo migratório,-1.2836,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)

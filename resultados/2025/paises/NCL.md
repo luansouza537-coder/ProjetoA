@@ -1,11 +1,11 @@
-# New Caledonia — Análise de país (método v8.0)
+# New Caledonia — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 55,6/100 · Fit share: 29% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±25 · Confiança: —**
+**Método: v8.1 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 53,8/100 · Fit share: 29% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 55,6. Cenário pessimista: 22,9. Cenário optimista: 83,7.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 53,8. Cenário pessimista: 22,2. Cenário optimista: 83,0.
 
 ## Scores por bloco
 
@@ -19,7 +19,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, 
 | F1 Capacidade Estatal | 7,0% | 92,1 | ×1,00 — série de 5 anos em 3/12 indicadores — ×1,00 declarado | 69,7 | 23% ⚠ Parcial | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 60,2 | ×1,00 — série de 5 anos em 2/5 indicadores — ×1,00 declarado | 60,2 | 71% | `████████████░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 71,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 71,9 | 85% | `██████████████░░░░░░` |
-| H Liberdades e direitos | 12,0% | 30,6 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 30,6 | 90% | `██████░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 24,1 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 24,1 | 90% | `█████░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -171,8 +171,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 48,00 | 2025 | Triangulado | 20,0 | 20% | Imputação prudente: percentil 25 de 9 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 40,00 | 2025 | Triangulado | 0,0 | 15% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 52,97 | 2025 | Derivado (método) | 53,7 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 30,44 | 2025 | Triangulado | 58,2 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 80,10 | 2025 | Triangulado | 86,0 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 37,16 | 2025 | Triangulado | 0,0 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

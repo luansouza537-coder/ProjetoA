@@ -71,12 +71,12 @@ STP,São Tomé e Príncipe,dep_cereais,Cereais importados,97.0289,2024,calculado
 STP,São Tomé e Príncipe,democracia,"Democracia (V-Dem, 0 a 100)",51.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 STP,São Tomé e Príncipe,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",84.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 STP,São Tomé e Príncipe,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",79.3,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+STP,São Tomé e Príncipe,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),69.37,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 STP,São Tomé e Príncipe,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",84.3,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 STP,São Tomé e Príncipe,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 STP,São Tomé e Príncipe,tfr,Filhos por mulher,3.596,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 STP,São Tomé e Príncipe,dependencia_idosos,População com 65 ou mais anos,3.9446,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 STP,São Tomé e Príncipe,saldo_migratorio,Saldo migratório,-0.2705,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-STP,São Tomé e Príncipe,rsf,Liberdade de imprensa (RSF; 0 = mais livre),39.69,2025,triangulado,Imputação prudente: percentil 25 de 19 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 STP,São Tomé e Príncipe,populacao,População (milhões de habitantes),0.2403,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 STP,São Tomé e Príncipe,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),0.9813,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 STP,São Tomé e Príncipe,despesa_saude,Despesa total em saúde (% do PIB),5.7729,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),

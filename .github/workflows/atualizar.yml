@@ -18,7 +18,7 @@ permissions:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 240         # 19 backtests de ~5 min cada, mais downloads e site
+    timeout-minutes: 240         # 20 backtests de ~5 min cada, mais downloads e site
     env:
       ANO: ${{ inputs.ano }}
     steps:
@@ -87,6 +87,7 @@ jobs:
           python -m pipeline backtest --config config/v7.8.yaml
           python -m pipeline backtest --config config/v7.9.yaml
           python -m pipeline backtest --config config/v8.0.yaml
+          python -m pipeline backtest --config config/v8.1.yaml
           for p in iguais economico social institucional; do python -m pipeline backtest --pesos $p; done
           python -m pipeline backtest --config config/v7.1-rascunho.yaml
       - name: Testes

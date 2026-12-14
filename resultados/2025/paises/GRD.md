@@ -1,12 +1,12 @@
-# Grenada — Análise de país (método v8.0)
+# Grenada — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 60,9/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Baixa**
+**Método: v8.1 · Classificação: Moderado · Score: 61,1/100 · Fit share: 68% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Baixa**
 
 - Classe central: Moderado; faixa Intermédio a Forte
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 47,8 · máximo 69,2 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 48,1 · máximo 69,4 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | F1 Capacidade Estatal | 7,0% | 65,6 | ×1,00 — estável (+0,8 pontos) | 65,6 | 67% | `█████████████░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 75,7 | ×1,05 — melhorando (+6,0 pontos) | 79,5 | 100% | `████████████████░░░░` |
 | G Demografia e Migração | 10,0% | 33,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 33,1 | 85% | `███████░░░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 55,1 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 55,1 | 90% | `███████████░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 57,2 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 57,2 | 90% | `███████████░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 89,00 | 2025 | Derivado (método) | 100,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 70,60 | 2025 | Triangulado | 58,9 | 15% | Imputação prudente: percentil 25 de 13 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 66,34 | 2025 | Derivado (método) | 70,4 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 38,45 | 2025 | Triangulado | 26,2 | 10% | Imputação prudente: percentil 25 de 14 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 72,20 | 2025 | Triangulado | 63,4 | 10% | Imputação prudente: percentil 25 de 13 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 59,58 | 2025 | Triangulado | 44,8 | 10% | Imputação prudente: percentil 25 de 14 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

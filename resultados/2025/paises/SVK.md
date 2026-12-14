@@ -1,12 +1,12 @@
-# Slovak Republic — Análise de país (método v8.0)
+# Slovak Republic — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 72,3/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
+**Método: v8.1 · Classificação: Moderado · Score: 72,0/100 · Fit share: 81% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 62,3 · máximo 75,7 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 62,0 · máximo 75,4 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P1, P2 · Grupo de dívida: avancada
 | F1 Capacidade Estatal | 7,0% | 87,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 87,1 | 87% | `█████████████████░░░` |
 | F2 Governação e Estado de direito | 7,0% | 68,0 | ×1,00 — estável (-4,0 pontos) | 68,0 | 100% | `██████████████░░░░░░` |
 | G Demografia e Migração | 10,0% | 22,9 | ×0,95 — deteriorando (-10,9 pontos) | 21,7 | 85% | `████░░░░░░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 83,9 | ×0,95 — deteriorando (-17,4 pontos) | 79,7 | 90% | `████████████████░░░░` |
+| H Liberdades e direitos | 12,0% | 81,0 | ×0,95 — deteriorando (-23,9 pontos) | 76,9 | 90% | `███████████████░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 88,00 | 2025 | Derivado (método) | 100,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 76,50 | 2025 | Observado | 75,7 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 76,24 | 2025 | Derivado (método) | 82,8 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 23,02 | 2021 | Derivado (substituição) | 87,9 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 87,80 | 2025 | Observado | 100,0 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 65,92 | 2025 | Derivado (substituição) | 61,9 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

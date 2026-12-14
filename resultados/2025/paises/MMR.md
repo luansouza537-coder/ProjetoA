@@ -1,12 +1,12 @@
-# Myanmar — Análise de país (método v8.0)
+# Myanmar — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
 Estado indeterminado — são reportados os dois resultados (4.9):
 
-- Funcional: **Método: v8.0 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 43,1/100 · Fit share: 67% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Média**
-- Não funcional: **Método: v8.0 · Classificação: Frágil (Estado não funcional) · Score: 43,1/100 · Fit share: 67% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Alta**
+- Funcional: **Método: v8.1 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 43,1/100 · Fit share: 67% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Média**
+- Não funcional: **Método: v8.1 · Classificação: Frágil (Estado não funcional) · Score: 43,1/100 · Fit share: 67% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Alta**
 
 - Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
@@ -24,7 +24,7 @@ Estado indeterminado — são reportados os dois resultados (4.9):
 | F1 Capacidade Estatal | 7,0% | 38,1 | ×1,00 — estável (+4,4 pontos) | 38,1 | 83% | `████████░░░░░░░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 0,2 | ×0,95 — deteriorando (-13,0 pontos) | 0,2 | 100% | `░░░░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 96,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 96,9 | 85% | `███████████████████░` |
-| H Liberdades e direitos | 12,0% | 0,0 | ×0,95 — deteriorando (-17,6 pontos) | 0,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 0,0 | ×0,95 — deteriorando (-25,3 pontos) | 0,0 | 90% | `░░░░░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -178,8 +178,8 @@ Teste de funcionalidade do Estado (5.2): **indeterminado**
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 4,00 | 2025 | Derivado (método) | 0,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 2,60 | 2025 | Observado | 0,0 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 1,49 | 2025 | Derivado (método) | 0,0 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 46,14 | 2021 | Derivado (substituição) | 0,0 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 33,00 | 2025 | Observado | 0,0 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 9,42 | 2025 | Derivado (substituição) | 0,0 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

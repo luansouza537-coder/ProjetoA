@@ -1,0 +1,20 @@
+# v8.1 — liberdade de imprensa pelo V-Dem (ver docs/alteracoes_v8.1.md).
+herda: v8.0.yaml
+versao: "8.1"
+
+# A série RSF do Our World in Data para em 2021. O V-Dem publica todo ano e cobre quase os mesmos países;
+# onde não cobre, o pipeline usa a pontuação RSF convertida para a escala do V-Dem (fonte de recurso).
+substitutos_equivalentes: [divida_externa, ituc, imprensa]
+usar_alternativas: [juros_receita, informalidade_oit, imprensa]
+
+blocos:
+  H:
+    indicadores:
+      rsf: null
+      # Limiares calibrados para manter a proporção de países em cada faixa que a RSF tinha em 2021
+      # (14% verde, 25% vermelho). Janela periódica (6 anos) para a fonte de recurso RSF de 2021 continuar a contar.
+      imprensa: {nome: "Liberdade de imprensa (V-Dem, 0–100)", peso: 10, escala: {tipo: banda, verde: 80, vermelho: 43}, janela: periodico}
+
+imputacao:
+  indicadores: [democracia, direitos_fh, expressao, mulheres_poder, imprensa, wgi_va, gini, pobreza_monetaria, neet,
+                informalidade_oit, participacao_feminina]

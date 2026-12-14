@@ -1,12 +1,12 @@
-# Mongolia — Análise de país (método v8.0)
+# Mongolia — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 69,4/100 · Fit share: 83% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
+**Método: v8.1 · Classificação: Moderado · Score: 69,3/100 · Fit share: 83% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
 - Classe central: Moderado; faixa Moderado a Forte
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 60,7 · máximo 72,9 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 60,6 · máximo 72,8 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | F1 Capacidade Estatal | 7,0% | 68,2 | ×1,05 — melhorando (+27,8 pontos) | 71,6 | 87% | `██████████████░░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 51,3 | ×1,00 — estável (+1,0 pontos) | 51,3 | 100% | `██████████░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 100,0 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 100,0 | 85% | `████████████████████` |
-| H Liberdades e direitos | 12,0% | 67,3 | ×0,95 — deteriorando (-11,8 pontos) | 63,9 | 90% | `█████████████░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 66,0 | ×0,95 — deteriorando (-15,4 pontos) | 62,7 | 90% | `█████████████░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 84,00 | 2025 | Derivado (método) | 100,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 77,10 | 2025 | Observado | 77,4 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 58,42 | 2025 | Derivado (método) | 60,5 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 28,97 | 2021 | Derivado (substituição) | 64,1 | 10% | RSF via Our World in Data (press-freedom-index-rsf); Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021; Antigo (4 anos) |
 | Empoderamento político das mulheres (V-Dem × 100) | 80,60 | 2025 | Observado | 87,4 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
+| Liberdade de imprensa (V-Dem, 0–100) | 62,40 | 2025 | Derivado (substituição) | 52,4 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

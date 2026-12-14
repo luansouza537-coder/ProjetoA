@@ -1,9 +1,9 @@
-# Cayman Islands — Análise de país (método v8.0)
+# Cayman Islands — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 72,6/100 · Fit share: 32% · Vetos: 1 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±20 · Confiança: —**
+**Método: v8.1 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 72,6/100 · Fit share: 32% · Vetos: 1 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±20 · Confiança: —**
 
 Classificação indeterminada (cobertura mínima falhada (blocos com dados: F1, F2, G, H)). Cenário central: 72,6. Cenário pessimista: 31,2. Cenário optimista: 88,2.
 
@@ -19,7 +19,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F1, 
 | F1 Capacidade Estatal | 7,0% | 90,9 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 90,9 | 63% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 90,0 | ×1,00 — estável (-0,3 pontos) | 90,0 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 56,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 56,9 | 85% | `███████████░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 93,7 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 93,7 | 90% | `███████████████████░` |
+| H Liberdades e direitos | 12,0% | 93,8 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 93,8 | 90% | `███████████████████░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -171,8 +171,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 90,00 | 2025 | Triangulado | 100,0 | 20% | Imputação prudente: percentil 25 de 10 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 91,10 | 2025 | Triangulado | 100,0 | 15% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 85,64 | 2025 | Derivado (método) | 94,6 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 27,89 | 2025 | Triangulado | 68,4 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 89,50 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 68,73 | 2025 | Triangulado | 69,6 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

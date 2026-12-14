@@ -1,11 +1,11 @@
-# American Samoa — Análise de país (método v8.0)
+# American Samoa — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 64,0/100 · Fit share: 24% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±25 · Confiança: —**
+**Método: v8.1 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 61,9/100 · Fit share: 24% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±25 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 64,0. Cenário pessimista: 22,5. Cenário optimista: 89,1.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, G, H)). Cenário central: 61,9. Cenário pessimista: 21,8. Cenário optimista: 88,4.
 
 ## Scores por bloco
 
@@ -19,7 +19,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, 
 | F1 Capacidade Estatal | 7,0% | 84,0 | ×1,00 — série de 5 anos em 3/12 indicadores — ×1,00 declarado | 77,2 | 40% ⚠ Parcial | `███████████████░░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 91,9 | ×1,00 — estável (+0,5 pontos) | 91,9 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 73,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,3 | 85% | `███████████████░░░░░` |
-| H Liberdades e direitos | 12,0% | 34,8 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 34,8 | 90% | `███████░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 28,4 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 28,4 | 90% | `██████░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -171,8 +171,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 48,00 | 2025 | Triangulado | 20,0 | 20% | Imputação prudente: percentil 25 de 9 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 40,00 | 2025 | Triangulado | 0,0 | 15% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 83,33 | 2024 | Derivado (método) | 91,7 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 30,44 | 2025 | Triangulado | 58,2 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 80,10 | 2025 | Triangulado | 86,0 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 37,16 | 2025 | Triangulado | 0,0 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

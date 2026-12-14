@@ -1,12 +1,12 @@
-# Macao SAR, China — Análise de país (método v8.0)
+# Macao SAR, China — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Moderado · Score: 71,1/100 · Fit share: 59% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Alta**
+**Método: v8.1 · Classificação: Moderado · Score: 70,1/100 · Fit share: 59% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Alta**
 
-- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (dados: fit share 59% < 65%)
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 50,1 · máximo 79,9 (informativos)
+- Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (liberdades: H < 25); teto Moderado (dados: fit share 59% < 65%)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 49,4 · máximo 79,2 (informativos)
 
 ## Scores por bloco
 
@@ -20,7 +20,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 | F1 Capacidade Estatal | 7,0% | 97,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 97,6 | 82% | `████████████████████` |
 | F2 Governação e Estado de direito | 7,0% | 89,1 | ×1,00 — estável (-1,7 pontos) | 89,1 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 17,6 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 17,6 | 85% | `████░░░░░░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 28,7 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 28,7 | 90% | `██████░░░░░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 22,2 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 22,2 | 90% | `████░░░░░░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -172,8 +172,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 48,00 | 2025 | Triangulado | 20,0 | 20% | Imputação prudente: percentil 25 de 9 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 40,00 | 2025 | Triangulado | 0,0 | 15% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 39,11 | 2025 | Derivado (método) | 36,4 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 30,44 | 2025 | Triangulado | 58,2 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 80,10 | 2025 | Triangulado | 86,0 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 37,16 | 2025 | Triangulado | 0,0 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

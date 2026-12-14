@@ -1,11 +1,11 @@
-# Palau — Análise de país (método v8.0)
+# Palau — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 74,0/100 · Fit share: 54% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: —**
+**Método: v8.1 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 72,8/100 · Fit share: 54% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 74,0. Cenário pessimista: 46,6. Cenário optimista: 84,6.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E, F1, F2, G, H)). Cenário central: 72,8. Cenário pessimista: 45,9. Cenário optimista: 83,9.
 
 ## Scores por bloco
 
@@ -19,7 +19,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, E
 | F1 Capacidade Estatal | 7,0% | 77,8 | ×1,00 — série de 5 anos em 5/12 indicadores — ×1,00 declarado | 77,8 | 62% | `████████████████░░░░` |
 | F2 Governação e Estado de direito | 7,0% | 89,3 | ×1,00 — estável (+0,7 pontos) | 89,3 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 71,6 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 71,6 | 85% | `██████████████░░░░░░` |
-| H Liberdades e direitos | 12,0% | 52,4 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 52,4 | 90% | `██████████░░░░░░░░░░` |
+| H Liberdades e direitos | 12,0% | 45,9 | ×1,00 — série de 5 anos em 2/7 indicadores — ×1,00 declarado | 45,9 | 90% | `█████████░░░░░░░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -171,8 +171,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 92,00 | 2025 | Derivado (método) | 100,0 | 20% | Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh); Freedom House: liberdades civis (0–60) + direitos políticos (0–40) |
 | Liberdade de expressão (V-Dem × 100) | 40,00 | 2025 | Triangulado | 0,0 | 15% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 81,68 | 2025 | Derivado (método) | 89,6 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 30,44 | 2025 | Triangulado | 58,2 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 80,10 | 2025 | Triangulado | 86,0 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 37,16 | 2025 | Triangulado | 0,0 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

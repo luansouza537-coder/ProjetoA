@@ -25,6 +25,7 @@ from motor import analisar, carregar_config
 from .markdown_html import md_para_html
 
 NOME_SITE = "Raio-X dos Países"
+URL_SITE = "https://projeto-a-gules.vercel.app"
 FIT_SHARE_BOM = 65      # abaixo disto: “dados limitados” (v7.5: a classe não passa de Moderado)
 CLASSES = ["Forte", "Moderado", "Intermédio", "Frágil", "Crítico"]
 CLASSE_TXT = {
@@ -117,6 +118,7 @@ INDIC = {
     "direitos_fh": ("Direitos políticos e liberdades civis (Freedom House, 0 a 100)", "{v}", 0),
     "expressao": ("Liberdade de expressão (V-Dem, 0 a 100)", "{v}", 0),
     "rsf": ("Liberdade de imprensa (RSF; 0 = mais livre)", "{v}", 0),
+    "imprensa": ("Liberdade de imprensa (V-Dem; 100 = mais livre)", "{v}", 0),
     "mulheres_poder": ("Poder político das mulheres (V-Dem, 0 a 100)", "{v}", 0),
     "combustiveis_exportacoes": ("Peso do petróleo e gás nas exportações", "{v}% das exportações de bens", 0),
     "participacao_feminina": ("Mulheres no mercado de trabalho", "{v} por cada 100 homens", 0),
@@ -176,6 +178,7 @@ LEIGO = {
                          "muitos filhos: a população cresce rápido"),
     "saldo_migratorio": lambda v, n: ("entra mais gente do que sai" if v > 0 else "sai mais gente do que entra"),
     "rsf": {"bom": "imprensa livre", "medio": "imprensa com limitações", "fraco": "imprensa sob forte pressão"},
+    "imprensa": {"bom": "imprensa livre", "medio": "imprensa com limitações", "fraco": "imprensa sob forte pressão"},
     "ituc": {"bom": "direitos laborais respeitados", "medio": "violações dos direitos laborais",
              "fraco": "os direitos laborais não são garantidos"},
     "idh_d": {"bom": "bom desenvolvimento, bem repartido", "medio": "desenvolvimento médio ou mal repartido",
@@ -250,7 +253,7 @@ FAQ = [
      "Fronteiras, Transparência Internacional e PNUD. O site é recalculado quando os dados são atualizados, com o que cada fonte "
      "publicou; a maioria das fontes atualiza os seus dados uma vez por ano."),
     ("A nota é uma previsão?",
-     "Não. É um retrato do estado do país hoje, área por área. Testámos o método nos anos de 2005 a 2021: os países "
+     "Não. É um retrato do estado do país hoje, área por área. Testamos o método nos anos de 2005 a 2021: os países "
      "com nota baixa tiveram muito mais crises de dívida e de moeda nos três anos seguintes."),
     ("Porque é que um país não tem nota?",
      "Para dar uma nota exigimos dados suficientes em pelo menos 5 áreas, e pelo menos uma tem que ser econômica "
@@ -344,6 +347,13 @@ def pagina(titulo: str, corpo: str, raiz: str = "", ativo: str = "", descricao: 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(titulo)}</title>
 <meta name="description" content="{html.escape(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{NOME_SITE}">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="{html.escape(titulo)}">
+<meta property="og:description" content="{html.escape(desc)}">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d0d0d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
@@ -538,7 +548,7 @@ def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
     n_alerta = sum(1 for l in crit if classe_da_nota(float(l["score"])) != "Crítico")
     por_alertas = (f"A coluna “Nota” segue a regra geral. Dos {len(crit)} países Críticos, {n_alerta} estão nesta classe por "
                    f"causa de alertas graves e não da nota (por exemplo {html.escape(ex['nome_pt'])}, com nota "
-                   f"{_n(float(ex['score']), 0)}). Cada ficha explica porquê."
+                   f"{_n(float(ex['score']), 0)}). Cada ficha explica o motivo."
                    if crit and n_alerta and (ex := max(crit, key=lambda l: float(l["score"]))) else "")
 
     def lista(ls):
@@ -761,14 +771,16 @@ finanças; sociedade e instituições) ou por uma área, e filtre por região, c
 <div class="filtros">
 <label>Procurar<input id="q" type="search" placeholder="Nome do país" autocomplete="off"></label>
 <label>Ordenar por<select id="ordem">{ordens}</select></label>
+<details class="mais-filtros" id="mais-filtros"><summary>Mais filtros</summary><div class="filtros-extra">
 <label>Região<select id="fr"><option value="">Todas</option>{opc(sorted(set(REGIOES.values())))}</select></label>
 <label>Classe<select id="fc"><option value="">Todas</option>{opc(CLASSES)}</select></label>
-<label>Renda<select id="fg"><option value="">Todos</option>{opc(RENDIMENTO.values())}</select></label>
+<label>Renda<select id="fg"><option value="">Todas</option>{opc(RENDIMENTO.values())}</select></label>
 <label>Rumo em 10 anos<select id="fm"><option value="">Todos</option>{opc(e for _, e in RUMOS)}</select></label>
+</div></details>
 </div>
 <p class="menor" id="contagem" aria-live="polite"></p>
 <ol class="ranking" id="ranking"></ol>
-<p class="menor">Renda: grupos do Banco Mundial pela renda médio por pessoa. Rumo: tendência da nota nos
+<p class="menor">Renda: grupos do Banco Mundial pela renda média por pessoa. Rumo: tendência da nota nos
 últimos 10 anos (estável entre −3 e +3 pontos por década).</p>
 {descargas}
 </section>
@@ -1544,13 +1556,13 @@ England). O site é recalculado quando os dados são atualizados; a maioria das 
 <li><strong>Dar uma nota a cada indicador.</strong> Cada indicador tem um nível bom e um nível preocupante. Por
 exemplo, inflação até 5% vale 100; a partir de 10% vale 0; entre os dois, a nota desce aos poucos.</li>
 <li><strong>Juntar por área e no total.</strong> Os indicadores formam nove áreas, e as áreas formam a nota geral,
-com estes pesos (<a href="sensibilidade.html">porquê estes, e o que muda com outros</a>):</li>
+com estes pesos (<a href="sensibilidade.html">por que estes, e o que muda com outros</a>):</li>
 </ol>
 <div class="tabela"><table><thead><tr><th>Área</th><th>O que mede</th><th class="num">Peso</th></tr></thead>
 <tbody>{pesos}</tbody></table></div>
 <p class="menor">Os pesos são uma escolha sobre o que conta para um país ser sólido, não um resultado estatístico.
 Perto de metade (48%) vai para a economia e as finanças, que antecipam as crises; o resto para as condições de vida, o Estado e
-as instituições, porque um país não é sólido só por ter as contas em ordem. Testámos pesos iguais e três alternativas: a
+as instituições, porque um país não é sólido só por ter as contas em ordem. Testamos pesos iguais e três alternativas: a
 ordem dos países quase não muda, e nenhuma alternativa antecipa melhor todos os tipos de crise
 (<a href="sensibilidade.html">ver o teste</a>).</p>
 <ol class="passos" start="4">
@@ -1637,7 +1649,7 @@ são atualizadas um ano depois. Por isso:</p>
 bruscos de um ano para o outro e fontes que se contradizem. Se aparecer um problema novo, o site não é atualizado
 até alguém o rever.</li>
 <li><strong>Correções à mão, sempre assinaladas.</strong> Quando um dado está comprovadamente errado, apagamo-lo ou
-corrigimo-lo, e a página do país diz o que mudou e porquê. Dados oficiais duvidosos, sem alternativa confiável, ficam
+nós o corrigimos, e a página do país diz o que mudou e por quê. Dados oficiais duvidosos, sem alternativa confiável, ficam
 com um aviso.</li>
 <li><strong>Projeções valem menos.</strong> A população, a fecundidade, a expectativa de vida e a migração dos anos
 mais recentes são projeções da ONU, não medições, e contam como dados estimados.</li>
@@ -1806,6 +1818,29 @@ def calcular_historico(raiz: pathlib.Path, anos, config) -> pathlib.Path:
 
 # ---------------------------------------------------------------- geração
 
+def pagina_404() -> str:
+    corpo = (f'<section class="faixa secao"><h1>Página não encontrada</h1>'
+             f'<p class="lead">O endereço pode ter mudado ou estar escrito errado.</p>'
+             f'<p><a class="botao" href="/index.html">Ir para o início</a> '
+             f'<a class="botao sec" href="/explorar.html">Procurar um país</a></p></section>')
+    return pagina(f"Página não encontrada — {NOME_SITE}", corpo, raiz="/")
+
+
+def _extras_web(saida: pathlib.Path) -> None:
+    """robots.txt, sitemap.xml e 404.html (a Vercel serve o 404.html quando a página não existe)."""
+    (saida / "404.html").write_text(pagina_404(), encoding="utf-8")
+    (saida / "robots.txt").write_text(f"User-agent: *\nDisallow: /revisao.html\nSitemap: {URL_SITE}/sitemap.xml\n",
+                                      encoding="utf-8")
+    hoje = dt.date.today().isoformat()
+    urls = sorted(str(p.relative_to(saida)) for p in saida.rglob("*.html")
+                  if p.name not in ("404.html", "revisao.html"))
+    urls.sort(key=lambda u: (u != "index.html", u.count("/"), u))
+    corpo = "".join(f"<url><loc>{URL_SITE}/{html.escape(u)}</loc><lastmod>{hoje}</lastmod></url>\n" for u in urls)
+    (saida / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+                                       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                       f"{corpo}</urlset>\n", encoding="utf-8")
+
+
 def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None) -> pathlib.Path:
     import datetime as _dt
     hoje_d = _dt.date.today()
@@ -1924,6 +1959,7 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
         pagina_tecnico(raiz, saida / "metodo", cfg, carregar_fontes(), versao, exemplo, ano), encoding="utf-8")
     if (raiz / "docs" / "estilo.css").exists():
         shutil.copy(raiz / "docs" / "estilo.css", saida / "metodo" / "estilo.css")
+    _extras_web(saida)
     (saida / "gerado.txt").write_text(f"ano {ano} · método v{versao} · gerado em {dt.date.today().isoformat()}\n",
                                       encoding="utf-8")
     return saida

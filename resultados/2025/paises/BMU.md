@@ -1,11 +1,11 @@
-# Bermuda — Análise de país (método v8.0)
+# Bermuda — Análise de país (método v8.1)
 Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.0 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 63,1/100 · Fit share: 32% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±20 · Confiança: —**
+**Método: v8.1 · Classificação: Indeterminada — dados insuficientes (sem dados econômicos centrais) · Score: 62,8/100 · Fit share: 32% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±20 · Confiança: —**
 
-Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F1, F2, G, H)). Cenário central: 63,1. Cenário pessimista: 28,6. Cenário optimista: 85,2.
+Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F1, F2, G, H)). Cenário central: 62,8. Cenário pessimista: 28,5. Cenário optimista: 85,0.
 
 ## Scores por bloco
 
@@ -19,7 +19,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: A, F
 | F1 Capacidade Estatal | 7,0% | 90,9 | ×1,00 — estável (-1,1 pontos) | 90,9 | 63% | `██████████████████░░` |
 | F2 Governação e Estado de direito | 7,0% | 87,1 | ×1,00 — estável (+2,3 pontos) | 87,1 | 90% | `█████████████████░░░` |
 | G Demografia e Migração | 10,0% | 18,2 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 18,2 | 85% | `████░░░░░░░░░░░░░░░░` |
-| H Liberdades e direitos | 12,0% | 78,4 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 78,4 | 90% | `████████████████░░░░` |
+| H Liberdades e direitos | 12,0% | 77,1 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 77,1 | 90% | `███████████████░░░░░` |
 
 Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3); sem penalização
 
@@ -171,8 +171,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 83,00 | 2025 | Triangulado | 100,0 | 20% | Imputação prudente: percentil 25 de 65 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 75,60 | 2025 | Triangulado | 73,1 | 15% | Imputação prudente: percentil 25 de 55 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 65,84 | 2025 | Triangulado | 69,8 | 10% | Imputação prudente: percentil 25 de 74 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017) |
-| Liberdade de imprensa (pontuação RSF; 0 = mais livre) | 29,94 | 2025 | Triangulado | 60,2 | 10% | Imputação prudente: percentil 25 de 57 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Empoderamento político das mulheres (V-Dem × 100) | 83,80 | 2025 | Triangulado | 96,6 | 10% | Imputação prudente: percentil 25 de 55 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 60,95 | 2025 | Triangulado | 48,5 | 10% | Imputação prudente: percentil 25 de 58 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 
