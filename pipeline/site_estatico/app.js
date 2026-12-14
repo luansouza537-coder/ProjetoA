@@ -41,11 +41,12 @@
   const lista = $("#ranking");
   if (lista && paises) {
     const params = new URLSearchParams(location.search);
-    if (params.get("ordem")) $("#ordem").value = params.get("ordem");
-    if (params.get("classe")) $("#fc").value = params.get("classe");
-    if (params.get("rumo")) $("#fm").value = params.get("rumo");
+    // só aceita valores que existem no menu (um link antigo ou mal escrito não deixa a lista vazia)
+    const usar = (id, v) => { const sel = $("#" + id); if (v && [...sel.options].some(o => o.value === v)) { sel.value = v; return true; } return false; };
+    usar("ordem", params.get("ordem"));
+    const temClasse = usar("fc", params.get("classe")), temRumo = usar("fm", params.get("rumo"));
     const mf = $("#mais-filtros");     // no celular os filtros extra ficam recolhidos, exceto se a URL já trouxer um
-    if (mf && (matchMedia("(min-width: 761px)").matches || params.get("classe") || params.get("rumo"))) mf.open = true;
+    if (mf && (matchMedia("(min-width: 761px)").matches || temClasse || temRumo)) mf.open = true;
     const com = paises.filter(p => p.s != null);
     const pos = new Map([...com].sort((a, b) => b.s - a.s).map((p, i) => [p.i, i + 1]));
     const render = () => {

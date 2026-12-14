@@ -34,7 +34,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `dados/correcoes.yaml` | Correções manuais aos dados das fontes (anular, substituir ou assinalar), com o motivo |
 | `dados/validacao_revista.yaml` | Anomalias da validação automática já revistas à mão |
 | `pipeline/validacao.yaml` | Regras da validação automática (limites, quebras de série, cruzamento de fontes) |
-| `tests/` | 138 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas “O que mudou”, margem, CSV, países âncora sintéticos) |
+| `tests/` | 140 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas “O que mudou”, margem, CSV, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
 
 ## Instalação
@@ -132,9 +132,11 @@ Num default, conta como novo episódio em `crises.csv` a entrada em default, um 
 só com dados até esse ano e verifica se começa uma crise nova nos 3 anos seguintes. Resultados em
 `resultados/backtest/v<versão>/` e conclusões em `docs/backtest_conclusoes.md`.
 
-Resumo (v8.0, versão oficial): AUC 0,75 para default, 0,71 para crise cambial e 0,72 para default ou crise cambial
-(0,69 na v6.8; da v7.0 à v7.8 varia entre 0,71 e 0,72); 0,8% dos país-anos Fortes tiveram default ou crise cambial nos
-3 anos seguintes, contra 35% dos Críticos. A nota não antecipa crises bancárias (15,5% dos Fortes tiveram uma). O
+Resumo (v8.1, versão oficial e congelada): AUC 0,75 para default, 0,71 para crise cambial e 0,72 para default ou crise
+cambial (0,69 na v6.8; da v7.0 à v8.0 varia entre 0,71 e 0,72); 0,8% dos país-anos Fortes tiveram default ou crise
+cambial nos 3 anos seguintes, contra 35% dos Críticos. Nos mesmos país-anos, o PIB per capita sozinho dá 0,59 para
+default ou crise cambial (`pipeline.backtest.comparar_com_renda`). A nota não antecipa crises bancárias (15,3% dos
+Fortes tiveram uma). O
 alerta de risco bancário da v7.2 (credit gap > 10 p.p.) não muda a classe, mas quando está ligado houve crise bancária
 nos 3 anos seguintes em 18,8% dos casos, contra 3,2% sem ele; o índice de risco bancário à parte da nota
 (`pipeline/risco_bancario.py`) tem AUC de 0,78 para crises bancárias.

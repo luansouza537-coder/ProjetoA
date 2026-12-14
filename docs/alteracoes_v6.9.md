@@ -24,8 +24,8 @@ Faltava também medir a dependência do petróleo. A configuração está em `co
    - F2 abaixo de 15 → no máximo Moderado. O limiar desce de 25 para 15 porque a escala ficou mais exigente
      (regra 5); 15 corresponde, como antes, a governança abaixo do percentil ~38.
 4. **Imputação prudente** (`imputacao`). Quando falta um dado recente de democracia, liberdades, desigualdade,
-   pobreza, NEET, emprego precário ou participação feminina, é usado o valor do dador no **percentil 25 do score**.
-   - Os dadores são os países da mesma região e grupo de renda (pelo menos 3). Se não houver 3, usam-se os
+   pobreza, NEET, emprego precário ou participação feminina, é usado o valor do doador no **percentil 25 do score**.
+   - Os doadores são os países da mesma região e grupo de renda (pelo menos 3). Se não houver 3, usam-se os
      países do mesmo grupo de renda.
    - O valor imputado entra como Triangulado: perde metade do peso no fit share e acrescenta incerteza.
    - O site marca estes valores como “estimado”.

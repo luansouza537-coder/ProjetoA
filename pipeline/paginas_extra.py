@@ -1,4 +1,4 @@
-"""Páginas extra do site: “O que mudou”, fila de revisão (interna) e descargas em CSV.
+"""Páginas extra do site: “O que mudou”, fila de revisão (interna) e arquivos CSV para baixar.
 
 Usado por pipeline/site.py → gerar(). As funções de comparação não dependem do HTML e são testadas à parte.
 """
@@ -8,7 +8,7 @@ import csv
 import html
 import pathlib
 
-from .site import AREAS, CLASSES, INDIC, NOME_SITE, _f, _n, classe_base, classe_da_nota, pagina, selo
+from .site import AREAS, CLASSES, INDIC, NOME_SITE, _f, _n, _nota, classe_base, classe_da_nota, pagina, selo
 
 LIMIAR_NOTA = 3.0      # variação da nota (pontos) que conta como mudança mesmo sem mudar de classe
 LIMIAR_AREA = 3.0      # variação de uma área que se mostra como razão
@@ -152,9 +152,10 @@ def _tabela_mudancas(ms, nomes, prefixo="paises/", contexto="ano") -> str:
         classe = (f'{selo(m["classe_antes"] or "")} → {selo(m["classe_depois"] or "")}'
                   if m["classe_antes"] != m["classe_depois"] else selo(m["classe_depois"] or ""))
         casas = 1 if m["delta"] is not None and abs(m["delta"]) < 2 else 0   # 55,6 → 54,6, não “56 → 55”
-        nota = (f'{_n(m["nota_antes"], casas)} → {_n(m["nota_depois"], casas)}'
+        fmt = (lambda x: _n(x, 1)) if casas else _nota      # sem decimais, mas nunca arredondado para outro limite
+        nota = (f'{fmt(m["nota_antes"])} → {fmt(m["nota_depois"])}'
                 if m["nota_antes"] is not None and m["nota_depois"] is not None
-                else _n(m["nota_depois"] if m["nota_depois"] is not None else m["nota_antes"], 0))
+                else _nota(m["nota_depois"] if m["nota_depois"] is not None else m["nota_antes"]))
         razoes = "; ".join(html.escape(r) for r in m["razoes"]) or "—"
         linhas.append(f'<tr><th scope="row"><span class="{cls}" aria-hidden="true">{seta}</span> '
                       f'<a href="{prefixo}{m["iso3"]}.html">{html.escape(nomes.get(m["iso3"], m["iso3"]))}</a></th>'
@@ -245,7 +246,7 @@ def pagina_revisao(filas: list[tuple[int, list[dict], list[str]]], nomes) -> str
     return h.replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1)
 
 
-# ---------------------------------------------------------------- descargas em CSV
+# ---------------------------------------------------------------- arquivos CSV para baixar
 
 TIPO_TXT = {"observado": "medido", "projecao": "projeção", "triangulado": "triangulado",
             "substituicao": "substituto (indicador parecido)", "metodo": "calculado pelo método"}

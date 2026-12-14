@@ -454,7 +454,7 @@ def test_v74_alerta_credito_rapido_usa_a_subida_em_5_anos():
 def test_v75_poucos_dados_nao_dao_vantagem():
     """Uma área com menos de metade dos dados é puxada para 50 (só para baixo) e sem 65% de dados não há Forte."""
     import pathlib
-    from motor.motor import agregar, classificar, preparar
+    from motor.motor import classificar
     raiz = pathlib.Path(__file__).resolve().parent.parent
     cfg = carregar_config(raiz / "config" / "v7.5.yaml")
     assert classificar(90.0, {}, 0, 0, "funcional", cfg, 60.0)[0]["final"] == "Moderado"

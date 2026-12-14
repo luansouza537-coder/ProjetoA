@@ -96,4 +96,4 @@ Nenhuma.
 | Syrian Arab Republic (SYR) | expressao | 2025 | quebra | mediana dos anos anteriores 3.95 → 35.8 | real: queda do regime de Assad |
 | Nicaragua (NIC) | imprensa | 2025 | quebra | mediana dos anos anteriores 21.61 → 8.43 | real (V-Dem): repressão aos meios de comunicação independentes pelo governo Ortega |
 | Syrian Arab Republic (SYR) | imprensa | 2025 | quebra | mediana dos anos anteriores 15.08 → 46.38 | real (V-Dem): melhoria depois da queda do regime de Assad (dezembro de 2024) |
-| Slovenia (SVN) | imprensa~direitos_fh | 2025 | cruzamento | Imprensa (V-Dem) vs Freedom House: percentil 39 vs 97 | real (V-Dem): os especialistas pioraram a avaliação do assédio a jornalistas e da autocensura em 2024–2025 |
+| Slovenia (SVN) | imprensa~direitos_fh | 2025 | cruzamento | Imprensa (V-Dem) vs Freedom House: percentil 39 vs 96 | real (V-Dem): os especialistas pioraram a avaliação do assédio a jornalistas e da autocensura em 2024–2025 |

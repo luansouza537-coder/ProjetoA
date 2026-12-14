@@ -176,7 +176,7 @@ def pagina(cfg: dict, res: dict, nomes: dict, painel_dir: pathlib.Path, pagina_f
                 cels.append(f'<td class="num">{_n(b0, 3)}<br><span class="menor">{_sinal(d)} '
                             f'[{_sinal(lo)}; {_sinal(hi)}]{" · " + claro if claro else ""}</span></td>')
             if not linhas_bt:
-                linhas_bt.append(f'<tr><th scope="row">Pesos do método</th>'
+                linhas_bt.append('<tr><th scope="row">Pesos do método</th>'
                                  + "".join(f'<td class="num">{_n(comp[a][0], 3)}</td>' for a in ALVOS) + "</tr>")
             linhas_bt.append(f'<tr><th scope="row">{nome}</th>{"".join(cels)}</tr>')
             melhor = [ALVOS[a].lower() for a in ALVOS if comp[a][3] > 0]

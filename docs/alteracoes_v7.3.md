@@ -21,8 +21,8 @@ Pesos, escalas e regras não mudam.
 
 ## 3. Outros dados (não entram na nota)
 
-Seção nova `outros` em `pipeline/fontes.yaml`, mostrada na ficha de cada país (com a mediana da região) e nas
-descargas em CSV: população, tamanho da economia, impostos, despesa em saúde, em educação e militar, investigação e
+Seção nova `outros` em `pipeline/fontes.yaml`, mostrada na ficha de cada país (com a mediana da região) e nos
+arquivos CSV para baixar: população, tamanho da economia, impostos, despesa em saúde, em educação e militar, pesquisa e
 desenvolvimento, desemprego jovem, banda larga, mulheres no parlamento e emissões de CO₂ por pessoa (todos do Banco
 Mundial). Para acrescentar outro basta uma linha nesse arquivo.
 

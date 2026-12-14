@@ -39,8 +39,8 @@ Revisão de dados e de código depois da v8.1. Nenhuma correção muda nota ou c
   limite de classe que a nota não atinge: mostra “54,6” (Bielorrússia, Guiné 39,5, El Salvador 54,5). O mesmo vale
   para `resumo.csv` e `historico.csv` (`pipeline.arredondar_nota`): na v8.0 a Bulgária tinha 74,96 e ficava
   gravada como 75,0 Moderado.
-- **Valor imputado com empate.** Quando vários países dadores têm o mesmo score (escala saturada), o valor
-  mostrado era o de um dador qualquer — 8 países apareciam com pobreza “estimada” de 85,3%, o valor da RD Congo.
+- **Valor imputado com empate.** Quando vários países doadores têm o mesmo score (escala saturada), o valor
+  mostrado era o de um doador qualquer — 8 países apareciam com pobreza “estimada” de 85,3%, o valor da RD Congo.
   Agora é a mediana dos empatados (o score não muda).
 - **Fonte repetida.** Indicadores com várias colunas do mesmo gráfico mostravam a fonte três vezes.
 - **Validação.** A liberdade de imprensa entra nos limites, nas quebras de série e no cruzamento com a Freedom
@@ -100,3 +100,20 @@ claro o que a nota é e testá-la em anos novos.
   antigo é pior do que a estimativa (27 em 2025), número calculado a cada atualização.
 - **Regra quando as fontes discordam sobre um calote** (README, “Base de eventos”): a BoC–BoE define; as outras fontes
   só confirmam ou encerram casos que ela já registra.
+
+## Revisão de bugs e incoerências (dez. 2026, sem mudar notas)
+
+- **Validação não determinística.** Os percentis do cruzamento de fontes desempatavam países com o mesmo valor pela
+  ordem de um set do Python, que muda a cada execução: a Eslovênia saía com percentil 95, 96 ou 97 na Freedom House.
+  Num caso perto do limite, uma anomalia podia aparecer ou sumir ao acaso e parar a atualização. Agora os empates
+  recebem o posto médio.
+- **Nota arredondada para outra classe no texto.** O resumo da ficha dizia “Com nota 55” para um país com 54,6
+  (Intermediário), e a página “O que mudou” e a frase do rumo podiam fazer o mesmo. Usam agora a mesma regra da nota em
+  destaque.
+- **Link com parâmetro inválido** (`explorar.html?ordem=XX`) deixava o Explorar vazio, com “ordenados por: undefined”.
+  Valores que não existem no menu são ignorados.
+- **Notas congeladas** da etapa prospectiva do teste guardadas numa cópia fixa (`resultados/congelado/v8.1-2025/`),
+  protegida por um teste; antes só existiam no histórico do git e a próxima atualização as sobrescreveria.
+- **README**: o resumo do backtest ainda chamava a v8.0 de versão oficial.
+- Português do Brasil em textos que faltavam (“revisam”, “doadores”, “arquivos CSV para baixar”, “colocar lado a
+  lado”) e avisos do pyflakes (f-strings sem variáveis, importações sem uso).

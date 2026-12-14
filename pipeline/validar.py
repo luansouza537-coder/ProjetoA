@@ -26,9 +26,21 @@ def _ler(f: pathlib.Path) -> dict:
 
 
 def _percentis(valores: dict) -> dict:
-    ordem = sorted(valores, key=lambda k: valores[k])
+    """Percentil de cada país (0 a 100). Valores empatados recebem o posto médio: antes, o desempate dependia da ordem
+    de um set (aleatória em cada execução) e o mesmo país podia sair com percentil 95 ou 97."""
+    ordem = sorted(valores, key=lambda k: (valores[k], k))
     n = len(ordem)
-    return {k: (i / (n - 1) * 100 if n > 1 else 50.0) for i, k in enumerate(ordem)}
+    if n <= 1:
+        return {k: 50.0 for k in ordem}
+    out, i = {}, 0
+    while i < n:
+        j = i
+        while j + 1 < n and valores[ordem[j + 1]] == valores[ordem[i]]:
+            j += 1
+        for k in ordem[i:j + 1]:
+            out[k] = (i + j) / 2 / (n - 1) * 100
+        i = j + 1
+    return out
 
 
 IDADE_MAX = 5      # valores mais antigos do que isto já não entram na avaliação: não se verificam

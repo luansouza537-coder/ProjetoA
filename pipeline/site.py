@@ -649,7 +649,7 @@ melhorando ou piorando — sem ter que juntar dezenas de bases de dados.</p></he
 <li class="cartao"><span class="area-n">01</span><h3>Perceber um país</h3><p>Não é um número solto: cada ficha mostra
 área por área o que está bem e o que está mal, de onde vem cada dado e o que falta.</p></li>
 <li class="cartao"><span class="area-n">02</span><h3>Comparar com as mesmas regras</h3><p>Os {len(ok)} países são medidos
-da mesma forma, por isso dá para pôr lado a lado o Brasil, Portugal ou a média da região.</p></li>
+da mesma forma, por isso dá para colocar lado a lado o Brasil, Portugal ou a média da região.</p></li>
 <li class="cartao"><span class="area-n">03</span><h3>Ver sinais de risco a tempo</h3><p>{servir_risco}</p></li>
 </ol>
 </section>
@@ -868,9 +868,9 @@ def grafico_historico(hist, iso: str = "") -> str:
     tabela = "".join(f"<tr><td>{a}</td><td>{_n(s)}</td><td>{html.escape(c)}</td>{col(a)}</tr>" for a, s, c in pts)
     return (f'<svg class="hist" viewBox="0 0 {W} {H}" role="img" aria-label="Evolução da nota de {a0} a {a1}">'
             + "".join(g) + "</svg>"
-            + (f'<p class="menor">Pontos vazios: anos em que a classe não é a que a nota daria sozinha — um alerta '
-               f'grave (guerra, dívida, inflação…) baixa a classe um degrau, dois ou mais levam a Crítico. '
-               f'Os motivos estão na tabela.</p>' if n_desvio else "")
+            + ('<p class="menor">Pontos vazios: anos em que a classe não é a que a nota daria sozinha — um alerta '
+               'grave (guerra, dívida, inflação…) baixa a classe um degrau, dois ou mais levam a Crítico. '
+               'Os motivos estão na tabela.</p>' if n_desvio else "")
             + f'<details class="menor"><summary>Ver os valores em tabela</summary><div class="tabela"><table>'
               f"<thead><tr><th>Ano</th><th>Nota</th><th>Classe</th>{'<th>Por que esta classe</th>' if n_desvio else ''}</tr></thead>"
               f"<tbody>{tabela}</tbody></table></div></details>")
@@ -927,7 +927,7 @@ def rumo_txt(rm) -> str:
     extra = (f" Mas nos últimos dois anos a nota {'subiu' if ress == 'recuperando' else 'desceu'} 5 pontos ou mais: "
              f"{'está se recuperando' if ress == 'recuperando' else 'está recuando'}." if ress else "")
     return (f"<strong>{e.capitalize()}</strong> nos últimos 10 anos: a tendência é de {sinal}{_n(abs(dec), 0)} pontos por "
-            f"década (a nota passou de {_n(v0, 0)} em {a0} para {_n(v1, 0)}).{extra} Conta a linha que melhor passa por todos os "
+            f"década (a nota passou de {_nota(v0)} em {a0} para {_nota(v1)}).{extra} Conta a linha que melhor passa por todos os "
             "anos, para que um ano excepcional não decida o rumo. Entre −3 e +3 pontos por década é estável; ±8 ou mais é "
             "rápido.")
 
@@ -943,7 +943,6 @@ def resumo_texto(l, r, hist, med_reg: dict | None = None, hist_areas: dict | Non
     """Resumo da ficha montado por regras, conforme o caso: regra da classe, comparação com a região,
     áreas forte e fraca (com números) e o que mais mudou nos últimos 5 anos."""
     from .paginas_extra import VETO_CURTO
-    nome = l["nome_pt"]
     nota = float(l["score"])
     ano_ref = int(r["ano_referencia"])
     blocos = {b: v["ajustado"] for b, v in r["central"]["blocos"].items() if v["ajustado"] is not None and b in AREAS}
@@ -985,7 +984,7 @@ def resumo_texto(l, r, hist, med_reg: dict | None = None, hist_areas: dict | Non
     if m is not None:
         dif = nota - m
         regiao = REGIAO_COM_ARTIGO.get(l["regiao_pt"], "de " + l["regiao_pt"])
-        sujeito = f"Com nota {_n(nota, 0)}, fica" if not partes else "A nota fica"
+        sujeito = f"Com nota {_nota(nota)}, fica" if not partes else "A nota fica"
         if abs(dif) < 3:
             partes.append(f"{sujeito.replace('fica', 'está')} em linha com a média {regiao} ({_n(m, 0)}).")
         else:
@@ -1520,7 +1519,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
     por_area = dobra("Evolução por área", areas_hist, "um gráfico por área") if areas_hist else ""
     osc = oscilacao(hist, int(r["ano_referencia"]))
     precisao = (f"<p><strong>Quão precisa é a nota?</strong> A margem junto à nota ({margem_curta(r)}) mede só o erro dos "
-                f"valores estimados. Há outra fonte de variação: os dados mudam todos os anos e as fontes revêem-nos. Nos "
+                f"valores estimados. Há outra fonte de variação: os dados mudam todos os anos e as fontes os revisam. Nos "
                 f"últimos 10 anos, a nota deste país mudou em média {_n(osc, 1)} pontos de um ano para o outro "
                 f"(em todos os países, {_n(OSCILACAO_GERAL[0], 1)}). Por isso, diferenças de 2 ou 3 pontos entre países "
                 "ou entre anos não querem dizer muito; o rumo de 10 anos é mais confiável do que a mudança de um ano.</p>"
@@ -1910,10 +1909,10 @@ def calcular_historico(raiz: pathlib.Path, anos, config) -> pathlib.Path:
 # ---------------------------------------------------------------- geração
 
 def pagina_404() -> str:
-    corpo = (f'<section class="faixa secao"><h1>Página não encontrada</h1>'
-             f'<p class="lead">O endereço pode ter mudado ou estar escrito errado.</p>'
-             f'<p><a class="botao" href="/index.html">Ir para o início</a> '
-             f'<a class="botao sec" href="/explorar.html">Procurar um país</a></p></section>')
+    corpo = ('<section class="faixa secao"><h1>Página não encontrada</h1>'
+             '<p class="lead">O endereço pode ter mudado ou estar escrito errado.</p>'
+             '<p><a class="botao" href="/index.html">Ir para o início</a> '
+             '<a class="botao sec" href="/explorar.html">Procurar um país</a></p></section>')
     return pagina(f"Página não encontrada — {NOME_SITE}", corpo, raiz="/")
 
 

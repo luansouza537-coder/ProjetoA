@@ -345,7 +345,7 @@ def _descricao_fonte(spec: dict) -> tuple[str, str]:
                 else s.get("nome_fonte") or spec.get("nome_fonte") or NOMES_FONTE[s["fonte"]])
         partes.append(f"{nome} ({s['codigo']})")
         urls.append(f"https://ourworldindata.org/grapher/{s['codigo']}" if s["fonte"] == "owid"
-                    else f"https://ilostat.ilo.org/data/" if s["fonte"] == "ilo"
+                    else "https://ilostat.ilo.org/data/" if s["fonte"] == "ilo"
                     else url_serie(s, (2000, dt.date.today().year)))
     return "; ".join(dict.fromkeys(partes)), urls[0]      # sem repetir a mesma fonte (várias colunas do mesmo gráfico)
 
@@ -435,7 +435,7 @@ def imputar(metas: list[dict], entradas: list[dict], cfg: dict) -> None:
 
     Dadores: países com dado dentro da janela, da mesma região e grupo de renda (pelo menos
     `minimo_dadores`); se não houver que cheguem, do mesmo grupo de renda em todo o mundo.
-    Valor: o do dador no percentil `percentil` do *score* (25 = pior quartil) — quem não publica
+    Valor: o do doador no percentil `percentil` do *score* (25 = pior quartil) — quem não publica
     não fica com uma nota média de graça. Entra como Triangulado (perde metade do peso no fit share)."""
     imp = cfg.get("imputacao") or {}
     if not imp.get("ativo"):
@@ -474,7 +474,7 @@ def imputar(metas: list[dict], entradas: list[dict], cfg: dict) -> None:
             grupo.sort(key=lambda d: d[2])
             k = min(len(grupo) - 1, int(round(pct / 100 * (len(grupo) - 1))))
             # Empates no score (escala saturada, ex.: pobreza acima do limiar vermelho vale sempre 0): o score é o
-            # mesmo, mas o valor mostrado seria o de um dador qualquer, às vezes o extremo do mundo. Usa-se a
+            # mesmo, mas o valor mostrado seria o de um doador qualquer, às vezes o extremo do mundo. Usa-se a
             # mediana dos valores empatados.
             empatados = sorted(d[3] for d in grupo if d[2] == grupo[k][2])
             valor = empatados[(len(empatados) - 1) // 2]

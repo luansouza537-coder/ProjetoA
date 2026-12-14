@@ -55,3 +55,18 @@ def test_ultimo_dado_proprio_aparece_com_o_valor():
         " (último dado do próprio país: 75,4 em 2019, antigo demais para a nota)"
     assert _ultimo_proprio({"ano": 2019}) == " (último dado próprio: 2019)"
     assert _ultimo_proprio(None) == ""
+
+
+def test_notas_congeladas_da_v81_nao_mudam():
+    """Base da etapa prospectiva do teste com anos novos (docs/teste_futuro.md): não pode ser editada."""
+    import hashlib
+    import pathlib
+    f = pathlib.Path(__file__).resolve().parent.parent / "resultados" / "congelado" / "v8.1-2025" / "resumo.csv"
+    assert hashlib.sha256(f.read_bytes()).hexdigest().startswith("4f82ceb37d803000")
+
+
+def test_percentis_com_empates_sao_deterministicos():
+    from pipeline.validar import _percentis
+    p = _percentis({"C": 100, "A": 100, "B": 50, "D": 0})
+    import pytest
+    assert p["A"] == p["C"] == pytest.approx(250 / 3) and p["B"] == pytest.approx(100 / 3) and p["D"] == 0

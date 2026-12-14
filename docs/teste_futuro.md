@@ -14,8 +14,10 @@ viu.
 
 - **A fórmula da v8.1**: `config/v8.1.yaml` (com as heranças) e o código que calcula a nota (`motor/`,
   `pipeline/montar.py`).
-- **As notas publicadas para 2025**: `resultados/2025/resumo.csv` no commit deste documento. São as notas com os dados
-  que se conheciam em dezembro de 2026 — sem revisões posteriores, que é exatamente o que o teste histórico não tem.
+- **As notas publicadas para 2025**: cópia fixa em `resultados/congelado/v8.1-2025/resumo.csv` (igual ao
+  `resultados/2025/resumo.csv` do commit deste documento). São as notas com os dados que se conheciam em dezembro de
+  2026 — sem revisões posteriores, que é exatamente o que o teste histórico não tem. As atualizações de dados mudam o
+  `resumo.csv` do ano, não esta cópia.
 
 Continua permitido, sempre com registro:
 - corrigir dados comprovadamente errados (`dados/correcoes.yaml`) e declarar eventos (`dados/eventos.yaml`);
