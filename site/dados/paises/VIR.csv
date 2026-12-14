@@ -18,7 +18,7 @@ VIR,Ilhas Virgens dos EUA,wgi_rq,Qualidade das regras para empresas,88.2353,2025
 VIR,Ilhas Virgens dos EUA,wgi_cc,Controle da corrupção,54.8544,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 VIR,Ilhas Virgens dos EUA,estado_direito,Estado de direito,69.4175,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 VIR,Ilhas Virgens dos EUA,participacao_feminina,Mulheres no mercado de trabalho,93.925,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-VIR,Ilhas Virgens dos EUA,protecao_social,Pessoas com alguma proteção social,66.7,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+VIR,Ilhas Virgens dos EUA,protecao_social,Pessoas com alguma proteção social,66.7,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 VIR,Ilhas Virgens dos EUA,esperanca_vida,Expectativa de vida,80.7707,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 VIR,Ilhas Virgens dos EUA,homicidios,Homicídios,49.8571,2012,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 VIR,Ilhas Virgens dos EUA,tfr,Filhos por mulher,1.97,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
@@ -26,10 +26,10 @@ VIR,Ilhas Virgens dos EUA,dependencia_idosos,População com 65 ou mais anos,23.
 VIR,Ilhas Virgens dos EUA,saldo_migratorio,Saldo migratório,-0.344,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 VIR,Ilhas Virgens dos EUA,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 VIR,Ilhas Virgens dos EUA,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",90.0,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
-VIR,Ilhas Virgens dos EUA,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+VIR,Ilhas Virgens dos EUA,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 VIR,Ilhas Virgens dos EUA,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 VIR,Ilhas Virgens dos EUA,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),68.735,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
-VIR,Ilhas Virgens dos EUA,gini,Desigualdade de renda,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+VIR,Ilhas Virgens dos EUA,gini,Desigualdade de renda,0.455,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 VIR,Ilhas Virgens dos EUA,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 VIR,Ilhas Virgens dos EUA,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 VIR,Ilhas Virgens dos EUA,populacao,População (milhões de habitantes),0.1038,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),

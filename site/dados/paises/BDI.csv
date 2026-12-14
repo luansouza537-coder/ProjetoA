@@ -44,7 +44,7 @@ BDI,Burundi,produtividade,Crescimento da produtividade,0.7697,2025,calculado pel
 BDI,Burundi,pefa,Qualidade das estatísticas oficiais (Banco Mundial),45.2429,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 BDI,Burundi,vacinacao,Crianças vacinadas contra o sarampo,86.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 BDI,Burundi,medicos,Médicos,0.078,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-BDI,Burundi,conclusao_primario,Crianças que acabam o ensino primário,47.6095,2020,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+BDI,Burundi,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,47.6095,2020,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 BDI,Burundi,cozinha_limpa,Casas que cozinham com gás ou eletricidade,0.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 BDI,Burundi,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),10.8911,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 BDI,Burundi,wgi_pv,Estabilidade política,12.1359,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -55,7 +55,7 @@ BDI,Burundi,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,
 BDI,Burundi,participacao_feminina,Mulheres no mercado de trabalho,103.2831,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 BDI,Burundi,emp,Pressão sobre a moeda,4.0359,2023,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 BDI,Burundi,divida_curto_prazo,Dívida externa a pagar num ano,0.3254,2023,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-BDI,Burundi,protecao_social,Pessoas com alguma proteção social,16.1,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+BDI,Burundi,protecao_social,Pessoas com alguma proteção social,16.1,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 BDI,Burundi,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.291,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 BDI,Burundi,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.02,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 BDI,Burundi,esperanca_vida,Expectativa de vida,63.818,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -65,12 +65,12 @@ BDI,Burundi,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),7
 BDI,Burundi,anos_escolaridade,Anos de escola esperados para uma criança,8.2739,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 BDI,Burundi,spar,"Preparação para epidemias (OMS, 0 a 100)",34.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 BDI,Burundi,cpi,Percepção da corrupção (TI; 100 = muito limpo),17.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-BDI,Burundi,dep_cereais,Cereais importados,14.5859,2022,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+BDI,Burundi,dep_cereais,Cereais importados,14.5859,2022,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 BDI,Burundi,democracia,"Democracia (V-Dem, 0 a 100)",6.0,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 BDI,Burundi,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",13.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 BDI,Burundi,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",16.4,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 BDI,Burundi,rsf,Liberdade de imprensa (RSF; 0 = mais livre),47.57,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-BDI,Burundi,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),23.97,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+BDI,Burundi,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),23.97,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 BDI,Burundi,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",65.3,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 BDI,Burundi,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 BDI,Burundi,tfr,Filhos por mulher,4.789,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),

@@ -24,10 +24,10 @@ COG,Congo (Rep.),remessas,Dinheiro enviado por emigrantes,0.2965,2021,medido,Ban
 COG,Congo (Rep.),dep_energia,Energia importada,-370.8278,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 COG,Congo (Rep.),desemprego,Desemprego,19.876,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 COG,Congo (Rep.),informalidade,Emprego precário (por conta própria ou familiar),75.8942,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-COG,Congo (Rep.),neet,Jovens sem estudar nem trabalhar,26.694,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2009)
+COG,Congo (Rep.),neet,Jovens sem estudar nem trabalhar,31.61,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2009)
 COG,Congo (Rep.),informalidade_oit,Emprego informal (sem contrato nem proteção social),75.8942,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 COG,Congo (Rep.),gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
-COG,Congo (Rep.),pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
+COG,Congo (Rep.),pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
 COG,Congo (Rep.),mortalidade_infantil,Mortalidade infantil,27.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 COG,Congo (Rep.),oop_saude,Saúde paga do próprio bolso,27.9707,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 COG,Congo (Rep.),matricula_superior,Acesso ao ensino superior,10.3812,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -45,7 +45,7 @@ COG,Congo (Rep.),produtividade,Crescimento da produtividade,-0.1586,2025,calcula
 COG,Congo (Rep.),pefa,Qualidade das estatísticas oficiais (Banco Mundial),38.8708,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 COG,Congo (Rep.),vacinacao,Crianças vacinadas contra o sarampo,72.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 COG,Congo (Rep.),medicos,Médicos,0.173,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-COG,Congo (Rep.),conclusao_primario,Crianças que acabam o ensino primário,71.1371,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+COG,Congo (Rep.),conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,71.1371,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 COG,Congo (Rep.),cozinha_limpa,Casas que cozinham com gás ou eletricidade,40.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 COG,Congo (Rep.),wgi_va,Voz dos cidadãos e eleições (Banco Mundial),15.8416,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 COG,Congo (Rep.),wgi_pv,Estabilidade política,26.699,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -66,12 +66,12 @@ COG,Congo (Rep.),anos_escolaridade,Anos de escola esperados para uma criança,13
 COG,Congo (Rep.),spar,"Preparação para epidemias (OMS, 0 a 100)",32.3846,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 COG,Congo (Rep.),cpi,Percepção da corrupção (TI; 100 = muito limpo),23.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
 COG,Congo (Rep.),subnutricao,Pessoas subnutridas,25.0,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
-COG,Congo (Rep.),dep_cereais,Cereais importados,96.2029,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+COG,Congo (Rep.),dep_cereais,Cereais importados,96.2029,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 COG,Congo (Rep.),democracia,"Democracia (V-Dem, 0 a 100)",11.5,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 COG,Congo (Rep.),direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",17.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 COG,Congo (Rep.),expressao,"Liberdade de expressão (V-Dem, 0 a 100)",37.3,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 COG,Congo (Rep.),rsf,Liberdade de imprensa (RSF; 0 = mais livre),38.83,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-COG,Congo (Rep.),imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),35.495,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+COG,Congo (Rep.),imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),35.495,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 COG,Congo (Rep.),mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",46.6,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 COG,Congo (Rep.),regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 COG,Congo (Rep.),tfr,Filhos por mulher,4.109,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
@@ -83,7 +83,7 @@ COG,Congo (Rep.),carga_fiscal,Impostos cobrados pelo Estado (% do PIB),6.5091,20
 COG,Congo (Rep.),despesa_saude,Despesa total em saúde (% do PIB),3.2974,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 COG,Congo (Rep.),despesa_educacao,Despesa pública em educação (% do PIB),3.3401,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 COG,Congo (Rep.),despesa_militar,Despesa militar (% do PIB),1.3093,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-COG,Congo (Rep.),investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.3834,2022,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+COG,Congo (Rep.),investigacao,Investimento em pesquisa e desenvolvimento (% do PIB),0.3834,2022,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
 COG,Congo (Rep.),desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),40.501,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 COG,Congo (Rep.),banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),1.268,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 COG,Congo (Rep.),mulheres_parlamento,Mulheres no parlamento (% dos lugares),14.5695,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

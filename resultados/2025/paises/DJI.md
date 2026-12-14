@@ -5,7 +5,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 **Método: v8.1 · Classificação: Frágil (1 veto macro) · Score: 49,9/100 · Fit share: 75% · Vetos: 1 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
-- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governação: F2 < 35); teto Moderado (liberdades: H < 25)
+- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governança: F2 < 35); teto Moderado (liberdades: H < 25)
 - Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 40,9 · máximo 60,2 (informativos)
 
 ## Scores por bloco
@@ -18,7 +18,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 | D Setor Externo | 16,0% | 56,5 | ×0,95 — deteriorando (-9,0 pontos) | 53,6 | 91% | `███████████░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 23,1 | ×1,00 — estável (-2,7 pontos) | 23,1 | 73% | `█████░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 49,9 | ×1,05 — melhorando (+5,2 pontos) | 52,4 | 77% | `██████████░░░░░░░░░░` |
-| F2 Governação e Estado de direito | 7,0% | 15,5 | ×1,00 — estável (+1,1 pontos) | 15,5 | 100% | `███░░░░░░░░░░░░░░░░░` |
+| F2 Governança e Estado de direito | 7,0% | 15,5 | ×1,00 — estável (+1,1 pontos) | 15,5 | 100% | `███░░░░░░░░░░░░░░░░░` |
 | G Demografia e Migração | 10,0% | 95,1 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 95,1 | 85% | `███████████████████░` |
 | H Liberdades e direitos | 12,0% | 3,3 | ×1,00 — estável (+0,0 pontos) | 3,3 | 90% | `█░░░░░░░░░░░░░░░░░░░` |
 
@@ -76,7 +76,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Dívida pública (% PIB) | 31,30 | 2025 | Observado | 74,8 | 20% | FMI WEO (GGXWDG_NGDP) |
 | Risco de debt distress (DSA BM–FMI) | — | — | Excluído | — | 10% | Sem dados |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
-| Proteção social — população coberta por pelo menos uma prestação (%) | 12,30 | 2019 | Excluído | — | 10% | Fora da janela de idade (6 anos > 3) |
+| Proteção social — população coberta por pelo menos um benefício (%) | 12,30 | 2019 | Excluído | — | 10% | Fora da janela de idade (6 anos > 3) |
 
 ### D. Setor Externo
 
@@ -90,7 +90,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Basic Balance (CC + IED líquido, % PIB) | 16,13 | 2024 | Derivado (método) | 100,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
 | Remessas (% PIB) | 1,35 | 2024 | Observado | 100,0 | 5% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |
-| Dependência de importação de cereais (%) | 100,00 | 2024 | Derivado (método) | 0,0 | 8% | Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production); FAO: importações / (produção + importações − exportações) de cereais, em % |
+| Dependência de importação de cereais (%) | 100,00 | 2024 | Derivado (método) | 0,0 | 8% | Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production); FAO: importações / (produção + importações − exportações) de cereais, em % |
 | Dependência de importação de energia líquida (%; exportador ≤ 0) | — | — | Excluído | — | 8% | Sem dados |
 | Combustíveis (% das exportações de bens) | 1,00 | 2023 | Observado | 100,0 | 8% | Banco Mundial WDI (TX.VAL.FUEL.ZS.UN) |
 | Dívida externa de curto prazo (% das reservas) | 148,57 | 2024 | Observado | 0,0 | 6% | Banco Mundial WDI (DT.DOD.DSTC.IR.ZS) |
@@ -115,7 +115,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Educação › Matrícula no ensino superior (%) | 5,16 | 2011 | Excluído | — | 10% × 30% | Fora da janela de idade (14 anos > 3) |
 | Educação › LAYS (anos; provisório) | — | — | Excluído | — | 10% × 20% | Sem dados |
 | Educação › Anos esperados de escolaridade | 6,11 | 2025 | Observado | 0,0 | 10% × 30% | PNUD via Our World in Data (expected-years-of-schooling) |
-| Educação › Conclusão do ensino primário (% da idade; taxa bruta) | — | — | Excluído | — | 10% × 20% | Sem dados |
+| Educação › Conclusão dos anos iniciais do ensino fundamental (% da idade; taxa bruta) | — | — | Excluído | — | 10% × 20% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | 29,15 | 2024 | Derivado (método) | 0,0 | 5% | OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs); Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100) |
@@ -144,14 +144,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Homicídios (por 100 mil habitantes) | — | — | Excluído | — | 10% | Sem dados |
 | Refugiados que fugiram do país (% da população) | 0,19 | 2025 | Derivado (método) | 100,0 | 5% | ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL); Refugiados com origem no país, em % da população que ficou |
 
-### F2. Governação e Estado de direito
+### F2. Governança e Estado de direito
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 27,18 | 2025 | Derivado (método) | 21,5 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 16,67 | 2025 | Derivado (método) | 8,3 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
-| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 21,84 | 2025 | Derivado (método) | 14,8 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
-| Governação (3 dimensões WGI) › Índice de Percepção da Corrupção (TI, 0–100) | 31,00 | 2024 | Observado | 26,7 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
+| Governança (3 dimensões WGI) › WGI Political Stability (percentil) | 27,18 | 2025 | Derivado (método) | 21,5 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governança (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 16,67 | 2025 | Derivado (método) | 8,3 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governança (3 dimensões WGI) › WGI Control of Corruption (percentil) | 21,84 | 2025 | Derivado (método) | 14,8 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| Governança (3 dimensões WGI) › Índice de Percepção da Corrupção (TI, 0–100) | 31,00 | 2024 | Observado | 26,7 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
 | WGI Rule of Law (percentil) | 20,87 | 2025 | Derivado (método) | 13,6 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração
@@ -173,7 +173,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Liberdade de expressão (V-Dem × 100) | 33,60 | 2025 | Observado | 0,0 | 15% | V-Dem via Our World in Data (freedom-of-expression-index); Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100 |
 | WGI Voice & Accountability (percentil) | 14,36 | 2025 | Derivado (método) | 5,4 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
 | Empoderamento político das mulheres (V-Dem × 100) | 58,40 | 2025 | Observado | 24,0 | 10% | V-Dem via Our World in Data (women-political-empowerment-index); Empoderamento político das mulheres (V-Dem, 0–1) × 100 |
-| Liberdade de imprensa (V-Dem, 0–100) | 35,98 | 2025 | Derivado (substituição) | 0,0 | 10% | V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
+| Liberdade de imprensa (V-Dem, 0–100) | 35,98 | 2025 | Derivado (substituição) | 0,0 | 10% | V-Dem via Our World in Data (key-media-freedoms); Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura |
 
 ## Parecer (Passo 7)
 

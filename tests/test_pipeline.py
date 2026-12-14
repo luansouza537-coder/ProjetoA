@@ -539,3 +539,11 @@ def test_imprensa_vdem_e_recurso_rsf():
     assert _imprensa_vdem({"censura": {1: 9}, "assedio": {1: 9}, "autocensura": {1: 9}}) == {1: 100.0}
     r = _rsf_para_vdem({"rsf": {2021: 10.0, 2020: 95.0}})
     assert round(r[2021], 2) == 85.24 and r[2020] == 0.0     # RSF baixo = imprensa livre; limitado a 0–100
+
+
+def test_nota_arredondada_nao_atravessa_limite_de_classe():
+    from pipeline import arredondar_nota
+    from pipeline.site import _nota
+    assert arredondar_nota(74.96) == 74.9 and arredondar_nota(75.04) == 75.0 and arredondar_nota(62.36) == 62.4
+    assert arredondar_nota(None) is None
+    assert _nota(54.6) == "54,6" and _nota(55.0) == "55" and _nota(68.8) == "69" and _nota(39.5) == "39,5"

@@ -9,7 +9,7 @@ Procura, nos valores que cada país usa na avaliação do ano:
 - eventos por confirmar (defaults herdados da última edição BoC–BoE) — só aviso, não faz falhar.
 - atrasos por decidir (atrasos a credores oficiais marcados “A REVER”) — só aviso, não faz falhar.
 
-Anomalias já revistas ficam em dados/validacao_revista.yaml (valor real, com explicação) ou foram tratadas em
+Anomalias já revisadas ficam em dados/validacao_revista.yaml (valor real, com explicação) ou foram tratadas em
 dados/correcoes.yaml. Qualquer anomalia nova faz o comando sair com código 1 (a atualização automática para).
 """
 from __future__ import annotations
@@ -120,7 +120,7 @@ def _chave(a: dict) -> tuple:
 
 
 def validar(raiz: pathlib.Path, finais: dict, isos: set[str], ano: int, eventos: dict, nomes: dict) -> tuple[str, int]:
-    """(relatório em Markdown, número de anomalias por rever)."""
+    """(relatório em Markdown, número de anomalias a revisar)."""
     regras = _ler(raiz / "pipeline" / "validacao.yaml")
     revistas = {_chave(r): r for r in (_ler(raiz / "dados" / "validacao_revista.yaml").get("revistas") or [])}
     todas = anomalias(finais, isos, ano, regras)
@@ -150,10 +150,10 @@ def validar(raiz: pathlib.Path, finais: dict, isos: set[str], ano: int, eventos:
 
     md = [f"# Validação dos dados — ano de referência {ano}", "",
           "Gerado por `python -m pipeline validar`. Regras em `pipeline/validacao.yaml`; correções em "
-          "`dados/correcoes.yaml`; anomalias revistas em `dados/validacao_revista.yaml`.", "",
-          f"**Por rever: {len(novas)}** · já revistas: {len(vistas)} · eventos por confirmar: {len(confirmar)} · "
+          "`dados/correcoes.yaml`; anomalias revisadas em `dados/validacao_revista.yaml`.", "",
+          f"**A revisar: {len(novas)}** · já revisadas: {len(vistas)} · eventos por confirmar: {len(confirmar)} · "
           f"fontes desatualizadas: {len(desatualizadas)}", "",
-          "## Anomalias por rever", ""] + tabela(novas)
+          "## Anomalias a revisar", ""] + tabela(novas)
     if desatualizadas:
         md += ["## Fontes desatualizadas", ""] + [f"- {a}" for a in desatualizadas] + [""]
     md += ["## Eventos por confirmar", "",
@@ -165,7 +165,7 @@ def validar(raiz: pathlib.Path, finais: dict, isos: set[str], ano: int, eventos:
            "automática não os trata como calote, por isso não há alerta grave. Decidir caso a caso em "
            "`dados/eventos.yaml` (`default: atrasados` ou `default: nenhum` com a justificação).", ""]
     md += tabela(decidir)
-    md += ["## Anomalias já revistas", ""] + tabela(vistas, com_nota=True)
+    md += ["## Anomalias já revisadas", ""] + tabela(vistas, com_nota=True)
     if obsoletas:
         md += ["## Revisões que já não se aplicam", "",
                "Podem sair de `dados/validacao_revista.yaml`: " + ", ".join(f"{p} {i} {a} ({v})" for p, i, a, v in obsoletas), ""]

@@ -47,7 +47,7 @@ GEO,Geórgia,produtividade,Crescimento da produtividade,4.3793,2025,calculado pe
 GEO,Geórgia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),87.7171,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 GEO,Geórgia,vacinacao,Crianças vacinadas contra o sarampo,90.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 GEO,Geórgia,medicos,Médicos,5.642,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-GEO,Geórgia,conclusao_primario,Crianças que acabam o ensino primário,103.7583,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+GEO,Geórgia,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,103.7583,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 GEO,Geórgia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,95.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 GEO,Geórgia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),40.099,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 GEO,Geórgia,wgi_pv,Estabilidade política,26.2136,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -58,7 +58,7 @@ GEO,Geórgia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações
 GEO,Geórgia,participacao_feminina,Mulheres no mercado de trabalho,77.1472,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 GEO,Geórgia,emp,Pressão sobre a moeda,-0.7446,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 GEO,Geórgia,divida_curto_prazo,Dívida externa a pagar num ano,106.3822,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-GEO,Geórgia,protecao_social,Pessoas com alguma proteção social,94.6,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+GEO,Geórgia,protecao_social,Pessoas com alguma proteção social,94.6,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 GEO,Geórgia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.766,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 GEO,Geórgia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.82,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 GEO,Geórgia,esperanca_vida,Expectativa de vida,74.657,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -69,12 +69,12 @@ GEO,Geórgia,anos_escolaridade,Anos de escola esperados para uma criança,16.442
 GEO,Geórgia,spar,"Preparação para epidemias (OMS, 0 a 100)",60.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 GEO,Geórgia,cpi,Percepção da corrupção (TI; 100 = muito limpo),53.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
 GEO,Geórgia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
-GEO,Geórgia,dep_cereais,Cereais importados,67.0219,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+GEO,Geórgia,dep_cereais,Cereais importados,67.0219,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 GEO,Geórgia,democracia,"Democracia (V-Dem, 0 a 100)",27.5,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 GEO,Geórgia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",51.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 GEO,Geórgia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",68.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 GEO,Geórgia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),28.64,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-GEO,Geórgia,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),62.185,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+GEO,Geórgia,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),62.185,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 GEO,Geórgia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",81.6,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 GEO,Geórgia,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 GEO,Geórgia,tfr,Filhos por mulher,1.802,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
@@ -86,7 +86,7 @@ GEO,Geórgia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),24.2582,2024,
 GEO,Geórgia,despesa_saude,Despesa total em saúde (% do PIB),6.8576,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 GEO,Geórgia,despesa_educacao,Despesa pública em educação (% do PIB),3.9801,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 GEO,Geórgia,despesa_militar,Despesa militar (% do PIB),1.7458,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-GEO,Geórgia,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.2643,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+GEO,Geórgia,investigacao,Investimento em pesquisa e desenvolvimento (% do PIB),0.2643,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
 GEO,Geórgia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),30.258,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 GEO,Geórgia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),30.4158,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 GEO,Geórgia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),16.8317,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

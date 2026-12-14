@@ -356,13 +356,13 @@ def test_v69_liberdades_teto_duplo_e_pesos():
     assert v69["blocos"]["H"]["peso"] == 12 and "democracia" in v69["blocos"]["H"]["indicadores"]
     assert "democracia" not in v69["blocos"]["F2"]["indicadores"]
     assert sum(b["peso"] for b in v69["blocos"].values()) == 100
-    # liberdades quase inexistentes: no máximo Moderado, mesmo com governação perfeita
+    # liberdades quase inexistentes: no máximo Moderado, mesmo com governança perfeita
     idx, nota = teto_por_blocos({"F2": {"ajustado": 100.0, "cobertura": 1.0}, "H": {"ajustado": 5.0, "cobertura": 0.8}}, v69)
     assert CLASSES[idx] == "Moderado" and "liberdades" in nota
-    # governação: o limiar desceu para 15 com a escala mais exigente
+    # governança: o limiar desceu para 15 com a escala mais exigente
     assert CLASSES[teto_por_blocos({"F2": {"ajustado": 20.0, "cobertura": 1.0}}, v69)[0]] == "Forte"
     idx, nota = teto_por_blocos({"F2": {"ajustado": 10.0, "cobertura": 1.0}}, v69)
-    assert CLASSES[idx] == "Moderado" and "governação" in nota
+    assert CLASSES[idx] == "Moderado" and "governança" in nota
     # H sem cobertura suficiente não aplica teto
     assert CLASSES[teto_por_blocos({"H": {"ajustado": 5.0, "cobertura": 0.2}}, v69)[0]] == "Forte"
 

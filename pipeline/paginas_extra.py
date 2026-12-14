@@ -93,7 +93,8 @@ def mudancas(antes: dict[str, dict], depois: dict[str, dict], rotulos: dict | No
         razoes += [t for v, t in areas[:3] if v >= LIMIAR_AREA]
         if not razoes and ca and cd and ca != cd and delta is not None and abs(delta) < 1:
             # mudança pequena que atravessou o limite da classe: mostrar a área que mais mexeu
-            razoes.append(f"estava perto do limite da classe (nota {'+' if delta > 0 else '−'}{_n(abs(delta), 1)})")
+            razoes.append("estava no limite da classe (a nota mudou menos de 0,1)" if abs(delta) < 0.05 else
+                          f"estava perto do limite da classe (nota {'+' if delta > 0 else '−'}{_n(abs(delta), 1)})")
             razoes += [t for _, t in areas[:1]]
         out.append({"iso3": iso, "classe_antes": ca, "classe_depois": cd, "nota_antes": sa, "nota_depois": sd,
                     "delta": delta, "razoes": razoes, "sentido": sentido})
@@ -146,7 +147,7 @@ def _tabela_mudancas(ms, nomes, prefixo="paises/") -> str:
                       f'<a href="{prefixo}{m["iso3"]}.html">{html.escape(nomes.get(m["iso3"], m["iso3"]))}</a></th>'
                       f'<td>{classe}</td><td class="num">{nota}</td><td class="menor">{razoes}</td></tr>')
     return ('<div class="tabela"><table class="cmp mudancas"><thead><tr><th>País</th><th>Classe</th>'
-            '<th class="num">Nota</th><th>Porquê</th></tr></thead><tbody>' + "".join(linhas) + "</tbody></table></div>")
+            '<th class="num">Nota</th><th>Motivo</th></tr></thead><tbody>' + "".join(linhas) + "</tbody></table></div>")
 
 
 def _data_pt(d) -> str:
@@ -165,8 +166,8 @@ def pagina_mudou(ms_atual, meta_anterior, ms_ano, ano, nomes) -> str:
     if meta_anterior:
         bloco_atual = (f'<h2>Desde a atualização anterior</h2><p class="menor">Comparação com os resultados publicados '
                        f'em {_data_pt(meta_anterior.get("data"))} (método v{html.escape(str(meta_anterior.get("versao", "?")))}), '
-                       f'para o mesmo ano de dados ({ano}). Mudam porque as fontes reviram dados, porque saíram dados novos '
-                       f'ou porque o método foi revisto. {resumo(ms_atual)}.</p>' + _tabela_mudancas(ms_atual, nomes))
+                       f'para o mesmo ano de dados ({ano}). Mudam porque as fontes revisaram dados, porque saíram dados novos '
+                       f'ou porque o método foi revisado. {resumo(ms_atual)}.</p>' + _tabela_mudancas(ms_atual, nomes))
     else:
         bloco_atual = "<h2>Desde a atualização anterior</h2><p>Ainda não há uma atualização anterior para comparar.</p>"
     bloco_ano = (f'<h2>De {ano - 1} para {ano}</h2><p class="menor">Nota calculada com o mesmo método para os dois anos, '
@@ -174,7 +175,7 @@ def pagina_mudou(ms_atual, meta_anterior, ms_ano, ano, nomes) -> str:
     corpo = (f'<section class="faixa secao"><h1>O que mudou</h1><p class="lead">Os países que mudaram de classe ou cuja '
              f'nota variou {_n(LIMIAR_NOTA, 0)} pontos ou mais. ▲ melhorou · ▼ piorou.</p>{bloco_atual}{bloco_ano}</section>')
     return pagina(f"O que mudou — {NOME_SITE}", corpo, ativo="mudou",
-                  descricao="Que países mudaram de classe desde a última atualização e de um ano para o outro, e porquê.")
+                  descricao="Que países mudaram de classe desde a última atualização e de um ano para o outro, e por quê.")
 
 
 # ---------------------------------------------------------------- fila de revisão (página interna)

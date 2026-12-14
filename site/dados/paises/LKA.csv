@@ -46,7 +46,7 @@ LKA,Sri Lanka,produtividade,Crescimento da produtividade,5.2036,2025,calculado p
 LKA,Sri Lanka,pefa,Qualidade das estatísticas oficiais (Banco Mundial),74.575,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 LKA,Sri Lanka,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 LKA,Sri Lanka,medicos,Médicos,1.136,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-LKA,Sri Lanka,conclusao_primario,Crianças que acabam o ensino primário,94.5429,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+LKA,Sri Lanka,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,94.5429,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 LKA,Sri Lanka,cozinha_limpa,Casas que cozinham com gás ou eletricidade,31.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 LKA,Sri Lanka,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),50.9901,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 LKA,Sri Lanka,wgi_pv,Estabilidade política,42.233,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -58,7 +58,7 @@ LKA,Sri Lanka,participacao_feminina,Mulheres no mercado de trabalho,45.7298,2025
 LKA,Sri Lanka,emp,Pressão sobre a moeda,-1.1078,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 LKA,Sri Lanka,divida_familias,Dívida das famílias,12.0181,2019,medido,FMI Global Debt Database (HH_LS),
 LKA,Sri Lanka,divida_curto_prazo,Dívida externa a pagar num ano,95.4718,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-LKA,Sri Lanka,protecao_social,Pessoas com alguma proteção social,41.3,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+LKA,Sri Lanka,protecao_social,Pessoas com alguma proteção social,41.3,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 LKA,Sri Lanka,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.654,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 LKA,Sri Lanka,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.13,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 LKA,Sri Lanka,esperanca_vida,Expectativa de vida,77.672,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -69,12 +69,12 @@ LKA,Sri Lanka,anos_escolaridade,Anos de escola esperados para uma criança,12.65
 LKA,Sri Lanka,spar,"Preparação para epidemias (OMS, 0 a 100)",65.3846,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 LKA,Sri Lanka,cpi,Percepção da corrupção (TI; 100 = muito limpo),32.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
 LKA,Sri Lanka,subnutricao,Pessoas subnutridas,4.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
-LKA,Sri Lanka,dep_cereais,Cereais importados,26.6665,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+LKA,Sri Lanka,dep_cereais,Cereais importados,26.6665,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 LKA,Sri Lanka,democracia,"Democracia (V-Dem, 0 a 100)",61.3,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 LKA,Sri Lanka,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",63.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 LKA,Sri Lanka,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",87.1,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 LKA,Sri Lanka,rsf,Liberdade de imprensa (RSF; 0 = mais livre),42.2,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-LKA,Sri Lanka,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),83.05,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+LKA,Sri Lanka,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),83.05,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 LKA,Sri Lanka,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",74.2,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 LKA,Sri Lanka,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 LKA,Sri Lanka,tfr,Filhos por mulher,1.952,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
@@ -86,7 +86,7 @@ LKA,Sri Lanka,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),9.8789,2023,
 LKA,Sri Lanka,despesa_saude,Despesa total em saúde (% do PIB),3.6831,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 LKA,Sri Lanka,despesa_educacao,Despesa pública em educação (% do PIB),1.8277,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 LKA,Sri Lanka,despesa_militar,Despesa militar (% do PIB),1.3112,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-LKA,Sri Lanka,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.1051,2022,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+LKA,Sri Lanka,investigacao,Investimento em pesquisa e desenvolvimento (% do PIB),0.1051,2022,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
 LKA,Sri Lanka,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),18.578,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 LKA,Sri Lanka,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),8.4683,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 LKA,Sri Lanka,mulheres_parlamento,Mulheres no parlamento (% dos lugares),9.7778,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

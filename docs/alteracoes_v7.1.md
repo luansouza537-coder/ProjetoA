@@ -27,7 +27,7 @@ Notas sobre o cálculo:
 - **D:** dependência de cereais 2 → 8, balança comercial 7 → 4, remessas 8 → 5.
 - **E, saúde:** mortalidade infantil 30, despesa do próprio bolso 20, expectativa de vida 30, subnutrição 20.
 - **E, educação:** matrícula no superior 40, LAYS 20, anos esperados de escolaridade 40.
-- **F2, governação:** estabilidade política 34, qualidade regulatória 33, corrupção 33. A corrupção se divide em
+- **F2, governança:** estabilidade política 34, qualidade regulatória 33, corrupção 33. A corrupção se divide em
   WGI 17 e Índice de Percepção da Corrupção 16.
 
 ## Fica de fora

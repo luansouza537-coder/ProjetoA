@@ -4,7 +4,7 @@ Para cada país e ano *t* calcula-se o score só com dados até *t* e verifica-s
 
 Amostra: 3205 observações país-ano · 193 países.
 
-> **Limites.** As séries são as revistas de hoje, não as que se conheciam na altura, e alguns dados de *t* só saem em *t*+1: o resultado é um pouco otimista. As crises bancárias só existem até 2017 e os defaults até 2024; cada tipo é avaliado só nos anos em que a janela cabe na cobertura. Os anos seguidos do mesmo país não são independentes, por isso os intervalos de confiança são aproximados (estreitos demais).
+> **Limites.** As séries são as revisadas de hoje, não as que se conheciam na época, e alguns dados de *t* só saem em *t*+1: o resultado é um pouco otimista. As crises bancárias só existem até 2017 e os defaults até 2024; cada tipo é avaliado só nos anos em que a janela cabe na cobertura. Os anos seguidos do mesmo país não são independentes, por isso os intervalos de confiança são aproximados (estreitos demais).
 
 ## 1. O score separa os países com crise dos outros?
 

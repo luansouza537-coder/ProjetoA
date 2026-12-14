@@ -29,7 +29,7 @@ XKX,Kosovo,wgi_cc,Controle da corrupção,48.0583,2025,calculado pelo método,Ba
 XKX,Kosovo,estado_direito,Estado de direito,55.3398,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 XKX,Kosovo,emp,Pressão sobre a moeda,-0.634,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 XKX,Kosovo,divida_curto_prazo,Dívida externa a pagar num ano,119.37,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-XKX,Kosovo,protecao_social,Pessoas com alguma proteção social,60.8,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+XKX,Kosovo,protecao_social,Pessoas com alguma proteção social,60.8,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 XKX,Kosovo,esperanca_vida,Expectativa de vida,78.222,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 XKX,Kosovo,homicidios,Homicídios,1.895,2021,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 XKX,Kosovo,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),91.875,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
@@ -38,7 +38,7 @@ XKX,Kosovo,democracia,"Democracia (V-Dem, 0 a 100)",45.7,2025,medido,V-Dem via O
 XKX,Kosovo,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",61.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 XKX,Kosovo,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",76.6,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 XKX,Kosovo,rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.32,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-XKX,Kosovo,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),63.59,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+XKX,Kosovo,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),63.59,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 XKX,Kosovo,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",77.1,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 XKX,Kosovo,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 XKX,Kosovo,tfr,Filhos por mulher,1.538,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),

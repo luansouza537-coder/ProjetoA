@@ -17,7 +17,7 @@ Classificação indeterminada (cobertura mínima falhada (blocos com dados: F2, 
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/10 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | E Trabalho e Social | 16,0% | 89,6 | ×1,00 — série de 5 anos em 4/26 indicadores — ×1,00 declarado | 81,3 | 39% ⚠ Parcial | `████████████████░░░░` |
 | F1 Capacidade Estatal | 7,0% | 97,2 | ×1,00 — série de 5 anos em 4/12 indicadores — ×1,00 declarado | 92,5 | 45% ⚠ Parcial | `██████████████████░░` |
-| F2 Governação e Estado de direito | 7,0% | 88,5 | ×1,00 — estável (+0,5 pontos) | 88,5 | 90% | `██████████████████░░` |
+| F2 Governança e Estado de direito | 7,0% | 88,5 | ×1,00 — estável (+0,5 pontos) | 88,5 | 90% | `██████████████████░░` |
 | G Demografia e Migração | 10,0% | 53,9 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 53,9 | 85% | `███████████░░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 28,4 | ×1,00 — série de 5 anos em 1/7 indicadores — ×1,00 declarado | 28,4 | 90% | `██████░░░░░░░░░░░░░░` |
 
@@ -75,7 +75,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Dívida pública (% PIB) | — | — | Excluído | — | 20% | Sem dados |
 | Risco de debt distress (DSA BM–FMI) | — | — | Não aplicável | — | 10% | Não aplicável pelo perfil |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
-| Proteção social — população coberta por pelo menos uma prestação (%) | — | — | Excluído | — | 10% | Sem dados |
+| Proteção social — população coberta por pelo menos um benefício (%) | — | — | Excluído | — | 10% | Sem dados |
 
 ### D. Setor Externo
 
@@ -101,7 +101,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,57 | 2025 | Observado | 88,6 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
 | Desemprego + Informalidade + NEET › NEET (%) | 18,39 | 2025 | Triangulado | 44,1 | 20% × 20% | Imputação prudente: percentil 25 de 8 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 11,75 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade |
-| Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 3 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Gini + Pobreza + IDH-D › Gini (0–1) | 0,33 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 3 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,90 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 3 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
@@ -114,7 +114,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Educação › Matrícula no ensino superior (%) | — | — | Excluído | — | 10% × 30% | Sem dados |
 | Educação › LAYS (anos; provisório) | — | — | Excluído | — | 10% × 20% | Sem dados |
 | Educação › Anos esperados de escolaridade | — | — | Excluído | — | 10% × 30% | Sem dados |
-| Educação › Conclusão do ensino primário (% da idade; taxa bruta) | — | — | Excluído | — | 10% × 20% | Sem dados |
+| Educação › Conclusão dos anos iniciais do ensino fundamental (% da idade; taxa bruta) | — | — | Excluído | — | 10% × 20% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | — | — | Excluído | — | 5% | Sem dados |
@@ -143,14 +143,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Homicídios (por 100 mil habitantes) | 4,33 | 2019 | Excluído | — | 10% | Fora da janela de idade (6 anos > 5) |
 | Refugiados que fugiram do país (% da população) | — | — | Excluído | — | 5% | Sem dados |
 
-### F2. Governação e Estado de direito
+### F2. Governança e Estado de direito
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 86,89 | 2025 | Derivado (método) | 96,1 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 68,14 | 2025 | Derivado (método) | 72,7 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
-| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 84,47 | 2025 | Derivado (método) | 93,1 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
-| Governação (3 dimensões WGI) › Índice de Percepção da Corrupção (TI, 0–100) | — | — | Excluído | — | 60% × 16% | Sem dados |
+| Governança (3 dimensões WGI) › WGI Political Stability (percentil) | 86,89 | 2025 | Derivado (método) | 96,1 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
+| Governança (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 68,14 | 2025 | Derivado (método) | 72,7 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
+| Governança (3 dimensões WGI) › WGI Control of Corruption (percentil) | 84,47 | 2025 | Derivado (método) | 93,1 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
+| Governança (3 dimensões WGI) › Índice de Percepção da Corrupção (TI, 0–100) | — | — | Excluído | — | 60% × 16% | Sem dados |
 | WGI Rule of Law (percentil) | 83,50 | 2025 | Derivado (método) | 91,9 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração
@@ -169,10 +169,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | GRI — Government Restrictions Index (0–10) | — | — | Excluído | — | 10% | Sem dados |
 | Democracia liberal (V-Dem × 100) | 36,00 | 2025 | Triangulado | 15,0 | 25% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 48,00 | 2025 | Triangulado | 20,0 | 20% | Imputação prudente: percentil 25 de 9 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
-| Liberdade de expressão (V-Dem × 100) | 40,00 | 2025 | Triangulado | 0,0 | 15% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de expressão (V-Dem × 100) | 22,70 | 2025 | Triangulado | 0,0 | 15% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 83,82 | 2024 | Derivado (método) | 92,3 | 10% | Banco Mundial WGI (GOV_WGI_VA.EST) |
 | Empoderamento político das mulheres (V-Dem × 100) | 80,10 | 2025 | Triangulado | 86,0 | 10% | Imputação prudente: percentil 25 de 6 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
-| Liberdade de imprensa (V-Dem, 0–100) | 37,16 | 2025 | Triangulado | 0,0 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Liberdade de imprensa (V-Dem, 0–100) | 38,16 | 2025 | Triangulado | 0,0 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)
 

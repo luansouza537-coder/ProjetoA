@@ -43,7 +43,7 @@ FIN,Finlândia,produtividade,Crescimento da produtividade,0.8045,2025,calculado 
 FIN,Finlândia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),90.3713,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 FIN,Finlândia,vacinacao,Crianças vacinadas contra o sarampo,94.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 FIN,Finlândia,medicos,Médicos,3.609,2021,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-FIN,Finlândia,conclusao_primario,Crianças que acabam o ensino primário,97.1977,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+FIN,Finlândia,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,97.1977,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 FIN,Finlândia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 FIN,Finlândia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),99.0099,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 FIN,Finlândia,wgi_pv,Estabilidade política,78.6408,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -54,7 +54,7 @@ FIN,Finlândia,combustiveis_exportacoes,Peso do petróleo e gás nas exportaçõ
 FIN,Finlândia,participacao_feminina,Mulheres no mercado de trabalho,89.7028,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 FIN,Finlândia,emp,Pressão sobre a moeda,-1.534,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 FIN,Finlândia,divida_familias,Dívida das famílias,63.3051,2024,medido,FMI Global Debt Database (HH_LS),
-FIN,Finlândia,protecao_social,Pessoas com alguma proteção social,100.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+FIN,Finlândia,protecao_social,Pessoas com alguma proteção social,100.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 FIN,Finlândia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.895,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 FIN,Finlândia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 FIN,Finlândia,esperanca_vida,Expectativa de vida,82.3366,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -65,12 +65,12 @@ FIN,Finlândia,anos_escolaridade,Anos de escola esperados para uma criança,19.6
 FIN,Finlândia,spar,"Preparação para epidemias (OMS, 0 a 100)",84.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 FIN,Finlândia,cpi,Percepção da corrupção (TI; 100 = muito limpo),88.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
 FIN,Finlândia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
-FIN,Finlândia,dep_cereais,Cereais importados,14.3718,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+FIN,Finlândia,dep_cereais,Cereais importados,14.3718,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 FIN,Finlândia,democracia,"Democracia (V-Dem, 0 a 100)",80.8,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 FIN,Finlândia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",100.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 FIN,Finlândia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",94.6,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 FIN,Finlândia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),6.99,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-FIN,Finlândia,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),84.09,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+FIN,Finlândia,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),84.09,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 FIN,Finlândia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",93.2,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 FIN,Finlândia,regime,regime,3.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 FIN,Finlândia,tfr,Filhos por mulher,1.25,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
@@ -82,7 +82,7 @@ FIN,Finlândia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),25.3282,202
 FIN,Finlândia,despesa_saude,Despesa total em saúde (% do PIB),10.4739,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 FIN,Finlândia,despesa_educacao,Despesa pública em educação (% do PIB),6.3758,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 FIN,Finlândia,despesa_militar,Despesa militar (% do PIB),2.5712,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-FIN,Finlândia,investigacao,Investimento em investigação e desenvolvimento (% do PIB),3.0938,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+FIN,Finlândia,investigacao,Investimento em pesquisa e desenvolvimento (% do PIB),3.0938,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
 FIN,Finlândia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),21.479,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 FIN,Finlândia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),36.4765,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 FIN,Finlândia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),45.5,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

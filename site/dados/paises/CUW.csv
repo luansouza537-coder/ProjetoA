@@ -15,7 +15,7 @@ CUW,Curaçao,saneamento,Acesso a saneamento,99.1691,2017,medido,Banco Mundial WD
 CUW,Curaçao,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
 CUW,Curaçao,movel,Celulares,93.7976,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 CUW,Curaçao,internet,Usuários de internet,68.1272,2017,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-CUW,Curaçao,protecao_social,Pessoas com alguma proteção social,47.9,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+CUW,Curaçao,protecao_social,Pessoas com alguma proteção social,47.9,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 CUW,Curaçao,esperanca_vida,Expectativa de vida,76.989,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 CUW,Curaçao,homicidios,Homicídios,16.9198,2007,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 CUW,Curaçao,refugiados,Refugiados que fugiram do país,0.0051,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
@@ -24,11 +24,11 @@ CUW,Curaçao,dependencia_idosos,População com 65 ou mais anos,17.3007,2025,pro
 CUW,Curaçao,saldo_migratorio,Saldo migratório,0.3008,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 CUW,Curaçao,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 CUW,Curaçao,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",90.0,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
-CUW,Curaçao,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+CUW,Curaçao,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 CUW,Curaçao,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 CUW,Curaçao,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),68.735,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 CUW,Curaçao,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),67.8218,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
-CUW,Curaçao,gini,Desigualdade de renda,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+CUW,Curaçao,gini,Desigualdade de renda,0.455,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 CUW,Curaçao,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 CUW,Curaçao,informalidade_oit,Emprego informal (sem contrato nem proteção social),36.11,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 CUW,Curaçao,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos

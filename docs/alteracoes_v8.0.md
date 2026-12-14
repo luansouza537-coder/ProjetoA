@@ -16,7 +16,7 @@ Cada substituto passa a ter uma de três categorias:
 | Liberdade de imprensa (posição RSF) | Pontuação RSF | **Equivalente** (mesmo índice) | Deixa de baixar a cobertura |
 | Produção industrial | Crescimento do valor acrescentado da indústria | Aproximado | Mantém a penalização de 0,25 |
 | Juros reais (taxa de política) | Taxa de empréstimo real | Aproximado | Mantém; retirá-lo piora o backtest |
-| Despesa em proteção social | População coberta por prestações sociais | Aproximado | Mantém; retirá-lo piora o backtest |
+| Despesa em proteção social | População coberta por benefícios sociais | Aproximado | Mantém; retirá-lo piora o backtest |
 | Informalidade (OIT) | Emprego vulnerável (onde a OIT não tem a taxa) | Aproximado | Mantém |
 | Juros da dívida (FMI) | Juros do governo central (Banco Mundial) | Aproximado | Mantém |
 | Avaliação PEFA das finanças públicas | Qualidade das estatísticas (SPI) | **Não comparável** | **Sai da nota**; passa a “outros dados” |
@@ -92,8 +92,8 @@ confiável.
   mede o erro dos valores estimados, e um parágrafo novo dá a oscilação típica da nota de ano para ano (mediana de
   3,2 pontos entre países). Nos detalhes técnicos, “Incerteza” e “Limites extremos” explicam o que medem.
 - “Como funciona”: uma justificação por área para o peso, assumindo que os pesos são uma escolha e não um resultado
-  estatístico (sozinha, a área exterior, com 16%, antecipa pouco as crises; a governação, com 7%, é a que mais
-  antecipa, e funciona como travão da classe).
+  estatístico (sozinha, a área exterior, com 16%, antecipa pouco as crises; a governança, com 7%, é a que mais
+  antecipa, e funciona como freio da classe).
 - Validação e fila de revisão: os 17 atrasos a credores oficiais marcados “A REVER” em 2025 aparecem como “por
   decidir”.
 - Rodapé com a data do último cálculo; pergunta frequente sobre a diferença entre atualização mensal e dados anuais,

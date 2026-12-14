@@ -25,7 +25,7 @@ classes:            # limite inferior de cada classe (4.8)
 
 janelas:            # Seção 2, Passo 2 — janela por ciclo de publicação (anos)
   macro: 2
-  indice_anual: 3   # índices anuais publicados com desfasamento (WGI, GRI, SPAR, IDH-D…)
+  indice_anual: 3   # índices anuais publicados com defasagem (WGI, GRI, SPAR, IDH-D…)
   inquerito: 5
   periodico: 6      # avaliações com ciclo longo (PEFA, SIGI, DIOC); acima de 3 anos fica marcado “antigo”
 periodico_antigo_apos: 3

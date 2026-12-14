@@ -24,10 +24,10 @@ GIN,Guiné,ied_liquido,Investimento estrangeiro líquido,5.6053,2024,medido,Banc
 GIN,Guiné,remessas,Dinheiro enviado por emigrantes,2.4648,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 GIN,Guiné,desemprego,Desemprego,5.163,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 GIN,Guiné,informalidade,Emprego precário (por conta própria ou familiar),79.1688,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-GIN,Guiné,neet,Jovens sem estudar nem trabalhar,26.694,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+GIN,Guiné,neet,Jovens sem estudar nem trabalhar,31.61,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 GIN,Guiné,informalidade_oit,Emprego informal (sem contrato nem proteção social),79.1688,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 GIN,Guiné,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-GIN,Guiné,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+GIN,Guiné,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 GIN,Guiné,mortalidade_infantil,Mortalidade infantil,59.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GIN,Guiné,oop_saude,Saúde paga do próprio bolso,54.4157,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 GIN,Guiné,matricula_superior,Acesso ao ensino superior,10.8547,2014,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -45,7 +45,7 @@ GIN,Guiné,produtividade,Crescimento da produtividade,4.7649,2025,calculado pelo
 GIN,Guiné,pefa,Qualidade das estatísticas oficiais (Banco Mundial),49.9133,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 GIN,Guiné,vacinacao,Crianças vacinadas contra o sarampo,60.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 GIN,Guiné,medicos,Médicos,0.21,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-GIN,Guiné,conclusao_primario,Crianças que acabam o ensino primário,59.8791,2020,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+GIN,Guiné,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,59.8791,2020,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 GIN,Guiné,cozinha_limpa,Casas que cozinham com gás ou eletricidade,2.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 GIN,Guiné,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),21.2871,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 GIN,Guiné,wgi_pv,Estabilidade política,18.4466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -56,7 +56,7 @@ GIN,Guiné,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0
 GIN,Guiné,participacao_feminina,Mulheres no mercado de trabalho,67.5794,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 GIN,Guiné,emp,Pressão sobre a moeda,-0.1238,2020,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 GIN,Guiné,divida_curto_prazo,Dívida externa a pagar num ano,28.0738,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-GIN,Guiné,protecao_social,Pessoas com alguma proteção social,3.7,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+GIN,Guiné,protecao_social,Pessoas com alguma proteção social,3.7,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 GIN,Guiné,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.313,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 GIN,Guiné,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.02,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 GIN,Guiné,esperanca_vida,Expectativa de vida,60.904,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -66,12 +66,12 @@ GIN,Guiné,anos_escolaridade,Anos de escola esperados para uma criança,10.6457,
 GIN,Guiné,spar,"Preparação para epidemias (OMS, 0 a 100)",52.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 GIN,Guiné,cpi,Percepção da corrupção (TI; 100 = muito limpo),28.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
 GIN,Guiné,subnutricao,Pessoas subnutridas,8.7,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
-GIN,Guiné,dep_cereais,Cereais importados,29.6852,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+GIN,Guiné,dep_cereais,Cereais importados,29.6852,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 GIN,Guiné,democracia,"Democracia (V-Dem, 0 a 100)",9.5,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 GIN,Guiné,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",28.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 GIN,Guiné,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",56.0,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 GIN,Guiné,rsf,Liberdade de imprensa (RSF; 0 = mais livre),35.42,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-GIN,Guiné,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),59.635,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+GIN,Guiné,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),59.635,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 GIN,Guiné,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",53.2,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 GIN,Guiné,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 GIN,Guiné,tfr,Filhos por mulher,4.131,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),

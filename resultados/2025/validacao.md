@@ -1,10 +1,10 @@
 # Validação dos dados — ano de referência 2025
 
-Gerado por `python -m pipeline validar`. Regras em `pipeline/validacao.yaml`; correções em `dados/correcoes.yaml`; anomalias revistas em `dados/validacao_revista.yaml`.
+Gerado por `python -m pipeline validar`. Regras em `pipeline/validacao.yaml`; correções em `dados/correcoes.yaml`; anomalias revisadas em `dados/validacao_revista.yaml`.
 
-**Por rever: 0** · já revistas: 70 · eventos por confirmar: 4 · fontes desatualizadas: 0
+**A revisar: 0** · já revisadas: 73 · eventos por confirmar: 4 · fontes desatualizadas: 0
 
-## Anomalias por rever
+## Anomalias a revisar
 
 Nenhuma.
 
@@ -43,7 +43,7 @@ Atrasos a credores oficiais ou em moeda local registrados pelo Bank of Canada / 
 | Syrian Arab Republic (SYR) | default | 2025 | por decidir | calote oficial/moeda local de 17.7% do PIB (BoC–BoE) |
 | Tanzania (TZA) | default | 2025 | por decidir | calote oficial/moeda local de 1.8% do PIB (BoC–BoE) |
 
-## Anomalias já revistas
+## Anomalias já revisadas
 
 | País | Indicador | Ano | Verificação | Detalhe | Revisão |
 |---|---|---|---|---|---|
@@ -117,3 +117,6 @@ Atrasos a credores oficiais ou em moeda local registrados pelo Bank of Canada / 
 | Nicaragua (NIC) | expressao | 2025 | quebra | mediana dos anos anteriores 11 → 1.8 | real: repressão |
 | Russian Federation (RUS) | expressao | 2025 | quebra | mediana dos anos anteriores 21.35 → 8 | real: repressão em tempo de guerra |
 | Syrian Arab Republic (SYR) | expressao | 2025 | quebra | mediana dos anos anteriores 3.95 → 35.8 | real: queda do regime de Assad |
+| Nicaragua (NIC) | imprensa | 2025 | quebra | mediana dos anos anteriores 21.61 → 8.43 | real (V-Dem): repressão aos meios de comunicação independentes pelo governo Ortega |
+| Syrian Arab Republic (SYR) | imprensa | 2025 | quebra | mediana dos anos anteriores 15.08 → 46.38 | real (V-Dem): melhoria depois da queda do regime de Assad (dezembro de 2024) |
+| Slovenia (SVN) | imprensa~direitos_fh | 2025 | cruzamento | Imprensa (V-Dem) vs Freedom House: percentil 39 vs 94 | real (V-Dem): os especialistas pioraram a avaliação do assédio a jornalistas e da autocensura em 2024–2025 |

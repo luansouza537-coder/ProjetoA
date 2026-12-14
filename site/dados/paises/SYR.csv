@@ -39,7 +39,7 @@ SYR,Síria,produtividade,Crescimento da produtividade,-10.1495,2022,calculado pe
 SYR,Síria,pefa,Qualidade das estatísticas oficiais (Banco Mundial),32.4175,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 SYR,Síria,vacinacao,Crianças vacinadas contra o sarampo,81.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 SYR,Síria,medicos,Médicos,1.521,2021,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-SYR,Síria,conclusao_primario,Crianças que acabam o ensino primário,60.127,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+SYR,Síria,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,60.127,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 SYR,Síria,cozinha_limpa,Casas que cozinham com gás ou eletricidade,96.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 SYR,Síria,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),9.4059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 SYR,Síria,wgi_pv,Estabilidade política,0.9709,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -59,12 +59,12 @@ SYR,Síria,anos_escolaridade,Anos de escola esperados para uma criança,7.4188,2
 SYR,Síria,spar,"Preparação para epidemias (OMS, 0 a 100)",43.0,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 SYR,Síria,cpi,Percepção da corrupção (TI; 100 = muito limpo),12.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
 SYR,Síria,subnutricao,Pessoas subnutridas,40.8,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
-SYR,Síria,dep_cereais,Cereais importados,35.1534,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+SYR,Síria,dep_cereais,Cereais importados,35.1534,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 SYR,Síria,democracia,"Democracia (V-Dem, 0 a 100)",5.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 SYR,Síria,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",10.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 SYR,Síria,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",35.8,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 SYR,Síria,rsf,Liberdade de imprensa (RSF; 0 = mais livre),70.63,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-SYR,Síria,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),46.385,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+SYR,Síria,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),46.385,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 SYR,Síria,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",29.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 SYR,Síria,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 SYR,Síria,tfr,Filhos por mulher,2.7,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
@@ -74,7 +74,7 @@ SYR,Síria,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputa�
 SYR,Síria,populacao,População (milhões de habitantes),25.6204,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 SYR,Síria,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),23.7376,2022,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 SYR,Síria,despesa_saude,Despesa total em saúde (% do PIB),2.71,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-SYR,Síria,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.0422,2022,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+SYR,Síria,investigacao,Investimento em pesquisa e desenvolvimento (% do PIB),0.0422,2022,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
 SYR,Síria,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),33.101,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 SYR,Síria,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),6.8612,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 SYR,Síria,mulheres_parlamento,Mulheres no parlamento (% dos lugares),4.918,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

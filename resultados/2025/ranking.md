@@ -7,7 +7,7 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 - Só entram os indicadores automáticos; os restantes contam como Excluídos e baixam o fit share.
 - **Classe** = classe final após a escada de vetos. Conflito armado (UCDP/PRIO) e default soberano (BoC–BoE) vêm da base de eventos (`python -m pipeline eventos`); correções manuais em `dados/eventos.yaml`.
 - O default usa o estado de 2024 (última edição BoC–BoE); com veto existencial e Estado por declarar são mostradas as duas saídas (funcional / não funcional).
-- Perfis, acesso a mercado e dívida em moeda estrangeira são atribuídos automaticamente e devem ser revistos.
+- Perfis, acesso a mercado e dívida em moeda estrangeira são atribuídos automaticamente e devem ser revisados.
 
 | # | País | Score | Classe | Fit share | Vetos | Alertas |
 |---|---|---|---|---|---|---|

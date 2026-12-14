@@ -6,7 +6,7 @@ crise nos 3 anos seguintes, 1995–2021. Configuração: `config/v7.6.yaml`.
 
 ## Entram na nota
 
-| Dado | Fonte | Onde entra | Porquê |
+| Dado | Fonte | Onde entra | Por quê |
 |---|---|---|---|
 | Qualidade das estatísticas (SPI, 0–100) | Banco Mundial `IQ.SPI.OVRL`, 188 países | F1, no lugar do PEFA (que não tinha fonte aberta), como substituição; verde 80, vermelho 50 | Mede a capacidade do Estado de medir o que faz e diz quanto se pode confiar nos outros números. Andorra tem 45, a Dinamarca 95. |
 | Juros da dívida em % da receita, governo central | Banco Mundial `GC.XPN.INTP.RV.ZS` | C, como recurso quando o FMI não tem o dado ou o seu último dado tem 2+ anos a menos | Correlação de 0,93 com o dado do FMI onde há os dois; AUC de 0,70 para defaults. Ganham o dado Nauru, Samoa, Cingapura e Somália. |

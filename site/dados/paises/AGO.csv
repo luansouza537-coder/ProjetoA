@@ -28,7 +28,7 @@ AGO,Angola,informalidade,Emprego precário (por conta própria ou familiar),66.2
 AGO,Angola,neet,Jovens sem estudar nem trabalhar,24.903,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 AGO,Angola,informalidade_oit,Emprego informal (sem contrato nem proteção social),94.488,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 AGO,Angola,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-AGO,Angola,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+AGO,Angola,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 AGO,Angola,mortalidade_infantil,Mortalidade infantil,32.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 AGO,Angola,oop_saude,Saúde paga do próprio bolso,32.5467,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 AGO,Angola,matricula_superior,Acesso ao ensino superior,9.9549,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -46,7 +46,7 @@ AGO,Angola,produtividade,Crescimento da produtividade,-0.1396,2025,calculado pel
 AGO,Angola,pefa,Qualidade das estatísticas oficiais (Banco Mundial),58.1521,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 AGO,Angola,vacinacao,Crianças vacinadas contra o sarampo,53.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 AGO,Angola,medicos,Médicos,0.244,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-AGO,Angola,conclusao_primario,Crianças que acabam o ensino primário,47.8557,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+AGO,Angola,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,47.8557,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 AGO,Angola,cozinha_limpa,Casas que cozinham com gás ou eletricidade,56.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 AGO,Angola,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),26.7327,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 AGO,Angola,wgi_pv,Estabilidade política,28.6408,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -57,7 +57,7 @@ AGO,Angola,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,9
 AGO,Angola,participacao_feminina,Mulheres no mercado de trabalho,93.232,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 AGO,Angola,emp,Pressão sobre a moeda,0.0504,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 AGO,Angola,divida_curto_prazo,Dívida externa a pagar num ano,40.7818,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-AGO,Angola,protecao_social,Pessoas com alguma proteção social,8.7,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+AGO,Angola,protecao_social,Pessoas com alguma proteção social,8.7,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 AGO,Angola,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.365,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 AGO,Angola,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.27,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 AGO,Angola,esperanca_vida,Expectativa de vida,64.805,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -68,12 +68,12 @@ AGO,Angola,anos_escolaridade,Anos de escola esperados para uma criança,11.1674,
 AGO,Angola,spar,"Preparação para epidemias (OMS, 0 a 100)",49.5385,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 AGO,Angola,cpi,Percepção da corrupção (TI; 100 = muito limpo),32.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
 AGO,Angola,subnutricao,Pessoas subnutridas,17.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
-AGO,Angola,dep_cereais,Cereais importados,25.186,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+AGO,Angola,dep_cereais,Cereais importados,25.186,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 AGO,Angola,democracia,"Democracia (V-Dem, 0 a 100)",16.3,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 AGO,Angola,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",28.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 AGO,Angola,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",49.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 AGO,Angola,rsf,Liberdade de imprensa (RSF; 0 = mais livre),34.06,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-AGO,Angola,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),48.055,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+AGO,Angola,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),48.055,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 AGO,Angola,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",77.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 AGO,Angola,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 AGO,Angola,tfr,Filhos por mulher,5.048,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),

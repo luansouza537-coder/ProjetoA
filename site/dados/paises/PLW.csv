@@ -27,7 +27,7 @@ PLW,Palau,internet,Usuários de internet,83.9255,2024,medido,Banco Mundial WDI (
 PLW,Palau,pefa,Qualidade das estatísticas oficiais (Banco Mundial),60.9542,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 PLW,Palau,vacinacao,Crianças vacinadas contra o sarampo,96.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 PLW,Palau,medicos,Médicos,1.808,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-PLW,Palau,conclusao_primario,Crianças que acabam o ensino primário,100.4184,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+PLW,Palau,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,100.4184,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 PLW,Palau,cozinha_limpa,Casas que cozinham com gás ou eletricidade,96.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 PLW,Palau,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),81.6832,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 PLW,Palau,wgi_pv,Estabilidade política,92.7184,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -35,7 +35,7 @@ PLW,Palau,wgi_rq,Qualidade das regras para empresas,72.0588,2025,calculado pelo 
 PLW,Palau,wgi_cc,Controle da corrupção,67.4757,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 PLW,Palau,estado_direito,Estado de direito,85.9223,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 PLW,Palau,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.4589,2017,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-PLW,Palau,protecao_social,Pessoas com alguma proteção social,93.2,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+PLW,Palau,protecao_social,Pessoas com alguma proteção social,93.2,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 PLW,Palau,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.686,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 PLW,Palau,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.55,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 PLW,Palau,esperanca_vida,Expectativa de vida,69.383,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -49,10 +49,10 @@ PLW,Palau,tfr,Filhos por mulher,1.883,2024,projeção,Banco Mundial WDI (SP.DYN.
 PLW,Palau,dependencia_idosos,População com 65 ou mais anos,11.833,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 PLW,Palau,saldo_migratorio,Saldo migratório,-0.0906,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 PLW,Palau,democracia,"Democracia (V-Dem, 0 a 100)",36.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
-PLW,Palau,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",40.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+PLW,Palau,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",22.7,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 PLW,Palau,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.1,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
-PLW,Palau,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),37.155,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
-PLW,Palau,gini,Desigualdade de renda,0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+PLW,Palau,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),38.165,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+PLW,Palau,gini,Desigualdade de renda,0.329,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 PLW,Palau,pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 PLW,Palau,participacao_feminina,Mulheres no mercado de trabalho,78.8617,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 PLW,Palau,populacao,População (milhões de habitantes),0.0177,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),

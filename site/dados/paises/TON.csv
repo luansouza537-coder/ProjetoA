@@ -45,7 +45,7 @@ TON,Tonga,produtividade,Crescimento da produtividade,3.3054,2025,calculado pelo 
 TON,Tonga,pefa,Qualidade das estatísticas oficiais (Banco Mundial),63.2033,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 TON,Tonga,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 TON,Tonga,medicos,Médicos,1.014,2021,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-TON,Tonga,conclusao_primario,Crianças que acabam o ensino primário,108.0812,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+TON,Tonga,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,108.0812,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 TON,Tonga,cozinha_limpa,Casas que cozinham com gás ou eletricidade,91.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 TON,Tonga,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),75.2475,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 TON,Tonga,wgi_pv,Estabilidade política,93.6893,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -56,7 +56,7 @@ TON,Tonga,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.
 TON,Tonga,participacao_feminina,Mulheres no mercado de trabalho,71.8026,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 TON,Tonga,emp,Pressão sobre a moeda,0.1393,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 TON,Tonga,divida_curto_prazo,Dívida externa a pagar num ano,0.0,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-TON,Tonga,protecao_social,Pessoas com alguma proteção social,28.2,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+TON,Tonga,protecao_social,Pessoas com alguma proteção social,28.2,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 TON,Tonga,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.707,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 TON,Tonga,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.87,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 TON,Tonga,esperanca_vida,Expectativa de vida,73.07,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -71,7 +71,7 @@ TON,Tonga,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),69.6871,2021,
 TON,Tonga,tfr,Filhos por mulher,3.1,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 TON,Tonga,dependencia_idosos,População com 65 ou mais anos,6.8506,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 TON,Tonga,saldo_migratorio,Saldo migratório,-2.0724,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-TON,Tonga,democracia,"Democracia (V-Dem, 0 a 100)",29.1,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+TON,Tonga,democracia,"Democracia (V-Dem, 0 a 100)",10.2,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 TON,Tonga,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",58.6,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 TON,Tonga,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",68.8,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 TON,Tonga,populacao,População (milhões de habitantes),0.1037,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),

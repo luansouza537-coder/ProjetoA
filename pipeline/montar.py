@@ -347,7 +347,7 @@ def _descricao_fonte(spec: dict) -> tuple[str, str]:
         urls.append(f"https://ourworldindata.org/grapher/{s['codigo']}" if s["fonte"] == "owid"
                     else f"https://ilostat.ilo.org/data/" if s["fonte"] == "ilo"
                     else url_serie(s, (2000, dt.date.today().year)))
-    return "; ".join(partes), urls[0]
+    return "; ".join(dict.fromkeys(partes)), urls[0]      # sem repetir a mesma fonte (várias colunas do mesmo gráfico)
 
 
 def perfis_de(iso: str, fontes: dict) -> list[str]:
@@ -473,9 +473,14 @@ def imputar(metas: list[dict], entradas: list[dict], cfg: dict) -> None:
                 continue
             grupo.sort(key=lambda d: d[2])
             k = min(len(grupo) - 1, int(round(pct / 100 * (len(grupo) - 1))))
+            # Empates no score (escala saturada, ex.: pobreza acima do limiar vermelho vale sempre 0): o score é o
+            # mesmo, mas o valor mostrado seria o de um dador qualquer, às vezes o extremo do mundo. Usa-se a
+            # mediana dos valores empatados.
+            empatados = sorted(d[3] for d in grupo if d[2] == grupo[k][2])
+            valor = empatados[(len(empatados) - 1) // 2]
             antigo = ent["dados"].get(ind)
             ent["dados"][ind] = {
-                "valor": round(grupo[k][3], 4), "tipo": "triangulado", "ano": ent["ano_referencia"],
+                "valor": round(valor, 4), "tipo": "triangulado", "ano": ent["ano_referencia"],
                 "fonte": f"Imputação prudente: percentil {pct:g} de {len(grupo)} países ({onde})",
                 "nota": "Sem dado recente: valor estimado a partir de países parecidos" +
                         (f" (último dado próprio: {antigo['ano']})" if antigo and antigo.get("ano") else ""),

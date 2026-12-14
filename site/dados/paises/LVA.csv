@@ -42,7 +42,7 @@ LVA,Letônia,produtividade,Crescimento da produtividade,3.0495,2025,calculado pe
 LVA,Letônia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),88.0812,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 LVA,Letônia,vacinacao,Crianças vacinadas contra o sarampo,98.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 LVA,Letônia,medicos,Médicos,3.398,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-LVA,Letônia,conclusao_primario,Crianças que acabam o ensino primário,98.0545,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+LVA,Letônia,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,98.0545,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 LVA,Letônia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,92.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 LVA,Letônia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),87.1287,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 LVA,Letônia,wgi_pv,Estabilidade política,72.8155,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -53,7 +53,7 @@ LVA,Letônia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações
 LVA,Letônia,participacao_feminina,Mulheres no mercado de trabalho,82.6509,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 LVA,Letônia,emp,Pressão sobre a moeda,-0.601,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 LVA,Letônia,divida_familias,Dívida das famílias,19.3641,2024,medido,FMI Global Debt Database (HH_LS),
-LVA,Letônia,protecao_social,Pessoas com alguma proteção social,99.4,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+LVA,Letônia,protecao_social,Pessoas com alguma proteção social,99.4,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 LVA,Letônia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.805,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 LVA,Letônia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 LVA,Letônia,esperanca_vida,Expectativa de vida,76.4293,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -64,12 +64,12 @@ LVA,Letônia,anos_escolaridade,Anos de escola esperados para uma criança,15.955
 LVA,Letônia,spar,"Preparação para epidemias (OMS, 0 a 100)",66.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 LVA,Letônia,cpi,Percepção da corrupção (TI; 100 = muito limpo),59.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
 LVA,Letônia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
-LVA,Letônia,dep_cereais,Cereais importados,30.2782,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+LVA,Letônia,dep_cereais,Cereais importados,30.2782,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 LVA,Letônia,democracia,"Democracia (V-Dem, 0 a 100)",75.1,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 LVA,Letônia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",89.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 LVA,Letônia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",93.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 LVA,Letônia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),19.26,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-LVA,Letônia,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),76.8,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+LVA,Letônia,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),76.8,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 LVA,Letônia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",95.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 LVA,Letônia,regime,regime,3.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 LVA,Letônia,tfr,Filhos por mulher,1.24,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
@@ -81,7 +81,7 @@ LVA,Letônia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),17.647,2024,c
 LVA,Letônia,despesa_saude,Despesa total em saúde (% do PIB),7.2778,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 LVA,Letônia,despesa_educacao,Despesa pública em educação (% do PIB),4.3197,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 LVA,Letônia,despesa_militar,Despesa militar (% do PIB),3.6077,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-LVA,Letônia,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.8236,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+LVA,Letônia,investigacao,Investimento em pesquisa e desenvolvimento (% do PIB),0.8236,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
 LVA,Letônia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),12.95,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 LVA,Letônia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),25.7543,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 LVA,Letônia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),31.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

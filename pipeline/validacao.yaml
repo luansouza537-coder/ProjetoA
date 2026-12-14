@@ -39,9 +39,10 @@ limites:
   tfr: [0.6, 8]
   dependencia_idosos: [0, 45]
   saldo_migratorio: [-5, 5]
+  imprensa: [0, 100]
 
 # Quebra de série: o valor usado difere muito da mediana dos 5 anos anteriores
-# (rácio acima de `racio` ou abaixo de 1/`racio`, e diferença absoluta acima de `minimo`).
+# (razão acima de `racio` ou abaixo de 1/`racio`, e diferença absoluta acima de `minimo`).
 quebras:
   racio: 2.5
   minimo: 3
@@ -50,11 +51,12 @@ quebras:
                 internet, movel, agua, saneamento, eletricidade, protecao_social, divida_familias, oop_saude,
                 mortalidade_infantil, dependencia_idosos, tfr, esperanca_vida, homicidios, subnutricao, pib_pc_ppp,
                 servico_divida, combustiveis_exportacoes, participacao_feminina, dep_cereais, anos_escolaridade,
-                spar, cpi, democracia, direitos_fh, expressao, idh_d, pobreza_monetaria, desemprego]
-  # divida_curto_prazo fica de fora: é um rácio sobre as reservas, que variam muito de um ano para o outro
+                spar, cpi, democracia, direitos_fh, expressao, idh_d, pobreza_monetaria, desemprego, imprensa]
+  # divida_curto_prazo fica de fora: é uma razão sobre as reservas, que variam muito de um ano para o outro
 
 # Fontes diferentes que medem o mesmo: diferença máxima em percentis entre os países.
 cruzamentos:
   - {a: wgi_cc, b: cpi, max_percentis: 35, nome: "Corrupção: WGI vs Transparency International"}
   - {a: democracia, b: direitos_fh, max_percentis: 45, nome: "Democracia: V-Dem vs Freedom House"}
   - {a: wgi_va, b: direitos_fh, max_percentis: 40, nome: "Voz e responsabilização (WGI) vs Freedom House"}
+  - {a: imprensa, b: direitos_fh, max_percentis: 45, nome: "Imprensa (V-Dem) vs Freedom House"}

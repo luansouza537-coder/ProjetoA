@@ -17,7 +17,7 @@ Classificação indeterminada (fit share 14% < 20%; cobertura mínima falhada (b
 | D Setor Externo | 16,0% | — | ×1,00 — série de 5 anos em 0/11 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | E Trabalho e Social | 16,0% | 99,9 | ×1,00 — série de 5 anos em 2/26 indicadores — ×1,00 declarado | 83,1 | 33% ⚠ Parcial | `█████████████████░░░` |
 | F1 Capacidade Estatal | 7,0% | 97,3 | ×1,00 — série de 5 anos em 4/12 indicadores — ×1,00 declarado | 67,4 | 18% ⚠ Parcial | `█████████████░░░░░░░` |
-| F2 Governação e Estado de direito | 7,0% | — | ×1,00 — série de 5 anos em 0/5 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
+| F2 Governança e Estado de direito | 7,0% | — | ×1,00 — série de 5 anos em 0/5 indicadores — ×1,00 declarado | — | 0% ⚠ Parcial | `` |
 | G Demografia e Migração | 10,0% | 58,8 | ×1,00 — só 1 variação(ões) válida(s) (< 3) — ×1,00 declarado | 58,8 | 85% | `████████████░░░░░░░░` |
 | H Liberdades e direitos | 12,0% | 88,3 | ×1,00 — série de 5 anos em 0/7 indicadores — ×1,00 declarado | 88,3 | 90% | `██████████████████░░` |
 
@@ -75,7 +75,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Dívida pública (% PIB) | — | — | Excluído | — | 20% | Sem dados |
 | Risco de debt distress (DSA BM–FMI) | — | — | Não aplicável | — | 10% | Não aplicável pelo perfil |
 | Regras fiscais e conselhos | — | — | Excluído | — | 5% | Sem dados |
-| Proteção social — população coberta por pelo menos uma prestação (%) | — | — | Excluído | — | 10% | Sem dados |
+| Proteção social — população coberta por pelo menos um benefício (%) | — | — | Excluído | — | 10% | Sem dados |
 
 ### D. Setor Externo
 
@@ -100,9 +100,9 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
 | Desemprego + Informalidade + NEET › NEET (%) | 10,09 | 2025 | Triangulado | 99,4 | 20% × 20% | Imputação prudente: percentil 25 de 31 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
-| Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 2,22 | 2025 | Triangulado | 100,0 | 20% × 40% | Imputação prudente: percentil 25 de 32 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
-| Gini + Pobreza + IDH-D › Gini (0–1) | 0,34 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 29 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
-| Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,40 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 29 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 4,17 | 2025 | Triangulado | 100,0 | 20% × 40% | Imputação prudente: percentil 25 de 32 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Gini + Pobreza + IDH-D › Gini (0–1) | 0,31 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 29 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,30 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 29 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | — | — | Excluído | — | 15% × 25% | Sem dados |
@@ -114,7 +114,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Educação › Matrícula no ensino superior (%) | — | — | Excluído | — | 10% × 30% | Sem dados |
 | Educação › LAYS (anos; provisório) | — | — | Excluído | — | 10% × 20% | Sem dados |
 | Educação › Anos esperados de escolaridade | — | — | Excluído | — | 10% × 30% | Sem dados |
-| Educação › Conclusão do ensino primário (% da idade; taxa bruta) | 95,41 | 2024 | Observado | 100,0 | 10% × 20% | UNESCO via Banco Mundial (SE.PRM.CMPT.ZS); Taxa bruta de conclusão do ensino primário (pode passar de 100%) |
+| Educação › Conclusão dos anos iniciais do ensino fundamental (% da idade; taxa bruta) | 95,41 | 2024 | Observado | 100,0 | 10% × 20% | UNESCO via Banco Mundial (SE.PRM.CMPT.ZS); Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%) |
 | Salário Médio + Mínimo (PPP mensal) › Salário médio PPP mensal (provisório) | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Salário Médio + Mínimo (PPP mensal) › Salário mínimo PPP mensal | — | — | Excluído | — | 10% × 50% | Sem dados |
 | Preparação para emergências de saúde (OMS SPAR, 0–100) | — | — | Excluído | — | 5% | Sem dados |
@@ -123,7 +123,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | — | — | Excluído | — | 5% | Sem dados |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |
 | Igualdade de gênero › SIGI (gênero) | — | — | Excluído | — | 5% × 35% | Sem dados |
-| Igualdade de gênero › Participação feminina no trabalho (% da masculina) | 84,44 | 2025 | Triangulado | 100,0 | 5% × 35% | Imputação prudente: percentil 25 de 32 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Igualdade de gênero › Participação feminina no trabalho (% da masculina) | 85,23 | 2025 | Triangulado | 100,0 | 5% × 35% | Imputação prudente: percentil 25 de 32 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Igualdade de gênero › Igualdade de mulheres e homens na lei (0–100) | — | — | Excluído | — | 5% × 30% | Sem dados |
 
 ### F1. Capacidade Estatal
@@ -143,14 +143,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Homicídios (por 100 mil habitantes) | 3,20 | 2010 | Excluído | — | 10% | Fora da janela de idade (15 anos > 5) |
 | Refugiados que fugiram do país (% da população) | 0,00 | 2002 | Excluído | — | 5% | Fora da janela de idade (23 anos > 3) |
 
-### F2. Governação e Estado de direito
+### F2. Governança e Estado de direito
 
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
-| Governação (3 dimensões WGI) › WGI Political Stability (percentil) | — | — | Excluído | — | 60% × 34% | Sem dados |
-| Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | — | — | Excluído | — | 60% × 33% | Sem dados |
-| Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | — | — | Excluído | — | 60% × 17% | Sem dados |
-| Governação (3 dimensões WGI) › Índice de Percepção da Corrupção (TI, 0–100) | — | — | Excluído | — | 60% × 16% | Sem dados |
+| Governança (3 dimensões WGI) › WGI Political Stability (percentil) | — | — | Excluído | — | 60% × 34% | Sem dados |
+| Governança (3 dimensões WGI) › WGI Regulatory Quality (percentil) | — | — | Excluído | — | 60% × 33% | Sem dados |
+| Governança (3 dimensões WGI) › WGI Control of Corruption (percentil) | — | — | Excluído | — | 60% × 17% | Sem dados |
+| Governança (3 dimensões WGI) › Índice de Percepção da Corrupção (TI, 0–100) | — | — | Excluído | — | 60% × 16% | Sem dados |
 | WGI Rule of Law (percentil) | — | — | Excluído | — | 40% | Sem dados |
 
 ### G. Demografia e Migração
@@ -168,10 +168,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 |---|---|---|---|---|---|---|
 | GRI — Government Restrictions Index (0–10) | — | — | Excluído | — | 10% | Sem dados |
 | Democracia liberal (V-Dem × 100) | 64,20 | 2025 | Triangulado | 85,5 | 25% | Imputação prudente: percentil 25 de 31 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
-| Direitos políticos e liberdades civis (Freedom House, 0–100) | 95,00 | 2025 | Triangulado | 100,0 | 20% | Imputação prudente: percentil 25 de 35 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Direitos políticos e liberdades civis (Freedom House, 0–100) | 94,00 | 2025 | Triangulado | 100,0 | 20% | Imputação prudente: percentil 25 de 35 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 81,00 | 2025 | Triangulado | 88,6 | 15% | Imputação prudente: percentil 25 de 31 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | WGI Voice & Accountability (percentil) | 78,71 | 2025 | Triangulado | 85,9 | 10% | Imputação prudente: percentil 25 de 36 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
-| Empoderamento político das mulheres (V-Dem × 100) | 85,60 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 31 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
+| Empoderamento político das mulheres (V-Dem × 100) | 92,60 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 31 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de imprensa (V-Dem, 0–100) | 65,92 | 2025 | Triangulado | 61,9 | 10% | Imputação prudente: percentil 25 de 33 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 
 ## Parecer (Passo 7)

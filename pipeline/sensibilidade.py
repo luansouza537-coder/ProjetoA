@@ -17,7 +17,7 @@ import random
 
 GRUPOS = {"eco": ["A", "B", "C", "D"], "soc": ["E", "F1", "G"], "inst": ["F2", "H"]}
 GRUPOS_TXT = {"eco": "economia e finanças (áreas 1–4)", "soc": "condições de vida, Estado e população (5, 6 e 8)",
-              "inst": "governação e liberdades (7 e 9)"}
+              "inst": "governança e liberdades (7 e 9)"}
 ESQUEMAS = {
     "atuais": ("Pesos do método", None),
     "iguais": ("Pesos iguais", "iguais"),
@@ -200,7 +200,7 @@ def pagina(cfg: dict, res: dict, nomes: dict, painel_dir: pathlib.Path, pagina_f
 <p class="migalhas"><a href="validacao.html">← O método é confiável?</a></p>
 <p class="rotulo">Método v{cfg['versao']}</p>
 <h1>E se os pesos fossem outros?</h1>
-<p>Os pesos das áreas são uma escolha. Para ver quanto pesam no resultado, recalculámos tudo com quatro esquemas
+<p>Os pesos das áreas são uma escolha. Para ver quanto pesam no resultado, recalculamos tudo com quatro esquemas
 alternativos. Os grupos de áreas são três: {grupos_txt}. A coluna “grupos” dá o peso de cada um, por esta ordem.</p>
 <h2>O ranking de 2025 muda muito?</h2>
 <p>Correlação de ordem: 1 quer dizer que a ordem dos países é igual à dos pesos do método.</p>
@@ -209,7 +209,7 @@ alternativos. Os grupos de áreas são três: {grupos_txt}. A coluna “grupos�
 <tbody>{"".join(linhas_2025)}</tbody></table></div>
 <ul>{"".join(movimentos)}</ul>
 {bt_html}
-<h2>Porquê estes pesos</h2>
+<h2>Por que estes pesos</h2>
 {"<p>Face aos pesos do método, no backtest:</p><ul>" + "".join(frases) + "</ul>" if frases else ""}
 <p>Os pesos do método ficam a meio: a maior parte para a economia e as finanças (que antecipam as crises), e
 uma parte importante para as condições de vida e as instituições, porque um país não é sólido só por ter as contas

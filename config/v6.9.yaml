@@ -6,12 +6,12 @@ herda: v6.8.yaml
 versao: "6.9"
 ignorar_dados: [emp, protecao_social, idh_d, ituc, spar, dep_cereais, pobreza_multidim, pefa]     # acrescentados na v7.0, v7.3 e v7.6
 
-# 1. Dois tetos: governação muito fraca (F2) e liberdades quase inexistentes (H) limitam a classe a Moderado.
+# 1. Dois tetos: governança muito fraca (F2) e liberdades quase inexistentes (H) limitam a classe a Moderado.
 #    Um país pode ser rico e bem gerido, mas sem liberdades básicas não chega a “Forte”.
 #    O limiar do F2 desce de 25 para 15 porque a escala ficou mais exigente (ponto 5): 15 corresponde,
-#    como antes, a governação abaixo do percentil ~38 do mundo.
+#    como antes, a governança abaixo do percentil ~38 do mundo.
 teto_instituicoes:
-  - {ativo: true, bloco: F2, limiar: 15, teto: Moderado, motivo: "governação"}
+  - {ativo: true, bloco: F2, limiar: 15, teto: Moderado, motivo: "governança"}
   - {ativo: true, bloco: H, limiar: 25, teto: Moderado, motivo: "liberdades"}
 
 # 2. Imputação prudente: sem dado recente, usa-se o pior quartil dos países parecidos (mesma região e
@@ -52,10 +52,10 @@ blocos:
           # 5. Percentis: 100 só a partir do percentil 85 (antes bastava o 60 e o topo ficava todo empatado).
           wgi_ge: {escala: {tipo: banda, verde: 85, vermelho: 30, mid: null}}
   F2:
-    nome: Governação e Estado de direito
+    nome: Governança e Estado de direito
     indicadores:
       governanca:
-        nome: Governação (3 dimensões WGI)
+        nome: Governança (3 dimensões WGI)
         peso: 60
         sub:
           wgi_va: null

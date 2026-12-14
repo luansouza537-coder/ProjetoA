@@ -45,7 +45,7 @@ NPL,Nepal,produtividade,Crescimento da produtividade,4.1408,2025,calculado pelo 
 NPL,Nepal,pefa,Qualidade das estatísticas oficiais (Banco Mundial),60.3679,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 NPL,Nepal,vacinacao,Crianças vacinadas contra o sarampo,97.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 NPL,Nepal,medicos,Médicos,1.011,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-NPL,Nepal,conclusao_primario,Crianças que acabam o ensino primário,109.4352,2025,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+NPL,Nepal,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,109.4352,2025,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 NPL,Nepal,cozinha_limpa,Casas que cozinham com gás ou eletricidade,45.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 NPL,Nepal,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),46.0396,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 NPL,Nepal,wgi_pv,Estabilidade política,28.1553,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -57,7 +57,7 @@ NPL,Nepal,participacao_feminina,Mulheres no mercado de trabalho,51.9319,2025,med
 NPL,Nepal,emp,Pressão sobre a moeda,-1.1047,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 NPL,Nepal,divida_familias,Dívida das famílias,32.5446,2024,medido,FMI Global Debt Database (HH_LS),
 NPL,Nepal,divida_curto_prazo,Dívida externa a pagar num ano,2.6686,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-NPL,Nepal,protecao_social,Pessoas com alguma proteção social,21.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+NPL,Nepal,protecao_social,Pessoas com alguma proteção social,21.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 NPL,Nepal,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.45,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 NPL,Nepal,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),4.3,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 NPL,Nepal,esperanca_vida,Expectativa de vida,70.636,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -68,12 +68,12 @@ NPL,Nepal,anos_escolaridade,Anos de escola esperados para uma criança,13.5732,2
 NPL,Nepal,spar,"Preparação para epidemias (OMS, 0 a 100)",46.4615,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 NPL,Nepal,cpi,Percepção da corrupção (TI; 100 = muito limpo),34.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
 NPL,Nepal,subnutricao,Pessoas subnutridas,5.2,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
-NPL,Nepal,dep_cereais,Cereais importados,9.8014,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+NPL,Nepal,dep_cereais,Cereais importados,9.8014,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 NPL,Nepal,democracia,"Democracia (V-Dem, 0 a 100)",50.5,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 NPL,Nepal,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",59.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 NPL,Nepal,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",81.3,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 NPL,Nepal,rsf,Liberdade de imprensa (RSF; 0 = mais livre),34.62,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-NPL,Nepal,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),69.79,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+NPL,Nepal,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),69.79,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 NPL,Nepal,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",79.2,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 NPL,Nepal,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 NPL,Nepal,tfr,Filhos por mulher,1.961,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),

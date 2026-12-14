@@ -37,7 +37,7 @@ BHR,Bahrein,produtividade,Crescimento da produtividade,2.5753,2025,calculado pel
 BHR,Bahrein,pefa,Qualidade das estatísticas oficiais (Banco Mundial),51.9612,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 BHR,Bahrein,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 BHR,Bahrein,medicos,Médicos,0.741,2020,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-BHR,Bahrein,conclusao_primario,Crianças que acabam o ensino primário,94.1088,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+BHR,Bahrein,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,94.1088,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 BHR,Bahrein,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 BHR,Bahrein,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),11.8812,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 BHR,Bahrein,wgi_pv,Estabilidade política,33.0097,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -47,7 +47,7 @@ BHR,Bahrein,estado_direito,Estado de direito,56.3107,2025,calculado pelo método
 BHR,Bahrein,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,29.8192,2020,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),"Valores de 2021–2024 anulados na revisão de dados: ≈0% desde 2021 contra 45–53% antes, num país exportador de petróleo: falha de registro da fonte"
 BHR,Bahrein,participacao_feminina,Mulheres no mercado de trabalho,49.2529,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 BHR,Bahrein,emp,Pressão sobre a moeda,1.1095,2020,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
-BHR,Bahrein,protecao_social,Pessoas com alguma proteção social,86.4,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+BHR,Bahrein,protecao_social,Pessoas com alguma proteção social,86.4,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 BHR,Bahrein,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),4.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 BHR,Bahrein,esperanca_vida,Expectativa de vida,81.423,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 BHR,Bahrein,homicidios,Homicídios,0.1956,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
@@ -60,14 +60,14 @@ BHR,Bahrein,democracia,"Democracia (V-Dem, 0 a 100)",6.2,2025,medido,V-Dem via O
 BHR,Bahrein,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",12.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 BHR,Bahrein,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",17.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 BHR,Bahrein,rsf,Liberdade de imprensa (RSF; 0 = mais livre),61.1,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-BHR,Bahrein,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),29.45,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+BHR,Bahrein,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),29.45,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 BHR,Bahrein,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",56.8,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 BHR,Bahrein,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 BHR,Bahrein,tfr,Filhos por mulher,1.805,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 BHR,Bahrein,dependencia_idosos,População com 65 ou mais anos,4.016,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 BHR,Bahrein,saldo_migratorio,Saldo migratório,1.1327,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-BHR,Bahrein,gini,Desigualdade de renda,0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos
-BHR,Bahrein,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos
+BHR,Bahrein,gini,Desigualdade de renda,0.315,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos
+BHR,Bahrein,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos
 BHR,Bahrein,neet,Jovens sem estudar nem trabalhar,16.39,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 BHR,Bahrein,populacao,População (milhões de habitantes),1.6004,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 BHR,Bahrein,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),48.9657,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
@@ -75,7 +75,7 @@ BHR,Bahrein,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),2.8232,2020,co
 BHR,Bahrein,despesa_saude,Despesa total em saúde (% do PIB),3.9956,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 BHR,Bahrein,despesa_educacao,Despesa pública em educação (% do PIB),1.8878,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 BHR,Bahrein,despesa_militar,Despesa militar (% do PIB),3.1055,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-BHR,Bahrein,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.1933,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+BHR,Bahrein,investigacao,Investimento em pesquisa e desenvolvimento (% do PIB),0.1933,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
 BHR,Bahrein,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),5.416,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 BHR,Bahrein,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),16.9916,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 BHR,Bahrein,mulheres_parlamento,Mulheres no parlamento (% dos lugares),20.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

@@ -12,6 +12,7 @@
 """
 from __future__ import annotations
 
+from pipeline import arredondar_nota
 import argparse
 import csv
 import pathlib
@@ -69,7 +70,7 @@ def _linha_resumo(meta, entrada, r, cfg):
     return {
         "iso3": meta["iso3"], "pais": meta["nome"], "regiao": meta["regiao"],
         "perfis": "+".join(entrada["perfis"]), "rendimento": entrada["grupo_rendimento"],
-        "score": None if r["score"] is None else round(r["score"], 1),
+        "score": arredondar_nota(r["score"]),
         "classe_provisoria": prov, "classe_final": final,
         "fit_share": round(r["fit_share"], 0),
         "vetos_macro": "; ".join(v["nome"] for v in r["vetos"] if v["estado"] == "acionado" and v["categoria"] == "macro"),
@@ -95,7 +96,7 @@ def _ranking_md(linhas, ano, cfg):
            "(BoC–BoE) vêm da base de eventos (`python -m pipeline eventos`); correções manuais em `dados/eventos.yaml`.",
            "- O default usa o estado de 2024 (última edição BoC–BoE); com veto existencial e Estado por declarar "
            "são mostradas as duas saídas (funcional / não funcional).",
-           "- Perfis, acesso a mercado e dívida em moeda estrangeira são atribuídos automaticamente e devem ser revistos.",
+           "- Perfis, acesso a mercado e dívida em moeda estrangeira são atribuídos automaticamente e devem ser revisados.",
            "",
            "| # | País | Score | Classe | Fit share | Vetos | Alertas |",
            "|---|---|---|---|---|---|---|"]
@@ -117,7 +118,7 @@ def _ranking_md(linhas, ano, cfg):
 
 
 def carregar_correcoes(raiz: pathlib.Path = RAIZ) -> list[dict]:
-    """Correções manuais aos dados das fontes (dados/correcoes.yaml), revistas pelo analista."""
+    """Correções manuais aos dados das fontes (dados/correcoes.yaml), revisadas pelo analista."""
     f = raiz / "dados" / "correcoes.yaml"
     return (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("correcoes") or [] if f.exists() else []
 
@@ -252,7 +253,7 @@ def validar(ano: int) -> int:
     destino = RAIZ / "resultados" / str(ano) / "validacao.md"
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(md, encoding="utf-8")
-    print(f"Validação em {destino}: {novas} anomalia(s) por rever")
+    print(f"Validação em {destino}: {novas} anomalia(s) a revisar")
     return 1 if novas else 0
 
 
@@ -322,7 +323,7 @@ def main(argv=None):
     k = sub.add_parser("cobertura", help="relatório de cobertura dos dados (depois de `correr`)")
     k.add_argument("--ano", type=int, required=True)
     k.add_argument("--config", default=str(RAIZ / "config" / CONFIG_PADRAO))
-    v = sub.add_parser("validar", help="validação automática dos dados (falha se houver anomalias por rever)")
+    v = sub.add_parser("validar", help="validação automática dos dados (falha se houver anomalias a revisar)")
     v.add_argument("--ano", type=int, required=True)
     w = sub.add_parser("site", help="gerar o site estático (pasta site/)")
     w.add_argument("--ano", type=int, help="ano dos resultados (por padrão o mais recente)")

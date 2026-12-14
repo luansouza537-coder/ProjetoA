@@ -43,7 +43,7 @@ jobs:
           name: validacao
           path: resultados/*/validacao.md
       - name: Aviso no GitHub (issue)
-        # Abre uma issue com as anomalias por rever (ou comenta a que já estiver aberta), para não ser preciso
+        # Abre uma issue com as anomalias a revisar (ou comenta a que já estiver aberta), para não ser preciso
         # ir ao aba Actions descobrir por que o site não foi atualizado.
         if: failure() && steps.validar.outcome == 'failure'
         env:
@@ -51,7 +51,7 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           ano=$ANO
-          titulo="Validação dos dados: anomalias por rever ($ano)"
+          titulo="Validação dos dados: anomalias a revisar ($ano)"
           {
             echo "A atualização de $(date +%Y-%m-%d) parou porque a validação encontrou anomalias novas."
             echo "O site não foi atualizado. Execução: $RUN_URL"

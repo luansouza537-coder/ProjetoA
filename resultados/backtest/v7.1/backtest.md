@@ -4,7 +4,7 @@ Para cada país e ano *t* calcula-se o score só com dados até *t* e verifica-s
 
 Amostra: 3194 observações país-ano · 193 países.
 
-> **Limites.** As séries são as revistas de hoje, não as que se conheciam na altura, e alguns dados de *t* só saem em *t*+1: o resultado é um pouco otimista. As crises bancárias só existem até 2017 e os defaults até 2024; cada tipo é avaliado só nos anos em que a janela cabe na cobertura. Os anos seguidos do mesmo país não são independentes, por isso os intervalos de confiança são aproximados (estreitos demais).
+> **Limites.** As séries são as revisadas de hoje, não as que se conheciam na época, e alguns dados de *t* só saem em *t*+1: o resultado é um pouco otimista. As crises bancárias só existem até 2017 e os defaults até 2024; cada tipo é avaliado só nos anos em que a janela cabe na cobertura. Os anos seguidos do mesmo país não são independentes, por isso os intervalos de confiança são aproximados (estreitos demais).
 
 ## 1. O score separa os países com crise dos outros?
 
@@ -27,7 +27,7 @@ AUC = probabilidade de um país-ano sem crise ter score mais alto do que um com 
 
 ## 2. Taxa de crise por classe
 
-Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos seguintes.
+Porcentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos seguintes.
 
 | Classe | Default soberano | Crise cambial | Default ou cambial | Crise bancária |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ AUC de cada bloco sozinho (só país-anos com o bloco calculado). Um bloco perto
 | H | 0,61 | 0,67 | 0,65 | 0,20 |
 | Fit share | 0,47 | 0,42 | 0,45 | 0,48 |
 
-## 4. Por grupo de rendimento (default ou cambial)
+## 4. Por grupo de renda (default ou cambial)
 
 | Grupo | Obs. | Com crise | AUC |
 |---|---|---|---|

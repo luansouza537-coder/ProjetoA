@@ -8,7 +8,7 @@ no caso do default, já está em default em t.
 Mede-se o score SEM os vetos existenciais (o veto de default usaria o próprio evento) e a classe
 após os vetos macro (“classe provisória”).
 
-Limites: as séries são as revistas de hoje (não as conhecidas na altura) e há dados de t que só
+Limites: as séries são as revisadas de hoje (não as conhecidas na época) e há dados de t que só
 são publicados em t+1; o resultado é por isso um pouco otimista.
 """
 from __future__ import annotations
@@ -121,7 +121,7 @@ def relatorio(linhas, anos, cfg, horizonte=3) -> str:
            "desse tipo se teve um início do mesmo tipo em *t*−2 … *t*, ou se já está em default). "
            "Mede-se o score sem os vetos existenciais e a classe após os vetos macro.", "",
            f"Amostra: {len(linhas)} observações país-ano · {len({l['iso3'] for l in linhas})} países.", "",
-           "> **Limites.** As séries são as revistas de hoje, não as que se conheciam na altura, e alguns dados de *t* "
+           "> **Limites.** As séries são as revistas de hoje, não as que se conheciam na época, e alguns dados de *t* "
            "só saem em *t*+1: o resultado é um pouco otimista. As crises bancárias só existem até 2017 e os defaults "
            "até 2024; cada tipo é avaliado só nos anos em que a janela cabe na cobertura. Os anos seguidos do mesmo "
            "país não são independentes, por isso os intervalos de confiança são aproximados (estreitos demais).", ""]

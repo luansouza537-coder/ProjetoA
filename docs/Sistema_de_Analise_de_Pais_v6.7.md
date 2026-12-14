@@ -66,7 +66,7 @@ Um derivado por método herda o pior tipo das suas entradas (ex.: juros reais co
 | Classe | Janela | Exemplos |
 |---|---|---|
 | Macro anual/mensal | 2 anos | PIB, inflação, reservas, dívida, desemprego |
-| Índice anual com desfasamento | 3 anos | WGI, GRI, SPAR, IDH-D, RSF, ITUC, mortalidade infantil |
+| Índice anual com defasagem | 3 anos | WGI, GRI, SPAR, IDH-D, RSF, ITUC, mortalidade infantil |
 | Pesquisa | 5 anos | Gini, informalidade, pobreza, NEET, OOP, LAYS, casamento infantil |
 | Avaliação periódica | 6 anos, marcada “antigo” acima de 3 | PEFA, SIGI, EGDI, emigração de qualificados (DIOC), execução do investimento |
 
@@ -352,7 +352,7 @@ Geografia, Segurança, Política, Opinião Pública, Pesquisas Domiciliares, His
 
 ## 8. Limitações
 
-| Limitação | Porquê / mitigação |
+| Limitação | Por quê / mitigação |
 |---|---|
 | Dados em tempo real | Sem busca, uso o que conheço e declaro a data de referência. O motor ainda não baixa dados (exige acesso de rede às APIs do Banco Mundial e do FMI) |
 | Backtest | Exige dados históricos; o protocolo está na Seção 9.6 |

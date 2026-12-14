@@ -16,13 +16,13 @@ Faltava também medir a dependência do petróleo. A configuração está em `co
    políticos e liberdades civis (Freedom House), liberdade de expressão (V-Dem), voz e responsabilização (WGI),
    liberdade de imprensa (RSF), poder político das mulheres (V-Dem) e o GRI de religião, que continua sem fonte. Os
    7 pontos de peso que H ganha saem de A (10 → 9), C (15 → 13), D (18 → 16) e E (18 → 16).
-2. **F2 passa a “Governação e Estado de direito”.** Fica com as dimensões WGI de estabilidade política, qualidade
+2. **F2 passa a “Governança e Estado de direito”.** Fica com as dimensões WGI de estabilidade política, qualidade
    regulatória e controle da corrupção (60%) e com o Estado de direito (40%). Voz e responsabilização, democracia e
    imprensa passam para o bloco H.
 3. **Dois tetos de classe** (`teto_instituicoes` aceita agora uma lista de regras). Com cobertura suficiente:
    - H abaixo de 25 → no máximo Moderado (regimes sem eleições livres nem imprensa livre);
    - F2 abaixo de 15 → no máximo Moderado. O limiar desce de 25 para 15 porque a escala ficou mais exigente
-     (regra 5); 15 corresponde, como antes, a governação abaixo do percentil ~38.
+     (regra 5); 15 corresponde, como antes, a governança abaixo do percentil ~38.
 4. **Imputação prudente** (`imputacao`). Quando falta um dado recente de democracia, liberdades, desigualdade,
    pobreza, NEET, emprego precário ou participação feminina, é usado o valor do dador no **percentil 25 do score**.
    - Os dadores são os países da mesma região e grupo de renda (pelo menos 3). Se não houver 3, usam-se os

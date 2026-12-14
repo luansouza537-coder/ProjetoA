@@ -37,12 +37,12 @@ estava em default, como Moçambique.
 
 - **Regra:** crédito privado mais de 10 p.p. do PIB acima da tendência (credit gap). É o limiar do BIS para ativar a reserva contracíclica dos bancos.
 - **É só um alerta:** não muda a classe e aparece no site em “A acompanhar”.
-- **Porquê:** a nota não antecipa crises bancárias (AUC 0,24), porque as crises de 2008 foram em países ricos e bem classificados. O alerta cobre essa lacuna.
+- **Por quê:** a nota não antecipa crises bancárias (AUC 0,24), porque as crises de 2008 foram em países ricos e bem classificados. O alerta cobre essa lacuna.
 - **Motor:** os vetos genéricos (`indicador` + `limiar`) passam a ler a entrada do país quando o indicador não está na nota. O credit gap saiu da nota na v7.0.
 
 ## Efeito no ranking de 2025
 
-| País | v7.1 | v7.2 | Porquê |
+| País | v7.1 | v7.2 | Por quê |
 |---|---|---|---|
 | Benin | Frágil (40,4) | Intermédio (42,1) | limiar da UEMOA: sai o veto de dívida |
 | Costa do Marfim | Frágil (49,5) | Intermédio (51,6) | limiar da UEMOA: sai o veto de dívida |

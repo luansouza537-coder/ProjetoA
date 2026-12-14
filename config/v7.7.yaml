@@ -22,7 +22,7 @@ blocos:
           matricula_superior: {peso: 30}
           lays: {peso: 20}
           anos_escolaridade: {peso: 30}
-          conclusao_primario: {nome: "Conclusão do ensino primário (% da idade; taxa bruta)", peso: 20, escala: {tipo: banda, verde: 95, vermelho: 70}, janela: inquerito}
+          conclusao_primario: {nome: "Conclusão dos anos iniciais do ensino fundamental (% da idade; taxa bruta)", peso: 20, escala: {tipo: banda, verde: 95, vermelho: 70}, janela: inquerito}
   F1:
     indicadores:
       infraestrutura:

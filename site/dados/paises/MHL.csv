@@ -31,14 +31,14 @@ MHL,Ilhas Marshall,internet,Usuários de internet,65.9158,2024,medido,Banco Mund
 MHL,Ilhas Marshall,pefa,Qualidade das estatísticas oficiais (Banco Mundial),43.5404,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 MHL,Ilhas Marshall,vacinacao,Crianças vacinadas contra o sarampo,88.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 MHL,Ilhas Marshall,medicos,Médicos,0.467,2012,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-MHL,Ilhas Marshall,conclusao_primario,Crianças que acabam o ensino primário,98.4799,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+MHL,Ilhas Marshall,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,98.4799,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 MHL,Ilhas Marshall,cozinha_limpa,Casas que cozinham com gás ou eletricidade,80.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 MHL,Ilhas Marshall,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),80.198,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 MHL,Ilhas Marshall,wgi_pv,Estabilidade política,98.5437,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 MHL,Ilhas Marshall,wgi_rq,Qualidade das regras para empresas,24.0196,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
 MHL,Ilhas Marshall,wgi_cc,Controle da corrupção,64.5631,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 MHL,Ilhas Marshall,estado_direito,Estado de direito,81.5534,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-MHL,Ilhas Marshall,protecao_social,Pessoas com alguma proteção social,25.2,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+MHL,Ilhas Marshall,protecao_social,Pessoas com alguma proteção social,25.2,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 MHL,Ilhas Marshall,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.617,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 MHL,Ilhas Marshall,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.55,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 MHL,Ilhas Marshall,esperanca_vida,Expectativa de vida,67.075,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -50,7 +50,7 @@ MHL,Ilhas Marshall,direitos_fh,"Direitos políticos e liberdades civis (Freedom 
 MHL,Ilhas Marshall,tfr,Filhos por mulher,2.864,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 MHL,Ilhas Marshall,dependencia_idosos,População com 65 ou mais anos,4.8757,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 MHL,Ilhas Marshall,saldo_migratorio,Saldo migratório,-4.68,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-MHL,Ilhas Marshall,democracia,"Democracia (V-Dem, 0 a 100)",29.1,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+MHL,Ilhas Marshall,democracia,"Democracia (V-Dem, 0 a 100)",10.2,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 MHL,Ilhas Marshall,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",58.6,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 MHL,Ilhas Marshall,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",68.8,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 MHL,Ilhas Marshall,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),49.915,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos

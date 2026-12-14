@@ -1,6 +1,6 @@
 """Risco de crise bancária: um indicador à parte, fora da nota.
 
-Porquê à parte: no backtest a nota antecipa defaults e crises cambiais (AUC 0,75), mas não as bancárias.
+Por que à parte: no backtest a nota antecipa defaults e crises cambiais (AUC 0,75), mas não as bancárias.
 As crises bancárias acontecem sobretudo em países ricos com crédito crescendo rápido (2007–2008), que têm notas
 altas. Este índice usa só os sinais que antecipam crises bancárias:
 

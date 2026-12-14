@@ -53,7 +53,7 @@ AUS,Austrália,combustiveis_exportacoes,Peso do petróleo e gás nas exportaçõ
 AUS,Austrália,participacao_feminina,Mulheres no mercado de trabalho,88.4388,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 AUS,Austrália,emp,Pressão sobre a moeda,-0.3877,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 AUS,Austrália,divida_familias,Dívida das famílias,112.1495,2024,medido,FMI Global Debt Database (HH_LS),
-AUS,Austrália,protecao_social,Pessoas com alguma proteção social,94.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+AUS,Austrália,protecao_social,Pessoas com alguma proteção social,94.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 AUS,Austrália,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.88,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 AUS,Austrália,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.69,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 AUS,Austrália,esperanca_vida,Expectativa de vida,83.0512,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -64,12 +64,12 @@ AUS,Austrália,anos_escolaridade,Anos de escola esperados para uma criança,20.6
 AUS,Austrália,spar,"Preparação para epidemias (OMS, 0 a 100)",90.5385,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 AUS,Austrália,cpi,Percepção da corrupção (TI; 100 = muito limpo),77.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
 AUS,Austrália,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
-AUS,Austrália,dep_cereais,Cereais importados,3.308,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+AUS,Austrália,dep_cereais,Cereais importados,3.308,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 AUS,Austrália,democracia,"Democracia (V-Dem, 0 a 100)",79.3,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 AUS,Austrália,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",94.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 AUS,Austrália,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.5,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 AUS,Austrália,rsf,Liberdade de imprensa (RSF; 0 = mais livre),19.79,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-AUS,Austrália,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),76.46,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+AUS,Austrália,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),76.46,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 AUS,Austrália,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",90.6,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 AUS,Austrália,regime,regime,3.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 AUS,Austrália,tfr,Filhos por mulher,1.481,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
@@ -81,7 +81,7 @@ AUS,Austrália,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),23.5615,202
 AUS,Austrália,despesa_saude,Despesa total em saúde (% do PIB),10.3985,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 AUS,Austrália,despesa_educacao,Despesa pública em educação (% do PIB),5.0592,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 AUS,Austrália,despesa_militar,Despesa militar (% do PIB),1.9179,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-AUS,Austrália,investigacao,Investimento em investigação e desenvolvimento (% do PIB),1.8578,2021,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+AUS,Austrália,investigacao,Investimento em pesquisa e desenvolvimento (% do PIB),1.8578,2021,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
 AUS,Austrália,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),9.61,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 AUS,Austrália,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),36.4788,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 AUS,Austrália,mulheres_parlamento,Mulheres no parlamento (% dos lugares),46.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

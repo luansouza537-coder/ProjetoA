@@ -136,7 +136,7 @@ A verificação cruzada de corrupção (WGI × CPI) passou: nenhuma diferença a
 ## 8. Correções aplicadas (dezembro de 2026)
 
 **Ferramentas novas**
-- `python -m pipeline validar --ano AAAA` aplica as regras de `pipeline/validacao.yaml` e escreve o resultado em `resultados/<ano>/validacao.md`. A atualização mensal corre-o antes de gerar o site e para se houver anomalias por rever.
+- `python -m pipeline validar --ano AAAA` aplica as regras de `pipeline/validacao.yaml` e escreve o resultado em `resultados/<ano>/validacao.md`. A atualização mensal corre-o antes de gerar o site e para se houver anomalias a revisar.
   - **Limites plausíveis:** apanham valores impossíveis.
   - **Quebras de série:** valor que se afasta muito da mediana dos 5 anos anteriores.
   - **Cruzamento de fontes:** corrupção (WGI × CPI), democracia (V-Dem × Freedom House), voz e responsabilização (WGI × Freedom House).
@@ -169,7 +169,7 @@ A verificação cruzada de corrupção (WGI × CPI) passou: nenhuma diferença a
 **Efeito no ranking de 2025 (v7.1)**
 - **Mudam de classe:**
 
-  | País | Antes | Depois | Porquê |
+  | País | Antes | Depois | Por quê |
   |---|---|---|---|
   | Gana | Intermédio | Moderado | default resolvido |
   | Sri Lanka | Intermédio | Moderado | default resolvido |

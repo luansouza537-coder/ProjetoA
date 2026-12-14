@@ -45,7 +45,7 @@ BIH,Bósnia e Herzegovina,produtividade,Crescimento da produtividade,3.6168,2025
 BIH,Bósnia e Herzegovina,pefa,Qualidade das estatísticas oficiais (Banco Mundial),68.5588,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 BIH,Bósnia e Herzegovina,vacinacao,Crianças vacinadas contra o sarampo,69.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 BIH,Bósnia e Herzegovina,medicos,Médicos,2.584,2019,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-BIH,Bósnia e Herzegovina,conclusao_primario,Crianças que acabam o ensino primário,100.5207,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+BIH,Bósnia e Herzegovina,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,100.5207,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 BIH,Bósnia e Herzegovina,cozinha_limpa,Casas que cozinham com gás ou eletricidade,65.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 BIH,Bósnia e Herzegovina,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),43.0693,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 BIH,Bósnia e Herzegovina,wgi_pv,Estabilidade política,32.0388,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -56,7 +56,7 @@ BIH,Bósnia e Herzegovina,combustiveis_exportacoes,Peso do petróleo e gás nas 
 BIH,Bósnia e Herzegovina,participacao_feminina,Mulheres no mercado de trabalho,65.4257,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 BIH,Bósnia e Herzegovina,emp,Pressão sobre a moeda,0.2338,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 BIH,Bósnia e Herzegovina,divida_curto_prazo,Dívida externa a pagar num ano,32.6299,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-BIH,Bósnia e Herzegovina,protecao_social,Pessoas com alguma proteção social,54.5,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+BIH,Bósnia e Herzegovina,protecao_social,Pessoas com alguma proteção social,54.5,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 BIH,Bósnia e Herzegovina,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.72,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 BIH,Bósnia e Herzegovina,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.89,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 BIH,Bósnia e Herzegovina,esperanca_vida,Expectativa de vida,78.044,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -67,12 +67,12 @@ BIH,Bósnia e Herzegovina,anos_escolaridade,Anos de escola esperados para uma cr
 BIH,Bósnia e Herzegovina,spar,"Preparação para epidemias (OMS, 0 a 100)",35.0,2023,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 BIH,Bósnia e Herzegovina,cpi,Percepção da corrupção (TI; 100 = muito limpo),33.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
 BIH,Bósnia e Herzegovina,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
-BIH,Bósnia e Herzegovina,dep_cereais,Cereais importados,45.4792,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+BIH,Bósnia e Herzegovina,dep_cereais,Cereais importados,45.4792,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 BIH,Bósnia e Herzegovina,democracia,"Democracia (V-Dem, 0 a 100)",33.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 BIH,Bósnia e Herzegovina,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",54.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 BIH,Bósnia e Herzegovina,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",65.3,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 BIH,Bósnia e Herzegovina,rsf,Liberdade de imprensa (RSF; 0 = mais livre),28.34,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-BIH,Bósnia e Herzegovina,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),53.815,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+BIH,Bósnia e Herzegovina,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),53.815,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 BIH,Bósnia e Herzegovina,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",82.1,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 BIH,Bósnia e Herzegovina,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 BIH,Bósnia e Herzegovina,tfr,Filhos por mulher,1.492,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
@@ -84,7 +84,7 @@ BIH,Bósnia e Herzegovina,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),
 BIH,Bósnia e Herzegovina,despesa_saude,Despesa total em saúde (% do PIB),8.9217,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 BIH,Bósnia e Herzegovina,despesa_educacao,Despesa pública em educação (% do PIB),3.2456,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 BIH,Bósnia e Herzegovina,despesa_militar,Despesa militar (% do PIB),0.7283,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-BIH,Bósnia e Herzegovina,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.2144,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+BIH,Bósnia e Herzegovina,investigacao,Investimento em pesquisa e desenvolvimento (% do PIB),0.2144,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
 BIH,Bósnia e Herzegovina,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),28.201,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 BIH,Bósnia e Herzegovina,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),29.3909,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 BIH,Bósnia e Herzegovina,mulheres_parlamento,Mulheres no parlamento (% dos lugares),19.0476,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

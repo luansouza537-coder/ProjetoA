@@ -1,12 +1,12 @@
-# v7.8 — escalas da governação revistas: um país a meio da tabela mundial deixa de ter nota baixa.
+# v7.8 — escalas da governança revistas: um país no meio da tabela mundial deixa de ter nota baixa.
 # Ver docs/alteracoes_v7.8.md.
 herda: v7.7.yaml
 versao: "7.8"
 
 # Os indicadores do Banco Mundial (WGI) são percentis: metade dos países fica sempre abaixo de 50. Na v6.9 a escala
-# passou a 30 → 0 e 85 → 100, o que dava 36 a um país exatamente a meio da tabela e 0 a um terço dos países
-# (o Brasil, entre os percentis 31 e 41, tinha 9 em 100 em “Governação e justiça”). A escala volta a ser quase
-# linear: percentil 10 → 0, percentil 90 → 100 (a meio da tabela, 50). A proteção que a v6.9 queria — países ricos
+# passou a 30 → 0 e 85 → 100, o que dava 36 a um país exatamente no meio da tabela e 0 a um terço dos países
+# (o Brasil, entre os percentis 31 e 41, tinha 9 em 100 em “Governança e justiça”). A escala volta a ser quase
+# linear: percentil 10 → 0, percentil 90 → 100 (no meio da tabela, 50). A proteção que a v6.9 queria — países ricos
 # sem liberdades não chegarem a Forte — é feita pelo teto das liberdades (área H < 25), que se mantém.
 blocos:
   F1:
@@ -28,8 +28,8 @@ blocos:
     indicadores:
       wgi_va: {escala: {tipo: banda, verde: 90, vermelho: 10}}
 
-# O teto da governação mantém o significado da v6.9 — governação abaixo do percentil ~38 do mundo não chega a Forte —
+# O teto da governança mantém o significado da v6.9 — governança abaixo do percentil ~38 do mundo não chega a Forte —
 # e por isso sobe de 15 para 35 com a escala nova.
 teto_instituicoes:
-  - {ativo: true, bloco: F2, limiar: 35, teto: Moderado, motivo: "governação"}
+  - {ativo: true, bloco: F2, limiar: 35, teto: Moderado, motivo: "governança"}
   - {ativo: true, bloco: H, limiar: 25, teto: Moderado, motivo: "liberdades"}

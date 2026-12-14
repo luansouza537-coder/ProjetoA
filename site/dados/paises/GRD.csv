@@ -22,7 +22,7 @@ GRD,Granada,ied_liquido,Investimento estrangeiro líquido,12.2721,2025,medido,Ba
 GRD,Granada,remessas,Dinheiro enviado por emigrantes,3.3452,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 GRD,Granada,neet,Jovens sem estudar nem trabalhar,20.092,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 GRD,Granada,informalidade_oit,Emprego informal (sem contrato nem proteção social),48.048,2023,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-GRD,Granada,gini,Desigualdade de renda,0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+GRD,Granada,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 GRD,Granada,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
 GRD,Granada,mortalidade_infantil,Mortalidade infantil,16.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GRD,Granada,oop_saude,Saúde paga do próprio bolso,48.4813,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -38,7 +38,7 @@ GRD,Granada,internet,Usuários de internet,70.1616,2024,medido,Banco Mundial WDI
 GRD,Granada,pefa,Qualidade das estatísticas oficiais (Banco Mundial),50.8104,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 GRD,Granada,vacinacao,Crianças vacinadas contra o sarampo,83.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 GRD,Granada,medicos,Médicos,1.383,2018,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-GRD,Granada,conclusao_primario,Crianças que acabam o ensino primário,97.4727,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+GRD,Granada,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,97.4727,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 GRD,Granada,cozinha_limpa,Casas que cozinham com gás ou eletricidade,96.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 GRD,Granada,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),66.3366,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 GRD,Granada,wgi_pv,Estabilidade política,89.8058,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -47,7 +47,7 @@ GRD,Granada,wgi_cc,Controle da corrupção,66.9903,2025,calculado pelo método,B
 GRD,Granada,estado_direito,Estado de direito,71.3592,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 GRD,Granada,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0003,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 GRD,Granada,divida_curto_prazo,Dívida externa a pagar num ano,3.7024,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-GRD,Granada,protecao_social,Pessoas com alguma proteção social,54.3,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+GRD,Granada,protecao_social,Pessoas com alguma proteção social,54.3,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 GRD,Granada,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.643,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 GRD,Granada,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.71,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 GRD,Granada,esperanca_vida,Expectativa de vida,75.367,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -57,7 +57,7 @@ GRD,Granada,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),8
 GRD,Granada,anos_escolaridade,Anos de escola esperados para uma criança,18.2724,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 GRD,Granada,spar,"Preparação para epidemias (OMS, 0 a 100)",51.0,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 GRD,Granada,cpi,Percepção da corrupção (TI; 100 = muito limpo),56.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-GRD,Granada,dep_cereais,Cereais importados,100.0,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+GRD,Granada,dep_cereais,Cereais importados,100.0,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 GRD,Granada,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",89.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 GRD,Granada,tfr,Filhos por mulher,1.472,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 GRD,Granada,dependencia_idosos,População com 65 ou mais anos,12.6254,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),

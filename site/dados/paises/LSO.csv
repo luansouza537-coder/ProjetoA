@@ -28,7 +28,7 @@ LSO,Lesoto,informalidade,Emprego precário (por conta própria ou familiar),32.6
 LSO,Lesoto,neet,Jovens sem estudar nem trabalhar,37.98,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LSO,Lesoto,informalidade_oit,Emprego informal (sem contrato nem proteção social),89.134,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 LSO,Lesoto,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-LSO,Lesoto,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+LSO,Lesoto,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 LSO,Lesoto,mortalidade_infantil,Mortalidade infantil,56.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LSO,Lesoto,oop_saude,Saúde paga do próprio bolso,13.1971,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 LSO,Lesoto,matricula_superior,Acesso ao ensino superior,9.9384,2018,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -46,7 +46,7 @@ LSO,Lesoto,produtividade,Crescimento da produtividade,0.7317,2025,calculado pelo
 LSO,Lesoto,pefa,Qualidade das estatísticas oficiais (Banco Mundial),58.2396,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 LSO,Lesoto,vacinacao,Crianças vacinadas contra o sarampo,90.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 LSO,Lesoto,medicos,Médicos,0.235,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-LSO,Lesoto,conclusao_primario,Crianças que acabam o ensino primário,66.9579,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+LSO,Lesoto,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,66.9579,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 LSO,Lesoto,cozinha_limpa,Casas que cozinham com gás ou eletricidade,58.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 LSO,Lesoto,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),53.9604,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 LSO,Lesoto,wgi_pv,Estabilidade política,43.2039,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -58,7 +58,7 @@ LSO,Lesoto,participacao_feminina,Mulheres no mercado de trabalho,71.8666,2025,me
 LSO,Lesoto,emp,Pressão sobre a moeda,-0.8255,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 LSO,Lesoto,divida_familias,Dívida das famílias,17.242,2024,medido,FMI Global Debt Database (HH_LS),
 LSO,Lesoto,divida_curto_prazo,Dívida externa a pagar num ano,0.3212,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-LSO,Lesoto,protecao_social,Pessoas com alguma proteção social,11.7,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+LSO,Lesoto,protecao_social,Pessoas com alguma proteção social,11.7,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 LSO,Lesoto,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.369,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 LSO,Lesoto,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.99,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 LSO,Lesoto,esperanca_vida,Expectativa de vida,57.798,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -68,12 +68,12 @@ LSO,Lesoto,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),90
 LSO,Lesoto,anos_escolaridade,Anos de escola esperados para uma criança,11.0736,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 LSO,Lesoto,spar,"Preparação para epidemias (OMS, 0 a 100)",41.8462,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 LSO,Lesoto,cpi,Percepção da corrupção (TI; 100 = muito limpo),37.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-LSO,Lesoto,dep_cereais,Cereais importados,92.8414,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+LSO,Lesoto,dep_cereais,Cereais importados,92.8414,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 LSO,Lesoto,democracia,"Democracia (V-Dem, 0 a 100)",51.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 LSO,Lesoto,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",67.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 LSO,Lesoto,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",72.8,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 LSO,Lesoto,rsf,Liberdade de imprensa (RSF; 0 = mais livre),31.61,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-LSO,Lesoto,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),55.55,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+LSO,Lesoto,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),55.55,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 LSO,Lesoto,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.9,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 LSO,Lesoto,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 LSO,Lesoto,tfr,Filhos por mulher,2.664,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
@@ -85,7 +85,7 @@ LSO,Lesoto,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),35.4195,2024,co
 LSO,Lesoto,despesa_saude,Despesa total em saúde (% do PIB),12.6118,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 LSO,Lesoto,despesa_educacao,Despesa pública em educação (% do PIB),6.6225,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 LSO,Lesoto,despesa_militar,Despesa militar (% do PIB),1.6291,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-LSO,Lesoto,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.0945,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+LSO,Lesoto,investigacao,Investimento em pesquisa e desenvolvimento (% do PIB),0.0945,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
 LSO,Lesoto,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),24.672,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 LSO,Lesoto,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.3794,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 LSO,Lesoto,mulheres_parlamento,Mulheres no parlamento (% dos lugares),25.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

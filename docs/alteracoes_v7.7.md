@@ -12,7 +12,7 @@ Só mudam os pesos dentro das linhas: as áreas e as linhas mantêm o seu peso.
 |---|---|---|---|---|
 | Vacinação contra o sarampo | OMS/UNICEF via BM `SH.IMM.MEAS` | 237 (2024) | Social › saúde, 10% | verde 95% (meta da OMS), vermelho 80% |
 | Médicos por 1.000 habitantes | OMS via BM `SH.MED.PHYS.ZS` | 197 (2023) | Social › saúde, 10% | verde 2,5, vermelho 1 (falta crítica, OMS) |
-| Conclusão do ensino primário | UNESCO via BM `SE.PRM.CMPT.ZS` | 184 (2025) | Social › educação, 20% | verde 95%, vermelho 70% |
+| Conclusão dos anos iniciais do ensino fundamental | UNESCO via BM `SE.PRM.CMPT.ZS` | 184 (2025) | Social › educação, 20% | verde 95%, vermelho 70% |
 | Cozinhar com gás ou eletricidade | OMS via BM `EG.CFT.ACCS.ZS` | 236 (2024) | Capacidade do Estado › infraestruturas, 25% | verde 95%, vermelho 50% |
 
 Novos pesos dentro das linhas:

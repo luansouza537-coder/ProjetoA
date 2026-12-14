@@ -5,6 +5,8 @@
   const json = id => { const el = document.getElementById(id); return el ? JSON.parse(el.textContent) : null; };
   const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
   const num = (x, d = 0) => x == null ? "—" : x.toFixed(d).replace(".", ",");
+  // Nota geral: sem decimais, exceto se o arredondamento a levasse a um limite de classe que não atinge (54,6 → “54,6”).
+  const numNota = x => x != null && [25, 40, 55, 75].some(c => x >= c - 0.5 && x < c) ? num(Math.floor(x * 10) / 10, 1) : num(x);
   const CLASSES = ["Forte", "Moderado", "Intermédio", "Frágil", "Crítico"];
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const selo = c => !c ? '<span class="selo selo-na">Sem nota</span>' :
@@ -59,7 +61,7 @@
         return `<li><a href="paises/${p.i}.html"><span class="r-pos">${o === "s" ? pos.get(p.i) : i + 1}</span>` +
           `<span class="r-nome">${band(p)}${esc(p.n)}<small>${esc(p.r)}${p.mt ? " · " + esc(p.mt) : ""}${p.d ? " · dados limitados" : ""}</small></span><span>${selo(p.c)}</span>` +
           `<span class="r-barra"><span class="barra ${o === "s" ? "" : leitura(v)}"><i style="width:${v}%"></i></span></span>` +
-          `<span class="r-nota">${num(v)}</span></a></li>`;
+          `<span class="r-nota">${o === "s" ? numNota(v) : num(v)}</span></a></li>`;
       }).join("");
     };
     ["q", "ordem", "fr", "fc", "fg", "fm"].forEach(id => $("#" + id).addEventListener("input", render));
@@ -90,7 +92,7 @@
         esc_.map(p => `<div><a href="paises/${p.i}.html">${band(p)}${esc(p.n)}</a></div>`).join("") + "</div>";
       h += linha("Classe", esc_.map(p => selo(p.c)), -1);
       const ss = esc_.map(p => p.s);
-      h += linha("<strong>Nota geral</strong>", ss.map(s => `<strong>${num(s)}</strong><span class="barra"><i style="width:${s || 0}%"></i></span>`), melhorDe(ss));
+      h += linha("<strong>Nota geral</strong>", ss.map(s => `<strong>${numNota(s)}</strong><span class="barra"><i style="width:${s || 0}%"></i></span>`), melhorDe(ss));
       for (const [b, [nome]] of Object.entries(areas)) {
         const vs = esc_.map(p => p.b[b]);
         h += linha(nome, vs.map(v => `<strong>${num(v)}</strong><span class="barra ${leitura(v)}"><i style="width:${v || 0}%"></i></span>`), melhorDe(vs));

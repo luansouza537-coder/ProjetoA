@@ -395,7 +395,7 @@ blocos:
             sem_regra: 0
         janela: indice_anual
       protecao_social:
-        nome: Proteção social — população coberta por pelo menos uma prestação (%)
+        nome: Proteção social — população coberta por pelo menos um benefício (%)
         peso: 10
         escala:
           tipo: banda
@@ -655,7 +655,8 @@ blocos:
               vermelho: 10
             janela: indice_anual
           conclusao_primario:
-            nome: Conclusão do ensino primário (% da idade; taxa bruta)
+            nome: Conclusão dos anos iniciais do ensino fundamental (% da idade; taxa
+              bruta)
             peso: 20
             escala:
               tipo: banda
@@ -865,11 +866,11 @@ blocos:
           vermelho: 10
         janela: indice_anual
   F2:
-    nome: Governação e Estado de direito
+    nome: Governança e Estado de direito
     peso: 7
     indicadores:
       governanca:
-        nome: Governação (3 dimensões WGI)
+        nome: Governança (3 dimensões WGI)
         peso: 60
         sub:
           wgi_pv:
@@ -1020,7 +1021,7 @@ teto_instituicoes:
   bloco: F2
   limiar: 35
   teto: Moderado
-  motivo: governação
+  motivo: governança
 - ativo: true
   bloco: H
   limiar: 25

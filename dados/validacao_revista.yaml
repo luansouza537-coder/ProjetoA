@@ -353,3 +353,18 @@ revistas:
   indicador: divida_publica
   verificacao: quebra
   nota: 'plausível: microestado que amortizou dívida com receitas extraordinárias'
+- pais: NIC
+  indicador: imprensa
+  ano: 2025
+  verificacao: quebra
+  nota: 'real (V-Dem): repressão aos meios de comunicação independentes pelo governo Ortega'
+- pais: SYR
+  indicador: imprensa
+  ano: 2025
+  verificacao: quebra
+  nota: 'real (V-Dem): melhoria depois da queda do regime de Assad (dezembro de 2024)'
+- pais: SVN
+  indicador: imprensa~direitos_fh
+  ano: 2025
+  verificacao: cruzamento
+  nota: 'real (V-Dem): os especialistas pioraram a avaliação do assédio a jornalistas e da autocensura em 2024–2025'

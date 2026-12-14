@@ -58,7 +58,7 @@ BRA,Brasil,participacao_feminina,Mulheres no mercado de trabalho,72.7958,2025,me
 BRA,Brasil,emp,Pressão sobre a moeda,0.0578,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 BRA,Brasil,divida_familias,Dívida das famílias,36.3504,2024,medido,FMI Global Debt Database (HH_LS),
 BRA,Brasil,divida_curto_prazo,Dívida externa a pagar num ano,25.5608,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-BRA,Brasil,protecao_social,Pessoas com alguma proteção social,71.2,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+BRA,Brasil,protecao_social,Pessoas com alguma proteção social,71.2,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 BRA,Brasil,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.642,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 BRA,Brasil,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.25,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 BRA,Brasil,esperanca_vida,Expectativa de vida,76.023,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
@@ -69,12 +69,12 @@ BRA,Brasil,anos_escolaridade,Anos de escola esperados para uma criança,16.119,2
 BRA,Brasil,spar,"Preparação para epidemias (OMS, 0 a 100)",67.3077,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
 BRA,Brasil,cpi,Percepção da corrupção (TI; 100 = muito limpo),34.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
 BRA,Brasil,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
-BRA,Brasil,dep_cereais,Cereais importados,8.4784,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+BRA,Brasil,dep_cereais,Cereais importados,8.4784,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 BRA,Brasil,democracia,"Democracia (V-Dem, 0 a 100)",70.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 BRA,Brasil,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",73.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
 BRA,Brasil,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.0,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
 BRA,Brasil,rsf,Liberdade de imprensa (RSF; 0 = mais livre),36.25,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-BRA,Brasil,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),82.94,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms); V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
+BRA,Brasil,imprensa,Liberdade de imprensa (V-Dem; 100 = mais livre),82.94,2025,substituto (indicador parecido),V-Dem via Our World in Data (key-media-freedoms),"Liberdade de imprensa (V-Dem, 0–100): média da censura do governo, do assédio a jornalistas e da autocensura"
 BRA,Brasil,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",81.8,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
 BRA,Brasil,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
 BRA,Brasil,tfr,Filhos por mulher,1.614,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
@@ -86,7 +86,7 @@ BRA,Brasil,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),15.4102,2024,co
 BRA,Brasil,despesa_saude,Despesa total em saúde (% do PIB),9.7309,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 BRA,Brasil,despesa_educacao,Despesa pública em educação (% do PIB),5.6192,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 BRA,Brasil,despesa_militar,Despesa militar (% do PIB),1.0545,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-BRA,Brasil,investigacao,Investimento em investigação e desenvolvimento (% do PIB),1.1938,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+BRA,Brasil,investigacao,Investimento em pesquisa e desenvolvimento (% do PIB),1.1938,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
 BRA,Brasil,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),13.981,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 BRA,Brasil,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),24.0792,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 BRA,Brasil,mulheres_parlamento,Mulheres no parlamento (% dos lugares),18.1287,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),

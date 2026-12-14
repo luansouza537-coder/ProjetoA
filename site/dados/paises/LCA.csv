@@ -25,7 +25,7 @@ LCA,Santa Lúcia,desemprego,Desemprego,9.452,2025,medido,Banco Mundial WDI (SL.U
 LCA,Santa Lúcia,informalidade,Emprego precário (por conta própria ou familiar),21.9865,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LCA,Santa Lúcia,neet,Jovens sem estudar nem trabalhar,25.504,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LCA,Santa Lúcia,informalidade_oit,Emprego informal (sem contrato nem proteção social),29.212,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LCA,Santa Lúcia,gini,Desigualdade de renda,0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+LCA,Santa Lúcia,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
 LCA,Santa Lúcia,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
 LCA,Santa Lúcia,mortalidade_infantil,Mortalidade infantil,15.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LCA,Santa Lúcia,oop_saude,Saúde paga do próprio bolso,37.1449,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -43,7 +43,7 @@ LCA,Santa Lúcia,produtividade,Crescimento da produtividade,-2.0134,2025,calcula
 LCA,Santa Lúcia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),64.1746,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 LCA,Santa Lúcia,vacinacao,Crianças vacinadas contra o sarampo,83.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 LCA,Santa Lúcia,medicos,Médicos,4.234,2020,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-LCA,Santa Lúcia,conclusao_primario,Crianças que acabam o ensino primário,97.3822,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+LCA,Santa Lúcia,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,97.3822,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
 LCA,Santa Lúcia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,98.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
 LCA,Santa Lúcia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),73.7624,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 LCA,Santa Lúcia,wgi_pv,Estabilidade política,85.4369,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
@@ -53,7 +53,7 @@ LCA,Santa Lúcia,estado_direito,Estado de direito,67.9612,2025,calculado pelo m�
 LCA,Santa Lúcia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,3.4013,2020,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 LCA,Santa Lúcia,participacao_feminina,Mulheres no mercado de trabalho,82.9043,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 LCA,Santa Lúcia,divida_curto_prazo,Dívida externa a pagar num ano,19.5853,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-LCA,Santa Lúcia,protecao_social,Pessoas com alguma proteção social,40.1,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+LCA,Santa Lúcia,protecao_social,Pessoas com alguma proteção social,40.1,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos um benefício social (%) em vez da despesa em % do PIB
 LCA,Santa Lúcia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.6,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 LCA,Santa Lúcia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.39,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
 LCA,Santa Lúcia,esperanca_vida,Expectativa de vida,72.846,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),

@@ -27,7 +27,7 @@ blocos:
   C:
     indicadores:
       # 3. Proteção social: cobertura da população (OIT, ODS 1.3.1), como substituição da despesa em % do PIB.
-      protecao_social: {nome: "Proteção social — população coberta por pelo menos uma prestação (%)", escala: {tipo: banda, verde: 80, vermelho: 30}}
+      protecao_social: {nome: "Proteção social — população coberta por pelo menos um benefício (%)", escala: {tipo: banda, verde: 80, vermelho: 30}}
   D:
     indicadores:
       # 4. Dívida externa de curto prazo em % das reservas (regra de Guidotti–Greenspan: reservas ≥ dívida a 1 ano).

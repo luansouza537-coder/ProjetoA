@@ -8,7 +8,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `config/v8.1.yaml` | Versão oficial: v8.0 com a liberdade de imprensa pelo V-Dem (atualizado todo ano) em vez da série RSF parada em 2021; RSF só como recurso onde o V-Dem não cobre (ver `docs/alteracoes_v8.1.md`) |
 | `config/v8.0.yaml` | v7.9 + substitutos classificados (equivalentes sem penalização; o SPI sai da nota) e pesos testados (ver `docs/alteracoes_v8.0.md`) |
 | `config/v7.9.yaml` | v7.8 + emprego informal (OIT), refugiados (ACNUR) e igualdade de mulheres e homens na lei (Banco Mundial) na nota; 4 dados de contexto (ver `docs/alteracoes_v7.9.md`) |
-| `config/v7.8.yaml` | v7.7 com as escalas da governação revistas (percentil 50 do mundo → 50 em 100; teto da governação em 35; ver `docs/alteracoes_v7.8.md`) |
+| `config/v7.8.yaml` | v7.7 com as escalas da governança revistas (percentil 50 do mundo → 50 em 100; teto da governança em 35; ver `docs/alteracoes_v7.8.md`) |
 | `config/v7.7.yaml` | v7.6 + vacinação, médicos, conclusão do primário e cozinha limpa na nota; 4 dados de contexto (ver `docs/alteracoes_v7.7.md`) |
 | `config/v7.6.yaml` | v7.5 + qualidade das estatísticas (SPI) na nota, juros do Banco Mundial como recurso e 16 dados de contexto (ver `docs/alteracoes_v7.6.md`) |
 | `config/v7.5.yaml` | v7.4 + países com poucos dados sem vantagem (áreas com pouca cobertura puxadas para 50, sem Forte abaixo de 65% de dados; ver `docs/alteracoes_v7.5.md`) |
@@ -32,7 +32,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `dados/correcoes.yaml` | Correções manuais aos dados das fontes (anular, substituir ou assinalar), com o motivo |
 | `dados/validacao_revista.yaml` | Anomalias da validação automática já revistas à mão |
 | `pipeline/validacao.yaml` | Regras da validação automática (limites, quebras de série, cruzamento de fontes) |
-| `tests/` | 133 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas “O que mudou”, margem, CSV, países âncora sintéticos) |
+| `tests/` | 134 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas “O que mudou”, margem, CSV, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
 
 ## Instalação
