@@ -993,6 +993,13 @@ def resumo_texto(l, r, hist, med_reg: dict | None = None, hist_areas: dict | Non
     return " ".join(partes)
 
 
+def dobra(titulo: str, conteudo: str, resumo: str = "") -> str:
+    """Secção que abre e fecha (fechada por omissão), com o título como cabeçalho e um resumo de uma linha."""
+    return (f'<details class="dobra"><summary><span class="dobra-tit"><h2>{titulo}</h2>'
+            + (f'<span class="dobra-resumo">{html.escape(resumo)}</span>' if resumo else "")
+            + f'</span></summary><div class="dobra-corpo">{conteudo}</div></details>')
+
+
 def grafico_areas(hist_areas: dict | None, ano_ref: int) -> str:
     """Pequenos gráficos, um por área, com a nota de cada ano (escala fixa de 0 a 100)."""
     if not hist_areas:
@@ -1021,7 +1028,7 @@ def grafico_areas(hist_areas: dict | None, ano_ref: int) -> str:
             f"</svg></figure>")
     if not caixas:
         return ""
-    return ('<h3 class="sub">Por área</h3><p class="menor">Linha do meio: nota 50. Todas as áreas na mesma escala, de 0 a 100.</p>'
+    return ('<p class="menor">Linha do meio: nota 50. Todas as áreas na mesma escala, de 0 a 100.</p>'
             f'<div class="minis">{"".join(caixas)}</div>')
 
 
@@ -1456,7 +1463,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
         mr, mg = med_reg.get(b), med_rend.get(b)
         linhas_cmp.append(f"<tr><th scope='row'>{AREAS[b][0]}</th><td class='num'><strong>{_n(s, 0)}</strong></td>"
                           f"<td class='num'>{_n(mr, 0)}</td><td class='num'>{_n(mg, 0)}</td></tr>")
-    comparacao = (f'<h2>Comparado com outros países</h2><p class="menor">Média dos países da mesma região '
+    comparacao = (f'<p class="menor">Média dos países da mesma região '
                   f'({html.escape(l["regiao_pt"])}) e do mesmo grupo de rendimento ({l["rend_pt"].lower()}).</p>'
                   f'<div class="tabela"><table class="cmp"><thead><tr><th>Área</th><th class="num">{html.escape(nome)}</th>'
                   f'<th class="num">Região</th><th class="num">Rendimento {l["rend_pt"].lower()}</th></tr></thead><tbody>'
@@ -1464,9 +1471,15 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                   f'<td class="num">{_n(med_reg.get("score"), 0)}</td><td class="num">{_n(med_rend.get("score"), 0)}</td></tr>'
                   + "".join(linhas_cmp) + "</tbody></table></div>"
                   f'<p><a class="botao sec" href="../comparar.html?p={l["iso3"]}">Comparar {html.escape(nome)} com outro país</a></p>')
+    comparacao = dobra("Comparado com outros países", comparacao,
+                       f'média da região {_n(med_reg.get("score"), 0)} · do grupo de rendimento {_n(med_rend.get("score"), 0)}')
     hist_html = grafico_historico(hist, l["iso3"])
-    evol = (f"<h2>Evolução da nota</h2><p class=\"menor\">Nota calculada para cada ano com os dados disponíveis "
-            f"nesse ano.</p>" + (f'<p>{rumo_txt(l.get("rumo"))}</p>' if l.get("rumo") else "") + f"{hist_html}{grafico_areas(HIST_AREAS.get(l['iso3']), int(r['ano_referencia']))}") if hist_html else ""
+    evol = dobra("Evolução da nota",
+                 '<p class="menor">Nota calculada para cada ano com os dados disponíveis nesse ano.</p>'
+                 + (f'<p>{rumo_txt(l.get("rumo"))}</p>' if l.get("rumo") else "") + hist_html,
+                 f'rumo: {rumo_curto(l["rumo"])}' if l.get("rumo") else "") if hist_html else ""
+    areas_hist = grafico_areas(HIST_AREAS.get(l["iso3"]), int(r["ano_referencia"]))
+    por_area = dobra("Evolução por área", areas_hist, "um gráfico por área") if areas_hist else ""
     osc = oscilacao(hist, int(r["ano_referencia"]))
     precisao = (f"<p><strong>Quão precisa é a nota?</strong> A margem junto à nota ({margem_curta(r)}) mede só o erro dos "
                 f"valores estimados. Há outra fonte de variação: os dados mudam todos os anos e as fontes revêem-nos. Nos "
@@ -1494,7 +1507,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                 f'(CSV)</a></p>')
     corpo = (cab + topo + resumo + significado_classe(l["classe_final"]) + leituras_html(l.get("leit") or {}, {b: _f(l[f"bloco_{b}"]) for b in AREAS}) + avisos
              + risco_bancario_html(l.get("rb"), nome) + notas_dados(entrada) + f'<h2>As áreas, uma a uma</h2><div class="areas-ficha">{areas}</div>'
-             + evol + comparacao + outros_html(entrada, med_outros, l["regiao_pt"]) + qualidade + tecnico + csv_link)
+             + outros_html(entrada, med_outros, l["regiao_pt"]) + evol + por_area + comparacao + qualidade + tecnico + csv_link)
     return pagina(f"{nome} — {NOME_SITE}", f'<section class="faixa secao pais">{corpo}</section>', raiz="../",
                   descricao=f"{nome}: nota {_n(score, 0)} em 100, classe {l['classe_final']}. Retrato do país em dados.")
 
