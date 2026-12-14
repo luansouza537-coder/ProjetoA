@@ -113,6 +113,53 @@ def _ic_auc(a, n1, n0):
     return max(0.0, a - 1.96 * se), min(1.0, a + 1.96 * se)
 
 
+def comparar_com_renda(painel_csv: pathlib.Path, pib_pc: dict, reps: int = 300) -> dict:
+    """A nota contra uma referência ingênua: o PIB per capita (PPC) do mesmo país e ano t, nos MESMOS país-anos.
+
+    pib_pc: {ISO3: {ano: valor}} (Banco Mundial NY.GDP.PCAP.PP.CD). Devolve, por tipo de crise, o AUC de cada um
+    (probabilidade de um país-ano sem crise nos 3 anos seguintes ter valor mais alto do que um com crise), o número
+    de país-anos e de crises. Só entram país-anos com nota e PIB per capita."""
+    with open(painel_csv, encoding="utf-8") as f:
+        linhas = list(csv.DictReader(f))
+    out = {}
+    for alvo in ("default", "cambial", "qualquer"):
+        pares, pares_por_pais = [], {}
+        for l in linhas:
+            if l.get(alvo) not in ("0", "1") or not l.get("score"):
+                continue
+            v = (pib_pc.get(l["iso3"]) or {}).get(str(l["ano"]), (pib_pc.get(l["iso3"]) or {}).get(int(l["ano"])))
+            if v:
+                pares.append((float(l["score"]), float(v), l[alvo] == "1"))
+                pares_por_pais.setdefault(l["iso3"], []).append(pares[-1])
+        if not pares or not any(y for *_, y in pares):
+            continue
+        out[alvo] = {"auc_nota": _auc_pares(pares, 0), "auc_pib": _auc_pares(pares, 1),
+                     "obs": len(pares), "crises": sum(y for *_, y in pares),
+                     "anos": (min(int(l["ano"]) for l in linhas), max(int(l["ano"]) for l in linhas)),
+                     "ic_diferenca": _ic_diferenca(pares_por_pais, reps)}
+    return out
+
+
+def _auc_pares(pares, i):
+    return auc([p[i] for p in pares if p[2]], [p[i] for p in pares if not p[2]])
+
+
+def _ic_diferenca(por_pais: dict, reps: int) -> tuple[float, float] | None:
+    """IC 95% da diferença AUC(nota) − AUC(PIB per capita), reamostrando países inteiros (os anos seguidos do
+    mesmo país não são independentes). Semente fixa: o resultado é reproduzível."""
+    import random
+    if reps <= 0:
+        return None
+    rnd, paises, difs = random.Random(42), sorted(por_pais), []
+    for _ in range(reps):
+        amostra = [p for _ in paises for p in por_pais[rnd.choice(paises)]]
+        a, b = _auc_pares(amostra, 0), _auc_pares(amostra, 1)
+        if a is not None and b is not None:
+            difs.append(a - b)
+    difs.sort()
+    return (difs[int(0.025 * len(difs))], difs[int(0.975 * len(difs)) - 1]) if difs else None
+
+
 def relatorio(linhas, anos, cfg, horizonte=3) -> str:
     alvos = ["default", "cambial", "qualquer", "bancaria"]
     out = [f"# Backtest do método v{cfg['versao']} — {anos[0]}–{anos[-1]}", "",

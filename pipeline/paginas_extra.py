@@ -129,7 +129,20 @@ def mudancas_ano(historico: pathlib.Path, ano: int, rotulos: dict | None = None)
 
 # ---------------------------------------------------------------- página “O que mudou”
 
-def _tabela_mudancas(ms, nomes, prefixo="paises/") -> str:
+def tipo_mudanca(m: dict, contexto: str) -> str:
+    """Natureza da mudança, para não confundir uma revisão de dados com uma mudança real no país.
+    contexto: "atualizacao" (mesmo ano de dados, publicação anterior) ou "ano" (ano anterior, mesmo método)."""
+    razoes = m.get("razoes") or []
+    if any("ter dados suficientes" in r for r in razoes):
+        return "Dados disponíveis"
+    eventos = (VETO_CURTO["conflito"], VETO_CURTO["default"])
+    if any(r.startswith(("novo alerta grave", "deixou de ter o alerta grave")) and any(e in r for e in eventos)
+           for r in razoes):
+        return "Evento (guerra ou calote)"
+    return "Revisão de dados ou do método" if contexto == "atualizacao" else "Mudança nos dados do país"
+
+
+def _tabela_mudancas(ms, nomes, prefixo="paises/", contexto="ano") -> str:
     if not ms:
         return "<p>Nenhum país mudou de classe nem teve uma variação da nota de 3 pontos ou mais.</p>"
     linhas = []
@@ -145,9 +158,10 @@ def _tabela_mudancas(ms, nomes, prefixo="paises/") -> str:
         razoes = "; ".join(html.escape(r) for r in m["razoes"]) or "—"
         linhas.append(f'<tr><th scope="row"><span class="{cls}" aria-hidden="true">{seta}</span> '
                       f'<a href="{prefixo}{m["iso3"]}.html">{html.escape(nomes.get(m["iso3"], m["iso3"]))}</a></th>'
-                      f'<td>{classe}</td><td class="num">{nota}</td><td class="menor">{razoes}</td></tr>')
+                      f'<td>{classe}</td><td class="num">{nota}</td>'
+                      f'<td class="menor">{tipo_mudanca(m, contexto)}</td><td class="menor">{razoes}</td></tr>')
     return ('<div class="tabela"><table class="cmp mudancas"><thead><tr><th>País</th><th>Classe</th>'
-            '<th class="num">Nota</th><th>Motivo</th></tr></thead><tbody>' + "".join(linhas) + "</tbody></table></div>")
+            '<th class="num">Nota</th><th>Tipo</th><th>Motivo</th></tr></thead><tbody>' + "".join(linhas) + "</tbody></table></div>")
 
 
 def _data_pt(d) -> str:
@@ -167,13 +181,19 @@ def pagina_mudou(ms_atual, meta_anterior, ms_ano, ano, nomes) -> str:
         bloco_atual = (f'<h2>Desde a atualização anterior</h2><p class="menor">Comparação com os resultados publicados '
                        f'em {_data_pt(meta_anterior.get("data"))} (método v{html.escape(str(meta_anterior.get("versao", "?")))}), '
                        f'para o mesmo ano de dados ({ano}). Mudam porque as fontes revisaram dados, porque saíram dados novos '
-                       f'ou porque o método foi revisado. {resumo(ms_atual)}.</p>' + _tabela_mudancas(ms_atual, nomes))
+                       f'ou porque o método foi revisado; salvo os eventos, não são mudanças no país. {resumo(ms_atual)}.</p>'
+                       + _tabela_mudancas(ms_atual, nomes, contexto="atualizacao"))
     else:
         bloco_atual = "<h2>Desde a atualização anterior</h2><p>Ainda não há uma atualização anterior para comparar.</p>"
     bloco_ano = (f'<h2>De {ano - 1} para {ano}</h2><p class="menor">Nota calculada com o mesmo método para os dois anos, '
-                 f'com os dados disponíveis em cada um. {resumo(ms_ano)}.</p>' + _tabela_mudancas(ms_ano, nomes))
+                 f'com os dados disponíveis em cada um. {resumo(ms_ano)}.</p>' + _tabela_mudancas(ms_ano, nomes, contexto="ano"))
     corpo = (f'<section class="faixa secao"><h1>O que mudou</h1><p class="lead">Os países que mudaram de classe ou cuja '
-             f'nota variou {_n(LIMIAR_NOTA, 0)} pontos ou mais. ▲ melhorou · ▼ piorou.</p>{bloco_atual}{bloco_ano}</section>')
+             f'nota variou {_n(LIMIAR_NOTA, 0)} pontos ou mais. ▲ melhorou · ▼ piorou.</p>'
+             '<p class="menor">A coluna “Tipo” separa o que mudou no país do que mudou na forma de medir: '
+             '<strong>Mudança nos dados do país</strong> (os números do país mudaram de um ano para o outro), '
+             '<strong>Evento</strong> (começou ou terminou uma guerra ou um calote), <strong>Revisão de dados ou do '
+             'método</strong> (o mesmo ano, recalculado) e <strong>Dados disponíveis</strong> (passou a ter, ou deixou '
+             f'de ter, dados para uma nota).</p>{bloco_atual}{bloco_ano}</section>')
     return pagina(f"O que mudou — {NOME_SITE}", corpo, ativo="mudou",
                   descricao="Que países mudaram de classe desde a última atualização e de um ano para o outro, e por quê.")
 

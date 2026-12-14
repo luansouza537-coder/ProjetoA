@@ -315,6 +315,15 @@ def historico_versoes(raiz: pathlib.Path, saida: pathlib.Path, versao: str) -> s
             "</tr></thead><tbody>" + "".join(linhas) + "</tbody></table></div>")
 
 
+def teste_futuro_html(raiz: pathlib.Path) -> str:
+    """Seção com o congelamento da versão e as regras do teste com anos novos (docs/teste_futuro.md)."""
+    f = raiz / "docs" / "teste_futuro.md"
+    if not f.exists():
+        return ""
+    return ('<h2 id="teste-futuro">6. Versão congelada e teste com anos novos</h2>'
+            + md_para_html(f.read_text(encoding="utf-8").replace("\n## ", "\n### "), saltar_titulo=True))
+
+
 # ---------------------------------------------------------------- página
 
 def pagina_tecnico(raiz: pathlib.Path, saida: pathlib.Path, cfg: dict, fontes: dict, versao: str,
@@ -378,6 +387,7 @@ fica no máximo em Moderado; se deixou de funcionar, baixam dois degraus.</p>
 diz que valor dá 100 e qual dá 0; entre os dois, a nota muda em linha reta.</p>
 {tabelas}
 {ex}
+{teste_futuro_html(raiz)}
 <h2 id="versoes">Histórico das versões</h2>
 <p>Cada versão muda poucas coisas e é testada contra a anterior com os dados de 2005 a 2021 antes de entrar no site.</p>
 {historico_versoes(raiz, saida, versao)}

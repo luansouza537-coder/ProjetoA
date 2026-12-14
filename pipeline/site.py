@@ -382,9 +382,10 @@ def pagina(titulo: str, corpo: str, raiz: str = "", ativo: str = "", descricao: 
 {corpo}
 </main>
 <footer class="rodape"><div class="faixa">
+<p class="versao-site">Método v{VERSAO_SITE[0]} · ano avaliado {VERSAO_SITE[1]} · calculado em {ATUALIZADO[0]}</p>
 <p><strong>{NOME_SITE}</strong> — um retrato de cada país com dados públicos. Resultados automáticos e provisórios;
-não é aconselhamento de investimento. Última atualização do site: {ATUALIZADO[0]} (a maioria dos dados é anual:
-cada ficha diz o ano de cada número).</p>
+não é aconselhamento de investimento. A maioria dos dados é anual e sai com atraso: cada ficha diz o ano de cada
+número.</p>
 <p><a href="{raiz}metodo.html">Como funciona</a> · <a href="{raiz}validacao.html">O método é confiável?</a> ·
 <a href="{raiz}mudou.html">O que mudou</a> · <a href="{raiz}explorar.html#descargas">Baixar os dados</a> ·
 Dados: Banco Mundial, FMI, OMS, OIT, UCDP (Uppsala), Bank of Canada / Bank of England e Our World in Data.
@@ -1162,6 +1163,8 @@ def notas_dados(entrada: dict | None) -> str:
 
 RAIZ_SITE = [pathlib.Path(".")]   # raiz do projeto, preenchida por gerar()
 ATUALIZADO = ["—"]          # data do último cálculo do site, preenchida por gerar()
+VERSAO_SITE = ["—", "—"]    # [versão do método, ano avaliado], preenchidos por gerar()
+RENDA_CMP: dict = {}        # nota contra PIB per capita no backtest (backtest.comparar_com_renda)
 OSCILACAO_GERAL = [2.6]     # mudança anual mediana da nota em todos os países, preenchida por gerar()
 
 
@@ -1312,7 +1315,7 @@ def significado_classe(classe: str) -> str:
     extremos = "; ".join(f"{c}: {_em_cada_100(cal[c][0])}" for c in ("Forte", "Crítico") if c in cal and c != classe)
     return (f'<p class="significado">O que quer dizer <strong>{classe}</strong>: entre {a0} e {a1}, '
             f'{_em_cada_100(cal[classe][0])} países nesta classe deixaram de pagar a dívida ou sofreram uma forte desvalorização da moeda nos 3 anos '
-            f'seguintes{f" ({extremos})" if extremos else ""}. '
+            f'seguintes{f" ({extremos})" if extremos else ""}. É uma média do passado, não uma previsão para este país. '
             '<a href="../validacao.html">Como medimos</a></p>')
 
 
@@ -1413,6 +1416,21 @@ def bandeira(raiz: pathlib.Path, iso: str, prefixo: str = "../") -> str:
     return f'<img class="bandeira" src="{prefixo}bandeiras/{iso}.svg" alt="" width="48" height="36">'
 
 
+def idade_dados(r) -> tuple[int, int] | None:
+    """(ano mediano dos dados usados na nota, nº de indicadores) — só os indicadores com dados (estado ok)."""
+    anos = sorted(f.ano for bl in r["blocos"] for ln in bl.linhas for f in ln.folhas
+                  if f.estado == "ok" and f.score is not None and isinstance(f.ano, int))
+    return (anos[(len(anos) - 1) // 2], len(anos)) if anos else None
+
+
+def idade_dados_curta(r) -> str:
+    i = idade_dados(r)
+    if not i or i[0] >= int(r["ano_referencia"]):
+        return ""
+    return (f' · <span title="Cada fonte publica com atraso: metade dos {i[1]} indicadores usados é de {i[0]} ou '
+            f'anterior. Cada número na ficha diz o seu ano.">metade dos dados é de {i[0]} ou antes</span>')
+
+
 def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, med_outros=None) -> str:
     nome = l["nome_pt"]
     res = {**r["central"]["blocos"], **(r.get("coesao") or {}).get("blocos", {})}
@@ -1423,7 +1441,7 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
            f'<p class="menor">{html.escape(l["regiao_pt"])} · renda {l["rend_pt"].lower()}'
            + (f' · regime: <span title="Classificação Regimes of the World (V-Dem), {regime[1]}">{REGIME_TXT[regime[0]]}</span>'
               if regime else "")
-           + f' · dados de {r["ano_referencia"]}</p>')
+           + f' · ano avaliado {r["ano_referencia"]}{idade_dados_curta(r)}</p>')
     if not l["classificado"]:
         com = [area_min(b) for b, v in res.items() if b in AREAS and v.get("cobertura") and v["cobertura"] >= 0.5]
         if "econômicos" in (r.get("motivo_condicional") or "") and len(com) >= 5:
@@ -1708,12 +1726,12 @@ investimento.</p>
 <li><a href="metodo/tecnico.html">Documento técnico v{versao}</a> — todos os indicadores, pesos, escalas, fontes e
 alertas da versão em uso, gerado a partir da configuração que calcula as notas, com um exemplo de cálculo passo a passo
 e o histórico das versões.</li>
-<li><a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.html">Documento original do método (v{versao_doc})</a>
-(<a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.pdf">PDF</a>) — a fundamentação de cada escolha; as versões
-seguintes estão no histórico do documento técnico.</li>
 <li><a href="validacao.html">O método é confiável?</a> — o teste com os dados de 2005 a 2021, e
 <a href="sensibilidade.html">o que muda com outros pesos</a>.</li>
 </ul>
+<p class="menor">Histórico: <a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.html">documento original do método
+(v{versao_doc})</a> (<a href="metodo/Sistema_de_Analise_de_Pais_v{versao_doc}.pdf">PDF</a>), com a fundamentação de
+cada escolha. Não é a versão em uso: o que mudou desde então está no histórico do documento técnico.</p>
 </section>
 """
     return pagina(f"Como funciona — {NOME_SITE}", corpo, ativo="metodo")
@@ -1740,6 +1758,37 @@ def grafico_taxas(taxas) -> str:
     return f'<div class="hbars" role="img" aria-label="{desc}">{linhas}</div>'
 
 
+def renda_html(cmp: dict) -> str:
+    """Seção “A nota sabe mais do que a renda?” (backtest.comparar_com_renda)."""
+    q = cmp.get("qualquer")
+    if not q:
+        return ""
+    nomes = {"default": "Calote da dívida", "cambial": "Forte desvalorização da moeda", "qualquer": "Um dos dois"}
+    linhas = "".join(
+        f"<tr><th scope='row'>{nomes[k]}</th><td class='num'><strong>{_n(v['auc_nota'], 2)}</strong></td>"
+        f"<td class='num'>{_n(v['auc_pib'], 2)}</td>"
+        + (f"<td class='num'>+{_n(v['ic_diferenca'][0], 2)} a +{_n(v['ic_diferenca'][1], 2)}</td>"
+           if v.get("ic_diferenca") and v["ic_diferenca"][0] > 0 else
+           f"<td class='num'>{_n(v['ic_diferenca'][0], 2)} a {_n(v['ic_diferenca'][1], 2)}</td>" if v.get("ic_diferenca")
+           else "<td class='num'>—</td>") + "</tr>"
+        for k, v in cmp.items())
+    a0, a1 = q["anos"]
+    return f"""<h2>A nota sabe mais do que a renda do país?</h2>
+<p>Uma dúvida natural: a nota não seria só uma forma complicada de dizer quem é rico? Para testar, comparamos a nota com
+uma referência simples — o <strong>PIB per capita</strong> (em paridade de poder de compra, Banco Mundial) — nos
+<strong>mesmos países e anos</strong> ({_n(q['obs'], 0)} país-anos de {a0} a {a1}, {_n(q['crises'], 0)} com crise de
+dívida ou de moeda nos 3 anos seguintes).</p>
+<p>A medida é a capacidade de separar os países que tiveram crise dos que não tiveram: 0,50 é o acaso, 1,00 seria
+acertar sempre (em inglês, <em>AUC</em>). Não é uma correlação.</p>
+<div class="tabela"><table class="cmp"><thead><tr><th>Crise nos 3 anos seguintes</th><th class="num">Nota do método</th>
+<th class="num">Só o PIB per capita</th><th class="num">Vantagem da nota (IC 95%)</th></tr></thead><tbody>{linhas}
+</tbody></table></div>
+<p class="menor">O intervalo da vantagem foi calculado sorteando países inteiros (com todos os seus anos), porque os anos
+seguidos de um mesmo país não são independentes. Leitura honesta: a nota separa melhor do que a renda sozinha, e a
+diferença não se explica pelo acaso; mas é o mesmo período em que o método foi afinado, e isso não prova que cada
+indicador da nota seja necessário.</p>"""
+
+
 def pagina_validacao(raiz, taxas, versao: str | None = None) -> str:
     pasta = raiz / "resultados" / "backtest"
 
@@ -1747,11 +1796,18 @@ def pagina_validacao(raiz, taxas, versao: str | None = None) -> str:
         if nome == f"v{versao}":
             return " (versão em uso)"
         return " (rascunho, não publicado)" if "rascunho" in nome else ""
-    rel = [f'<li><a href="backtest/{v.name}.html">Relatório técnico — método {v.name}</a>{rotulo(v.name)}</li>'
-           for v in sorted(pasta.iterdir(), key=lambda v: (v.name != f"v{versao}", v.name))
-           if (v / "backtest.md").exists() and "-pesos-" not in v.name] if pasta.exists() else []
-    rel.insert(1 if rel else 0, '<li><a href="sensibilidade.html">E se os pesos fossem outros?</a> — o ranking de 2025 e '
-                                'a previsão de crises com quatro esquemas de pesos alternativos.</li>')
+    versoes = [v for v in sorted(pasta.iterdir(), key=lambda v: v.name)
+               if (v / "backtest.md").exists() and "-pesos-" not in v.name] if pasta.exists() else []
+    atual = [v for v in versoes if v.name == f"v{versao}"]
+    antigas = [f'<li><a href="backtest/{v.name}.html">Método {v.name}</a>{rotulo(v.name)}</li>'
+               for v in reversed(versoes) if v.name != f"v{versao}"]
+    rel = [f'<li><a href="backtest/{v.name}.html">Relatório técnico — método {v.name}</a> (versão em uso)</li>'
+           for v in atual]
+    rel.append('<li><a href="sensibilidade.html">E se os pesos fossem outros?</a> — o ranking de 2025 e '
+               'a previsão de crises com quatro esquemas de pesos alternativos.</li>')
+    historico = (f'<details class="tecnico"><summary>Relatórios das versões anteriores ({len(antigas)})</summary>'
+                 '<p class="menor">Guardados para consulta. Os resultados do site vêm só da versão em uso.</p>'
+                 f'<ul>{"".join(antigas)}</ul></details>' if antigas else "")
     grafico = grafico_taxas(taxas) if taxas else ""
     conclusao = ""
     if taxas:
@@ -1785,13 +1841,18 @@ pique?</p>
 {grafico}
 {conclusao}
 {exemplo}
+{renda_html(RENDA_CMP)}
 <h2>O que o teste não prova</h2>
 <ul>
 <li>Usamos os dados corrigidos de hoje, não os que se conheciam na época: o resultado real seria um pouco pior.</li>
+<li>O método foi ajustado olhando para estes mesmos anos. Um teste com anos que o método ainda não viu (2022 em
+diante) está <a href="metodo/tecnico.html#teste-futuro">definido com antecedência</a> e será publicado qualquer que seja
+o resultado.</li>
 <li>A nota descreve o estado do país; não diz quando, nem se, uma crise vai acontecer.</li>
 </ul>
 <h2>Para quem quer os detalhes</h2>
 <ul>{"".join(rel)}</ul>
+{historico}
 </section>
 """
     return pagina(f"O método é confiável? — {NOME_SITE}", corpo, ativo="")
@@ -1870,6 +1931,7 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
         l["_total"] = len(ok)
     primeiro = (res / str(ano) / "paises" / f"{linhas[0]['iso3']}.md").read_text(encoding="utf-8")
     versao = re.search(r"método v([\w.\-]+)\)", primeiro).group(1)
+    VERSAO_SITE[:] = [versao, str(ano)]
     cfg = carregar_config(config or raiz / "config" / f"v{versao}.yaml")
     from .paginas_extra import rotulos_vetos
     ROT_VETOS.clear()
@@ -1905,8 +1967,14 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     versao_doc = re.search(r"_v([\d.]+)\.pdf$", docs[-1].name).group(1) if docs else versao
     (saida / "metodo.html").write_text(pagina_metodo(cfg, versao, versao_doc), encoding="utf-8")
     CALIBRACAO.clear()
+    RENDA_CMP.clear()
     if p_of.exists():
         CALIBRACAO.update(calibracao(p_of))
+        pib = raiz / "cache" / "wb__NY.GDP.PCAP.PP.CD.json"
+        if pib.exists():
+            from .backtest import comparar_com_renda
+            import json as _json
+            RENDA_CMP.update(comparar_com_renda(p_of, _json.loads(pib.read_text(encoding="utf-8"))))
     (saida / "validacao.html").write_text(pagina_validacao(raiz, taxas, versao), encoding="utf-8")
     auto = raiz / "dados" / "auto" / str(ano)
     entradas = {l["iso3"]: yaml.safe_load((auto / f"{l['iso3']}.yaml").read_text(encoding="utf-8")) for l in linhas}

@@ -404,6 +404,7 @@ h3.sub { font-size: var(--t-sub); margin: var(--e-32) 0 var(--e-4); }
 .rodape strong { color: var(--texto-forte); }
 .rodape a { color: var(--texto-2); }
 .rodape a:hover { color: var(--texto-forte); }
+.rodape .versao-site { font-family: var(--fonte-mono); font-size: var(--t-nav); text-transform: uppercase; letter-spacing: -0.02em; color: var(--texto); }
 
 /* ———————————————————————————————— responsivo */
 @media (max-width: 900px) {

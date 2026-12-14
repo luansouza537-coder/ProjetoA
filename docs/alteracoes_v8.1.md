@@ -68,3 +68,23 @@ depois da conversão para PT-BR; valores extremos (Nauru, Sudão do Sul, Surinam
     Intermediário; Moçambique de Crítico para Frágil.
 - **Nome da classe.** “Intermédio” (português de Portugal) passa a **“Intermediário”** em todo o projeto,
   incluindo os resultados guardados e os backtests. Os limites de nota não mudam.
+
+## Transparência (dez. 2026, sem mudar o cálculo)
+
+Consenso de duas revisões críticas independentes: nenhum indicador novo e nenhuma mudança na nota; primeiro deixar
+claro o que a nota é e testá-la em anos novos.
+
+- **Versão congelada e teste com anos novos** (`docs/teste_futuro.md`, também no documento técnico, seção 6): o que
+  fica congelado, as crises que contam, a janela, as métricas e o que conta como sucesso, escritos antes de ver os
+  resultados. Etapa retrospectiva (notas de 2022–2024) e prospectiva (as notas de 2025 publicadas agora, contra as
+  crises de 2026–2028).
+- **A nota contra o PIB per capita** (página “O método é confiável?”): nos mesmos 2 714 país-anos, AUC 0,71 contra
+  0,59 para default ou crise cambial; vantagem de +0,08 a +0,19 (IC 95% sorteando países inteiros).
+  `pipeline.backtest.comparar_com_renda`.
+- **Selo de versão** no rodapé de todas as páginas (método, ano avaliado, data do cálculo).
+- **Histórico recolhido**: os relatórios das versões antigas ficam numa lista fechada; o documento da v6.7 aparece
+  como histórico, não como documentação principal.
+- **“O que mudou”** ganha a coluna “Tipo”: mudança nos dados do país, evento (guerra ou calote), revisão de dados ou do
+  método, ou dados disponíveis.
+- **Ficha do país**: quando metade dos dados é de um ano anterior ao avaliado, o cabeçalho diz; a explicação da classe
+  lembra que é uma média do passado, não uma previsão para o país.
