@@ -16,7 +16,7 @@ ABW,Aruba,conta_corrente,Saldo com o exterior,11.6,2025,medido,FMI WEO (BCA_NGDP
 ABW,Aruba,reservas_meses,Reservas em moeda estrangeira,5.8238,2023,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
 ABW,Aruba,ied_liquido,Investimento estrangeiro líquido,-5.1336,2023,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
 ABW,Aruba,remessas,Dinheiro enviado por emigrantes,1.04,2023,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-ABW,Aruba,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
+ABW,Aruba,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 16,56 em 2010, antigo demais para a nota)"
 ABW,Aruba,matricula_superior,Acesso ao ensino superior,14.0655,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 ABW,Aruba,wgi_ge,Eficácia do governo,79.4118,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 ABW,Aruba,agua,Acesso a água potável,96.7398,2016,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -204,8 +204,8 @@ AGO,Angola,desemprego,Desemprego,14.108,2025,medido,Banco Mundial WDI (SL.UEM.TO
 AGO,Angola,informalidade,Emprego precário (por conta própria ou familiar),66.2666,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 AGO,Angola,neet,Jovens sem estudar nem trabalhar,24.903,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 AGO,Angola,informalidade_oit,Emprego informal (sem contrato nem proteção social),94.488,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-AGO,Angola,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-AGO,Angola,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+AGO,Angola,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,51 em 2018, antigo demais para a nota)"
+AGO,Angola,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 39,3 em 2018, antigo demais para a nota)"
 AGO,Angola,mortalidade_infantil,Mortalidade infantil,32.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 AGO,Angola,oop_saude,Saúde paga do próprio bolso,32.5467,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 AGO,Angola,matricula_superior,Acesso ao ensino superior,9.9549,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -505,8 +505,8 @@ ARE,Emirados Árabes Unidos,desemprego,Desemprego,2.174,2025,medido,Banco Mundia
 ARE,Emirados Árabes Unidos,informalidade,Emprego precário (por conta própria ou familiar),1.5011,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ARE,Emirados Árabes Unidos,neet,Jovens sem estudar nem trabalhar,7.457,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ARE,Emirados Árabes Unidos,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.975,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-ARE,Emirados Árabes Unidos,gini,Desigualdade de renda,0.315,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-ARE,Emirados Árabes Unidos,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+ARE,Emirados Árabes Unidos,gini,Desigualdade de renda,0.315,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,26 em 2018, antigo demais para a nota)"
+ARE,Emirados Árabes Unidos,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0 em 2018, antigo demais para a nota)"
 ARE,Emirados Árabes Unidos,mortalidade_infantil,Mortalidade infantil,3.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ARE,Emirados Árabes Unidos,oop_saude,Saúde paga do próprio bolso,9.6662,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 ARE,Emirados Árabes Unidos,matricula_superior,Acesso ao ensino superior,63.7384,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -1206,10 +1206,10 @@ AZE,Azerbaijão,remessas,Dinheiro enviado por emigrantes,1.965,2025,medido,Banco
 AZE,Azerbaijão,dep_energia,Energia importada,-254.6567,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 AZE,Azerbaijão,desemprego,Desemprego,5.457,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 AZE,Azerbaijão,informalidade,Emprego precário (por conta própria ou familiar),53.8408,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-AZE,Azerbaijão,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
+AZE,Azerbaijão,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 9,64 em 2010, antigo demais para a nota)"
 AZE,Azerbaijão,informalidade_oit,Emprego informal (sem contrato nem proteção social),53.8408,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-AZE,Azerbaijão,gini,Desigualdade de renda,0.292,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2005)
-AZE,Azerbaijão,pobreza_monetaria,Pobreza extrema,0.2,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2005)
+AZE,Azerbaijão,gini,Desigualdade de renda,0.292,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,27 em 2005, antigo demais para a nota)"
+AZE,Azerbaijão,pobreza_monetaria,Pobreza extrema,0.2,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0 em 2005, antigo demais para a nota)"
 AZE,Azerbaijão,mortalidade_infantil,Mortalidade infantil,12.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 AZE,Azerbaijão,oop_saude,Saúde paga do próprio bolso,64.6321,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 AZE,Azerbaijão,matricula_superior,Acesso ao ensino superior,41.3414,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -2447,10 +2447,10 @@ BLZ,Belize,ied_liquido,Investimento estrangeiro líquido,-0.0347,2025,medido,Ban
 BLZ,Belize,remessas,Dinheiro enviado por emigrantes,3.7226,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 BLZ,Belize,desemprego,Desemprego,8.856,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 BLZ,Belize,informalidade,Emprego precário (por conta própria ou familiar),29.8422,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-BLZ,Belize,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+BLZ,Belize,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 24,88 em 2019, antigo demais para a nota)"
 BLZ,Belize,informalidade_oit,Emprego informal (sem contrato nem proteção social),29.8422,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-BLZ,Belize,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-BLZ,Belize,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+BLZ,Belize,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,4 em 2018, antigo demais para a nota)"
+BLZ,Belize,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 1 em 2018, antigo demais para a nota)"
 BLZ,Belize,mortalidade_infantil,Mortalidade infantil,10.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BLZ,Belize,oop_saude,Saúde paga do próprio bolso,26.7814,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 BLZ,Belize,matricula_superior,Acesso ao ensino superior,24.8099,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -2536,7 +2536,7 @@ BMU,Bermudas,va_manufatura,Peso da indústria transformadora,0.3102,2024,medido,
 BMU,Bermudas,balanca_comercial,Exportações menos importações,30.087,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
 BMU,Bermudas,ied_liquido,Investimento estrangeiro líquido,0.9109,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
 BMU,Bermudas,remessas,Dinheiro enviado por emigrantes,24.2328,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-BMU,Bermudas,neet,Jovens sem estudar nem trabalhar,15.089,2025,triangulado,Imputação prudente: percentil 25 de 56 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
+BMU,Bermudas,neet,Jovens sem estudar nem trabalhar,15.089,2025,triangulado,Imputação prudente: percentil 25 de 56 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 6,79 em 2010, antigo demais para a nota)"
 BMU,Bermudas,matricula_superior,Acesso ao ensino superior,17.3357,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
 BMU,Bermudas,wgi_ge,Eficácia do governo,89.7059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
 BMU,Bermudas,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
@@ -2545,7 +2545,7 @@ BMU,Bermudas,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial 
 BMU,Bermudas,movel,Celulares,96.6768,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 BMU,Bermudas,internet,Usuários de internet,98.37,2017,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 BMU,Bermudas,conclusao_primario,Crianças que concluem os anos iniciais do ensino fundamental,102.1944,2015,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão dos anos iniciais do ensino fundamental (pode passar de 100%)
-BMU,Bermudas,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),65.8416,2025,triangulado,Imputação prudente: percentil 25 de 74 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+BMU,Bermudas,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),65.8416,2025,triangulado,Imputação prudente: percentil 25 de 74 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 83,33 em 2017, antigo demais para a nota)"
 BMU,Bermudas,wgi_pv,Estabilidade política,83.9806,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 BMU,Bermudas,wgi_rq,Qualidade das regras para empresas,75.4902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
 BMU,Bermudas,wgi_cc,Controle da corrupção,84.466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
@@ -2839,10 +2839,10 @@ BRB,Barbados,ied_liquido,Investimento estrangeiro líquido,3.5542,2017,medido,Ba
 BRB,Barbados,remessas,Dinheiro enviado por emigrantes,1.4567,2017,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 BRB,Barbados,desemprego,Desemprego,6.524,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 BRB,Barbados,informalidade,Emprego precário (por conta própria ou familiar),18.8021,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-BRB,Barbados,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+BRB,Barbados,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 28,99 em 2016, antigo demais para a nota)"
 BRB,Barbados,informalidade_oit,Emprego informal (sem contrato nem proteção social),18.8021,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-BRB,Barbados,gini,Desigualdade de renda,0.455,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
-BRB,Barbados,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+BRB,Barbados,gini,Desigualdade de renda,0.455,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,34 em 2016, antigo demais para a nota)"
+BRB,Barbados,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 1,7 em 2016, antigo demais para a nota)"
 BRB,Barbados,mortalidade_infantil,Mortalidade infantil,9.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BRB,Barbados,oop_saude,Saúde paga do próprio bolso,49.4934,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 BRB,Barbados,matricula_superior,Acesso ao ensino superior,50.8011,2025,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -3157,8 +3157,8 @@ BWA,Botsuana,desemprego,Desemprego,24.477,2025,medido,Banco Mundial WDI (SL.UEM.
 BWA,Botsuana,informalidade,Emprego precário (por conta própria ou familiar),25.6101,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BWA,Botsuana,neet,Jovens sem estudar nem trabalhar,37.998,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 BWA,Botsuana,informalidade_oit,Emprego informal (sem contrato nem proteção social),75.582,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-BWA,Botsuana,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
-BWA,Botsuana,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+BWA,Botsuana,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,55 em 2015, antigo demais para a nota)"
+BWA,Botsuana,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 21,4 em 2015, antigo demais para a nota)"
 BWA,Botsuana,mortalidade_infantil,Mortalidade infantil,32.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BWA,Botsuana,oop_saude,Saúde paga do próprio bolso,4.2587,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 BWA,Botsuana,matricula_superior,Acesso ao ensino superior,21.4088,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -3751,7 +3751,7 @@ CHN,China,remessas,Dinheiro enviado por emigrantes,0.1539,2025,medido,Banco Mund
 CHN,China,dep_energia,Energia importada,24.0192,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 CHN,China,desemprego,Desemprego,4.615,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 CHN,China,informalidade,Emprego precário (por conta própria ou familiar),33.3993,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-CHN,China,neet,Jovens sem estudar nem trabalhar,30.09,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2000)
+CHN,China,neet,Jovens sem estudar nem trabalhar,30.09,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 12,69 em 2000, antigo demais para a nota)"
 CHN,China,informalidade_oit,Emprego informal (sem contrato nem proteção social),33.3993,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 CHN,China,gini,Desigualdade de renda,0.36,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 CHN,China,pobreza_monetaria,Pobreza extrema,0.0,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
@@ -4216,10 +4216,10 @@ COG,Congo (Rep.),remessas,Dinheiro enviado por emigrantes,0.2965,2021,medido,Ban
 COG,Congo (Rep.),dep_energia,Energia importada,-370.8278,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 COG,Congo (Rep.),desemprego,Desemprego,19.876,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 COG,Congo (Rep.),informalidade,Emprego precário (por conta própria ou familiar),75.8942,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-COG,Congo (Rep.),neet,Jovens sem estudar nem trabalhar,31.61,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2009)
+COG,Congo (Rep.),neet,Jovens sem estudar nem trabalhar,31.61,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 22,27 em 2009, antigo demais para a nota)"
 COG,Congo (Rep.),informalidade_oit,Emprego informal (sem contrato nem proteção social),75.8942,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-COG,Congo (Rep.),gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
-COG,Congo (Rep.),pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
+COG,Congo (Rep.),gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,49 em 2011, antigo demais para a nota)"
+COG,Congo (Rep.),pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 39,2 em 2011, antigo demais para a nota)"
 COG,Congo (Rep.),mortalidade_infantil,Mortalidade infantil,27.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 COG,Congo (Rep.),oop_saude,Saúde paga do próprio bolso,27.9707,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 COG,Congo (Rep.),matricula_superior,Acesso ao ensino superior,10.3812,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -4562,10 +4562,10 @@ CPV,Cabo Verde,ied_liquido,Investimento estrangeiro líquido,4.1921,2025,medido,
 CPV,Cabo Verde,remessas,Dinheiro enviado por emigrantes,11.6733,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 CPV,Cabo Verde,desemprego,Desemprego,11.939,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 CPV,Cabo Verde,informalidade,Emprego precário (por conta própria ou familiar),34.2567,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-CPV,Cabo Verde,neet,Jovens sem estudar nem trabalhar,34.61,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+CPV,Cabo Verde,neet,Jovens sem estudar nem trabalhar,34.61,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 27,99 em 2019, antigo demais para a nota)"
 CPV,Cabo Verde,informalidade_oit,Emprego informal (sem contrato nem proteção social),34.2567,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-CPV,Cabo Verde,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
-CPV,Cabo Verde,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+CPV,Cabo Verde,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,42 em 2015, antigo demais para a nota)"
+CPV,Cabo Verde,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 14,6 em 2015, antigo demais para a nota)"
 CPV,Cabo Verde,mortalidade_infantil,Mortalidade infantil,10.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 CPV,Cabo Verde,oop_saude,Saúde paga do próprio bolso,25.7399,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 CPV,Cabo Verde,matricula_superior,Acesso ao ensino superior,24.2906,2018,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -5301,8 +5301,8 @@ DJI,Djibuti,desemprego,Desemprego,26.015,2025,medido,Banco Mundial WDI (SL.UEM.T
 DJI,Djibuti,informalidade,Emprego precário (por conta própria ou familiar),30.2894,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 DJI,Djibuti,neet,Jovens sem estudar nem trabalhar,44.025,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 DJI,Djibuti,informalidade_oit,Emprego informal (sem contrato nem proteção social),55.444,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-DJI,Djibuti,gini,Desigualdade de renda,0.355,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-DJI,Djibuti,pobreza_monetaria,Pobreza extrema,5.8,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+DJI,Djibuti,gini,Desigualdade de renda,0.355,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,42 em 2017, antigo demais para a nota)"
+DJI,Djibuti,pobreza_monetaria,Pobreza extrema,5.8,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 25,4 em 2017, antigo demais para a nota)"
 DJI,Djibuti,mortalidade_infantil,Mortalidade infantil,43.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 DJI,Djibuti,oop_saude,Saúde paga do próprio bolso,28.8415,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 DJI,Djibuti,matricula_superior,Acesso ao ensino superior,5.1601,2011,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -5728,10 +5728,10 @@ DZA,Argélia,remessas,Dinheiro enviado por emigrantes,0.5891,2025,medido,Banco M
 DZA,Argélia,dep_energia,Energia importada,-119.3127,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 DZA,Argélia,desemprego,Desemprego,11.633,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 DZA,Argélia,informalidade,Emprego precário (por conta própria ou familiar),25.5565,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-DZA,Argélia,neet,Jovens sem estudar nem trabalhar,29.39,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+DZA,Argélia,neet,Jovens sem estudar nem trabalhar,29.39,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 20,95 em 2017, antigo demais para a nota)"
 DZA,Argélia,informalidade_oit,Emprego informal (sem contrato nem proteção social),25.5565,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-DZA,Argélia,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
-DZA,Argélia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
+DZA,Argélia,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,28 em 2011, antigo demais para a nota)"
+DZA,Argélia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0 em 2011, antigo demais para a nota)"
 DZA,Argélia,mortalidade_infantil,Mortalidade infantil,19.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 DZA,Argélia,oop_saude,Saúde paga do próprio bolso,45.0022,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 DZA,Argélia,matricula_superior,Acesso ao ensino superior,54.4283,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -6608,8 +6608,8 @@ FJI,Fiji,desemprego,Desemprego,5.347,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.
 FJI,Fiji,informalidade,Emprego precário (por conta própria ou familiar),32.7871,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 FJI,Fiji,neet,Jovens sem estudar nem trabalhar,20.786,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 FJI,Fiji,informalidade_oit,Emprego informal (sem contrato nem proteção social),45.702,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-FJI,Fiji,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-FJI,Fiji,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+FJI,Fiji,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,31 em 2019, antigo demais para a nota)"
+FJI,Fiji,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 4,7 em 2019, antigo demais para a nota)"
 FJI,Fiji,mortalidade_infantil,Mortalidade infantil,23.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 FJI,Fiji,oop_saude,Saúde paga do próprio bolso,8.3142,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 FJI,Fiji,matricula_superior,Acesso ao ensino superior,75.009,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -6859,9 +6859,9 @@ FSM,Micronésia,conta_corrente,Saldo com o exterior,3.7,2025,medido,FMI WEO (BCA
 FSM,Micronésia,reservas_meses,Reservas em moeda estrangeira,5.2823,2014,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
 FSM,Micronésia,ied_liquido,Investimento estrangeiro líquido,6.5573,2014,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
 FSM,Micronésia,remessas,Dinheiro enviado por emigrantes,7.3857,2014,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-FSM,Micronésia,neet,Jovens sem estudar nem trabalhar,30.09,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
-FSM,Micronésia,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
-FSM,Micronésia,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+FSM,Micronésia,neet,Jovens sem estudar nem trabalhar,30.09,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 28,67 em 2014, antigo demais para a nota)"
+FSM,Micronésia,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,4 em 2013, antigo demais para a nota)"
+FSM,Micronésia,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 26,1 em 2013, antigo demais para a nota)"
 FSM,Micronésia,mortalidade_infantil,Mortalidade infantil,20.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 FSM,Micronésia,oop_saude,Saúde paga do próprio bolso,2.5811,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 FSM,Micronésia,matricula_superior,Acesso ao ensino superior,13.3582,2000,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -6951,8 +6951,8 @@ GAB,Gabão,desemprego,Desemprego,20.154,2025,medido,Banco Mundial WDI (SL.UEM.TO
 GAB,Gabão,informalidade,Emprego precário (por conta própria ou familiar),29.8054,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 GAB,Gabão,neet,Jovens sem estudar nem trabalhar,20.207,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 GAB,Gabão,informalidade_oit,Emprego informal (sem contrato nem proteção social),86.054,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-GAB,Gabão,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-GAB,Gabão,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+GAB,Gabão,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,38 em 2017, antigo demais para a nota)"
+GAB,Gabão,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 3,8 em 2017, antigo demais para a nota)"
 GAB,Gabão,mortalidade_infantil,Mortalidade infantil,25.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GAB,Gabão,oop_saude,Saúde paga do próprio bolso,17.2715,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 GAB,Gabão,matricula_superior,Acesso ao ensino superior,7.6553,2003,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -7297,8 +7297,8 @@ GHA,Gana,desemprego,Desemprego,2.979,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.
 GHA,Gana,informalidade,Emprego precário (por conta própria ou familiar),59.9597,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 GHA,Gana,neet,Jovens sem estudar nem trabalhar,18.233,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 GHA,Gana,informalidade_oit,Emprego informal (sem contrato nem proteção social),89.952,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-GHA,Gana,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
-GHA,Gana,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+GHA,Gana,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,43 em 2016, antigo demais para a nota)"
+GHA,Gana,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 39 em 2016, antigo demais para a nota)"
 GHA,Gana,mortalidade_infantil,Mortalidade infantil,27.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GHA,Gana,oop_saude,Saúde paga do próprio bolso,26.6772,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 GHA,Gana,matricula_superior,Acesso ao ensino superior,21.3308,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -7438,10 +7438,10 @@ GIN,Guiné,ied_liquido,Investimento estrangeiro líquido,5.6053,2024,medido,Banc
 GIN,Guiné,remessas,Dinheiro enviado por emigrantes,2.4648,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 GIN,Guiné,desemprego,Desemprego,5.163,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 GIN,Guiné,informalidade,Emprego precário (por conta própria ou familiar),79.1688,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-GIN,Guiné,neet,Jovens sem estudar nem trabalhar,31.61,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+GIN,Guiné,neet,Jovens sem estudar nem trabalhar,31.61,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 34,3 em 2019, antigo demais para a nota)"
 GIN,Guiné,informalidade_oit,Emprego informal (sem contrato nem proteção social),79.1688,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-GIN,Guiné,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-GIN,Guiné,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+GIN,Guiné,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,3 em 2018, antigo demais para a nota)"
+GIN,Guiné,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 11,7 em 2018, antigo demais para a nota)"
 GIN,Guiné,mortalidade_infantil,Mortalidade infantil,59.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GIN,Guiné,oop_saude,Saúde paga do próprio bolso,54.4157,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 GIN,Guiné,matricula_superior,Acesso ao ensino superior,10.8547,2014,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -7970,8 +7970,8 @@ GRD,Granada,ied_liquido,Investimento estrangeiro líquido,12.2721,2025,medido,Ba
 GRD,Granada,remessas,Dinheiro enviado por emigrantes,3.3452,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 GRD,Granada,neet,Jovens sem estudar nem trabalhar,20.092,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 GRD,Granada,informalidade_oit,Emprego informal (sem contrato nem proteção social),48.048,2023,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-GRD,Granada,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-GRD,Granada,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+GRD,Granada,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,44 em 2018, antigo demais para a nota)"
+GRD,Granada,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,8 em 2018, antigo demais para a nota)"
 GRD,Granada,mortalidade_infantil,Mortalidade infantil,16.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GRD,Granada,oop_saude,Saúde paga do próprio bolso,48.4813,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 GRD,Granada,matricula_superior,Acesso ao ensino superior,99.9892,2018,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -8707,10 +8707,10 @@ HTI,Haiti,ied_liquido,Investimento estrangeiro líquido,0.0825,2024,medido,Banco
 HTI,Haiti,remessas,Dinheiro enviado por emigrantes,16.9486,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 HTI,Haiti,desemprego,Desemprego,14.944,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 HTI,Haiti,informalidade,Emprego precário (por conta própria ou familiar),76.0359,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-HTI,Haiti,neet,Jovens sem estudar nem trabalhar,29.025,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
+HTI,Haiti,neet,Jovens sem estudar nem trabalhar,29.025,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 21,09 em 2012, antigo demais para a nota)"
 HTI,Haiti,informalidade_oit,Emprego informal (sem contrato nem proteção social),76.0359,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-HTI,Haiti,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
-HTI,Haiti,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
+HTI,Haiti,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,41 em 2012, antigo demais para a nota)"
+HTI,Haiti,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 40,4 em 2012, antigo demais para a nota)"
 HTI,Haiti,mortalidade_infantil,Mortalidade infantil,39.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 HTI,Haiti,oop_saude,Saúde paga do próprio bolso,52.4041,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 HTI,Haiti,lays,Anos de escola com aprendizagem efetiva,6.1499,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
@@ -8818,8 +8818,8 @@ HUN,Hungria,desemprego,Desemprego,4.521,2025,medido,Banco Mundial WDI (SL.UEM.TO
 HUN,Hungria,informalidade,Emprego precário (por conta própria ou familiar),7.8294,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 HUN,Hungria,neet,Jovens sem estudar nem trabalhar,9.547,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 HUN,Hungria,informalidade_oit,Emprego informal (sem contrato nem proteção social),7.8294,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-HUN,Hungria,gini,Desigualdade de renda,0.307,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-HUN,Hungria,pobreza_monetaria,Pobreza extrema,0.3,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+HUN,Hungria,gini,Desigualdade de renda,0.307,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,31 em 2017, antigo demais para a nota)"
+HUN,Hungria,pobreza_monetaria,Pobreza extrema,0.3,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,9 em 2017, antigo demais para a nota)"
 HUN,Hungria,mortalidade_infantil,Mortalidade infantil,3.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 HUN,Hungria,oop_saude,Saúde paga do próprio bolso,23.06,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 HUN,Hungria,matricula_superior,Acesso ao ensino superior,60.5169,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -9532,8 +9532,8 @@ ISL,Islândia,desemprego,Desemprego,3.625,2025,medido,Banco Mundial WDI (SL.UEM.
 ISL,Islândia,informalidade,Emprego precário (por conta própria ou familiar),8.3973,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ISL,Islândia,neet,Jovens sem estudar nem trabalhar,3.998,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ISL,Islândia,informalidade_oit,Emprego informal (sem contrato nem proteção social),8.3973,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-ISL,Islândia,gini,Desigualdade de renda,0.307,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-ISL,Islândia,pobreza_monetaria,Pobreza extrema,0.3,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+ISL,Islândia,gini,Desigualdade de renda,0.307,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,27 em 2019, antigo demais para a nota)"
+ISL,Islândia,pobreza_monetaria,Pobreza extrema,0.3,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,1 em 2019, antigo demais para a nota)"
 ISL,Islândia,mortalidade_infantil,Mortalidade infantil,2.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ISL,Islândia,oop_saude,Saúde paga do próprio bolso,14.8799,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 ISL,Islândia,matricula_superior,Acesso ao ensino superior,76.5201,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -9985,8 +9985,8 @@ JOR,Jordânia,desemprego,Desemprego,16.535,2025,medido,Banco Mundial WDI (SL.UEM
 JOR,Jordânia,informalidade,Emprego precário (por conta própria ou familiar),7.8571,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 JOR,Jordânia,neet,Jovens sem estudar nem trabalhar,29.39,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 JOR,Jordânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),54.223,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-JOR,Jordânia,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
-JOR,Jordânia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
+JOR,Jordânia,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,34 em 2010, antigo demais para a nota)"
+JOR,Jordânia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,1 em 2010, antigo demais para a nota)"
 JOR,Jordânia,mortalidade_infantil,Mortalidade infantil,12.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 JOR,Jordânia,oop_saude,Saúde paga do próprio bolso,34.4679,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 JOR,Jordânia,matricula_superior,Acesso ao ensino superior,35.9184,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -10099,7 +10099,7 @@ JPN,Japão,remessas,Dinheiro enviado por emigrantes,0.1066,2025,medido,Banco Mun
 JPN,Japão,dep_energia,Energia importada,87.276,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 JPN,Japão,desemprego,Desemprego,2.451,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 JPN,Japão,informalidade,Emprego precário (por conta própria ou familiar),7.4873,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-JPN,Japão,neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+JPN,Japão,neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 3,14 em 2019, antigo demais para a nota)"
 JPN,Japão,informalidade_oit,Emprego informal (sem contrato nem proteção social),7.4873,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 JPN,Japão,gini,Desigualdade de renda,0.323,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 JPN,Japão,pobreza_monetaria,Pobreza extrema,1.2,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
@@ -10212,7 +10212,7 @@ KAZ,Cazaquistão,remessas,Dinheiro enviado por emigrantes,0.0773,2025,medido,Ban
 KAZ,Cazaquistão,dep_energia,Energia importada,-112.4136,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 KAZ,Cazaquistão,desemprego,Desemprego,4.771,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 KAZ,Cazaquistão,informalidade,Emprego precário (por conta própria ou familiar),24.7895,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-KAZ,Cazaquistão,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+KAZ,Cazaquistão,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 9,49 em 2016, antigo demais para a nota)"
 KAZ,Cazaquistão,informalidade_oit,Emprego informal (sem contrato nem proteção social),24.7895,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 KAZ,Cazaquistão,gini,Desigualdade de renda,0.292,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 KAZ,Cazaquistão,pobreza_monetaria,Pobreza extrema,0.0,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
@@ -10856,7 +10856,7 @@ KOR,Coreia do Sul,remessas,Dinheiro enviado por emigrantes,0.3776,2025,medido,Ba
 KOR,Coreia do Sul,dep_energia,Energia importada,83.2427,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 KOR,Coreia do Sul,desemprego,Desemprego,2.683,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 KOR,Coreia do Sul,informalidade,Emprego precário (por conta própria ou familiar),17.6868,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-KOR,Coreia do Sul,neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2002)
+KOR,Coreia do Sul,neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 10,76 em 2002, antigo demais para a nota)"
 KOR,Coreia do Sul,informalidade_oit,Emprego informal (sem contrato nem proteção social),17.6868,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 KOR,Coreia do Sul,gini,Desigualdade de renda,0.329,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 KOR,Coreia do Sul,pobreza_monetaria,Pobreza extrema,0.1,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
@@ -11194,7 +11194,7 @@ LBN,Líbano,remessas,Dinheiro enviado por emigrantes,33.3498,2023,medido,Banco M
 LBN,Líbano,dep_energia,Energia importada,89.4725,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 LBN,Líbano,desemprego,Desemprego,10.985,2023,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 LBN,Líbano,informalidade,Emprego precário (por conta própria ou familiar),19.3941,2023,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-LBN,Líbano,neet,Jovens sem estudar nem trabalhar,28.524,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+LBN,Líbano,neet,Jovens sem estudar nem trabalhar,28.524,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 23,52 em 2019, antigo demais para a nota)"
 LBN,Líbano,informalidade_oit,Emprego informal (sem contrato nem proteção social),19.3941,2023,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 LBN,Líbano,gini,Desigualdade de renda,0.355,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 LBN,Líbano,pobreza_monetaria,Pobreza extrema,5.8,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
@@ -11305,10 +11305,10 @@ LBR,Libéria,ied_liquido,Investimento estrangeiro líquido,8.299,2024,medido,Ban
 LBR,Libéria,remessas,Dinheiro enviado por emigrantes,21.2758,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 LBR,Libéria,desemprego,Desemprego,2.884,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 LBR,Libéria,informalidade,Emprego precário (por conta própria ou familiar),76.8506,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-LBR,Libéria,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+LBR,Libéria,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 39,94 em 2017, antigo demais para a nota)"
 LBR,Libéria,informalidade_oit,Emprego informal (sem contrato nem proteção social),76.8506,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-LBR,Libéria,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
-LBR,Libéria,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+LBR,Libéria,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,35 em 2016, antigo demais para a nota)"
+LBR,Libéria,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 33,6 em 2016, antigo demais para a nota)"
 LBR,Libéria,mortalidade_infantil,Mortalidade infantil,63.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LBR,Libéria,oop_saude,Saúde paga do próprio bolso,63.2389,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 LBR,Libéria,matricula_superior,Acesso ao ensino superior,10.8385,2012,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -11519,8 +11519,8 @@ LCA,Santa Lúcia,desemprego,Desemprego,9.452,2025,medido,Banco Mundial WDI (SL.U
 LCA,Santa Lúcia,informalidade,Emprego precário (por conta própria ou familiar),21.9865,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LCA,Santa Lúcia,neet,Jovens sem estudar nem trabalhar,25.504,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LCA,Santa Lúcia,informalidade_oit,Emprego informal (sem contrato nem proteção social),29.212,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LCA,Santa Lúcia,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
-LCA,Santa Lúcia,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+LCA,Santa Lúcia,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,44 em 2015, antigo demais para a nota)"
+LCA,Santa Lúcia,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,1 em 2015, antigo demais para a nota)"
 LCA,Santa Lúcia,mortalidade_infantil,Mortalidade infantil,15.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LCA,Santa Lúcia,oop_saude,Saúde paga do próprio bolso,37.1449,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 LCA,Santa Lúcia,matricula_superior,Acesso ao ensino superior,15.0396,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -11672,8 +11672,8 @@ LKA,Sri Lanka,desemprego,Desemprego,4.005,2025,medido,Banco Mundial WDI (SL.UEM.
 LKA,Sri Lanka,informalidade,Emprego precário (por conta própria ou familiar),39.2438,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LKA,Sri Lanka,neet,Jovens sem estudar nem trabalhar,17.234,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LKA,Sri Lanka,informalidade_oit,Emprego informal (sem contrato nem proteção social),64.358,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LKA,Sri Lanka,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-LKA,Sri Lanka,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+LKA,Sri Lanka,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,38 em 2019, antigo demais para a nota)"
+LKA,Sri Lanka,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 2,7 em 2019, antigo demais para a nota)"
 LKA,Sri Lanka,mortalidade_infantil,Mortalidade infantil,5.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LKA,Sri Lanka,oop_saude,Saúde paga do próprio bolso,54.8107,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 LKA,Sri Lanka,matricula_superior,Acesso ao ensino superior,20.7413,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -11793,8 +11793,8 @@ LSO,Lesoto,desemprego,Desemprego,16.315,2025,medido,Banco Mundial WDI (SL.UEM.TO
 LSO,Lesoto,informalidade,Emprego precário (por conta própria ou familiar),32.6386,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LSO,Lesoto,neet,Jovens sem estudar nem trabalhar,37.98,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LSO,Lesoto,informalidade_oit,Emprego informal (sem contrato nem proteção social),89.134,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LSO,Lesoto,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-LSO,Lesoto,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+LSO,Lesoto,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,45 em 2017, antigo demais para a nota)"
+LSO,Lesoto,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 41,9 em 2017, antigo demais para a nota)"
 LSO,Lesoto,mortalidade_infantil,Mortalidade infantil,56.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LSO,Lesoto,oop_saude,Saúde paga do próprio bolso,13.1971,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 LSO,Lesoto,matricula_superior,Acesso ao ensino superior,9.9384,2018,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -12240,7 +12240,7 @@ MAC,"Macau, RAE da China",ied_liquido,Investimento estrangeiro líquido,0.2065,2
 MAC,"Macau, RAE da China",remessas,Dinheiro enviado por emigrantes,0.3339,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 MAC,"Macau, RAE da China",desemprego,Desemprego,2.347,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 MAC,"Macau, RAE da China",informalidade,Emprego precário (por conta própria ou familiar),3.3264,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-MAC,"Macau, RAE da China",neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+MAC,"Macau, RAE da China",neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 4,96 em 2016, antigo demais para a nota)"
 MAC,"Macau, RAE da China",informalidade_oit,Emprego informal (sem contrato nem proteção social),3.3264,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 MAC,"Macau, RAE da China",matricula_superior,Acesso ao ensino superior,141.8648,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
 MAC,"Macau, RAE da China",lays,Anos de escola com aprendizagem efetiva,11.5738,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
@@ -12349,10 +12349,10 @@ MAR,Marrocos,remessas,Dinheiro enviado por emigrantes,7.4882,2025,medido,Banco M
 MAR,Marrocos,dep_energia,Energia importada,93.886,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 MAR,Marrocos,desemprego,Desemprego,9.0,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 MAR,Marrocos,informalidade,Emprego precário (por conta própria ou familiar),35.537,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-MAR,Marrocos,neet,Jovens sem estudar nem trabalhar,28.524,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+MAR,Marrocos,neet,Jovens sem estudar nem trabalhar,28.524,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 35,27 em 2014, antigo demais para a nota)"
 MAR,Marrocos,informalidade_oit,Emprego informal (sem contrato nem proteção social),35.537,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-MAR,Marrocos,gini,Desigualdade de renda,0.355,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
-MAR,Marrocos,pobreza_monetaria,Pobreza extrema,5.8,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+MAR,Marrocos,gini,Desigualdade de renda,0.355,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,4 em 2013, antigo demais para a nota)"
+MAR,Marrocos,pobreza_monetaria,Pobreza extrema,5.8,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 3,7 em 2013, antigo demais para a nota)"
 MAR,Marrocos,mortalidade_infantil,Mortalidade infantil,14.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MAR,Marrocos,oop_saude,Saúde paga do próprio bolso,37.2543,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MAR,Marrocos,matricula_superior,Acesso ao ensino superior,48.184,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -12750,10 +12750,10 @@ MDV,Maldivas,ied_liquido,Investimento estrangeiro líquido,11.0719,2025,medido,B
 MDV,Maldivas,remessas,Dinheiro enviado por emigrantes,0.0767,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 MDV,Maldivas,desemprego,Desemprego,4.514,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 MDV,Maldivas,informalidade,Emprego precário (por conta própria ou familiar),16.9072,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-MDV,Maldivas,neet,Jovens sem estudar nem trabalhar,24.686,2025,triangulado,Imputação prudente: percentil 25 de 43 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MDV,Maldivas,neet,Jovens sem estudar nem trabalhar,24.686,2025,triangulado,Imputação prudente: percentil 25 de 43 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 26,27 em 2019, antigo demais para a nota)"
 MDV,Maldivas,informalidade_oit,Emprego informal (sem contrato nem proteção social),51.026,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MDV,Maldivas,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-MDV,Maldivas,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MDV,Maldivas,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,29 em 2019, antigo demais para a nota)"
+MDV,Maldivas,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0 em 2019, antigo demais para a nota)"
 MDV,Maldivas,mortalidade_infantil,Mortalidade infantil,4.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MDV,Maldivas,oop_saude,Saúde paga do próprio bolso,18.0489,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MDV,Maldivas,matricula_superior,Acesso ao ensino superior,48.4969,2022,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -12974,8 +12974,8 @@ MHL,Ilhas Marshall,ied_liquido,Investimento estrangeiro líquido,4.6873,2024,med
 MHL,Ilhas Marshall,remessas,Dinheiro enviado por emigrantes,23.4766,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 MHL,Ilhas Marshall,neet,Jovens sem estudar nem trabalhar,39.972,2021,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MHL,Ilhas Marshall,informalidade_oit,Emprego informal (sem contrato nem proteção social),32.575,2021,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MHL,Ilhas Marshall,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-MHL,Ilhas Marshall,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MHL,Ilhas Marshall,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,35 em 2019, antigo demais para a nota)"
+MHL,Ilhas Marshall,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 2,1 em 2019, antigo demais para a nota)"
 MHL,Ilhas Marshall,mortalidade_infantil,Mortalidade infantil,22.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MHL,Ilhas Marshall,oop_saude,Saúde paga do próprio bolso,1.0529,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MHL,Ilhas Marshall,matricula_superior,Acesso ao ensino superior,37.6853,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -13066,8 +13066,8 @@ MKD,Macedônia do Norte,desemprego,Desemprego,12.256,2025,medido,Banco Mundial W
 MKD,Macedônia do Norte,informalidade,Emprego precário (por conta própria ou familiar),12.3359,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MKD,Macedônia do Norte,neet,Jovens sem estudar nem trabalhar,19.482,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MKD,Macedônia do Norte,informalidade_oit,Emprego informal (sem contrato nem proteção social),11.961,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MKD,Macedônia do Norte,gini,Desigualdade de renda,0.292,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-MKD,Macedônia do Norte,pobreza_monetaria,Pobreza extrema,0.2,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MKD,Macedônia do Norte,gini,Desigualdade de renda,0.292,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,34 em 2019, antigo demais para a nota)"
+MKD,Macedônia do Norte,pobreza_monetaria,Pobreza extrema,0.2,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 3,9 em 2019, antigo demais para a nota)"
 MKD,Macedônia do Norte,mortalidade_infantil,Mortalidade infantil,2.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MKD,Macedônia do Norte,oop_saude,Saúde paga do próprio bolso,39.5721,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MKD,Macedônia do Norte,matricula_superior,Acesso ao ensino superior,55.0082,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -13406,8 +13406,8 @@ MMR,Mianmar (Birmânia),desemprego,Desemprego,3.047,2025,medido,Banco Mundial WD
 MMR,Mianmar (Birmânia),informalidade,Emprego precário (por conta própria ou familiar),62.8912,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MMR,Mianmar (Birmânia),neet,Jovens sem estudar nem trabalhar,15.02,2020,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MMR,Mianmar (Birmânia),informalidade_oit,Emprego informal (sem contrato nem proteção social),62.8912,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-MMR,Mianmar (Birmânia),gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-MMR,Mianmar (Birmânia),pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+MMR,Mianmar (Birmânia),gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,31 em 2017, antigo demais para a nota)"
+MMR,Mianmar (Birmânia),pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 10,3 em 2017, antigo demais para a nota)"
 MMR,Mianmar (Birmânia),mortalidade_infantil,Mortalidade infantil,32.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MMR,Mianmar (Birmânia),oop_saude,Saúde paga do próprio bolso,71.1259,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MMR,Mianmar (Birmânia),matricula_superior,Acesso ao ensino superior,20.3723,2018,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -13895,10 +13895,10 @@ MRT,Mauritânia,ied_liquido,Investimento estrangeiro líquido,13.2389,2024,medid
 MRT,Mauritânia,remessas,Dinheiro enviado por emigrantes,0.869,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 MRT,Mauritânia,desemprego,Desemprego,10.319,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 MRT,Mauritânia,informalidade,Emprego precário (por conta própria ou familiar),53.3486,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-MRT,Mauritânia,neet,Jovens sem estudar nem trabalhar,31.61,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MRT,Mauritânia,neet,Jovens sem estudar nem trabalhar,31.61,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 44,09 em 2019, antigo demais para a nota)"
 MRT,Mauritânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),91.635,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MRT,Mauritânia,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-MRT,Mauritânia,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MRT,Mauritânia,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,32 em 2019, antigo demais para a nota)"
+MRT,Mauritânia,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 10,2 em 2019, antigo demais para a nota)"
 MRT,Mauritânia,mortalidade_infantil,Mortalidade infantil,30.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MRT,Mauritânia,oop_saude,Saúde paga do próprio bolso,43.7737,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MRT,Mauritânia,matricula_superior,Acesso ao ensino superior,5.9719,2020,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -14011,8 +14011,8 @@ MUS,Maurício,desemprego,Desemprego,5.635,2025,medido,Banco Mundial WDI (SL.UEM.
 MUS,Maurício,informalidade,Emprego precário (por conta própria ou familiar),14.8796,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MUS,Maurício,neet,Jovens sem estudar nem trabalhar,13.944,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MUS,Maurício,informalidade_oit,Emprego informal (sem contrato nem proteção social),23.451,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MUS,Maurício,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-MUS,Maurício,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+MUS,Maurício,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,37 em 2017, antigo demais para a nota)"
+MUS,Maurício,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,5 em 2017, antigo demais para a nota)"
 MUS,Maurício,mortalidade_infantil,Mortalidade infantil,13.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MUS,Maurício,oop_saude,Saúde paga do próprio bolso,45.2427,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MUS,Maurício,matricula_superior,Acesso ao ensino superior,45.7771,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -14127,8 +14127,8 @@ MWI,Malawi,desemprego,Desemprego,5.072,2025,medido,Banco Mundial WDI (SL.UEM.TOT
 MWI,Malawi,informalidade,Emprego precário (por conta própria ou familiar),59.9074,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MWI,Malawi,neet,Jovens sem estudar nem trabalhar,39.419,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MWI,Malawi,informalidade_oit,Emprego informal (sem contrato nem proteção social),92.554,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MWI,Malawi,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-MWI,Malawi,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MWI,Malawi,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,39 em 2019, antigo demais para a nota)"
+MWI,Malawi,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 75,4 em 2019, antigo demais para a nota)"
 MWI,Malawi,mortalidade_infantil,Mortalidade infantil,38.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MWI,Malawi,oop_saude,Saúde paga do próprio bolso,12.0029,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MWI,Malawi,matricula_superior,Acesso ao ensino superior,2.7081,2022,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -14360,8 +14360,8 @@ NAM,Namíbia,desemprego,Desemprego,19.291,2025,medido,Banco Mundial WDI (SL.UEM.
 NAM,Namíbia,informalidade,Emprego precário (por conta própria ou familiar),29.9362,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 NAM,Namíbia,neet,Jovens sem estudar nem trabalhar,31.61,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 NAM,Namíbia,informalidade_oit,Emprego informal (sem contrato nem proteção social),29.9362,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-NAM,Namíbia,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
-NAM,Namíbia,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+NAM,Namíbia,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,59 em 2015, antigo demais para a nota)"
+NAM,Namíbia,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 22,9 em 2015, antigo demais para a nota)"
 NAM,Namíbia,mortalidade_infantil,Mortalidade infantil,36.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 NAM,Namíbia,oop_saude,Saúde paga do próprio bolso,7.4917,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 NAM,Namíbia,matricula_superior,Acesso ao ensino superior,26.1093,2022,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -14751,10 +14751,10 @@ NIC,Nicarágua,remessas,Dinheiro enviado por emigrantes,26.6324,2024,medido,Banc
 NIC,Nicarágua,dep_energia,Energia importada,47.0245,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 NIC,Nicarágua,desemprego,Desemprego,5.04,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 NIC,Nicarágua,informalidade,Emprego precário (por conta própria ou familiar),38.8648,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-NIC,Nicarágua,neet,Jovens sem estudar nem trabalhar,29.025,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+NIC,Nicarágua,neet,Jovens sem estudar nem trabalhar,29.025,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 24,49 em 2014, antigo demais para a nota)"
 NIC,Nicarágua,informalidade_oit,Emprego informal (sem contrato nem proteção social),38.8648,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-NIC,Nicarágua,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
-NIC,Nicarágua,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+NIC,Nicarágua,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,46 em 2014, antigo demais para a nota)"
+NIC,Nicarágua,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 6,6 em 2014, antigo demais para a nota)"
 NIC,Nicarágua,mortalidade_infantil,Mortalidade infantil,9.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 NIC,Nicarágua,oop_saude,Saúde paga do próprio bolso,37.6333,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 NIC,Nicarágua,matricula_superior,Acesso ao ensino superior,30.3635,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -15090,7 +15090,7 @@ NPL,Nepal,remessas,Dinheiro enviado por emigrantes,32.3122,2025,medido,Banco Mun
 NPL,Nepal,dep_energia,Energia importada,27.8495,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 NPL,Nepal,desemprego,Desemprego,10.465,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 NPL,Nepal,informalidade,Emprego precário (por conta própria ou familiar),76.9782,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-NPL,Nepal,neet,Jovens sem estudar nem trabalhar,25.554,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+NPL,Nepal,neet,Jovens sem estudar nem trabalhar,25.554,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 34,76 em 2017, antigo demais para a nota)"
 NPL,Nepal,informalidade_oit,Emprego informal (sem contrato nem proteção social),76.9782,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 NPL,Nepal,gini,Desigualdade de renda,0.3,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 NPL,Nepal,pobreza_monetaria,Pobreza extrema,2.4,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
@@ -15193,8 +15193,8 @@ NRU,Nauru,ied_liquido,Investimento estrangeiro líquido,-2.687,2024,medido,Banco
 NRU,Nauru,remessas,Dinheiro enviado por emigrantes,1.3317,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 NRU,Nauru,neet,Jovens sem estudar nem trabalhar,50.41,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 NRU,Nauru,informalidade_oit,Emprego informal (sem contrato nem proteção social),35.344,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-NRU,Nauru,gini,Desigualdade de renda,0.329,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
-NRU,Nauru,pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
+NRU,Nauru,gini,Desigualdade de renda,0.329,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,32 em 2012, antigo demais para a nota)"
+NRU,Nauru,pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 9,7 em 2012, antigo demais para a nota)"
 NRU,Nauru,mortalidade_infantil,Mortalidade infantil,7.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 NRU,Nauru,oop_saude,Saúde paga do próprio bolso,0.7317,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 NRU,Nauru,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",6.8089,2023,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
@@ -16052,8 +16052,8 @@ PNG,Papua-Nova Guiné,desemprego,Desemprego,2.571,2025,medido,Banco Mundial WDI 
 PNG,Papua-Nova Guiné,informalidade,Emprego precário (por conta própria ou familiar),71.1551,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 PNG,Papua-Nova Guiné,neet,Jovens sem estudar nem trabalhar,27.69,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 PNG,Papua-Nova Guiné,informalidade_oit,Emprego informal (sem contrato nem proteção social),71.1551,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-PNG,Papua-Nova Guiné,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2009)
-PNG,Papua-Nova Guiné,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2009)
+PNG,Papua-Nova Guiné,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,42 em 2009, antigo demais para a nota)"
+PNG,Papua-Nova Guiné,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 52,2 em 2009, antigo demais para a nota)"
 PNG,Papua-Nova Guiné,mortalidade_infantil,Mortalidade infantil,31.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 PNG,Papua-Nova Guiné,oop_saude,Saúde paga do próprio bolso,8.5541,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 PNG,Papua-Nova Guiné,lays,Anos de escola com aprendizagem efetiva,5.9989,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
@@ -16286,7 +16286,7 @@ PRI,Porto Rico,homicidios,Homicídios,14.5897,2023,medido,Banco Mundial WDI (VC.
 PRI,Porto Rico,refugiados,Refugiados que fugiram do país,0.0,2024,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 PRI,Porto Rico,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),83.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 PRI,Porto Rico,cpi,Percepção da corrupção (TI; 100 = muito limpo),63.0,2014,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-PRI,Porto Rico,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",90.0,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+PRI,Porto Rico,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",90.0,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 90 em 2015, antigo demais para a nota)"
 PRI,Porto Rico,tfr,Filhos por mulher,0.92,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 PRI,Porto Rico,dependencia_idosos,População com 65 ou mais anos,25.2729,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 PRI,Porto Rico,saldo_migratorio,Saldo migratório,0.1725,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
@@ -16506,7 +16506,7 @@ PRY,Paraguai,remessas,Dinheiro enviado por emigrantes,3.0965,2025,medido,Banco M
 PRY,Paraguai,dep_energia,Energia importada,16.6503,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 PRY,Paraguai,desemprego,Desemprego,4.803,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 PRY,Paraguai,informalidade,Emprego precário (por conta própria ou familiar),36.0858,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-PRY,Paraguai,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+PRY,Paraguai,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 18,59 em 2017, antigo demais para a nota)"
 PRY,Paraguai,informalidade_oit,Emprego informal (sem contrato nem proteção social),64.499,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 PRY,Paraguai,gini,Desigualdade de renda,0.442,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 PRY,Paraguai,pobreza_monetaria,Pobreza extrema,2.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
@@ -16765,8 +16765,8 @@ QAT,Catar,dep_energia,Energia importada,-395.4524,2024,medido,Banco Mundial WDI 
 QAT,Catar,desemprego,Desemprego,0.13,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 QAT,Catar,informalidade,Emprego precário (por conta própria ou familiar),0.456,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 QAT,Catar,informalidade_oit,Emprego informal (sem contrato nem proteção social),0.456,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-QAT,Catar,gini,Desigualdade de renda,0.315,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-QAT,Catar,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+QAT,Catar,gini,Desigualdade de renda,0.315,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,35 em 2017, antigo demais para a nota)"
+QAT,Catar,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0 em 2017, antigo demais para a nota)"
 QAT,Catar,mortalidade_infantil,Mortalidade infantil,4.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 QAT,Catar,oop_saude,Saúde paga do próprio bolso,7.4295,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 QAT,Catar,matricula_superior,Acesso ao ensino superior,43.0179,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -17339,8 +17339,8 @@ SDN,Sudão,desemprego,Desemprego,7.53,2022,medido,Banco Mundial WDI (SL.UEM.TOTL
 SDN,Sudão,informalidade,Emprego precário (por conta própria ou familiar),39.6653,2022,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SDN,Sudão,neet,Jovens sem estudar nem trabalhar,46.529,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 SDN,Sudão,informalidade_oit,Emprego informal (sem contrato nem proteção social),94.194,2022,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-SDN,Sudão,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
-SDN,Sudão,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+SDN,Sudão,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,34 em 2014, antigo demais para a nota)"
+SDN,Sudão,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 10,1 em 2014, antigo demais para a nota)"
 SDN,Sudão,mortalidade_infantil,Mortalidade infantil,42.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SDN,Sudão,oop_saude,Saúde paga do próprio bolso,57.3663,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SDN,Sudão,matricula_superior,Acesso ao ensino superior,15.8646,2015,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -17667,10 +17667,10 @@ SLB,Ilhas Salomão,ied_liquido,Investimento estrangeiro líquido,-1.257,2024,med
 SLB,Ilhas Salomão,remessas,Dinheiro enviado por emigrantes,6.0089,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 SLB,Ilhas Salomão,desemprego,Desemprego,1.431,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 SLB,Ilhas Salomão,informalidade,Emprego precário (por conta própria ou familiar),68.6533,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-SLB,Ilhas Salomão,neet,Jovens sem estudar nem trabalhar,29.122,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+SLB,Ilhas Salomão,neet,Jovens sem estudar nem trabalhar,29.122,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 7,04 em 2013, antigo demais para a nota)"
 SLB,Ilhas Salomão,informalidade_oit,Emprego informal (sem contrato nem proteção social),68.6533,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-SLB,Ilhas Salomão,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
-SLB,Ilhas Salomão,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
+SLB,Ilhas Salomão,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,37 em 2012, antigo demais para a nota)"
+SLB,Ilhas Salomão,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 40,3 em 2012, antigo demais para a nota)"
 SLB,Ilhas Salomão,mortalidade_infantil,Mortalidade infantil,16.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SLB,Ilhas Salomão,oop_saude,Saúde paga do próprio bolso,3.1605,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SLB,Ilhas Salomão,lays,Anos de escola com aprendizagem efetiva,4.6751,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
@@ -17772,10 +17772,10 @@ SLE,Serra Leoa,ied_liquido,Investimento estrangeiro líquido,1.747,2024,medido,B
 SLE,Serra Leoa,remessas,Dinheiro enviado por emigrantes,4.6022,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 SLE,Serra Leoa,desemprego,Desemprego,3.15,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 SLE,Serra Leoa,informalidade,Emprego precário (por conta própria ou familiar),86.0384,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-SLE,Serra Leoa,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+SLE,Serra Leoa,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 25,91 em 2018, antigo demais para a nota)"
 SLE,Serra Leoa,informalidade_oit,Emprego informal (sem contrato nem proteção social),86.0384,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-SLE,Serra Leoa,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-SLE,Serra Leoa,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+SLE,Serra Leoa,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,36 em 2018, antigo demais para a nota)"
+SLE,Serra Leoa,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 41,5 em 2018, antigo demais para a nota)"
 SLE,Serra Leoa,mortalidade_infantil,Mortalidade infantil,54.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SLE,Serra Leoa,oop_saude,Saúde paga do próprio bolso,54.4692,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SLE,Serra Leoa,matricula_superior,Acesso ao ensino superior,1.9878,2002,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -18276,10 +18276,10 @@ SSD,Sudão do Sul,remessas,Dinheiro enviado por emigrantes,9.4911,2015,medido,Ba
 SSD,Sudão do Sul,dep_energia,Energia importada,-504.0191,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 SSD,Sudão do Sul,desemprego,Desemprego,12.374,2023,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 SSD,Sudão do Sul,informalidade,Emprego precário (por conta própria ou familiar),80.263,2023,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-SSD,Sudão do Sul,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2008)
+SSD,Sudão do Sul,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 29,06 em 2008, antigo demais para a nota)"
 SSD,Sudão do Sul,informalidade_oit,Emprego informal (sem contrato nem proteção social),80.263,2023,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-SSD,Sudão do Sul,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
-SSD,Sudão do Sul,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+SSD,Sudão do Sul,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,44 em 2016, antigo demais para a nota)"
+SSD,Sudão do Sul,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 76,5 em 2016, antigo demais para a nota)"
 SSD,Sudão do Sul,mortalidade_infantil,Mortalidade infantil,71.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SSD,Sudão do Sul,oop_saude,Saúde paga do próprio bolso,27.1448,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SSD,Sudão do Sul,lays,Anos de escola com aprendizagem efetiva,2.5113,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
@@ -18372,10 +18372,10 @@ STP,São Tomé e Príncipe,ied_liquido,Investimento estrangeiro líquido,10.4284
 STP,São Tomé e Príncipe,remessas,Dinheiro enviado por emigrantes,3.6595,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 STP,São Tomé e Príncipe,desemprego,Desemprego,9.132,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 STP,São Tomé e Príncipe,informalidade,Emprego precário (por conta própria ou familiar),34.99,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-STP,São Tomé e Príncipe,neet,Jovens sem estudar nem trabalhar,31.61,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+STP,São Tomé e Príncipe,neet,Jovens sem estudar nem trabalhar,31.61,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 45,5 em 2017, antigo demais para a nota)"
 STP,São Tomé e Príncipe,informalidade_oit,Emprego informal (sem contrato nem proteção social),34.99,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-STP,São Tomé e Príncipe,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-STP,São Tomé e Príncipe,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+STP,São Tomé e Príncipe,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,41 em 2017, antigo demais para a nota)"
+STP,São Tomé e Príncipe,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 13 em 2017, antigo demais para a nota)"
 STP,São Tomé e Príncipe,mortalidade_infantil,Mortalidade infantil,9.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 STP,São Tomé e Príncipe,oop_saude,Saúde paga do próprio bolso,16.6631,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 STP,São Tomé e Príncipe,matricula_superior,Acesso ao ensino superior,12.8211,2015,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -18479,7 +18479,7 @@ SUR,Suriname,remessas,Dinheiro enviado por emigrantes,3.8935,2025,medido,Banco M
 SUR,Suriname,dep_energia,Energia importada,13.7846,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 SUR,Suriname,desemprego,Desemprego,7.834,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 SUR,Suriname,informalidade,Emprego precário (por conta própria ou familiar),18.3763,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-SUR,Suriname,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+SUR,Suriname,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 18,19 em 2016, antigo demais para a nota)"
 SUR,Suriname,informalidade_oit,Emprego informal (sem contrato nem proteção social),18.3763,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 SUR,Suriname,gini,Desigualdade de renda,0.392,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 SUR,Suriname,pobreza_monetaria,Pobreza extrema,2.2,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
@@ -18925,8 +18925,8 @@ SWZ,Essuatíni,desemprego,Desemprego,34.202,2025,medido,Banco Mundial WDI (SL.UE
 SWZ,Essuatíni,informalidade,Emprego precário (por conta própria ou familiar),28.3769,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SWZ,Essuatíni,neet,Jovens sem estudar nem trabalhar,36.472,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 SWZ,Essuatíni,informalidade_oit,Emprego informal (sem contrato nem proteção social),58.346,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-SWZ,Essuatíni,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
-SWZ,Essuatíni,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+SWZ,Essuatíni,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,55 em 2016, antigo demais para a nota)"
+SWZ,Essuatíni,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 44,5 em 2016, antigo demais para a nota)"
 SWZ,Essuatíni,mortalidade_infantil,Mortalidade infantil,42.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SWZ,Essuatíni,oop_saude,Saúde paga do próprio bolso,11.0184,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SWZ,Essuatíni,matricula_superior,Acesso ao ensino superior,6.4355,2013,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -19068,8 +19068,8 @@ SYC,Seychelles,ied_liquido,Investimento estrangeiro líquido,11.9753,2025,medido
 SYC,Seychelles,remessas,Dinheiro enviado por emigrantes,0.5239,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 SYC,Seychelles,neet,Jovens sem estudar nem trabalhar,17.796,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 SYC,Seychelles,informalidade_oit,Emprego informal (sem contrato nem proteção social),8.911,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-SYC,Seychelles,gini,Desigualdade de renda,0.315,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-SYC,Seychelles,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+SYC,Seychelles,gini,Desigualdade de renda,0.315,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,32 em 2018, antigo demais para a nota)"
+SYC,Seychelles,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,7 em 2018, antigo demais para a nota)"
 SYC,Seychelles,mortalidade_infantil,Mortalidade infantil,12.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SYC,Seychelles,oop_saude,Saúde paga do próprio bolso,27.9594,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SYC,Seychelles,matricula_superior,Acesso ao ensino superior,14.5343,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -19644,7 +19644,7 @@ TJK,Tadjiquistão,remessas,Dinheiro enviado por emigrantes,57.6648,2025,medido,B
 TJK,Tadjiquistão,dep_energia,Energia importada,32.0094,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 TJK,Tadjiquistão,desemprego,Desemprego,6.931,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 TJK,Tadjiquistão,informalidade,Emprego precário (por conta própria ou familiar),27.9775,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-TJK,Tadjiquistão,neet,Jovens sem estudar nem trabalhar,29.122,2025,triangulado,Imputação prudente: percentil 25 de 35 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+TJK,Tadjiquistão,neet,Jovens sem estudar nem trabalhar,29.122,2025,triangulado,Imputação prudente: percentil 25 de 35 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 41,33 em 2016, antigo demais para a nota)"
 TJK,Tadjiquistão,informalidade_oit,Emprego informal (sem contrato nem proteção social),27.9775,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 TJK,Tadjiquistão,gini,Desigualdade de renda,0.361,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 TJK,Tadjiquistão,pobreza_monetaria,Pobreza extrema,6.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
@@ -19851,8 +19851,8 @@ TLS,Timor-Leste,desemprego,Desemprego,1.592,2025,medido,Banco Mundial WDI (SL.UE
 TLS,Timor-Leste,informalidade,Emprego precário (por conta própria ou familiar),58.6305,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 TLS,Timor-Leste,neet,Jovens sem estudar nem trabalhar,29.122,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 TLS,Timor-Leste,informalidade_oit,Emprego informal (sem contrato nem proteção social),58.6305,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-TLS,Timor-Leste,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
-TLS,Timor-Leste,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+TLS,Timor-Leste,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,29 em 2014, antigo demais para a nota)"
+TLS,Timor-Leste,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 44 em 2014, antigo demais para a nota)"
 TLS,Timor-Leste,mortalidade_infantil,Mortalidade infantil,34.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 TLS,Timor-Leste,oop_saude,Saúde paga do próprio bolso,6.9933,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 TLS,Timor-Leste,matricula_superior,Acesso ao ensino superior,30.9611,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -20400,8 +20400,8 @@ TUV,Tuvalu,ied_liquido,Investimento estrangeiro líquido,1.4858,2021,medido,Banc
 TUV,Tuvalu,remessas,Dinheiro enviado por emigrantes,5.135,2023,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 TUV,Tuvalu,neet,Jovens sem estudar nem trabalhar,34.349,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 TUV,Tuvalu,informalidade_oit,Emprego informal (sem contrato nem proteção social),20.095,2022,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-TUV,Tuvalu,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
-TUV,Tuvalu,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
+TUV,Tuvalu,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,39 em 2010, antigo demais para a nota)"
+TUV,Tuvalu,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 9 em 2010, antigo demais para a nota)"
 TUV,Tuvalu,mortalidade_infantil,Mortalidade infantil,16.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 TUV,Tuvalu,oop_saude,Saúde paga do próprio bolso,0.0446,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 TUV,Tuvalu,matricula_superior,Acesso ao ensino superior,19.351,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -20488,8 +20488,8 @@ TZA,Tanzânia,desemprego,Desemprego,1.572,2025,medido,Banco Mundial WDI (SL.UEM.
 TZA,Tanzânia,informalidade,Emprego precário (por conta própria ou familiar),83.6545,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 TZA,Tanzânia,neet,Jovens sem estudar nem trabalhar,15.201,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 TZA,Tanzânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),91.421,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-TZA,Tanzânia,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-TZA,Tanzânia,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+TZA,Tanzânia,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,41 em 2018, antigo demais para a nota)"
+TZA,Tanzânia,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 51,3 em 2018, antigo demais para a nota)"
 TZA,Tanzânia,mortalidade_infantil,Mortalidade infantil,28.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 TZA,Tanzânia,oop_saude,Saúde paga do próprio bolso,27.9313,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 TZA,Tanzânia,matricula_superior,Acesso ao ensino superior,4.0188,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -20723,7 +20723,7 @@ UKR,Ucrânia,remessas,Dinheiro enviado por emigrantes,4.6104,2025,medido,Banco M
 UKR,Ucrânia,dep_energia,Energia importada,23.2256,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 UKR,Ucrânia,desemprego,Desemprego,9.834,2021,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 UKR,Ucrânia,informalidade,Emprego precário (por conta própria ou familiar),19.0172,2021,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-UKR,Ucrânia,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+UKR,Ucrânia,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 16,47 em 2017, antigo demais para a nota)"
 UKR,Ucrânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),19.0172,2021,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 UKR,Ucrânia,gini,Desigualdade de renda,0.256,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 UKR,Ucrânia,pobreza_monetaria,Pobreza extrema,0.0,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
@@ -20751,7 +20751,7 @@ UKR,Ucrânia,wgi_rq,Qualidade das regras para empresas,42.6471,2025,calculado pe
 UKR,Ucrânia,wgi_cc,Controle da corrupção,30.0971,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 UKR,Ucrânia,estado_direito,Estado de direito,27.1845,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 UKR,Ucrânia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.4828,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-UKR,Ucrânia,participacao_feminina,Mulheres no mercado de trabalho,73.4401,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2021)
+UKR,Ucrânia,participacao_feminina,Mulheres no mercado de trabalho,73.4401,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 75,98 em 2021, antigo demais para a nota)"
 UKR,Ucrânia,emp,Pressão sobre a moeda,-0.6224,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 UKR,Ucrânia,divida_familias,Dívida das famílias,3.6231,2023,medido,FMI Global Debt Database (HH_LS),
 UKR,Ucrânia,divida_curto_prazo,Dívida externa a pagar num ano,41.8579,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
@@ -21287,8 +21287,8 @@ VEN,Venezuela,desemprego,Desemprego,5.307,2025,medido,Banco Mundial WDI (SL.UEM.
 VEN,Venezuela,informalidade,Emprego precário (por conta própria ou familiar),37.2977,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 VEN,Venezuela,neet,Jovens sem estudar nem trabalhar,37.13,2020,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 VEN,Venezuela,informalidade_oit,Emprego informal (sem contrato nem proteção social),37.2977,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-VEN,Venezuela,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2006)
-VEN,Venezuela,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2006)
+VEN,Venezuela,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,45 em 2006, antigo demais para a nota)"
+VEN,Venezuela,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 9,7 em 2006, antigo demais para a nota)"
 VEN,Venezuela,mortalidade_infantil,Mortalidade infantil,21.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 VEN,Venezuela,oop_saude,Saúde paga do próprio bolso,29.6867,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 VEN,Venezuela,matricula_superior,Acesso ao ensino superior,78.2699,2009,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -21400,7 +21400,7 @@ VIR,Ilhas Virgens dos EUA,eletricidade,Acesso a eletricidade,100.0,2024,medido,B
 VIR,Ilhas Virgens dos EUA,movel,Celulares,91.462,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
 VIR,Ilhas Virgens dos EUA,internet,Usuários de internet,64.3775,2017,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 VIR,Ilhas Virgens dos EUA,produtividade,Crescimento da produtividade,-4.1748,2022,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-VIR,Ilhas Virgens dos EUA,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),67.8218,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+VIR,Ilhas Virgens dos EUA,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),67.8218,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 76,96 em 2017, antigo demais para a nota)"
 VIR,Ilhas Virgens dos EUA,wgi_pv,Estabilidade política,79.1262,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 VIR,Ilhas Virgens dos EUA,wgi_rq,Qualidade das regras para empresas,88.2353,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
 VIR,Ilhas Virgens dos EUA,wgi_cc,Controle da corrupção,54.8544,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
@@ -21578,8 +21578,8 @@ VUT,Vanuatu,desemprego,Desemprego,5.073,2025,medido,Banco Mundial WDI (SL.UEM.TO
 VUT,Vanuatu,informalidade,Emprego precário (por conta própria ou familiar),57.9911,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 VUT,Vanuatu,neet,Jovens sem estudar nem trabalhar,29.266,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 VUT,Vanuatu,informalidade_oit,Emprego informal (sem contrato nem proteção social),70.841,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-VUT,Vanuatu,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-VUT,Vanuatu,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+VUT,Vanuatu,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,32 em 2019, antigo demais para a nota)"
+VUT,Vanuatu,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 19,5 em 2019, antigo demais para a nota)"
 VUT,Vanuatu,mortalidade_infantil,Mortalidade infantil,14.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 VUT,Vanuatu,oop_saude,Saúde paga do próprio bolso,8.3808,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 VUT,Vanuatu,matricula_superior,Acesso ao ensino superior,4.8779,2004,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -21688,8 +21688,8 @@ WSM,Samoa,desemprego,Desemprego,4.996,2025,medido,Banco Mundial WDI (SL.UEM.TOTL
 WSM,Samoa,informalidade,Emprego precário (por conta própria ou familiar),41.6433,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 WSM,Samoa,neet,Jovens sem estudar nem trabalhar,30.09,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 WSM,Samoa,informalidade_oit,Emprego informal (sem contrato nem proteção social),41.6433,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-WSM,Samoa,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
-WSM,Samoa,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+WSM,Samoa,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,39 em 2013, antigo demais para a nota)"
+WSM,Samoa,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 4,5 em 2013, antigo demais para a nota)"
 WSM,Samoa,mortalidade_infantil,Mortalidade infantil,12.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 WSM,Samoa,oop_saude,Saúde paga do próprio bolso,13.4197,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 WSM,Samoa,matricula_superior,Acesso ao ensino superior,16.0264,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -21855,10 +21855,10 @@ YEM,Iêmen,remessas,Dinheiro enviado por emigrantes,12.0397,2016,medido,Banco Mu
 YEM,Iêmen,dep_energia,Energia importada,71.6556,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 YEM,Iêmen,desemprego,Desemprego,17.322,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 YEM,Iêmen,informalidade,Emprego precário (por conta própria ou familiar),45.5904,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-YEM,Iêmen,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+YEM,Iêmen,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 44,77 em 2014, antigo demais para a nota)"
 YEM,Iêmen,informalidade_oit,Emprego informal (sem contrato nem proteção social),45.5904,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-YEM,Iêmen,gini,Desigualdade de renda,0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
-YEM,Iêmen,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+YEM,Iêmen,gini,Desigualdade de renda,0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,37 em 2014, antigo demais para a nota)"
+YEM,Iêmen,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 33,3 em 2014, antigo demais para a nota)"
 YEM,Iêmen,mortalidade_infantil,Mortalidade infantil,33.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 YEM,Iêmen,oop_saude,Saúde paga do próprio bolso,69.1257,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 YEM,Iêmen,matricula_superior,Acesso ao ensino superior,8.8069,2011,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -22195,8 +22195,8 @@ ZWE,Zimbábue,desemprego,Desemprego,9.293,2025,medido,Banco Mundial WDI (SL.UEM.
 ZWE,Zimbábue,informalidade,Emprego precário (por conta própria ou familiar),68.2139,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ZWE,Zimbábue,neet,Jovens sem estudar nem trabalhar,28.821,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ZWE,Zimbábue,informalidade_oit,Emprego informal (sem contrato nem proteção social),84.306,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-ZWE,Zimbábue,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-ZWE,Zimbábue,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+ZWE,Zimbábue,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,5 em 2019, antigo demais para a nota)"
+ZWE,Zimbábue,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 49,2 em 2019, antigo demais para a nota)"
 ZWE,Zimbábue,mortalidade_infantil,Mortalidade infantil,62.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ZWE,Zimbábue,oop_saude,Saúde paga do próprio bolso,10.6348,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 ZWE,Zimbábue,matricula_superior,Acesso ao ensino superior,7.7491,2024,medido,Banco Mundial WDI (SE.TER.ENRR),

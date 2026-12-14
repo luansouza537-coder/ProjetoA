@@ -4,6 +4,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 
 | Pasta | Conteúdo |
 |---|---|
+| `docs/auditoria_3_paises.md` | Auditoria de Brasil, Noruega e Malaui (dez. 2026): o que está certo, o que foi corrigido e as hipóteses para a v9 |
 | `docs/teste_futuro.md` | Congelamento da v8.1 e regras do teste com anos novos (2022 em diante), escritas antes de ver os resultados |
 | `docs/` | Documento original do método v6.7 (`.md`, `.pdf`, `.html`), alterações de cada versão (`alteracoes_v*.md`) e datas e resumos das versões (`versoes.yaml`). O site gera ainda um documento técnico da versão em uso a partir da configuração (`site/metodo/tecnico.html`, `pipeline/documento.py`) |
 | `config/v8.1.yaml` | Versão oficial: v8.0 com a liberdade de imprensa pelo V-Dem (atualizado todo ano) em vez da série RSF parada em 2021; RSF só como recurso onde o V-Dem não cobre (ver `docs/alteracoes_v8.1.md`) |
@@ -33,7 +34,7 @@ Método de avaliação da **robustez estrutural** de um país: 9 blocos, vetos, 
 | `dados/correcoes.yaml` | Correções manuais aos dados das fontes (anular, substituir ou assinalar), com o motivo |
 | `dados/validacao_revista.yaml` | Anomalias da validação automática já revistas à mão |
 | `pipeline/validacao.yaml` | Regras da validação automática (limites, quebras de série, cruzamento de fontes) |
-| `tests/` | 137 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas “O que mudou”, margem, CSV, países âncora sintéticos) |
+| `tests/` | 138 testes (motor, pipeline, resumo das fichas, alerta de crédito, correções da auditoria e da revisão de dados, mudança de ano, páginas “O que mudou”, margem, CSV, países âncora sintéticos) |
 | `relatorios/` | Relatórios gerados (`.md`, `.json`, `.html`) |
 
 ## Instalação
@@ -120,6 +121,8 @@ e deve obter “Reprodução exata”. A atualização guarda o pacote como arte
 | Conflito armado | UCDP/PRIO Armed Conflict v26.1 (até 2025) | Intensidade 2 (≥ 1000 mortes/ano) = guerra; intensidade 1 = baixa intensidade (alerta). Conflitos extrassistêmicos excluídos. Nos conflitos entre Estados contam todos os países listados como local. |
 | Crise bancária | Laeven & Valencia (2018), tabela do anexo | Anos de início 2000–2017 (`dados/fontes_eventos/`). Depois de 2017 não há dados. |
 | Crise cambial | Banco Mundial PA.NUS.FCRF (calculada) | Depreciação face ao USD ≥ 30% e ≥ 10 p.p. acima da do ano anterior. |
+
+**Quando as fontes discordam sobre um calote (regra de dez. 2026).** A base que define o calote é a BoC–BoE. As outras fontes (Banco Mundial International Debt Statistics, FMI, agências de rating) só servem para atualizar, nos anos que a BoC–BoE ainda não cobre, os casos que ela já registra: confirmar que continuam, ou registrar que terminaram (atrasos a credores privados abaixo de 0,5% do PIB). Não criam calotes novos: um país que só aparece com atrasos noutra fonte recebe uma nota informativa na ficha, sem alerta (por isso a Serra Leoa, registrada pela BoC–BoE, está em default, e a Tanzânia, que só aparece no Banco Mundial, não). Única exceção: um calote público e inequívoco de títulos (agência de rating em “SD” ou “RD”) pode ser declarado antes da edição seguinte da BoC–BoE, com a fonte na nota.
 
 Num default, conta como novo episódio em `crises.csv` a entrada em default, um novo calote de obrigações em moeda estrangeira ou uma subida ≥ 2 p.p. do PIB do calote privado, com pelo menos 3 anos entre episódios. O primeiro ano da série (2000) não conta.
 

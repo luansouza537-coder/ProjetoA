@@ -1165,6 +1165,7 @@ RAIZ_SITE = [pathlib.Path(".")]   # raiz do projeto, preenchida por gerar()
 ATUALIZADO = ["—"]          # data do último cálculo do site, preenchida por gerar()
 VERSAO_SITE = ["—", "—"]    # [versão do método, ano avaliado], preenchidos por gerar()
 RENDA_CMP: dict = {}        # nota contra PIB per capita no backtest (backtest.comparar_com_renda)
+IMPUT_PIOR = [0]            # países com um dado próprio antigo pior do que a estimativa (montar.imputar)
 OSCILACAO_GERAL = [2.6]     # mudança anual mediana da nota em todos os países, preenchida por gerar()
 
 
@@ -1531,7 +1532,9 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
                  + (f"<p><strong>Faltam dados importantes:</strong> {_lista_pt(faltas)}. Quando faltam, a nota usa só o "
                     "que existe.</p>" if (faltas := faltas_importantes(r)[0]) else "")
                  + (f"<p><strong>Estimados (o país não publica dados recentes):</strong> {_lista_pt(est)}. Usamos um valor "
-                    "prudente — o do quarto pior entre os países parecidos — para que não publicar dados não dê vantagem.</p>"
+                    "prudente — o do quarto pior entre os países parecidos — para reduzir a vantagem de não publicar dados. "
+                    "Quando o país tem um dado próprio mais antigo, ele aparece ao lado da estimativa; às vezes é pior "
+                    "do que ela (ver “Como funciona”).</p>"
                     if (est := faltas_importantes(r)[1]) else "") + precisao)
     from .documento import tabela_decomposicao
     calculo = (f'<details class="tecnico"><summary>Como se chega à nota {_nota(score)}</summary>'
@@ -1567,6 +1570,16 @@ PORQUE_PESO = {
          "de dívida ou de moeda.",
     "H": "Contam por si. Também funcionam como freio: sem liberdades mínimas, o país não passa de Moderado.",
 }
+
+
+def limite_imputacao() -> str:
+    n = IMPUT_PIOR[0]
+    if not n:
+        return ""
+    return (f" Limite conhecido: para {n} {'país' if n == 1 else 'países'}, o último dado do próprio país (antigo demais "
+            "para entrar na nota) é pior do que a estimativa. A ficha mostra esse "
+            "dado ao lado; a correção fica para a próxima versão do método, que está congelada até o "
+            '<a href="metodo/tecnico.html#teste-futuro">teste com anos novos</a>.')
 
 
 def pagina_metodo(cfg, versao, versao_doc=None) -> str:
@@ -1609,10 +1622,10 @@ moeda, dívida pública acima do nível preocupante e subindo, ou pagamento da d
 </tbody></table></div>
 <h2>Regras de justiça</h2>
 <ul>
-<li><strong>Dados faltantes não contam como zero — mas também não dão vantagem.</strong> Quando um país não publica
+<li><strong>Dados faltantes não contam como zero — e quase nunca dão vantagem.</strong> Quando um país não publica
 um dado importante (democracia, liberdades, desigualdade, pobreza, emprego), usamos um valor prudente: o do quarto
 pior entre os países da mesma região e renda. Esse valor vale metade de um dado real na confiança da nota, e a
-página do país o marca como “estimado”.</li>
+página do país o marca como “estimado”.{limite_imputacao()}</li>
 <li><strong>Dados antigos ou estimados valem menos.</strong> Projeções e substituições baixam a confiança.</li>
 <li><strong>Cada país é comparado com o que faz sentido.</strong> Por exemplo, o limite de dívida pública segura é
 diferente para países ricos e para países em desenvolvimento.</li>
@@ -1805,6 +1818,9 @@ def pagina_validacao(raiz, taxas, versao: str | None = None) -> str:
            for v in atual]
     rel.append('<li><a href="sensibilidade.html">E se os pesos fossem outros?</a> — o ranking de 2025 e '
                'a previsão de crises com quatro esquemas de pesos alternativos.</li>')
+    if (raiz / "docs" / "auditoria_3_paises.md").exists():
+        rel.append('<li><a href="metodo/auditoria.html">Auditoria de três países</a> — Brasil, Noruega e Malaui, indicador '
+                   'por indicador: o que está certo, o que enganava e o que fica para a próxima versão.</li>')
     historico = (f'<details class="tecnico"><summary>Relatórios das versões anteriores ({len(antigas)})</summary>'
                  '<p class="menor">Guardados para consulta. Os resultados do site vêm só da versão em uso.</p>'
                  f'<ul>{"".join(antigas)}</ul></details>' if antigas else "")
@@ -1965,7 +1981,6 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     (saida / "comparar.html").write_text(pagina_comparar(linhas), encoding="utf-8")
     docs = sorted((raiz / "docs").glob("Sistema_de_Analise_de_Pais_v*.pdf"))
     versao_doc = re.search(r"_v([\d.]+)\.pdf$", docs[-1].name).group(1) if docs else versao
-    (saida / "metodo.html").write_text(pagina_metodo(cfg, versao, versao_doc), encoding="utf-8")
     CALIBRACAO.clear()
     RENDA_CMP.clear()
     if p_of.exists():
@@ -1978,6 +1993,9 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
     (saida / "validacao.html").write_text(pagina_validacao(raiz, taxas, versao), encoding="utf-8")
     auto = raiz / "dados" / "auto" / str(ano)
     entradas = {l["iso3"]: yaml.safe_load((auto / f"{l['iso3']}.yaml").read_text(encoding="utf-8")) for l in linhas}
+    IMPUT_PIOR[0] = sum(any(isinstance(e, dict) and e.get("proprio_pior") for e in (ent.get("dados") or {}).values())
+                        for ent in entradas.values())
+    (saida / "metodo.html").write_text(pagina_metodo(cfg, versao, versao_doc), encoding="utf-8")
     med_outros = medianas_outros(linhas, entradas)
     from .risco_bancario import calcular as risco_bancario
     for l in linhas:
@@ -2041,6 +2059,13 @@ def gerar(raiz: pathlib.Path, ano: int | None = None, config: str | None = None)
         pagina_tecnico(raiz, saida / "metodo", cfg, carregar_fontes(), versao, exemplo, ano), encoding="utf-8")
     if (raiz / "docs" / "estilo.css").exists():
         shutil.copy(raiz / "docs" / "estilo.css", saida / "metodo" / "estilo.css")
+    aud = raiz / "docs" / "auditoria_3_paises.md"
+    if aud.exists():
+        h = md_para_html(aud.read_text(encoding="utf-8")).replace('href="teste_futuro.md"', 'href="tecnico.html#teste-futuro"')
+        (saida / "metodo" / "auditoria.html").write_text(pagina(
+            f"Auditoria: Brasil, Noruega e Malaui — {NOME_SITE}",
+            f'<section class="faixa secao"><p class="migalhas"><a href="../validacao.html">← O método é confiável?</a></p>'
+            f'<article class="relatorio">{h}</article></section>', raiz="../"), encoding="utf-8")
     _extras_web(saida)
     (saida / "gerado.txt").write_text(f"ano {ano} · método v{versao} · gerado em {dt.date.today().isoformat()}\n",
                                       encoding="utf-8")

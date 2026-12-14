@@ -25,10 +25,10 @@ SLB,Ilhas Salomão,ied_liquido,Investimento estrangeiro líquido,-1.257,2024,med
 SLB,Ilhas Salomão,remessas,Dinheiro enviado por emigrantes,6.0089,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 SLB,Ilhas Salomão,desemprego,Desemprego,1.431,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 SLB,Ilhas Salomão,informalidade,Emprego precário (por conta própria ou familiar),68.6533,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-SLB,Ilhas Salomão,neet,Jovens sem estudar nem trabalhar,29.122,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+SLB,Ilhas Salomão,neet,Jovens sem estudar nem trabalhar,29.122,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 7,04 em 2013, antigo demais para a nota)"
 SLB,Ilhas Salomão,informalidade_oit,Emprego informal (sem contrato nem proteção social),68.6533,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-SLB,Ilhas Salomão,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
-SLB,Ilhas Salomão,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
+SLB,Ilhas Salomão,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,37 em 2012, antigo demais para a nota)"
+SLB,Ilhas Salomão,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 40,3 em 2012, antigo demais para a nota)"
 SLB,Ilhas Salomão,mortalidade_infantil,Mortalidade infantil,16.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SLB,Ilhas Salomão,oop_saude,Saúde paga do próprio bolso,3.1605,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SLB,Ilhas Salomão,lays,Anos de escola com aprendizagem efetiva,4.6751,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),

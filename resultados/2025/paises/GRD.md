@@ -102,8 +102,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › Desemprego (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
 | Desemprego + Informalidade + NEET › NEET (%) | 20,09 | 2023 | Observado | 32,7 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 48,05 | 2023 | Observado | 39,8 | 20% × 40% | OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A); Emprego informal em % do emprego total |
-| Gini + Pobreza + IDH-D › Gini (0–1) | 0,46 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 12 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018) |
-| Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 4,60 | 2025 | Triangulado | 67,5 | 15% × 40% | Imputação prudente: percentil 25 de 12 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018) |
+| Gini + Pobreza + IDH-D › Gini (0–1) | 0,46 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 12 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,44 em 2018, antigo demais para a nota) |
+| Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 4,60 | 2025 | Triangulado | 67,5 | 15% × 40% | Imputação prudente: percentil 25 de 12 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,8 em 2018, antigo demais para a nota) |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,64 | 2025 | Observado | 71,5 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 16,40 | 2024 | Observado | 94,4 | 15% × 25% | Banco Mundial WDI (SP.DYN.IMRT.IN) |

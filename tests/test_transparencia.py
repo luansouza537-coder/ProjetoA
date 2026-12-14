@@ -47,3 +47,11 @@ def test_idade_dos_dados_e_a_mediana_dos_indicadores_usados():
     folhas = [F(2025), F(2024), F(2023), F(2021), F(2019, "excluido"), F(2018, score=None)]
     r = {"blocos": [types.SimpleNamespace(linhas=[types.SimpleNamespace(folhas=folhas)])]}
     assert idade_dados(r) == (2023, 4)
+
+
+def test_ultimo_dado_proprio_aparece_com_o_valor():
+    from pipeline.montar import _ultimo_proprio
+    assert _ultimo_proprio({"valor": 75.4, "ano": 2019}) == \
+        " (último dado do próprio país: 75,4 em 2019, antigo demais para a nota)"
+    assert _ultimo_proprio({"ano": 2019}) == " (último dado próprio: 2019)"
+    assert _ultimo_proprio(None) == ""

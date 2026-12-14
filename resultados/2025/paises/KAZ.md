@@ -100,7 +100,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 4,77 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › NEET (%) | 21,03 | 2025 | Triangulado | 26,5 | 20% × 20% | Imputação prudente: percentil 25 de 11 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016) |
+| Desemprego + Informalidade + NEET › NEET (%) | 21,03 | 2025 | Triangulado | 26,5 | 20% × 20% | Imputação prudente: percentil 25 de 11 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 9,49 em 2016, antigo demais para a nota) |
 | Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 24,79 | 2025 | Derivado (substituição) | 100,0 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,29 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI) |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,00 | 2021 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |

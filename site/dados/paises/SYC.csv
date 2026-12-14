@@ -21,8 +21,8 @@ SYC,Seychelles,ied_liquido,Investimento estrangeiro líquido,11.9753,2025,medido
 SYC,Seychelles,remessas,Dinheiro enviado por emigrantes,0.5239,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 SYC,Seychelles,neet,Jovens sem estudar nem trabalhar,17.796,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 SYC,Seychelles,informalidade_oit,Emprego informal (sem contrato nem proteção social),8.911,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-SYC,Seychelles,gini,Desigualdade de renda,0.315,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-SYC,Seychelles,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+SYC,Seychelles,gini,Desigualdade de renda,0.315,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,32 em 2018, antigo demais para a nota)"
+SYC,Seychelles,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,7 em 2018, antigo demais para a nota)"
 SYC,Seychelles,mortalidade_infantil,Mortalidade infantil,12.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SYC,Seychelles,oop_saude,Saúde paga do próprio bolso,27.9594,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SYC,Seychelles,matricula_superior,Acesso ao ensino superior,14.5343,2024,medido,Banco Mundial WDI (SE.TER.ENRR),

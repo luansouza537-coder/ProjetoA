@@ -100,7 +100,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
-| Desemprego + Informalidade + NEET › NEET (%) | 19,43 | 2025 | Triangulado | 37,1 | 20% × 20% | Imputação prudente: percentil 25 de 9 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010) |
+| Desemprego + Informalidade + NEET › NEET (%) | 19,43 | 2025 | Triangulado | 37,1 | 20% × 20% | Imputação prudente: percentil 25 de 9 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 16,56 em 2010, antigo demais para a nota) |
 | Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 36,11 | 2025 | Triangulado | 79,6 | 20% × 40% | Imputação prudente: percentil 25 de 11 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,46 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 4 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,40 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 4 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |

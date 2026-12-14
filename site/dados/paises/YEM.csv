@@ -21,10 +21,10 @@ YEM,Iêmen,remessas,Dinheiro enviado por emigrantes,12.0397,2016,medido,Banco Mu
 YEM,Iêmen,dep_energia,Energia importada,71.6556,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 YEM,Iêmen,desemprego,Desemprego,17.322,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 YEM,Iêmen,informalidade,Emprego precário (por conta própria ou familiar),45.5904,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-YEM,Iêmen,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+YEM,Iêmen,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 44,77 em 2014, antigo demais para a nota)"
 YEM,Iêmen,informalidade_oit,Emprego informal (sem contrato nem proteção social),45.5904,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-YEM,Iêmen,gini,Desigualdade de renda,0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
-YEM,Iêmen,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+YEM,Iêmen,gini,Desigualdade de renda,0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,37 em 2014, antigo demais para a nota)"
+YEM,Iêmen,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 33,3 em 2014, antigo demais para a nota)"
 YEM,Iêmen,mortalidade_infantil,Mortalidade infantil,33.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 YEM,Iêmen,oop_saude,Saúde paga do próprio bolso,69.1257,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 YEM,Iêmen,matricula_superior,Acesso ao ensino superior,8.8069,2011,medido,Banco Mundial WDI (SE.TER.ENRR),

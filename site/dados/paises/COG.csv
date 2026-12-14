@@ -24,10 +24,10 @@ COG,Congo (Rep.),remessas,Dinheiro enviado por emigrantes,0.2965,2021,medido,Ban
 COG,Congo (Rep.),dep_energia,Energia importada,-370.8278,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 COG,Congo (Rep.),desemprego,Desemprego,19.876,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 COG,Congo (Rep.),informalidade,Emprego precário (por conta própria ou familiar),75.8942,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-COG,Congo (Rep.),neet,Jovens sem estudar nem trabalhar,31.61,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2009)
+COG,Congo (Rep.),neet,Jovens sem estudar nem trabalhar,31.61,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 22,27 em 2009, antigo demais para a nota)"
 COG,Congo (Rep.),informalidade_oit,Emprego informal (sem contrato nem proteção social),75.8942,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-COG,Congo (Rep.),gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
-COG,Congo (Rep.),pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
+COG,Congo (Rep.),gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,49 em 2011, antigo demais para a nota)"
+COG,Congo (Rep.),pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 39,2 em 2011, antigo demais para a nota)"
 COG,Congo (Rep.),mortalidade_infantil,Mortalidade infantil,27.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 COG,Congo (Rep.),oop_saude,Saúde paga do próprio bolso,27.9707,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 COG,Congo (Rep.),matricula_superior,Acesso ao ensino superior,10.3812,2023,medido,Banco Mundial WDI (SE.TER.ENRR),

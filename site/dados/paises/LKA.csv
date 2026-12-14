@@ -27,8 +27,8 @@ LKA,Sri Lanka,desemprego,Desemprego,4.005,2025,medido,Banco Mundial WDI (SL.UEM.
 LKA,Sri Lanka,informalidade,Emprego precário (por conta própria ou familiar),39.2438,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LKA,Sri Lanka,neet,Jovens sem estudar nem trabalhar,17.234,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LKA,Sri Lanka,informalidade_oit,Emprego informal (sem contrato nem proteção social),64.358,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LKA,Sri Lanka,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-LKA,Sri Lanka,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+LKA,Sri Lanka,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,38 em 2019, antigo demais para a nota)"
+LKA,Sri Lanka,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 2,7 em 2019, antigo demais para a nota)"
 LKA,Sri Lanka,mortalidade_infantil,Mortalidade infantil,5.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LKA,Sri Lanka,oop_saude,Saúde paga do próprio bolso,54.8107,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 LKA,Sri Lanka,matricula_superior,Acesso ao ensino superior,20.7413,2023,medido,Banco Mundial WDI (SE.TER.ENRR),

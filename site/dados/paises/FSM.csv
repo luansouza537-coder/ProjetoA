@@ -18,9 +18,9 @@ FSM,Micronésia,conta_corrente,Saldo com o exterior,3.7,2025,medido,FMI WEO (BCA
 FSM,Micronésia,reservas_meses,Reservas em moeda estrangeira,5.2823,2014,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
 FSM,Micronésia,ied_liquido,Investimento estrangeiro líquido,6.5573,2014,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
 FSM,Micronésia,remessas,Dinheiro enviado por emigrantes,7.3857,2014,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-FSM,Micronésia,neet,Jovens sem estudar nem trabalhar,30.09,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
-FSM,Micronésia,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
-FSM,Micronésia,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+FSM,Micronésia,neet,Jovens sem estudar nem trabalhar,30.09,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 28,67 em 2014, antigo demais para a nota)"
+FSM,Micronésia,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,4 em 2013, antigo demais para a nota)"
+FSM,Micronésia,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 26,1 em 2013, antigo demais para a nota)"
 FSM,Micronésia,mortalidade_infantil,Mortalidade infantil,20.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 FSM,Micronésia,oop_saude,Saúde paga do próprio bolso,2.5811,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 FSM,Micronésia,matricula_superior,Acesso ao ensino superior,13.3582,2000,medido,Banco Mundial WDI (SE.TER.ENRR),

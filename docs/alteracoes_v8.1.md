@@ -88,3 +88,15 @@ claro o que a nota é e testá-la em anos novos.
   método, ou dados disponíveis.
 - **Ficha do país**: quando metade dos dados é de um ano anterior ao avaliado, o cabeçalho diz; a explicação da classe
   lembra que é uma média do passado, não uma previsão para o país.
+
+## Auditoria de três países e regra das fontes de calote (dez. 2026, sem mudar notas)
+
+- **Auditoria de Brasil, Noruega e Malaui** (`docs/auditoria_3_paises.md`, publicada em `site/metodo/auditoria.html`):
+  as três classes são defensáveis. Quatro hipóteses ficam para a v9 (demografia fora da nota, posição de investimento
+  internacional no lugar do fundo soberano pendente, pior entre dado próprio antigo e estimativa, taxa do banco central).
+- **Valor estimado com o dado próprio ao lado**: a nota de um valor estimado mostra o último dado do próprio país
+  (por exemplo, a pobreza do Malaui: estimativa de 42%, último dado próprio de 75,4% em 2019).
+- **Promessa corrigida**: o site deixa de dizer que estimar “não dá vantagem”; diz em quantos países o dado próprio
+  antigo é pior do que a estimativa (27 em 2025), número calculado a cada atualização.
+- **Regra quando as fontes discordam sobre um calote** (README, “Base de eventos”): a BoC–BoE define; as outras fontes
+  só confirmam ou encerram casos que ela já registra.

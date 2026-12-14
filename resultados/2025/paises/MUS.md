@@ -102,8 +102,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,63 | 2025 | Observado | 87,3 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
 | Desemprego + Informalidade + NEET › NEET (%) | 13,94 | 2024 | Observado | 73,7 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 23,45 | 2024 | Observado | 100,0 | 20% × 40% | OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A); Emprego informal em % do emprego total |
-| Gini + Pobreza + IDH-D › Gini (0–1) | 0,41 | 2025 | Triangulado | 43,0 | 15% × 40% | Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017) |
-| Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 3,70 | 2025 | Triangulado | 78,8 | 15% × 40% | Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017) |
+| Gini + Pobreza + IDH-D › Gini (0–1) | 0,41 | 2025 | Triangulado | 43,0 | 15% × 40% | Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,37 em 2017, antigo demais para a nota) |
+| Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 3,70 | 2025 | Triangulado | 78,8 | 15% × 40% | Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,5 em 2017, antigo demais para a nota) |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,69 | 2025 | Observado | 94,5 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 13,80 | 2024 | Observado | 100,0 | 15% × 25% | Banco Mundial WDI (SP.DYN.IMRT.IN) |

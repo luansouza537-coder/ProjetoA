@@ -24,8 +24,8 @@ TLS,Timor-Leste,desemprego,Desemprego,1.592,2025,medido,Banco Mundial WDI (SL.UE
 TLS,Timor-Leste,informalidade,Emprego precário (por conta própria ou familiar),58.6305,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 TLS,Timor-Leste,neet,Jovens sem estudar nem trabalhar,29.122,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 TLS,Timor-Leste,informalidade_oit,Emprego informal (sem contrato nem proteção social),58.6305,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-TLS,Timor-Leste,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
-TLS,Timor-Leste,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+TLS,Timor-Leste,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,29 em 2014, antigo demais para a nota)"
+TLS,Timor-Leste,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 44 em 2014, antigo demais para a nota)"
 TLS,Timor-Leste,mortalidade_infantil,Mortalidade infantil,34.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 TLS,Timor-Leste,oop_saude,Saúde paga do próprio bolso,6.9933,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 TLS,Timor-Leste,matricula_superior,Acesso ao ensino superior,30.9611,2023,medido,Banco Mundial WDI (SE.TER.ENRR),

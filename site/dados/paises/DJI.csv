@@ -25,8 +25,8 @@ DJI,Djibuti,desemprego,Desemprego,26.015,2025,medido,Banco Mundial WDI (SL.UEM.T
 DJI,Djibuti,informalidade,Emprego precário (por conta própria ou familiar),30.2894,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 DJI,Djibuti,neet,Jovens sem estudar nem trabalhar,44.025,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 DJI,Djibuti,informalidade_oit,Emprego informal (sem contrato nem proteção social),55.444,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-DJI,Djibuti,gini,Desigualdade de renda,0.355,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-DJI,Djibuti,pobreza_monetaria,Pobreza extrema,5.8,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+DJI,Djibuti,gini,Desigualdade de renda,0.355,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,42 em 2017, antigo demais para a nota)"
+DJI,Djibuti,pobreza_monetaria,Pobreza extrema,5.8,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 25,4 em 2017, antigo demais para a nota)"
 DJI,Djibuti,mortalidade_infantil,Mortalidade infantil,43.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 DJI,Djibuti,oop_saude,Saúde paga do próprio bolso,28.8415,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 DJI,Djibuti,matricula_superior,Acesso ao ensino superior,5.1601,2011,medido,Banco Mundial WDI (SE.TER.ENRR),

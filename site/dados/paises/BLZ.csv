@@ -25,10 +25,10 @@ BLZ,Belize,ied_liquido,Investimento estrangeiro líquido,-0.0347,2025,medido,Ban
 BLZ,Belize,remessas,Dinheiro enviado por emigrantes,3.7226,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 BLZ,Belize,desemprego,Desemprego,8.856,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 BLZ,Belize,informalidade,Emprego precário (por conta própria ou familiar),29.8422,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-BLZ,Belize,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+BLZ,Belize,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 24,88 em 2019, antigo demais para a nota)"
 BLZ,Belize,informalidade_oit,Emprego informal (sem contrato nem proteção social),29.8422,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-BLZ,Belize,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-BLZ,Belize,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+BLZ,Belize,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,4 em 2018, antigo demais para a nota)"
+BLZ,Belize,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 1 em 2018, antigo demais para a nota)"
 BLZ,Belize,mortalidade_infantil,Mortalidade infantil,10.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BLZ,Belize,oop_saude,Saúde paga do próprio bolso,26.7814,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 BLZ,Belize,matricula_superior,Acesso ao ensino superior,24.8099,2024,medido,Banco Mundial WDI (SE.TER.ENRR),

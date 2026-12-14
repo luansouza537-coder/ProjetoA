@@ -482,10 +482,27 @@ def imputar(metas: list[dict], entradas: list[dict], cfg: dict) -> None:
             ent["dados"][ind] = {
                 "valor": round(valor, 4), "tipo": "triangulado", "ano": ent["ano_referencia"],
                 "fonte": f"Imputação prudente: percentil {pct:g} de {len(grupo)} países ({onde})",
-                "nota": "Sem dado recente: valor estimado a partir de países parecidos" +
-                        (f" (último dado próprio: {antigo['ano']})" if antigo and antigo.get("ano") else ""),
+                "nota": "Sem dado recente: valor estimado a partir de países parecidos" + _ultimo_proprio(antigo),
                 "imputado": True,
             }
+            try:   # o dado próprio antigo era pior do que a estimativa? (só informação; não entra na nota)
+                if antigo and isinstance(antigo.get("valor"), (int, float)) and \
+                        pontuar(antigo["valor"], folha["escala"], "emergente") < grupo[k][2] - 5:
+                    ent["dados"][ind]["proprio_pior"] = True
+            except Exception:
+                pass
+
+
+def _ultimo_proprio(antigo: dict | None) -> str:
+    """Último dado do próprio país, fora da janela de idade, mostrado ao lado do valor estimado (não entra na nota):
+    o Malaui tinha 75,4% de pobreza em 2019 e a estimativa pelos vizinhos dá 42%."""
+    if not antigo or not antigo.get("ano"):
+        return ""
+    v = antigo.get("valor")
+    if isinstance(v, (int, float)) and not isinstance(v, bool):
+        txt = f"{v:,.2f}".rstrip("0").rstrip(".").replace(",", " ").replace(".", ",")
+        return f" (último dado do próprio país: {txt} em {antigo['ano']}, antigo demais para a nota)"
+    return f" (último dado próprio: {antigo['ano']})"
 
 
 def montar_ano(paises: list[dict], ano_ref: int, finais: dict, fontes: dict, eventos: dict, cfg: dict) -> list[dict]:

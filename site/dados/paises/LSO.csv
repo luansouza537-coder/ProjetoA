@@ -27,8 +27,8 @@ LSO,Lesoto,desemprego,Desemprego,16.315,2025,medido,Banco Mundial WDI (SL.UEM.TO
 LSO,Lesoto,informalidade,Emprego precário (por conta própria ou familiar),32.6386,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LSO,Lesoto,neet,Jovens sem estudar nem trabalhar,37.98,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LSO,Lesoto,informalidade_oit,Emprego informal (sem contrato nem proteção social),89.134,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LSO,Lesoto,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-LSO,Lesoto,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+LSO,Lesoto,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,45 em 2017, antigo demais para a nota)"
+LSO,Lesoto,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 41,9 em 2017, antigo demais para a nota)"
 LSO,Lesoto,mortalidade_infantil,Mortalidade infantil,56.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LSO,Lesoto,oop_saude,Saúde paga do próprio bolso,13.1971,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 LSO,Lesoto,matricula_superior,Acesso ao ensino superior,9.9384,2018,medido,Banco Mundial WDI (SE.TER.ENRR),

@@ -102,8 +102,8 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › Desemprego (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
 | Desemprego + Informalidade + NEET › NEET (%) | 34,35 | 2022 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 20,09 | 2022 | Observado | 100,0 | 20% × 40% | OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A); Emprego informal em % do emprego total |
-| Gini + Pobreza + IDH-D › Gini (0–1) | 0,36 | 2025 | Triangulado | 89,0 | 15% × 40% | Imputação prudente: percentil 25 de 8 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010) |
-| Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,00 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 8 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010) |
+| Gini + Pobreza + IDH-D › Gini (0–1) | 0,36 | 2025 | Triangulado | 89,0 | 15% × 40% | Imputação prudente: percentil 25 de 8 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,39 em 2010, antigo demais para a nota) |
+| Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,00 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 8 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 9 em 2010, antigo demais para a nota) |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 2,11 | 2019 | Excluído | — | 15% × 10% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,59 | 2025 | Observado | 43,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 16,50 | 2024 | Observado | 94,0 | 15% × 25% | Banco Mundial WDI (SP.DYN.IMRT.IN) |

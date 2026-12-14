@@ -100,10 +100,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | 5,04 | 2025 | Observado | 99,2 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
-| Desemprego + Informalidade + NEET › NEET (%) | 29,02 | 2025 | Triangulado | 0,0 | 20% × 20% | Imputação prudente: percentil 25 de 3 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014) |
+| Desemprego + Informalidade + NEET › NEET (%) | 29,02 | 2025 | Triangulado | 0,0 | 20% × 20% | Imputação prudente: percentil 25 de 3 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 24,49 em 2014, antigo demais para a nota) |
 | Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 38,86 | 2025 | Derivado (substituição) | 70,5 | 20% × 40% | Banco Mundial WDI (SL.EMP.VULN.ZS); Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade |
-| Gini + Pobreza + IDH-D › Gini (0–1) | 0,36 | 2025 | Triangulado | 86,0 | 15% × 40% | Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014) |
-| Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 26,70 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014) |
+| Gini + Pobreza + IDH-D › Gini (0–1) | 0,36 | 2025 | Triangulado | 86,0 | 15% × 40% | Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,46 em 2014, antigo demais para a nota) |
+| Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 26,70 | 2025 | Triangulado | 0,0 | 15% × 40% | Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 6,6 em 2014, antigo demais para a nota) |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | — | — | Excluído | — | 15% × 10% | Sem dados |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,53 | 2025 | Observado | 13,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 9,40 | 2024 | Observado | 100,0 | 15% × 25% | Banco Mundial WDI (SP.DYN.IMRT.IN) |

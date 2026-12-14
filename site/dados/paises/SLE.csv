@@ -23,10 +23,10 @@ SLE,Serra Leoa,ied_liquido,Investimento estrangeiro líquido,1.747,2024,medido,B
 SLE,Serra Leoa,remessas,Dinheiro enviado por emigrantes,4.6022,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 SLE,Serra Leoa,desemprego,Desemprego,3.15,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 SLE,Serra Leoa,informalidade,Emprego precário (por conta própria ou familiar),86.0384,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-SLE,Serra Leoa,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+SLE,Serra Leoa,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 25,91 em 2018, antigo demais para a nota)"
 SLE,Serra Leoa,informalidade_oit,Emprego informal (sem contrato nem proteção social),86.0384,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-SLE,Serra Leoa,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-SLE,Serra Leoa,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+SLE,Serra Leoa,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,36 em 2018, antigo demais para a nota)"
+SLE,Serra Leoa,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 41,5 em 2018, antigo demais para a nota)"
 SLE,Serra Leoa,mortalidade_infantil,Mortalidade infantil,54.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SLE,Serra Leoa,oop_saude,Saúde paga do próprio bolso,54.4692,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SLE,Serra Leoa,matricula_superior,Acesso ao ensino superior,1.9878,2002,medido,Banco Mundial WDI (SE.TER.ENRR),

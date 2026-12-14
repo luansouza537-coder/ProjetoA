@@ -23,8 +23,8 @@ MMR,Mianmar (Birmânia),desemprego,Desemprego,3.047,2025,medido,Banco Mundial WD
 MMR,Mianmar (Birmânia),informalidade,Emprego precário (por conta própria ou familiar),62.8912,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MMR,Mianmar (Birmânia),neet,Jovens sem estudar nem trabalhar,15.02,2020,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MMR,Mianmar (Birmânia),informalidade_oit,Emprego informal (sem contrato nem proteção social),62.8912,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-MMR,Mianmar (Birmânia),gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-MMR,Mianmar (Birmânia),pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+MMR,Mianmar (Birmânia),gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,31 em 2017, antigo demais para a nota)"
+MMR,Mianmar (Birmânia),pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 10,3 em 2017, antigo demais para a nota)"
 MMR,Mianmar (Birmânia),mortalidade_infantil,Mortalidade infantil,32.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MMR,Mianmar (Birmânia),oop_saude,Saúde paga do próprio bolso,71.1259,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MMR,Mianmar (Birmânia),matricula_superior,Acesso ao ensino superior,20.3723,2018,medido,Banco Mundial WDI (SE.TER.ENRR),

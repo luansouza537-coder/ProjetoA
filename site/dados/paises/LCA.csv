@@ -25,8 +25,8 @@ LCA,Santa Lúcia,desemprego,Desemprego,9.452,2025,medido,Banco Mundial WDI (SL.U
 LCA,Santa Lúcia,informalidade,Emprego precário (por conta própria ou familiar),21.9865,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LCA,Santa Lúcia,neet,Jovens sem estudar nem trabalhar,25.504,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LCA,Santa Lúcia,informalidade_oit,Emprego informal (sem contrato nem proteção social),29.212,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LCA,Santa Lúcia,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
-LCA,Santa Lúcia,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+LCA,Santa Lúcia,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,44 em 2015, antigo demais para a nota)"
+LCA,Santa Lúcia,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,1 em 2015, antigo demais para a nota)"
 LCA,Santa Lúcia,mortalidade_infantil,Mortalidade infantil,15.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LCA,Santa Lúcia,oop_saude,Saúde paga do próprio bolso,37.1449,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 LCA,Santa Lúcia,matricula_superior,Acesso ao ensino superior,15.0396,2023,medido,Banco Mundial WDI (SE.TER.ENRR),

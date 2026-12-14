@@ -26,7 +26,7 @@ PRY,Paraguai,remessas,Dinheiro enviado por emigrantes,3.0965,2025,medido,Banco M
 PRY,Paraguai,dep_energia,Energia importada,16.6503,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 PRY,Paraguai,desemprego,Desemprego,4.803,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 PRY,Paraguai,informalidade,Emprego precário (por conta própria ou familiar),36.0858,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-PRY,Paraguai,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+PRY,Paraguai,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 18,59 em 2017, antigo demais para a nota)"
 PRY,Paraguai,informalidade_oit,Emprego informal (sem contrato nem proteção social),64.499,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
 PRY,Paraguai,gini,Desigualdade de renda,0.442,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 PRY,Paraguai,pobreza_monetaria,Pobreza extrema,2.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),

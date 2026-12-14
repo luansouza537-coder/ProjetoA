@@ -22,8 +22,8 @@ GRD,Granada,ied_liquido,Investimento estrangeiro líquido,12.2721,2025,medido,Ba
 GRD,Granada,remessas,Dinheiro enviado por emigrantes,3.3452,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 GRD,Granada,neet,Jovens sem estudar nem trabalhar,20.092,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 GRD,Granada,informalidade_oit,Emprego informal (sem contrato nem proteção social),48.048,2023,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-GRD,Granada,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-GRD,Granada,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+GRD,Granada,gini,Desigualdade de renda,0.459,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,44 em 2018, antigo demais para a nota)"
+GRD,Granada,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,8 em 2018, antigo demais para a nota)"
 GRD,Granada,mortalidade_infantil,Mortalidade infantil,16.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GRD,Granada,oop_saude,Saúde paga do próprio bolso,48.4813,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 GRD,Granada,matricula_superior,Acesso ao ensino superior,99.9892,2018,medido,Banco Mundial WDI (SE.TER.ENRR),

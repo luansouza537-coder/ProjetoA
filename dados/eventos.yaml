@@ -12,6 +12,9 @@
 #     racionamento_divisas: false
 #     teste_funcionalidade: {}    # só com conflito ativo
 
+# Regra quando as fontes discordam (ver README, “Base de eventos”): a BoC–BoE define o calote; outras fontes só
+# confirmam ou encerram casos que ela já registra, e não criam calotes novos (exceto calote de títulos com rating SD/RD).
+
 # Eritreia: a base BoC–BoE registra atrasados a bancos estrangeiros desde os anos 2000, mas o Banco Mundial só
 # publica o PIB até 2011 (fora dos 5 anos que o pipeline aceita para o rácio). Com o PIB de 2011, o
 # calote a privados é de 18% do PIB (2024) — declara-se o default à mão.

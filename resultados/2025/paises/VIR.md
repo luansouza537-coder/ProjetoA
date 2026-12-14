@@ -170,7 +170,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Democracia liberal (V-Dem × 100) | 66,80 | 2025 | Triangulado | 92,0 | 25% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 90,00 | 2025 | Triangulado | 100,0 | 20% | Imputação prudente: percentil 25 de 10 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 91,50 | 2025 | Triangulado | 100,0 | 15% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
-| WGI Voice & Accountability (percentil) | 67,82 | 2025 | Triangulado | 72,3 | 10% | Imputação prudente: percentil 25 de 13 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017) |
+| WGI Voice & Accountability (percentil) | 67,82 | 2025 | Triangulado | 72,3 | 10% | Imputação prudente: percentil 25 de 13 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 76,96 em 2017, antigo demais para a nota) |
 | Empoderamento político das mulheres (V-Dem × 100) | 89,50 | 2025 | Triangulado | 100,0 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de imprensa (V-Dem, 0–100) | 68,73 | 2025 | Triangulado | 69,6 | 10% | Imputação prudente: percentil 25 de 7 países (mesma região e renda); Sem dado recente: valor estimado a partir de países parecidos |
 

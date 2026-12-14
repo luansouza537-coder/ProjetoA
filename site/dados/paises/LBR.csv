@@ -20,10 +20,10 @@ LBR,Libéria,ied_liquido,Investimento estrangeiro líquido,8.299,2024,medido,Ban
 LBR,Libéria,remessas,Dinheiro enviado por emigrantes,21.2758,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 LBR,Libéria,desemprego,Desemprego,2.884,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 LBR,Libéria,informalidade,Emprego precário (por conta própria ou familiar),76.8506,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-LBR,Libéria,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+LBR,Libéria,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 39,94 em 2017, antigo demais para a nota)"
 LBR,Libéria,informalidade_oit,Emprego informal (sem contrato nem proteção social),76.8506,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-LBR,Libéria,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
-LBR,Libéria,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+LBR,Libéria,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,35 em 2016, antigo demais para a nota)"
+LBR,Libéria,pobreza_monetaria,Pobreza extrema,42.1,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 33,6 em 2016, antigo demais para a nota)"
 LBR,Libéria,mortalidade_infantil,Mortalidade infantil,63.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LBR,Libéria,oop_saude,Saúde paga do próprio bolso,63.2389,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 LBR,Libéria,matricula_superior,Acesso ao ensino superior,10.8385,2012,medido,Banco Mundial WDI (SE.TER.ENRR),

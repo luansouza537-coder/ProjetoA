@@ -25,10 +25,10 @@ AZE,Azerbaijão,remessas,Dinheiro enviado por emigrantes,1.965,2025,medido,Banco
 AZE,Azerbaijão,dep_energia,Energia importada,-254.6567,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 AZE,Azerbaijão,desemprego,Desemprego,5.457,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 AZE,Azerbaijão,informalidade,Emprego precário (por conta própria ou familiar),53.8408,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-AZE,Azerbaijão,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
+AZE,Azerbaijão,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 9,64 em 2010, antigo demais para a nota)"
 AZE,Azerbaijão,informalidade_oit,Emprego informal (sem contrato nem proteção social),53.8408,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-AZE,Azerbaijão,gini,Desigualdade de renda,0.292,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2005)
-AZE,Azerbaijão,pobreza_monetaria,Pobreza extrema,0.2,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2005)
+AZE,Azerbaijão,gini,Desigualdade de renda,0.292,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,27 em 2005, antigo demais para a nota)"
+AZE,Azerbaijão,pobreza_monetaria,Pobreza extrema,0.2,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0 em 2005, antigo demais para a nota)"
 AZE,Azerbaijão,mortalidade_infantil,Mortalidade infantil,12.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 AZE,Azerbaijão,oop_saude,Saúde paga do próprio bolso,64.6321,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 AZE,Azerbaijão,matricula_superior,Acesso ao ensino superior,41.3414,2024,medido,Banco Mundial WDI (SE.TER.ENRR),

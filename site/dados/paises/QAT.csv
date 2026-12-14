@@ -21,8 +21,8 @@ QAT,Catar,dep_energia,Energia importada,-395.4524,2024,medido,Banco Mundial WDI 
 QAT,Catar,desemprego,Desemprego,0.13,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 QAT,Catar,informalidade,Emprego precário (por conta própria ou familiar),0.456,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 QAT,Catar,informalidade_oit,Emprego informal (sem contrato nem proteção social),0.456,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-QAT,Catar,gini,Desigualdade de renda,0.315,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-QAT,Catar,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+QAT,Catar,gini,Desigualdade de renda,0.315,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,35 em 2017, antigo demais para a nota)"
+QAT,Catar,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0 em 2017, antigo demais para a nota)"
 QAT,Catar,mortalidade_infantil,Mortalidade infantil,4.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 QAT,Catar,oop_saude,Saúde paga do próprio bolso,7.4295,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 QAT,Catar,matricula_superior,Acesso ao ensino superior,43.0179,2024,medido,Banco Mundial WDI (SE.TER.ENRR),

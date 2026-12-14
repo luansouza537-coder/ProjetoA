@@ -27,8 +27,8 @@ FJI,Fiji,desemprego,Desemprego,5.347,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.
 FJI,Fiji,informalidade,Emprego precário (por conta própria ou familiar),32.7871,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 FJI,Fiji,neet,Jovens sem estudar nem trabalhar,20.786,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 FJI,Fiji,informalidade_oit,Emprego informal (sem contrato nem proteção social),45.702,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-FJI,Fiji,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-FJI,Fiji,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+FJI,Fiji,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,31 em 2019, antigo demais para a nota)"
+FJI,Fiji,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 4,7 em 2019, antigo demais para a nota)"
 FJI,Fiji,mortalidade_infantil,Mortalidade infantil,23.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 FJI,Fiji,oop_saude,Saúde paga do próprio bolso,8.3142,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 FJI,Fiji,matricula_superior,Acesso ao ensino superior,75.009,2024,medido,Banco Mundial WDI (SE.TER.ENRR),

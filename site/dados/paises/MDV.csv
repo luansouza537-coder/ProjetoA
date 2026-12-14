@@ -24,10 +24,10 @@ MDV,Maldivas,ied_liquido,Investimento estrangeiro líquido,11.0719,2025,medido,B
 MDV,Maldivas,remessas,Dinheiro enviado por emigrantes,0.0767,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 MDV,Maldivas,desemprego,Desemprego,4.514,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 MDV,Maldivas,informalidade,Emprego precário (por conta própria ou familiar),16.9072,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-MDV,Maldivas,neet,Jovens sem estudar nem trabalhar,24.686,2025,triangulado,Imputação prudente: percentil 25 de 43 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MDV,Maldivas,neet,Jovens sem estudar nem trabalhar,24.686,2025,triangulado,Imputação prudente: percentil 25 de 43 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 26,27 em 2019, antigo demais para a nota)"
 MDV,Maldivas,informalidade_oit,Emprego informal (sem contrato nem proteção social),51.026,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MDV,Maldivas,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-MDV,Maldivas,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MDV,Maldivas,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,29 em 2019, antigo demais para a nota)"
+MDV,Maldivas,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0 em 2019, antigo demais para a nota)"
 MDV,Maldivas,mortalidade_infantil,Mortalidade infantil,4.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MDV,Maldivas,oop_saude,Saúde paga do próprio bolso,18.0489,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MDV,Maldivas,matricula_superior,Acesso ao ensino superior,48.4969,2022,medido,Banco Mundial WDI (SE.TER.ENRR),

@@ -27,8 +27,8 @@ TZA,Tanzânia,desemprego,Desemprego,1.572,2025,medido,Banco Mundial WDI (SL.UEM.
 TZA,Tanzânia,informalidade,Emprego precário (por conta própria ou familiar),83.6545,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 TZA,Tanzânia,neet,Jovens sem estudar nem trabalhar,15.201,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 TZA,Tanzânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),91.421,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-TZA,Tanzânia,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-TZA,Tanzânia,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+TZA,Tanzânia,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,41 em 2018, antigo demais para a nota)"
+TZA,Tanzânia,pobreza_monetaria,Pobreza extrema,27.2,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 51,3 em 2018, antigo demais para a nota)"
 TZA,Tanzânia,mortalidade_infantil,Mortalidade infantil,28.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 TZA,Tanzânia,oop_saude,Saúde paga do próprio bolso,27.9313,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 TZA,Tanzânia,matricula_superior,Acesso ao ensino superior,4.0188,2024,medido,Banco Mundial WDI (SE.TER.ENRR),

@@ -26,7 +26,7 @@ UKR,Ucrânia,remessas,Dinheiro enviado por emigrantes,4.6104,2025,medido,Banco M
 UKR,Ucrânia,dep_energia,Energia importada,23.2256,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 UKR,Ucrânia,desemprego,Desemprego,9.834,2021,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 UKR,Ucrânia,informalidade,Emprego precário (por conta própria ou familiar),19.0172,2021,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-UKR,Ucrânia,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+UKR,Ucrânia,neet,Jovens sem estudar nem trabalhar,21.029,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 16,47 em 2017, antigo demais para a nota)"
 UKR,Ucrânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),19.0172,2021,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 UKR,Ucrânia,gini,Desigualdade de renda,0.256,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 UKR,Ucrânia,pobreza_monetaria,Pobreza extrema,0.0,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
@@ -54,7 +54,7 @@ UKR,Ucrânia,wgi_rq,Qualidade das regras para empresas,42.6471,2025,calculado pe
 UKR,Ucrânia,wgi_cc,Controle da corrupção,30.0971,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 UKR,Ucrânia,estado_direito,Estado de direito,27.1845,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 UKR,Ucrânia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.4828,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-UKR,Ucrânia,participacao_feminina,Mulheres no mercado de trabalho,73.4401,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2021)
+UKR,Ucrânia,participacao_feminina,Mulheres no mercado de trabalho,73.4401,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 75,98 em 2021, antigo demais para a nota)"
 UKR,Ucrânia,emp,Pressão sobre a moeda,-0.6224,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 UKR,Ucrânia,divida_familias,Dívida das famílias,3.6231,2023,medido,FMI Global Debt Database (HH_LS),
 UKR,Ucrânia,divida_curto_prazo,Dívida externa a pagar num ano,41.8579,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),

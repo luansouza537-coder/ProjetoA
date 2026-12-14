@@ -23,8 +23,8 @@ ARE,Emirados Árabes Unidos,desemprego,Desemprego,2.174,2025,medido,Banco Mundia
 ARE,Emirados Árabes Unidos,informalidade,Emprego precário (por conta própria ou familiar),1.5011,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ARE,Emirados Árabes Unidos,neet,Jovens sem estudar nem trabalhar,7.457,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ARE,Emirados Árabes Unidos,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.975,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-ARE,Emirados Árabes Unidos,gini,Desigualdade de renda,0.315,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
-ARE,Emirados Árabes Unidos,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2018)
+ARE,Emirados Árabes Unidos,gini,Desigualdade de renda,0.315,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,26 em 2018, antigo demais para a nota)"
+ARE,Emirados Árabes Unidos,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0 em 2018, antigo demais para a nota)"
 ARE,Emirados Árabes Unidos,mortalidade_infantil,Mortalidade infantil,3.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ARE,Emirados Árabes Unidos,oop_saude,Saúde paga do próprio bolso,9.6662,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 ARE,Emirados Árabes Unidos,matricula_superior,Acesso ao ensino superior,63.7384,2024,medido,Banco Mundial WDI (SE.TER.ENRR),

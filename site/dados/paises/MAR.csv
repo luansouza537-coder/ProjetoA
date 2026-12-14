@@ -25,10 +25,10 @@ MAR,Marrocos,remessas,Dinheiro enviado por emigrantes,7.4882,2025,medido,Banco M
 MAR,Marrocos,dep_energia,Energia importada,93.886,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 MAR,Marrocos,desemprego,Desemprego,9.0,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 MAR,Marrocos,informalidade,Emprego precário (por conta própria ou familiar),35.537,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-MAR,Marrocos,neet,Jovens sem estudar nem trabalhar,28.524,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+MAR,Marrocos,neet,Jovens sem estudar nem trabalhar,28.524,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 35,27 em 2014, antigo demais para a nota)"
 MAR,Marrocos,informalidade_oit,Emprego informal (sem contrato nem proteção social),35.537,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-MAR,Marrocos,gini,Desigualdade de renda,0.355,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
-MAR,Marrocos,pobreza_monetaria,Pobreza extrema,5.8,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+MAR,Marrocos,gini,Desigualdade de renda,0.355,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,4 em 2013, antigo demais para a nota)"
+MAR,Marrocos,pobreza_monetaria,Pobreza extrema,5.8,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 3,7 em 2013, antigo demais para a nota)"
 MAR,Marrocos,mortalidade_infantil,Mortalidade infantil,14.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MAR,Marrocos,oop_saude,Saúde paga do próprio bolso,37.2543,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MAR,Marrocos,matricula_superior,Acesso ao ensino superior,48.184,2024,medido,Banco Mundial WDI (SE.TER.ENRR),

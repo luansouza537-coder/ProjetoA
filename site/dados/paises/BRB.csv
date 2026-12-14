@@ -20,10 +20,10 @@ BRB,Barbados,ied_liquido,Investimento estrangeiro líquido,3.5542,2017,medido,Ba
 BRB,Barbados,remessas,Dinheiro enviado por emigrantes,1.4567,2017,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 BRB,Barbados,desemprego,Desemprego,6.524,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 BRB,Barbados,informalidade,Emprego precário (por conta própria ou familiar),18.8021,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-BRB,Barbados,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+BRB,Barbados,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 28,99 em 2016, antigo demais para a nota)"
 BRB,Barbados,informalidade_oit,Emprego informal (sem contrato nem proteção social),18.8021,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-BRB,Barbados,gini,Desigualdade de renda,0.455,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
-BRB,Barbados,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+BRB,Barbados,gini,Desigualdade de renda,0.455,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,34 em 2016, antigo demais para a nota)"
+BRB,Barbados,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 1,7 em 2016, antigo demais para a nota)"
 BRB,Barbados,mortalidade_infantil,Mortalidade infantil,9.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BRB,Barbados,oop_saude,Saúde paga do próprio bolso,49.4934,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 BRB,Barbados,matricula_superior,Acesso ao ensino superior,50.8011,2025,medido,Banco Mundial WDI (SE.TER.ENRR),

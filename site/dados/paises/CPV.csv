@@ -21,10 +21,10 @@ CPV,Cabo Verde,ied_liquido,Investimento estrangeiro líquido,4.1921,2025,medido,
 CPV,Cabo Verde,remessas,Dinheiro enviado por emigrantes,11.6733,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 CPV,Cabo Verde,desemprego,Desemprego,11.939,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 CPV,Cabo Verde,informalidade,Emprego precário (por conta própria ou familiar),34.2567,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-CPV,Cabo Verde,neet,Jovens sem estudar nem trabalhar,34.61,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+CPV,Cabo Verde,neet,Jovens sem estudar nem trabalhar,34.61,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 27,99 em 2019, antigo demais para a nota)"
 CPV,Cabo Verde,informalidade_oit,Emprego informal (sem contrato nem proteção social),34.2567,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-CPV,Cabo Verde,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
-CPV,Cabo Verde,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2015)
+CPV,Cabo Verde,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,42 em 2015, antigo demais para a nota)"
+CPV,Cabo Verde,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 14,6 em 2015, antigo demais para a nota)"
 CPV,Cabo Verde,mortalidade_infantil,Mortalidade infantil,10.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 CPV,Cabo Verde,oop_saude,Saúde paga do próprio bolso,25.7399,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 CPV,Cabo Verde,matricula_superior,Acesso ao ensino superior,24.2906,2018,medido,Banco Mundial WDI (SE.TER.ENRR),

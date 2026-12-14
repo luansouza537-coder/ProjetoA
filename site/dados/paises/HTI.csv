@@ -22,10 +22,10 @@ HTI,Haiti,ied_liquido,Investimento estrangeiro líquido,0.0825,2024,medido,Banco
 HTI,Haiti,remessas,Dinheiro enviado por emigrantes,16.9486,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 HTI,Haiti,desemprego,Desemprego,14.944,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 HTI,Haiti,informalidade,Emprego precário (por conta própria ou familiar),76.0359,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-HTI,Haiti,neet,Jovens sem estudar nem trabalhar,29.025,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
+HTI,Haiti,neet,Jovens sem estudar nem trabalhar,29.025,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 21,09 em 2012, antigo demais para a nota)"
 HTI,Haiti,informalidade_oit,Emprego informal (sem contrato nem proteção social),76.0359,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-HTI,Haiti,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
-HTI,Haiti,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2012)
+HTI,Haiti,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,41 em 2012, antigo demais para a nota)"
+HTI,Haiti,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 40,4 em 2012, antigo demais para a nota)"
 HTI,Haiti,mortalidade_infantil,Mortalidade infantil,39.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 HTI,Haiti,oop_saude,Saúde paga do próprio bolso,52.4041,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 HTI,Haiti,lays,Anos de escola com aprendizagem efetiva,6.1499,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),

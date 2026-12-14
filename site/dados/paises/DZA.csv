@@ -26,10 +26,10 @@ DZA,Argélia,remessas,Dinheiro enviado por emigrantes,0.5891,2025,medido,Banco M
 DZA,Argélia,dep_energia,Energia importada,-119.3127,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 DZA,Argélia,desemprego,Desemprego,11.633,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 DZA,Argélia,informalidade,Emprego precário (por conta própria ou familiar),25.5565,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-DZA,Argélia,neet,Jovens sem estudar nem trabalhar,29.39,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+DZA,Argélia,neet,Jovens sem estudar nem trabalhar,29.39,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 20,95 em 2017, antigo demais para a nota)"
 DZA,Argélia,informalidade_oit,Emprego informal (sem contrato nem proteção social),25.5565,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-DZA,Argélia,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
-DZA,Argélia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2011)
+DZA,Argélia,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,28 em 2011, antigo demais para a nota)"
+DZA,Argélia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0 em 2011, antigo demais para a nota)"
 DZA,Argélia,mortalidade_infantil,Mortalidade infantil,19.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 DZA,Argélia,oop_saude,Saúde paga do próprio bolso,45.0022,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 DZA,Argélia,matricula_superior,Acesso ao ensino superior,54.4283,2024,medido,Banco Mundial WDI (SE.TER.ENRR),

@@ -99,7 +99,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Indicador | Valor | Ano | Tipo | Score | Peso interno | Fonte / nota |
 |---|---|---|---|---|---|---|
 | Desemprego + Informalidade + NEET › Desemprego (%) | — | — | Excluído | — | 20% × 40% | Sem dados |
-| Desemprego + Informalidade + NEET › NEET (%) | 15,09 | 2025 | Triangulado | 66,1 | 20% × 20% | Imputação prudente: percentil 25 de 56 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010) |
+| Desemprego + Informalidade + NEET › NEET (%) | 15,09 | 2025 | Triangulado | 66,1 | 20% × 20% | Imputação prudente: percentil 25 de 56 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 6,79 em 2010, antigo demais para a nota) |
 | Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 5,50 | 2025 | Triangulado | 100,0 | 20% × 40% | Imputação prudente: percentil 25 de 67 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Gini (0–1) | 0,32 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 0,40 | 2025 | Triangulado | 100,0 | 15% × 40% | Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos |
@@ -170,7 +170,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Democracia liberal (V-Dem × 100) | 57,10 | 2025 | Triangulado | 67,8 | 25% | Imputação prudente: percentil 25 de 55 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Direitos políticos e liberdades civis (Freedom House, 0–100) | 92,00 | 2025 | Triangulado | 100,0 | 20% | Imputação prudente: percentil 25 de 65 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de expressão (V-Dem × 100) | 75,60 | 2025 | Triangulado | 73,1 | 15% | Imputação prudente: percentil 25 de 55 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos |
-| WGI Voice & Accountability (percentil) | 65,84 | 2025 | Triangulado | 69,8 | 10% | Imputação prudente: percentil 25 de 74 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017) |
+| WGI Voice & Accountability (percentil) | 65,84 | 2025 | Triangulado | 69,8 | 10% | Imputação prudente: percentil 25 de 74 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 83,33 em 2017, antigo demais para a nota) |
 | Empoderamento político das mulheres (V-Dem × 100) | 83,80 | 2025 | Triangulado | 96,6 | 10% | Imputação prudente: percentil 25 de 55 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos |
 | Liberdade de imprensa (V-Dem, 0–100) | 60,95 | 2025 | Triangulado | 48,5 | 10% | Imputação prudente: percentil 25 de 58 países (mesmo grupo de renda); Sem dado recente: valor estimado a partir de países parecidos |
 

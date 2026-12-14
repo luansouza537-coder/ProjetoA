@@ -26,8 +26,8 @@ VUT,Vanuatu,desemprego,Desemprego,5.073,2025,medido,Banco Mundial WDI (SL.UEM.TO
 VUT,Vanuatu,informalidade,Emprego precário (por conta própria ou familiar),57.9911,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 VUT,Vanuatu,neet,Jovens sem estudar nem trabalhar,29.266,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 VUT,Vanuatu,informalidade_oit,Emprego informal (sem contrato nem proteção social),70.841,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-VUT,Vanuatu,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-VUT,Vanuatu,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+VUT,Vanuatu,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,32 em 2019, antigo demais para a nota)"
+VUT,Vanuatu,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 19,5 em 2019, antigo demais para a nota)"
 VUT,Vanuatu,mortalidade_infantil,Mortalidade infantil,14.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 VUT,Vanuatu,oop_saude,Saúde paga do próprio bolso,8.3808,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 VUT,Vanuatu,matricula_superior,Acesso ao ensino superior,4.8779,2004,medido,Banco Mundial WDI (SE.TER.ENRR),

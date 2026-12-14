@@ -24,7 +24,7 @@ JPN,Japão,remessas,Dinheiro enviado por emigrantes,0.1066,2025,medido,Banco Mun
 JPN,Japão,dep_energia,Energia importada,87.276,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 JPN,Japão,desemprego,Desemprego,2.451,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 JPN,Japão,informalidade,Emprego precário (por conta própria ou familiar),7.4873,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-JPN,Japão,neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+JPN,Japão,neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 3,14 em 2019, antigo demais para a nota)"
 JPN,Japão,informalidade_oit,Emprego informal (sem contrato nem proteção social),7.4873,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
 JPN,Japão,gini,Desigualdade de renda,0.323,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 JPN,Japão,pobreza_monetaria,Pobreza extrema,1.2,2020,medido,Banco Mundial WDI (SI.POV.DDAY),

@@ -28,8 +28,8 @@ MKD,Macedônia do Norte,desemprego,Desemprego,12.256,2025,medido,Banco Mundial W
 MKD,Macedônia do Norte,informalidade,Emprego precário (por conta própria ou familiar),12.3359,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 MKD,Macedônia do Norte,neet,Jovens sem estudar nem trabalhar,19.482,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 MKD,Macedônia do Norte,informalidade_oit,Emprego informal (sem contrato nem proteção social),11.961,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MKD,Macedônia do Norte,gini,Desigualdade de renda,0.292,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-MKD,Macedônia do Norte,pobreza_monetaria,Pobreza extrema,0.2,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+MKD,Macedônia do Norte,gini,Desigualdade de renda,0.292,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,34 em 2019, antigo demais para a nota)"
+MKD,Macedônia do Norte,pobreza_monetaria,Pobreza extrema,0.2,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 3,9 em 2019, antigo demais para a nota)"
 MKD,Macedônia do Norte,mortalidade_infantil,Mortalidade infantil,2.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 MKD,Macedônia do Norte,oop_saude,Saúde paga do próprio bolso,39.5721,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 MKD,Macedônia do Norte,matricula_superior,Acesso ao ensino superior,55.0082,2023,medido,Banco Mundial WDI (SE.TER.ENRR),

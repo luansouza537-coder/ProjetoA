@@ -27,8 +27,8 @@ JOR,Jordânia,desemprego,Desemprego,16.535,2025,medido,Banco Mundial WDI (SL.UEM
 JOR,Jordânia,informalidade,Emprego precário (por conta própria ou familiar),7.8571,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 JOR,Jordânia,neet,Jovens sem estudar nem trabalhar,29.39,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 JOR,Jordânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),54.223,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-JOR,Jordânia,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
-JOR,Jordânia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2010)
+JOR,Jordânia,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,34 em 2010, antigo demais para a nota)"
+JOR,Jordânia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,1 em 2010, antigo demais para a nota)"
 JOR,Jordânia,mortalidade_infantil,Mortalidade infantil,12.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 JOR,Jordânia,oop_saude,Saúde paga do próprio bolso,34.4679,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 JOR,Jordânia,matricula_superior,Acesso ao ensino superior,35.9184,2024,medido,Banco Mundial WDI (SE.TER.ENRR),

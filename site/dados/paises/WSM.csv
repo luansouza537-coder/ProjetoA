@@ -26,8 +26,8 @@ WSM,Samoa,desemprego,Desemprego,4.996,2025,medido,Banco Mundial WDI (SL.UEM.TOTL
 WSM,Samoa,informalidade,Emprego precário (por conta própria ou familiar),41.6433,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 WSM,Samoa,neet,Jovens sem estudar nem trabalhar,30.09,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 WSM,Samoa,informalidade_oit,Emprego informal (sem contrato nem proteção social),41.6433,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-WSM,Samoa,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
-WSM,Samoa,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+WSM,Samoa,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 0,39 em 2013, antigo demais para a nota)"
+WSM,Samoa,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),"Sem dado recente: valor estimado a partir de países parecidos (último dado do próprio país: 4,5 em 2013, antigo demais para a nota)"
 WSM,Samoa,mortalidade_infantil,Mortalidade infantil,12.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 WSM,Samoa,oop_saude,Saúde paga do próprio bolso,13.4197,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 WSM,Samoa,matricula_superior,Acesso ao ensino superior,16.0264,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
