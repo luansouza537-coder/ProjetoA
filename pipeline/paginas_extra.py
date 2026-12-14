@@ -12,7 +12,7 @@ from .site import AREAS, CLASSES, INDIC, NOME_SITE, _f, _n, classe_base, classe_
 
 LIMIAR_NOTA = 3.0      # variação da nota (pontos) que conta como mudança mesmo sem mudar de classe
 LIMIAR_AREA = 3.0      # variação de uma área que se mostra como razão
-CORTES = {"Forte": 75, "Moderado": 55, "Intermédio": 40, "Frágil": 25}     # nota mínima de cada classe
+CORTES = {"Forte": 75, "Moderado": 55, "Intermediário": 40, "Frágil": 25}     # nota mínima de cada classe
 VETO_CURTO = {
     "divida": "dívida pública alta e subindo", "inflacao": "inflação muito alta", "reservas": "reservas muito baixas",
     "emp": "moeda sob forte pressão", "servico_divida": "pagamento da dívida externa acima de 40% das exportações",

@@ -27,11 +27,11 @@ from .markdown_html import md_para_html
 NOME_SITE = "Raio-X dos Países"
 URL_SITE = "https://projeto-a-gules.vercel.app"
 FIT_SHARE_BOM = 65      # abaixo disto: “dados limitados” (v7.5: a classe não passa de Moderado)
-CLASSES = ["Forte", "Moderado", "Intermédio", "Frágil", "Crítico"]
+CLASSES = ["Forte", "Moderado", "Intermediário", "Frágil", "Crítico"]
 CLASSE_TXT = {
     "Forte": "Economia equilibrada, contas em ordem, boas condições de vida e instituições sólidas.",
     "Moderado": "Base sólida no geral, com alguns pontos fracos a acompanhar.",
-    "Intermédio": "Pontos fortes e fracos em equilíbrio; mais exposto quando as coisas correm mal.",
+    "Intermediário": "Pontos fortes e fracos em equilíbrio; mais exposto quando as coisas correm mal.",
     "Frágil": "Desequilíbrios importantes em várias áreas ao mesmo tempo.",
     "Crítico": "Problemas graves — guerra, dívida em default, inflação descontrolada — ou várias áreas muito fracas.",
 }
@@ -295,7 +295,7 @@ from pipeline import CORTES_CLASSE, arredondar_nota  # noqa: E402
 
 def _nota(x) -> str:
     """Nota sem casas decimais, exceto quando o arredondamento a levaria a um limite de classe que ela não atinge
-    (ex.: 54,6 é Intermédio; mostrar “55” contradizia a regra “Moderado a partir de 55”)."""
+    (ex.: 54,6 é Intermediário; mostrar “55” contradizia a regra “Moderado a partir de 55”)."""
     if x is None or x == "":
         return "—"
     v = float(x)
@@ -438,7 +438,7 @@ ROT_VETOS: dict[str, str] = {}                    # nome técnico do alerta grav
 
 def classe_da_nota(s: float) -> str:
     """A classe que a nota daria sozinha, sem alertas graves nem limites."""
-    for lim, nome in ((75, "Forte"), (55, "Moderado"), (40, "Intermédio"), (25, "Frágil")):
+    for lim, nome in ((75, "Forte"), (55, "Moderado"), (40, "Intermediário"), (25, "Frágil")):
         if s >= lim:
             return nome
     return "Crítico"
@@ -550,7 +550,7 @@ def legenda_classes(contagem=None) -> str:
 def pagina_inicio(raiz, linhas, ok, ano, taxas) -> str:
     contagem = {c: sum(1 for l in ok if l["base"] == c) for c in CLASSES}
     mapa, fora = mapa_svg(raiz, linhas)
-    limites = [("Forte", 75, 100), ("Moderado", 55, 75), ("Intermédio", 40, 55), ("Frágil", 25, 40), ("Crítico", 0, 25)]
+    limites = [("Forte", 75, 100), ("Moderado", 55, 75), ("Intermediário", 40, 55), ("Frágil", 25, 40), ("Crítico", 0, 25)]
     escala = "".join(f'<span class="m{CLASSES.index(c)}b" style="width:{hi - lo}%" title="{c}: {lo} a {hi}"></span>'
                      for c, lo, hi in reversed(limites))
     escala_rot = "".join(f'<span style="width:{hi - lo}%">{lo}</span>' for c, lo, hi in reversed(limites)) + "<span>100</span>"
@@ -833,7 +833,7 @@ def grafico_historico(hist, iso: str = "") -> str:
     x = lambda a: ml + (a - a0) / max(1, a1 - a0) * (W - ml - mr)
     y = lambda s: mt + (100 - s) / 100 * (H - mt - mb)
     g = []
-    for lim, nome in [(75, "Forte"), (55, "Moderado"), (40, "Intermédio"), (25, "Frágil")]:
+    for lim, nome in [(75, "Forte"), (55, "Moderado"), (40, "Intermediário"), (25, "Frágil")]:
         g.append(f'<line class="g" x1="{ml}" x2="{W - mr}" y1="{y(lim):.1f}" y2="{y(lim):.1f}"/>')
     for (lo, hi), nome in zip([(75, 100), (55, 75), (40, 55), (25, 40), (0, 25)], CLASSES):
         g.append(f'<text class="gl" x="{W - mr + 8}" y="{(y(lo) + y(hi)) / 2 + 4:.1f}">{nome}</text>')
@@ -1060,7 +1060,7 @@ def grafico_areas(hist_areas: dict | None, ano_ref: int) -> str:
             f'<div class="minis">{"".join(caixas)}</div>')
 
 
-LIMITES = [(75, "Moderado", "Forte"), (55, "Intermédio", "Moderado"), (40, "Frágil", "Intermédio"), (25, "Crítico", "Frágil")]
+LIMITES = [(75, "Moderado", "Forte"), (55, "Intermediário", "Moderado"), (40, "Frágil", "Intermediário"), (25, "Crítico", "Frágil")]
 IMPORTANTES = {"democracia": "democracia", "gini": "desigualdade", "pobreza_monetaria": "pobreza", "esperanca_vida": "expectativa de vida", "subnutricao": "fome", "informalidade": "emprego precário", "informalidade_oit": "emprego informal",
                "divida_publica": "dívida pública", "inflacao_ipc": "inflação", "saldo_fiscal": "saldo do orçamento",
                "reservas_meses": "reservas", "desemprego": "desemprego"}

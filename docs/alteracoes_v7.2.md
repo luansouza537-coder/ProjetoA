@@ -44,13 +44,13 @@ estava em default, como Moçambique.
 
 | País | v7.1 | v7.2 | Por quê |
 |---|---|---|---|
-| Benin | Frágil (40,4) | Intermédio (42,1) | limiar da UEMOA: sai o veto de dívida |
-| Costa do Marfim | Frágil (49,5) | Intermédio (51,6) | limiar da UEMOA: sai o veto de dívida |
-| Rep. Centro-Africana | Frágil (38,6) | Intermédio (40,2) | limiar da CEMAC |
-| Bielorrússia | Intermédio (55,6) | Frágil (52,5) | serviço da dívida com nota mínima em default |
+| Benin | Frágil (40,4) | Intermediário (42,1) | limiar da UEMOA: sai o veto de dívida |
+| Costa do Marfim | Frágil (49,5) | Intermediário (51,6) | limiar da UEMOA: sai o veto de dívida |
+| Rep. Centro-Africana | Frágil (38,6) | Intermediário (40,2) | limiar da CEMAC |
+| Bielorrússia | Intermediário (55,6) | Frágil (52,5) | serviço da dívida com nota mínima em default |
 
 - Notas mais baixas sem mudar de classe: Mongólia, Macedônia do Norte e Sérvia (dívida em moeda estrangeira), Líbano.
-- **Distribuição:** Forte 34, Moderado 76, Intermédio 40, Frágil 21, Crítico 17; 29 sem nota.
+- **Distribuição:** Forte 34, Moderado 76, Intermediário 40, Frágil 21, Crítico 17; 29 sem nota.
 - **Alerta de risco bancário em 2025:** só Timor-Leste (credit gap de 15,5 p.p.).
 
 ## Backtest 2005–2021 (`resultados/backtest/v7.2/`)

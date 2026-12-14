@@ -5,7 +5,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 **Método: v8.1 · Classificação: Frágil · Score: 30,4/100 · Fit share: 66% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Baixa**
 
-- Classe central: Frágil; faixa Crítico a Intermédio — teto Moderado (governança: F2 < 35); teto Moderado (liberdades: H < 25)
+- Classe central: Frágil; faixa Crítico a Intermediário — teto Moderado (governança: F2 < 35); teto Moderado (liberdades: H < 25)
 - Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 22,4 · máximo 50,6 (informativos)
 
 ## Scores por bloco

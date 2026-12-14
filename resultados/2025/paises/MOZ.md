@@ -3,9 +3,9 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 
 ## Saída obrigatória
 
-**Método: v8.1 · Classificação: Crítico (2+ vetos) · Score: 31,0/100 · Fit share: 80% · Vetos: 1 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
+**Método: v8.1 · Classificação: Frágil (1 veto macro) · Score: 31,0/100 · Fit share: 80% · Vetos: 1 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
-- Classe central: Crítico; faixa Crítico a Crítico — teto Moderado (governança: F2 < 35); teto Moderado (liberdades: H < 25)
+- Classe central: Frágil; faixa Crítico a Frágil — teto Moderado (governança: F2 < 35); teto Moderado (liberdades: H < 25)
 - Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 27,0 · máximo 40,5 (informativos)
 
 ## Scores por bloco
@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 | A Atividade e Transformação Produtiva | 9,0% | 2,5 | ×1,00 — estável (-0,1 pontos) | 2,5 | 75% | `░░░░░░░░░░░░░░░░░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 52,5 | ×1,00 — estável (-2,0 pontos) | 52,5 | 74% | `██████████░░░░░░░░░░` |
 | C Fiscal | 13,0% | 50,0 | ×0,95 — deteriorando (-7,1 pontos) | 47,5 | 85% | `█████████░░░░░░░░░░░` |
-| D Setor Externo | 16,0% | 36,1 | ×1,05 — melhorando (+10,1 pontos) | 37,9 | 100% | `████████░░░░░░░░░░░░` |
+| D Setor Externo | 16,0% | 36,1 | ×1,05 — melhorando (+7,7 pontos) | 37,9 | 100% | `████████░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 27,2 | ×1,00 — estável (-2,2 pontos) | 27,2 | 84% | `█████░░░░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 13,3 | ×1,00 — estável (+3,9 pontos) | 13,3 | 77% | `███░░░░░░░░░░░░░░░░░` |
 | F2 Governança e Estado de direito | 7,0% | 7,9 | ×1,00 — estável (-3,1 pontos) | 7,9 | 100% | `██░░░░░░░░░░░░░░░░░░` |
@@ -34,7 +34,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | EMP > 2 dp | macro | -0,1 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 47,4 | 40,0 | **Sim** |  |  |
 | Conflito armado ativo | existencial | baixa_intensidade | guerra (≥1.000 mortes/ano) ou controle territorial | Não | ⚠ | Conflito de baixa intensidade (UCDP 25–999): alerta qualitativo |
-| Default / debt distress | existencial | default | calote, atrasados, reestruturação ou DSA “em distress” | **Sim** |  |  |
+| Default / debt distress | existencial | nenhum | calote, atrasados, reestruturação ou DSA “em distress” | Não |  |  |
 | Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -4,8 | 10,0 | Não |  |  |
 | Crédito subindo rápido: > 20 p.p. do PIB em 5 anos | alerta | -5,6 | 20,0 | Não |  |  |
 

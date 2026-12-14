@@ -171,15 +171,15 @@ A verificação cruzada de corrupção (WGI × CPI) passou: nenhuma diferença a
 
   | País | Antes | Depois | Por quê |
   |---|---|---|---|
-  | Gana | Intermédio | Moderado | default resolvido |
-  | Sri Lanka | Intermédio | Moderado | default resolvido |
-  | Zâmbia | Frágil | Intermédio | default resolvido |
-  | Suriname | Crítico | Intermédio | default resolvido |
-  | Bielorrússia | Frágil | Intermédio | NEET corrigido; nota passa de 54,9 para 55,6, o default mantém-se |
-  | Dominica | Intermédio | Frágil | perfil P2; nota passa de 55,3 para 54,8 |
+  | Gana | Intermediário | Moderado | default resolvido |
+  | Sri Lanka | Intermediário | Moderado | default resolvido |
+  | Zâmbia | Frágil | Intermediário | default resolvido |
+  | Suriname | Crítico | Intermediário | default resolvido |
+  | Bielorrússia | Frágil | Intermediário | NEET corrigido; nota passa de 54,9 para 55,6, o default mantém-se |
+  | Dominica | Intermediário | Frágil | perfil P2; nota passa de 55,3 para 54,8 |
   | Liechtenstein | sem nota | Forte | perfil P2: a área de preços e moeda passa a ter cobertura suficiente |
 
-- **Distribuição:** Forte 34, Moderado 76, Intermédio 38, Frágil 23, Crítico 17; 29 sem nota.
+- **Distribuição:** Forte 34, Moderado 76, Intermediário 38, Frágil 23, Crítico 17; 29 sem nota.
 - **Backtest 2005–2021:** praticamente igual (AUC 0,75 para default e 0,72 para default ou crise cambial).
 
 **Fica por decidir (decisões de método, não erros de dados)**

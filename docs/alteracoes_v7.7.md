@@ -39,8 +39,8 @@ Repetiam dados que já usamos:
 - As notas mudam entre −1,2 e +1,1 pontos (média −0,1).
 - Exemplo: o Reino Unido desce 0,9 pontos, porque só 89% das crianças estão vacinadas contra o sarampo.
 - Mudam de classe:
-  - Bielorrússia: Frágil → Intermédio;
-  - El Salvador: Intermédio → Frágil.
+  - Bielorrússia: Frágil → Intermediário;
+  - El Salvador: Intermediário → Frágil.
 
   Os dois estavam perto do limite entre classes.
 - **Backtest:** AUC de 0,75 para default (igual) e 0,71 para crise cambial (0,72 na v7.6). Estes dados medem bem-estar

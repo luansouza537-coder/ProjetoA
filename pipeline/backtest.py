@@ -22,7 +22,7 @@ from motor.motor import classificar
 
 from . import risco_bancario
 
-CLASSES = ["Forte", "Moderado", "Intermédio", "Frágil", "Crítico"]
+CLASSES = ["Forte", "Moderado", "Intermediário", "Frágil", "Crítico"]
 BLOCOS = ["A", "B", "C", "D", "E", "F1", "F2", "G", "H"]
 # último ano com dados de cada tipo de crise
 COBERTURA = {"default": 2024, "bancaria": 2017, "cambial": 2024}

@@ -8,7 +8,7 @@ Estado indeterminado — são reportados os dois resultados (4.9):
 - Funcional: **Método: v8.1 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 50,4/100 · Fit share: 78% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 - Não funcional: **Método: v8.1 · Classificação: Frágil (Estado não funcional) · Score: 50,4/100 · Fit share: 78% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
 
-- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (governança: F2 < 35); teto Moderado (liberdades: H < 25)
+- Classe central: Frágil; faixa Frágil a Intermediário — teto Moderado (governança: F2 < 35); teto Moderado (liberdades: H < 25)
 - Classe central: Frágil; faixa Frágil a Frágil — teto Moderado (governança: F2 < 35); teto Moderado (liberdades: H < 25)
 - Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 41,7 · máximo 59,7 (informativos)
 

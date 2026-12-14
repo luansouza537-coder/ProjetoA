@@ -66,7 +66,7 @@ Com a correção do Brasil 2006 nas duas versões:
 ## Efeito em 2025
 
 Nota média −0,1. Mudam de classe três países, todos à beira de um limite: a Bulgária (75,6 → 75,0) e a Indonésia
-(75,4 → 74,9) passam de Forte a Moderado, e a Bielorrússia (55,8 → 54,6) de Intermédio a Frágil (tem um alerta grave).
+(75,4 → 74,9) passam de Forte a Moderado, e a Bielorrússia (55,8 → 54,6) de Intermediário a Frágil (tem um alerta grave).
 A cobertura média dos dados sobe de 70% para 71%, porque os substitutos equivalentes deixam de contar como dado menos
 confiável.
 
@@ -84,7 +84,7 @@ confiável.
 
 ## Revisão a seguir à análise cruzada (mesma versão, a nota não muda)
 
-- Israel: teste de funcionalidade do Estado declarado (5 critérios cumpridos), passa de “Moderado ou Intermédio”
+- Israel: teste de funcionalidade do Estado declarado (5 critérios cumpridos), passa de “Moderado ou Intermediário”
   a Moderado.
 - Página inicial: as notas mais baixas incluem os países com menos dados (Sudão, Iêmen, Sudão do Sul), marcados com
   “*”; a tabela das classes diz quantos Críticos o são por alertas graves e não pela nota (15 de 17).

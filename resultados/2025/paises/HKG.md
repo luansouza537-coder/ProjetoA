@@ -5,7 +5,7 @@ Ano de referência: 2025 · Perfis: P3 · Grupo de dívida: emergente
 
 **Método: v8.1 · Classificação: Moderado · Score: 64,3/100 · Fit share: 72% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Moderado — teto Moderado (liberdades: H < 25)
+- Classe central: Moderado; faixa Intermediário a Moderado — teto Moderado (liberdades: H < 25)
 - Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 50,8 · máximo 71,8 (informativos)
 
 ## Scores por bloco

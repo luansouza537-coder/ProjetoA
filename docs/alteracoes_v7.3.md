@@ -30,7 +30,7 @@ Mundial). Para acrescentar outro basta uma linha nesse arquivo.
 
 - Notas: variação entre −0,8 e +1,2 pontos (média +0,2); dados disponíveis de 68,2% para 69,0% em média.
 - Mudam de classe 4 países que estavam a menos de meio ponto do limite: Japão e Antígua e Barbuda (Moderado →
-  Forte), Argélia (Intermédio → Moderado) e Togo (Frágil → Intermédio).
+  Forte), Argélia (Intermediário → Moderado) e Togo (Frágil → Intermediário).
 - Backtest igual ao da v7.2 (AUC 0,75 para default, 0,72 para default ou crise cambial).
 
 ## O que continua sem dados

@@ -46,7 +46,7 @@ Notas sobre o cálculo:
 
 ## Efeito no ranking de 2025
 
-- **Distribuição:** 187 países com nota. Forte 33, Moderado 74, Intermédio 38, Frágil 24, Crítico 18.
+- **Distribuição:** 187 países com nota. Forte 33, Moderado 74, Intermediário 38, Frágil 24, Crítico 18.
 - **Mudam de classe 3 países:**
   - **Japão** (Forte → Moderado, 76,7 → 74,9): importa 70% dos cereais. Fica a 0,1 pontos do corte.
   - **Luxemburgo** (Forte → Moderado, 75,1 → 71,9): a dependência de cereais chega a 100% por causa das

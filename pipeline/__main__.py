@@ -112,7 +112,7 @@ def _ranking_md(linhas, ano, cfg):
         c = l["classe_final"].split(" / ")[-1]           # caso pior quando há duas saídas
         contagem[c] = contagem.get(c, 0) + 1
     out[4:4] = ["**Distribuição:** " + " · ".join(f"{c} {contagem.get(c, 0)}" for c in
-                                                 ["Forte", "Moderado", "Intermédio", "Frágil", "Crítico"])
+                                                 ["Forte", "Moderado", "Intermediário", "Frágil", "Crítico"])
                 + " (com duas saídas conta a pior)", ""]
     return "\n".join(out) + "\n"
 

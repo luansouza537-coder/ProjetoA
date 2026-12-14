@@ -1,5 +1,5 @@
 # GERADO AUTOMATICAMENTE por `python -m pipeline eventos` — não editar à mão.
-# Correções e casos de controlo territorial vão para dados/eventos.yaml, que tem prioridade.
+# Correções e casos de controle territorial vão para dados/eventos.yaml, que tem prioridade.
 # Cobertura: defaults até 2024 (BoC–BoE), conflitos até 2025 (UCDP 26.1), crises bancárias até 2017 (Laeven–Valencia).
 ABW:
   2000:

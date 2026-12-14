@@ -37,7 +37,7 @@
      Lima → verde-azulado → filamento → coral → orquídea: diferença de cor ≥ 38 (ΔE) entre quaisquer duas. */
   --d0: var(--lima);      /* Forte */
   --d1: #2e8a7a;          /* Moderado (verde-azulado) */
-  --d2: var(--filamento); /* Intermédio */
+  --d2: var(--filamento); /* Intermediário */
   --d3: #e0875a;          /* Frágil (coral) */
   --d4: var(--orquidea);  /* Crítico */
   --d-na: var(--sup-3);   /* sem dados suficientes */

@@ -14,7 +14,7 @@ Relatórios completos em `resultados/backtest/<versão>/backtest.md` (gerados po
 
 (0,5 = acaso; 0,7 = útil; 0,8+ = bom.) O resultado do default é estável nos dois períodos.
 
-Taxa de default ou crise cambial nos 3 anos seguintes, por classe: Forte 2,9% · Moderado 5,2% · Intermédio 7,7% ·
+Taxa de default ou crise cambial nos 3 anos seguintes, por classe: Forte 2,9% · Moderado 5,2% · Intermediário 7,7% ·
 Frágil 18,1% · Crítico 40,0%. Os países Frágeis/Críticos tiveram cerca de 7 vezes mais defaults do que os
 Fortes/Moderados.
 

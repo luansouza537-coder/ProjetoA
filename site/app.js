@@ -7,7 +7,7 @@
   const num = (x, d = 0) => x == null ? "—" : x.toFixed(d).replace(".", ",");
   // Nota geral: sem decimais, exceto se o arredondamento a levasse a um limite de classe que não atinge (54,6 → “54,6”).
   const numNota = x => x != null && [25, 40, 55, 75].some(c => x >= c - 0.5 && x < c) ? num(Math.floor(x * 10) / 10, 1) : num(x);
-  const CLASSES = ["Forte", "Moderado", "Intermédio", "Frágil", "Crítico"];
+  const CLASSES = ["Forte", "Moderado", "Intermediário", "Frágil", "Crítico"];
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const selo = c => !c ? '<span class="selo selo-na">Sem nota</span>' :
     c.split(" / ").map(p => `<span class="selo selo-${CLASSES.indexOf(p)}">${p}</span>`).join(" ou ");

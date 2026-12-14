@@ -31,8 +31,8 @@ ar, stress hídrico e energia renovável.
 - As notas mudam entre −1,3 e +1,9 pontos (média +0,3). O fit share médio passa de 69,0% para 69,8%.
 - Andorra desce de 83,6 para 82,3: as suas estatísticas são fracas (SPI 45).
 - Mudam de classe:
-  - Kiribati: Moderado → Intermédio;
-  - El Salvador: Frágil → Intermédio;
+  - Kiribati: Moderado → Intermediário;
+  - El Salvador: Frágil → Intermediário;
   - Nauru: passa a ter classe (Moderado, com “dados limitados”), porque ganha um dado fiscal.
 - **Backtest:** AUC de 0,75 para default (igual), 0,72 para crise cambial (0,71) e 0,72 para default ou cambial
   (igual). O SPI só existe desde 2016, por isso pesa pouco no backtest.

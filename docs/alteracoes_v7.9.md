@@ -62,4 +62,4 @@ As versões anteriores se reproduzem sem mudanças: o painel da v7.8 é idêntic
 
 - Nota média −0,1 pontos. A maior queda é de cerca de 2 pontos (Botsuana, Essuatíni, Dominica); a maior subida
   também é de cerca de 2 pontos (Tuvalu, Ilhas Marshall).
-- Muda de classe a Jordânia, de Intermédio para Frágil (55,6 → 54,6), sobretudo pela igualdade na lei (62 em 100, perto do vermelho da escala, 60).
+- Muda de classe a Jordânia, de Intermediário para Frágil (55,6 → 54,6), sobretudo pela igualdade na lei (62 em 100, perto do vermelho da escala, 60).

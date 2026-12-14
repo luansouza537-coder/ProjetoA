@@ -3,9 +3,9 @@ Ano de referência: 2025 · Perfis: P1 · Grupo de dívida: avancada
 
 ## Saída obrigatória
 
-**Método: v8.1 · Classificação: Intermédio (1 veto macro) · Score: 64,0/100 · Fit share: 83% · Vetos: 1 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
+**Método: v8.1 · Classificação: Intermediário (1 veto macro) · Score: 64,0/100 · Fit share: 83% · Vetos: 1 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
-- Classe central: Intermédio; faixa Frágil a Intermédio — teto Moderado (liberdades: H < 25)
+- Classe central: Intermediário; faixa Frágil a Intermediário — teto Moderado (liberdades: H < 25)
 - Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 57,5 · máximo 67,6 (informativos)
 
 ## Scores por bloco

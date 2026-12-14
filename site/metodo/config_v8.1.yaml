@@ -4,7 +4,7 @@ ignorar_dados: []
 classes:
   Forte: 75
   Moderado: 55
-  Intermédio: 40
+  Intermediário: 40
   Frágil: 25
   Crítico: 0
 janelas:
@@ -77,7 +77,7 @@ teto_bloco_critico:
   - C
   - D
   limiar: 25
-  um_bloco: Intermédio
+  um_bloco: Intermediário
   dois_blocos: Frágil
 construto: unico
 monte_carlo:

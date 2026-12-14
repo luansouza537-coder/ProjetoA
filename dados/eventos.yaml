@@ -51,7 +51,53 @@ CUB:
   2025: {default: default, nota_default: "confirmado: atrasados a credores privados (London Club) e oficiais"}
 MWI:
   2025: {default: default, nota_default: "confirmado: reestruturação com credores comerciais ainda por concluir"}
-# Por confirmar (aparecem no site como “estado de 2024, ainda não confirmado”): COG, DMA, MOZ, SLE.
+# Confirmados com os dados de dívida externa do Banco Mundial (International Debt Statistics, edição de 2025):
+COG:
+  2025: {default: default, nota_default: "confirmado: atrasos a credores privados externos de ~2,0% do PIB em 2025 (Banco Mundial, IDS); FMI classifica o país em situação de sobre-endividamento (fev. 2026)"}
+SLE:
+  2025: {default: default, nota_default: "confirmado: atrasos antigos (anteriores ao HIPC) a credores comerciais externos, ~165 milhões de dólares (~2,2% do PIB) ainda em 2025 (Banco Mundial, IDS; FMI)"}
+DMA:
+  2025: {default: nenhum, nota_default: "revisto: os atrasos a credores privados registrados em 2024 foram quitados; zero em 2025 (Banco Mundial, International Debt Statistics)"}
+MOZ:
+  2025: {default: nenhum, nota_default: "revisto: os atrasos a credores privados caíram para ~0,08% do PIB em 2025 (Banco Mundial, International Debt Statistics), abaixo do limite de 0,5% do método"}
+
+# Atrasos só a credores oficiais ou em moeda local (base BoC–BoE). Decisão de dez. 2026: seguindo a convenção das
+# agências de rating, atrasos apenas a credores oficiais (outros governos, FMI abaixo do limite, bancos de
+# desenvolvimento) ou em moeda local não contam como calote soberano. Ficam registrados como informação.
+AFG:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (14,5% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+ATG:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (9,1% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+CAF:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (8,6% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+COD:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (1,3% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+DJI:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (19,0% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+GAB:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (1,2% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano; o Banco Mundial (IDS 2025) registra também atrasos a credores privados de ~0,9% do PIB, que a base usada pelo método não classifica como calote"}
+GMB:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (1,5% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+GRD:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (2,6% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano; o Banco Mundial (IDS 2025) registra também atrasos a credores privados de ~0,7% do PIB, que a base usada pelo método não classifica como calote"}
+HTI:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (6,7% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+IRQ:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (15,5% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+KHM:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (1,4% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+MRT:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (3,0% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+NIC:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (6,2% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+PAK:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (4,9% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+STP:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (13,5% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+SYR:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (17,7% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano"}
+TZA:
+  2025: {default: nenhum, nota_default: "revisto: há atrasos a credores oficiais ou em moeda local (1,8% do PIB, Bank of Canada / Bank of England), mas pela convenção das agências de rating isso não é calote soberano; o Banco Mundial (IDS 2025) registra também atrasos a credores privados de ~2,3% do PIB, que a base usada pelo método não classifica como calote"}
 
 # Teste de funcionalidade do Estado (5.2) para países em guerra cuja classe dependia dele (revisão de dez. 2026).
 ISR:

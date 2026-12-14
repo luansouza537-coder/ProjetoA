@@ -168,9 +168,9 @@ def test_condicional_com_dados_insuficientes():
     (4, 1, 0, "funcional", ["Moderado"]),
     (1, 1, 0, "funcional", ["Frágil"]),                 # piso Frágil
     (4, 0, 1, "funcional", ["Moderado"]),               # teto Moderado
-    (4, 0, 1, "nao_funcional", ["Intermédio"]),
+    (4, 0, 1, "nao_funcional", ["Intermediário"]),
     (2, 0, 1, "nao_funcional", ["Frágil"]),             # piso
-    (4, 0, 1, "indeterminado", ["Moderado", "Intermédio"]),
+    (4, 0, 1, "indeterminado", ["Moderado", "Intermediário"]),
     (4, 1, 1, "funcional", ["Crítico"]),
     (0, 0, 0, "funcional", ["Crítico"]),
 ])
@@ -225,7 +225,7 @@ def test_v7_teto_por_bloco_critico():
             "divida_publica": {"valor": 95}, "protecao_social": {"valor": 2}, "regras_fiscais": {"valor": "sem_regra"}}
     r = analisar(pais(dados=maus), V7)
     assert r["central"]["blocos"]["C"]["ajustado"] < 25
-    assert CLASSES.index(r["classificacao"][0]["final"]) <= CLASSES.index("Intermédio")
+    assert CLASSES.index(r["classificacao"][0]["final"]) <= CLASSES.index("Intermediário")
 
 
 def test_v7_racionamento_e_veto():

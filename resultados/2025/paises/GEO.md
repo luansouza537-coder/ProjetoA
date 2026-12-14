@@ -5,7 +5,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: FX
 
 **Método: v8.1 · Classificação: Moderado · Score: 63,1/100 · Fit share: 85% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
-- Classe central: Moderado; faixa Intermédio a Moderado
+- Classe central: Moderado; faixa Intermediário a Moderado
 - Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 57,0 · máximo 66,4 (informativos)
 
 ## Scores por bloco

@@ -9,7 +9,7 @@ Documento único. É a v6.6 com três correções encontradas ao testar o motor 
 
 ## 0. Declaração de propósito
 
-O score composto mede **robustez estrutural**: a capacidade do país de absorver choques sem rutura institucional, econômica ou social. Não mede prosperidade, felicidade, qualidade de vida ou justiça social. A classe “Intermédio” (40–54) reconhece países em transição. Nota: alguns indicadores dos Blocos E, F2 e H são normativos. A proposta da v7 é separá-los num índice próprio (Seção 9.1).
+O score composto mede **robustez estrutural**: a capacidade do país de absorver choques sem rutura institucional, econômica ou social. Não mede prosperidade, felicidade, qualidade de vida ou justiça social. A classe “Intermediário” (40–54) reconhece países em transição. Nota: alguns indicadores dos Blocos E, F2 e H são normativos. A proposta da v7 é separá-los num índice próprio (Seção 9.1).
 
 ## 1. Arquitetura
 
@@ -290,9 +290,9 @@ Se existir pelo menos um indicador Projeção, Triangulado ou Derivado por subst
 
 **4.7 Cobertura mínima.** É obrigatório ter **cobertura interna ≥ 50% em pelo menos 5 blocos**, incluindo pelo menos um de E, F1 ou F2. Se falhar, aplica-se a Seção 6, qualquer que seja o fit share.
 
-**4.8 Classificação base.** 75–100 Forte · 55–74 Moderado · 40–54 Intermédio · 25–39 Frágil · 0–24 Crítico. Cutoffs provisórios, a calibrar.
+**4.8 Classificação base.** 75–100 Forte · 55–74 Moderado · 40–54 Intermediário · 25–39 Frágil · 0–24 Crítico. Cutoffs provisórios, a calibrar.
 
-**4.9 Regra de veto (escada única).** Ordem das classes: Forte > Moderado > Intermédio > Frágil > Crítico.
+**4.9 Regra de veto (escada única).** Ordem das classes: Forte > Moderado > Intermediário > Frágil > Crítico.
 
 | Vetos ativos | Classificação final |
 |---|---|
@@ -367,7 +367,7 @@ A proposta v7 está implementada em `config/v7-rascunho.yaml` (herda a v6.7). Ca
 
 **9.1 Construto — dois scores (decisão do autor).** O **Score de Robustez** (A, B, C, D, F1, G e a parte econômica de E) classifica. O **Índice de Coesão e Legitimidade** (F2, H e as linhas normativas de E: SIGI, ITUC, suicídio, casamento infantil) é reportado ao lado, sem alterar a classe. Os pesos globais originais mantêm-se dentro de cada score. A cobertura mínima passa a exigir um de E ou F1.
 
-**9.2 Agregação — teto por bloco crítico (decisão do autor).** Se B, C ou D (com cobertura ≥ 50%) tiver score ajustado < 25 → classe máxima Intermédio; dois desses blocos → classe máxima Frágil. Aplica-se antes da escada de vetos.
+**9.2 Agregação — teto por bloco crítico (decisão do autor).** Se B, C ou D (com cobertura ≥ 50%) tiver score ajustado < 25 → classe máxima Intermediário; dois desses blocos → classe máxima Frágil. Aplica-se antes da escada de vetos.
 
 **9.3 Novos vetos.** Macro: crise bancária sistêmica (critérios Laeven–Valencia); racionamento de divisas (passa de −20 a veto). Existencial: hiperinflação (> 100% ao ano; também aciona o veto de inflação, e portanto leva a Crítico); mudança inconstitucional de governo nos últimos 24 meses (com teste de funcionalidade).
 
@@ -396,7 +396,7 @@ Pesos revistos: B = IPC 15 · núcleo 10 · REER 10 · juros reais 10 · crédit
 - Significado do SSFSSR e do “CBLD” do documento original (hoje, SSFSSR Não aplicável).
 - Peer group: substituir por distribuição de referência fixa por grupo de renda.
 - Escala estendida abaixo do limiar vermelho; limiares por grupo de rendimento; contágio com canal financeiro.
-- Nomes das classes (“Moderado” e “Intermédio” soam ambos a meio).
+- Nomes das classes (“Moderado” e “Intermediário” soam ambos a meio).
 - Limiares provisórios: veto de dívida, REER, juros reais, TFR, conflito armado, janelas de idade, escala do DSA, trajetória (±5 pontos), perfis P1 a P3, e os novos thresholds da v6.6 (pobreza, MPI, IDH-D, LAYS, salário médio, SPAR, PIB per capita logarítmico, dívida por grupo).
 
 ## 10. Como pedir uma análise

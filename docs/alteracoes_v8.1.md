@@ -35,7 +35,7 @@ pequenos recebiam valores estimados a partir dele.
 Revisão de dados e de código depois da v8.1. Nenhuma correção muda nota ou classe de 2025.
 
 - **Nota mostrada contra a classe.** A classe usa a nota exata; o site mostrava a nota arredondada. Um país com
-  54,6 aparecia com “55” e classe Intermédio (Moderado começa em 55). Agora o arredondamento nunca chega a um
+  54,6 aparecia com “55” e classe Intermediário (Moderado começa em 55). Agora o arredondamento nunca chega a um
   limite de classe que a nota não atinge: mostra “54,6” (Bielorrússia, Guiné 39,5, El Salvador 54,5). O mesmo vale
   para `resumo.csv` e `historico.csv` (`pipeline.arredondar_nota`): na v8.0 a Bulgária tinha 74,96 e ficava
   gravada como 75,0 Moderado.
@@ -52,3 +52,19 @@ Revisão de dados e de código depois da v8.1. Nenhuma correção muda nota ou c
 Verificado e sem erro: reprodução exata dos 217 países a partir do cache; 0 links internos quebrados em 267
 páginas; arquivos para baixar iguais aos resultados; textos que o site procura nas saídas do motor ainda batem
 depois da conversão para PT-BR; valores extremos (Nauru, Sudão do Sul, Suriname, El Salvador) conferem com as fontes.
+
+## Decisões pendentes resolvidas (dez. 2026)
+
+- **Atrasos a credores oficiais ou em moeda local (17 países “por decidir”).** Seguimos a convenção das agências
+  de rating: atrasos só a credores oficiais ou em moeda local não são calote soberano. Os 17 (AFG, ATG, CAF, COD,
+  DJI, GAB, GMB, GRD, HTI, IRQ, KHM, MRT, NIC, PAK, STP, SYR, TZA) ficam declarados como `default: nenhum` em
+  `dados/eventos.yaml`, com a justificação mostrada na ficha do país. Nenhuma classe muda (já não tinham veto).
+  Para GAB, GRD e TZA a nota diz também que o Banco Mundial registra atrasos a credores privados que a base do
+  método (Bank of Canada / Bank of England) não classifica como calote.
+- **Os 4 defaults herdados de 2024 (“por confirmar”).** Conferidos com os atrasos de 2025 do Banco Mundial
+  (International Debt Statistics), aplicando o mesmo limite do método (0,5% do PIB a credores privados):
+  - Rep. do Congo (~2,0% do PIB) e Serra Leoa (~2,2%, atrasos antigos a credores comerciais): **confirmados**.
+  - Dominica (atrasos quitados) e Moçambique (~0,08%): **resolvidos**. Dominica passa de Frágil para
+    Intermediário; Moçambique de Crítico para Frágil.
+- **Nome da classe.** “Intermédio” (português de Portugal) passa a **“Intermediário”** em todo o projeto,
+  incluindo os resultados guardados e os backtests. Os limites de nota não mudam.

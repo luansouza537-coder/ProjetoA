@@ -5,7 +5,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: emergente
 
 **Método: v8.1 · Classificação: Frágil (1 veto macro) · Score: 54,0/100 · Fit share: 82% · Vetos: 1 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
-- Classe central: Frágil; faixa Frágil a Intermédio — teto Moderado (liberdades: H < 25)
+- Classe central: Frágil; faixa Frágil a Intermediário — teto Moderado (liberdades: H < 25)
 - Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 48,1 · máximo 59,7 (informativos)
 
 ## Scores por bloco

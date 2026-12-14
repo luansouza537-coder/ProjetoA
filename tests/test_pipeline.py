@@ -508,10 +508,10 @@ def test_porque_classe_e_limites_em_o_que_mudou():
     assert "alertas graves: dívida pública alta e subindo e x" in site.porque_classe(
         "Crítico", 64.7, ["Dívida pública/PIB acima do limiar e crescente", "x"])
     assert "limite de classe" in site.porque_classe("Moderado", 80, [])
-    assert site.porque_classe("Intermédio", 63.4, ["Dívida pública/PIB acima do limiar e crescente"]).startswith(
+    assert site.porque_classe("Intermediário", 63.4, ["Dívida pública/PIB acima do limiar e crescente"]).startswith(
         "pela nota seria Moderado; alerta grave: dívida pública alta e subindo")
     v = "Dívida pública/PIB acima do limiar e crescente"
-    antes = {"JOR": {"score": "55.6", "classe_final": "Intermédio", "vetos_macro": v}}
+    antes = {"JOR": {"score": "55.6", "classe_final": "Intermediário", "vetos_macro": v}}
     depois = {"JOR": {"score": "54.6", "classe_final": "Frágil", "vetos_macro": v}}
     m = mudancas(antes, depois, {v: "dívida pública alta e subindo"})[0]
     assert m["razoes"][:2] == ["a nota desceu abaixo de 55, o limite de Moderado",

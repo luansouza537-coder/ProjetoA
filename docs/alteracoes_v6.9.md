@@ -56,7 +56,7 @@ pontuação em vez da posição.
 
 ## Efeito no ranking de 2025
 
-- **Distribuição:** Forte 35, Moderado 72, Intermédio 40, Frágil 28, Crítico 18. Ficam 24 países sem nota, contra
+- **Distribuição:** Forte 35, Moderado 72, Intermediário 40, Frágil 28, Crítico 18. Ficam 24 países sem nota, contra
   40 na v6.8, porque a imputação completa a cobertura mínima de microestados e de países que não publicam dados.
 - **Saem de Forte (16):**
   - Omã (90 → 73), EAU (89 → 73), Qatar (89 → 74), Arábia Saudita (87 → 71) e Kuwait (79 → 63);

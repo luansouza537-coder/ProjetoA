@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from .escalas import limiar_vermelho
 
-CLASSES = ["Crítico", "Frágil", "Intermédio", "Moderado", "Forte"]  # índice 0..4
+CLASSES = ["Crítico", "Frágil", "Intermediário", "Moderado", "Forte"]  # índice 0..4
 FRAGIL, MODERADO = 1, 3
 
 EVENTOS_DEFAULT = {"default", "atrasados", "reestruturacao", "em_distress"}

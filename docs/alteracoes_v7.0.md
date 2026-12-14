@@ -54,12 +54,12 @@ Verificação: com esta regra, a v6.7, a v6.8 e a v6.9 dão exatamente os mesmos
 
 ## Efeito no ranking de 2025
 
-- **Distribuição:** Forte 36, Moderado 73, Intermédio 41, Frágil 26, Crítico 18.
+- **Distribuição:** Forte 36, Moderado 73, Intermediário 41, Frágil 26, Crítico 18.
 - **9 países mudam de classe:**
   - entram em Forte a Letônia e o Luxemburgo; Antígua e Barbuda sai;
-  - Uzbequistão e Quirguistão: Intermédio → Moderado;
-  - Tunísia e Madagascar: Frágil → Intermédio;
-  - Kosovo: Moderado → Intermédio;
+  - Uzbequistão e Quirguistão: Intermediário → Moderado;
+  - Tunísia e Madagascar: Frágil → Intermediário;
+  - Kosovo: Moderado → Intermediário;
   - as Bermudas passam a ter nota.
 - **Mais dados:** o fit share mediano dos classificados sobe de 77% para 80% (máximo 86%). O peso do método sem
   fonte automática desce para 12%.
@@ -111,7 +111,7 @@ sentidos opostos.
 
 Depois das correções:
 
-- **Ranking 2025:** 188 países com nota. Forte 35, Moderado 72, Intermédio 39, Frágil 24, Crítico 18.
+- **Ranking 2025:** 188 países com nota. Forte 35, Moderado 72, Intermediário 39, Frágil 24, Crítico 18.
 - **Notas mais baixas:** Iêmen, Sudão, Sudão do Sul, Moçambique e Afeganistão.
 - **Backtest v7.0:** AUC 0,75 para default, 0,72 para crise cambial e 0,72 para default ou cambial. Os
   backtests das outras versões foram recalculados com a base de eventos corrigida; as conclusões não mudam.

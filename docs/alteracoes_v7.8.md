@@ -26,8 +26,8 @@ garantida pelo teto das liberdades.
   justiça” passa de 34,5 para 48,7.
 - “Governança e justiça”: Brasil 9 → 32 (nota 67,7 → 69,7), Índia 25 → 40, México 5 → 17, China 27 → 44,
   Arábia Saudita 63 → 70.
-- Mudam de classe: Indonésia e Bulgária (Moderado → Forte), El Salvador e Jordânia (Frágil → Intermédio),
-  Kiribati (Intermédio → Moderado).
+- Mudam de classe: Indonésia e Bulgária (Moderado → Forte), El Salvador e Jordânia (Frágil → Intermediário),
+  Kiribati (Intermediário → Moderado).
 
 ## Backtest 2005–2021
 

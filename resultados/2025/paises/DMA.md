@@ -3,10 +3,10 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 
 ## Saída obrigatória
 
-**Método: v8.1 · Classificação: Frágil (alerta geopolítico (Estado funcional)) · Score: 51,3/100 · Fit share: 65% · Vetos: 0 macro + 1 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Média**
+**Método: v8.1 · Classificação: Intermediário · Score: 53,8/100 · Fit share: 65% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±15 · Confiança: Baixa**
 
-- Classe central: Frágil; faixa Frágil a Intermédio
-- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 39,4 · máximo 62,6 (informativos)
+- Classe central: Intermediário; faixa Frágil a Moderado
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 41,3 · máximo 64,7 (informativos)
 
 ## Scores por bloco
 
@@ -15,7 +15,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: emergente
 | A Atividade e Transformação Produtiva | 9,0% | 76,4 | ×1,05 — melhorando (+52,7 pontos) | 80,2 | 60% | `████████████████░░░░` |
 | B Preços, Moeda e Financeiro | 10,0% | 67,1 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 67,1 | 73% | `█████████████░░░░░░░` |
 | C Fiscal | 13,0% | 73,3 | ×1,00 — só 2 variação(ões) válida(s) (< 3) — ×1,00 declarado | 73,3 | 75% | `███████████████░░░░░` |
-| D Setor Externo | 16,0% | 19,1 | ×1,00 — estável (+0,0 pontos) | 19,1 | 85% | `████░░░░░░░░░░░░░░░░` |
+| D Setor Externo | 16,0% | 31,5 | ×1,05 — melhorando (+10,8 pontos) | 33,1 | 85% | `███████░░░░░░░░░░░░░` |
 | E Trabalho e Social | 16,0% | 38,4 | ×1,00 — série de 5 anos em 9/26 indicadores — ×1,00 declarado | 38,4 | 61% | `████████░░░░░░░░░░░░` |
 | F1 Capacidade Estatal | 7,0% | 65,3 | ×0,95 — deteriorando (-5,9 pontos) | 62,1 | 67% | `████████████░░░░░░░░` |
 | F2 Governança e Estado de direito | 7,0% | 71,5 | ×1,00 — estável (-2,9 pontos) | 71,5 | 100% | `██████████████░░░░░░` |
@@ -34,7 +34,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | EMP > 2 dp | macro | — | — | Não aplicável |  | Não aplicável pelo perfil |
 | Serviço da dívida/exportações > 40% | macro | 18,5 | 40,0 | Não |  |  |
 | Conflito armado ativo | existencial | nenhum | guerra (≥1.000 mortes/ano) ou controle territorial | Não |  |  |
-| Default / debt distress | existencial | default | calote, atrasados, reestruturação ou DSA “em distress” | **Sim** |  |  |
+| Default / debt distress | existencial | nenhum | calote, atrasados, reestruturação ou DSA “em distress” | Não |  |  |
 | Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | -4,7 | 10,0 | Não |  |  |
 | Crédito subindo rápido: > 20 p.p. do PIB em 5 anos | alerta | -12,7 | 20,0 | Não |  |  |
 
@@ -86,7 +86,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Conta corrente (% PIB) | -38,70 | 2025 | Observado | 0,0 | 10% | FMI WEO (BCA_NGDPD) |
 | Reservas brutas (meses de importações) | — | — | Não aplicável | — | 13% | Não aplicável pelo perfil |
 | Dívida externa (% PIB; líquida em P1/P3) | 96,21 | 2025 | Derivado (substituição) | 0,0 | 10% | Banco Mundial WDI (DT.DOD.DECT.GN.ZS); Em % do RNB, não do PIB |
-| Serviço da dívida externa (% exportações) | 18,51 | 2025 | Observado | 0,0 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
+| Serviço da dívida externa (% exportações) | 18,51 | 2025 | Observado | 64,9 | 13% | Banco Mundial WDI (DT.TDS.DECT.EX.ZS) |
 | Basic Balance (CC + IED líquido, % PIB) | -31,86 | 2025 | Derivado (método) | 0,0 | 8% | conta_corrente: FMI WEO (BCA_NGDPD); ied_liquido: Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD) |
 | Remessas (% PIB) | 5,48 | 2025 | Observado | 100,0 | 5% | Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS) |
 | SSFSSR (definição pendente) | — | — | Não aplicável | — | 7% | Definição pendente (fora do denominador) |

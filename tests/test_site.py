@@ -19,7 +19,7 @@ def test_codigo_em_varias_linhas_do_paragrafo():
 
 
 def test_selo_com_duas_saidas():
-    assert selo("Moderado / Intermédio").count("selo-") == 2
+    assert selo("Moderado / Intermediário").count("selo-") == 2
 
 
 # ---------------------------------------------------------------- O que mudou, margem, fila de revisão, CSV
@@ -41,7 +41,7 @@ def _linha(iso, score, classe, vetos="", **blocos):
 
 
 def test_mudancas_com_razoes():
-    antes = {"AAA": _linha("AAA", 50, "Intermédio", "Default / debt distress", C=40),
+    antes = {"AAA": _linha("AAA", 50, "Intermediário", "Default / debt distress", C=40),
              "BBB": _linha("BBB", 60, "Moderado", C=50),
              "CCC": _linha("CCC", 70, "Moderado")}
     depois = {"AAA": _linha("AAA", 58, "Moderado", C=55),
@@ -50,7 +50,7 @@ def test_mudancas_com_razoes():
     ms = {m["iso3"]: m for m in px.mudancas(antes, depois, {"Default / debt distress": "default da dívida"})}
     assert set(ms) == {"AAA", "CCC"}
     a = ms["AAA"]
-    assert (a["classe_antes"], a["classe_depois"], a["sentido"]) == ("Intermédio", "Moderado", 1)
+    assert (a["classe_antes"], a["classe_depois"], a["sentido"]) == ("Intermediário", "Moderado", 1)
     assert "deixou de ter o alerta grave: default da dívida" in a["razoes"]
     assert any(r.startswith("Contas do Estado +15") for r in a["razoes"])
     assert ms["CCC"]["razoes"] == ["deixou de ter dados suficientes para uma nota"]
@@ -81,7 +81,7 @@ def test_guardar_anterior_so_quando_muda(tmp_path, monkeypatch):
 
 
 def test_margem_da_nota():
-    r = {"monte_carlo": {"p05": 61.6, "p95": 64.2, "nota": "", "probabilidades": {"Moderado": 0.4, "Intermédio": 0.6}}}
+    r = {"monte_carlo": {"p05": 61.6, "p95": 64.2, "nota": "", "probabilidades": {"Moderado": 0.4, "Intermediário": 0.6}}}
     t = margem_txt(r, "Moderado")
     assert "entre 62 e 64" in t and "40% de probabilidade de ser Moderado" in t
     assert margem_txt({}, "Moderado") == ""
@@ -143,7 +143,7 @@ def _r_resumo(base="Moderado", final="Moderado", vetos=()):
 
 def test_resumo_regiao_areas_e_tendencia():
     l = {"nome_pt": "Aaa", "score": "62.0", "classe_final": "Moderado", "regiao_pt": "Europa e Ásia Central"}
-    hist = [(2019, 50.0, "Intermédio"), (2025, 62.0, "Moderado")]
+    hist = [(2019, 50.0, "Intermediário"), (2025, 62.0, "Moderado")]
     t = resumo_texto(l, _r_resumo(), hist, {"score": 70.0}, {"A": [(2019, 50.0), (2025, 80.0)]})
     assert "Com nota 62, fica 8 pontos abaixo da média da Europa e Ásia Central (70)." in t
     assert "A área mais forte é economia e produção (80); a mais fraca, contas do Estado (40)." in t
@@ -151,9 +151,9 @@ def test_resumo_regiao_areas_e_tendencia():
 
 
 def test_resumo_explica_classe_baixada_por_alerta():
-    l = {"nome_pt": "Aaa", "score": "62.0", "classe_final": "Intermédio", "regiao_pt": "África Subsaariana"}
-    t = resumo_texto(l, _r_resumo("Moderado", "Intermédio", ["inflacao"]), [], {"score": 62.0})
-    assert t.startswith("Pela nota (62) seria Moderado, mas fica em <strong>Intermédio</strong> por causa de um "
+    l = {"nome_pt": "Aaa", "score": "62.0", "classe_final": "Intermediário", "regiao_pt": "África Subsaariana"}
+    t = resumo_texto(l, _r_resumo("Moderado", "Intermediário", ["inflacao"]), [], {"score": 62.0})
+    assert t.startswith("Pela nota (62) seria Moderado, mas fica em <strong>Intermediário</strong> por causa de um "
                         "alerta grave: inflação muito alta.")
     assert "A nota está em linha com a média da África Subsaariana" in t
 

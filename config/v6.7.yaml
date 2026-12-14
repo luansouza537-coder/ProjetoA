@@ -19,7 +19,7 @@ ignorar_dados: [democracia, rsf, emp, protecao_social, idh_d, ituc, spar, dep_ce
 classes:            # limite inferior de cada classe (4.8)
   Forte: 75
   Moderado: 55
-  Intermédio: 40
+  Intermediário: 40
   Frágil: 25
   Crítico: 0
 
@@ -81,7 +81,7 @@ teto_bloco_critico:      # proposta v7 — desligado na v6.6
   ativo: false
   blocos: [B, C, D]
   limiar: 25
-  um_bloco: Intermédio
+  um_bloco: Intermediário
   dois_blocos: Frágil
 
 construto: unico         # unico | duplo (proposta v7: Robustez + Coesão e Legitimidade)

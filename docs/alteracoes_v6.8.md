@@ -14,7 +14,7 @@ contado como virtude. A configuração está em `config/v6.8.yaml` (herda a v6.7
 
 Efeito no ranking de 2025: 13 países mudam de classe. Saem de Forte: Peru, Equador, Nicarágua, Camboja. Entram em
 Forte: Espanha, Brunei, Tonga (crédito moderado, pouca informalidade). Cingapura passa a ter dados suficientes
-(Intermédio, por causa do veto de dívida pública).
+(Intermediário, por causa do veto de dívida pública).
 
 Backtest 2005–2021: AUC igual (default 0,74; cambial 0,69); a classe Forte fica mais confiável — default ou crise
 cambial em 3 anos de 1,2% dos país-anos Fortes, contra 2,5% na v6.7.

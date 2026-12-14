@@ -5,7 +5,7 @@ Ano de referência: 2025 · Perfis: P2 · Grupo de dívida: uniao_monetaria
 
 **Método: v8.1 · Classificação: Frágil (1 veto macro) · Score: 52,6/100 · Fit share: 81% · Vetos: 1 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Média**
 
-- Classe central: Frágil; faixa Frágil a Intermédio
+- Classe central: Frágil; faixa Frágil a Intermediário
 - Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 44,9 · máximo 60,1 (informativos)
 
 ## Scores por bloco
