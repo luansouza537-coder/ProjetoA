@@ -12,6 +12,7 @@ import datetime as dt
 import functools
 import html
 import json
+import math
 import pathlib
 import re
 import shutil
@@ -363,7 +364,8 @@ cada ficha diz o ano de cada número).</p>
 <p><a href="{raiz}metodo.html">Como funciona</a> · <a href="{raiz}validacao.html">O método é fiável?</a> ·
 <a href="{raiz}mudou.html">O que mudou</a> · <a href="{raiz}explorar.html#descargas">Descarregar os dados</a> ·
 Dados: Banco Mundial, FMI, OMS, OIT, UCDP (Uppsala), Bank of Canada / Bank of England e Our World in Data.
-Mapas: Natural Earth (domínio público). Bandeiras: flag-icons (licença MIT).</p>
+Mapa-múndi: Natural Earth (domínio público). Mapas das fichas: © colaboradores do OpenStreetMap. Bandeiras:
+flag-icons (licença MIT).</p>
 </div></footer>
 <script src="{raiz}app.js" defer></script>
 </body>
@@ -1340,50 +1342,43 @@ def _geo(raiz: str):
     return pols, capitais
 
 
-def _projetar(lat: float, lon: float) -> tuple[float, float]:
-    from .mapa import equal_earth
-    x, y = equal_earth(lon, lat)
-    return x * 160, -y * 160                    # a mesma escala de dados/mapa_mundo.json
-
-
-def mapa_local(raiz: pathlib.Path, iso: str, nome: str, classe_css: str) -> str:
-    """Mapa pequeno com o país destacado (ou um ponto na capital, se for pequeno demais para o mapa 1:110m) e os
-    vizinhos a cinzento. Só leva os contornos que caem dentro da janela, para a página não ficar pesada."""
+def mapa_local(raiz: pathlib.Path, iso: str, nome: str, classe_css: str = "") -> str:
+    """Mapa real do OpenStreetMap (incorporação oficial, sem chave) enquadrado no país, com um marcador na capital.
+    O enquadramento vem do maior polígono do país em dados/mapa_mundo.json (sem o Alasca, a Guiana Francesa ou ilhas
+    distantes); para territórios pequenos demais para esse mapa, centra-se na capital."""
+    from .mapa import equal_earth_inversa
     if not (raiz / "dados" / "mapa_mundo.json").exists():
         return ""
     pols, capitais = _geo(str(raiz))
     cap = capitais.get(iso) or {}
-    ponto = None
     if iso in pols:
-        # centra no maior polígono (o território principal: sem o Alasca, a Guiana Francesa ou ilhas distantes)
         _, (x0, y0, x1, y1) = max(pols[iso], key=lambda p: (p[1][2] - p[1][0]) * (p[1][3] - p[1][1]))
+        e = 160.0                                      # unidades SVG por radiano (ver pipeline/mapa.py)
+        cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+        norte, _ = equal_earth_inversa(cx / e, -y0 / e)
+        sul, _ = equal_earth_inversa(cx / e, -y1 / e)
+        _, oeste = equal_earth_inversa(x0 / e, -cy / e)
+        _, leste = equal_earth_inversa(x1 / e, -cy / e)
     elif cap.get("lat") is not None:
-        ponto = _projetar(cap["lat"], cap["lon"])
-        x0 = x1 = ponto[0]
-        y0 = y1 = ponto[1]
+        norte = sul = cap["lat"]
+        oeste = leste = cap["lon"]
     else:
         return ""
-    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
-    w = max((x1 - x0) * 2.2, (y1 - y0) * 1.5 * 2, 120.0)
-    h = w / 2
-    vx0, vy0, vx1, vy1 = cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2
-    outros, proprio = [], []
-    for i, lst in pols.items():
-        for d, (a0, b0, a1, b1) in lst:
-            if a1 < vx0 or a0 > vx1 or b1 < vy0 or b0 > vy1:
-                continue
-            (proprio if i == iso else outros).append(d)
-    marca = ""
-    if ponto:
-        r = w / 60
-        marca = (f'<circle class="{classe_css}" cx="{ponto[0]:.1f}" cy="{ponto[1]:.1f}" r="{r:.2f}"/>'
-                 f'<circle class="mapa-anel" cx="{ponto[0]:.1f}" cy="{ponto[1]:.1f}" r="{r * 2.2:.2f}"/>')
-    legenda = "Pequeno demais para o contorno aparecer a esta escala: o ponto marca a capital." if ponto else ""
-    return (f'<figure class="mapa-local"><svg viewBox="{vx0:.1f} {vy0:.1f} {w:.1f} {h:.1f}" role="img" '
-            f'aria-label="Localização de {html.escape(nome)} no mapa">'
-            f'<path class="mapa-viz" d="{"".join(outros)}"/>'
-            + (f'<path class="{classe_css}" d="{"".join(proprio)}"/>' if proprio else "")
-            + marca + "</svg>" + (f"<figcaption>{legenda}</figcaption>" if legenda else "") + "</figure>")
+    dlat, dlon = max(norte - sul, 3.0), max(leste - oeste, 4.0)
+    mlat, mlon = (norte + sul) / 2, (oeste + leste) / 2
+    s, n = max(mlat - dlat * 0.55, -85.0), min(mlat + dlat * 0.55, 85.0)
+    w, l = max(mlon - dlon * 0.55, -180.0), min(mlon + dlon * 0.55, 180.0)
+    marca = f"&marker={cap['lat']:.4f}%2C{cap['lon']:.4f}" if cap.get("lat") is not None else ""
+    src = (f"https://www.openstreetmap.org/export/embed.html?bbox={w:.4f}%2C{s:.4f}%2C{l:.4f}%2C{n:.4f}"
+           f"&layer=mapnik{marca}")
+    zoom = max(2, min(12, round(math.log2(360 / max(dlon * 1.4, dlat * 2.8)))))
+    lat_c, lon_c = (cap["lat"], cap["lon"]) if cap.get("lat") is not None else (mlat, mlon)
+    grande = (f"https://www.openstreetmap.org/?mlat={lat_c:.4f}&mlon={lon_c:.4f}#map={zoom}/{mlat:.4f}/{mlon:.4f}"
+              if marca else f"https://www.openstreetmap.org/#map={zoom}/{mlat:.4f}/{mlon:.4f}")
+    return (f'<figure class="mapa-local"><iframe src="{html.escape(src)}" title="Mapa de {html.escape(nome)} '
+            f'(OpenStreetMap)" loading="lazy"></iframe><figcaption>'
+            + ("O marcador indica a capital. " if marca else "")
+            + f'<a href="{html.escape(grande)}" rel="noopener">Abrir mapa maior no OpenStreetMap</a></figcaption></figure>')
 
 
 def bandeira(raiz: pathlib.Path, iso: str, prefixo: str = "../") -> str:
@@ -1441,10 +1436,8 @@ def pagina_pais(l, r, md, hist, med_reg, med_rend, regime=None, entrada=None, me
     topo = (f'<div class="pais-topo"><div class="pais-nota"><div class="nota-grande">{_n(score, 0)}</div>'
             f'<div class="menor">nota em 100</div>{margem_txt(r, l["classe_final"])}</div><div class="pais-classe">{selo(l["classe_final"], True)}'
             f'<p class="menor">{l["pos"]}.º de {l["_total"]} países</p>'
-            + (f'<p class="rumo">Rumo: {rumo_curto(l["rumo"])}</p>' if l.get("rumo") else "") + '</div>'
-            + mapa_local(RAIZ_SITE[0], l["iso3"], nome, f'm{CLASSES.index(l["base"])}' if l.get("base") in CLASSES else "mna")
-            + '</div>'
-            + (f'<p class="fronteira">↔ {limite}</p>' if limite else ""))
+            + (f'<p class="rumo">Rumo: {rumo_curto(l["rumo"])}</p>' if l.get("rumo") else "") + '</div></div>'
+            + (f'<p class="fronteira">↔ {limite}</p>' if limite else "") + mapa_local(RAIZ_SITE[0], l["iso3"], nome))
     resumo = f'<p class="resumo">{resumo_texto(l, r, hist, med_reg, HIST_AREAS.get(l["iso3"]))}</p>'
     avisos = ""
     if vetos:

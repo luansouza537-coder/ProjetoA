@@ -27,6 +27,18 @@ def equal_earth(lon: float, lat: float) -> tuple[float, float]:
     return x, y
 
 
+def equal_earth_inversa(x: float, y: float) -> tuple[float, float]:
+    """(lat, lon) em graus a partir das coordenadas Equal Earth (em radianos, como devolvidas por equal_earth)."""
+    t = y
+    for _ in range(20):                        # Newton: a latitude paramétrica não tem fórmula fechada
+        t2, t6 = t * t, t ** 6
+        f = t * (A1 + A2 * t2 + t6 * (A3 + A4 * t2)) - y
+        t -= f / (A1 + 3 * A2 * t2 + t6 * (7 * A3 + 9 * A4 * t2))
+    t2, t6 = t * t, t ** 6
+    lam = M * x * (A1 + 3 * A2 * t2 + t6 * (7 * A3 + 9 * A4 * t2)) / math.cos(t)
+    return math.degrees(math.asin(math.sin(t) / M)), math.degrees(lam)
+
+
 def descodificar_arcos(topo: dict) -> list[list[tuple[float, float]]]:
     sx, sy = topo["transform"]["scale"]
     tx, ty = topo["transform"]["translate"]
