@@ -4,7 +4,7 @@
 #   - erro da fonte  -> acrescentar a dados/correcoes.yaml
 #   - valor real     -> acrescentar a dados/validacao_revista.yaml com a explicação
 
-# Valores impossíveis ou quase impossíveis (não são «maus»: são sinais de erro da fonte).
+# Valores impossíveis ou quase impossíveis (não são “maus”: são sinais de erro da fonte).
 limites:
   crescimento_pib: [-40, 70]
   inflacao_ipc: [-15, 1000]

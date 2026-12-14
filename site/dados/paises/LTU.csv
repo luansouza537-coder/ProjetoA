@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 LTU,Lituânia,crescimento_pib,Crescimento da economia,2.9,2025,medido,FMI WEO (NGDP_RPCH),
-LTU,Lituânia,pib_pc_ppp,Rendimento médio por pessoa,56837.8067,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+LTU,Lituânia,pib_pc_ppp,Renda média por pessoa,56837.8067,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 LTU,Lituânia,fbkf,Investimento,22.9416,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 LTU,Lituânia,producao_industrial,Crescimento da indústria,2.5473,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 LTU,Lituânia,emprego_agricultura,Emprego na agricultura,4.6629,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -24,7 +24,7 @@ LTU,Lituânia,desemprego,Desemprego,6.731,2025,medido,Banco Mundial WDI (SL.UEM.
 LTU,Lituânia,informalidade,Emprego precário (por conta própria ou familiar),10.356,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LTU,Lituânia,neet,Jovens sem estudar nem trabalhar,12.498,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LTU,Lituânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),4.493,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LTU,Lituânia,gini,Desigualdade de rendimentos,0.36,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+LTU,Lituânia,gini,Desigualdade de renda,0.36,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 LTU,Lituânia,pobreza_monetaria,Pobreza extrema,1.1,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 LTU,Lituânia,mortalidade_infantil,Mortalidade infantil,2.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LTU,Lituânia,oop_saude,Saúde paga do próprio bolso,31.4253,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -36,8 +36,8 @@ LTU,Lituânia,wgi_ge,Eficácia do governo,87.7451,2025,calculado pelo método,Ba
 LTU,Lituânia,agua,Acesso a água potável,99.9182,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 LTU,Lituânia,saneamento,Acesso a saneamento,96.3966,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 LTU,Lituânia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-LTU,Lituânia,movel,Telemóveis,138.7288,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-LTU,Lituânia,internet,Utilizadores de internet,89.1612,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+LTU,Lituânia,movel,Celulares,138.7288,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+LTU,Lituânia,internet,Usuários de internet,89.1612,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 LTU,Lituânia,produtividade,Crescimento da produtividade,2.8305,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 LTU,Lituânia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),89.3612,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 LTU,Lituânia,vacinacao,Crianças vacinadas contra o sarampo,86.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -47,7 +47,7 @@ LTU,Lituânia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,202
 LTU,Lituânia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),88.1188,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 LTU,Lituânia,wgi_pv,Estabilidade política,77.6699,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 LTU,Lituânia,wgi_rq,Qualidade das regras para empresas,91.1765,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-LTU,Lituânia,wgi_cc,Controlo da corrupção,82.5243,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+LTU,Lituânia,wgi_cc,Controle da corrupção,82.5243,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 LTU,Lituânia,estado_direito,Estado de direito,89.3204,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 LTU,Lituânia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,13.5992,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 LTU,Lituânia,participacao_feminina,Mulheres no mercado de trabalho,83.6362,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -56,14 +56,14 @@ LTU,Lituânia,divida_familias,Dívida das famílias,22.0224,2024,medido,FMI Glob
 LTU,Lituânia,protecao_social,Pessoas com alguma proteção social,99.9,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 LTU,Lituânia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.807,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 LTU,Lituânia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-LTU,Lituânia,esperanca_vida,Esperança de vida,77.1951,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+LTU,Lituânia,esperanca_vida,Expectativa de vida,77.1951,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 LTU,Lituânia,homicidios,Homicídios,2.6278,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 LTU,Lituânia,refugiados,Refugiados que fugiram do país,0.0035,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 LTU,Lituânia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),93.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 LTU,Lituânia,anos_escolaridade,Anos de escola esperados para uma criança,16.1142,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 LTU,Lituânia,spar,"Preparação para epidemias (OMS, 0 a 100)",86.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-LTU,Lituânia,cpi,Perceção da corrupção (TI; 100 = muito limpo),63.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-LTU,Lituânia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+LTU,Lituânia,cpi,Percepção da corrupção (TI; 100 = muito limpo),63.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+LTU,Lituânia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 LTU,Lituânia,dep_cereais,Cereais importados,8.1136,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 LTU,Lituânia,democracia,"Democracia (V-Dem, 0 a 100)",71.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 LTU,Lituânia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",90.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -75,7 +75,7 @@ LTU,Lituânia,tfr,Filhos por mulher,1.11,2024,projeção,Banco Mundial WDI (SP.D
 LTU,Lituânia,dependencia_idosos,População com 65 ou mais anos,20.7219,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 LTU,Lituânia,saldo_migratorio,Saldo migratório,-0.8522,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 LTU,Lituânia,populacao,População (milhões de habitantes),2.8888,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-LTU,Lituânia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),95.2102,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+LTU,Lituânia,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),95.2102,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 LTU,Lituânia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),21.8686,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 LTU,Lituânia,despesa_saude,Despesa total em saúde (% do PIB),7.5952,2024,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 LTU,Lituânia,despesa_educacao,Despesa pública em educação (% do PIB),4.2529,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -92,7 +92,7 @@ LTU,Lituânia,alta_tecnologia,Exportações de alta tecnologia (% das exportaç�
 LTU,Lituânia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),98.9947,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 LTU,Lituânia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),3.2757,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
 LTU,Lituânia,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),1.0,2023,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-LTU,Lituânia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),27.3,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+LTU,Lituânia,rendimento_top10,Parte da renda dos 10% mais ricos (%),27.3,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 LTU,Lituânia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",10.7455,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 LTU,Lituânia,stress_hidrico,Água doce retirada face à disponível (%),2.1655,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 LTU,Lituânia,exportacoes,Exportações de bens e serviços (% do PIB),72.984,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -107,6 +107,6 @@ LTU,Lituânia,capital_humano,"Capital humano: produtividade que uma criança nas
 LTU,Lituânia,spi,Qualidade das estatísticas oficiais (pontos em 100),89.3612,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 LTU,Lituânia,renovaveis,Energia renovável (% do consumo final),33.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 LTU,Lituânia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",23.9357,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-LTU,Lituânia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),56.765,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+LTU,Lituânia,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),56.765,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 LTU,Lituânia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),6.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 LTU,Lituânia,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 GAB,Gabão,crescimento_pib,Crescimento da economia,3.2,2025,medido,FMI WEO (NGDP_RPCH),
-GAB,Gabão,pib_pc_ppp,Rendimento médio por pessoa,22218.3411,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+GAB,Gabão,pib_pc_ppp,Renda média por pessoa,22218.3411,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 GAB,Gabão,fbkf,Investimento,24.8259,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 GAB,Gabão,producao_industrial,Crescimento da indústria,0.8775,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 GAB,Gabão,emprego_agricultura,Emprego na agricultura,28.8657,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -27,8 +27,8 @@ GAB,Gabão,desemprego,Desemprego,20.154,2025,medido,Banco Mundial WDI (SL.UEM.TO
 GAB,Gabão,informalidade,Emprego precário (por conta própria ou familiar),29.8054,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 GAB,Gabão,neet,Jovens sem estudar nem trabalhar,20.207,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 GAB,Gabão,informalidade_oit,Emprego informal (sem contrato nem proteção social),86.054,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-GAB,Gabão,gini,Desigualdade de rendimentos,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-GAB,Gabão,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+GAB,Gabão,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+GAB,Gabão,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 GAB,Gabão,mortalidade_infantil,Mortalidade infantil,25.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GAB,Gabão,oop_saude,Saúde paga do próprio bolso,17.2715,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 GAB,Gabão,matricula_superior,Acesso ao ensino superior,7.6553,2003,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -40,8 +40,8 @@ GAB,Gabão,wgi_ge,Eficácia do governo,28.9216,2025,calculado pelo método,Banco
 GAB,Gabão,agua,Acesso a água potável,88.5995,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 GAB,Gabão,saneamento,Acesso a saneamento,57.4015,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 GAB,Gabão,eletricidade,Acesso a eletricidade,95.1,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-GAB,Gabão,movel,Telemóveis,125.3371,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-GAB,Gabão,internet,Utilizadores de internet,68.7209,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+GAB,Gabão,movel,Celulares,125.3371,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+GAB,Gabão,internet,Usuários de internet,68.7209,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 GAB,Gabão,produtividade,Crescimento da produtividade,0.5326,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 GAB,Gabão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),45.4821,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 GAB,Gabão,vacinacao,Crianças vacinadas contra o sarampo,57.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -51,7 +51,7 @@ GAB,Gabão,cozinha_limpa,Casas que cozinham com gás ou eletricidade,93.0,2024,m
 GAB,Gabão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),30.198,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 GAB,Gabão,wgi_pv,Estabilidade política,48.5437,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 GAB,Gabão,wgi_rq,Qualidade das regras para empresas,25.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-GAB,Gabão,wgi_cc,Controlo da corrupção,25.7282,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+GAB,Gabão,wgi_cc,Controle da corrupção,25.7282,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 GAB,Gabão,estado_direito,Estado de direito,20.3883,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 GAB,Gabão,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,53.9866,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 GAB,Gabão,participacao_feminina,Mulheres no mercado de trabalho,69.2294,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -59,13 +59,13 @@ GAB,Gabão,emp,Pressão sobre a moeda,1.0827,2024,calculado pelo método,Banco M
 GAB,Gabão,divida_curto_prazo,Dívida externa a pagar num ano,23.81,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
 GAB,Gabão,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.578,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 GAB,Gabão,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.71,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-GAB,Gabão,esperanca_vida,Esperança de vida,68.511,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+GAB,Gabão,esperanca_vida,Expectativa de vida,68.511,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 GAB,Gabão,refugiados,Refugiados que fugiram do país,0.0379,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 GAB,Gabão,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),91.875,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 GAB,Gabão,anos_escolaridade,Anos de escola esperados para uma criança,13.4581,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 GAB,Gabão,spar,"Preparação para epidemias (OMS, 0 a 100)",46.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-GAB,Gabão,cpi,Perceção da corrupção (TI; 100 = muito limpo),27.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-GAB,Gabão,subnutricao,Pessoas subnutridas,23.3,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+GAB,Gabão,cpi,Percepção da corrupção (TI; 100 = muito limpo),27.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+GAB,Gabão,subnutricao,Pessoas subnutridas,23.3,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 GAB,Gabão,dep_cereais,Cereais importados,84.1793,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 GAB,Gabão,democracia,"Democracia (V-Dem, 0 a 100)",17.8,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 GAB,Gabão,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",25.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -77,7 +77,7 @@ GAB,Gabão,tfr,Filhos por mulher,3.592,2024,projeção,Banco Mundial WDI (SP.DYN
 GAB,Gabão,dependencia_idosos,População com 65 ou mais anos,4.1301,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 GAB,Gabão,saldo_migratorio,Saldo migratório,0.043,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 GAB,Gabão,populacao,População (milhões de habitantes),2.5931,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-GAB,Gabão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),21.4271,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+GAB,Gabão,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),21.4271,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 GAB,Gabão,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),9.4903,2021,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 GAB,Gabão,despesa_saude,Despesa total em saúde (% do PIB),3.1343,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 GAB,Gabão,despesa_educacao,Despesa pública em educação (% do PIB),2.3159,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -89,7 +89,7 @@ GAB,Gabão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),2.0475,2024,
 GAB,Gabão,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),26.1097,2019,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
 GAB,Gabão,massa_monetaria,Massa monetária (M2) (% do PIB),22.9276,2019,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 GAB,Gabão,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",18.4933,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-GAB,Gabão,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),0.2984,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+GAB,Gabão,ajuda_externa,Ajuda externa recebida (% da renda nacional),0.2984,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 GAB,Gabão,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),1.7731,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 GAB,Gabão,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),68.1813,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 GAB,Gabão,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),30.6776,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
@@ -107,5 +107,5 @@ GAB,Gabão,capital_humano,"Capital humano: produtividade que uma criança nascid
 GAB,Gabão,spi,Qualidade das estatísticas oficiais (pontos em 100),45.4821,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 GAB,Gabão,renovaveis,Energia renovável (% do consumo final),91.3,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 GAB,Gabão,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",28.1142,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-GAB,Gabão,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),28.871,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+GAB,Gabão,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),28.871,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 GAB,Gabão,inflacao_dezembro,Inflação de dezembro a dezembro (%),1.6,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

@@ -78,7 +78,7 @@ def relatorio(raiz: pathlib.Path, ano: int, cfg: dict) -> str:
            f"Dados usados (fit share) nos classificados: mínimo {fs[0]:.0f}%, mediana {fs[len(fs) // 2]:.0f}%, "
            f"máximo {fs[-1]:.0f}%. {sem_fonte:.0f}% do peso do método (v{cfg['versao']}) ainda não tem fonte automática.", "",
            "## Países sem classificação", "",
-           "| País | Indicadores com dado | Motivo | Blocos em falta |", "|---|---|---|---|"]
+           "| País | Indicadores com dado | Motivo | Blocos faltando |", "|---|---|---|---|"]
     out += [f"| {a} | {b} | {c} | {d} |" for a, b, c, d in sorted(sem)]
     out += ["", "## Países classificados com menos dados (fit share < 55%)", "",
             "| País | Indicadores | Fit share |", "|---|---|---|"]

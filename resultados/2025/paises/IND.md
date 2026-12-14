@@ -6,7 +6,7 @@ Ano de referência: 2025 · Perfis: P4 · Grupo de dívida: fronteira
 **Método: v8.0 · Classificação: Moderado · Score: 65,3/100 · Fit share: 85% · Vetos: 0 macro + 0 existencial · Incerteza pela cobertura dos dados (regra do método): ±10 · Confiança: Alta**
 
 - Classe central: Moderado; faixa Moderado a Moderado — teto Moderado (liberdades: H < 25)
-- Limites extremos (todos os dados em falta no pior e no melhor valor possível): mínimo 58,8 · máximo 69,1 (informativos)
+- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo 58,8 · máximo 69,1 (informativos)
 
 ## Scores por bloco
 
@@ -33,10 +33,10 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Inflação > 25% ou deflação persistente com recessão | macro | 2,0 | 25,0 | Não |  |  |
 | EMP > 2 dp | macro | 0,1 | 2,0 | Não |  |  |
 | Serviço da dívida/exportações > 40% | macro | 9,8 | 40,0 | Não |  |  |
-| Conflito armado ativo | existencial | baixa_intensidade | guerra (≥1.000 mortes/ano) ou controlo territorial | Não | ⚠ | Conflito de baixa intensidade (UCDP 25–999): alerta qualitativo |
-| Default / debt distress | existencial | nenhum | incumprimento, atrasados, reestruturação ou DSA «em distress» | Não |  |  |
+| Conflito armado ativo | existencial | baixa_intensidade | guerra (≥1.000 mortes/ano) ou controle territorial | Não | ⚠ | Conflito de baixa intensidade (UCDP 25–999): alerta qualitativo |
+| Default / debt distress | existencial | nenhum | calote, atrasados, reestruturação ou DSA “em distress” | Não |  |  |
 | Risco bancário: crédito > 10 p.p. do PIB acima da tendência | alerta | 1,7 | 10,0 | Não |  |  |
-| Crédito a subir depressa: > 20 p.p. do PIB em 5 anos | alerta | 3,2 | 20,0 | Não |  |  |
+| Crédito subindo rápido: > 20 p.p. do PIB em 5 anos | alerta | 3,2 | 20,0 | Não |  |  |
 
 ## Folha de cálculo por bloco (Passo 3)
 
@@ -102,14 +102,14 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Desemprego + Informalidade + NEET › Desemprego (%) | 4,22 | 2025 | Observado | 100,0 | 20% × 40% | Banco Mundial WDI (SL.UEM.TOTL.ZS) |
 | Desemprego + Informalidade + NEET › NEET (%) | 25,55 | 2025 | Observado | 0,0 | 20% × 20% | Banco Mundial WDI (SL.UEM.NEET.ZS) |
 | Desemprego + Informalidade + NEET › Emprego informal (% do emprego) | 87,20 | 2025 | Observado | 0,0 | 20% × 40% | OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A); Emprego informal em % do emprego total |
-| Gini + Pobreza + IDH-D › Gini (0–1) | 0,23 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI); Aviso: Gini calculado sobre o consumo e não sobre o rendimento: subestima a desigualdade face aos outros países |
+| Gini + Pobreza + IDH-D › Gini (0–1) | 0,23 | 2023 | Observado | 100,0 | 15% × 40% | Banco Mundial WDI (SI.POV.GINI); Aviso: Gini calculado sobre o consumo e não sobre a renda: subestima a desigualdade face aos outros países |
 | Gini + Pobreza + IDH-D › Pobreza monetária (% na linha internacional; provisório) | 2,60 | 2023 | Observado | 92,5 | 15% × 40% | Banco Mundial WDI (SI.POV.DDAY) |
 | Gini + Pobreza + IDH-D › Pobreza multidimensional (% MPI; provisório) | 16,39 | 2019 | Excluído | — | 15% × 10% | Fora da janela de idade (6 anos > 5) |
 | Gini + Pobreza + IDH-D › IDH-D (provisório) | 0,49 | 2025 | Observado | 0,0 | 15% × 10% | PNUD via Our World in Data (inequality-adjusted-human-development-index) |
 | Saúde e alimentação › Mortalidade infantil (por 1.000) | 23,30 | 2024 | Observado | 66,8 | 15% × 25% | Banco Mundial WDI (SP.DYN.IMRT.IN) |
 | Saúde e alimentação › OOP saúde (% despesa) | 43,89 | 2023 | Observado | 0,0 | 15% × 15% | Banco Mundial WDI (SH.XPD.OOPC.CH.ZS) |
-| Saúde e alimentação › Esperança de vida à nascença (anos) | 72,23 | 2024 | Projeção | 48,2 | 15% × 25% | Banco Mundial WDI (SP.DYN.LE00.IN) |
-| Saúde e alimentação › Subnutrição (% da população) | 9,80 | 2024 | Observado | 32,5 | 15% × 15% | FAO via Banco Mundial (SN.ITK.DEFC.ZS); A FAO publica «< 2,5%» como 2,5 |
+| Saúde e alimentação › Expectativa de vida à nascença (anos) | 72,23 | 2024 | Projeção | 48,2 | 15% × 25% | Banco Mundial WDI (SP.DYN.LE00.IN) |
+| Saúde e alimentação › Subnutrição (% da população) | 9,80 | 2024 | Observado | 32,5 | 15% × 15% | FAO via Banco Mundial (SN.ITK.DEFC.ZS); A FAO publica “< 2,5%” como 2,5 |
 | Saúde e alimentação › Vacinação contra o sarampo (% das crianças de 12–23 meses) | 97,00 | 2024 | Observado | 100,0 | 15% × 10% | OMS/UNICEF via Banco Mundial (SH.IMM.MEAS); Crianças de 12–23 meses vacinadas contra o sarampo (%) |
 | Saúde e alimentação › Médicos por 1.000 habitantes | 0,72 | 2020 | Observado | 0,0 | 15% × 10% | OMS via Banco Mundial (SH.MED.PHYS.ZS); Antigo (5 anos) |
 | Educação › Matrícula no ensino superior (%) | 34,45 | 2025 | Observado | 37,8 | 10% × 30% | Banco Mundial WDI (SE.TER.ENRR) |
@@ -123,9 +123,9 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Casamento infantil (%) | 22,30 | 2021 | Observado | 38,5 | 5% | Banco Mundial WDI (SP.M18.2024.FE.ZS) |
 | Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor) | 4,45 | 2024 | Derivado (substituição) | 13,7 | 5% | OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights); Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC |
 | Cobertura de pensões (%) | — | — | Não aplicável | — | 5% | Opcional sem dados (fora do denominador) |
-| Igualdade de género › SIGI (género) | — | — | Excluído | — | 5% × 35% | Sem dados |
-| Igualdade de género › Participação feminina no trabalho (% da masculina) | 41,77 | 2025 | Observado | 0,0 | 5% × 35% | Banco Mundial WDI (SL.TLF.CACT.FM.ZS) |
-| Igualdade de género › Igualdade de mulheres e homens na lei (0–100) | 71,25 | 2025 | Observado | 37,5 | 5% × 30% | Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score); Igualdade de direitos de mulheres e homens na lei (0–100) |
+| Igualdade de gênero › SIGI (gênero) | — | — | Excluído | — | 5% × 35% | Sem dados |
+| Igualdade de gênero › Participação feminina no trabalho (% da masculina) | 41,77 | 2025 | Observado | 0,0 | 5% × 35% | Banco Mundial WDI (SL.TLF.CACT.FM.ZS) |
+| Igualdade de gênero › Igualdade de mulheres e homens na lei (0–100) | 71,25 | 2025 | Observado | 37,5 | 5% × 30% | Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score); Igualdade de direitos de mulheres e homens na lei (0–100) |
 
 ### F1. Capacidade Estatal
 
@@ -138,7 +138,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Infraestrutura básica › Acesso a eletricidade (%) | 99,90 | 2024 | Observado | 100,0 | 20% × 25% | Banco Mundial WDI (EG.ELC.ACCS.ZS) |
 | Infraestrutura básica › Acesso a gás ou eletricidade para cozinhar (%) | 81,00 | 2024 | Observado | 68,9 | 20% × 25% | OMS via Banco Mundial (EG.CFT.ACCS.ZS); População que cozinha com gás, eletricidade ou outros combustíveis limpos (%) |
 | Digitalização › Assinaturas móveis por 100 hab. | 79,35 | 2024 | Observado | 31,2 | 10% × 34% | Banco Mundial WDI (IT.CEL.SETS.P2) |
-| Digitalização › Utilizadores de internet (%) | 70,00 | 2025 | Observado | 100,0 | 10% × 33% | Banco Mundial WDI (IT.NET.USER.ZS) |
+| Digitalização › Usuários de internet (%) | 70,00 | 2025 | Observado | 100,0 | 10% × 33% | Banco Mundial WDI (IT.NET.USER.ZS) |
 | Digitalização › EGDI (0–1) | — | — | Excluído | — | 10% × 33% | Sem dados |
 | Crescimento da produtividade por trabalhador (%) | 6,03 | 2025 | Derivado (método) | 100,0 | 15% | Banco Mundial WDI (SL.GDP.PCAP.EM.KD); Variação anual do PIB por trabalhador (PPP constante) |
 | Homicídios (por 100 mil habitantes) | 2,82 | 2022 | Observado | 86,4 | 10% | Banco Mundial WDI (VC.IHR.PSRC.P5) |
@@ -151,7 +151,7 @@ Contágio regional: ICR — — ICR não calculado (0 parceiros utilizáveis < 3
 | Governação (3 dimensões WGI) › WGI Political Stability (percentil) | 21,84 | 2025 | Derivado (método) | 14,8 | 60% × 34% | Banco Mundial WGI (GOV_WGI_PV.EST) |
 | Governação (3 dimensões WGI) › WGI Regulatory Quality (percentil) | 47,06 | 2025 | Derivado (método) | 46,3 | 60% × 33% | Banco Mundial WGI (GOV_WGI_RQ.EST) |
 | Governação (3 dimensões WGI) › WGI Control of Corruption (percentil) | 46,12 | 2025 | Derivado (método) | 45,1 | 60% × 17% | Banco Mundial WGI (GOV_WGI_CC.EST) |
-| Governação (3 dimensões WGI) › Índice de Perceção da Corrupção (TI, 0–100) | 38,00 | 2024 | Observado | 38,3 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
+| Governação (3 dimensões WGI) › Índice de Percepção da Corrupção (TI, 0–100) | 38,00 | 2024 | Observado | 38,3 | 60% × 16% | Transparência Internacional via Our World in Data (corruption-perceptions-index) |
 | WGI Rule of Law (percentil) | 49,03 | 2025 | Derivado (método) | 48,8 | 40% | Banco Mundial WGI (GOV_WGI_RL.EST) |
 
 ### G. Demografia e Migração

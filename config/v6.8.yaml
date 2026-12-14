@@ -1,4 +1,4 @@
-# v6.8 — correções a partir da revisão de casos (Camboja, Nicarágua, Equador classificados «Forte»).
+# v6.8 — correções a partir da revisão de casos (Camboja, Nicarágua, Equador classificados “Forte”).
 herda: v6.7.yaml
 versao: "6.8"
 
@@ -13,5 +13,5 @@ blocos:
   B:
     indicadores:
       # 2. Crédito em forma de U: até 100% do PIB é profundidade financeira; acima disso, risco de excesso
-      #    («too much finance», Arcand, Berkes e Panizza, 2015). 180% ou mais vale 0.
+      #    (“too much finance”, Arcand, Berkes e Panizza, 2015). 180% ou mais vale 0.
       credito_privado: {escala: {tipo: u, verde: [40, 100], vermelho: [20, 180]}}

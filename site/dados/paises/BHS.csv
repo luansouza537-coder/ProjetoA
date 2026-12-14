@@ -1,98 +1,98 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-BHS,Baamas,crescimento_pib,Crescimento da economia,3.8,2025,medido,FMI WEO (NGDP_RPCH),
-BHS,Baamas,pib_pc_ppp,Rendimento médio por pessoa,41257.7651,2024,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-BHS,Baamas,fbkf,Investimento,25.7497,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-BHS,Baamas,producao_industrial,Crescimento da indústria,12.4764,2024,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-BHS,Baamas,emprego_agricultura,Emprego na agricultura,0.775,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-BHS,Baamas,va_manufatura,Peso da indústria transformadora,0.6297,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-BHS,Baamas,inflacao_ipc,Inflação,1.1,2025,medido,FMI WEO (PCPIPCH),
-BHS,Baamas,reer_desvio,Moeda cara ou barata face ao habitual,3.7905,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-BHS,Baamas,juros_reais,"Juros, descontada a inflação",3.9502,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
-BHS,Baamas,credito_privado,Crédito a famílias e empresas,51.9422,2016,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-BHS,Baamas,credit_gap,Crédito acima do ritmo habitual,-8.7387,2016,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-BHS,Baamas,saldo_fiscal,Saldo do orçamento antes de juros,3.5666,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-BHS,Baamas,receita,Receita do Estado,20.4077,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-BHS,Baamas,juros_receita,Juros da dívida pública,19.7993,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-BHS,Baamas,divida_publica,Dívida pública,71.7,2025,medido,FMI WEO (GGXWDG_NGDP),
-BHS,Baamas,balanca_comercial,Exportações menos importações,-3.6753,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-BHS,Baamas,conta_corrente,Saldo com o exterior,-8.3,2025,medido,FMI WEO (BCA_NGDPD),
-BHS,Baamas,reservas_meses,Reservas em moeda estrangeira,3.9532,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-BHS,Baamas,ied_liquido,Investimento estrangeiro líquido,0.4902,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-BHS,Baamas,remessas,Dinheiro enviado por emigrantes,0.4164,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-BHS,Baamas,desemprego,Desemprego,9.207,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-BHS,Baamas,informalidade,Emprego precário (por conta própria ou familiar),15.9433,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-BHS,Baamas,informalidade_oit,Emprego informal (sem contrato nem proteção social),15.502,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-BHS,Baamas,mortalidade_infantil,Mortalidade infantil,11.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-BHS,Baamas,oop_saude,Saúde paga do próprio bolso,27.4838,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-BHS,Baamas,suicidio,Taxa de suicídio,3.25,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-BHS,Baamas,wgi_ge,Eficácia do governo,72.0588,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-BHS,Baamas,agua,Acesso a água potável,98.9453,2019,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-BHS,Baamas,saneamento,Acesso a saneamento,93.71,2019,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-BHS,Baamas,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-BHS,Baamas,movel,Telemóveis,96.6799,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-BHS,Baamas,internet,Utilizadores de internet,92.4727,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-BHS,Baamas,produtividade,Crescimento da produtividade,3.0205,2024,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-BHS,Baamas,pefa,Qualidade das estatísticas oficiais (Banco Mundial),51.2571,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-BHS,Baamas,vacinacao,Crianças vacinadas contra o sarampo,86.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-BHS,Baamas,medicos,Médicos,1.895,2017,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-BHS,Baamas,conclusao_primario,Crianças que acabam o ensino primário,87.8645,2019,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-BHS,Baamas,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-BHS,Baamas,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),71.7822,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-BHS,Baamas,wgi_pv,Estabilidade política,80.5825,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-BHS,Baamas,wgi_rq,Qualidade das regras para empresas,50.9804,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-BHS,Baamas,wgi_cc,Controlo da corrupção,83.0097,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-BHS,Baamas,estado_direito,Estado de direito,58.7379,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-BHS,Baamas,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-BHS,Baamas,participacao_feminina,Mulheres no mercado de trabalho,91.6201,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-BHS,Baamas,protecao_social,Pessoas com alguma proteção social,49.1,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-BHS,Baamas,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.695,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-BHS,Baamas,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-BHS,Baamas,esperanca_vida,Esperança de vida,74.71,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-BHS,Baamas,homicidios,Homicídios,32.1981,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-BHS,Baamas,refugiados,Refugiados que fugiram do país,0.3965,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-BHS,Baamas,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),81.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-BHS,Baamas,anos_escolaridade,Anos de escola esperados para uma criança,14.1629,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-BHS,Baamas,spar,"Preparação para epidemias (OMS, 0 a 100)",58.3846,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-BHS,Baamas,cpi,Perceção da corrupção (TI; 100 = muito limpo),65.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-BHS,Baamas,dep_cereais,Cereais importados,98.8278,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-BHS,Baamas,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",90.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-BHS,Baamas,tfr,Filhos por mulher,1.374,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-BHS,Baamas,dependencia_idosos,População com 65 ou mais anos,12.0944,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-BHS,Baamas,saldo_migratorio,Saldo migratório,0.232,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-BHS,Baamas,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-BHS,Baamas,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-BHS,Baamas,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-BHS,Baamas,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-BHS,Baamas,gini,Desigualdade de rendimentos,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-BHS,Baamas,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-BHS,Baamas,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-BHS,Baamas,populacao,População (milhões de habitantes),0.403,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-BHS,Baamas,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),15.8328,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-BHS,Baamas,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),17.2812,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
-BHS,Baamas,despesa_saude,Despesa total em saúde (% do PIB),6.3026,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-BHS,Baamas,despesa_educacao,Despesa pública em educação (% do PIB),2.7419,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-BHS,Baamas,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),19.248,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-BHS,Baamas,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),25.268,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-BHS,Baamas,mulheres_parlamento,Mulheres no parlamento (% dos lugares),18.4211,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-BHS,Baamas,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.6363,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-BHS,Baamas,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),238.8039,2023,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
-BHS,Baamas,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),15.113,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
-BHS,Baamas,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),3.6589,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
-BHS,Baamas,massa_monetaria,Massa monetária (M2) (% do PIB),68.7589,2022,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
-BHS,Baamas,poupanca,Poupança nacional (% do PIB),19.2134,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-BHS,Baamas,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0148,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-BHS,Baamas,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.0,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-BHS,Baamas,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",5.2819,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-BHS,Baamas,exportacoes,Exportações de bens e serviços (% do PIB),37.7836,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-BHS,Baamas,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.5193,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-BHS,Baamas,populacao_urbana,População a viver em cidades (%),81.3309,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-BHS,Baamas,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),82.899,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-BHS,Baamas,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2659.773,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
-BHS,Baamas,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1017.206,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-BHS,Baamas,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),67386.23,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-BHS,Baamas,spi,Qualidade das estatísticas oficiais (pontos em 100),51.2571,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-BHS,Baamas,renovaveis,Energia renovável (% do consumo final),1.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-BHS,Baamas,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",68.8496,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-BHS,Baamas,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),34.413,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
-BHS,Baamas,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),17.2,2022,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
-BHS,Baamas,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+BHS,Bahamas,crescimento_pib,Crescimento da economia,3.8,2025,medido,FMI WEO (NGDP_RPCH),
+BHS,Bahamas,pib_pc_ppp,Renda média por pessoa,41257.7651,2024,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+BHS,Bahamas,fbkf,Investimento,25.7497,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+BHS,Bahamas,producao_industrial,Crescimento da indústria,12.4764,2024,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+BHS,Bahamas,emprego_agricultura,Emprego na agricultura,0.775,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+BHS,Bahamas,va_manufatura,Peso da indústria transformadora,0.6297,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+BHS,Bahamas,inflacao_ipc,Inflação,1.1,2025,medido,FMI WEO (PCPIPCH),
+BHS,Bahamas,reer_desvio,Moeda cara ou barata face ao habitual,3.7905,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+BHS,Bahamas,juros_reais,"Juros, descontada a inflação",3.9502,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BHS,Bahamas,credito_privado,Crédito a famílias e empresas,51.9422,2016,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+BHS,Bahamas,credit_gap,Crédito acima do ritmo habitual,-8.7387,2016,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BHS,Bahamas,saldo_fiscal,Saldo do orçamento antes de juros,3.5666,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+BHS,Bahamas,receita,Receita do Estado,20.4077,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+BHS,Bahamas,juros_receita,Juros da dívida pública,19.7993,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+BHS,Bahamas,divida_publica,Dívida pública,71.7,2025,medido,FMI WEO (GGXWDG_NGDP),
+BHS,Bahamas,balanca_comercial,Exportações menos importações,-3.6753,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+BHS,Bahamas,conta_corrente,Saldo com o exterior,-8.3,2025,medido,FMI WEO (BCA_NGDPD),
+BHS,Bahamas,reservas_meses,Reservas em moeda estrangeira,3.9532,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+BHS,Bahamas,ied_liquido,Investimento estrangeiro líquido,0.4902,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+BHS,Bahamas,remessas,Dinheiro enviado por emigrantes,0.4164,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+BHS,Bahamas,desemprego,Desemprego,9.207,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+BHS,Bahamas,informalidade,Emprego precário (por conta própria ou familiar),15.9433,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+BHS,Bahamas,informalidade_oit,Emprego informal (sem contrato nem proteção social),15.502,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
+BHS,Bahamas,mortalidade_infantil,Mortalidade infantil,11.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+BHS,Bahamas,oop_saude,Saúde paga do próprio bolso,27.4838,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+BHS,Bahamas,suicidio,Taxa de suicídio,3.25,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+BHS,Bahamas,wgi_ge,Eficácia do governo,72.0588,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+BHS,Bahamas,agua,Acesso a água potável,98.9453,2019,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+BHS,Bahamas,saneamento,Acesso a saneamento,93.71,2019,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+BHS,Bahamas,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+BHS,Bahamas,movel,Celulares,96.6799,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+BHS,Bahamas,internet,Usuários de internet,92.4727,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+BHS,Bahamas,produtividade,Crescimento da produtividade,3.0205,2024,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+BHS,Bahamas,pefa,Qualidade das estatísticas oficiais (Banco Mundial),51.2571,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+BHS,Bahamas,vacinacao,Crianças vacinadas contra o sarampo,86.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+BHS,Bahamas,medicos,Médicos,1.895,2017,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+BHS,Bahamas,conclusao_primario,Crianças que acabam o ensino primário,87.8645,2019,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+BHS,Bahamas,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+BHS,Bahamas,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),71.7822,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+BHS,Bahamas,wgi_pv,Estabilidade política,80.5825,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+BHS,Bahamas,wgi_rq,Qualidade das regras para empresas,50.9804,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+BHS,Bahamas,wgi_cc,Controle da corrupção,83.0097,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+BHS,Bahamas,estado_direito,Estado de direito,58.7379,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+BHS,Bahamas,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+BHS,Bahamas,participacao_feminina,Mulheres no mercado de trabalho,91.6201,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+BHS,Bahamas,protecao_social,Pessoas com alguma proteção social,49.1,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+BHS,Bahamas,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.695,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+BHS,Bahamas,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+BHS,Bahamas,esperanca_vida,Expectativa de vida,74.71,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+BHS,Bahamas,homicidios,Homicídios,32.1981,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+BHS,Bahamas,refugiados,Refugiados que fugiram do país,0.3965,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+BHS,Bahamas,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),81.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+BHS,Bahamas,anos_escolaridade,Anos de escola esperados para uma criança,14.1629,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+BHS,Bahamas,spar,"Preparação para epidemias (OMS, 0 a 100)",58.3846,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+BHS,Bahamas,cpi,Percepção da corrupção (TI; 100 = muito limpo),65.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+BHS,Bahamas,dep_cereais,Cereais importados,98.8278,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+BHS,Bahamas,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",90.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+BHS,Bahamas,tfr,Filhos por mulher,1.374,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+BHS,Bahamas,dependencia_idosos,População com 65 ou mais anos,12.0944,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+BHS,Bahamas,saldo_migratorio,Saldo migratório,0.232,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+BHS,Bahamas,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+BHS,Bahamas,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+BHS,Bahamas,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+BHS,Bahamas,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+BHS,Bahamas,gini,Desigualdade de renda,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+BHS,Bahamas,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+BHS,Bahamas,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+BHS,Bahamas,populacao,População (milhões de habitantes),0.403,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+BHS,Bahamas,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),15.8328,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+BHS,Bahamas,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),17.2812,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+BHS,Bahamas,despesa_saude,Despesa total em saúde (% do PIB),6.3026,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+BHS,Bahamas,despesa_educacao,Despesa pública em educação (% do PIB),2.7419,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+BHS,Bahamas,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),19.248,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+BHS,Bahamas,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),25.268,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+BHS,Bahamas,mulheres_parlamento,Mulheres no parlamento (% dos lugares),18.4211,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+BHS,Bahamas,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.6363,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+BHS,Bahamas,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),238.8039,2023,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+BHS,Bahamas,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),15.113,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+BHS,Bahamas,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),3.6589,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+BHS,Bahamas,massa_monetaria,Massa monetária (M2) (% do PIB),68.7589,2022,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+BHS,Bahamas,poupanca,Poupança nacional (% do PIB),19.2134,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+BHS,Bahamas,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0148,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+BHS,Bahamas,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.0,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+BHS,Bahamas,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",5.2819,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+BHS,Bahamas,exportacoes,Exportações de bens e serviços (% do PIB),37.7836,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+BHS,Bahamas,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.5193,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+BHS,Bahamas,populacao_urbana,População a viver em cidades (%),81.3309,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+BHS,Bahamas,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),82.899,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+BHS,Bahamas,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2659.773,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+BHS,Bahamas,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1017.206,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+BHS,Bahamas,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),67386.23,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+BHS,Bahamas,spi,Qualidade das estatísticas oficiais (pontos em 100),51.2571,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+BHS,Bahamas,renovaveis,Energia renovável (% do consumo final),1.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+BHS,Bahamas,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",68.8496,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+BHS,Bahamas,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),34.413,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+BHS,Bahamas,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),17.2,2022,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+BHS,Bahamas,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

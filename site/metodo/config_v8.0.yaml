@@ -158,7 +158,7 @@ vetos:
     indicador: credit_gap
     limiar: 10
   credito_rapido:
-    nome: 'Crédito a subir depressa: > 20 p.p. do PIB em 5 anos'
+    nome: 'Crédito subindo rápido: > 20 p.p. do PIB em 5 anos'
     categoria: alerta
     indicador: credito_privado
     variacao_5a: true
@@ -594,7 +594,7 @@ blocos:
               vermelho: 40
             janela: inquerito
           esperanca_vida:
-            nome: Esperança de vida à nascença (anos)
+            nome: Expectativa de vida à nascença (anos)
             peso: 25
             escala:
               tipo: banda
@@ -724,11 +724,11 @@ blocos:
         janela: inquerito
         opcional: true
       genero:
-        nome: Igualdade de género
+        nome: Igualdade de gênero
         peso: 5
         sub:
           sigi:
-            nome: SIGI (género)
+            nome: SIGI (gênero)
             peso: 35
             escala:
               tipo: banda
@@ -824,7 +824,7 @@ blocos:
               vermelho: 70
             janela: indice_anual
           internet:
-            nome: Utilizadores de internet (%)
+            nome: Usuários de internet (%)
             peso: 33
             escala:
               tipo: banda
@@ -897,7 +897,7 @@ blocos:
               vermelho: 10
             janela: indice_anual
           cpi:
-            nome: Índice de Perceção da Corrupção (TI, 0–100)
+            nome: Índice de Percepção da Corrupção (TI, 0–100)
             peso: 16
             escala:
               tipo: banda

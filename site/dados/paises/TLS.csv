@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 TLS,Timor-Leste,crescimento_pib,Crescimento da economia,4.5,2025,medido,FMI WEO (NGDP_RPCH),
-TLS,Timor-Leste,pib_pc_ppp,Rendimento médio por pessoa,4809.4902,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+TLS,Timor-Leste,pib_pc_ppp,Renda média por pessoa,4809.4902,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 TLS,Timor-Leste,fbkf,Investimento,27.0079,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 TLS,Timor-Leste,producao_industrial,Crescimento da indústria,-64.6111,2024,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 TLS,Timor-Leste,emprego_agricultura,Emprego na agricultura,46.0186,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -24,8 +24,8 @@ TLS,Timor-Leste,desemprego,Desemprego,1.592,2025,medido,Banco Mundial WDI (SL.UE
 TLS,Timor-Leste,informalidade,Emprego precário (por conta própria ou familiar),58.6305,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 TLS,Timor-Leste,neet,Jovens sem estudar nem trabalhar,29.122,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 TLS,Timor-Leste,informalidade_oit,Emprego informal (sem contrato nem proteção social),58.6305,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-TLS,Timor-Leste,gini,Desigualdade de rendimentos,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
-TLS,Timor-Leste,pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+TLS,Timor-Leste,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+TLS,Timor-Leste,pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
 TLS,Timor-Leste,mortalidade_infantil,Mortalidade infantil,34.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 TLS,Timor-Leste,oop_saude,Saúde paga do próprio bolso,6.9933,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 TLS,Timor-Leste,matricula_superior,Acesso ao ensino superior,30.9611,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -37,8 +37,8 @@ TLS,Timor-Leste,wgi_ge,Eficácia do governo,29.4118,2025,calculado pelo método,
 TLS,Timor-Leste,agua,Acesso a água potável,87.3297,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 TLS,Timor-Leste,saneamento,Acesso a saneamento,72.9358,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 TLS,Timor-Leste,eletricidade,Acesso a eletricidade,94.3,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-TLS,Timor-Leste,movel,Telemóveis,116.3824,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-TLS,Timor-Leste,internet,Utilizadores de internet,35.042,2021,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+TLS,Timor-Leste,movel,Celulares,116.3824,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+TLS,Timor-Leste,internet,Usuários de internet,35.042,2021,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 TLS,Timor-Leste,produtividade,Crescimento da produtividade,4.5036,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 TLS,Timor-Leste,pefa,Qualidade das estatísticas oficiais (Banco Mundial),60.5167,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 TLS,Timor-Leste,vacinacao,Crianças vacinadas contra o sarampo,72.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -48,7 +48,7 @@ TLS,Timor-Leste,cozinha_limpa,Casas que cozinham com gás ou eletricidade,19.0,2
 TLS,Timor-Leste,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),64.3564,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 TLS,Timor-Leste,wgi_pv,Estabilidade política,66.9903,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 TLS,Timor-Leste,wgi_rq,Qualidade das regras para empresas,23.5294,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-TLS,Timor-Leste,wgi_cc,Controlo da corrupção,39.3204,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+TLS,Timor-Leste,wgi_cc,Controle da corrupção,39.3204,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 TLS,Timor-Leste,estado_direito,Estado de direito,31.068,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 TLS,Timor-Leste,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,67.3711,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 TLS,Timor-Leste,participacao_feminina,Mulheres no mercado de trabalho,85.3683,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -56,14 +56,14 @@ TLS,Timor-Leste,divida_curto_prazo,Dívida externa a pagar num ano,0.1623,2024,m
 TLS,Timor-Leste,protecao_social,Pessoas com alguma proteção social,26.99,2024,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 TLS,Timor-Leste,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.472,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 TLS,Timor-Leste,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.5,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-TLS,Timor-Leste,esperanca_vida,Esperança de vida,67.904,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+TLS,Timor-Leste,esperanca_vida,Expectativa de vida,67.904,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 TLS,Timor-Leste,homicidios,Homicídios,4.0659,2015,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 TLS,Timor-Leste,refugiados,Refugiados que fugiram do país,0.0011,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 TLS,Timor-Leste,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),86.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 TLS,Timor-Leste,anos_escolaridade,Anos de escola esperados para uma criança,13.2203,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 TLS,Timor-Leste,spar,"Preparação para epidemias (OMS, 0 a 100)",49.5385,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-TLS,Timor-Leste,cpi,Perceção da corrupção (TI; 100 = muito limpo),44.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-TLS,Timor-Leste,subnutricao,Pessoas subnutridas,16.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+TLS,Timor-Leste,cpi,Percepção da corrupção (TI; 100 = muito limpo),44.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+TLS,Timor-Leste,subnutricao,Pessoas subnutridas,16.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 TLS,Timor-Leste,dep_cereais,Cereais importados,69.8795,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 TLS,Timor-Leste,democracia,"Democracia (V-Dem, 0 a 100)",54.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 TLS,Timor-Leste,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",73.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -75,7 +75,7 @@ TLS,Timor-Leste,tfr,Filhos por mulher,2.627,2024,projeção,Banco Mundial WDI (S
 TLS,Timor-Leste,dependencia_idosos,População com 65 ou mais anos,5.2293,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 TLS,Timor-Leste,saldo_migratorio,Saldo migratório,-0.1798,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 TLS,Timor-Leste,populacao,População (milhões de habitantes),1.4185,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-TLS,Timor-Leste,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1.9022,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+TLS,Timor-Leste,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),1.9022,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 TLS,Timor-Leste,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),21.6431,2022,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 TLS,Timor-Leste,despesa_saude,Despesa total em saúde (% do PIB),9.5978,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 TLS,Timor-Leste,despesa_educacao,Despesa pública em educação (% do PIB),5.2405,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -90,7 +90,7 @@ TLS,Timor-Leste,spread_juros,Diferença entre juros de empréstimos e de depósi
 TLS,Timor-Leste,massa_monetaria,Massa monetária (M2) (% do PIB),71.7655,2024,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 TLS,Timor-Leste,poupanca,Poupança nacional (% do PIB),-21.1282,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
 TLS,Timor-Leste,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",34.7297,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-TLS,Timor-Leste,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),11.3346,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+TLS,Timor-Leste,ajuda_externa,Ajuda externa recebida (% da renda nacional),11.3346,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 TLS,Timor-Leste,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),1.5261,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 TLS,Timor-Leste,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),46.7,2020,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
 TLS,Timor-Leste,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",11.9874,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
@@ -107,6 +107,6 @@ TLS,Timor-Leste,capital_humano,"Capital humano: produtividade que uma criança n
 TLS,Timor-Leste,spi,Qualidade das estatísticas oficiais (pontos em 100),60.5167,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 TLS,Timor-Leste,renovaveis,Energia renovável (% do consumo final),11.4,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 TLS,Timor-Leste,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",10.7682,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-TLS,Timor-Leste,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),31.095,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+TLS,Timor-Leste,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),31.095,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 TLS,Timor-Leste,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),53.7,2021,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 TLS,Timor-Leste,inflacao_dezembro,Inflação de dezembro a dezembro (%),1.0,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 CHE,Suíça,crescimento_pib,Crescimento da economia,1.6,2025,medido,FMI WEO (NGDP_RPCH),
-CHE,Suíça,pib_pc_ppp,Rendimento médio por pessoa,102513.3472,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+CHE,Suíça,pib_pc_ppp,Renda média por pessoa,102513.3472,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 CHE,Suíça,fbkf,Investimento,25.9966,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 CHE,Suíça,producao_industrial,Crescimento da indústria,-0.5312,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 CHE,Suíça,emprego_agricultura,Emprego na agricultura,2.2418,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -26,7 +26,7 @@ CHE,Suíça,desemprego,Desemprego,4.873,2025,medido,Banco Mundial WDI (SL.UEM.TO
 CHE,Suíça,informalidade,Emprego precário (por conta própria ou familiar),9.5971,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 CHE,Suíça,neet,Jovens sem estudar nem trabalhar,6.993,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 CHE,Suíça,informalidade_oit,Emprego informal (sem contrato nem proteção social),1.093,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-CHE,Suíça,gini,Desigualdade de rendimentos,0.335,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+CHE,Suíça,gini,Desigualdade de renda,0.335,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 CHE,Suíça,pobreza_monetaria,Pobreza extrema,0.1,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 CHE,Suíça,mortalidade_infantil,Mortalidade infantil,3.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 CHE,Suíça,oop_saude,Saúde paga do próprio bolso,22.0274,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -37,8 +37,8 @@ CHE,Suíça,wgi_ge,Eficácia do governo,98.5294,2025,calculado pelo método,Banc
 CHE,Suíça,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 CHE,Suíça,saneamento,Acesso a saneamento,99.8999,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 CHE,Suíça,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-CHE,Suíça,movel,Telemóveis,129.4714,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-CHE,Suíça,internet,Utilizadores de internet,97.321,2025,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+CHE,Suíça,movel,Celulares,129.4714,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+CHE,Suíça,internet,Usuários de internet,97.321,2025,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 CHE,Suíça,produtividade,Crescimento da produtividade,1.3504,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 CHE,Suíça,pefa,Qualidade das estatísticas oficiais (Banco Mundial),88.7125,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 CHE,Suíça,vacinacao,Crianças vacinadas contra o sarampo,96.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -48,7 +48,7 @@ CHE,Suíça,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024
 CHE,Suíça,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),95.5446,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 CHE,Suíça,wgi_pv,Estabilidade política,84.466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 CHE,Suíça,wgi_rq,Qualidade das regras para empresas,98.5294,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-CHE,Suíça,wgi_cc,Controlo da corrupção,99.0291,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+CHE,Suíça,wgi_cc,Controle da corrupção,99.0291,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 CHE,Suíça,estado_direito,Estado de direito,98.0583,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 CHE,Suíça,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.9705,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 CHE,Suíça,participacao_feminina,Mulheres no mercado de trabalho,87.1739,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -57,14 +57,14 @@ CHE,Suíça,divida_familias,Dívida das famílias,125.4348,2024,medido,FMI Globa
 CHE,Suíça,protecao_social,Pessoas com alguma proteção social,100.0,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 CHE,Suíça,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.895,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 CHE,Suíça,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.18,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-CHE,Suíça,esperanca_vida,Esperança de vida,84.4073,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+CHE,Suíça,esperanca_vida,Expectativa de vida,84.4073,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 CHE,Suíça,homicidios,Homicídios,0.5975,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 CHE,Suíça,refugiados,Refugiados que fugiram do país,0.0001,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 CHE,Suíça,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),94.375,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 CHE,Suíça,anos_escolaridade,Anos de escola esperados para uma criança,16.5095,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 CHE,Suíça,spar,"Preparação para epidemias (OMS, 0 a 100)",90.0,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-CHE,Suíça,cpi,Perceção da corrupção (TI; 100 = muito limpo),81.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-CHE,Suíça,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+CHE,Suíça,cpi,Percepção da corrupção (TI; 100 = muito limpo),81.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+CHE,Suíça,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 CHE,Suíça,dep_cereais,Cereais importados,79.5984,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 CHE,Suíça,democracia,"Democracia (V-Dem, 0 a 100)",84.3,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 CHE,Suíça,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",96.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -76,7 +76,7 @@ CHE,Suíça,tfr,Filhos por mulher,1.29,2024,projeção,Banco Mundial WDI (SP.DYN
 CHE,Suíça,dependencia_idosos,População com 65 ou mais anos,20.4321,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 CHE,Suíça,saldo_migratorio,Saldo migratório,0.4097,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 CHE,Suíça,populacao,População (milhões de habitantes),9.0924,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-CHE,Suíça,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1043.5299,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+CHE,Suíça,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),1043.5299,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 CHE,Suíça,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),9.4507,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 CHE,Suíça,despesa_saude,Despesa total em saúde (% do PIB),11.691,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 CHE,Suíça,despesa_educacao,Despesa pública em educação (% do PIB),4.8643,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -94,7 +94,7 @@ CHE,Suíça,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, miné
 CHE,Suíça,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),29.6239,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 CHE,Suíça,bolsa,Valor das empresas cotadas em bolsa (% do PIB),240.9426,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
 CHE,Suíça,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),98.4123,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-CHE,Suíça,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),26.3,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+CHE,Suíça,rendimento_top10,Parte da renda dos 10% mais ricos (%),26.3,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 CHE,Suíça,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",8.3202,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 CHE,Suíça,stress_hidrico,Água doce retirada face à disponível (%),6.4989,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 CHE,Suíça,exportacoes,Exportações de bens e serviços (% do PIB),78.0527,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -109,6 +109,6 @@ CHE,Suíça,capital_humano,"Capital humano: produtividade que uma criança nasci
 CHE,Suíça,spi,Qualidade das estatísticas oficiais (pontos em 100),88.7125,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 CHE,Suíça,renovaveis,Energia renovável (% do consumo final),27.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 CHE,Suíça,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",4.0708,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-CHE,Suíça,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),71.172,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+CHE,Suíça,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),71.172,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 CHE,Suíça,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),2.6,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 CHE,Suíça,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.1,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

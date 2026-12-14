@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 COD,Congo (Rep. Dem.),crescimento_pib,Crescimento da economia,5.7,2025,medido,FMI WEO (NGDP_RPCH),
-COD,Congo (Rep. Dem.),pib_pc_ppp,Rendimento médio por pessoa,1919.8225,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+COD,Congo (Rep. Dem.),pib_pc_ppp,Renda média por pessoa,1919.8225,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 COD,Congo (Rep. Dem.),fbkf,Investimento,28.7903,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 COD,Congo (Rep. Dem.),producao_industrial,Crescimento da indústria,7.1746,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 COD,Congo (Rep. Dem.),emprego_agricultura,Emprego na agricultura,58.5245,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -28,7 +28,7 @@ COD,Congo (Rep. Dem.),desemprego,Desemprego,4.434,2025,medido,Banco Mundial WDI 
 COD,Congo (Rep. Dem.),informalidade,Emprego precário (por conta própria ou familiar),81.5143,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 COD,Congo (Rep. Dem.),neet,Jovens sem estudar nem trabalhar,31.372,2020,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 COD,Congo (Rep. Dem.),informalidade_oit,Emprego informal (sem contrato nem proteção social),81.5143,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-COD,Congo (Rep. Dem.),gini,Desigualdade de rendimentos,0.447,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+COD,Congo (Rep. Dem.),gini,Desigualdade de renda,0.447,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 COD,Congo (Rep. Dem.),pobreza_monetaria,Pobreza extrema,85.3,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
 COD,Congo (Rep. Dem.),mortalidade_infantil,Mortalidade infantil,56.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 COD,Congo (Rep. Dem.),oop_saude,Saúde paga do próprio bolso,38.0035,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -41,8 +41,8 @@ COD,Congo (Rep. Dem.),wgi_ge,Eficácia do governo,2.9412,2025,calculado pelo mé
 COD,Congo (Rep. Dem.),agua,Acesso a água potável,35.6814,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 COD,Congo (Rep. Dem.),saneamento,Acesso a saneamento,16.3033,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 COD,Congo (Rep. Dem.),eletricidade,Acesso a eletricidade,22.5,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-COD,Congo (Rep. Dem.),movel,Telemóveis,58.5322,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-COD,Congo (Rep. Dem.),internet,Utilizadores de internet,19.6735,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+COD,Congo (Rep. Dem.),movel,Celulares,58.5322,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+COD,Congo (Rep. Dem.),internet,Usuários de internet,19.6735,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 COD,Congo (Rep. Dem.),produtividade,Crescimento da produtividade,2.4514,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 COD,Congo (Rep. Dem.),pefa,Qualidade das estatísticas oficiais (Banco Mundial),46.2812,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 COD,Congo (Rep. Dem.),vacinacao,Crianças vacinadas contra o sarampo,55.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -52,7 +52,7 @@ COD,Congo (Rep. Dem.),cozinha_limpa,Casas que cozinham com gás ou eletricidade,
 COD,Congo (Rep. Dem.),wgi_va,Voz dos cidadãos e eleições (Banco Mundial),19.802,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 COD,Congo (Rep. Dem.),wgi_pv,Estabilidade política,1.9417,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 COD,Congo (Rep. Dem.),wgi_rq,Qualidade das regras para empresas,7.8431,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-COD,Congo (Rep. Dem.),wgi_cc,Controlo da corrupção,5.3398,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+COD,Congo (Rep. Dem.),wgi_cc,Controle da corrupção,5.3398,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 COD,Congo (Rep. Dem.),estado_direito,Estado de direito,4.8544,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 COD,Congo (Rep. Dem.),combustiveis_exportacoes,Peso do petróleo e gás nas exportações,1.8044,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 COD,Congo (Rep. Dem.),participacao_feminina,Mulheres no mercado de trabalho,92.5231,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -61,13 +61,13 @@ COD,Congo (Rep. Dem.),divida_curto_prazo,Dívida externa a pagar num ano,11.2472
 COD,Congo (Rep. Dem.),protecao_social,Pessoas com alguma proteção social,5.2,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 COD,Congo (Rep. Dem.),idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.348,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 COD,Congo (Rep. Dem.),ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.16,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-COD,Congo (Rep. Dem.),esperanca_vida,Esperança de vida,62.074,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+COD,Congo (Rep. Dem.),esperanca_vida,Expectativa de vida,62.074,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 COD,Congo (Rep. Dem.),refugiados,Refugiados que fugiram do país,1.0427,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 COD,Congo (Rep. Dem.),mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),78.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 COD,Congo (Rep. Dem.),anos_escolaridade,Anos de escola esperados para uma criança,11.0271,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 COD,Congo (Rep. Dem.),spar,"Preparação para epidemias (OMS, 0 a 100)",38.6154,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-COD,Congo (Rep. Dem.),cpi,Perceção da corrupção (TI; 100 = muito limpo),20.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-COD,Congo (Rep. Dem.),subnutricao,Pessoas subnutridas,39.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+COD,Congo (Rep. Dem.),cpi,Percepção da corrupção (TI; 100 = muito limpo),20.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+COD,Congo (Rep. Dem.),subnutricao,Pessoas subnutridas,39.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 COD,Congo (Rep. Dem.),dep_cereais,Cereais importados,26.9007,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 COD,Congo (Rep. Dem.),democracia,"Democracia (V-Dem, 0 a 100)",11.5,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 COD,Congo (Rep. Dem.),direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",18.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -79,7 +79,7 @@ COD,Congo (Rep. Dem.),tfr,Filhos por mulher,5.981,2024,projeção,Banco Mundial 
 COD,Congo (Rep. Dem.),dependencia_idosos,População com 65 ou mais anos,3.0839,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 COD,Congo (Rep. Dem.),saldo_migratorio,Saldo migratório,-0.0242,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 COD,Congo (Rep. Dem.),populacao,População (milhões de habitantes),112.8325,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-COD,Congo (Rep. Dem.),pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),91.0305,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+COD,Congo (Rep. Dem.),pib_usd,Tamanho da economia (PIB) (bilhões de dólares),91.0305,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 COD,Congo (Rep. Dem.),carga_fiscal,Impostos cobrados pelo Estado (% do PIB),10.6623,2022,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 COD,Congo (Rep. Dem.),despesa_saude,Despesa total em saúde (% do PIB),3.685,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 COD,Congo (Rep. Dem.),despesa_educacao,Despesa pública em educação (% do PIB),2.8447,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -94,12 +94,12 @@ COD,Congo (Rep. Dem.),spread_juros,Diferença entre juros de empréstimos e de d
 COD,Congo (Rep. Dem.),massa_monetaria,Massa monetária (M2) (% do PIB),17.6438,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 COD,Congo (Rep. Dem.),poupanca,Poupança nacional (% do PIB),28.6915,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
 COD,Congo (Rep. Dem.),rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",38.8273,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-COD,Congo (Rep. Dem.),ajuda_externa,Ajuda externa recebida (% do rendimento nacional),6.4168,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+COD,Congo (Rep. Dem.),ajuda_externa,Ajuda externa recebida (% da renda nacional),6.4168,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 COD,Congo (Rep. Dem.),alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.1996,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 COD,Congo (Rep. Dem.),conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),39.214,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 COD,Congo (Rep. Dem.),pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),96.6015,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
 COD,Congo (Rep. Dem.),desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),44.7,2023,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-COD,Congo (Rep. Dem.),rendimento_top10,Parte do rendimento dos 10% mais ricos (%),35.7,2020,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+COD,Congo (Rep. Dem.),rendimento_top10,Parte da renda dos 10% mais ricos (%),35.7,2020,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 COD,Congo (Rep. Dem.),poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",35.8125,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 COD,Congo (Rep. Dem.),stress_hidrico,Água doce retirada face à disponível (%),0.2269,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 COD,Congo (Rep. Dem.),exportacoes,Exportações de bens e serviços (% do PIB),43.4175,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -113,6 +113,6 @@ COD,Congo (Rep. Dem.),capital_humano,"Capital humano: produtividade que uma cria
 COD,Congo (Rep. Dem.),spi,Qualidade das estatísticas oficiais (pontos em 100),46.2812,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 COD,Congo (Rep. Dem.),renovaveis,Energia renovável (% do consumo final),96.3,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 COD,Congo (Rep. Dem.),materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",78.0111,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-COD,Congo (Rep. Dem.),parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),37.744,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+COD,Congo (Rep. Dem.),parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),37.744,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 COD,Congo (Rep. Dem.),inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),81.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 COD,Congo (Rep. Dem.),inflacao_dezembro,Inflação de dezembro a dezembro (%),2.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

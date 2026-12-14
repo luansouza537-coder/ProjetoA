@@ -1,119 +1,119 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-SLV,Salvador,crescimento_pib,Crescimento da economia,3.9,2025,medido,FMI WEO (NGDP_RPCH),
-SLV,Salvador,pib_pc_ppp,Rendimento médio por pessoa,14101.1775,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-SLV,Salvador,fbkf,Investimento,27.1796,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-SLV,Salvador,producao_industrial,Crescimento da indústria,8.3483,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-SLV,Salvador,emprego_agricultura,Emprego na agricultura,13.8526,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-SLV,Salvador,va_manufatura,Peso da indústria transformadora,12.6737,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-SLV,Salvador,inflacao_ipc,Inflação,0.3,2025,medido,FMI WEO (PCPIPCH),
-SLV,Salvador,credito_privado,Crédito a famílias e empresas,64.3701,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-SLV,Salvador,npl,Crédito malparado,1.7098,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-SLV,Salvador,credit_gap,Crédito acima do ritmo habitual,-0.0949,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-SLV,Salvador,capital_bancario,capital_bancario,8.3811,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
-SLV,Salvador,saldo_fiscal,Saldo do orçamento antes de juros,1.9223,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-SLV,Salvador,receita,Receita do Estado,27.8303,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-SLV,Salvador,juros_receita,Juros da dívida pública,17.1876,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-SLV,Salvador,divida_publica,Dívida pública,87.6,2025,medido,FMI WEO (GGXWDG_NGDP),
-SLV,Salvador,balanca_comercial,Exportações menos importações,-24.0649,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-SLV,Salvador,conta_corrente,Saldo com o exterior,-3.5,2025,medido,FMI WEO (BCA_NGDPD),
-SLV,Salvador,reservas_meses,Reservas em moeda estrangeira,2.4478,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-SLV,Salvador,divida_externa,Dívida externa,81.6284,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
-SLV,Salvador,servico_divida,Pagamento da dívida externa,79.2235,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),"Aviso: inclui recompras antecipadas de obrigações (gestão de passivos), não só pagamentos devidos"
-SLV,Salvador,ied_liquido,Investimento estrangeiro líquido,1.2135,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-SLV,Salvador,remessas,Dinheiro enviado por emigrantes,27.5113,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-SLV,Salvador,dep_energia,Energia importada,62.1377,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
-SLV,Salvador,desemprego,Desemprego,3.303,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-SLV,Salvador,informalidade,Emprego precário (por conta própria ou familiar),30.8231,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-SLV,Salvador,neet,Jovens sem estudar nem trabalhar,19.093,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
-SLV,Salvador,informalidade_oit,Emprego informal (sem contrato nem proteção social),63.626,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-SLV,Salvador,gini,Desigualdade de rendimentos,0.398,2023,medido,Banco Mundial WDI (SI.POV.GINI),
-SLV,Salvador,pobreza_monetaria,Pobreza extrema,4.6,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
-SLV,Salvador,mortalidade_infantil,Mortalidade infantil,8.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-SLV,Salvador,oop_saude,Saúde paga do próprio bolso,32.4944,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-SLV,Salvador,matricula_superior,Acesso ao ensino superior,32.8347,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
-SLV,Salvador,lays,Anos de escola com aprendizagem efetiva,7.6373,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-SLV,Salvador,suicidio,Taxa de suicídio,7.63,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-SLV,Salvador,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",7.8609,2014,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
-SLV,Salvador,casamento_infantil,Casamento antes dos 18 anos,19.7,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
-SLV,Salvador,wgi_ge,Eficácia do governo,38.2353,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-SLV,Salvador,agua,Acesso a água potável,91.62,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-SLV,Salvador,saneamento,Acesso a saneamento,88.0411,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-SLV,Salvador,eletricidade,Acesso a eletricidade,98.7,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-SLV,Salvador,movel,Telemóveis,176.5174,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-SLV,Salvador,internet,Utilizadores de internet,66.4777,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-SLV,Salvador,produtividade,Crescimento da produtividade,2.614,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-SLV,Salvador,pefa,Qualidade das estatísticas oficiais (Banco Mundial),73.74,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-SLV,Salvador,vacinacao,Crianças vacinadas contra o sarampo,96.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-SLV,Salvador,medicos,Médicos,1.616,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-SLV,Salvador,conclusao_primario,Crianças que acabam o ensino primário,82.6282,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-SLV,Salvador,cozinha_limpa,Casas que cozinham com gás ou eletricidade,95.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-SLV,Salvador,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),32.1782,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-SLV,Salvador,wgi_pv,Estabilidade política,48.0583,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-SLV,Salvador,wgi_rq,Qualidade das regras para empresas,48.0392,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-SLV,Salvador,wgi_cc,Controlo da corrupção,33.9806,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-SLV,Salvador,estado_direito,Estado de direito,28.1553,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-SLV,Salvador,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,4.7626,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-SLV,Salvador,participacao_feminina,Mulheres no mercado de trabalho,63.4846,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-SLV,Salvador,emp,Pressão sobre a moeda,-0.2268,2021,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
-SLV,Salvador,divida_familias,Dívida das famílias,28.0337,2024,medido,FMI Global Debt Database (HH_LS),
-SLV,Salvador,divida_curto_prazo,Dívida externa a pagar num ano,71.506,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-SLV,Salvador,protecao_social,Pessoas com alguma proteção social,18.8,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-SLV,Salvador,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.55,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-SLV,Salvador,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),6.24,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-SLV,Salvador,esperanca_vida,Esperança de vida,72.302,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-SLV,Salvador,homicidios,Homicídios,7.8977,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-SLV,Salvador,refugiados,Refugiados que fugiram do país,1.0711,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-SLV,Salvador,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),88.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-SLV,Salvador,anos_escolaridade,Anos de escola esperados para uma criança,10.9814,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-SLV,Salvador,spar,"Preparação para epidemias (OMS, 0 a 100)",89.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-SLV,Salvador,cpi,Perceção da corrupção (TI; 100 = muito limpo),30.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-SLV,Salvador,subnutricao,Pessoas subnutridas,5.3,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-SLV,Salvador,dep_cereais,Cereais importados,67.9671,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-SLV,Salvador,democracia,"Democracia (V-Dem, 0 a 100)",9.0,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
-SLV,Salvador,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",42.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-SLV,Salvador,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",35.6,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
-SLV,Salvador,rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.49,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-SLV,Salvador,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",58.7,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
-SLV,Salvador,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
-SLV,Salvador,tfr,Filhos por mulher,1.768,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-SLV,Salvador,dependencia_idosos,População com 65 ou mais anos,8.3091,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-SLV,Salvador,saldo_migratorio,Saldo migratório,-0.376,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-SLV,Salvador,populacao,População (milhões de habitantes),6.3655,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-SLV,Salvador,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),36.7081,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-SLV,Salvador,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),21.796,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
-SLV,Salvador,despesa_saude,Despesa total em saúde (% do PIB),9.2874,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-SLV,Salvador,despesa_educacao,Despesa pública em educação (% do PIB),3.3167,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-SLV,Salvador,despesa_militar,Despesa militar (% do PIB),1.3393,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-SLV,Salvador,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.1015,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
-SLV,Salvador,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),7.809,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-SLV,Salvador,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),12.4641,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-SLV,Salvador,mulheres_parlamento,Mulheres no parlamento (% dos lugares),31.6667,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-SLV,Salvador,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.5057,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-SLV,Salvador,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),55.8526,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
-SLV,Salvador,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),14.3345,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
-SLV,Salvador,massa_monetaria,Massa monetária (M2) (% do PIB),64.2207,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
-SLV,Salvador,poupanca,Poupança nacional (% do PIB),22.7905,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-SLV,Salvador,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.5353,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-SLV,Salvador,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),1.5872,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
-SLV,Salvador,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),5.6052,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-SLV,Salvador,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),43.4037,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-SLV,Salvador,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),69.0736,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-SLV,Salvador,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),10.0,2021,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-SLV,Salvador,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),29.7,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
-SLV,Salvador,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",29.5862,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-SLV,Salvador,stress_hidrico,Água doce retirada face à disponível (%),12.0931,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
-SLV,Salvador,exportacoes,Exportações de bens e serviços (% do PIB),32.0466,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-SLV,Salvador,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.0805,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-SLV,Salvador,populacao_urbana,População a viver em cidades (%),75.5237,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-SLV,Salvador,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.21,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-SLV,Salvador,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1081.453,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
-SLV,Salvador,salario_minimo,Salário mínimo nacional (dólares PPP por mês),760.005,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-SLV,Salvador,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),27262.23,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-SLV,Salvador,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",435.9228,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-SLV,Salvador,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.5462,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-SLV,Salvador,spi,Qualidade das estatísticas oficiais (pontos em 100),73.74,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-SLV,Salvador,renovaveis,Energia renovável (% do consumo final),21.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-SLV,Salvador,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",25.8126,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-SLV,Salvador,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),50.748,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
-SLV,Salvador,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),41.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
-SLV,Salvador,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.9,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+SLV,El Salvador,crescimento_pib,Crescimento da economia,3.9,2025,medido,FMI WEO (NGDP_RPCH),
+SLV,El Salvador,pib_pc_ppp,Renda média por pessoa,14101.1775,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+SLV,El Salvador,fbkf,Investimento,27.1796,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+SLV,El Salvador,producao_industrial,Crescimento da indústria,8.3483,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+SLV,El Salvador,emprego_agricultura,Emprego na agricultura,13.8526,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+SLV,El Salvador,va_manufatura,Peso da indústria transformadora,12.6737,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+SLV,El Salvador,inflacao_ipc,Inflação,0.3,2025,medido,FMI WEO (PCPIPCH),
+SLV,El Salvador,credito_privado,Crédito a famílias e empresas,64.3701,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+SLV,El Salvador,npl,Crédito malparado,1.7098,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+SLV,El Salvador,credit_gap,Crédito acima do ritmo habitual,-0.0949,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+SLV,El Salvador,capital_bancario,capital_bancario,8.3811,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+SLV,El Salvador,saldo_fiscal,Saldo do orçamento antes de juros,1.9223,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+SLV,El Salvador,receita,Receita do Estado,27.8303,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+SLV,El Salvador,juros_receita,Juros da dívida pública,17.1876,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+SLV,El Salvador,divida_publica,Dívida pública,87.6,2025,medido,FMI WEO (GGXWDG_NGDP),
+SLV,El Salvador,balanca_comercial,Exportações menos importações,-24.0649,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+SLV,El Salvador,conta_corrente,Saldo com o exterior,-3.5,2025,medido,FMI WEO (BCA_NGDPD),
+SLV,El Salvador,reservas_meses,Reservas em moeda estrangeira,2.4478,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+SLV,El Salvador,divida_externa,Dívida externa,81.6284,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+SLV,El Salvador,servico_divida,Pagamento da dívida externa,79.2235,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),"Aviso: inclui recompras antecipadas de obrigações (gestão de passivos), não só pagamentos devidos"
+SLV,El Salvador,ied_liquido,Investimento estrangeiro líquido,1.2135,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+SLV,El Salvador,remessas,Dinheiro enviado por emigrantes,27.5113,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+SLV,El Salvador,dep_energia,Energia importada,62.1377,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+SLV,El Salvador,desemprego,Desemprego,3.303,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+SLV,El Salvador,informalidade,Emprego precário (por conta própria ou familiar),30.8231,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+SLV,El Salvador,neet,Jovens sem estudar nem trabalhar,19.093,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+SLV,El Salvador,informalidade_oit,Emprego informal (sem contrato nem proteção social),63.626,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
+SLV,El Salvador,gini,Desigualdade de renda,0.398,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+SLV,El Salvador,pobreza_monetaria,Pobreza extrema,4.6,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+SLV,El Salvador,mortalidade_infantil,Mortalidade infantil,8.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+SLV,El Salvador,oop_saude,Saúde paga do próprio bolso,32.4944,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+SLV,El Salvador,matricula_superior,Acesso ao ensino superior,32.8347,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+SLV,El Salvador,lays,Anos de escola com aprendizagem efetiva,7.6373,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+SLV,El Salvador,suicidio,Taxa de suicídio,7.63,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+SLV,El Salvador,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",7.8609,2014,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
+SLV,El Salvador,casamento_infantil,Casamento antes dos 18 anos,19.7,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+SLV,El Salvador,wgi_ge,Eficácia do governo,38.2353,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+SLV,El Salvador,agua,Acesso a água potável,91.62,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+SLV,El Salvador,saneamento,Acesso a saneamento,88.0411,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+SLV,El Salvador,eletricidade,Acesso a eletricidade,98.7,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+SLV,El Salvador,movel,Celulares,176.5174,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+SLV,El Salvador,internet,Usuários de internet,66.4777,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+SLV,El Salvador,produtividade,Crescimento da produtividade,2.614,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+SLV,El Salvador,pefa,Qualidade das estatísticas oficiais (Banco Mundial),73.74,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+SLV,El Salvador,vacinacao,Crianças vacinadas contra o sarampo,96.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+SLV,El Salvador,medicos,Médicos,1.616,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+SLV,El Salvador,conclusao_primario,Crianças que acabam o ensino primário,82.6282,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+SLV,El Salvador,cozinha_limpa,Casas que cozinham com gás ou eletricidade,95.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+SLV,El Salvador,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),32.1782,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+SLV,El Salvador,wgi_pv,Estabilidade política,48.0583,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+SLV,El Salvador,wgi_rq,Qualidade das regras para empresas,48.0392,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+SLV,El Salvador,wgi_cc,Controle da corrupção,33.9806,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+SLV,El Salvador,estado_direito,Estado de direito,28.1553,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+SLV,El Salvador,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,4.7626,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+SLV,El Salvador,participacao_feminina,Mulheres no mercado de trabalho,63.4846,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+SLV,El Salvador,emp,Pressão sobre a moeda,-0.2268,2021,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+SLV,El Salvador,divida_familias,Dívida das famílias,28.0337,2024,medido,FMI Global Debt Database (HH_LS),
+SLV,El Salvador,divida_curto_prazo,Dívida externa a pagar num ano,71.506,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+SLV,El Salvador,protecao_social,Pessoas com alguma proteção social,18.8,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+SLV,El Salvador,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.55,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+SLV,El Salvador,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),6.24,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+SLV,El Salvador,esperanca_vida,Expectativa de vida,72.302,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+SLV,El Salvador,homicidios,Homicídios,7.8977,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+SLV,El Salvador,refugiados,Refugiados que fugiram do país,1.0711,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+SLV,El Salvador,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),88.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+SLV,El Salvador,anos_escolaridade,Anos de escola esperados para uma criança,10.9814,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+SLV,El Salvador,spar,"Preparação para epidemias (OMS, 0 a 100)",89.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+SLV,El Salvador,cpi,Percepção da corrupção (TI; 100 = muito limpo),30.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+SLV,El Salvador,subnutricao,Pessoas subnutridas,5.3,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+SLV,El Salvador,dep_cereais,Cereais importados,67.9671,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+SLV,El Salvador,democracia,"Democracia (V-Dem, 0 a 100)",9.0,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+SLV,El Salvador,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",42.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+SLV,El Salvador,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",35.6,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+SLV,El Salvador,rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.49,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+SLV,El Salvador,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",58.7,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+SLV,El Salvador,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+SLV,El Salvador,tfr,Filhos por mulher,1.768,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+SLV,El Salvador,dependencia_idosos,População com 65 ou mais anos,8.3091,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+SLV,El Salvador,saldo_migratorio,Saldo migratório,-0.376,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+SLV,El Salvador,populacao,População (milhões de habitantes),6.3655,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+SLV,El Salvador,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),36.7081,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+SLV,El Salvador,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),21.796,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+SLV,El Salvador,despesa_saude,Despesa total em saúde (% do PIB),9.2874,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+SLV,El Salvador,despesa_educacao,Despesa pública em educação (% do PIB),3.3167,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+SLV,El Salvador,despesa_militar,Despesa militar (% do PIB),1.3393,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+SLV,El Salvador,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.1015,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+SLV,El Salvador,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),7.809,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+SLV,El Salvador,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),12.4641,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+SLV,El Salvador,mulheres_parlamento,Mulheres no parlamento (% dos lugares),31.6667,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+SLV,El Salvador,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.5057,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+SLV,El Salvador,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),55.8526,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+SLV,El Salvador,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),14.3345,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+SLV,El Salvador,massa_monetaria,Massa monetária (M2) (% do PIB),64.2207,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+SLV,El Salvador,poupanca,Poupança nacional (% do PIB),22.7905,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+SLV,El Salvador,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.5353,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+SLV,El Salvador,ajuda_externa,Ajuda externa recebida (% da renda nacional),1.5872,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+SLV,El Salvador,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),5.6052,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+SLV,El Salvador,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),43.4037,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+SLV,El Salvador,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),69.0736,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+SLV,El Salvador,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),10.0,2021,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+SLV,El Salvador,rendimento_top10,Parte da renda dos 10% mais ricos (%),29.7,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+SLV,El Salvador,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",29.5862,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+SLV,El Salvador,stress_hidrico,Água doce retirada face à disponível (%),12.0931,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+SLV,El Salvador,exportacoes,Exportações de bens e serviços (% do PIB),32.0466,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+SLV,El Salvador,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.0805,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+SLV,El Salvador,populacao_urbana,População a viver em cidades (%),75.5237,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+SLV,El Salvador,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.21,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+SLV,El Salvador,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1081.453,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+SLV,El Salvador,salario_minimo,Salário mínimo nacional (dólares PPP por mês),760.005,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+SLV,El Salvador,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),27262.23,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+SLV,El Salvador,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",435.9228,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+SLV,El Salvador,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.5462,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+SLV,El Salvador,spi,Qualidade das estatísticas oficiais (pontos em 100),73.74,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+SLV,El Salvador,renovaveis,Energia renovável (% do consumo final),21.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+SLV,El Salvador,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",25.8126,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+SLV,El Salvador,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),50.748,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+SLV,El Salvador,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),41.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+SLV,El Salvador,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.9,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

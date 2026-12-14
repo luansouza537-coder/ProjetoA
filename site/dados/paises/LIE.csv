@@ -1,51 +1,51 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-LIE,Listenstaine,crescimento_pib,Crescimento da economia,0.0,2025,medido,FMI WEO (NGDP_RPCH),
-LIE,Listenstaine,va_manufatura,Peso da indústria transformadora,34.1726,2023,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-LIE,Listenstaine,inflacao_ipc,Inflação,0.2,2025,medido,FMI WEO (PCPIPCH),
-LIE,Listenstaine,npl,Crédito malparado,0.4273,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-LIE,Listenstaine,capital_bancario,capital_bancario,7.3285,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
-LIE,Listenstaine,divida_publica,Dívida pública,0.5,2025,medido,FMI WEO (GGXWDG_NGDP),
-LIE,Listenstaine,conta_corrente,Saldo com o exterior,16.2,2025,medido,FMI WEO (BCA_NGDPD),
-LIE,Listenstaine,oop_saude,Saúde paga do próprio bolso,19.7172,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-LIE,Listenstaine,matricula_superior,Acesso ao ensino superior,46.019,2021,medido,Banco Mundial WDI (SE.TER.ENRR),
-LIE,Listenstaine,wgi_ge,Eficácia do governo,93.6275,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-LIE,Listenstaine,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-LIE,Listenstaine,saneamento,Acesso a saneamento,99.95,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-LIE,Listenstaine,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-LIE,Listenstaine,movel,Telemóveis,128.9014,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-LIE,Listenstaine,internet,Utilizadores de internet,98.2642,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-LIE,Listenstaine,conclusao_primario,Crianças que acabam o ensino primário,88.9412,2021,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-LIE,Listenstaine,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),91.5842,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-LIE,Listenstaine,wgi_pv,Estabilidade política,99.5146,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-LIE,Listenstaine,wgi_rq,Qualidade das regras para empresas,94.1176,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-LIE,Listenstaine,wgi_cc,Controlo da corrupção,94.6602,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-LIE,Listenstaine,estado_direito,Estado de direito,97.5728,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-LIE,Listenstaine,protecao_social,Pessoas com alguma proteção social,92.0,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-LIE,Listenstaine,esperanca_vida,Esperança de vida,84.2,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-LIE,Listenstaine,homicidios,Homicídios,5.1224,2021,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-LIE,Listenstaine,refugiados,Refugiados que fugiram do país,0.0127,2022,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-LIE,Listenstaine,anos_escolaridade,Anos de escola esperados para uma criança,15.6171,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-LIE,Listenstaine,spar,"Preparação para epidemias (OMS, 0 a 100)",79.4615,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-LIE,Listenstaine,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",90.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-LIE,Listenstaine,rsf,Liberdade de imprensa (RSF; 0 = mais livre),19.49,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-LIE,Listenstaine,tfr,Filhos por mulher,1.37,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-LIE,Listenstaine,dependencia_idosos,População com 65 ou mais anos,21.3753,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-LIE,Listenstaine,saldo_migratorio,Saldo migratório,0.4729,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-LIE,Listenstaine,democracia,"Democracia (V-Dem, 0 a 100)",64.2,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-LIE,Listenstaine,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",81.0,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-LIE,Listenstaine,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",85.6,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-LIE,Listenstaine,gini,Desigualdade de rendimentos,0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-LIE,Listenstaine,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-LIE,Listenstaine,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-LIE,Listenstaine,informalidade_oit,Emprego informal (sem contrato nem proteção social),2.217,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-LIE,Listenstaine,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-LIE,Listenstaine,populacao,População (milhões de habitantes),0.041,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-LIE,Listenstaine,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),8.9058,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-LIE,Listenstaine,despesa_saude,Despesa total em saúde (% do PIB),5.7146,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-LIE,Listenstaine,investigacao,Investimento em investigação e desenvolvimento (% do PIB),6.0098,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
-LIE,Listenstaine,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),50.005,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-LIE,Listenstaine,mulheres_parlamento,Mulheres no parlamento (% dos lugares),32.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-LIE,Listenstaine,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0015,2020,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-LIE,Listenstaine,populacao_urbana,População a viver em cidades (%),14.6299,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-LIE,Listenstaine,renovaveis,Energia renovável (% do consumo final),56.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-LIE,Listenstaine,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.1,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+LIE,Liechtenstein,crescimento_pib,Crescimento da economia,0.0,2025,medido,FMI WEO (NGDP_RPCH),
+LIE,Liechtenstein,va_manufatura,Peso da indústria transformadora,34.1726,2023,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+LIE,Liechtenstein,inflacao_ipc,Inflação,0.2,2025,medido,FMI WEO (PCPIPCH),
+LIE,Liechtenstein,npl,Crédito malparado,0.4273,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+LIE,Liechtenstein,capital_bancario,capital_bancario,7.3285,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+LIE,Liechtenstein,divida_publica,Dívida pública,0.5,2025,medido,FMI WEO (GGXWDG_NGDP),
+LIE,Liechtenstein,conta_corrente,Saldo com o exterior,16.2,2025,medido,FMI WEO (BCA_NGDPD),
+LIE,Liechtenstein,oop_saude,Saúde paga do próprio bolso,19.7172,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+LIE,Liechtenstein,matricula_superior,Acesso ao ensino superior,46.019,2021,medido,Banco Mundial WDI (SE.TER.ENRR),
+LIE,Liechtenstein,wgi_ge,Eficácia do governo,93.6275,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+LIE,Liechtenstein,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+LIE,Liechtenstein,saneamento,Acesso a saneamento,99.95,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+LIE,Liechtenstein,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+LIE,Liechtenstein,movel,Celulares,128.9014,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+LIE,Liechtenstein,internet,Usuários de internet,98.2642,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+LIE,Liechtenstein,conclusao_primario,Crianças que acabam o ensino primário,88.9412,2021,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+LIE,Liechtenstein,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),91.5842,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+LIE,Liechtenstein,wgi_pv,Estabilidade política,99.5146,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+LIE,Liechtenstein,wgi_rq,Qualidade das regras para empresas,94.1176,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+LIE,Liechtenstein,wgi_cc,Controle da corrupção,94.6602,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+LIE,Liechtenstein,estado_direito,Estado de direito,97.5728,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+LIE,Liechtenstein,protecao_social,Pessoas com alguma proteção social,92.0,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+LIE,Liechtenstein,esperanca_vida,Expectativa de vida,84.2,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+LIE,Liechtenstein,homicidios,Homicídios,5.1224,2021,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+LIE,Liechtenstein,refugiados,Refugiados que fugiram do país,0.0127,2022,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+LIE,Liechtenstein,anos_escolaridade,Anos de escola esperados para uma criança,15.6171,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+LIE,Liechtenstein,spar,"Preparação para epidemias (OMS, 0 a 100)",79.4615,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+LIE,Liechtenstein,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",90.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+LIE,Liechtenstein,rsf,Liberdade de imprensa (RSF; 0 = mais livre),19.49,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+LIE,Liechtenstein,tfr,Filhos por mulher,1.37,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+LIE,Liechtenstein,dependencia_idosos,População com 65 ou mais anos,21.3753,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+LIE,Liechtenstein,saldo_migratorio,Saldo migratório,0.4729,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+LIE,Liechtenstein,democracia,"Democracia (V-Dem, 0 a 100)",64.2,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+LIE,Liechtenstein,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",81.0,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+LIE,Liechtenstein,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",85.6,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+LIE,Liechtenstein,gini,Desigualdade de renda,0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+LIE,Liechtenstein,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+LIE,Liechtenstein,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+LIE,Liechtenstein,informalidade_oit,Emprego informal (sem contrato nem proteção social),2.217,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+LIE,Liechtenstein,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+LIE,Liechtenstein,populacao,População (milhões de habitantes),0.041,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+LIE,Liechtenstein,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),8.9058,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+LIE,Liechtenstein,despesa_saude,Despesa total em saúde (% do PIB),5.7146,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+LIE,Liechtenstein,investigacao,Investimento em investigação e desenvolvimento (% do PIB),6.0098,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+LIE,Liechtenstein,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),50.005,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+LIE,Liechtenstein,mulheres_parlamento,Mulheres no parlamento (% dos lugares),32.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+LIE,Liechtenstein,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0015,2020,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+LIE,Liechtenstein,populacao_urbana,População a viver em cidades (%),14.6299,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+LIE,Liechtenstein,renovaveis,Energia renovável (% do consumo final),56.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+LIE,Liechtenstein,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.1,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

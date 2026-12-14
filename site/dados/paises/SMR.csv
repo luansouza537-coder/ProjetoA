@@ -1,76 +1,76 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-SMR,São Marinho,crescimento_pib,Crescimento da economia,1.5,2025,medido,FMI WEO (NGDP_RPCH),
-SMR,São Marinho,pib_pc_ppp,Rendimento médio por pessoa,78810.3378,2023,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-SMR,São Marinho,fbkf,Investimento,16.8829,2023,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-SMR,São Marinho,producao_industrial,Crescimento da indústria,-4.4849,2023,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-SMR,São Marinho,va_manufatura,Peso da indústria transformadora,31.7668,2023,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-SMR,São Marinho,inflacao_ipc,Inflação,2.2,2025,medido,FMI WEO (PCPIPCH),
-SMR,São Marinho,juros_reais,"Juros, descontada a inflação",-1.6029,2023,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
-SMR,São Marinho,npl,Crédito malparado,14.7963,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-SMR,São Marinho,capital_bancario,capital_bancario,6.5137,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
-SMR,São Marinho,saldo_fiscal,Saldo do orçamento antes de juros,2.6682,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-SMR,São Marinho,receita,Receita do Estado,21.6221,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-SMR,São Marinho,juros_receita,Juros da dívida pública,9.6963,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-SMR,São Marinho,divida_publica,Dívida pública,59.8,2025,medido,FMI WEO (GGXWDG_NGDP),
-SMR,São Marinho,balanca_comercial,Exportações menos importações,31.0022,2023,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-SMR,São Marinho,conta_corrente,Saldo com o exterior,17.1,2025,medido,FMI WEO (BCA_NGDPD),
-SMR,São Marinho,reservas_meses,Reservas em moeda estrangeira,2.5848,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-SMR,São Marinho,ied_liquido,Investimento estrangeiro líquido,-2.6541,2023,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-SMR,São Marinho,remessas,Dinheiro enviado por emigrantes,1.0995,2023,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-SMR,São Marinho,mortalidade_infantil,Mortalidade infantil,1.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-SMR,São Marinho,oop_saude,Saúde paga do próprio bolso,13.0918,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-SMR,São Marinho,matricula_superior,Acesso ao ensino superior,57.5487,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
-SMR,São Marinho,wgi_ge,Eficácia do governo,77.9412,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-SMR,São Marinho,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-SMR,São Marinho,saneamento,Acesso a saneamento,100.0,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-SMR,São Marinho,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-SMR,São Marinho,movel,Telemóveis,120.2699,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-SMR,São Marinho,internet,Utilizadores de internet,97.3522,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-SMR,São Marinho,vacinacao,Crianças vacinadas contra o sarampo,85.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-SMR,São Marinho,medicos,Médicos,4.629,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-SMR,São Marinho,conclusao_primario,Crianças que acabam o ensino primário,93.4132,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-SMR,São Marinho,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-SMR,São Marinho,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),89.604,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-SMR,São Marinho,wgi_pv,Estabilidade política,97.0874,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-SMR,São Marinho,wgi_rq,Qualidade das regras para empresas,80.3922,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-SMR,São Marinho,wgi_cc,Controlo da corrupção,84.466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-SMR,São Marinho,estado_direito,Estado de direito,90.2913,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-SMR,São Marinho,emp,Pressão sobre a moeda,-0.6077,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
-SMR,São Marinho,protecao_social,Pessoas com alguma proteção social,88.7,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-SMR,São Marinho,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-SMR,São Marinho,esperanca_vida,Esperança de vida,85.817,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-SMR,São Marinho,homicidios,Homicídios,3.6376,2002,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-SMR,São Marinho,refugiados,Refugiados que fugiram do país,0.0,2005,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-SMR,São Marinho,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),91.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-SMR,São Marinho,anos_escolaridade,Anos de escola esperados para uma criança,12.3143,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-SMR,São Marinho,spar,"Preparação para epidemias (OMS, 0 a 100)",27.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-SMR,São Marinho,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",97.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-SMR,São Marinho,tfr,Filhos por mulher,1.158,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-SMR,São Marinho,dependencia_idosos,População com 65 ou mais anos,23.1484,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-SMR,São Marinho,saldo_migratorio,Saldo migratório,0.3577,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-SMR,São Marinho,democracia,"Democracia (V-Dem, 0 a 100)",64.2,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-SMR,São Marinho,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",81.0,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-SMR,São Marinho,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",85.6,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-SMR,São Marinho,rsf,Liberdade de imprensa (RSF; 0 = mais livre),23.38,2025,triangulado,Imputação prudente: percentil 25 de 33 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-SMR,São Marinho,gini,Desigualdade de rendimentos,0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-SMR,São Marinho,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-SMR,São Marinho,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-SMR,São Marinho,informalidade_oit,Emprego informal (sem contrato nem proteção social),2.217,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-SMR,São Marinho,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-SMR,São Marinho,populacao,População (milhões de habitantes),0.0341,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-SMR,São Marinho,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),2.0272,2023,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-SMR,São Marinho,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),17.2694,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
-SMR,São Marinho,despesa_saude,Despesa total em saúde (% do PIB),6.6083,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-SMR,São Marinho,despesa_educacao,Despesa pública em educação (% do PIB),2.8975,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-SMR,São Marinho,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),35.7876,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-SMR,São Marinho,mulheres_parlamento,Mulheres no parlamento (% dos lugares),35.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-SMR,São Marinho,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),3.0685,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
-SMR,São Marinho,poupanca,Poupança nacional (% do PIB),38.577,2023,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-SMR,São Marinho,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2020,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-SMR,São Marinho,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",12.7361,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-SMR,São Marinho,exportacoes,Exportações de bens e serviços (% do PIB),185.9928,2023,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-SMR,São Marinho,ied_entradas,Investimento estrangeiro que entra (% do PIB),-0.8935,2023,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-SMR,São Marinho,populacao_urbana,População a viver em cidades (%),97.187,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-SMR,São Marinho,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2979.155,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
-SMR,São Marinho,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2339.185,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-SMR,São Marinho,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+SMR,San Marino,crescimento_pib,Crescimento da economia,1.5,2025,medido,FMI WEO (NGDP_RPCH),
+SMR,San Marino,pib_pc_ppp,Renda média por pessoa,78810.3378,2023,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+SMR,San Marino,fbkf,Investimento,16.8829,2023,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+SMR,San Marino,producao_industrial,Crescimento da indústria,-4.4849,2023,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+SMR,San Marino,va_manufatura,Peso da indústria transformadora,31.7668,2023,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+SMR,San Marino,inflacao_ipc,Inflação,2.2,2025,medido,FMI WEO (PCPIPCH),
+SMR,San Marino,juros_reais,"Juros, descontada a inflação",-1.6029,2023,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+SMR,San Marino,npl,Crédito malparado,14.7963,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+SMR,San Marino,capital_bancario,capital_bancario,6.5137,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+SMR,San Marino,saldo_fiscal,Saldo do orçamento antes de juros,2.6682,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+SMR,San Marino,receita,Receita do Estado,21.6221,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+SMR,San Marino,juros_receita,Juros da dívida pública,9.6963,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+SMR,San Marino,divida_publica,Dívida pública,59.8,2025,medido,FMI WEO (GGXWDG_NGDP),
+SMR,San Marino,balanca_comercial,Exportações menos importações,31.0022,2023,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+SMR,San Marino,conta_corrente,Saldo com o exterior,17.1,2025,medido,FMI WEO (BCA_NGDPD),
+SMR,San Marino,reservas_meses,Reservas em moeda estrangeira,2.5848,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+SMR,San Marino,ied_liquido,Investimento estrangeiro líquido,-2.6541,2023,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+SMR,San Marino,remessas,Dinheiro enviado por emigrantes,1.0995,2023,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+SMR,San Marino,mortalidade_infantil,Mortalidade infantil,1.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+SMR,San Marino,oop_saude,Saúde paga do próprio bolso,13.0918,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+SMR,San Marino,matricula_superior,Acesso ao ensino superior,57.5487,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+SMR,San Marino,wgi_ge,Eficácia do governo,77.9412,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+SMR,San Marino,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+SMR,San Marino,saneamento,Acesso a saneamento,100.0,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+SMR,San Marino,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+SMR,San Marino,movel,Celulares,120.2699,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+SMR,San Marino,internet,Usuários de internet,97.3522,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+SMR,San Marino,vacinacao,Crianças vacinadas contra o sarampo,85.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+SMR,San Marino,medicos,Médicos,4.629,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+SMR,San Marino,conclusao_primario,Crianças que acabam o ensino primário,93.4132,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+SMR,San Marino,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+SMR,San Marino,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),89.604,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+SMR,San Marino,wgi_pv,Estabilidade política,97.0874,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+SMR,San Marino,wgi_rq,Qualidade das regras para empresas,80.3922,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+SMR,San Marino,wgi_cc,Controle da corrupção,84.466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+SMR,San Marino,estado_direito,Estado de direito,90.2913,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+SMR,San Marino,emp,Pressão sobre a moeda,-0.6077,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+SMR,San Marino,protecao_social,Pessoas com alguma proteção social,88.7,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+SMR,San Marino,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+SMR,San Marino,esperanca_vida,Expectativa de vida,85.817,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+SMR,San Marino,homicidios,Homicídios,3.6376,2002,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+SMR,San Marino,refugiados,Refugiados que fugiram do país,0.0,2005,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+SMR,San Marino,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),91.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+SMR,San Marino,anos_escolaridade,Anos de escola esperados para uma criança,12.3143,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+SMR,San Marino,spar,"Preparação para epidemias (OMS, 0 a 100)",27.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+SMR,San Marino,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",97.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+SMR,San Marino,tfr,Filhos por mulher,1.158,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+SMR,San Marino,dependencia_idosos,População com 65 ou mais anos,23.1484,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+SMR,San Marino,saldo_migratorio,Saldo migratório,0.3577,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+SMR,San Marino,democracia,"Democracia (V-Dem, 0 a 100)",64.2,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+SMR,San Marino,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",81.0,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+SMR,San Marino,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",85.6,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+SMR,San Marino,rsf,Liberdade de imprensa (RSF; 0 = mais livre),23.38,2025,triangulado,Imputação prudente: percentil 25 de 33 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+SMR,San Marino,gini,Desigualdade de renda,0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+SMR,San Marino,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+SMR,San Marino,neet,Jovens sem estudar nem trabalhar,10.088,2025,triangulado,Imputação prudente: percentil 25 de 31 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+SMR,San Marino,informalidade_oit,Emprego informal (sem contrato nem proteção social),2.217,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+SMR,San Marino,participacao_feminina,Mulheres no mercado de trabalho,84.443,2025,triangulado,Imputação prudente: percentil 25 de 32 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+SMR,San Marino,populacao,População (milhões de habitantes),0.0341,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+SMR,San Marino,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),2.0272,2023,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+SMR,San Marino,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),17.2694,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+SMR,San Marino,despesa_saude,Despesa total em saúde (% do PIB),6.6083,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+SMR,San Marino,despesa_educacao,Despesa pública em educação (% do PIB),2.8975,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+SMR,San Marino,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),35.7876,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+SMR,San Marino,mulheres_parlamento,Mulheres no parlamento (% dos lugares),35.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+SMR,San Marino,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),3.0685,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+SMR,San Marino,poupanca,Poupança nacional (% do PIB),38.577,2023,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+SMR,San Marino,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2020,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+SMR,San Marino,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",12.7361,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+SMR,San Marino,exportacoes,Exportações de bens e serviços (% do PIB),185.9928,2023,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+SMR,San Marino,ied_entradas,Investimento estrangeiro que entra (% do PIB),-0.8935,2023,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+SMR,San Marino,populacao_urbana,População a viver em cidades (%),97.187,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+SMR,San Marino,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),2979.155,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+SMR,San Marino,salario_minimo,Salário mínimo nacional (dólares PPP por mês),2339.185,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+SMR,San Marino,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

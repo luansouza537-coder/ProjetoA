@@ -2,9 +2,9 @@
 herda: v7.9.yaml
 versao: "8.0"
 
-# Substitutos «equivalentes»: medem o mesmo que o indicador do método, só mudam a unidade ou a fonte.
-# Deixam de baixar a cobertura dos dados. Os «aproximados» (medem uma coisa parecida) mantêm a penalização
-# de 0,25; os «não comparáveis» saem da nota.
+# Substitutos “equivalentes”: medem o mesmo que o indicador do método, só mudam a unidade ou a fonte.
+# Deixam de baixar a cobertura dos dados. Os “aproximados” (medem uma coisa parecida) mantêm a penalização
+# de 0,25; os “não comparáveis” saem da nota.
 substitutos_equivalentes: [divida_externa, ituc, rsf]
 fit_share:
   penalizacao:

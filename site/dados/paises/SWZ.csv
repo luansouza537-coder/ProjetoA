@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 SWZ,Essuatíni,crescimento_pib,Crescimento da economia,4.9,2025,medido,FMI WEO (NGDP_RPCH),
-SWZ,Essuatíni,pib_pc_ppp,Rendimento médio por pessoa,12529.2797,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+SWZ,Essuatíni,pib_pc_ppp,Renda média por pessoa,12529.2797,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 SWZ,Essuatíni,fbkf,Investimento,16.0703,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 SWZ,Essuatíni,producao_industrial,Crescimento da indústria,2.1643,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 SWZ,Essuatíni,emprego_agricultura,Emprego na agricultura,14.5468,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -27,8 +27,8 @@ SWZ,Essuatíni,desemprego,Desemprego,34.202,2025,medido,Banco Mundial WDI (SL.UE
 SWZ,Essuatíni,informalidade,Emprego precário (por conta própria ou familiar),28.3769,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 SWZ,Essuatíni,neet,Jovens sem estudar nem trabalhar,36.472,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 SWZ,Essuatíni,informalidade_oit,Emprego informal (sem contrato nem proteção social),58.346,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-SWZ,Essuatíni,gini,Desigualdade de rendimentos,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
-SWZ,Essuatíni,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+SWZ,Essuatíni,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+SWZ,Essuatíni,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 SWZ,Essuatíni,mortalidade_infantil,Mortalidade infantil,42.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 SWZ,Essuatíni,oop_saude,Saúde paga do próprio bolso,11.0184,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 SWZ,Essuatíni,matricula_superior,Acesso ao ensino superior,6.4355,2013,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -40,8 +40,8 @@ SWZ,Essuatíni,wgi_ge,Eficácia do governo,17.6471,2025,calculado pelo método,B
 SWZ,Essuatíni,agua,Acesso a água potável,80.3737,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 SWZ,Essuatíni,saneamento,Acesso a saneamento,64.4605,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 SWZ,Essuatíni,eletricidade,Acesso a eletricidade,89.3,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-SWZ,Essuatíni,movel,Telemóveis,139.8335,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-SWZ,Essuatíni,internet,Utilizadores de internet,63.4031,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+SWZ,Essuatíni,movel,Celulares,139.8335,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+SWZ,Essuatíni,internet,Usuários de internet,63.4031,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 SWZ,Essuatíni,produtividade,Crescimento da produtividade,1.8716,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 SWZ,Essuatíni,pefa,Qualidade das estatísticas oficiais (Banco Mundial),60.965,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 SWZ,Essuatíni,vacinacao,Crianças vacinadas contra o sarampo,85.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -51,7 +51,7 @@ SWZ,Essuatíni,cozinha_limpa,Casas que cozinham com gás ou eletricidade,56.0,20
 SWZ,Essuatíni,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),12.8713,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 SWZ,Essuatíni,wgi_pv,Estabilidade política,22.8155,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 SWZ,Essuatíni,wgi_rq,Qualidade das regras para empresas,26.4706,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-SWZ,Essuatíni,wgi_cc,Controlo da corrupção,23.7864,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+SWZ,Essuatíni,wgi_cc,Controle da corrupção,23.7864,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 SWZ,Essuatíni,estado_direito,Estado de direito,27.6699,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 SWZ,Essuatíni,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,3.5979,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 SWZ,Essuatíni,participacao_feminina,Mulheres no mercado de trabalho,89.8032,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -60,14 +60,14 @@ SWZ,Essuatíni,divida_curto_prazo,Dívida externa a pagar num ano,13.0195,2024,m
 SWZ,Essuatíni,protecao_social,Pessoas com alguma proteção social,36.1,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 SWZ,Essuatíni,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.42,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 SWZ,Essuatíni,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.69,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-SWZ,Essuatíni,esperanca_vida,Esperança de vida,64.264,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+SWZ,Essuatíni,esperanca_vida,Expectativa de vida,64.264,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 SWZ,Essuatíni,homicidios,Homicídios,12.5146,2021,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 SWZ,Essuatíni,refugiados,Refugiados que fugiram do país,0.0175,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 SWZ,Essuatíni,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),46.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 SWZ,Essuatíni,anos_escolaridade,Anos de escola esperados para uma criança,13.898,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 SWZ,Essuatíni,spar,"Preparação para epidemias (OMS, 0 a 100)",43.6923,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-SWZ,Essuatíni,cpi,Perceção da corrupção (TI; 100 = muito limpo),27.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-SWZ,Essuatíni,subnutricao,Pessoas subnutridas,15.1,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+SWZ,Essuatíni,cpi,Percepção da corrupção (TI; 100 = muito limpo),27.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+SWZ,Essuatíni,subnutricao,Pessoas subnutridas,15.1,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 SWZ,Essuatíni,dep_cereais,Cereais importados,84.5623,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 SWZ,Essuatíni,democracia,"Democracia (V-Dem, 0 a 100)",9.7,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 SWZ,Essuatíni,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",17.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -79,7 +79,7 @@ SWZ,Essuatíni,tfr,Filhos por mulher,2.718,2024,projeção,Banco Mundial WDI (SP
 SWZ,Essuatíni,dependencia_idosos,População com 65 ou mais anos,4.3459,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 SWZ,Essuatíni,saldo_migratorio,Saldo migratório,-0.4597,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 SWZ,Essuatíni,populacao,População (milhões de habitantes),1.2562,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-SWZ,Essuatíni,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),5.1607,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+SWZ,Essuatíni,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),5.1607,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 SWZ,Essuatíni,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),24.3477,2021,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 SWZ,Essuatíni,despesa_saude,Despesa total em saúde (% do PIB),7.4976,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 SWZ,Essuatíni,despesa_educacao,Despesa pública em educação (% do PIB),6.0308,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -93,7 +93,7 @@ SWZ,Essuatíni,spread_juros,Diferença entre juros de empréstimos e de depósit
 SWZ,Essuatíni,massa_monetaria,Massa monetária (M2) (% do PIB),28.3698,2022,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 SWZ,Essuatíni,poupanca,Poupança nacional (% do PIB),18.1901,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
 SWZ,Essuatíni,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",2.9992,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-SWZ,Essuatíni,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),2.5601,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+SWZ,Essuatíni,ajuda_externa,Ajuda externa recebida (% da renda nacional),2.5601,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 SWZ,Essuatíni,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.2853,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 SWZ,Essuatíni,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),65.116,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 SWZ,Essuatíni,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),20.0,2021,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
@@ -110,6 +110,6 @@ SWZ,Essuatíni,capital_humano,"Capital humano: produtividade que uma criança na
 SWZ,Essuatíni,spi,Qualidade das estatísticas oficiais (pontos em 100),60.965,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 SWZ,Essuatíni,renovaveis,Energia renovável (% do consumo final),64.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 SWZ,Essuatíni,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",36.4712,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-SWZ,Essuatíni,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),41.159,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+SWZ,Essuatíni,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),41.159,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 SWZ,Essuatíni,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),61.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 SWZ,Essuatíni,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

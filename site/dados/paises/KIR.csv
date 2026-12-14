@@ -1,88 +1,88 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-KIR,Quiribáti,crescimento_pib,Crescimento da economia,4.3,2025,medido,FMI WEO (NGDP_RPCH),
-KIR,Quiribáti,pib_pc_ppp,Rendimento médio por pessoa,3936.6126,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-KIR,Quiribáti,fbkf,Investimento,29.0368,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-KIR,Quiribáti,producao_industrial,Crescimento da indústria,21.1004,2024,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-KIR,Quiribáti,va_manufatura,Peso da indústria transformadora,4.2448,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-KIR,Quiribáti,inflacao_ipc,Inflação,5.9,2025,medido,FMI WEO (PCPIPCH),
-KIR,Quiribáti,saldo_fiscal,Saldo do orçamento antes de juros,-14.3755,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-KIR,Quiribáti,receita,Receita do Estado,73.7263,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-KIR,Quiribáti,juros_receita,Juros da dívida pública,0.1585,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-KIR,Quiribáti,divida_publica,Dívida pública,8.0,2025,medido,FMI WEO (GGXWDG_NGDP),
-KIR,Quiribáti,balanca_comercial,Exportações menos importações,-93.0786,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-KIR,Quiribáti,conta_corrente,Saldo com o exterior,-15.2,2025,medido,FMI WEO (BCA_NGDPD),
-KIR,Quiribáti,ied_liquido,Investimento estrangeiro líquido,1.1869,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-KIR,Quiribáti,remessas,Dinheiro enviado por emigrantes,6.4753,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-KIR,Quiribáti,neet,Jovens sem estudar nem trabalhar,35.412,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
-KIR,Quiribáti,informalidade_oit,Emprego informal (sem contrato nem proteção social),61.523,2023,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-KIR,Quiribáti,gini,Desigualdade de rendimentos,0.247,2023,medido,Banco Mundial WDI (SI.POV.GINI),
-KIR,Quiribáti,pobreza_monetaria,Pobreza extrema,0.9,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
-KIR,Quiribáti,mortalidade_infantil,Mortalidade infantil,38.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-KIR,Quiribáti,oop_saude,Saúde paga do próprio bolso,2.9086,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-KIR,Quiribáti,matricula_superior,Acesso ao ensino superior,4.9609,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
-KIR,Quiribáti,lays,Anos de escola com aprendizagem efetiva,7.3819,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-KIR,Quiribáti,suicidio,Taxa de suicídio,17.47,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-KIR,Quiribáti,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",19.8026,2018,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
-KIR,Quiribáti,casamento_infantil,Casamento antes dos 18 anos,18.4,2019,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
-KIR,Quiribáti,wgi_ge,Eficácia do governo,34.3137,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-KIR,Quiribáti,agua,Acesso a água potável,79.0683,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-KIR,Quiribáti,saneamento,Acesso a saneamento,45.1735,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-KIR,Quiribáti,eletricidade,Acesso a eletricidade,97.7,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-KIR,Quiribáti,movel,Telemóveis,53.5244,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-KIR,Quiribáti,internet,Utilizadores de internet,89.4403,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-KIR,Quiribáti,pefa,Qualidade das estatísticas oficiais (Banco Mundial),50.0417,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-KIR,Quiribáti,vacinacao,Crianças vacinadas contra o sarampo,79.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-KIR,Quiribáti,medicos,Médicos,0.193,2013,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-KIR,Quiribáti,conclusao_primario,Crianças que acabam o ensino primário,92.8148,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-KIR,Quiribáti,cozinha_limpa,Casas que cozinham com gás ou eletricidade,24.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-KIR,Quiribáti,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),82.1782,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-KIR,Quiribáti,wgi_pv,Estabilidade política,90.2913,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-KIR,Quiribáti,wgi_rq,Qualidade das regras para empresas,37.2549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-KIR,Quiribáti,wgi_cc,Controlo da corrupção,63.1068,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-KIR,Quiribáti,estado_direito,Estado de direito,79.6117,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-KIR,Quiribáti,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0166,2021,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-KIR,Quiribáti,protecao_social,Pessoas com alguma proteção social,21.0,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-KIR,Quiribáti,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.563,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-KIR,Quiribáti,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.56,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-KIR,Quiribáti,esperanca_vida,Esperança de vida,66.6,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-KIR,Quiribáti,homicidios,Homicídios,7.1248,2012,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-KIR,Quiribáti,refugiados,Refugiados que fugiram do país,0.0037,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-KIR,Quiribáti,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),76.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-KIR,Quiribáti,anos_escolaridade,Anos de escola esperados para uma criança,13.4197,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-KIR,Quiribáti,spar,"Preparação para epidemias (OMS, 0 a 100)",39.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-KIR,Quiribáti,subnutricao,Pessoas subnutridas,3.8,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-KIR,Quiribáti,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",89.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-KIR,Quiribáti,tfr,Filhos por mulher,3.124,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-KIR,Quiribáti,dependencia_idosos,População com 65 ou mais anos,4.3751,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-KIR,Quiribáti,saldo_migratorio,Saldo migratório,-0.3385,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-KIR,Quiribáti,democracia,"Democracia (V-Dem, 0 a 100)",1.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-KIR,Quiribáti,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",2.6,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-KIR,Quiribáti,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",50.8,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-KIR,Quiribáti,rsf,Liberdade de imprensa (RSF; 0 = mais livre),70.56,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-KIR,Quiribáti,participacao_feminina,Mulheres no mercado de trabalho,87.1597,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-KIR,Quiribáti,populacao,População (milhões de habitantes),0.1365,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-KIR,Quiribáti,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),0.3492,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-KIR,Quiribáti,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),17.5319,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
-KIR,Quiribáti,despesa_saude,Despesa total em saúde (% do PIB),10.9453,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-KIR,Quiribáti,despesa_educacao,Despesa pública em educação (% do PIB),16.3905,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-KIR,Quiribáti,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.0349,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-KIR,Quiribáti,mulheres_parlamento,Mulheres no parlamento (% dos lugares),11.1111,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-KIR,Quiribáti,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.5925,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-KIR,Quiribáti,poupanca,Poupança nacional (% do PIB),12.8546,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-KIR,Quiribáti,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0435,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-KIR,Quiribáti,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),20.5571,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
-KIR,Quiribáti,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),2.2969,2021,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-KIR,Quiribáti,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),20.9,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
-KIR,Quiribáti,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",3.867,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-KIR,Quiribáti,exportacoes,Exportações de bens e serviços (% do PIB),4.5159,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-KIR,Quiribáti,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.1915,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-KIR,Quiribáti,populacao_urbana,População a viver em cidades (%),63.3851,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-KIR,Quiribáti,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),573.477,2023,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
-KIR,Quiribáti,salario_minimo,Salário mínimo nacional (dólares PPP por mês),289.374,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-KIR,Quiribáti,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",411.4845,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-KIR,Quiribáti,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.4926,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-KIR,Quiribáti,spi,Qualidade das estatísticas oficiais (pontos em 100),50.0417,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-KIR,Quiribáti,renovaveis,Energia renovável (% do consumo final),41.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-KIR,Quiribáti,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",97.8256,2021,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-KIR,Quiribáti,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),43.9,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
-KIR,Quiribáti,inflacao_dezembro,Inflação de dezembro a dezembro (%),5.6,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+KIR,Kiribati,crescimento_pib,Crescimento da economia,4.3,2025,medido,FMI WEO (NGDP_RPCH),
+KIR,Kiribati,pib_pc_ppp,Renda média por pessoa,3936.6126,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+KIR,Kiribati,fbkf,Investimento,29.0368,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+KIR,Kiribati,producao_industrial,Crescimento da indústria,21.1004,2024,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+KIR,Kiribati,va_manufatura,Peso da indústria transformadora,4.2448,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+KIR,Kiribati,inflacao_ipc,Inflação,5.9,2025,medido,FMI WEO (PCPIPCH),
+KIR,Kiribati,saldo_fiscal,Saldo do orçamento antes de juros,-14.3755,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+KIR,Kiribati,receita,Receita do Estado,73.7263,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+KIR,Kiribati,juros_receita,Juros da dívida pública,0.1585,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+KIR,Kiribati,divida_publica,Dívida pública,8.0,2025,medido,FMI WEO (GGXWDG_NGDP),
+KIR,Kiribati,balanca_comercial,Exportações menos importações,-93.0786,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+KIR,Kiribati,conta_corrente,Saldo com o exterior,-15.2,2025,medido,FMI WEO (BCA_NGDPD),
+KIR,Kiribati,ied_liquido,Investimento estrangeiro líquido,1.1869,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+KIR,Kiribati,remessas,Dinheiro enviado por emigrantes,6.4753,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+KIR,Kiribati,neet,Jovens sem estudar nem trabalhar,35.412,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+KIR,Kiribati,informalidade_oit,Emprego informal (sem contrato nem proteção social),61.523,2023,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
+KIR,Kiribati,gini,Desigualdade de renda,0.247,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+KIR,Kiribati,pobreza_monetaria,Pobreza extrema,0.9,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+KIR,Kiribati,mortalidade_infantil,Mortalidade infantil,38.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+KIR,Kiribati,oop_saude,Saúde paga do próprio bolso,2.9086,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+KIR,Kiribati,matricula_superior,Acesso ao ensino superior,4.9609,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+KIR,Kiribati,lays,Anos de escola com aprendizagem efetiva,7.3819,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+KIR,Kiribati,suicidio,Taxa de suicídio,17.47,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+KIR,Kiribati,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",19.8026,2018,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
+KIR,Kiribati,casamento_infantil,Casamento antes dos 18 anos,18.4,2019,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+KIR,Kiribati,wgi_ge,Eficácia do governo,34.3137,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+KIR,Kiribati,agua,Acesso a água potável,79.0683,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+KIR,Kiribati,saneamento,Acesso a saneamento,45.1735,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+KIR,Kiribati,eletricidade,Acesso a eletricidade,97.7,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+KIR,Kiribati,movel,Celulares,53.5244,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+KIR,Kiribati,internet,Usuários de internet,89.4403,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+KIR,Kiribati,pefa,Qualidade das estatísticas oficiais (Banco Mundial),50.0417,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+KIR,Kiribati,vacinacao,Crianças vacinadas contra o sarampo,79.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+KIR,Kiribati,medicos,Médicos,0.193,2013,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+KIR,Kiribati,conclusao_primario,Crianças que acabam o ensino primário,92.8148,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+KIR,Kiribati,cozinha_limpa,Casas que cozinham com gás ou eletricidade,24.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+KIR,Kiribati,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),82.1782,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+KIR,Kiribati,wgi_pv,Estabilidade política,90.2913,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+KIR,Kiribati,wgi_rq,Qualidade das regras para empresas,37.2549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+KIR,Kiribati,wgi_cc,Controle da corrupção,63.1068,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+KIR,Kiribati,estado_direito,Estado de direito,79.6117,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+KIR,Kiribati,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0166,2021,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+KIR,Kiribati,protecao_social,Pessoas com alguma proteção social,21.0,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+KIR,Kiribati,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.563,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+KIR,Kiribati,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.56,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+KIR,Kiribati,esperanca_vida,Expectativa de vida,66.6,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+KIR,Kiribati,homicidios,Homicídios,7.1248,2012,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+KIR,Kiribati,refugiados,Refugiados que fugiram do país,0.0037,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+KIR,Kiribati,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),76.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+KIR,Kiribati,anos_escolaridade,Anos de escola esperados para uma criança,13.4197,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+KIR,Kiribati,spar,"Preparação para epidemias (OMS, 0 a 100)",39.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+KIR,Kiribati,subnutricao,Pessoas subnutridas,3.8,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+KIR,Kiribati,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",89.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+KIR,Kiribati,tfr,Filhos por mulher,3.124,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+KIR,Kiribati,dependencia_idosos,População com 65 ou mais anos,4.3751,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+KIR,Kiribati,saldo_migratorio,Saldo migratório,-0.3385,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+KIR,Kiribati,democracia,"Democracia (V-Dem, 0 a 100)",1.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+KIR,Kiribati,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",2.6,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+KIR,Kiribati,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",50.8,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+KIR,Kiribati,rsf,Liberdade de imprensa (RSF; 0 = mais livre),70.56,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+KIR,Kiribati,participacao_feminina,Mulheres no mercado de trabalho,87.1597,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+KIR,Kiribati,populacao,População (milhões de habitantes),0.1365,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+KIR,Kiribati,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),0.3492,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+KIR,Kiribati,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),17.5319,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+KIR,Kiribati,despesa_saude,Despesa total em saúde (% do PIB),10.9453,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+KIR,Kiribati,despesa_educacao,Despesa pública em educação (% do PIB),16.3905,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+KIR,Kiribati,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.0349,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+KIR,Kiribati,mulheres_parlamento,Mulheres no parlamento (% dos lugares),11.1111,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+KIR,Kiribati,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.5925,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+KIR,Kiribati,poupanca,Poupança nacional (% do PIB),12.8546,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+KIR,Kiribati,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0435,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+KIR,Kiribati,ajuda_externa,Ajuda externa recebida (% da renda nacional),20.5571,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+KIR,Kiribati,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),2.2969,2021,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+KIR,Kiribati,rendimento_top10,Parte da renda dos 10% mais ricos (%),20.9,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+KIR,Kiribati,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",3.867,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+KIR,Kiribati,exportacoes,Exportações de bens e serviços (% do PIB),4.5159,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+KIR,Kiribati,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.1915,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+KIR,Kiribati,populacao_urbana,População a viver em cidades (%),63.3851,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+KIR,Kiribati,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),573.477,2023,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+KIR,Kiribati,salario_minimo,Salário mínimo nacional (dólares PPP por mês),289.374,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+KIR,Kiribati,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",411.4845,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+KIR,Kiribati,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.4926,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+KIR,Kiribati,spi,Qualidade das estatísticas oficiais (pontos em 100),50.0417,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+KIR,Kiribati,renovaveis,Energia renovável (% do consumo final),41.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+KIR,Kiribati,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",97.8256,2021,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+KIR,Kiribati,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),43.9,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+KIR,Kiribati,inflacao_dezembro,Inflação de dezembro a dezembro (%),5.6,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

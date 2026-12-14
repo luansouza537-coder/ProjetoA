@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 TCD,Chade,crescimento_pib,Crescimento da economia,5.1,2025,medido,FMI WEO (NGDP_RPCH),
-TCD,Chade,pib_pc_ppp,Rendimento médio por pessoa,2902.7406,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+TCD,Chade,pib_pc_ppp,Renda média por pessoa,2902.7406,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 TCD,Chade,fbkf,Investimento,16.3884,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 TCD,Chade,producao_industrial,Crescimento da indústria,7.2872,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 TCD,Chade,emprego_agricultura,Emprego na agricultura,71.736,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -23,7 +23,7 @@ TCD,Chade,desemprego,Desemprego,1.057,2025,medido,Banco Mundial WDI (SL.UEM.TOTL
 TCD,Chade,informalidade,Emprego precário (por conta própria ou familiar),90.2243,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 TCD,Chade,neet,Jovens sem estudar nem trabalhar,42.318,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 TCD,Chade,informalidade_oit,Emprego informal (sem contrato nem proteção social),90.2243,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-TCD,Chade,gini,Desigualdade de rendimentos,0.374,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+TCD,Chade,gini,Desigualdade de renda,0.374,2022,medido,Banco Mundial WDI (SI.POV.GINI),
 TCD,Chade,pobreza_monetaria,Pobreza extrema,39.5,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
 TCD,Chade,mortalidade_infantil,Mortalidade infantil,56.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 TCD,Chade,oop_saude,Saúde paga do próprio bolso,51.6791,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -36,8 +36,8 @@ TCD,Chade,wgi_ge,Eficácia do governo,11.7647,2025,calculado pelo método,Banco 
 TCD,Chade,agua,Acesso a água potável,52.2091,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 TCD,Chade,saneamento,Acesso a saneamento,13.1415,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 TCD,Chade,eletricidade,Acesso a eletricidade,13.4,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-TCD,Chade,movel,Telemóveis,72.929,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-TCD,Chade,internet,Utilizadores de internet,12.6269,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+TCD,Chade,movel,Celulares,72.929,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+TCD,Chade,internet,Usuários de internet,12.6269,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 TCD,Chade,produtividade,Crescimento da produtividade,2.1234,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 TCD,Chade,pefa,Qualidade das estatísticas oficiais (Banco Mundial),53.5662,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 TCD,Chade,vacinacao,Crianças vacinadas contra o sarampo,66.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -47,7 +47,7 @@ TCD,Chade,cozinha_limpa,Casas que cozinham com gás ou eletricidade,11.0,2024,me
 TCD,Chade,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),12.3762,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 TCD,Chade,wgi_pv,Estabilidade política,9.7087,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 TCD,Chade,wgi_rq,Qualidade das regras para empresas,12.2549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-TCD,Chade,wgi_cc,Controlo da corrupção,7.767,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+TCD,Chade,wgi_cc,Controle da corrupção,7.767,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 TCD,Chade,estado_direito,Estado de direito,8.7379,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 TCD,Chade,participacao_feminina,Mulheres no mercado de trabalho,65.956,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 TCD,Chade,emp,Pressão sobre a moeda,0.0726,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
@@ -56,13 +56,13 @@ TCD,Chade,divida_curto_prazo,Dívida externa a pagar num ano,1.9057,2024,medido,
 TCD,Chade,protecao_social,Pessoas com alguma proteção social,2.5,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 TCD,Chade,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.264,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 TCD,Chade,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.7,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-TCD,Chade,esperanca_vida,Esperança de vida,55.238,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+TCD,Chade,esperanca_vida,Expectativa de vida,55.238,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 TCD,Chade,refugiados,Refugiados que fugiram do país,0.0728,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 TCD,Chade,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),66.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 TCD,Chade,anos_escolaridade,Anos de escola esperados para uma criança,8.3,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 TCD,Chade,spar,"Preparação para epidemias (OMS, 0 a 100)",37.3077,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-TCD,Chade,cpi,Perceção da corrupção (TI; 100 = muito limpo),21.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-TCD,Chade,subnutricao,Pessoas subnutridas,33.6,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+TCD,Chade,cpi,Percepção da corrupção (TI; 100 = muito limpo),21.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+TCD,Chade,subnutricao,Pessoas subnutridas,33.6,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 TCD,Chade,dep_cereais,Cereais importados,12.0734,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 TCD,Chade,democracia,"Democracia (V-Dem, 0 a 100)",6.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 TCD,Chade,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",15.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -74,7 +74,7 @@ TCD,Chade,tfr,Filhos por mulher,6.028,2024,projeção,Banco Mundial WDI (SP.DYN.
 TCD,Chade,dependencia_idosos,População com 65 ou mais anos,2.1189,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 TCD,Chade,saldo_migratorio,Saldo migratório,-0.5861,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 TCD,Chade,populacao,População (milhões de habitantes),21.0037,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-TCD,Chade,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),21.4728,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+TCD,Chade,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),21.4728,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 TCD,Chade,despesa_saude,Despesa total em saúde (% do PIB),4.9971,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 TCD,Chade,despesa_educacao,Despesa pública em educação (% do PIB),3.2015,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 TCD,Chade,despesa_militar,Despesa militar (% do PIB),3.1852,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
@@ -86,11 +86,11 @@ TCD,Chade,divida_privada_total,Dívida privada total (empresas e famílias) (% d
 TCD,Chade,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),15.4545,2021,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
 TCD,Chade,massa_monetaria,Massa monetária (M2) (% do PIB),15.9845,2021,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 TCD,Chade,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",21.3429,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-TCD,Chade,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),6.6044,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+TCD,Chade,ajuda_externa,Ajuda externa recebida (% da renda nacional),6.6044,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 TCD,Chade,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),20.8984,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 TCD,Chade,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),94.4105,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
 TCD,Chade,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),31.9,2022,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-TCD,Chade,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),29.5,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+TCD,Chade,rendimento_top10,Parte da renda dos 10% mais ricos (%),29.5,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 TCD,Chade,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",42.9595,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 TCD,Chade,stress_hidrico,Água doce retirada face à disponível (%),4.2949,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 TCD,Chade,exportacoes,Exportações de bens e serviços (% do PIB),29.4141,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -104,6 +104,6 @@ TCD,Chade,resultados_testes,"Resultados dos alunos em testes internacionais (har
 TCD,Chade,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.2998,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
 TCD,Chade,spi,Qualidade das estatísticas oficiais (pontos em 100),53.5662,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 TCD,Chade,renovaveis,Energia renovável (% do consumo final),70.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-TCD,Chade,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),39.106,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+TCD,Chade,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),39.106,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 TCD,Chade,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),65.0,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 TCD,Chade,inflacao_dezembro,Inflação de dezembro a dezembro (%),-5.7,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

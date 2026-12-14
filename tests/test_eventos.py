@@ -4,7 +4,7 @@ import pathlib
 from pipeline.eventos import avaliar_default, crises_bancarias, crises_cambiais, nova_crise_default
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
-PIB = 10_000e6          # 10 mil milhões USD; valores dos credores em milhões USD
+PIB = 10_000e6          # 10 bilhões USD; valores dos credores em milhões USD
 
 
 def test_atrasados_ao_fmi_sao_default():
@@ -57,3 +57,12 @@ def test_auc():
     assert auc([1, 2], [3, 4]) == 1.0           # crises sempre com score mais baixo
     assert auc([3, 4], [1, 2]) == 0.0
     assert auc([1, 3], [1, 3]) == 0.5
+
+
+def test_teste_funcionalidade_passa_para_os_anos_seguintes():
+    from pipeline.eventos import juntar_eventos
+    teste = {"criterios": {"c1": "cumprido"}}
+    auto = {"ISR": {2025: {}, 2026: {}}, "BRA": {2026: {}}}
+    juntos = juntar_eventos(auto, {"ISR": {2025: {"teste_funcionalidade": teste}}})
+    assert juntos["ISR"][2026]["teste_funcionalidade"] == teste
+    assert "teste_funcionalidade" not in juntos["BRA"][2026]

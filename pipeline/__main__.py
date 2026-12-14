@@ -1,14 +1,14 @@
 """Pipeline de dados automático.
 
-    python -m pipeline baixar                 # descarrega (ou atualiza com --forcar) as séries para cache/
+    python -m pipeline baixar                 # baixa (ou atualiza com --forcar) as séries paro cache/
     python -m pipeline eventos                # constrói dados/eventos_auto.yaml e resultados/crises.csv
-    python -m pipeline correr --ano 2025      # monta os ficheiros de todos os países e corre o motor
+    python -m pipeline correr --ano 2025      # monta os arquivos de todos os países e corre o motor
     python -m pipeline correr --ano 2025 --paises BRA MEX PRT
     python -m pipeline backtest --de 2005 --ate 2021   # o score antecipa as crises seguintes?
     python -m pipeline validar --ano 2025     # procura dados impossíveis, quebras de série e fontes contraditórias
     python -m pipeline site                   # gera o site estático em site/ (publicado pela Vercel)
     python -m pipeline pacote --ano 2025      # pacote de reprodução (dados brutos + código + resultados) num .zip
-    python -m pipeline verificar --ano 2025   # refaz o cálculo com os dados da cache e compara com o publicado
+    python -m pipeline verificar --ano 2025   # refaz o cálculo com os dados do cache e compara com o publicado
 """
 from __future__ import annotations
 
@@ -28,13 +28,13 @@ from .montar import calcular_finais, montar_ano
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CACHE = RAIZ / "cache"
-CONFIG_PADRAO = "v8.0.yaml"          # versão oficial do método usada por omissão
-ANO_HOJE: int | None = None          # «ano atual» dos dados; fixado por `verificar` para reproduzir um pacote antigo
+CONFIG_PADRAO = "v8.0.yaml"          # versão oficial do método usada por padrão
+ANO_HOJE: int | None = None          # “ano atual” dos dados; fixado por `verificar` para reproduzir um pacote antigo
 
 
 def carregar_fontes() -> dict:
     """pipeline/fontes.yaml com os anos-limite atualizados pela data de hoje (não ficam presos a um ano fixo):
-    descarrega até ao ano atual e trata como Projeção os valores do FMI do ano atual em diante."""
+    baixa até ao ano atual e trata como Projeção os valores do FMI do ano atual em diante."""
     import datetime as dt
     fontes = yaml.safe_load((RAIZ / "pipeline" / "fontes.yaml").read_text(encoding="utf-8"))
     hoje = ANO_HOJE or dt.date.today().year
@@ -61,7 +61,7 @@ def _linha_resumo(meta, entrada, r, cfg):
                                r["fit_share"])[0]["final"]
     else:
         prov = "Indeterminada — dados insuficientes"
-    if r["classificacao"]:   # Estado por declarar com veto existencial: «funcional / não funcional»
+    if r["classificacao"]:   # Estado por declarar com veto existencial: “funcional / não funcional”
         final = " / ".join(dict.fromkeys(c["final"] for c in r["classificacao"]))
     else:
         final = "Indeterminada — " + r["motivo_condicional"]
@@ -94,7 +94,7 @@ def _ranking_md(linhas, ano, cfg):
            "- **Classe** = classe final após a escada de vetos. Conflito armado (UCDP/PRIO) e default soberano "
            "(BoC–BoE) vêm da base de eventos (`python -m pipeline eventos`); correções manuais em `dados/eventos.yaml`.",
            "- O default usa o estado de 2024 (última edição BoC–BoE); com veto existencial e Estado por declarar "
-           "mostram-se as duas saídas (funcional / não funcional).",
+           "são mostradas as duas saídas (funcional / não funcional).",
            "- Perfis, acesso a mercado e dívida em moeda estrangeira são atribuídos automaticamente e devem ser revistos.",
            "",
            "| # | País | Score | Classe | Fit share | Vetos | Alertas |",
@@ -135,7 +135,7 @@ def gerar_eventos(forcar: bool):
     paises = baixar_paises(CACHE)
     base = ev.construir(RAIZ, CACHE, paises, baixar_serie, forcar=forcar)
     cab = ("# GERADO AUTOMATICAMENTE por `python -m pipeline eventos` — não editar à mão.\n"
-           "# Correções e casos de controlo territorial vão para dados/eventos.yaml, que tem prioridade.\n"
+           "# Correções e casos de controle territorial vão para dados/eventos.yaml, que tem prioridade.\n"
            f"# Cobertura: defaults até {base['cobertura']['defaults_ate']} (BoC–BoE), conflitos até "
            f"{base['cobertura']['conflitos_ate']} (UCDP 26.1), crises bancárias até 2017 (Laeven–Valencia).\n")
     eventos = {"_cobertura": base["cobertura"], **base["eventos"]}    # lido pela validação (fontes desatualizadas)
@@ -192,7 +192,7 @@ def correr(ano: int, config: str, apenas: list[str] | None, forcar: bool):
 
 
 def _publicado(caminho: pathlib.Path) -> str | None:
-    """Conteúdo do ficheiro na versão publicada (o último commit), ou None fora de um repositório git."""
+    """Conteúdo do arquivo na versão publicada (o último commit), ou None fora de um repositório git."""
     import subprocess
     try:
         rel = caminho.resolve().relative_to(RAIZ.resolve()).as_posix()
@@ -203,10 +203,10 @@ def _publicado(caminho: pathlib.Path) -> str | None:
 
 
 def guardar_anterior(pasta_res: pathlib.Path, linhas: list[dict]):
-    """Antes de reescrever resumo.csv, guarda a versão publicada em resumo_anterior.csv (para a página «O que mudou»),
-    mas só se os resultados mudaram — uma atualização mensal sem novidades não apaga a comparação.
+    """Antes de reescrever resumo.csv, guarda a versão publicada em resumo_anterior.csv (para a página “O que mudou”),
+    mas só se os resultados mudaram — uma atualização sem novidades não apaga a comparação.
 
-    «Publicada» é a do último commit (o que está no site), não a do disco: uma corrida de teste que não chegou a ser
+    “Publicada” é a do último commit (o que está no site), não a do disco: uma corrida de teste que não chegou a ser
     publicada não pode passar a ser a referência. Se os resultados voltam a ser os publicados, a comparação
     publicada é reposta."""
     import datetime as dt
@@ -229,7 +229,7 @@ def guardar_anterior(pasta_res: pathlib.Path, linhas: list[dict]):
     rk = pasta_res / "ranking.md"
     texto_rk = _publicado(rk) if publicado is not None else (rk.read_text(encoding="utf-8") if rk.exists() else None)
     versao = m.group(1) if texto_rk and (m := re.search(r"método v([\w.\-]+)\)", texto_rk)) else "?"
-    gerado = RAIZ / "site" / "gerado.txt"         # data da última publicação (a data do ficheiro muda com o checkout)
+    gerado = RAIZ / "site" / "gerado.txt"         # data da última publicação (a data do arquivo muda com o checkout)
     texto_g = _publicado(gerado) if publicado is not None else (gerado.read_text(encoding="utf-8") if gerado.exists() else None)
     m = re.search(r"gerado em ([\d-]+)", texto_g) if texto_g else None
     data = m.group(1) if m else dt.date.fromtimestamp(atual.stat().st_mtime).isoformat()
@@ -280,7 +280,7 @@ def backtest(de: int, ate: int, config: str, horizonte: int, pesos: str | None =
 
 
 def verificar(ano: int, config: str, cache: str | None, hoje: int | None) -> int:
-    """Refaz o cálculo de `ano` com os dados brutos da cache e compara nota e classe com o resumo publicado.
+    """Refaz o cálculo de `ano` com os dados brutos do cache e compara nota e classe com o resumo publicado.
     Não escreve nada. Devolve 0 se tudo coincide (diferença de nota < 0,05) e 1 caso contrário."""
     global CACHE, ANO_HOJE
     from .reproducao import comparar
@@ -304,7 +304,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(prog="pipeline")
     sub = ap.add_subparsers(dest="cmd", required=True)
     b = sub.add_parser("baixar")
-    b.add_argument("--forcar", action="store_true", help="ignorar a cache e descarregar tudo outra vez")
+    b.add_argument("--forcar", action="store_true", help="ignorar o cache e baixar tudo outra vez")
     c = sub.add_parser("correr")
     c.add_argument("--ano", type=int, required=True)
     c.add_argument("--config", default=str(RAIZ / "config" / CONFIG_PADRAO))
@@ -318,23 +318,23 @@ def main(argv=None):
     t.add_argument("--horizonte", type=int, default=3)
     t.add_argument("--config", default=str(RAIZ / "config" / CONFIG_PADRAO))
     t.add_argument("--pesos", choices=["iguais", "economico", "social", "institucional"],
-                   help="testar outro esquema de pesos das áreas (página «E se os pesos fossem outros?»)")
+                   help="testar outro esquema de pesos das áreas (página “E se os pesos fossem outros?”)")
     k = sub.add_parser("cobertura", help="relatório de cobertura dos dados (depois de `correr`)")
     k.add_argument("--ano", type=int, required=True)
     k.add_argument("--config", default=str(RAIZ / "config" / CONFIG_PADRAO))
     v = sub.add_parser("validar", help="validação automática dos dados (falha se houver anomalias por rever)")
     v.add_argument("--ano", type=int, required=True)
     w = sub.add_parser("site", help="gerar o site estático (pasta site/)")
-    w.add_argument("--ano", type=int, help="ano dos resultados (por omissão o mais recente)")
+    w.add_argument("--ano", type=int, help="ano dos resultados (por padrão o mais recente)")
     w.add_argument("--sem-historico", action="store_true", help="não recalcular resultados/historico.csv")
     z = sub.add_parser("pacote", help="pacote de reprodução para revisão externa (.zip em relatorios/)")
     z.add_argument("--ano", type=int, required=True)
-    z.add_argument("--destino", help="ficheiro .zip (por omissão relatorios/reproducao-v<versão>-<data>.zip)")
-    y = sub.add_parser("verificar", help="refazer o cálculo com a cache e comparar com resultados/<ano>/resumo.csv")
+    z.add_argument("--destino", help="arquivo .zip (por padrão relatorios/reproducao-v<versão>-<data>.zip)")
+    y = sub.add_parser("verificar", help="refazer o cálculo com o cache e comparar com resultados/<ano>/resumo.csv")
     y.add_argument("--ano", type=int, required=True)
     y.add_argument("--config", default=str(RAIZ / "config" / CONFIG_PADRAO))
-    y.add_argument("--cache", help="pasta com os dados brutos (por omissão cache/)")
-    y.add_argument("--hoje", type=int, help="ano em que os dados foram descarregados (vem em PACOTE.yaml)")
+    y.add_argument("--cache", help="pasta com os dados brutos (por padrão cache/)")
+    y.add_argument("--hoje", type=int, help="ano em que os dados foram baixados (vem em PACOTE.yaml)")
     a = ap.parse_args(argv)
     if a.cmd == "baixar":
         _carregar(a.forcar)

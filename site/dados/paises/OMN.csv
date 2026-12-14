@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 OMN,Omã,crescimento_pib,Crescimento da economia,2.4,2025,medido,FMI WEO (NGDP_RPCH),
-OMN,Omã,pib_pc_ppp,Rendimento médio por pessoa,42295.1761,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+OMN,Omã,pib_pc_ppp,Renda média por pessoa,42295.1761,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 OMN,Omã,fbkf,Investimento,25.5361,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 OMN,Omã,producao_industrial,Crescimento da indústria,1.6106,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 OMN,Omã,emprego_agricultura,Emprego na agricultura,5.9478,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -33,8 +33,8 @@ OMN,Omã,wgi_ge,Eficácia do governo,65.1961,2025,calculado pelo método,Banco M
 OMN,Omã,agua,Acesso a água potável,92.6702,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 OMN,Omã,saneamento,Acesso a saneamento,99.3209,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 OMN,Omã,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-OMN,Omã,movel,Telemóveis,120.6111,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-OMN,Omã,internet,Utilizadores de internet,95.2517,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+OMN,Omã,movel,Celulares,120.6111,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+OMN,Omã,internet,Usuários de internet,95.2517,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 OMN,Omã,produtividade,Crescimento da produtividade,-2.1644,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 OMN,Omã,pefa,Qualidade das estatísticas oficiais (Banco Mundial),59.2208,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 OMN,Omã,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -44,21 +44,21 @@ OMN,Omã,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024,me
 OMN,Omã,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),23.2673,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 OMN,Omã,wgi_pv,Estabilidade política,65.534,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 OMN,Omã,wgi_rq,Qualidade das regras para empresas,79.4118,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-OMN,Omã,wgi_cc,Controlo da corrupção,66.5049,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+OMN,Omã,wgi_cc,Controle da corrupção,66.5049,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 OMN,Omã,estado_direito,Estado de direito,65.534,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 OMN,Omã,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,72.353,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 OMN,Omã,participacao_feminina,Mulheres no mercado de trabalho,34.0061,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 OMN,Omã,protecao_social,Pessoas com alguma proteção social,21.8,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 OMN,Omã,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.686,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 OMN,Omã,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.7,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-OMN,Omã,esperanca_vida,Esperança de vida,80.246,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+OMN,Omã,esperanca_vida,Expectativa de vida,80.246,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 OMN,Omã,homicidios,Homicídios,0.1386,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 OMN,Omã,refugiados,Refugiados que fugiram do país,0.0024,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 OMN,Omã,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),48.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 OMN,Omã,anos_escolaridade,Anos de escola esperados para uma criança,13.0197,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 OMN,Omã,spar,"Preparação para epidemias (OMS, 0 a 100)",74.8462,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-OMN,Omã,cpi,Perceção da corrupção (TI; 100 = muito limpo),55.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-OMN,Omã,subnutricao,Pessoas subnutridas,7.1,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+OMN,Omã,cpi,Percepção da corrupção (TI; 100 = muito limpo),55.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+OMN,Omã,subnutricao,Pessoas subnutridas,7.1,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 OMN,Omã,dep_cereais,Cereais importados,100.0,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 OMN,Omã,democracia,"Democracia (V-Dem, 0 a 100)",14.0,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 OMN,Omã,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",24.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -69,10 +69,10 @@ OMN,Omã,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our Worl
 OMN,Omã,tfr,Filhos por mulher,2.508,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 OMN,Omã,dependencia_idosos,População com 65 ou mais anos,2.687,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 OMN,Omã,saldo_migratorio,Saldo migratório,2.0699,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-OMN,Omã,gini,Desigualdade de rendimentos,0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
-OMN,Omã,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+OMN,Omã,gini,Desigualdade de renda,0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos
+OMN,Omã,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos
 OMN,Omã,populacao,População (milhões de habitantes),5.4947,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-OMN,Omã,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),109.6048,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+OMN,Omã,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),109.6048,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 OMN,Omã,despesa_saude,Despesa total em saúde (% do PIB),3.4905,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 OMN,Omã,despesa_educacao,Despesa pública em educação (% do PIB),4.3831,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 OMN,Omã,despesa_militar,Despesa militar (% do PIB),5.6824,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
@@ -103,5 +103,5 @@ OMN,Omã,capital_humano,"Capital humano: produtividade que uma criança nascida 
 OMN,Omã,spi,Qualidade das estatísticas oficiais (pontos em 100),59.2208,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 OMN,Omã,renovaveis,Energia renovável (% do consumo final),0.1,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 OMN,Omã,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",10.2273,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-OMN,Omã,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),30.86,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+OMN,Omã,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),30.86,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 OMN,Omã,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.6,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

@@ -187,11 +187,11 @@ def _avaliar_folha(f: Folha, item: dict, cfg: dict, pais: dict, ctx: dict) -> No
     f.estado = "ok"
     if f.id in (cfg.get("pior_com_default") or []) and \
             str((pais.get("eventos") or {}).get("default", "")).lower() in EVENTOS_DEFAULT:
-        # v7.2: em incumprimento, o que o país paga já não mede o peso da dívida (deixou de pagar parte dela)
+        # v7.2: em default, o que o país paga já não mede o peso da dívida (deixou de pagar parte dela)
         f.score = 0.0
         if f.score_5a is not None:   # tendência neutra: sem isto a nota mínima contava também como deterioração
             f.score_5a = 0.0
-        f.motivo = "País em incumprimento: o valor pago não reflete as obrigações; nota mínima (v7.2)"
+        f.motivo = "País em default: o valor pago não reflete as obrigações; nota mínima (v7.2)"
 
 
 def preparar(pais: dict, cfg: dict) -> tuple[list[Bloco], dict]:
@@ -396,7 +396,7 @@ def teto_por_blocos(res_blocos: dict, cfg: dict, fit_share: float | None = None)
 
 
 def _teto_instituicoes(res_blocos: dict, cfg: dict) -> tuple[int, str]:
-    """v6.8: instituições muito fracas limitam a classe (um país sem Estado de direito não é «Forte»).
+    """v6.8: instituições muito fracas limitam a classe (um país sem Estado de direito não é “Forte”).
     v6.9: aceita uma lista de regras (ex.: também o bloco de liberdades)."""
     regras = cfg.get("teto_instituicoes") or {}
     if isinstance(regras, dict):
@@ -487,7 +487,7 @@ def analisar(pais: dict, cfg: dict) -> dict:
     condicional = dados_insuf or bool(bloqueio)
     motivos = []
     if dados_insuf:
-        motivos.append("dados insuficientes" + (" (sem dados económicos centrais)" if sem_macro else ""))
+        motivos.append("dados insuficientes" + (" (sem dados econômicos centrais)" if sem_macro else ""))
     if bloqueio:
         motivos.append("eventos de veto por declarar")
     resultado = {
@@ -562,7 +562,7 @@ def monte_carlo(blocos, cfg, pais, mult, pen, n_macro, n_exist, estado, fs=None)
         s = {}
         for f in folhas:
             if f.estado == "excluido":
-                # «uniforme» (método): o dado em falta pode ser qualquer valor; «ignorar»: fica em falta, como na
+                # “uniforme” (método): o dado faltando pode ser qualquer valor; “ignorar”: fica faltando, como na
                 # nota central — a margem mede só a incerteza dos valores estimados (usada no site)
                 if mc.get("excluidos", "uniforme") == "uniforme":
                     s[f.id] = rng.uniform(0, 100)

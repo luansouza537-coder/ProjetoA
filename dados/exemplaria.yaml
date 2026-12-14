@@ -1,10 +1,10 @@
 # País FICTÍCIO para demonstração do motor. Os valores são ilustrativos, não são dados reais.
-# Modelo de ficheiro de entrada: copie este ficheiro e substitua os valores e as fontes.
+# Modelo de arquivo de entrada: copie este arquivo e substitua os valores e as fontes.
 #
 # Cada indicador: valor, tipo, ano, fonte (obrigatória), url/acesso (recomendados), valor_5a (para trajetória e
 # veto da dívida), subgrupos [mín, máx] (verificação de coerência), nota.
 # Tipos: observado | substituicao | projecao | triangulado | excluido | nao_aplicavel
-# (o tipo «metodo» é atribuído pelo motor aos derivados que ele próprio calcula).
+# (o tipo “metodo” é atribuído pelo motor aos derivados que ele próprio calcula).
 
 pais: Exemplária (fictício)
 ano_referencia: 2025
@@ -67,8 +67,8 @@ dados:
   # D
   balanca_comercial: {valor: -1.8, ano: 2024, fonte: "Banco central (ilustrativo)"}
   conta_corrente: {valor: -3.1, ano: 2024, fonte: "FMI BOP (ilustrativo)", valor_5a: -2.2}
-  reservas_brutas: {valor: 41.0, ano: 2024, fonte: "FMI IFS, USD mil milhões (ilustrativo)", valor_5a: 38.0}
-  importacoes_bs: {valor: 96.0, ano: 2024, fonte: "FMI BOP, USD mil milhões (ilustrativo)", valor_5a: 80.0}
+  reservas_brutas: {valor: 41.0, ano: 2024, fonte: "FMI IFS, USD bilhões (ilustrativo)", valor_5a: 38.0}
+  importacoes_bs: {valor: 96.0, ano: 2024, fonte: "FMI BOP, USD bilhões (ilustrativo)", valor_5a: 80.0}
   divida_externa: {valor: 44.0, ano: 2024, fonte: "Banco Mundial IDS (ilustrativo)"}
   servico_divida: {valor: 21.0, ano: 2024, fonte: "Banco Mundial IDS (ilustrativo)"}
   ied_liquido: {valor: 1.9, ano: 2024, fonte: "UNCTAD (ilustrativo)", valor_5a: 2.3}

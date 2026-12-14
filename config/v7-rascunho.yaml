@@ -25,7 +25,7 @@ teste_funcionalidade_para: [conflito, golpe]
 
 vetos:
   crise_bancaria:
-    nome: Crise bancária sistémica (critérios Laeven–Valencia)
+    nome: Crise bancária sistêmica (critérios Laeven–Valencia)
     categoria: macro
   racionamento:
     nome: Racionamento de divisas

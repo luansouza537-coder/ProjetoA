@@ -1,4 +1,4 @@
-"""Conversão de valores em scores individuais (Secção 4.1)."""
+"""Conversão de valores em scores individuais (Seção 4.1)."""
 from __future__ import annotations
 
 import math

@@ -1,116 +1,116 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-ROU,Roménia,crescimento_pib,Crescimento da economia,0.7,2025,medido,FMI WEO (NGDP_RPCH),
-ROU,Roménia,pib_pc_ppp,Rendimento médio por pessoa,50895.0816,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-ROU,Roménia,fbkf,Investimento,25.609,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-ROU,Roménia,producao_industrial,Crescimento da indústria,2.0547,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-ROU,Roménia,emprego_agricultura,Emprego na agricultura,10.9455,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-ROU,Roménia,va_manufatura,Peso da indústria transformadora,11.8243,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-ROU,Roménia,inflacao_ipc,Inflação,7.3,2025,medido,FMI WEO (PCPIPCH),
-ROU,Roménia,reer_desvio,Moeda cara ou barata face ao habitual,15.1554,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-ROU,Roménia,juros_reais,"Juros, descontada a inflação",0.2937,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
-ROU,Roménia,credito_privado,Crédito a famílias e empresas,22.0718,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-ROU,Roménia,npl,Crédito malparado,3.109,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-ROU,Roménia,credit_gap,Crédito acima do ritmo habitual,-4.0255,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-ROU,Roménia,capital_bancario,capital_bancario,8.567,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
-ROU,Roménia,saldo_fiscal,Saldo do orçamento antes de juros,-5.0301,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-ROU,Roménia,receita,Receita do Estado,32.7122,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-ROU,Roménia,juros_receita,Juros da dívida pública,7.9178,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-ROU,Roménia,divida_publica,Dívida pública,60.4,2025,medido,FMI WEO (GGXWDG_NGDP),
-ROU,Roménia,balanca_comercial,Exportações menos importações,-5.2462,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-ROU,Roménia,conta_corrente,Saldo com o exterior,-7.9,2025,medido,FMI WEO (BCA_NGDPD),
-ROU,Roménia,reservas_meses,Reservas em moeda estrangeira,5.5285,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-ROU,Roménia,ied_liquido,Investimento estrangeiro líquido,1.9994,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-ROU,Roménia,remessas,Dinheiro enviado por emigrantes,2.4837,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-ROU,Roménia,dep_energia,Energia importada,30.4205,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
-ROU,Roménia,desemprego,Desemprego,5.992,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-ROU,Roménia,informalidade,Emprego precário (por conta própria ou familiar),13.0458,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-ROU,Roménia,neet,Jovens sem estudar nem trabalhar,16.513,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
-ROU,Roménia,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.161,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-ROU,Roménia,gini,Desigualdade de rendimentos,0.298,2023,medido,Banco Mundial WDI (SI.POV.GINI),
-ROU,Roménia,pobreza_monetaria,Pobreza extrema,0.7,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
-ROU,Roménia,mortalidade_infantil,Mortalidade infantil,6.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-ROU,Roménia,oop_saude,Saúde paga do próprio bolso,22.9615,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-ROU,Roménia,matricula_superior,Acesso ao ensino superior,55.1683,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
-ROU,Roménia,lays,Anos de escola com aprendizagem efetiva,8.3692,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-ROU,Roménia,suicidio,Taxa de suicídio,9.62,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-ROU,Roménia,casamento_infantil,Casamento antes dos 18 anos,6.9,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
-ROU,Roménia,wgi_ge,Eficácia do governo,64.7059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-ROU,Roménia,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-ROU,Roménia,saneamento,Acesso a saneamento,90.5414,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-ROU,Roménia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-ROU,Roménia,movel,Telemóveis,119.8049,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-ROU,Roménia,internet,Utilizadores de internet,91.2905,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-ROU,Roménia,produtividade,Crescimento da produtividade,1.5458,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-ROU,Roménia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),91.045,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-ROU,Roménia,vacinacao,Crianças vacinadas contra o sarampo,78.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-ROU,Roménia,medicos,Médicos,3.625,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-ROU,Roménia,conclusao_primario,Crianças que acabam o ensino primário,80.9689,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-ROU,Roménia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,96.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-ROU,Roménia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),64.8515,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-ROU,Roménia,wgi_pv,Estabilidade política,52.9126,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-ROU,Roménia,wgi_rq,Qualidade das regras para empresas,64.2157,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-ROU,Roménia,wgi_cc,Controlo da corrupção,55.3398,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-ROU,Roménia,estado_direito,Estado de direito,61.6505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-ROU,Roménia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,5.5691,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-ROU,Roménia,participacao_feminina,Mulheres no mercado de trabalho,67.7805,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-ROU,Roménia,emp,Pressão sobre a moeda,-0.8939,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
-ROU,Roménia,divida_familias,Dívida das famílias,10.75,2024,medido,FMI Global Debt Database (HH_LS),
-ROU,Roménia,protecao_social,Pessoas com alguma proteção social,79.8,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-ROU,Roménia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.785,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-ROU,Roménia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.78,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-ROU,Roménia,esperanca_vida,Esperança de vida,76.4585,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-ROU,Roménia,homicidios,Homicídios,1.1089,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-ROU,Roménia,refugiados,Refugiados que fugiram do país,0.0165,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-ROU,Roménia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),90.625,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-ROU,Roménia,anos_escolaridade,Anos de escola esperados para uma criança,13.8211,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-ROU,Roménia,spar,"Preparação para epidemias (OMS, 0 a 100)",61.6923,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-ROU,Roménia,cpi,Perceção da corrupção (TI; 100 = muito limpo),46.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-ROU,Roménia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-ROU,Roménia,dep_cereais,Cereais importados,18.1186,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-ROU,Roménia,democracia,"Democracia (V-Dem, 0 a 100)",46.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
-ROU,Roménia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",83.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-ROU,Roménia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",77.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
-ROU,Roménia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),24.91,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-ROU,Roménia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",87.2,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
-ROU,Roménia,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
-ROU,Roménia,tfr,Filhos por mulher,1.39,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-ROU,Roménia,dependencia_idosos,População com 65 ou mais anos,20.1384,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-ROU,Roménia,saldo_migratorio,Saldo migratório,-0.1527,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-ROU,Roménia,populacao,População (milhões de habitantes),19.0203,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-ROU,Roménia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),428.678,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-ROU,Roménia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),16.2064,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
-ROU,Roménia,despesa_saude,Despesa total em saúde (% do PIB),5.709,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-ROU,Roménia,despesa_educacao,Despesa pública em educação (% do PIB),3.2788,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-ROU,Roménia,despesa_militar,Despesa militar (% do PIB),2.2812,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-ROU,Roménia,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.5166,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
-ROU,Roménia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),24.544,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-ROU,Roménia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),35.7996,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-ROU,Roménia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),22.3565,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-ROU,Roménia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.7206,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-ROU,Roménia,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),22.6823,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
-ROU,Roménia,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),19.8823,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
-ROU,Roménia,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),3.2955,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
-ROU,Roménia,massa_monetaria,Massa monetária (M2) (% do PIB),41.5056,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
-ROU,Roménia,poupanca,Poupança nacional (% do PIB),18.0477,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-ROU,Roménia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",1.1444,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-ROU,Roménia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),13.4498,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-ROU,Roménia,bolsa,Valor das empresas cotadas em bolsa (% do PIB),16.5369,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
-ROU,Roménia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),71.3367,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-ROU,Roménia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),21.8,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
-ROU,Roménia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",16.0077,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-ROU,Roménia,stress_hidrico,Água doce retirada face à disponível (%),7.6313,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
-ROU,Roménia,exportacoes,Exportações de bens e serviços (% do PIB),35.4843,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-ROU,Roménia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.1867,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-ROU,Roménia,populacao_urbana,População a viver em cidades (%),52.1729,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-ROU,Roménia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.914,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-ROU,Roménia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),3531.252,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
-ROU,Roménia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1857.344,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-ROU,Roménia,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),100403.42,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-ROU,Roménia,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",442.1617,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-ROU,Roménia,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.5842,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-ROU,Roménia,spi,Qualidade das estatísticas oficiais (pontos em 100),91.045,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-ROU,Roménia,renovaveis,Energia renovável (% do consumo final),23.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-ROU,Roménia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",16.5195,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-ROU,Roménia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),44.549,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
-ROU,Roménia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),15.2,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
-ROU,Roménia,inflacao_dezembro,Inflação de dezembro a dezembro (%),9.7,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+ROU,Romênia,crescimento_pib,Crescimento da economia,0.7,2025,medido,FMI WEO (NGDP_RPCH),
+ROU,Romênia,pib_pc_ppp,Renda média por pessoa,50895.0816,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+ROU,Romênia,fbkf,Investimento,25.609,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+ROU,Romênia,producao_industrial,Crescimento da indústria,2.0547,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+ROU,Romênia,emprego_agricultura,Emprego na agricultura,10.9455,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+ROU,Romênia,va_manufatura,Peso da indústria transformadora,11.8243,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+ROU,Romênia,inflacao_ipc,Inflação,7.3,2025,medido,FMI WEO (PCPIPCH),
+ROU,Romênia,reer_desvio,Moeda cara ou barata face ao habitual,15.1554,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+ROU,Romênia,juros_reais,"Juros, descontada a inflação",0.2937,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ROU,Romênia,credito_privado,Crédito a famílias e empresas,22.0718,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+ROU,Romênia,npl,Crédito malparado,3.109,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+ROU,Romênia,credit_gap,Crédito acima do ritmo habitual,-4.0255,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ROU,Romênia,capital_bancario,capital_bancario,8.567,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+ROU,Romênia,saldo_fiscal,Saldo do orçamento antes de juros,-5.0301,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+ROU,Romênia,receita,Receita do Estado,32.7122,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+ROU,Romênia,juros_receita,Juros da dívida pública,7.9178,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+ROU,Romênia,divida_publica,Dívida pública,60.4,2025,medido,FMI WEO (GGXWDG_NGDP),
+ROU,Romênia,balanca_comercial,Exportações menos importações,-5.2462,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+ROU,Romênia,conta_corrente,Saldo com o exterior,-7.9,2025,medido,FMI WEO (BCA_NGDPD),
+ROU,Romênia,reservas_meses,Reservas em moeda estrangeira,5.5285,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+ROU,Romênia,ied_liquido,Investimento estrangeiro líquido,1.9994,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+ROU,Romênia,remessas,Dinheiro enviado por emigrantes,2.4837,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+ROU,Romênia,dep_energia,Energia importada,30.4205,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+ROU,Romênia,desemprego,Desemprego,5.992,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+ROU,Romênia,informalidade,Emprego precário (por conta própria ou familiar),13.0458,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+ROU,Romênia,neet,Jovens sem estudar nem trabalhar,16.513,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+ROU,Romênia,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.161,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
+ROU,Romênia,gini,Desigualdade de renda,0.298,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+ROU,Romênia,pobreza_monetaria,Pobreza extrema,0.7,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+ROU,Romênia,mortalidade_infantil,Mortalidade infantil,6.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+ROU,Romênia,oop_saude,Saúde paga do próprio bolso,22.9615,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+ROU,Romênia,matricula_superior,Acesso ao ensino superior,55.1683,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+ROU,Romênia,lays,Anos de escola com aprendizagem efetiva,8.3692,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+ROU,Romênia,suicidio,Taxa de suicídio,9.62,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+ROU,Romênia,casamento_infantil,Casamento antes dos 18 anos,6.9,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+ROU,Romênia,wgi_ge,Eficácia do governo,64.7059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+ROU,Romênia,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+ROU,Romênia,saneamento,Acesso a saneamento,90.5414,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+ROU,Romênia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+ROU,Romênia,movel,Celulares,119.8049,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+ROU,Romênia,internet,Usuários de internet,91.2905,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+ROU,Romênia,produtividade,Crescimento da produtividade,1.5458,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+ROU,Romênia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),91.045,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+ROU,Romênia,vacinacao,Crianças vacinadas contra o sarampo,78.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+ROU,Romênia,medicos,Médicos,3.625,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+ROU,Romênia,conclusao_primario,Crianças que acabam o ensino primário,80.9689,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+ROU,Romênia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,96.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+ROU,Romênia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),64.8515,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+ROU,Romênia,wgi_pv,Estabilidade política,52.9126,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+ROU,Romênia,wgi_rq,Qualidade das regras para empresas,64.2157,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+ROU,Romênia,wgi_cc,Controle da corrupção,55.3398,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+ROU,Romênia,estado_direito,Estado de direito,61.6505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+ROU,Romênia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,5.5691,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+ROU,Romênia,participacao_feminina,Mulheres no mercado de trabalho,67.7805,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+ROU,Romênia,emp,Pressão sobre a moeda,-0.8939,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+ROU,Romênia,divida_familias,Dívida das famílias,10.75,2024,medido,FMI Global Debt Database (HH_LS),
+ROU,Romênia,protecao_social,Pessoas com alguma proteção social,79.8,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+ROU,Romênia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.785,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+ROU,Romênia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.78,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+ROU,Romênia,esperanca_vida,Expectativa de vida,76.4585,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+ROU,Romênia,homicidios,Homicídios,1.1089,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+ROU,Romênia,refugiados,Refugiados que fugiram do país,0.0165,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+ROU,Romênia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),90.625,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+ROU,Romênia,anos_escolaridade,Anos de escola esperados para uma criança,13.8211,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+ROU,Romênia,spar,"Preparação para epidemias (OMS, 0 a 100)",61.6923,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+ROU,Romênia,cpi,Percepção da corrupção (TI; 100 = muito limpo),46.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+ROU,Romênia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+ROU,Romênia,dep_cereais,Cereais importados,18.1186,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+ROU,Romênia,democracia,"Democracia (V-Dem, 0 a 100)",46.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+ROU,Romênia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",83.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+ROU,Romênia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",77.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+ROU,Romênia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),24.91,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+ROU,Romênia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",87.2,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+ROU,Romênia,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+ROU,Romênia,tfr,Filhos por mulher,1.39,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+ROU,Romênia,dependencia_idosos,População com 65 ou mais anos,20.1384,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+ROU,Romênia,saldo_migratorio,Saldo migratório,-0.1527,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+ROU,Romênia,populacao,População (milhões de habitantes),19.0203,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+ROU,Romênia,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),428.678,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+ROU,Romênia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),16.2064,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+ROU,Romênia,despesa_saude,Despesa total em saúde (% do PIB),5.709,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+ROU,Romênia,despesa_educacao,Despesa pública em educação (% do PIB),3.2788,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+ROU,Romênia,despesa_militar,Despesa militar (% do PIB),2.2812,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+ROU,Romênia,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.5166,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+ROU,Romênia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),24.544,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+ROU,Romênia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),35.7996,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+ROU,Romênia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),22.3565,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+ROU,Romênia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.7206,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+ROU,Romênia,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),22.6823,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+ROU,Romênia,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),19.8823,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+ROU,Romênia,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),3.2955,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+ROU,Romênia,massa_monetaria,Massa monetária (M2) (% do PIB),41.5056,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+ROU,Romênia,poupanca,Poupança nacional (% do PIB),18.0477,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+ROU,Romênia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",1.1444,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+ROU,Romênia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),13.4498,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+ROU,Romênia,bolsa,Valor das empresas cotadas em bolsa (% do PIB),16.5369,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+ROU,Romênia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),71.3367,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+ROU,Romênia,rendimento_top10,Parte da renda dos 10% mais ricos (%),21.8,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+ROU,Romênia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",16.0077,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+ROU,Romênia,stress_hidrico,Água doce retirada face à disponível (%),7.6313,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+ROU,Romênia,exportacoes,Exportações de bens e serviços (% do PIB),35.4843,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+ROU,Romênia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.1867,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+ROU,Romênia,populacao_urbana,População a viver em cidades (%),52.1729,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+ROU,Romênia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),66.914,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+ROU,Romênia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),3531.252,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+ROU,Romênia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1857.344,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+ROU,Romênia,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),100403.42,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+ROU,Romênia,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",442.1617,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+ROU,Romênia,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.5842,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+ROU,Romênia,spi,Qualidade das estatísticas oficiais (pontos em 100),91.045,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+ROU,Romênia,renovaveis,Energia renovável (% do consumo final),23.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+ROU,Romênia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",16.5195,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+ROU,Romênia,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),44.549,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+ROU,Romênia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),15.2,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+ROU,Romênia,inflacao_dezembro,Inflação de dezembro a dezembro (%),9.7,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

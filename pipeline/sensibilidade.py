@@ -1,6 +1,6 @@
 """Sensibilidade aos pesos das áreas: o ranking e a previsão de crises mudam muito com outros pesos?
 
-Cinco esquemas: os pesos do método, pesos iguais e três inclinações (económica, social, institucional) que mudam
+Cinco esquemas: os pesos do método, pesos iguais e três inclinações (econômica, social, institucional) que mudam
 a parte de cada grupo de áreas mantendo as proporções dentro do grupo. Para cada um:
 - 2025: correlação de ordem com o ranking atual, países que mudam de classe e os que mais sobem e descem;
 - backtest 2005–2021 (se já correu: `python -m pipeline backtest --pesos ESQUEMA`): AUC e diferença face aos pesos
@@ -181,15 +181,15 @@ def pagina(cfg: dict, res: dict, nomes: dict, painel_dir: pathlib.Path, pagina_f
             linhas_bt.append(f'<tr><th scope="row">{nome}</th>{"".join(cels)}</tr>')
             melhor = [ALVOS[a].lower() for a in ALVOS if comp[a][3] > 0]
             pior = [ALVOS[a].lower() for a in ALVOS if comp[a][4] < 0]
-            partes = ([f"claramente melhor em «{', '.join(melhor)}»"] if melhor else []) + \
-                     ([f"claramente pior em «{', '.join(pior)}»"] if pior else [])
+            partes = ([f"claramente melhor em “{', '.join(melhor)}”"] if melhor else []) + \
+                     ([f"claramente pior em “{', '.join(pior)}”"] if pior else [])
             frases.append(f"<li><strong>{nome}:</strong> " + ("; ".join(partes) if partes else
                           "sem diferença clara (dentro da margem de erro)") + ".</li>")
     if linhas_bt:
         bt_html = ('<h2>Que pesos antecipam melhor as crises?</h2>'
                    '<p>Backtest de 2005 a 2021: a nota que cada país teria em cada ano, com cada esquema de pesos, e as crises '
                    'dos 3 anos seguintes. AUC: 0,5 é acaso, 1 é perfeito. Por baixo, a diferença face aos pesos do método e o '
-                   'intervalo de confiança de 95% (bootstrap por país); «melhor» ou «pior» só quando o intervalo não inclui zero.</p>'
+                   'intervalo de confiança de 95% (bootstrap por país); “melhor” ou “pior” só quando o intervalo não inclui zero.</p>'
                    '<div class="tabela"><table class="cmp"><thead><tr><th>Esquema</th>'
                    + "".join(f'<th class="num">{t}</th>' for t in ALVOS.values())
                    + f'</tr></thead><tbody>{"".join(linhas_bt)}</tbody></table></div>')
@@ -197,11 +197,11 @@ def pagina(cfg: dict, res: dict, nomes: dict, painel_dir: pathlib.Path, pagina_f
     grupos_txt = "; ".join(f"{GRUPOS_TXT[g]}" for g in GRUPOS)
     corpo = f"""
 <section class="faixa secao relatorio">
-<p class="migalhas"><a href="validacao.html">← O método é fiável?</a></p>
+<p class="migalhas"><a href="validacao.html">← O método é confiável?</a></p>
 <p class="rotulo">Método v{cfg['versao']}</p>
 <h1>E se os pesos fossem outros?</h1>
 <p>Os pesos das áreas são uma escolha. Para ver quanto pesam no resultado, recalculámos tudo com quatro esquemas
-alternativos. Os grupos de áreas são três: {grupos_txt}. A coluna «grupos» dá o peso de cada um, por esta ordem.</p>
+alternativos. Os grupos de áreas são três: {grupos_txt}. A coluna “grupos” dá o peso de cada um, por esta ordem.</p>
 <h2>O ranking de 2025 muda muito?</h2>
 <p>Correlação de ordem: 1 quer dizer que a ordem dos países é igual à dos pesos do método.</p>
 <div class="tabela"><table class="cmp"><thead><tr><th>Esquema</th><th class="num">Grupos</th>

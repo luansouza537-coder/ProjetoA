@@ -3,7 +3,7 @@
 **Motivo.** Preencher lacunas do método com fontes automáticas verificadas e evitar que a educação fique sem dados
 em 2026. A configuração está em `config/v7.1.yaml` (herda a v7.0).
 
-Não confundir com a proposta `v7.1-rascunho` (dois scores, novos vetos), que continua a ser rascunho.
+Não confundir com a proposta `v7.1-rascunho` (dois scores, novos vetos), que continua sendo rascunho.
 
 ## Dados novos
 
@@ -12,7 +12,7 @@ Não confundir com a proposta `v7.1-rascunho` (dois scores, novos vetos), que co
 | **Anos esperados de escolaridade** | E (educação, 40%) | PNUD via Our World in Data | 10 → 15 anos |
 | **Subnutrição** (% da população) | E (saúde e alimentação, 20%) | FAO via Banco Mundial SN.ITK.DEFC.ZS | 15% → 2,5% |
 | **Preparação para emergências de saúde (SPAR)** | E (linha que já existia) | OMS, ODS 3.d.1, via Our World in Data | 60 → 80 |
-| **Índice de Perceção da Corrupção** | F2 (metade do peso da corrupção) | Transparência Internacional via Our World in Data | 30 → 70 |
+| **Índice de Percepção da Corrupção** | F2 (metade do peso da corrupção) | Transparência Internacional via Our World in Data | 30 → 70 |
 | **Dependência de importação de cereais** | D (linha que já existia, peso 8) | FAO via Our World in Data, calculada | 60% → 30% |
 
 Notas sobre o cálculo:
@@ -25,21 +25,21 @@ Notas sobre o cálculo:
 ## Pesos que mudam
 
 - **D:** dependência de cereais 2 → 8, balança comercial 7 → 4, remessas 8 → 5.
-- **E, saúde:** mortalidade infantil 30, despesa do próprio bolso 20, esperança de vida 30, subnutrição 20.
+- **E, saúde:** mortalidade infantil 30, despesa do próprio bolso 20, expectativa de vida 30, subnutrição 20.
 - **E, educação:** matrícula no superior 40, LAYS 20, anos esperados de escolaridade 40.
-- **F2, governação:** estabilidade política 34, qualidade regulatória 33, corrupção 33. A corrupção divide-se em
-  WGI 17 e Índice de Perceção da Corrupção 16.
+- **F2, governação:** estabilidade política 34, qualidade regulatória 33, corrupção 33. A corrupção se divide em
+  WGI 17 e Índice de Percepção da Corrupção 16.
 
 ## Fica de fora
 
-- **Pobreza multidimensional:** o Our World in Data só publica o índice MPI, não a percentagem de pobres que o
+- **Pobreza multidimensional:** o Our World in Data só publica o índice MPI, não a porcentagem de pobres que o
   método pede.
 
 ## Pipeline
 
 - `fonte: owid` aceita `colunas` (prefixos), para calcular a média de várias colunas, e `minimo_colunas`.
-- A chave da cache das séries do Our World in Data inclui a coluna, porque o mesmo gráfico pode ter várias.
-- Os pedidos ao Our World in Data levam um User-Agent genérico. O site passou a recusar o User-Agent por omissão
+- A chave do cache das séries do Our World in Data inclui a coluna, porque o mesmo gráfico pode ter várias.
+- Os pedidos ao Our World in Data levam um User-Agent genérico. O site passou a recusar o User-Agent por padrão
   do Python.
 - `ignorar_dados`: a v7.0 ignora `spar` e `dep_cereais`, e a v6.x também. Verificado: a v7.0 dá exatamente os
   mesmos resultados de antes.
@@ -71,4 +71,4 @@ educação, fome, saúde e corrupção.
 
 A dependência de cereais trata da mesma forma um país pobre que depende de importações e um país rico do mercado
 único europeu (Luxemburgo) ou uma economia que paga as importações com facilidade (Japão). Uma revisão futura pode
-ponderá-la pelo rendimento ou pelas reservas.
+ponderá-la pela renda ou pelas reservas.

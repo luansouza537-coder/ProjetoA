@@ -1,52 +1,52 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-NCL,Nova Caledónia,fbkf,Investimento,22.1189,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-NCL,Nova Caledónia,emprego_agricultura,Emprego na agricultura,1.7817,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-NCL,Nova Caledónia,va_manufatura,Peso da indústria transformadora,5.6035,2017,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-NCL,Nova Caledónia,balanca_comercial,Exportações menos importações,-16.9795,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-NCL,Nova Caledónia,ied_liquido,Investimento estrangeiro líquido,8.0561,2016,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-NCL,Nova Caledónia,remessas,Dinheiro enviado por emigrantes,7.1185,2016,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-NCL,Nova Caledónia,desemprego,Desemprego,11.174,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-NCL,Nova Caledónia,informalidade,Emprego precário (por conta própria ou familiar),14.1606,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-NCL,Nova Caledónia,neet,Jovens sem estudar nem trabalhar,24.742,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
-NCL,Nova Caledónia,informalidade_oit,Emprego informal (sem contrato nem proteção social),14.1606,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-NCL,Nova Caledónia,agua,Acesso a água potável,99.5387,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-NCL,Nova Caledónia,saneamento,Acesso a saneamento,100.0,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-NCL,Nova Caledónia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-NCL,Nova Caledónia,movel,Telemóveis,91.6764,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-NCL,Nova Caledónia,internet,Utilizadores de internet,82.0058,2017,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-NCL,Nova Caledónia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),52.9703,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-NCL,Nova Caledónia,wgi_pv,Estabilidade política,56.3107,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-NCL,Nova Caledónia,wgi_cc,Controlo da corrupção,59.7087,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-NCL,Nova Caledónia,estado_direito,Estado de direito,59.2233,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-NCL,Nova Caledónia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.011,2015,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-NCL,Nova Caledónia,participacao_feminina,Mulheres no mercado de trabalho,82.3475,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-NCL,Nova Caledónia,protecao_social,Pessoas com alguma proteção social,72.6,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-NCL,Nova Caledónia,esperanca_vida,Esperança de vida,78.921,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-NCL,Nova Caledónia,homicidios,Homicídios,3.1098,2009,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-NCL,Nova Caledónia,refugiados,Refugiados que fugiram do país,0.0,2024,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-NCL,Nova Caledónia,subnutricao,Pessoas subnutridas,4.1,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-NCL,Nova Caledónia,dep_cereais,Cereais importados,89.692,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-NCL,Nova Caledónia,tfr,Filhos por mulher,1.964,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-NCL,Nova Caledónia,dependencia_idosos,População com 65 ou mais anos,11.7777,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-NCL,Nova Caledónia,saldo_migratorio,Saldo migratório,0.149,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-NCL,Nova Caledónia,democracia,"Democracia (V-Dem, 0 a 100)",36.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-NCL,Nova Caledónia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",48.0,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-NCL,Nova Caledónia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",40.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-NCL,Nova Caledónia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.1,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-NCL,Nova Caledónia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.44,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-NCL,Nova Caledónia,gini,Desigualdade de rendimentos,0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-NCL,Nova Caledónia,pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-NCL,Nova Caledónia,populacao,População (milhões de habitantes),0.2953,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-NCL,Nova Caledónia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),8.5489,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-NCL,Nova Caledónia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),33.109,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-NCL,Nova Caledónia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),19.3729,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-NCL,Nova Caledónia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),17.0801,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-NCL,Nova Caledónia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",16.7919,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-NCL,Nova Caledónia,exportacoes,Exportações de bens e serviços (% do PIB),11.6947,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-NCL,Nova Caledónia,ied_entradas,Investimento estrangeiro que entra (% do PIB),5.9076,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-NCL,Nova Caledónia,populacao_urbana,População a viver em cidades (%),68.1718,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-NCL,Nova Caledónia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),65.094,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-NCL,Nova Caledónia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1364.731,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-NCL,Nova Caledónia,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),109361.34,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-NCL,Nova Caledónia,renovaveis,Energia renovável (% do consumo final),9.6,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-NCL,Nova Caledónia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),52.942,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+NCL,Nova Caledônia,fbkf,Investimento,22.1189,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+NCL,Nova Caledônia,emprego_agricultura,Emprego na agricultura,1.7817,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+NCL,Nova Caledônia,va_manufatura,Peso da indústria transformadora,5.6035,2017,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+NCL,Nova Caledônia,balanca_comercial,Exportações menos importações,-16.9795,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+NCL,Nova Caledônia,ied_liquido,Investimento estrangeiro líquido,8.0561,2016,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+NCL,Nova Caledônia,remessas,Dinheiro enviado por emigrantes,7.1185,2016,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+NCL,Nova Caledônia,desemprego,Desemprego,11.174,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+NCL,Nova Caledônia,informalidade,Emprego precário (por conta própria ou familiar),14.1606,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+NCL,Nova Caledônia,neet,Jovens sem estudar nem trabalhar,24.742,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+NCL,Nova Caledônia,informalidade_oit,Emprego informal (sem contrato nem proteção social),14.1606,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
+NCL,Nova Caledônia,agua,Acesso a água potável,99.5387,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+NCL,Nova Caledônia,saneamento,Acesso a saneamento,100.0,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+NCL,Nova Caledônia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+NCL,Nova Caledônia,movel,Celulares,91.6764,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+NCL,Nova Caledônia,internet,Usuários de internet,82.0058,2017,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+NCL,Nova Caledônia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),52.9703,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+NCL,Nova Caledônia,wgi_pv,Estabilidade política,56.3107,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+NCL,Nova Caledônia,wgi_cc,Controle da corrupção,59.7087,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+NCL,Nova Caledônia,estado_direito,Estado de direito,59.2233,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+NCL,Nova Caledônia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.011,2015,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+NCL,Nova Caledônia,participacao_feminina,Mulheres no mercado de trabalho,82.3475,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+NCL,Nova Caledônia,protecao_social,Pessoas com alguma proteção social,72.6,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+NCL,Nova Caledônia,esperanca_vida,Expectativa de vida,78.921,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+NCL,Nova Caledônia,homicidios,Homicídios,3.1098,2009,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+NCL,Nova Caledônia,refugiados,Refugiados que fugiram do país,0.0,2024,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+NCL,Nova Caledônia,subnutricao,Pessoas subnutridas,4.1,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+NCL,Nova Caledônia,dep_cereais,Cereais importados,89.692,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+NCL,Nova Caledônia,tfr,Filhos por mulher,1.964,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+NCL,Nova Caledônia,dependencia_idosos,População com 65 ou mais anos,11.7777,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+NCL,Nova Caledônia,saldo_migratorio,Saldo migratório,0.149,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+NCL,Nova Caledônia,democracia,"Democracia (V-Dem, 0 a 100)",36.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+NCL,Nova Caledônia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",48.0,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+NCL,Nova Caledônia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",40.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+NCL,Nova Caledônia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.1,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+NCL,Nova Caledônia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.44,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+NCL,Nova Caledônia,gini,Desigualdade de renda,0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+NCL,Nova Caledônia,pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+NCL,Nova Caledônia,populacao,População (milhões de habitantes),0.2953,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+NCL,Nova Caledônia,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),8.5489,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+NCL,Nova Caledônia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),33.109,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+NCL,Nova Caledônia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),19.3729,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+NCL,Nova Caledônia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),17.0801,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+NCL,Nova Caledônia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",16.7919,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+NCL,Nova Caledônia,exportacoes,Exportações de bens e serviços (% do PIB),11.6947,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+NCL,Nova Caledônia,ied_entradas,Investimento estrangeiro que entra (% do PIB),5.9076,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+NCL,Nova Caledônia,populacao_urbana,População a viver em cidades (%),68.1718,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+NCL,Nova Caledônia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),65.094,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+NCL,Nova Caledônia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1364.731,2021,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+NCL,Nova Caledônia,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),109361.34,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+NCL,Nova Caledônia,renovaveis,Energia renovável (% do consumo final),9.6,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+NCL,Nova Caledônia,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),52.942,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

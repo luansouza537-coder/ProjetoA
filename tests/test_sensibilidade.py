@@ -27,12 +27,12 @@ def test_substitutos_equivalentes_nao_baixam_cobertura():
 def test_rumo_dos_ultimos_10_anos():
     from pipeline.site import rumo
     subir = [(a, 50 + (a - 2015) * 1.0, "") for a in range(2015, 2026)]       # +10 por década
-    assert rumo(subir, 2025)[0] == "a melhorar depressa"
+    assert rumo(subir, 2025)[0] == "melhorando rápido"
     assert abs(rumo(subir, 2025)[1] - 10) < 1e-9
     plano = [(a, 60 + (0.5 if a % 2 else -0.5), "") for a in range(2015, 2026)]
     assert rumo(plano, 2025)[0] == "estável"
     descer = [(a, 70 - (a - 2015) * 0.5, "") for a in range(2015, 2026)]      # −5 por década
-    assert rumo(descer, 2025)[0] == "a piorar"
+    assert rumo(descer, 2025)[0] == "piorando"
     assert rumo(subir[-5:], 2025) is None                                       # poucos anos
 
 

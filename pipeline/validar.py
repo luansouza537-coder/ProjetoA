@@ -7,7 +7,7 @@ Procura, nos valores que cada país usa na avaliação do ano:
 - quebras de série (valor muito diferente da mediana dos 5 anos anteriores);
 - contradições entre fontes que medem o mesmo (diferença em percentis);
 - eventos por confirmar (defaults herdados da última edição BoC–BoE) — só aviso, não faz falhar.
-- atrasos por decidir (atrasos a credores oficiais marcados «A REVER») — só aviso, não faz falhar.
+- atrasos por decidir (atrasos a credores oficiais marcados “A REVER”) — só aviso, não faz falhar.
 
 Anomalias já revistas ficam em dados/validacao_revista.yaml (valor real, com explicação) ou foram tratadas em
 dados/correcoes.yaml. Qualquer anomalia nova faz o comando sair com código 1 (a atualização automática para).
@@ -82,7 +82,7 @@ def eventos_por_confirmar(eventos: dict, ano: int) -> list[dict]:
     for iso, anos in sorted((k, v) for k, v in eventos.items() if not str(k).startswith("_")):
         ev = (anos or {}).get(ano) or {}
         for chave, nota in (("default", "nota_default"), ("conflito", "nota_conflito")):
-            # inclui as declarações manuais de um ano anterior que se mantêm («declaração de …»): confirmar todos os anos
+            # inclui as declarações manuais de um ano anterior que se mantêm (“declaração de …”): confirmar todos os anos
             if ev.get(chave) not in (None, "nenhum") and ("última edição" in str(ev.get(nota, ""))
                                                           or "declaração de" in str(ev.get(nota, ""))):
                 out.append({"pais": iso, "indicador": chave, "ano": ano, "verificacao": "evento", "detalhe": ev[nota],
@@ -91,8 +91,8 @@ def eventos_por_confirmar(eventos: dict, ano: int) -> list[dict]:
 
 
 def atrasos_por_decidir(eventos: dict, ano: int) -> list[dict]:
-    """Atrasos a credores oficiais ou em moeda local que a regra automática não trata como incumprimento (ficam
-    marcados «A REVER» e não disparam alerta). Precisam de uma decisão em `dados/eventos.yaml`."""
+    """Atrasos a credores oficiais ou em moeda local que a regra automática não trata como calote (ficam
+    marcados “A REVER” e não disparam alerta). Precisam de uma decisão em `dados/eventos.yaml`."""
     out = []
     for iso, anos in sorted((k, v) for k, v in eventos.items() if not str(k).startswith("_")):
         ev = (anos or {}).get(ano) or {}
@@ -161,8 +161,8 @@ def validar(raiz: pathlib.Path, finais: dict, isos: set[str], ano: int, eventos:
     md += tabela(confirmar)
     decidir = atrasos_por_decidir(eventos, ano)
     md += ["## Atrasos por decidir", "",
-           "Atrasos a credores oficiais ou em moeda local registados pelo Bank of Canada / Bank of England. A regra "
-           "automática não os trata como incumprimento, por isso não há alerta grave. Decidir caso a caso em "
+           "Atrasos a credores oficiais ou em moeda local registrados pelo Bank of Canada / Bank of England. A regra "
+           "automática não os trata como calote, por isso não há alerta grave. Decidir caso a caso em "
            "`dados/eventos.yaml` (`default: atrasados` ou `default: nenhum` com a justificação).", ""]
     md += tabela(decidir)
     md += ["## Anomalias já revistas", ""] + tabela(vistas, com_nota=True)

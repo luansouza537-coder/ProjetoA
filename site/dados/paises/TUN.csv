@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 TUN,Tunísia,crescimento_pib,Crescimento da economia,2.7,2025,medido,FMI WEO (NGDP_RPCH),
-TUN,Tunísia,pib_pc_ppp,Rendimento médio por pessoa,15233.4886,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+TUN,Tunísia,pib_pc_ppp,Renda média por pessoa,15233.4886,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 TUN,Tunísia,fbkf,Investimento,15.2116,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 TUN,Tunísia,producao_industrial,Crescimento da indústria,2.8552,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 TUN,Tunísia,emprego_agricultura,Emprego na agricultura,12.4585,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -25,7 +25,7 @@ TUN,Tunísia,desemprego,Desemprego,15.108,2025,medido,Banco Mundial WDI (SL.UEM.
 TUN,Tunísia,informalidade,Emprego precário (por conta própria ou familiar),17.9408,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 TUN,Tunísia,neet,Jovens sem estudar nem trabalhar,22.648,2023,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 TUN,Tunísia,informalidade_oit,Emprego informal (sem contrato nem proteção social),17.9408,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-TUN,Tunísia,gini,Desigualdade de rendimentos,0.337,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+TUN,Tunísia,gini,Desigualdade de renda,0.337,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 TUN,Tunísia,pobreza_monetaria,Pobreza extrema,0.7,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 TUN,Tunísia,mortalidade_infantil,Mortalidade infantil,9.7,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 TUN,Tunísia,oop_saude,Saúde paga do próprio bolso,37.9398,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -38,8 +38,8 @@ TUN,Tunísia,wgi_ge,Eficácia do governo,35.7843,2025,calculado pelo método,Ban
 TUN,Tunísia,agua,Acesso a água potável,96.7328,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 TUN,Tunísia,saneamento,Acesso a saneamento,98.5373,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 TUN,Tunísia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-TUN,Tunísia,movel,Telemóveis,117.6068,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-TUN,Tunísia,internet,Utilizadores de internet,76.5,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+TUN,Tunísia,movel,Celulares,117.6068,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+TUN,Tunísia,internet,Usuários de internet,76.5,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 TUN,Tunísia,produtividade,Crescimento da produtividade,1.5792,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 TUN,Tunísia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),75.4575,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 TUN,Tunísia,vacinacao,Crianças vacinadas contra o sarampo,96.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -49,7 +49,7 @@ TUN,Tunísia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,202
 TUN,Tunísia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),34.6535,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 TUN,Tunísia,wgi_pv,Estabilidade política,19.4175,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 TUN,Tunísia,wgi_rq,Qualidade das regras para empresas,32.8431,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-TUN,Tunísia,wgi_cc,Controlo da corrupção,50.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+TUN,Tunísia,wgi_cc,Controle da corrupção,50.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 TUN,Tunísia,estado_direito,Estado de direito,40.2913,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 TUN,Tunísia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,6.2321,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 TUN,Tunísia,participacao_feminina,Mulheres no mercado de trabalho,40.8507,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -58,14 +58,14 @@ TUN,Tunísia,divida_curto_prazo,Dívida externa a pagar num ano,170.4908,2024,me
 TUN,Tunísia,protecao_social,Pessoas com alguma proteção social,53.8,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 TUN,Tunísia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.596,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 TUN,Tunísia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.48,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-TUN,Tunísia,esperanca_vida,Esperança de vida,76.711,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+TUN,Tunísia,esperanca_vida,Expectativa de vida,76.711,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 TUN,Tunísia,homicidios,Homicídios,4.6935,2020,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 TUN,Tunísia,refugiados,Refugiados que fugiram do país,0.0301,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 TUN,Tunísia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),64.375,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 TUN,Tunísia,anos_escolaridade,Anos de escola esperados para uma criança,14.4722,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 TUN,Tunísia,spar,"Preparação para epidemias (OMS, 0 a 100)",76.1538,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-TUN,Tunísia,cpi,Perceção da corrupção (TI; 100 = muito limpo),39.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-TUN,Tunísia,subnutricao,Pessoas subnutridas,2.8,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+TUN,Tunísia,cpi,Percepção da corrupção (TI; 100 = muito limpo),39.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+TUN,Tunísia,subnutricao,Pessoas subnutridas,2.8,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 TUN,Tunísia,dep_cereais,Cereais importados,68.2059,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 TUN,Tunísia,democracia,"Democracia (V-Dem, 0 a 100)",26.5,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 TUN,Tunísia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",42.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -77,7 +77,7 @@ TUN,Tunísia,tfr,Filhos por mulher,1.818,2024,projeção,Banco Mundial WDI (SP.D
 TUN,Tunísia,dependencia_idosos,População com 65 ou mais anos,9.9377,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 TUN,Tunísia,saldo_migratorio,Saldo migratório,-0.1176,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 TUN,Tunísia,populacao,População (milhões de habitantes),12.3486,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-TUN,Tunísia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),57.5028,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+TUN,Tunísia,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),57.5028,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 TUN,Tunísia,despesa_saude,Despesa total em saúde (% do PIB),7.9854,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 TUN,Tunísia,despesa_educacao,Despesa pública em educação (% do PIB),6.734,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 TUN,Tunísia,despesa_militar,Despesa militar (% do PIB),2.495,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
@@ -90,11 +90,11 @@ TUN,Tunísia,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),9.0498
 TUN,Tunísia,massa_monetaria,Massa monetária (M2) (% do PIB),85.2818,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 TUN,Tunísia,poupanca,Poupança nacional (% do PIB),4.2666,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
 TUN,Tunísia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",2.2492,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-TUN,Tunísia,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),2.6121,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+TUN,Tunísia,ajuda_externa,Ajuda externa recebida (% da renda nacional),2.6121,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 TUN,Tunísia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),7.7011,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 TUN,Tunísia,bolsa,Valor das empresas cotadas em bolsa (% do PIB),20.8385,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
 TUN,Tunísia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),37.8445,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-TUN,Tunísia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),27.0,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+TUN,Tunísia,rendimento_top10,Parte da renda dos 10% mais ricos (%),27.0,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 TUN,Tunísia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",18.8748,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 TUN,Tunísia,stress_hidrico,Água doce retirada face à disponível (%),98.1134,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 TUN,Tunísia,exportacoes,Exportações de bens e serviços (% do PIB),46.6517,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -109,6 +109,6 @@ TUN,Tunísia,capital_humano,"Capital humano: produtividade que uma criança nasc
 TUN,Tunísia,spi,Qualidade das estatísticas oficiais (pontos em 100),75.4575,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 TUN,Tunísia,renovaveis,Energia renovável (% do consumo final),11.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 TUN,Tunísia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",16.5037,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-TUN,Tunísia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),49.161,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+TUN,Tunísia,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),49.161,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 TUN,Tunísia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),24.2,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 TUN,Tunísia,inflacao_dezembro,Inflação de dezembro a dezembro (%),4.9,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

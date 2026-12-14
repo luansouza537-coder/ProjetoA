@@ -1,4 +1,4 @@
-"""Páginas extra do site: «O que mudou», fila de revisão (interna) e descargas em CSV.
+"""Páginas extra do site: “O que mudou”, fila de revisão (interna) e descargas em CSV.
 
 Usado por pipeline/site.py → gerar(). As funções de comparação não dependem do HTML e são testadas à parte.
 """
@@ -14,7 +14,7 @@ LIMIAR_NOTA = 3.0      # variação da nota (pontos) que conta como mudança mes
 LIMIAR_AREA = 3.0      # variação de uma área que se mostra como razão
 CORTES = {"Forte": 75, "Moderado": 55, "Intermédio": 40, "Frágil": 25}     # nota mínima de cada classe
 VETO_CURTO = {
-    "divida": "dívida pública alta e a subir", "inflacao": "inflação muito alta", "reservas": "reservas muito baixas",
+    "divida": "dívida pública alta e subindo", "inflacao": "inflação muito alta", "reservas": "reservas muito baixas",
     "emp": "moeda sob forte pressão", "servico_divida": "pagamento da dívida externa acima de 40% das exportações",
     "conflito": "guerra", "default": "deixou de pagar a dívida",
 }
@@ -65,7 +65,7 @@ def mudancas(antes: dict[str, dict], depois: dict[str, dict], rotulos: dict | No
         sentido = _sentido(ca, cd, delta)
         novos = sorted(rot.get(v, v) for v in _vetos(d) - _vetos(a))
         saiu = sorted(rot.get(v, v) for v in _vetos(a) - _vetos(d))
-        # Só as razões que vão no sentido da mudança: perder um alerta não explica uma descida (e vice-versa),
+        # Só as razões que vão no sentido da mudança: perder um alerta não explica uma queda (e vice-versa),
         # salvo quando um alerta foi trocado por outro.
         if novos and (sentido != 1 or saiu):
             razoes.append("novo alerta grave: " + ", ".join(novos))
@@ -81,8 +81,8 @@ def mudancas(antes: dict[str, dict], depois: dict[str, dict], rotulos: dict | No
                 razoes.append(f"a nota chegou a {CORTES[bd]}, o limite de {bd}")
             mantidos = sorted(rot.get(v, v) for v in _vetos(a) & _vetos(d))
             if mantidos and cd != bd:
-                razoes.append(("mantém o alerta grave «" if len(mantidos) == 1 else "mantém os alertas graves «")
-                              + "», «".join(mantidos) + "», que baixa a classe")
+                razoes.append(("mantém o alerta grave “" if len(mantidos) == 1 else "mantém os alertas graves “")
+                              + "”, “".join(mantidos) + "”, que baixa a classe")
         areas = []
         for b in AREAS:
             xa, xd = _f(a.get(f"bloco_{b}")), _f(d.get(f"bloco_{b}"))
@@ -126,7 +126,7 @@ def mudancas_ano(historico: pathlib.Path, ano: int, rotulos: dict | None = None)
     return mudancas(antes, depois, rotulos)
 
 
-# ---------------------------------------------------------------- página «O que mudou»
+# ---------------------------------------------------------------- página “O que mudou”
 
 def _tabela_mudancas(ms, nomes, prefixo="paises/") -> str:
     if not ms:
@@ -137,7 +137,7 @@ def _tabela_mudancas(ms, nomes, prefixo="paises/") -> str:
         cls = {1: "sobe", -1: "desce", 0: ""}[m["sentido"]]
         classe = (f'{selo(m["classe_antes"] or "")} → {selo(m["classe_depois"] or "")}'
                   if m["classe_antes"] != m["classe_depois"] else selo(m["classe_depois"] or ""))
-        casas = 1 if m["delta"] is not None and abs(m["delta"]) < 2 else 0   # 55,6 → 54,6, não «56 → 55»
+        casas = 1 if m["delta"] is not None and abs(m["delta"]) < 2 else 0   # 55,6 → 54,6, não “56 → 55”
         nota = (f'{_n(m["nota_antes"], casas)} → {_n(m["nota_depois"], casas)}'
                 if m["nota_antes"] is not None and m["nota_depois"] is not None
                 else _n(m["nota_depois"] if m["nota_depois"] is not None else m["nota_antes"], 0))
@@ -214,12 +214,12 @@ def pagina_revisao(filas: list[tuple[int, list[dict], list[str]]], nomes) -> str
                       f'<pre><code>{html.escape(chr(10).join(yaml_txt))}</code></pre></details>')
     corpo = ('<section class="faixa secao"><h1>Fila de revisão</h1><p class="lead">Página de trabalho do analista. '
              "Eventos que o sistema herdou da última edição da fonte e que ainda não foram confirmados à mão, e atrasos "
-             "a credores oficiais que a regra automática não trata como incumprimento («por decidir»). "
-             "Para cada um: verificar na fonte, declarar em <code>dados/eventos.yaml</code> com uma nota «confirmado:» "
-             "ou «revisto:», e voltar a correr o pipeline.</p>"
+             "a credores oficiais que a regra automática não trata como calote (“por decidir”). "
+             "Para cada um: verificar na fonte, declarar em <code>dados/eventos.yaml</code> com uma nota “confirmado:” "
+             "ou “revisto:”, e rodar o pipeline de novo.</p>"
              '<p class="menor">As anomalias nos dados (valores impossíveis, quebras de série, fontes contraditórias) '
              "estão no relatório <code>resultados/&lt;ano&gt;/validacao.md</code>; quando aparecem, a atualização "
-             "automática abre uma issue no GitHub.</p>" + "".join(partes) + "</section>")
+             "para e abre uma issue no GitHub.</p>" + "".join(partes) + "</section>")
     h = pagina(f"Fila de revisão — {NOME_SITE}", corpo)
     return h.replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1)
 
@@ -285,7 +285,7 @@ def _r(x):
 
 
 def secao_descargas(links: dict, ano: int, prefixo: str = "") -> str:
-    return (f'<h2 id="descargas">Descarregar os dados</h2><p class="menor">Ficheiros CSV (abrem no Excel ou no Google '
+    return (f'<h2 id="descargas">Baixar os dados</h2><p class="menor">Arquivos CSV (abrem no Excel ou no Google '
             f'Sheets). Pode usá-los livremente, citando o {NOME_SITE} e as fontes originais.</p><ul>'
             f'<li><a href="{prefixo}{links["paises"]}" download>Notas e classes de todos os países em {ano}</a> — '
             "com a nota de cada área e a margem provável da nota</li>"

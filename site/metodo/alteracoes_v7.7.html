@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-PT">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,7 +22,7 @@
 <p>Só mudam os pesos dentro das linhas: as áreas e as linhas mantêm o seu peso.</p>
 <div class="tabela"><table><thead><tr><th>Dado</th><th>Fonte</th><th>Países (último ano)</th><th>Onde</th><th>Escala</th></tr></thead><tbody><tr><td>Vacinação contra o sarampo</td><td>OMS/UNICEF via BM <code>SH.IMM.MEAS</code></td><td>237 (2024)</td><td>Social › saúde, 10%</td><td>verde 95% (meta da OMS), vermelho 80%</td></tr><tr><td>Médicos por 1.000 habitantes</td><td>OMS via BM <code>SH.MED.PHYS.ZS</code></td><td>197 (2023)</td><td>Social › saúde, 10%</td><td>verde 2,5, vermelho 1 (falta crítica, OMS)</td></tr><tr><td>Conclusão do ensino primário</td><td>UNESCO via BM <code>SE.PRM.CMPT.ZS</code></td><td>184 (2025)</td><td>Social › educação, 20%</td><td>verde 95%, vermelho 70%</td></tr><tr><td>Cozinhar com gás ou eletricidade</td><td>OMS via BM <code>EG.CFT.ACCS.ZS</code></td><td>236 (2024)</td><td>Capacidade do Estado › infraestruturas, 25%</td><td>verde 95%, vermelho 50%</td></tr></tbody></table></div>
 <p>Novos pesos dentro das linhas:</p>
-<ul><li><strong>Saúde:</strong> mortalidade infantil 25, gastos de saúde pagos pelas famílias 15, esperança de vida 25, subnutrição 15, vacinação 10, médicos 10.</li><li><strong>Educação:</strong> matrícula no superior 30, anos de escolaridade ajustados à aprendizagem 20, anos de escolaridade esperados 30, conclusão do primário 20.</li><li><strong>Infraestruturas:</strong> água, saneamento, eletricidade e cozinha limpa, 25 cada.</li></ul>
+<ul><li><strong>Saúde:</strong> mortalidade infantil 25, gastos de saúde pagos pelas famílias 15, expectativa de vida 25, subnutrição 15, vacinação 10, médicos 10.</li><li><strong>Educação:</strong> matrícula no superior 30, anos de escolaridade ajustados à aprendizagem 20, anos de escolaridade esperados 30, conclusão do primário 20.</li><li><strong>Infraestruturas:</strong> água, saneamento, eletricidade e cozinha limpa, 25 cada.</li></ul>
 <h3>Contexto (fichas e CSV, sem entrar na nota)</h3>
 <p>Exportações em % do PIB, investimento estrangeiro que entra, população urbana e participação no mercado de trabalho.</p>
 <h3>Testados e postos de parte</h3>
@@ -37,14 +37,14 @@
 <h3>Adenda: salários da OIT (só contexto)</h3>
 <p>A OIT (ILOSTAT, <code>rplumber.ilo.org</code>) passou a ser uma fonte do pipeline (<code>fonte: ilo</code> em <code>pipeline/fontes.yaml</code>, com <code>filtro</code> para o sexo e a moeda). Testei os salários para preencher os dois lugares do método que estavam vazios, mas não têm qualidade para entrar na nota:</p>
 <ul><li><strong>Salário mínimo (167 países):</strong></li><li>tem erros evidentes: Uruguai 63, Equador 87 e Camboja 0 dólares PPP por mês;</li><li>tem valores legais congelados há décadas: Ruanda 7, Geórgia 18.</li><li><strong>Salário médio (133 países):</strong></li><li>só conta os trabalhadores por conta de outrem; nos países pobres são uma minoria formal e o salário médio chega a 4 vezes o PIB por pessoa (Afeganistão, Moçambique), por isso não se pode comparar entre países;</li><li>tem quebras de série: Itália passa de 1.913 para 4.397 em 2021.</li></ul>
-<p>Ficam como <strong>contexto</strong> nas fichas. O salário mínimo só se mostra quando é de pelo menos 100 dólares PPP por mês (<code>minimo</code> na secção <code>outros</code>). As notas não mudam.</p></article></section>
+<p>Ficam como <strong>contexto</strong> nas fichas. O salário mínimo só se mostra quando é de pelo menos 100 dólares PPP por mês (<code>minimo</code> na seção <code>outros</code>). As notas não mudam.</p></article></section>
 </main>
 <footer class="rodape"><div class="faixa">
 <p><strong>Raio-X dos Países</strong> — um retrato de cada país com dados públicos. Resultados automáticos e provisórios;
 não é aconselhamento de investimento. Última atualização do site: 14 de dezembro de 2026 (a maioria dos dados é anual:
 cada ficha diz o ano de cada número).</p>
-<p><a href="../metodo.html">Como funciona</a> · <a href="../validacao.html">O método é fiável?</a> ·
-<a href="../mudou.html">O que mudou</a> · <a href="../explorar.html#descargas">Descarregar os dados</a> ·
+<p><a href="../metodo.html">Como funciona</a> · <a href="../validacao.html">O método é confiável?</a> ·
+<a href="../mudou.html">O que mudou</a> · <a href="../explorar.html#descargas">Baixar os dados</a> ·
 Dados: Banco Mundial, FMI, OMS, OIT, UCDP (Uppsala), Bank of Canada / Bank of England e Our World in Data.
 Mapa-múndi: Natural Earth (domínio público). Mapas das fichas: © colaboradores do OpenStreetMap. Bandeiras:
 flag-icons (licença MIT).</p>

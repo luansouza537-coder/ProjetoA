@@ -1,93 +1,93 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-DMA,Domínica,crescimento_pib,Crescimento da economia,4.5,2025,medido,FMI WEO (NGDP_RPCH),
-DMA,Domínica,pib_pc_ppp,Rendimento médio por pessoa,22713.1288,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-DMA,Domínica,producao_industrial,Crescimento da indústria,3.0386,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-DMA,Domínica,va_manufatura,Peso da indústria transformadora,4.7794,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-DMA,Domínica,inflacao_ipc,Inflação,0.9,2025,medido,FMI WEO (PCPIPCH),
-DMA,Domínica,reer_desvio,Moeda cara ou barata face ao habitual,0.962,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-DMA,Domínica,juros_reais,"Juros, descontada a inflação",3.7348,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
-DMA,Domínica,credito_privado,Crédito a famílias e empresas,38.093,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-DMA,Domínica,npl,Crédito malparado,8.9187,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-DMA,Domínica,credit_gap,Crédito acima do ritmo habitual,-4.6542,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-DMA,Domínica,capital_bancario,capital_bancario,10.5434,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
-DMA,Domínica,saldo_fiscal,Saldo do orçamento antes de juros,1.8292,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-DMA,Domínica,receita,Receita do Estado,57.3201,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-DMA,Domínica,juros_receita,Juros da dívida pública,4.0056,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-DMA,Domínica,divida_publica,Dívida pública,99.9,2025,medido,FMI WEO (GGXWDG_NGDP),
-DMA,Domínica,conta_corrente,Saldo com o exterior,-38.7,2025,medido,FMI WEO (BCA_NGDPD),
-DMA,Domínica,reservas_meses,Reservas em moeda estrangeira,3.8651,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-DMA,Domínica,divida_externa,Dívida externa,96.2112,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
-DMA,Domínica,servico_divida,Pagamento da dívida externa,18.5066,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
-DMA,Domínica,ied_liquido,Investimento estrangeiro líquido,6.8354,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-DMA,Domínica,remessas,Dinheiro enviado por emigrantes,5.4753,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-DMA,Domínica,mortalidade_infantil,Mortalidade infantil,33.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-DMA,Domínica,oop_saude,Saúde paga do próprio bolso,29.3264,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-DMA,Domínica,lays,Anos de escola com aprendizagem efetiva,8.0089,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-DMA,Domínica,wgi_ge,Eficácia do governo,54.4118,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-DMA,Domínica,agua,Acesso a água potável,96.9953,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-DMA,Domínica,saneamento,Acesso a saneamento,80.3664,2017,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-DMA,Domínica,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-DMA,Domínica,movel,Telemóveis,85.1899,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-DMA,Domínica,internet,Utilizadores de internet,82.0469,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-DMA,Domínica,pefa,Qualidade das estatísticas oficiais (Banco Mundial),40.7071,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-DMA,Domínica,vacinacao,Crianças vacinadas contra o sarampo,80.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-DMA,Domínica,medicos,Médicos,1.158,2018,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-DMA,Domínica,conclusao_primario,Crianças que acabam o ensino primário,91.0501,2025,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-DMA,Domínica,cozinha_limpa,Casas que cozinham com gás ou eletricidade,94.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-DMA,Domínica,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),66.8317,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-DMA,Domínica,wgi_pv,Estabilidade política,80.0971,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-DMA,Domínica,wgi_rq,Qualidade das regras para empresas,57.8431,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-DMA,Domínica,wgi_cc,Controlo da corrupção,68.932,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-DMA,Domínica,estado_direito,Estado de direito,64.0777,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-DMA,Domínica,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0075,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-DMA,Domínica,divida_curto_prazo,Dívida externa a pagar num ano,111.3479,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-DMA,Domínica,protecao_social,Pessoas com alguma proteção social,53.2,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-DMA,Domínica,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.17,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-DMA,Domínica,esperanca_vida,Esperança de vida,71.294,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-DMA,Domínica,homicidios,Homicídios,27.0634,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-DMA,Domínica,refugiados,Refugiados que fugiram do país,0.1473,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-DMA,Domínica,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),62.5,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-DMA,Domínica,anos_escolaridade,Anos de escola esperados para uma criança,13.7889,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-DMA,Domínica,spar,"Preparação para epidemias (OMS, 0 a 100)",69.3077,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-DMA,Domínica,cpi,Perceção da corrupção (TI; 100 = muito limpo),60.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-DMA,Domínica,subnutricao,Pessoas subnutridas,3.0,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-DMA,Domínica,dep_cereais,Cereais importados,97.8879,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-DMA,Domínica,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",92.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-DMA,Domínica,tfr,Filhos por mulher,1.48,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-DMA,Domínica,dependencia_idosos,População com 65 ou mais anos,13.1984,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-DMA,Domínica,saldo_migratorio,Saldo migratório,-0.3674,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-DMA,Domínica,democracia,"Democracia (V-Dem, 0 a 100)",37.6,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-DMA,Domínica,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",70.6,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-DMA,Domínica,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",72.2,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-DMA,Domínica,rsf,Liberdade de imprensa (RSF; 0 = mais livre),38.45,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-DMA,Domínica,gini,Desigualdade de rendimentos,0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-DMA,Domínica,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-DMA,Domínica,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-DMA,Domínica,informalidade_oit,Emprego informal (sem contrato nem proteção social),63.626,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-DMA,Domínica,participacao_feminina,Mulheres no mercado de trabalho,64.8679,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-DMA,Domínica,populacao,População (milhões de habitantes),0.0659,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-DMA,Domínica,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),0.7239,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-DMA,Domínica,despesa_saude,Despesa total em saúde (% do PIB),5.0076,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-DMA,Domínica,despesa_educacao,Despesa pública em educação (% do PIB),5.3857,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-DMA,Domínica,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),20.8601,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-DMA,Domínica,mulheres_parlamento,Mulheres no parlamento (% dos lugares),40.625,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-DMA,Domínica,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.2733,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-DMA,Domínica,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),38.9449,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
-DMA,Domínica,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),13.9706,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
-DMA,Domínica,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),4.2311,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
-DMA,Domínica,massa_monetaria,Massa monetária (M2) (% do PIB),80.8289,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
-DMA,Domínica,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0331,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-DMA,Domínica,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),7.9888,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
-DMA,Domínica,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),2.8833,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-DMA,Domínica,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",11.5166,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-DMA,Domínica,stress_hidrico,Água doce retirada face à disponível (%),10.0,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
-DMA,Domínica,ied_entradas,Investimento estrangeiro que entra (% do PIB),6.8354,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-DMA,Domínica,populacao_urbana,População a viver em cidades (%),73.9862,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-DMA,Domínica,salario_minimo,Salário mínimo nacional (dólares PPP por mês),999.709,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-DMA,Domínica,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",403.7832,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-DMA,Domínica,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.5447,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-DMA,Domínica,spi,Qualidade das estatísticas oficiais (pontos em 100),40.7071,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-DMA,Domínica,renovaveis,Energia renovável (% do consumo final),8.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-DMA,Domínica,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",42.2186,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-DMA,Domínica,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),34.4,2022,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
-DMA,Domínica,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.7,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+DMA,Dominica,crescimento_pib,Crescimento da economia,4.5,2025,medido,FMI WEO (NGDP_RPCH),
+DMA,Dominica,pib_pc_ppp,Renda média por pessoa,22713.1288,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+DMA,Dominica,producao_industrial,Crescimento da indústria,3.0386,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+DMA,Dominica,va_manufatura,Peso da indústria transformadora,4.7794,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+DMA,Dominica,inflacao_ipc,Inflação,0.9,2025,medido,FMI WEO (PCPIPCH),
+DMA,Dominica,reer_desvio,Moeda cara ou barata face ao habitual,0.962,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+DMA,Dominica,juros_reais,"Juros, descontada a inflação",3.7348,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+DMA,Dominica,credito_privado,Crédito a famílias e empresas,38.093,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+DMA,Dominica,npl,Crédito malparado,8.9187,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+DMA,Dominica,credit_gap,Crédito acima do ritmo habitual,-4.6542,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+DMA,Dominica,capital_bancario,capital_bancario,10.5434,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+DMA,Dominica,saldo_fiscal,Saldo do orçamento antes de juros,1.8292,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+DMA,Dominica,receita,Receita do Estado,57.3201,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+DMA,Dominica,juros_receita,Juros da dívida pública,4.0056,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+DMA,Dominica,divida_publica,Dívida pública,99.9,2025,medido,FMI WEO (GGXWDG_NGDP),
+DMA,Dominica,conta_corrente,Saldo com o exterior,-38.7,2025,medido,FMI WEO (BCA_NGDPD),
+DMA,Dominica,reservas_meses,Reservas em moeda estrangeira,3.8651,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+DMA,Dominica,divida_externa,Dívida externa,96.2112,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+DMA,Dominica,servico_divida,Pagamento da dívida externa,18.5066,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+DMA,Dominica,ied_liquido,Investimento estrangeiro líquido,6.8354,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+DMA,Dominica,remessas,Dinheiro enviado por emigrantes,5.4753,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+DMA,Dominica,mortalidade_infantil,Mortalidade infantil,33.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+DMA,Dominica,oop_saude,Saúde paga do próprio bolso,29.3264,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+DMA,Dominica,lays,Anos de escola com aprendizagem efetiva,8.0089,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+DMA,Dominica,wgi_ge,Eficácia do governo,54.4118,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+DMA,Dominica,agua,Acesso a água potável,96.9953,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+DMA,Dominica,saneamento,Acesso a saneamento,80.3664,2017,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+DMA,Dominica,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+DMA,Dominica,movel,Celulares,85.1899,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+DMA,Dominica,internet,Usuários de internet,82.0469,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+DMA,Dominica,pefa,Qualidade das estatísticas oficiais (Banco Mundial),40.7071,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+DMA,Dominica,vacinacao,Crianças vacinadas contra o sarampo,80.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+DMA,Dominica,medicos,Médicos,1.158,2018,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+DMA,Dominica,conclusao_primario,Crianças que acabam o ensino primário,91.0501,2025,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+DMA,Dominica,cozinha_limpa,Casas que cozinham com gás ou eletricidade,94.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+DMA,Dominica,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),66.8317,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+DMA,Dominica,wgi_pv,Estabilidade política,80.0971,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+DMA,Dominica,wgi_rq,Qualidade das regras para empresas,57.8431,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+DMA,Dominica,wgi_cc,Controle da corrupção,68.932,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+DMA,Dominica,estado_direito,Estado de direito,64.0777,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+DMA,Dominica,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0075,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+DMA,Dominica,divida_curto_prazo,Dívida externa a pagar num ano,111.3479,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+DMA,Dominica,protecao_social,Pessoas com alguma proteção social,53.2,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+DMA,Dominica,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.17,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+DMA,Dominica,esperanca_vida,Expectativa de vida,71.294,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+DMA,Dominica,homicidios,Homicídios,27.0634,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+DMA,Dominica,refugiados,Refugiados que fugiram do país,0.1473,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+DMA,Dominica,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),62.5,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+DMA,Dominica,anos_escolaridade,Anos de escola esperados para uma criança,13.7889,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+DMA,Dominica,spar,"Preparação para epidemias (OMS, 0 a 100)",69.3077,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+DMA,Dominica,cpi,Percepção da corrupção (TI; 100 = muito limpo),60.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+DMA,Dominica,subnutricao,Pessoas subnutridas,3.0,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+DMA,Dominica,dep_cereais,Cereais importados,97.8879,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+DMA,Dominica,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",92.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+DMA,Dominica,tfr,Filhos por mulher,1.48,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+DMA,Dominica,dependencia_idosos,População com 65 ou mais anos,13.1984,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+DMA,Dominica,saldo_migratorio,Saldo migratório,-0.3674,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+DMA,Dominica,democracia,"Democracia (V-Dem, 0 a 100)",37.6,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+DMA,Dominica,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",70.6,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+DMA,Dominica,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",72.2,2025,triangulado,Imputação prudente: percentil 25 de 13 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+DMA,Dominica,rsf,Liberdade de imprensa (RSF; 0 = mais livre),38.45,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+DMA,Dominica,gini,Desigualdade de renda,0.452,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+DMA,Dominica,pobreza_monetaria,Pobreza extrema,4.6,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+DMA,Dominica,neet,Jovens sem estudar nem trabalhar,22.254,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+DMA,Dominica,informalidade_oit,Emprego informal (sem contrato nem proteção social),63.626,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+DMA,Dominica,participacao_feminina,Mulheres no mercado de trabalho,64.8679,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+DMA,Dominica,populacao,População (milhões de habitantes),0.0659,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+DMA,Dominica,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),0.7239,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+DMA,Dominica,despesa_saude,Despesa total em saúde (% do PIB),5.0076,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+DMA,Dominica,despesa_educacao,Despesa pública em educação (% do PIB),5.3857,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+DMA,Dominica,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),20.8601,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+DMA,Dominica,mulheres_parlamento,Mulheres no parlamento (% dos lugares),40.625,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+DMA,Dominica,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),1.2733,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+DMA,Dominica,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),38.9449,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+DMA,Dominica,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),13.9706,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+DMA,Dominica,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),4.2311,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+DMA,Dominica,massa_monetaria,Massa monetária (M2) (% do PIB),80.8289,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+DMA,Dominica,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0331,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+DMA,Dominica,ajuda_externa,Ajuda externa recebida (% da renda nacional),7.9888,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+DMA,Dominica,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),2.8833,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+DMA,Dominica,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",11.5166,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+DMA,Dominica,stress_hidrico,Água doce retirada face à disponível (%),10.0,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+DMA,Dominica,ied_entradas,Investimento estrangeiro que entra (% do PIB),6.8354,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+DMA,Dominica,populacao_urbana,População a viver em cidades (%),73.9862,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+DMA,Dominica,salario_minimo,Salário mínimo nacional (dólares PPP por mês),999.709,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+DMA,Dominica,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",403.7832,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+DMA,Dominica,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.5447,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+DMA,Dominica,spi,Qualidade das estatísticas oficiais (pontos em 100),40.7071,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+DMA,Dominica,renovaveis,Energia renovável (% do consumo final),8.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+DMA,Dominica,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",42.2186,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+DMA,Dominica,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),34.4,2022,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+DMA,Dominica,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.7,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

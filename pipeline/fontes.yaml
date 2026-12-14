@@ -8,7 +8,7 @@
 #   escala: multiplicador aplicado ao valor (ex.: Gini 0–100 -> 0–1)
 #   derivado: cálculo feito pelo pipeline a partir de várias séries (ver pipeline/montar.py)
 #
-# Indicadores que não estão aqui ficam por preencher (ficheiros anuais ou dados manuais).
+# Indicadores que não estão aqui ficam por preencher (arquivos anuais ou dados manuais).
 
 anos: [2000, 2026]
 projecao_desde: 2026        # valores do FMI deste ano em diante entram como Projeção
@@ -82,7 +82,7 @@ indicadores:
   estado_direito:       {derivado: percentil_wgi, series: {est: {fonte: wb, codigo: GOV_WGI_RL.EST, source: 3}}, tipo: metodo}
   # D — concentração das exportações (v6.9)
   combustiveis_exportacoes: {fonte: wb, codigo: TX.VAL.FUEL.ZS.UN}
-  # E — género (v6.9)
+  # E — gênero (v6.9)
   participacao_feminina: {fonte: wb, codigo: SL.TLF.CACT.FM.ZS}
   # v7.0
   emp:                  {derivado: emp, series: {cambio: {fonte: wb, codigo: PA.NUS.FCRF, desde: 1990}, reservas: {fonte: wb, codigo: FI.RES.TOTL.CD, desde: 1990}}, tipo: metodo, nota: "Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"}
@@ -99,7 +99,7 @@ indicadores:
   anos_escolaridade:    {fonte: owid, codigo: expected-years-of-schooling, coluna: eys__sex_total, nome_fonte: "PNUD via Our World in Data"}
   spar:                 {fonte: owid, codigo: ihr-core-capacity-index-sdgs, colunas: ["_3_d_1__sh_ihr_caps__"], minimo_colunas: 7, nome_fonte: "OMS (ODS 3.d.1) via Our World in Data", tipo: metodo, nota: "Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)"}
   cpi:                  {fonte: owid, codigo: corruption-perceptions-index, coluna: cpi_score, nome_fonte: "Transparência Internacional via Our World in Data"}
-  subnutricao:          {fonte: wb, codigo: SN.ITK.DEFC.ZS, nome_fonte: "FAO via Banco Mundial", nota: "A FAO publica «< 2,5%» como 2,5"}
+  subnutricao:          {fonte: wb, codigo: SN.ITK.DEFC.ZS, nome_fonte: "FAO via Banco Mundial", nota: "A FAO publica “< 2,5%” como 2,5"}
   dep_cereais:          {derivado: dep_cereais, series: {importacoes: {fonte: owid, codigo: cereals-imports-vs-exports, coluna: cereals__excluding_beer__00002905__imports__005611__tonnes}, exportacoes: {fonte: owid, codigo: cereals-imports-vs-exports, coluna: cereals__excluding_beer__00002905__exports__005911__tonnes}, producao: {fonte: owid, codigo: cereal-production, coluna: cereals__00001717__production__005510__tonnes}}, tipo: metodo, nota: "FAO: importações / (produção + importações − exportações) de cereais, em %"}
   # Liberdades e direitos (bloco H na v6.9)
   democracia:           {fonte: owid, codigo: liberal-democracy-index, coluna: libdem_vdem__estimate_best, escala: 100, nome_fonte: "V-Dem via Our World in Data", nota: "Índice de democracia liberal do V-Dem (0–1) × 100"}
@@ -117,7 +117,7 @@ indicadores:
 # pelo Banco Mundial. casas = casas decimais; unidade = texto depois do valor.
 outros:
   populacao:            {fonte: wb, codigo: SP.POP.TOTL, nome: "População", unidade: "milhões de habitantes", escala: 0.000001, casas: 1}
-  pib_usd:              {fonte: wb, codigo: NY.GDP.MKTP.CD, nome: "Tamanho da economia (PIB)", unidade: "mil milhões de dólares", escala: 0.000000001, casas: 1}
+  pib_usd:              {fonte: wb, codigo: NY.GDP.MKTP.CD, nome: "Tamanho da economia (PIB)", unidade: "bilhões de dólares", escala: 0.000000001, casas: 1}
   carga_fiscal:         {fonte: wb, codigo: GC.TAX.TOTL.GD.ZS, nome: "Impostos cobrados pelo Estado", unidade: "% do PIB", casas: 1}
   despesa_saude:        {fonte: wb, codigo: SH.XPD.CHEX.GD.ZS, nome: "Despesa total em saúde", unidade: "% do PIB", casas: 1}
   despesa_educacao:     {fonte: wb, codigo: SE.XPD.TOTL.GD.ZS, nome: "Despesa pública em educação", unidade: "% do PIB", casas: 1}
@@ -134,13 +134,13 @@ outros:
   massa_monetaria:      {fonte: wb, codigo: FM.LBL.BMNY.GD.ZS, nome: "Massa monetária (M2)", unidade: "% do PIB", casas: 0}
   poupanca:             {fonte: wb, codigo: NY.GNS.ICTR.ZS, nome: "Poupança nacional", unidade: "% do PIB", casas: 1}
   rendas_recursos:      {fonte: wb, codigo: NY.GDP.TOTL.RT.ZS, nome: "Rendas de recursos naturais (petróleo, gás, minérios, florestas)", unidade: "% do PIB", casas: 1}
-  ajuda_externa:        {fonte: wb, codigo: DT.ODA.ODAT.GN.ZS, nome: "Ajuda externa recebida", unidade: "% do rendimento nacional", casas: 1}
+  ajuda_externa:        {fonte: wb, codigo: DT.ODA.ODAT.GN.ZS, nome: "Ajuda externa recebida", unidade: "% da renda nacional", casas: 1}
   alta_tecnologia:      {fonte: wb, codigo: TX.VAL.TECH.MF.ZS, nome: "Exportações de alta tecnologia", unidade: "% das exportações industriais", casas: 0}
   bolsa:                {fonte: wb, codigo: CM.MKT.LCAP.GD.ZS, nome: "Valor das empresas cotadas em bolsa", unidade: "% do PIB", casas: 0}
   conta_bancaria:       {fonte: wb, codigo: FX.OWN.TOTL.ZS, nome: "Adultos com conta bancária ou de dinheiro móvel", unidade: "%", casas: 0}
   pobreza_aprendizagem: {fonte: wb, codigo: SE.LPV.PRIM, nome: "Crianças de 10 anos que não conseguem ler um texto simples", unidade: "%", casas: 0}
   desnutricao_cronica:  {fonte: wb, codigo: SH.STA.STNT.ZS, nome: "Crianças com menos de 5 anos com baixa altura para a idade", unidade: "%", casas: 1}
-  rendimento_top10:     {fonte: wb, codigo: SI.DST.10TH.10, nome: "Parte do rendimento dos 10% mais ricos", unidade: "%", casas: 1}
+  rendimento_top10:     {fonte: wb, codigo: SI.DST.10TH.10, nome: "Parte da renda dos 10% mais ricos", unidade: "%", casas: 1}
   poluicao_ar:          {fonte: wb, codigo: EN.ATM.PM25.MC.M3, nome: "Poluição do ar (partículas finas PM2,5)", unidade: "µg/m³ (a OMS recomenda até 5)", casas: 0}
   stress_hidrico:       {fonte: wb, codigo: ER.H2O.FWST.ZS, nome: "Água doce retirada face à disponível", unidade: "%", casas: 0}
   exportacoes:          {fonte: wb, codigo: NE.EXP.GNFS.ZS, nome: "Exportações de bens e serviços", unidade: "% do PIB", casas: 0}     # v7.7
@@ -159,7 +159,7 @@ outros:
   spi:                  {fonte: wb, codigo: IQ.SPI.OVRL, nome_fonte: "Banco Mundial (Statistical Performance Indicators)", nome: "Qualidade das estatísticas oficiais", unidade: "pontos em 100", casas: 0}   # v8.0 (saiu da nota)
   renovaveis:           {fonte: wb, codigo: EG.FEC.RNEW.ZS, nome: "Energia renovável", unidade: "% do consumo final", casas: 0}
   materias_primas:      {derivado: soma, series: {metais: {fonte: wb, codigo: TX.VAL.MMTL.ZS.UN}, agricolas: {fonte: wb, codigo: TX.VAL.AGRI.ZS.UN}, alimentos: {fonte: wb, codigo: TX.VAL.FOOD.ZS.UN}}, nome: "Minérios, metais, alimentos e matérias-primas agrícolas", unidade: "% das exportações de bens", casas: 0}   # v7.9 (testado na nota e posto de parte)
-  parte_salarios:       {fonte: ilo, codigo: LAP_2GDP_NOC_RT_A, nome_fonte: "OIT (ILOSTAT)", nome: "Parte do rendimento do país que vai para quem trabalha", unidade: "% do PIB", casas: 0}   # v7.9
+  parte_salarios:       {fonte: ilo, codigo: LAP_2GDP_NOC_RT_A, nome_fonte: "OIT (ILOSTAT)", nome: "Parte da renda do país que vai para quem trabalha", unidade: "% do PIB", casas: 0}   # v7.9
   inseguranca_alimentar: {fonte: wb, codigo: SN.ITK.MSFI.ZS, nome_fonte: "FAO via Banco Mundial", nome: "População com insegurança alimentar moderada ou grave", unidade: "%", casas: 0}   # v7.9
   inflacao_dezembro:    {fonte: imf, codigo: PCPIEPCH, nome_fonte: "FMI WEO", nome: "Inflação de dezembro a dezembro", unidade: "%", casas: 1}   # v7.9
 
@@ -186,22 +186,22 @@ perfis:
        # revisão de 2026: uniões monetárias e economias que usam a moeda de outro país (estavam no P4 por omissão)
        BEN, BFA, CIV, GNB, MLI, NER, SEN, TGO,          # UEMOA (franco CFA da África Ocidental)
        CMR, CAF, TCD, COG, GNQ, GAB,                    # CEMAC (franco CFA da África Central)
-       ATG, DMA, GRD, KNA, LCA, VCT,                    # ECCU (dólar das Caraíbas Orientais)
+       ATG, DMA, GRD, KNA, LCA, VCT,                    # ECCU (dólar do Caribe Oriental)
        AND, MCO, SMR, MAF,                              # euro
        BGR,                                             # conselho monetário desde 1997; euro desde 2026
        LIE,                                             # franco suíço
        KIR, TUV, NRU,                                   # dólar australiano
        TCA, VGB, PRI, GUM, ASM, VIR, MNP,               # dólar americano
-       CUW, SXM,                                        # união monetária de Curaçau e São Martinho
+       CUW, SXM,                                        # união monetária de Curaçao e São Martinho
        IMN, CHI, FRO, GRL]                              # libra / coroa dinamarquesa (sem política monetária)
   P3: [IRL, LUX, MLT, CYP, SGP, HKG]
 
-# Rendimento (Banco Mundial) -> grupo do método
+# Renda (Banco Mundial) -> grupo do método
 rendimento:
   HIC: alto
   UMC: medio_alto
   LMC: medio_baixo
   LIC: baixo
 
-# Tipo de empréstimo do Banco Mundial: IDA e blend = sem acesso a mercado (têm DSA de baixo rendimento)
+# Tipo de empréstimo do Banco Mundial: IDA e blend = sem acesso a mercado (têm DSA de baixo renda)
 sem_acesso_mercado: [IDX, IDB]

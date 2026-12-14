@@ -18,7 +18,7 @@ NOMES_FONTE = {"wb": "Banco Mundial (WDI)", "imf": "FMI", "wgi": "Banco Mundial 
                "ilo": "OIT (ILOSTAT)"}
 GRUPOS_DIVIDA = {"avancada": "avançadas", "emergente": "emergentes", "fronteira": "fronteira",
                  "fx": "dívida sobretudo externa", "uniao_monetaria": "uniões monetárias africanas"}
-JANELA_TXT = {"macro": "dados macroeconómicos", "indice_anual": "índices anuais", "inquerito": "inquéritos",
+JANELA_TXT = {"macro": "dados macroeconômicos", "indice_anual": "índices anuais", "inquerito": "pesquisas",
               "periodico": "avaliações periódicas"}
 TIPO_TXT = {"metodo": "calculado pelo método", "substituicao": "substituto (indicador parecido)"}
 
@@ -60,7 +60,7 @@ def _serie_txt(s: dict) -> str:
 def fonte_txt(fid: str, fontes: dict, alternativas: list, equivalentes: list = ()) -> str:
     spec = (fontes.get("indicadores") or {}).get(fid)
     if not spec:
-        return '<span class="menor">ainda sem fonte automática — fica em falta em todos os países</span>'
+        return '<span class="menor">ainda sem fonte automática — fica ausente em todos os países</span>'
     if "derivado" in spec:
         partes = " + ".join(_serie_txt(s) for s in spec["series"].values())
         txt = f"calculado a partir de {partes}"
@@ -70,7 +70,7 @@ def fonte_txt(fid: str, fontes: dict, alternativas: list, equivalentes: list = (
         rot = TIPO_TXT[spec["tipo"]]
         if spec["tipo"] == "substituicao":
             rot = ("substituto equivalente (mede o mesmo; não baixa a cobertura)" if fid in equivalentes
-                   else "substituto aproximado (mede algo parecido; conta como dado menos fiável)")
+                   else "substituto aproximado (mede algo parecido; conta como dado menos confiável)")
         txt += f'<br><span class="menor">{rot}'
         txt += f": {html.escape(spec['nota'])}</span>" if spec.get("nota") else "</span>"
     if "alternativa" in spec and fid in alternativas:
@@ -140,7 +140,7 @@ def alertas_txt(cfg: dict) -> str:
             continue
         txt = VETO_TXT.get(vid, v["nome"])
         if vid == "divida":
-            txt += f" «A subir»: mais de {_x(v.get('crescente_pp', 3))} pontos do PIB em 5 anos."
+            txt += f" “A subir”: mais de {_x(v.get('crescente_pp', 3))} pontos do PIB em 5 anos."
         itens.append(f'<tr><td>{html.escape(txt)}</td><td class="menor"><code>{vid}</code> · {html.escape(v["nome"])}'
                      f' · {"existencial" if v["categoria"] == "existencial" else "macro"}</td></tr>')
     return ('<div class="tabela"><table><thead><tr><th>Alerta grave</th><th>Regra técnica</th></tr></thead><tbody>'
@@ -151,14 +151,14 @@ def limites_txt(cfg: dict) -> str:
     itens = []
     for t in cfg.get("teto_instituicoes") or []:
         if t.get("ativo"):
-            itens.append(f"<li>Área «{AREAS[t['bloco']][0]}» abaixo de {_x(t['limiar'])} → no máximo "
+            itens.append(f"<li>Área “{AREAS[t['bloco']][0]}” abaixo de {_x(t['limiar'])} → no máximo "
                          f"<strong>{t['teto']}</strong> ({html.escape(t.get('motivo', ''))}).</li>")
     for t in cfg.get("teto_dados") or []:
         itens.append(f"<li>Dados para menos de {_x(t['fit_share_min'])}% do que o método avalia → no máximo "
                      f"<strong>{t['teto']}</strong>.</li>")
     tb = cfg.get("teto_bloco_critico") or {}
     if tb.get("ativo"):
-        itens.append(f"<li>Uma área económica ({', '.join(tb['blocos'])}) abaixo de {_x(tb['limiar'])} → no máximo "
+        itens.append(f"<li>Uma área econômica ({', '.join(tb['blocos'])}) abaixo de {_x(tb['limiar'])} → no máximo "
                      f"{tb['um_bloco']}; duas → {tb['dois_blocos']}.</li>")
     return "<ul>" + "".join(itens) + "</ul>"
 
@@ -171,21 +171,21 @@ def dados_em_falta_txt(cfg: dict) -> str:
     jan = ", ".join(f"{JANELA_TXT.get(k, k)} {v} anos" for k, v in cfg["janelas"].items())
     itens = [
         f"<li><strong>Idade máxima dos dados:</strong> {jan}. Mais antigos ficam de fora.</li>",
-        "<li><strong>Indicador em falta:</strong> não conta como zero; a área faz a média só com os que existem "
+        "<li><strong>Indicador ausente:</strong> não conta como zero; a área faz a média só com os que existem "
         "(os pesos são redistribuídos dentro da linha e da área).</li>",
-        f"<li><strong>Cobertura dos dados</strong> (a percentagem mostrada em cada ficha): cada indicador vale o seu peso "
-        f"total; desconta-se {', '.join(f'{TIPO_TXT.get(k, k)} {_x(v * 100)}%' for k, v in pen.items() if v)} do peso "
+        f"<li><strong>Cobertura dos dados</strong> (a porcentagem mostrada em cada ficha): cada indicador vale o seu peso "
+        f"total; é descontado: {', '.join(f'{TIPO_TXT.get(k, k)} {_x(v * 100)}%' for k, v in pen.items() if v)} do peso "
         "de cada valor desse tipo.</li>",
         f"<li><strong>Nota exige</strong> pelo menos {cm['blocos']} áreas com {_x(cm['cobertura_bloco'] * 100)}% dos "
-        f"dados, uma delas económica ({', '.join(cm.get('pelo_menos_um_macro') or [])}).</li>",
+        f"dados, uma delas econômica ({', '.join(cm.get('pelo_menos_um_macro') or [])}).</li>",
     ]
     if enc.get("ativo"):
         itens.append(f"<li><strong>Área com poucos dados</strong> (menos de {_x(enc['cobertura'] * 100)}%): a nota da área "
                      f"é puxada para {_x(enc['alvo'])} em proporção ao que falta, só para baixo.</li>")
     if imp.get("ativo"):
         itens.append(f"<li><strong>Estimativa prudente</strong> para {len(imp['indicadores'])} indicadores-chave quando o "
-                     f"país não os publica: o percentil {imp['percentil']} (o «quarto pior») dos países da mesma região e "
-                     f"rendimento, com pelo menos {imp['minimo_dadores']} países. Indicadores: "
+                     f"país não os publica: o percentil {imp['percentil']} (o “quarto pior”) dos países da mesma região e "
+                     f"renda, com pelo menos {imp['minimo_dadores']} países. Indicadores: "
                      + ", ".join(f"<code>{i}</code>" for i in imp["indicadores"]) + ".</li>")
     tr = cfg["trajetoria"]
     itens.append(f"<li><strong>Tendência:</strong> se os indicadores de uma área melhoraram em média mais de "
@@ -247,7 +247,7 @@ def tabela_decomposicao(r: dict, nome: str) -> str:
             f'<th class="num">Nota da área</th><th class="num">Conta para a nota</th></tr></thead><tbody>{corpo}{pe}'
             f'<tr><th scope="row">Nota geral</th><td colspan="2"></td><td class="opc" colspan="2"></td><td></td>'
             f'<td class="num"><strong>{_n(score, 1)}</strong></td></tr></tbody></table></div>'
-            '<p class="menor">«Conta para a nota» = peso × dados × nota da área, a dividir pela soma de peso × dados de '
+            '<p class="menor">“Conta para a nota” = peso × dados × nota da área, a dividir pela soma de peso × dados de '
             "todas as áreas. Uma área com menos dados pesa menos. A soma da última coluna é a nota.</p>")
 
 
@@ -273,13 +273,13 @@ def exemplo_calculo(r: dict, nome: str) -> str:
     return (f"<p>Primeiro, cada indicador vira uma nota de 0 a 100 com a escala da tabela acima. A média ponderada dos "
             f"indicadores de cada área (só os que existem) dá a nota da área. Abra cada área para ver os números do exemplo "
             f"({html.escape(nome)}):</p>" + "".join(areas)
-            + "<p>Depois, as áreas juntam-se assim:</p>" + tabela_decomposicao(r, nome))
+            + "<p>Depois, as áreas se juntam assim:</p>" + tabela_decomposicao(r, nome))
 
 
 # ---------------------------------------------------------------- histórico de versões
 
 def _resumo_alteracoes(md: str) -> str:
-    """Primeira frase do motivo/critério/problema de um ficheiro docs/alteracoes_vX.md."""
+    """Primeira frase do motivo/critério/problema de um arquivo docs/alteracoes_vX.md."""
     for par in md.split("\n\n")[1:]:
         txt = re.sub(r"\*\*[^*]+\*\*\s*", "", par.strip()).replace("Motivo:", "").strip()
         txt = re.sub(r"`([^`]+)`", r"\1", txt)
@@ -331,14 +331,14 @@ def pagina_tecnico(raiz: pathlib.Path, saida: pathlib.Path, cfg: dict, fontes: d
         r, nome = exemplo
         ex = (f'<h2 id="exemplo">Exemplo completo: {html.escape(nome)} ({ano})</h2>' + exemplo_calculo(r, nome)
               + "<p>Por fim, a classe: a nota dá a classe pelos limites acima; cada alerta grave baixa um degrau, "
-                "e os limites de classe aplicam-se no fim.</p>")
+                "e os limites de classe se aplicam no fim.</p>")
     corpo = f"""
 <section class="faixa secao relatorio">
 <p class="migalhas"><a href="../metodo.html">← Como funciona</a></p>
 <p class="rotulo">Método v{versao}</p>
 <h1>Documento técnico</h1>
 <p>Todas as regras do método em uso, geradas automaticamente a partir da configuração que calcula as notas — por isso
-este documento corresponde sempre ao que está publicado. Com estes ficheiros e o código, qualquer pessoa pode
+este documento corresponde sempre ao que está publicado. Com estes arquivos e o código, qualquer pessoa pode
 refazer a nota de qualquer país.</p>
 <ul>
 <li><a href="config_v{versao}.yaml">Configuração completa v{versao}</a> (YAML, todas as regras numéricas)
@@ -349,7 +349,7 @@ refazer a nota de qualquer país.</p>
 </ul>
 
 <h2>1. Áreas e pesos</h2>
-<p>{n_ind} indicadores em 9 áreas ({sem_fonte} ainda sem fonte automática, que ficam em falta em todos os países — é por
+<p>{n_ind} indicadores em 9 áreas ({sem_fonte} ainda sem fonte automática, que ficam ausentes em todos os países — é por
 isso que nenhum país tem dados para mais de {_x(int(cobertura_maxima(cfg, fontes)))}% do que o método avalia). A nota geral é a média das áreas com estes pesos (uma área com poucos dados pesa
 menos, em proporção aos dados que tem).</p>
 <div class="tabela"><table class="cmp"><thead><tr><th>Área</th><th class="num">Peso</th></tr></thead><tbody>{pesos}</tbody></table></div>
@@ -358,13 +358,13 @@ menos, em proporção aos dados que tem).</p>
 <p>{cortes}; abaixo de {_x(cfg["classes"]["Frágil"])}, Crítico.</p>
 <h3>Alertas graves</h3>
 <p>Um alerta grave baixa a classe um degrau, sem passar abaixo de Frágil; dois ou mais levam a Crítico. A guerra e o
-incumprimento da dívida são «existenciais»: se o Estado continua a funcionar normalmente, baixam um degrau e o país
+calote da dívida são “existenciais”: se o Estado continua funcionando normalmente, baixam um degrau e o país
 fica no máximo em Moderado; se deixou de funcionar, baixam dois degraus.</p>
 {alertas_txt(cfg)}
 <h3>Limites de classe</h3>
 {limites_txt(cfg)}
 
-<h2>3. Dados em falta, antigos ou estimados</h2>
+<h2>3. Dados faltantes, antigos ou estimados</h2>
 {dados_em_falta_txt(cfg)}
 
 <h2>4. Perfis de país</h2>
@@ -372,7 +372,7 @@ fica no máximo em Moderado; se deixou de funcionar, baixam dois degraus.</p>
 {perfis_txt(cfg)}
 
 <h2>5. Todos os indicadores</h2>
-<p>«Peso» é o peso dentro da área e, por baixo, no total da nota (com todos os dados presentes). «Valor → nota»
+<p>“Peso” é o peso dentro da área e, por baixo, no total da nota (com todos os dados presentes). “Valor → nota”
 diz que valor dá 100 e qual dá 0; entre os dois, a nota muda em linha reta.</p>
 {tabelas}
 {ex}

@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 ITA,Itália,crescimento_pib,Crescimento da economia,0.5,2025,medido,FMI WEO (NGDP_RPCH),
-ITA,Itália,pib_pc_ppp,Rendimento médio por pessoa,62802.5108,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+ITA,Itália,pib_pc_ppp,Renda média por pessoa,62802.5108,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 ITA,Itália,fbkf,Investimento,21.8347,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 ITA,Itália,producao_industrial,Crescimento da indústria,0.7914,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 ITA,Itália,emprego_agricultura,Emprego na agricultura,3.3472,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -26,7 +26,7 @@ ITA,Itália,desemprego,Desemprego,6.391,2025,medido,Banco Mundial WDI (SL.UEM.TO
 ITA,Itália,informalidade,Emprego precário (por conta própria ou familiar),14.3497,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ITA,Itália,neet,Jovens sem estudar nem trabalhar,9.909,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ITA,Itália,informalidade_oit,Emprego informal (sem contrato nem proteção social),8.353,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-ITA,Itália,gini,Desigualdade de rendimentos,0.343,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+ITA,Itália,gini,Desigualdade de renda,0.343,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 ITA,Itália,pobreza_monetaria,Pobreza extrema,0.9,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 ITA,Itália,mortalidade_infantil,Mortalidade infantil,2.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ITA,Itália,oop_saude,Saúde paga do próprio bolso,22.3098,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -37,8 +37,8 @@ ITA,Itália,wgi_ge,Eficácia do governo,79.902,2025,calculado pelo método,Banco
 ITA,Itália,agua,Acesso a água potável,99.917,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 ITA,Itália,saneamento,Acesso a saneamento,99.8849,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 ITA,Itália,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-ITA,Itália,movel,Telemóveis,132.5751,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-ITA,Itália,internet,Utilizadores de internet,89.2207,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+ITA,Itália,movel,Celulares,132.5751,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+ITA,Itália,internet,Usuários de internet,89.2207,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 ITA,Itália,produtividade,Crescimento da produtividade,0.8003,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 ITA,Itália,pefa,Qualidade das estatísticas oficiais (Banco Mundial),90.9313,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 ITA,Itália,vacinacao,Crianças vacinadas contra o sarampo,95.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -48,7 +48,7 @@ ITA,Itália,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,2024,
 ITA,Itália,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),83.6634,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 ITA,Itália,wgi_pv,Estabilidade política,60.6796,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 ITA,Itália,wgi_rq,Qualidade das regras para empresas,75.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-ITA,Itália,wgi_cc,Controlo da corrupção,71.3592,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+ITA,Itália,wgi_cc,Controle da corrupção,71.3592,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 ITA,Itália,estado_direito,Estado de direito,71.8447,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 ITA,Itália,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,2.6318,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 ITA,Itália,participacao_feminina,Mulheres no mercado de trabalho,69.9991,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -57,14 +57,14 @@ ITA,Itália,divida_familias,Dívida das famílias,36.1073,2024,medido,FMI Global
 ITA,Itália,protecao_social,Pessoas com alguma proteção social,88.8,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 ITA,Itália,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.821,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 ITA,Itália,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-ITA,Itália,esperanca_vida,Esperança de vida,83.9512,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+ITA,Itália,esperanca_vida,Expectativa de vida,83.9512,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 ITA,Itália,homicidios,Homicídios,0.5681,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 ITA,Itália,refugiados,Refugiados que fugiram do país,0.0005,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 ITA,Itália,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),97.5,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 ITA,Itália,anos_escolaridade,Anos de escola esperados para uma criança,16.8399,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 ITA,Itália,spar,"Preparação para epidemias (OMS, 0 a 100)",68.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-ITA,Itália,cpi,Perceção da corrupção (TI; 100 = muito limpo),54.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-ITA,Itália,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+ITA,Itália,cpi,Percepção da corrupção (TI; 100 = muito limpo),54.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+ITA,Itália,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 ITA,Itália,dep_cereais,Cereais importados,74.9481,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 ITA,Itália,democracia,"Democracia (V-Dem, 0 a 100)",64.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 ITA,Itália,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",87.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -76,7 +76,7 @@ ITA,Itália,tfr,Filhos por mulher,1.18,2024,projeção,Banco Mundial WDI (SP.DYN
 ITA,Itália,dependencia_idosos,População com 65 ou mais anos,25.0981,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 ITA,Itália,saldo_migratorio,Saldo migratório,0.1281,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 ITA,Itália,populacao,População (milhões de habitantes),58.9157,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-ITA,Itália,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),2551.557,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+ITA,Itália,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),2551.557,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 ITA,Itália,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),25.6045,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 ITA,Itália,despesa_saude,Despesa total em saúde (% do PIB),8.4444,2024,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 ITA,Itália,despesa_educacao,Despesa pública em educação (% do PIB),4.0678,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -92,7 +92,7 @@ ITA,Itália,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, miné
 ITA,Itália,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),11.8911,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 ITA,Itália,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),86.0191,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 ITA,Itália,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),5.4968,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-ITA,Itália,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),25.8,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+ITA,Itália,rendimento_top10,Parte da renda dos 10% mais ricos (%),25.8,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 ITA,Itália,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",14.2918,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 ITA,Itália,stress_hidrico,Água doce retirada face à disponível (%),29.7674,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 ITA,Itália,exportacoes,Exportações de bens e serviços (% do PIB),32.227,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -106,6 +106,6 @@ ITA,Itália,capital_humano,"Capital humano: produtividade que uma criança nasci
 ITA,Itália,spi,Qualidade das estatísticas oficiais (pontos em 100),90.9313,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 ITA,Itália,renovaveis,Energia renovável (% do consumo final),17.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 ITA,Itália,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",14.3174,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-ITA,Itália,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),58.452,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+ITA,Itália,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),58.452,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 ITA,Itália,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),1.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 ITA,Itália,inflacao_dezembro,Inflação de dezembro a dezembro (%),1.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

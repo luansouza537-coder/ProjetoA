@@ -1,116 +1,116 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-MUS,Maurícia,crescimento_pib,Crescimento da economia,3.2,2025,medido,FMI WEO (NGDP_RPCH),
-MUS,Maurícia,pib_pc_ppp,Rendimento médio por pessoa,33666.6436,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-MUS,Maurícia,fbkf,Investimento,19.7405,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-MUS,Maurícia,producao_industrial,Crescimento da indústria,0.7004,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-MUS,Maurícia,emprego_agricultura,Emprego na agricultura,4.711,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-MUS,Maurícia,va_manufatura,Peso da indústria transformadora,11.2337,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-MUS,Maurícia,inflacao_ipc,Inflação,3.7,2025,medido,FMI WEO (PCPIPCH),
-MUS,Maurícia,juros_reais,"Juros, descontada a inflação",4.8915,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
-MUS,Maurícia,credito_privado,Crédito a famílias e empresas,72.0328,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-MUS,Maurícia,npl,Crédito malparado,3.4505,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-MUS,Maurícia,credit_gap,Crédito acima do ritmo habitual,-8.8944,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-MUS,Maurícia,capital_bancario,capital_bancario,9.0583,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
-MUS,Maurícia,saldo_fiscal,Saldo do orçamento antes de juros,-0.3559,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-MUS,Maurícia,receita,Receita do Estado,26.9284,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-MUS,Maurícia,juros_receita,Juros da dívida pública,12.7789,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-MUS,Maurícia,divida_publica,Dívida pública,86.8,2025,medido,FMI WEO (GGXWDG_NGDP),
-MUS,Maurícia,balanca_comercial,Exportações menos importações,-9.8699,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-MUS,Maurícia,conta_corrente,Saldo com o exterior,-7.0,2025,medido,FMI WEO (BCA_NGDPD),
-MUS,Maurícia,reservas_meses,Reservas em moeda estrangeira,5.1613,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-MUS,Maurícia,divida_externa,Dívida externa,126.5424,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
-MUS,Maurícia,servico_divida,Pagamento da dívida externa,5.8297,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
-MUS,Maurícia,ied_liquido,Investimento estrangeiro líquido,-6.4447,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-MUS,Maurícia,remessas,Dinheiro enviado por emigrantes,1.9204,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-MUS,Maurícia,desemprego,Desemprego,5.635,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-MUS,Maurícia,informalidade,Emprego precário (por conta própria ou familiar),14.8796,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-MUS,Maurícia,neet,Jovens sem estudar nem trabalhar,13.944,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
-MUS,Maurícia,informalidade_oit,Emprego informal (sem contrato nem proteção social),23.451,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-MUS,Maurícia,gini,Desigualdade de rendimentos,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-MUS,Maurícia,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-MUS,Maurícia,mortalidade_infantil,Mortalidade infantil,13.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-MUS,Maurícia,oop_saude,Saúde paga do próprio bolso,45.2427,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-MUS,Maurícia,matricula_superior,Acesso ao ensino superior,45.7771,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
-MUS,Maurícia,lays,Anos de escola com aprendizagem efetiva,9.4057,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-MUS,Maurícia,suicidio,Taxa de suicídio,10.52,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-MUS,Maurícia,wgi_ge,Eficácia do governo,76.9608,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-MUS,Maurícia,agua,Acesso a água potável,99.9265,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-MUS,Maurícia,saneamento,Acesso a saneamento,97.3737,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-MUS,Maurícia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-MUS,Maurícia,movel,Telemóveis,172.6836,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-MUS,Maurícia,internet,Utilizadores de internet,73.3079,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-MUS,Maurícia,produtividade,Crescimento da produtividade,3.2898,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-MUS,Maurícia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),80.4412,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-MUS,Maurícia,vacinacao,Crianças vacinadas contra o sarampo,98.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-MUS,Maurícia,medicos,Médicos,1.436,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-MUS,Maurícia,conclusao_primario,Crianças que acabam o ensino primário,83.25,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-MUS,Maurícia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-MUS,Maurícia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),70.297,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-MUS,Maurícia,wgi_pv,Estabilidade política,77.1845,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-MUS,Maurícia,wgi_rq,Qualidade das regras para empresas,81.8627,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-MUS,Maurícia,wgi_cc,Controlo da corrupção,65.0485,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-MUS,Maurícia,estado_direito,Estado de direito,74.2718,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-MUS,Maurícia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0004,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-MUS,Maurícia,participacao_feminina,Mulheres no mercado de trabalho,68.123,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-MUS,Maurícia,emp,Pressão sobre a moeda,-1.0286,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
-MUS,Maurícia,divida_familias,Dívida das famílias,31.4462,2022,medido,FMI Global Debt Database (HH_LS),
-MUS,Maurícia,divida_curto_prazo,Dívida externa a pagar num ano,131.1464,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-MUS,Maurícia,protecao_social,Pessoas com alguma proteção social,74.7,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-MUS,Maurícia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.689,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-MUS,Maurícia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.79,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-MUS,Maurícia,esperanca_vida,Esperança de vida,73.789,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-MUS,Maurícia,homicidios,Homicídios,2.2725,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-MUS,Maurícia,refugiados,Refugiados que fugiram do país,0.0228,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-MUS,Maurícia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),89.375,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-MUS,Maurícia,anos_escolaridade,Anos de escola esperados para uma criança,15.0894,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-MUS,Maurícia,spar,"Preparação para epidemias (OMS, 0 a 100)",42.8462,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-MUS,Maurícia,cpi,Perceção da corrupção (TI; 100 = muito limpo),51.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-MUS,Maurícia,subnutricao,Pessoas subnutridas,4.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-MUS,Maurícia,dep_cereais,Cereais importados,100.0,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-MUS,Maurícia,democracia,"Democracia (V-Dem, 0 a 100)",63.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
-MUS,Maurícia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",87.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-MUS,Maurícia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",88.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
-MUS,Maurícia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),28.74,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-MUS,Maurícia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",81.4,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
-MUS,Maurícia,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
-MUS,Maurícia,tfr,Filhos por mulher,1.44,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-MUS,Maurícia,dependencia_idosos,População com 65 ou mais anos,14.1146,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-MUS,Maurícia,saldo_migratorio,Saldo migratório,-0.2238,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-MUS,Maurícia,populacao,População (milhões de habitantes),1.2437,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-MUS,Maurícia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),16.1578,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-MUS,Maurícia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),20.5321,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
-MUS,Maurícia,despesa_saude,Despesa total em saúde (% do PIB),5.5654,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-MUS,Maurícia,despesa_educacao,Despesa pública em educação (% do PIB),4.2474,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-MUS,Maurícia,despesa_militar,Despesa militar (% do PIB),0.1455,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-MUS,Maurícia,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.2618,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
-MUS,Maurícia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),17.374,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-MUS,Maurícia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),27.9743,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-MUS,Maurícia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),17.9104,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-MUS,Maurícia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.5363,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-MUS,Maurícia,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),75.9965,2022,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
-MUS,Maurícia,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),12.1662,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
-MUS,Maurícia,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),4.4625,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
-MUS,Maurícia,massa_monetaria,Massa monetária (M2) (% do PIB),142.3216,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
-MUS,Maurícia,poupanca,Poupança nacional (% do PIB),21.1072,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-MUS,Maurícia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0027,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-MUS,Maurícia,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),0.5996,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
-MUS,Maurícia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),1.217,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-MUS,Maurícia,bolsa,Valor das empresas cotadas em bolsa (% do PIB),55.0228,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
-MUS,Maurícia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),89.5984,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-MUS,Maurícia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",14.0611,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-MUS,Maurícia,stress_hidrico,Água doce retirada face à disponível (%),22.9735,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
-MUS,Maurícia,exportacoes,Exportações de bens e serviços (% do PIB),65.0364,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-MUS,Maurícia,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.9786,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-MUS,Maurícia,populacao_urbana,População a viver em cidades (%),39.037,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-MUS,Maurícia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),68.781,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-MUS,Maurícia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1629.021,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
-MUS,Maurícia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),753.151,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-MUS,Maurícia,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),59863.22,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-MUS,Maurícia,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",472.7672,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-MUS,Maurícia,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.6219,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-MUS,Maurícia,spi,Qualidade das estatísticas oficiais (pontos em 100),80.4412,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-MUS,Maurícia,renovaveis,Energia renovável (% do consumo final),8.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-MUS,Maurícia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",54.8106,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-MUS,Maurícia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),41.723,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
-MUS,Maurícia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),28.2,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
-MUS,Maurícia,inflacao_dezembro,Inflação de dezembro a dezembro (%),4.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+MUS,Maurício,crescimento_pib,Crescimento da economia,3.2,2025,medido,FMI WEO (NGDP_RPCH),
+MUS,Maurício,pib_pc_ppp,Renda média por pessoa,33666.6436,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+MUS,Maurício,fbkf,Investimento,19.7405,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+MUS,Maurício,producao_industrial,Crescimento da indústria,0.7004,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+MUS,Maurício,emprego_agricultura,Emprego na agricultura,4.711,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+MUS,Maurício,va_manufatura,Peso da indústria transformadora,11.2337,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+MUS,Maurício,inflacao_ipc,Inflação,3.7,2025,medido,FMI WEO (PCPIPCH),
+MUS,Maurício,juros_reais,"Juros, descontada a inflação",4.8915,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MUS,Maurício,credito_privado,Crédito a famílias e empresas,72.0328,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+MUS,Maurício,npl,Crédito malparado,3.4505,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+MUS,Maurício,credit_gap,Crédito acima do ritmo habitual,-8.8944,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MUS,Maurício,capital_bancario,capital_bancario,9.0583,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+MUS,Maurício,saldo_fiscal,Saldo do orçamento antes de juros,-0.3559,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+MUS,Maurício,receita,Receita do Estado,26.9284,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+MUS,Maurício,juros_receita,Juros da dívida pública,12.7789,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+MUS,Maurício,divida_publica,Dívida pública,86.8,2025,medido,FMI WEO (GGXWDG_NGDP),
+MUS,Maurício,balanca_comercial,Exportações menos importações,-9.8699,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+MUS,Maurício,conta_corrente,Saldo com o exterior,-7.0,2025,medido,FMI WEO (BCA_NGDPD),
+MUS,Maurício,reservas_meses,Reservas em moeda estrangeira,5.1613,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+MUS,Maurício,divida_externa,Dívida externa,126.5424,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+MUS,Maurício,servico_divida,Pagamento da dívida externa,5.8297,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+MUS,Maurício,ied_liquido,Investimento estrangeiro líquido,-6.4447,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+MUS,Maurício,remessas,Dinheiro enviado por emigrantes,1.9204,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+MUS,Maurício,desemprego,Desemprego,5.635,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+MUS,Maurício,informalidade,Emprego precário (por conta própria ou familiar),14.8796,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+MUS,Maurício,neet,Jovens sem estudar nem trabalhar,13.944,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+MUS,Maurício,informalidade_oit,Emprego informal (sem contrato nem proteção social),23.451,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
+MUS,Maurício,gini,Desigualdade de renda,0.407,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+MUS,Maurício,pobreza_monetaria,Pobreza extrema,3.7,2025,triangulado,Imputação prudente: percentil 25 de 36 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+MUS,Maurício,mortalidade_infantil,Mortalidade infantil,13.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+MUS,Maurício,oop_saude,Saúde paga do próprio bolso,45.2427,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+MUS,Maurício,matricula_superior,Acesso ao ensino superior,45.7771,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+MUS,Maurício,lays,Anos de escola com aprendizagem efetiva,9.4057,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+MUS,Maurício,suicidio,Taxa de suicídio,10.52,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+MUS,Maurício,wgi_ge,Eficácia do governo,76.9608,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+MUS,Maurício,agua,Acesso a água potável,99.9265,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+MUS,Maurício,saneamento,Acesso a saneamento,97.3737,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+MUS,Maurício,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+MUS,Maurício,movel,Celulares,172.6836,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+MUS,Maurício,internet,Usuários de internet,73.3079,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+MUS,Maurício,produtividade,Crescimento da produtividade,3.2898,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+MUS,Maurício,pefa,Qualidade das estatísticas oficiais (Banco Mundial),80.4412,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+MUS,Maurício,vacinacao,Crianças vacinadas contra o sarampo,98.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+MUS,Maurício,medicos,Médicos,1.436,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+MUS,Maurício,conclusao_primario,Crianças que acabam o ensino primário,83.25,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+MUS,Maurício,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+MUS,Maurício,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),70.297,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+MUS,Maurício,wgi_pv,Estabilidade política,77.1845,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+MUS,Maurício,wgi_rq,Qualidade das regras para empresas,81.8627,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+MUS,Maurício,wgi_cc,Controle da corrupção,65.0485,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+MUS,Maurício,estado_direito,Estado de direito,74.2718,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+MUS,Maurício,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0004,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+MUS,Maurício,participacao_feminina,Mulheres no mercado de trabalho,68.123,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+MUS,Maurício,emp,Pressão sobre a moeda,-1.0286,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+MUS,Maurício,divida_familias,Dívida das famílias,31.4462,2022,medido,FMI Global Debt Database (HH_LS),
+MUS,Maurício,divida_curto_prazo,Dívida externa a pagar num ano,131.1464,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+MUS,Maurício,protecao_social,Pessoas com alguma proteção social,74.7,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+MUS,Maurício,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.689,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+MUS,Maurício,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.79,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+MUS,Maurício,esperanca_vida,Expectativa de vida,73.789,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+MUS,Maurício,homicidios,Homicídios,2.2725,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+MUS,Maurício,refugiados,Refugiados que fugiram do país,0.0228,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+MUS,Maurício,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),89.375,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+MUS,Maurício,anos_escolaridade,Anos de escola esperados para uma criança,15.0894,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+MUS,Maurício,spar,"Preparação para epidemias (OMS, 0 a 100)",42.8462,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+MUS,Maurício,cpi,Percepção da corrupção (TI; 100 = muito limpo),51.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+MUS,Maurício,subnutricao,Pessoas subnutridas,4.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+MUS,Maurício,dep_cereais,Cereais importados,100.0,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+MUS,Maurício,democracia,"Democracia (V-Dem, 0 a 100)",63.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+MUS,Maurício,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",87.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+MUS,Maurício,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",88.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+MUS,Maurício,rsf,Liberdade de imprensa (RSF; 0 = mais livre),28.74,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+MUS,Maurício,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",81.4,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+MUS,Maurício,regime,regime,2.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+MUS,Maurício,tfr,Filhos por mulher,1.44,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+MUS,Maurício,dependencia_idosos,População com 65 ou mais anos,14.1146,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+MUS,Maurício,saldo_migratorio,Saldo migratório,-0.2238,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+MUS,Maurício,populacao,População (milhões de habitantes),1.2437,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+MUS,Maurício,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),16.1578,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+MUS,Maurício,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),20.5321,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+MUS,Maurício,despesa_saude,Despesa total em saúde (% do PIB),5.5654,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+MUS,Maurício,despesa_educacao,Despesa pública em educação (% do PIB),4.2474,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+MUS,Maurício,despesa_militar,Despesa militar (% do PIB),0.1455,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+MUS,Maurício,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.2618,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+MUS,Maurício,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),17.374,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+MUS,Maurício,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),27.9743,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+MUS,Maurício,mulheres_parlamento,Mulheres no parlamento (% dos lugares),17.9104,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+MUS,Maurício,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.5363,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+MUS,Maurício,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),75.9965,2022,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+MUS,Maurício,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),12.1662,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+MUS,Maurício,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),4.4625,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+MUS,Maurício,massa_monetaria,Massa monetária (M2) (% do PIB),142.3216,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+MUS,Maurício,poupanca,Poupança nacional (% do PIB),21.1072,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+MUS,Maurício,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0027,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+MUS,Maurício,ajuda_externa,Ajuda externa recebida (% da renda nacional),0.5996,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+MUS,Maurício,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),1.217,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+MUS,Maurício,bolsa,Valor das empresas cotadas em bolsa (% do PIB),55.0228,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+MUS,Maurício,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),89.5984,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+MUS,Maurício,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",14.0611,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+MUS,Maurício,stress_hidrico,Água doce retirada face à disponível (%),22.9735,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+MUS,Maurício,exportacoes,Exportações de bens e serviços (% do PIB),65.0364,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+MUS,Maurício,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.9786,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+MUS,Maurício,populacao_urbana,População a viver em cidades (%),39.037,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+MUS,Maurício,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),68.781,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+MUS,Maurício,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1629.021,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+MUS,Maurício,salario_minimo,Salário mínimo nacional (dólares PPP por mês),753.151,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+MUS,Maurício,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),59863.22,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+MUS,Maurício,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",472.7672,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+MUS,Maurício,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.6219,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+MUS,Maurício,spi,Qualidade das estatísticas oficiais (pontos em 100),80.4412,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+MUS,Maurício,renovaveis,Energia renovável (% do consumo final),8.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+MUS,Maurício,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",54.8106,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+MUS,Maurício,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),41.723,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+MUS,Maurício,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),28.2,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+MUS,Maurício,inflacao_dezembro,Inflação de dezembro a dezembro (%),4.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

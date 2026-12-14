@@ -12,7 +12,7 @@ blocos:
       emprego_linha:
         sub:
           informalidade: null
-          # Taxa de informalidade da OIT (inquéritos ao emprego); onde falta, o emprego vulnerável (recurso).
+          # Taxa de informalidade da OIT (pesquisas de emprego); onde falta, o emprego vulnerável (recurso).
           informalidade_oit: {nome: "Emprego informal (% do emprego)", peso: 40,
                               escala: {tipo: banda, verde: 30, vermelho: 60}, janela: inquerito}
       genero:

@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 VEN,Venezuela,crescimento_pib,Crescimento da economia,9.0,2025,medido,FMI WEO (NGDP_RPCH),
-VEN,Venezuela,pib_pc_ppp,Rendimento médio por pessoa,21282.64,2011,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+VEN,Venezuela,pib_pc_ppp,Renda média por pessoa,21282.64,2011,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 VEN,Venezuela,fbkf,Investimento,4.575,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 VEN,Venezuela,producao_industrial,Crescimento da indústria,-5.8425,2014,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 VEN,Venezuela,emprego_agricultura,Emprego na agricultura,8.8747,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -23,8 +23,8 @@ VEN,Venezuela,desemprego,Desemprego,5.307,2025,medido,Banco Mundial WDI (SL.UEM.
 VEN,Venezuela,informalidade,Emprego precário (por conta própria ou familiar),37.2977,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 VEN,Venezuela,neet,Jovens sem estudar nem trabalhar,37.13,2020,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 VEN,Venezuela,informalidade_oit,Emprego informal (sem contrato nem proteção social),37.2977,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-VEN,Venezuela,gini,Desigualdade de rendimentos,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2006)
-VEN,Venezuela,pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2006)
+VEN,Venezuela,gini,Desigualdade de renda,0.364,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2006)
+VEN,Venezuela,pobreza_monetaria,Pobreza extrema,23.0,2025,triangulado,Imputação prudente: percentil 25 de 25 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2006)
 VEN,Venezuela,mortalidade_infantil,Mortalidade infantil,21.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 VEN,Venezuela,oop_saude,Saúde paga do próprio bolso,29.6867,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 VEN,Venezuela,matricula_superior,Acesso ao ensino superior,78.2699,2009,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -33,8 +33,8 @@ VEN,Venezuela,wgi_ge,Eficácia do governo,6.3725,2025,calculado pelo método,Ban
 VEN,Venezuela,agua,Acesso a água potável,93.3316,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 VEN,Venezuela,saneamento,Acesso a saneamento,98.3956,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 VEN,Venezuela,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-VEN,Venezuela,movel,Telemóveis,71.0076,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-VEN,Venezuela,internet,Utilizadores de internet,76.6789,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+VEN,Venezuela,movel,Celulares,71.0076,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+VEN,Venezuela,internet,Usuários de internet,76.6789,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 VEN,Venezuela,pefa,Qualidade das estatísticas oficiais (Banco Mundial),39.4575,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 VEN,Venezuela,vacinacao,Crianças vacinadas contra o sarampo,71.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 VEN,Venezuela,medicos,Médicos,1.664,2017,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
@@ -43,7 +43,7 @@ VEN,Venezuela,cozinha_limpa,Casas que cozinham com gás ou eletricidade,92.0,202
 VEN,Venezuela,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),4.9505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 VEN,Venezuela,wgi_pv,Estabilidade política,10.6796,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 VEN,Venezuela,wgi_rq,Qualidade das regras para empresas,0.9804,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-VEN,Venezuela,wgi_cc,Controlo da corrupção,3.3981,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+VEN,Venezuela,wgi_cc,Controle da corrupção,3.3981,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 VEN,Venezuela,estado_direito,Estado de direito,0.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 VEN,Venezuela,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,97.6778,2013,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 VEN,Venezuela,participacao_feminina,Mulheres no mercado de trabalho,54.9413,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -51,14 +51,14 @@ VEN,Venezuela,emp,Pressão sobre a moeda,-0.2452,2017,calculado pelo método,Ban
 VEN,Venezuela,protecao_social,Pessoas com alguma proteção social,30.8,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 VEN,Venezuela,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.615,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 VEN,Venezuela,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),8.91,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-VEN,Venezuela,esperanca_vida,Esperança de vida,72.673,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+VEN,Venezuela,esperanca_vida,Expectativa de vida,72.673,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 VEN,Venezuela,homicidios,Homicídios,12.6466,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),Aviso: números oficiais com quedas muito rápidas que fontes independentes não confirmam
 VEN,Venezuela,refugiados,Refugiados que fugiram do país,1.4623,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 VEN,Venezuela,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),85.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 VEN,Venezuela,anos_escolaridade,Anos de escola esperados para uma criança,13.6475,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 VEN,Venezuela,spar,"Preparação para epidemias (OMS, 0 a 100)",73.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-VEN,Venezuela,cpi,Perceção da corrupção (TI; 100 = muito limpo),10.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-VEN,Venezuela,subnutricao,Pessoas subnutridas,5.3,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5; Aviso: números oficiais com quedas muito rápidas que fontes independentes não confirmam"
+VEN,Venezuela,cpi,Percepção da corrupção (TI; 100 = muito limpo),10.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+VEN,Venezuela,subnutricao,Pessoas subnutridas,5.3,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5; Aviso: números oficiais com quedas muito rápidas que fontes independentes não confirmam"
 VEN,Venezuela,dep_cereais,Cereais importados,44.2613,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 VEN,Venezuela,democracia,"Democracia (V-Dem, 0 a 100)",4.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 VEN,Venezuela,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",13.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -70,14 +70,14 @@ VEN,Venezuela,tfr,Filhos por mulher,2.077,2024,projeção,Banco Mundial WDI (SP.
 VEN,Venezuela,dependencia_idosos,População com 65 ou mais anos,10.0183,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 VEN,Venezuela,saldo_migratorio,Saldo migratório,-0.3523,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 VEN,Venezuela,populacao,População (milhões de habitantes),28.5169,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-VEN,Venezuela,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),99.6612,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+VEN,Venezuela,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),99.6612,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 VEN,Venezuela,despesa_saude,Despesa total em saúde (% do PIB),3.7761,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 VEN,Venezuela,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),10.444,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 VEN,Venezuela,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),12.9447,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
 VEN,Venezuela,mulheres_parlamento,Mulheres no parlamento (% dos lugares),32.13,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
 VEN,Venezuela,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.3941,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
 VEN,Venezuela,poupanca,Poupança nacional (% do PIB),12.8322,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-VEN,Venezuela,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),0.3921,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+VEN,Venezuela,ajuda_externa,Ajuda externa recebida (% da renda nacional),0.3921,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 VEN,Venezuela,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),87.3185,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 VEN,Venezuela,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",19.1983,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 VEN,Venezuela,stress_hidrico,Água doce retirada face à disponível (%),7.5404,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
@@ -88,5 +88,5 @@ VEN,Venezuela,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou 
 VEN,Venezuela,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),11461.06,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
 VEN,Venezuela,spi,Qualidade das estatísticas oficiais (pontos em 100),39.4575,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 VEN,Venezuela,renovaveis,Energia renovável (% do consumo final),33.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-VEN,Venezuela,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),9.691,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+VEN,Venezuela,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),9.691,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 VEN,Venezuela,inflacao_dezembro,Inflação de dezembro a dezembro (%),475.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

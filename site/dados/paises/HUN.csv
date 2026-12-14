@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 HUN,Hungria,crescimento_pib,Crescimento da economia,0.5,2025,medido,FMI WEO (NGDP_RPCH),
-HUN,Hungria,pib_pc_ppp,Rendimento médio por pessoa,49837.6008,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+HUN,Hungria,pib_pc_ppp,Renda média por pessoa,49837.6008,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 HUN,Hungria,fbkf,Investimento,21.9446,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 HUN,Hungria,producao_industrial,Crescimento da indústria,-1.398,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 HUN,Hungria,emprego_agricultura,Emprego na agricultura,4.1137,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -26,8 +26,8 @@ HUN,Hungria,desemprego,Desemprego,4.521,2025,medido,Banco Mundial WDI (SL.UEM.TO
 HUN,Hungria,informalidade,Emprego precário (por conta própria ou familiar),7.8294,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 HUN,Hungria,neet,Jovens sem estudar nem trabalhar,9.547,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 HUN,Hungria,informalidade_oit,Emprego informal (sem contrato nem proteção social),7.8294,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-HUN,Hungria,gini,Desigualdade de rendimentos,0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
-HUN,Hungria,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+HUN,Hungria,gini,Desigualdade de renda,0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+HUN,Hungria,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 HUN,Hungria,mortalidade_infantil,Mortalidade infantil,3.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 HUN,Hungria,oop_saude,Saúde paga do próprio bolso,23.06,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 HUN,Hungria,matricula_superior,Acesso ao ensino superior,60.5169,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -37,8 +37,8 @@ HUN,Hungria,wgi_ge,Eficácia do governo,67.6471,2025,calculado pelo método,Banc
 HUN,Hungria,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 HUN,Hungria,saneamento,Acesso a saneamento,97.9736,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 HUN,Hungria,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-HUN,Hungria,movel,Telemóveis,104.5806,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-HUN,Hungria,internet,Utilizadores de internet,93.779,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+HUN,Hungria,movel,Celulares,104.5806,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+HUN,Hungria,internet,Usuários de internet,93.779,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 HUN,Hungria,produtividade,Crescimento da produtividade,1.1175,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 HUN,Hungria,pefa,Qualidade das estatísticas oficiais (Banco Mundial),87.8717,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 HUN,Hungria,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -48,7 +48,7 @@ HUN,Hungria,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,2024,
 HUN,Hungria,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),50.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 HUN,Hungria,wgi_pv,Estabilidade política,61.6505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 HUN,Hungria,wgi_rq,Qualidade das regras para empresas,63.7255,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-HUN,Hungria,wgi_cc,Controlo da corrupção,55.8252,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+HUN,Hungria,wgi_cc,Controle da corrupção,55.8252,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 HUN,Hungria,estado_direito,Estado de direito,58.2524,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 HUN,Hungria,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,4.2248,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 HUN,Hungria,participacao_feminina,Mulheres no mercado de trabalho,80.4539,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -57,14 +57,14 @@ HUN,Hungria,divida_familias,Dívida das famílias,17.0043,2024,medido,FMI Global
 HUN,Hungria,protecao_social,Pessoas com alguma proteção social,89.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 HUN,Hungria,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.819,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 HUN,Hungria,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.6,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-HUN,Hungria,esperanca_vida,Esperança de vida,76.7244,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+HUN,Hungria,esperanca_vida,Expectativa de vida,76.7244,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 HUN,Hungria,homicidios,Homicídios,0.7227,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 HUN,Hungria,refugiados,Refugiados que fugiram do país,0.0216,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 HUN,Hungria,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),93.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 HUN,Hungria,anos_escolaridade,Anos de escola esperados para uma criança,16.0061,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 HUN,Hungria,spar,"Preparação para epidemias (OMS, 0 a 100)",70.5385,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-HUN,Hungria,cpi,Perceção da corrupção (TI; 100 = muito limpo),41.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-HUN,Hungria,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+HUN,Hungria,cpi,Percepção da corrupção (TI; 100 = muito limpo),41.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+HUN,Hungria,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 HUN,Hungria,dep_cereais,Cereais importados,10.4261,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 HUN,Hungria,democracia,"Democracia (V-Dem, 0 a 100)",31.5,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 HUN,Hungria,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",65.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -76,7 +76,7 @@ HUN,Hungria,tfr,Filhos por mulher,1.41,2024,projeção,Banco Mundial WDI (SP.DYN
 HUN,Hungria,dependencia_idosos,População com 65 ou mais anos,21.1575,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 HUN,Hungria,saldo_migratorio,Saldo migratório,-0.1716,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 HUN,Hungria,populacao,População (milhões de habitantes),9.5143,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-HUN,Hungria,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),246.4902,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+HUN,Hungria,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),246.4902,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 HUN,Hungria,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),22.7431,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 HUN,Hungria,despesa_saude,Despesa total em saúde (% do PIB),6.3687,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 HUN,Hungria,despesa_educacao,Despesa pública em educação (% do PIB),3.8012,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -110,6 +110,6 @@ HUN,Hungria,capital_humano,"Capital humano: produtividade que uma criança nasci
 HUN,Hungria,spi,Qualidade das estatísticas oficiais (pontos em 100),87.8717,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 HUN,Hungria,renovaveis,Energia renovável (% do consumo final),15.3,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 HUN,Hungria,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",10.6762,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-HUN,Hungria,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),51.296,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+HUN,Hungria,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),51.296,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 HUN,Hungria,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),16.9,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 HUN,Hungria,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

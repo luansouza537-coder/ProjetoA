@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 LBR,Libéria,crescimento_pib,Crescimento da economia,5.1,2025,medido,FMI WEO (NGDP_RPCH),
-LBR,Libéria,pib_pc_ppp,Rendimento médio por pessoa,1981.0948,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+LBR,Libéria,pib_pc_ppp,Renda média por pessoa,1981.0948,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 LBR,Libéria,producao_industrial,Crescimento da indústria,10.7699,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 LBR,Libéria,emprego_agricultura,Emprego na agricultura,41.1209,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 LBR,Libéria,va_manufatura,Peso da indústria transformadora,2.277,2011,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
@@ -20,10 +20,10 @@ LBR,Libéria,ied_liquido,Investimento estrangeiro líquido,8.299,2024,medido,Ban
 LBR,Libéria,remessas,Dinheiro enviado por emigrantes,21.2758,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
 LBR,Libéria,desemprego,Desemprego,2.884,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 LBR,Libéria,informalidade,Emprego precário (por conta própria ou familiar),76.8506,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-LBR,Libéria,neet,Jovens sem estudar nem trabalhar,46.529,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
+LBR,Libéria,neet,Jovens sem estudar nem trabalhar,46.529,2025,triangulado,Imputação prudente: percentil 25 de 16 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2017)
 LBR,Libéria,informalidade_oit,Emprego informal (sem contrato nem proteção social),76.8506,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-LBR,Libéria,gini,Desigualdade de rendimentos,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
-LBR,Libéria,pobreza_monetaria,Pobreza extrema,85.3,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+LBR,Libéria,gini,Desigualdade de renda,0.394,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+LBR,Libéria,pobreza_monetaria,Pobreza extrema,85.3,2025,triangulado,Imputação prudente: percentil 25 de 14 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 LBR,Libéria,mortalidade_infantil,Mortalidade infantil,63.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LBR,Libéria,oop_saude,Saúde paga do próprio bolso,63.2389,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 LBR,Libéria,matricula_superior,Acesso ao ensino superior,10.8385,2012,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -35,8 +35,8 @@ LBR,Libéria,wgi_ge,Eficácia do governo,9.3137,2025,calculado pelo método,Banc
 LBR,Libéria,agua,Acesso a água potável,78.8278,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 LBR,Libéria,saneamento,Acesso a saneamento,23.3352,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 LBR,Libéria,eletricidade,Acesso a eletricidade,34.9,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-LBR,Libéria,movel,Telemóveis,32.0639,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-LBR,Libéria,internet,Utilizadores de internet,32.2336,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+LBR,Libéria,movel,Celulares,32.0639,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+LBR,Libéria,internet,Usuários de internet,32.2336,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 LBR,Libéria,produtividade,Crescimento da produtividade,2.0971,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 LBR,Libéria,pefa,Qualidade das estatísticas oficiais (Banco Mundial),59.1217,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 LBR,Libéria,vacinacao,Crianças vacinadas contra o sarampo,82.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -46,7 +46,7 @@ LBR,Libéria,cozinha_limpa,Casas que cozinham com gás ou eletricidade,1.0,2024,
 LBR,Libéria,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),51.4851,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 LBR,Libéria,wgi_pv,Estabilidade política,39.8058,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 LBR,Libéria,wgi_rq,Qualidade das regras para empresas,17.6471,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-LBR,Libéria,wgi_cc,Controlo da corrupção,19.9029,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+LBR,Libéria,wgi_cc,Controle da corrupção,19.9029,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 LBR,Libéria,estado_direito,Estado de direito,25.2427,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 LBR,Libéria,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,1.8415,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 LBR,Libéria,participacao_feminina,Mulheres no mercado de trabalho,88.674,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -55,14 +55,14 @@ LBR,Libéria,divida_curto_prazo,Dívida externa a pagar num ano,0.0,2024,medido,
 LBR,Libéria,protecao_social,Pessoas com alguma proteção social,6.2,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 LBR,Libéria,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.335,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 LBR,Libéria,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.11,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-LBR,Libéria,esperanca_vida,Esperança de vida,62.324,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+LBR,Libéria,esperanca_vida,Expectativa de vida,62.324,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 LBR,Libéria,homicidios,Homicídios,3.0871,2012,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 LBR,Libéria,refugiados,Refugiados que fugiram do país,0.0893,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 LBR,Libéria,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),81.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 LBR,Libéria,anos_escolaridade,Anos de escola esperados para uma criança,10.4659,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 LBR,Libéria,spar,"Preparação para epidemias (OMS, 0 a 100)",47.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-LBR,Libéria,cpi,Perceção da corrupção (TI; 100 = muito limpo),27.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-LBR,Libéria,subnutricao,Pessoas subnutridas,37.3,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+LBR,Libéria,cpi,Percepção da corrupção (TI; 100 = muito limpo),27.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+LBR,Libéria,subnutricao,Pessoas subnutridas,37.3,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 LBR,Libéria,dep_cereais,Cereais importados,62.6593,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 LBR,Libéria,democracia,"Democracia (V-Dem, 0 a 100)",41.7,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 LBR,Libéria,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",65.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -74,7 +74,7 @@ LBR,Libéria,tfr,Filhos por mulher,3.864,2024,projeção,Banco Mundial WDI (SP.D
 LBR,Libéria,dependencia_idosos,População com 65 ou mais anos,3.3349,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 LBR,Libéria,saldo_migratorio,Saldo migratório,-0.1722,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 LBR,Libéria,populacao,População (milhões de habitantes),5.7312,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-LBR,Libéria,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),5.2459,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+LBR,Libéria,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),5.2459,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 LBR,Libéria,despesa_saude,Despesa total em saúde (% do PIB),13.0057,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 LBR,Libéria,despesa_educacao,Despesa pública em educação (% do PIB),2.2665,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 LBR,Libéria,despesa_militar,Despesa militar (% do PIB),0.8531,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
@@ -87,7 +87,7 @@ LBR,Libéria,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),25.578
 LBR,Libéria,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),9.1968,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
 LBR,Libéria,massa_monetaria,Massa monetária (M2) (% do PIB),27.0351,2024,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 LBR,Libéria,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",21.9156,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-LBR,Libéria,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),13.8685,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+LBR,Libéria,ajuda_externa,Ajuda externa recebida (% da renda nacional),13.8685,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 LBR,Libéria,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.6437,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 LBR,Libéria,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),52.2139,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 LBR,Libéria,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),29.8,2019,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
@@ -103,6 +103,6 @@ LBR,Libéria,capital_humano,"Capital humano: produtividade que uma criança nasc
 LBR,Libéria,spi,Qualidade das estatísticas oficiais (pontos em 100),59.1217,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 LBR,Libéria,renovaveis,Energia renovável (% do consumo final),92.8,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 LBR,Libéria,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",88.2269,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-LBR,Libéria,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),35.706,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+LBR,Libéria,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),35.706,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 LBR,Libéria,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),79.0,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 LBR,Libéria,inflacao_dezembro,Inflação de dezembro a dezembro (%),4.0,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

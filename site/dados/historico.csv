@@ -146,27 +146,27 @@ ARG,Argentina,2022,66.1,Crítico
 ARG,Argentina,2023,57.1,Crítico
 ARG,Argentina,2024,57.8,Crítico
 ARG,Argentina,2025,63.1,Intermédio
-ARM,Arménia,2005,55.7,Moderado
-ARM,Arménia,2006,57.5,Moderado
-ARM,Arménia,2007,54.1,Intermédio
-ARM,Arménia,2008,51.7,Intermédio
-ARM,Arménia,2009,44.7,Intermédio
-ARM,Arménia,2010,47.5,Intermédio
-ARM,Arménia,2011,52.1,Intermédio
-ARM,Arménia,2012,56.3,Moderado
-ARM,Arménia,2013,55.4,Intermédio
-ARM,Arménia,2014,53.2,Intermédio
-ARM,Arménia,2015,53.1,Intermédio
-ARM,Arménia,2016,49.6,Frágil
-ARM,Arménia,2017,54.1,Frágil
-ARM,Arménia,2018,55.8,Intermédio
-ARM,Arménia,2019,61.6,Intermédio
-ARM,Arménia,2020,56.4,Crítico
-ARM,Arménia,2021,64.5,Intermédio
-ARM,Arménia,2022,68.1,Moderado
-ARM,Arménia,2023,64.8,Moderado
-ARM,Arménia,2024,60.8,Moderado
-ARM,Arménia,2025,59.7,Moderado
+ARM,Armênia,2005,55.7,Moderado
+ARM,Armênia,2006,57.5,Moderado
+ARM,Armênia,2007,54.1,Intermédio
+ARM,Armênia,2008,51.7,Intermédio
+ARM,Armênia,2009,44.7,Intermédio
+ARM,Armênia,2010,47.5,Intermédio
+ARM,Armênia,2011,52.1,Intermédio
+ARM,Armênia,2012,56.3,Moderado
+ARM,Armênia,2013,55.4,Intermédio
+ARM,Armênia,2014,53.2,Intermédio
+ARM,Armênia,2015,53.1,Intermédio
+ARM,Armênia,2016,49.6,Frágil
+ARM,Armênia,2017,54.1,Frágil
+ARM,Armênia,2018,55.8,Intermédio
+ARM,Armênia,2019,61.6,Intermédio
+ARM,Armênia,2020,56.4,Crítico
+ARM,Armênia,2021,64.5,Intermédio
+ARM,Armênia,2022,68.1,Moderado
+ARM,Armênia,2023,64.8,Moderado
+ARM,Armênia,2024,60.8,Moderado
+ARM,Armênia,2025,59.7,Moderado
 ASM,Samoa Americana,2005,,
 ASM,Samoa Americana,2006,,
 ASM,Samoa Americana,2007,,
@@ -314,69 +314,69 @@ BEL,Bélgica,2022,75.2,Forte
 BEL,Bélgica,2023,77.8,Forte
 BEL,Bélgica,2024,71.7,Intermédio
 BEL,Bélgica,2025,71.9,Moderado
-BEN,Benim,2005,53.3,Intermédio
-BEN,Benim,2006,55.5,Moderado
-BEN,Benim,2007,54.1,Intermédio
-BEN,Benim,2008,52.3,Intermédio
-BEN,Benim,2009,49.3,Intermédio
-BEN,Benim,2010,49.4,Intermédio
-BEN,Benim,2011,50.1,Intermédio
-BEN,Benim,2012,52.0,Intermédio
-BEN,Benim,2013,54.3,Intermédio
-BEN,Benim,2014,54.4,Intermédio
-BEN,Benim,2015,49.1,Intermédio
-BEN,Benim,2016,53.6,Intermédio
-BEN,Benim,2017,52.7,Intermédio
-BEN,Benim,2018,51.0,Intermédio
-BEN,Benim,2019,48.7,Intermédio
-BEN,Benim,2020,50.2,Intermédio
-BEN,Benim,2021,47.7,Intermédio
-BEN,Benim,2022,45.0,Intermédio
-BEN,Benim,2023,45.6,Intermédio
-BEN,Benim,2024,43.5,Intermédio
-BEN,Benim,2025,44.9,Intermédio
-BFA,Burquina Faso,2005,46.4,Intermédio
-BFA,Burquina Faso,2006,54.8,Intermédio
-BFA,Burquina Faso,2007,49.9,Intermédio
-BFA,Burquina Faso,2008,43.0,Intermédio
-BFA,Burquina Faso,2009,46.8,Intermédio
-BFA,Burquina Faso,2010,50.3,Intermédio
-BFA,Burquina Faso,2011,52.7,Intermédio
-BFA,Burquina Faso,2012,51.3,Intermédio
-BFA,Burquina Faso,2013,48.1,Intermédio
-BFA,Burquina Faso,2014,46.7,Intermédio
-BFA,Burquina Faso,2015,46.0,Frágil
-BFA,Burquina Faso,2016,49.7,Intermédio
-BFA,Burquina Faso,2017,49.1,Frágil
-BFA,Burquina Faso,2018,49.2,Frágil
-BFA,Burquina Faso,2019,50.0,Frágil
-BFA,Burquina Faso,2020,49.8,Intermédio
-BFA,Burquina Faso,2021,52.8,Intermédio
-BFA,Burquina Faso,2022,35.3,Frágil
-BFA,Burquina Faso,2023,42.1,Frágil
-BFA,Burquina Faso,2024,41.8,Frágil
-BFA,Burquina Faso,2025,51.6,Frágil
-BGD,Bangladeche,2005,52.8,Intermédio
-BGD,Bangladeche,2006,54.9,Intermédio
-BGD,Bangladeche,2007,53.5,Intermédio
-BGD,Bangladeche,2008,52.9,Intermédio
-BGD,Bangladeche,2009,59.0,Moderado
-BGD,Bangladeche,2010,58.6,Moderado
-BGD,Bangladeche,2011,55.5,Moderado
-BGD,Bangladeche,2012,57.1,Moderado
-BGD,Bangladeche,2013,59.2,Moderado
-BGD,Bangladeche,2014,57.3,Moderado
-BGD,Bangladeche,2015,57.4,Moderado
-BGD,Bangladeche,2016,57.0,Moderado
-BGD,Bangladeche,2017,57.4,Moderado
-BGD,Bangladeche,2018,53.1,Intermédio
-BGD,Bangladeche,2019,53.9,Intermédio
-BGD,Bangladeche,2020,54.4,Intermédio
-BGD,Bangladeche,2021,54.4,Intermédio
-BGD,Bangladeche,2022,47.8,Frágil
-BGD,Bangladeche,2023,46.7,Frágil
-BGD,Bangladeche,2024,48.6,Intermédio
-BGD,Bangladeche,2025,51.3,Intermédio
+BEN,Benin,2005,53.3,Intermédio
+BEN,Benin,2006,55.5,Moderado
+BEN,Benin,2007,54.1,Intermédio
+BEN,Benin,2008,52.3,Intermédio
+BEN,Benin,2009,49.3,Intermédio
+BEN,Benin,2010,49.4,Intermédio
+BEN,Benin,2011,50.1,Intermédio
+BEN,Benin,2012,52.0,Intermédio
+BEN,Benin,2013,54.3,Intermédio
+BEN,Benin,2014,54.4,Intermédio
+BEN,Benin,2015,49.1,Intermédio
+BEN,Benin,2016,53.6,Intermédio
+BEN,Benin,2017,52.7,Intermédio
+BEN,Benin,2018,51.0,Intermédio
+BEN,Benin,2019,48.7,Intermédio
+BEN,Benin,2020,50.2,Intermédio
+BEN,Benin,2021,47.7,Intermédio
+BEN,Benin,2022,45.0,Intermédio
+BEN,Benin,2023,45.6,Intermédio
+BEN,Benin,2024,43.5,Intermédio
+BEN,Benin,2025,44.9,Intermédio
+BFA,Burkina Faso,2005,46.4,Intermédio
+BFA,Burkina Faso,2006,54.8,Intermédio
+BFA,Burkina Faso,2007,49.9,Intermédio
+BFA,Burkina Faso,2008,43.0,Intermédio
+BFA,Burkina Faso,2009,46.8,Intermédio
+BFA,Burkina Faso,2010,50.3,Intermédio
+BFA,Burkina Faso,2011,52.7,Intermédio
+BFA,Burkina Faso,2012,51.3,Intermédio
+BFA,Burkina Faso,2013,48.1,Intermédio
+BFA,Burkina Faso,2014,46.7,Intermédio
+BFA,Burkina Faso,2015,46.0,Frágil
+BFA,Burkina Faso,2016,49.7,Intermédio
+BFA,Burkina Faso,2017,49.1,Frágil
+BFA,Burkina Faso,2018,49.2,Frágil
+BFA,Burkina Faso,2019,50.0,Frágil
+BFA,Burkina Faso,2020,49.8,Intermédio
+BFA,Burkina Faso,2021,52.8,Intermédio
+BFA,Burkina Faso,2022,35.3,Frágil
+BFA,Burkina Faso,2023,42.1,Frágil
+BFA,Burkina Faso,2024,41.8,Frágil
+BFA,Burkina Faso,2025,51.6,Frágil
+BGD,Bangladesh,2005,52.8,Intermédio
+BGD,Bangladesh,2006,54.9,Intermédio
+BGD,Bangladesh,2007,53.5,Intermédio
+BGD,Bangladesh,2008,52.9,Intermédio
+BGD,Bangladesh,2009,59.0,Moderado
+BGD,Bangladesh,2010,58.6,Moderado
+BGD,Bangladesh,2011,55.5,Moderado
+BGD,Bangladesh,2012,57.1,Moderado
+BGD,Bangladesh,2013,59.2,Moderado
+BGD,Bangladesh,2014,57.3,Moderado
+BGD,Bangladesh,2015,57.4,Moderado
+BGD,Bangladesh,2016,57.0,Moderado
+BGD,Bangladesh,2017,57.4,Moderado
+BGD,Bangladesh,2018,53.1,Intermédio
+BGD,Bangladesh,2019,53.9,Intermédio
+BGD,Bangladesh,2020,54.4,Intermédio
+BGD,Bangladesh,2021,54.4,Intermédio
+BGD,Bangladesh,2022,47.8,Frágil
+BGD,Bangladesh,2023,46.7,Frágil
+BGD,Bangladesh,2024,48.6,Intermédio
+BGD,Bangladesh,2025,51.3,Intermédio
 BGR,Bulgária,2005,68.8,Moderado
 BGR,Bulgária,2006,70.0,Moderado
 BGR,Bulgária,2007,70.7,Moderado
@@ -398,48 +398,48 @@ BGR,Bulgária,2022,79.0,Forte
 BGR,Bulgária,2023,75.7,Forte
 BGR,Bulgária,2024,77.5,Forte
 BGR,Bulgária,2025,75.0,Moderado
-BHR,Barém,2005,70.6,Intermédio
-BHR,Barém,2006,72.9,Intermédio
-BHR,Barém,2007,73.2,Moderado
-BHR,Barém,2008,72.5,Moderado
-BHR,Barém,2009,64.5,Moderado
-BHR,Barém,2010,66.2,Moderado
-BHR,Barém,2011,65.7,Moderado
-BHR,Barém,2012,69.3,Moderado
-BHR,Barém,2013,68.0,Moderado
-BHR,Barém,2014,69.9,Moderado
-BHR,Barém,2015,54.4,Crítico
-BHR,Barém,2016,55.5,Crítico
-BHR,Barém,2017,55.5,Crítico
-BHR,Barém,2018,52.9,Crítico
-BHR,Barém,2019,59.9,Crítico
-BHR,Barém,2020,51.6,Crítico
-BHR,Barém,2021,64.3,Crítico
-BHR,Barém,2022,68.5,Crítico
-BHR,Barém,2023,60.6,Crítico
-BHR,Barém,2024,62.6,Crítico
-BHR,Barém,2025,61.0,Crítico
-BHS,Baamas,2005,76.5,Moderado
-BHS,Baamas,2006,72.0,Intermédio
-BHS,Baamas,2007,70.2,Intermédio
-BHS,Baamas,2008,73.8,Intermédio
-BHS,Baamas,2009,67.6,Moderado
-BHS,Baamas,2010,69.5,Moderado
-BHS,Baamas,2011,66.5,Moderado
-BHS,Baamas,2012,72.1,Intermédio
-BHS,Baamas,2013,62.8,Intermédio
-BHS,Baamas,2014,65.7,Intermédio
-BHS,Baamas,2015,62.8,Moderado
-BHS,Baamas,2016,65.0,Moderado
-BHS,Baamas,2017,60.3,Moderado
-BHS,Baamas,2018,60.8,Moderado
-BHS,Baamas,2019,65.1,Moderado
-BHS,Baamas,2020,54.3,Frágil
-BHS,Baamas,2021,57.6,Intermédio
-BHS,Baamas,2022,61.0,Intermédio
-BHS,Baamas,2023,62.5,Intermédio
-BHS,Baamas,2024,63.4,Intermédio
-BHS,Baamas,2025,64.3,Moderado
+BHR,Bahrein,2005,70.6,Intermédio
+BHR,Bahrein,2006,72.9,Intermédio
+BHR,Bahrein,2007,73.2,Moderado
+BHR,Bahrein,2008,72.5,Moderado
+BHR,Bahrein,2009,64.5,Moderado
+BHR,Bahrein,2010,66.2,Moderado
+BHR,Bahrein,2011,65.7,Moderado
+BHR,Bahrein,2012,69.3,Moderado
+BHR,Bahrein,2013,68.0,Moderado
+BHR,Bahrein,2014,69.9,Moderado
+BHR,Bahrein,2015,54.4,Crítico
+BHR,Bahrein,2016,55.5,Crítico
+BHR,Bahrein,2017,55.5,Crítico
+BHR,Bahrein,2018,52.9,Crítico
+BHR,Bahrein,2019,59.9,Crítico
+BHR,Bahrein,2020,51.6,Crítico
+BHR,Bahrein,2021,64.3,Crítico
+BHR,Bahrein,2022,68.5,Crítico
+BHR,Bahrein,2023,60.6,Crítico
+BHR,Bahrein,2024,62.6,Crítico
+BHR,Bahrein,2025,61.0,Crítico
+BHS,Bahamas,2005,76.5,Moderado
+BHS,Bahamas,2006,72.0,Intermédio
+BHS,Bahamas,2007,70.2,Intermédio
+BHS,Bahamas,2008,73.8,Intermédio
+BHS,Bahamas,2009,67.6,Moderado
+BHS,Bahamas,2010,69.5,Moderado
+BHS,Bahamas,2011,66.5,Moderado
+BHS,Bahamas,2012,72.1,Intermédio
+BHS,Bahamas,2013,62.8,Intermédio
+BHS,Bahamas,2014,65.7,Intermédio
+BHS,Bahamas,2015,62.8,Moderado
+BHS,Bahamas,2016,65.0,Moderado
+BHS,Bahamas,2017,60.3,Moderado
+BHS,Bahamas,2018,60.8,Moderado
+BHS,Bahamas,2019,65.1,Moderado
+BHS,Bahamas,2020,54.3,Frágil
+BHS,Bahamas,2021,57.6,Intermédio
+BHS,Bahamas,2022,61.0,Intermédio
+BHS,Bahamas,2023,62.5,Intermédio
+BHS,Bahamas,2024,63.4,Intermédio
+BHS,Bahamas,2025,64.3,Moderado
 BIH,Bósnia e Herzegovina,2005,60.3,Moderado
 BIH,Bósnia e Herzegovina,2006,62.0,Moderado
 BIH,Bósnia e Herzegovina,2007,63.2,Moderado
@@ -965,48 +965,48 @@ CUB,Cuba,2022,,
 CUB,Cuba,2023,,
 CUB,Cuba,2024,,
 CUB,Cuba,2025,,
-CUW,Curaçau,2005,,
-CUW,Curaçau,2006,,
-CUW,Curaçau,2007,,
-CUW,Curaçau,2008,,
-CUW,Curaçau,2009,,
-CUW,Curaçau,2010,,
-CUW,Curaçau,2011,,
-CUW,Curaçau,2012,,
-CUW,Curaçau,2013,,
-CUW,Curaçau,2014,,
-CUW,Curaçau,2015,,
-CUW,Curaçau,2016,,
-CUW,Curaçau,2017,,
-CUW,Curaçau,2018,,
-CUW,Curaçau,2019,,
-CUW,Curaçau,2020,,
-CUW,Curaçau,2021,,
-CUW,Curaçau,2022,,
-CUW,Curaçau,2023,,
-CUW,Curaçau,2024,,
-CUW,Curaçau,2025,,
-CYM,Ilhas Caimão,2005,,
-CYM,Ilhas Caimão,2006,,
-CYM,Ilhas Caimão,2007,,
-CYM,Ilhas Caimão,2008,,
-CYM,Ilhas Caimão,2009,,
-CYM,Ilhas Caimão,2010,,
-CYM,Ilhas Caimão,2011,,
-CYM,Ilhas Caimão,2012,,
-CYM,Ilhas Caimão,2013,,
-CYM,Ilhas Caimão,2014,,
-CYM,Ilhas Caimão,2015,,
-CYM,Ilhas Caimão,2016,,
-CYM,Ilhas Caimão,2017,,
-CYM,Ilhas Caimão,2018,,
-CYM,Ilhas Caimão,2019,,
-CYM,Ilhas Caimão,2020,,
-CYM,Ilhas Caimão,2021,,
-CYM,Ilhas Caimão,2022,,
-CYM,Ilhas Caimão,2023,,
-CYM,Ilhas Caimão,2024,,
-CYM,Ilhas Caimão,2025,,
+CUW,Curaçao,2005,,
+CUW,Curaçao,2006,,
+CUW,Curaçao,2007,,
+CUW,Curaçao,2008,,
+CUW,Curaçao,2009,,
+CUW,Curaçao,2010,,
+CUW,Curaçao,2011,,
+CUW,Curaçao,2012,,
+CUW,Curaçao,2013,,
+CUW,Curaçao,2014,,
+CUW,Curaçao,2015,,
+CUW,Curaçao,2016,,
+CUW,Curaçao,2017,,
+CUW,Curaçao,2018,,
+CUW,Curaçao,2019,,
+CUW,Curaçao,2020,,
+CUW,Curaçao,2021,,
+CUW,Curaçao,2022,,
+CUW,Curaçao,2023,,
+CUW,Curaçao,2024,,
+CUW,Curaçao,2025,,
+CYM,Ilhas Cayman,2005,,
+CYM,Ilhas Cayman,2006,,
+CYM,Ilhas Cayman,2007,,
+CYM,Ilhas Cayman,2008,,
+CYM,Ilhas Cayman,2009,,
+CYM,Ilhas Cayman,2010,,
+CYM,Ilhas Cayman,2011,,
+CYM,Ilhas Cayman,2012,,
+CYM,Ilhas Cayman,2013,,
+CYM,Ilhas Cayman,2014,,
+CYM,Ilhas Cayman,2015,,
+CYM,Ilhas Cayman,2016,,
+CYM,Ilhas Cayman,2017,,
+CYM,Ilhas Cayman,2018,,
+CYM,Ilhas Cayman,2019,,
+CYM,Ilhas Cayman,2020,,
+CYM,Ilhas Cayman,2021,,
+CYM,Ilhas Cayman,2022,,
+CYM,Ilhas Cayman,2023,,
+CYM,Ilhas Cayman,2024,,
+CYM,Ilhas Cayman,2025,,
 CYP,Chipre,2005,77.6,Forte
 CYP,Chipre,2006,79.4,Forte
 CYP,Chipre,2007,77.4,Forte
@@ -1028,27 +1028,27 @@ CYP,Chipre,2022,69.0,Moderado
 CYP,Chipre,2023,74.9,Moderado
 CYP,Chipre,2024,76.9,Forte
 CYP,Chipre,2025,77.1,Forte
-CZE,Chéquia,2005,83.6,Forte
-CZE,Chéquia,2006,85.6,Forte
-CZE,Chéquia,2007,86.5,Forte
-CZE,Chéquia,2008,86.2,Forte
-CZE,Chéquia,2009,76.9,Forte
-CZE,Chéquia,2010,80.5,Forte
-CZE,Chéquia,2011,81.5,Forte
-CZE,Chéquia,2012,79.3,Forte
-CZE,Chéquia,2013,81.5,Forte
-CZE,Chéquia,2014,88.3,Forte
-CZE,Chéquia,2015,90.6,Forte
-CZE,Chéquia,2016,90.5,Forte
-CZE,Chéquia,2017,92.7,Forte
-CZE,Chéquia,2018,91.9,Forte
-CZE,Chéquia,2019,91.3,Forte
-CZE,Chéquia,2020,82.4,Forte
-CZE,Chéquia,2021,86.3,Forte
-CZE,Chéquia,2022,77.3,Forte
-CZE,Chéquia,2023,75.4,Forte
-CZE,Chéquia,2024,82.2,Forte
-CZE,Chéquia,2025,85.9,Forte
+CZE,Tchéquia,2005,83.6,Forte
+CZE,Tchéquia,2006,85.6,Forte
+CZE,Tchéquia,2007,86.5,Forte
+CZE,Tchéquia,2008,86.2,Forte
+CZE,Tchéquia,2009,76.9,Forte
+CZE,Tchéquia,2010,80.5,Forte
+CZE,Tchéquia,2011,81.5,Forte
+CZE,Tchéquia,2012,79.3,Forte
+CZE,Tchéquia,2013,81.5,Forte
+CZE,Tchéquia,2014,88.3,Forte
+CZE,Tchéquia,2015,90.6,Forte
+CZE,Tchéquia,2016,90.5,Forte
+CZE,Tchéquia,2017,92.7,Forte
+CZE,Tchéquia,2018,91.9,Forte
+CZE,Tchéquia,2019,91.3,Forte
+CZE,Tchéquia,2020,82.4,Forte
+CZE,Tchéquia,2021,86.3,Forte
+CZE,Tchéquia,2022,77.3,Forte
+CZE,Tchéquia,2023,75.4,Forte
+CZE,Tchéquia,2024,82.2,Forte
+CZE,Tchéquia,2025,85.9,Forte
 DEU,Alemanha,2005,76.8,Forte
 DEU,Alemanha,2006,84.5,Forte
 DEU,Alemanha,2007,85.8,Forte
@@ -1070,48 +1070,48 @@ DEU,Alemanha,2022,80.5,Forte
 DEU,Alemanha,2023,80.1,Forte
 DEU,Alemanha,2024,80.1,Forte
 DEU,Alemanha,2025,80.5,Forte
-DJI,Jibuti,2005,38.1,Frágil
-DJI,Jibuti,2006,42.5,Intermédio
-DJI,Jibuti,2007,33.4,Frágil
-DJI,Jibuti,2008,35.3,Frágil
-DJI,Jibuti,2009,46.8,Intermédio
-DJI,Jibuti,2010,52.7,Intermédio
-DJI,Jibuti,2011,50.9,Intermédio
-DJI,Jibuti,2012,42.9,Intermédio
-DJI,Jibuti,2013,44.2,Frágil
-DJI,Jibuti,2014,44.5,Frágil
-DJI,Jibuti,2015,43.4,Frágil
-DJI,Jibuti,2016,44.3,Frágil
-DJI,Jibuti,2017,42.0,Frágil
-DJI,Jibuti,2018,45.3,Frágil
-DJI,Jibuti,2019,47.3,Frágil
-DJI,Jibuti,2020,43.6,Intermédio
-DJI,Jibuti,2021,39.0,Frágil
-DJI,Jibuti,2022,47.4,Frágil
-DJI,Jibuti,2023,48.4,Frágil
-DJI,Jibuti,2024,49.3,Frágil
-DJI,Jibuti,2025,49.9,Frágil
-DMA,Domínica,2005,54.6,Crítico
-DMA,Domínica,2006,62.8,Intermédio
-DMA,Domínica,2007,62.9,Intermédio
-DMA,Domínica,2008,61.7,Intermédio
-DMA,Domínica,2009,58.5,Intermédio
-DMA,Domínica,2010,57.6,Intermédio
-DMA,Domínica,2011,58.0,Intermédio
-DMA,Domínica,2012,55.5,Intermédio
-DMA,Domínica,2013,56.0,Crítico
-DMA,Domínica,2014,56.5,Crítico
-DMA,Domínica,2015,53.4,Frágil
-DMA,Domínica,2016,53.4,Crítico
-DMA,Domínica,2017,48.1,Crítico
-DMA,Domínica,2018,49.5,Crítico
-DMA,Domínica,2019,47.1,Crítico
-DMA,Domínica,2020,44.8,Crítico
-DMA,Domínica,2021,48.2,Crítico
-DMA,Domínica,2022,46.2,Crítico
-DMA,Domínica,2023,49.7,Crítico
-DMA,Domínica,2024,48.8,Crítico
-DMA,Domínica,2025,51.1,Frágil
+DJI,Djibuti,2005,38.1,Frágil
+DJI,Djibuti,2006,42.5,Intermédio
+DJI,Djibuti,2007,33.4,Frágil
+DJI,Djibuti,2008,35.3,Frágil
+DJI,Djibuti,2009,46.8,Intermédio
+DJI,Djibuti,2010,52.7,Intermédio
+DJI,Djibuti,2011,50.9,Intermédio
+DJI,Djibuti,2012,42.9,Intermédio
+DJI,Djibuti,2013,44.2,Frágil
+DJI,Djibuti,2014,44.5,Frágil
+DJI,Djibuti,2015,43.4,Frágil
+DJI,Djibuti,2016,44.3,Frágil
+DJI,Djibuti,2017,42.0,Frágil
+DJI,Djibuti,2018,45.3,Frágil
+DJI,Djibuti,2019,47.3,Frágil
+DJI,Djibuti,2020,43.6,Intermédio
+DJI,Djibuti,2021,39.0,Frágil
+DJI,Djibuti,2022,47.4,Frágil
+DJI,Djibuti,2023,48.4,Frágil
+DJI,Djibuti,2024,49.3,Frágil
+DJI,Djibuti,2025,49.9,Frágil
+DMA,Dominica,2005,54.6,Crítico
+DMA,Dominica,2006,62.8,Intermédio
+DMA,Dominica,2007,62.9,Intermédio
+DMA,Dominica,2008,61.7,Intermédio
+DMA,Dominica,2009,58.5,Intermédio
+DMA,Dominica,2010,57.6,Intermédio
+DMA,Dominica,2011,58.0,Intermédio
+DMA,Dominica,2012,55.5,Intermédio
+DMA,Dominica,2013,56.0,Crítico
+DMA,Dominica,2014,56.5,Crítico
+DMA,Dominica,2015,53.4,Frágil
+DMA,Dominica,2016,53.4,Crítico
+DMA,Dominica,2017,48.1,Crítico
+DMA,Dominica,2018,49.5,Crítico
+DMA,Dominica,2019,47.1,Crítico
+DMA,Dominica,2020,44.8,Crítico
+DMA,Dominica,2021,48.2,Crítico
+DMA,Dominica,2022,46.2,Crítico
+DMA,Dominica,2023,49.7,Crítico
+DMA,Dominica,2024,48.8,Crítico
+DMA,Dominica,2025,51.1,Frágil
 DNK,Dinamarca,2005,86.7,Forte
 DNK,Dinamarca,2006,89.8,Forte
 DNK,Dinamarca,2007,84.6,Forte
@@ -1259,27 +1259,27 @@ ESP,Espanha,2022,75.9,Moderado
 ESP,Espanha,2023,75.7,Moderado
 ESP,Espanha,2024,77.3,Moderado
 ESP,Espanha,2025,78.8,Forte
-EST,Estónia,2005,82.8,Forte
-EST,Estónia,2006,81.3,Forte
-EST,Estónia,2007,82.9,Forte
-EST,Estónia,2008,73.0,Moderado
-EST,Estónia,2009,79.8,Forte
-EST,Estónia,2010,86.4,Forte
-EST,Estónia,2011,88.6,Forte
-EST,Estónia,2012,85.8,Forte
-EST,Estónia,2013,86.4,Forte
-EST,Estónia,2014,91.5,Forte
-EST,Estónia,2015,87.3,Forte
-EST,Estónia,2016,91.7,Forte
-EST,Estónia,2017,92.3,Forte
-EST,Estónia,2018,92.7,Forte
-EST,Estónia,2019,92.7,Forte
-EST,Estónia,2020,81.6,Forte
-EST,Estónia,2021,86.9,Forte
-EST,Estónia,2022,75.5,Forte
-EST,Estónia,2023,77.9,Forte
-EST,Estónia,2024,80.9,Forte
-EST,Estónia,2025,81.4,Forte
+EST,Estônia,2005,82.8,Forte
+EST,Estônia,2006,81.3,Forte
+EST,Estônia,2007,82.9,Forte
+EST,Estônia,2008,73.0,Moderado
+EST,Estônia,2009,79.8,Forte
+EST,Estônia,2010,86.4,Forte
+EST,Estônia,2011,88.6,Forte
+EST,Estônia,2012,85.8,Forte
+EST,Estônia,2013,86.4,Forte
+EST,Estônia,2014,91.5,Forte
+EST,Estônia,2015,87.3,Forte
+EST,Estônia,2016,91.7,Forte
+EST,Estônia,2017,92.3,Forte
+EST,Estônia,2018,92.7,Forte
+EST,Estônia,2019,92.7,Forte
+EST,Estônia,2020,81.6,Forte
+EST,Estônia,2021,86.9,Forte
+EST,Estônia,2022,75.5,Forte
+EST,Estônia,2023,77.9,Forte
+EST,Estônia,2024,80.9,Forte
+EST,Estônia,2025,81.4,Forte
 ETH,Etiópia,2005,36.3,Frágil
 ETH,Etiópia,2006,38.2,Frágil
 ETH,Etiópia,2007,37.3,Frágil
@@ -1364,27 +1364,27 @@ FRA,França,2022,79.0,Moderado
 FRA,França,2023,77.5,Moderado
 FRA,França,2024,79.1,Moderado
 FRA,França,2025,77.1,Forte
-FRO,Ilhas Faroé,2005,,
-FRO,Ilhas Faroé,2006,,
-FRO,Ilhas Faroé,2007,,
-FRO,Ilhas Faroé,2008,,
-FRO,Ilhas Faroé,2009,,
-FRO,Ilhas Faroé,2010,,
-FRO,Ilhas Faroé,2011,,
-FRO,Ilhas Faroé,2012,,
-FRO,Ilhas Faroé,2013,,
-FRO,Ilhas Faroé,2014,,
-FRO,Ilhas Faroé,2015,,
-FRO,Ilhas Faroé,2016,,
-FRO,Ilhas Faroé,2017,,
-FRO,Ilhas Faroé,2018,,
-FRO,Ilhas Faroé,2019,,
-FRO,Ilhas Faroé,2020,,
-FRO,Ilhas Faroé,2021,,
-FRO,Ilhas Faroé,2022,,
-FRO,Ilhas Faroé,2023,,
-FRO,Ilhas Faroé,2024,,
-FRO,Ilhas Faroé,2025,,
+FRO,Ilhas Feroe,2005,,
+FRO,Ilhas Feroe,2006,,
+FRO,Ilhas Feroe,2007,,
+FRO,Ilhas Feroe,2008,,
+FRO,Ilhas Feroe,2009,,
+FRO,Ilhas Feroe,2010,,
+FRO,Ilhas Feroe,2011,,
+FRO,Ilhas Feroe,2012,,
+FRO,Ilhas Feroe,2013,,
+FRO,Ilhas Feroe,2014,,
+FRO,Ilhas Feroe,2015,,
+FRO,Ilhas Feroe,2016,,
+FRO,Ilhas Feroe,2017,,
+FRO,Ilhas Feroe,2018,,
+FRO,Ilhas Feroe,2019,,
+FRO,Ilhas Feroe,2020,,
+FRO,Ilhas Feroe,2021,,
+FRO,Ilhas Feroe,2022,,
+FRO,Ilhas Feroe,2023,,
+FRO,Ilhas Feroe,2024,,
+FRO,Ilhas Feroe,2025,,
 FSM,Micronésia,2005,46.0,Intermédio
 FSM,Micronésia,2006,43.6,Intermédio
 FSM,Micronésia,2007,44.9,Intermédio
@@ -1637,27 +1637,27 @@ GRD,Granada,2022,63.7,Intermédio
 GRD,Granada,2023,60.4,Intermédio
 GRD,Granada,2024,62.1,Intermédio
 GRD,Granada,2025,60.9,Moderado
-GRL,Gronelândia,2005,,
-GRL,Gronelândia,2006,,
-GRL,Gronelândia,2007,,
-GRL,Gronelândia,2008,,
-GRL,Gronelândia,2009,,
-GRL,Gronelândia,2010,,
-GRL,Gronelândia,2011,,
-GRL,Gronelândia,2012,,
-GRL,Gronelândia,2013,,
-GRL,Gronelândia,2014,,
-GRL,Gronelândia,2015,,
-GRL,Gronelândia,2016,,
-GRL,Gronelândia,2017,,
-GRL,Gronelândia,2018,,
-GRL,Gronelândia,2019,,
-GRL,Gronelândia,2020,,
-GRL,Gronelândia,2021,,
-GRL,Gronelândia,2022,,
-GRL,Gronelândia,2023,,
-GRL,Gronelândia,2024,,
-GRL,Gronelândia,2025,,
+GRL,Groenlândia,2005,,
+GRL,Groenlândia,2006,,
+GRL,Groenlândia,2007,,
+GRL,Groenlândia,2008,,
+GRL,Groenlândia,2009,,
+GRL,Groenlândia,2010,,
+GRL,Groenlândia,2011,,
+GRL,Groenlândia,2012,,
+GRL,Groenlândia,2013,,
+GRL,Groenlândia,2014,,
+GRL,Groenlândia,2015,,
+GRL,Groenlândia,2016,,
+GRL,Groenlândia,2017,,
+GRL,Groenlândia,2018,,
+GRL,Groenlândia,2019,,
+GRL,Groenlândia,2020,,
+GRL,Groenlândia,2021,,
+GRL,Groenlândia,2022,,
+GRL,Groenlândia,2023,,
+GRL,Groenlândia,2024,,
+GRL,Groenlândia,2025,,
 GTM,Guatemala,2005,44.5,Frágil
 GTM,Guatemala,2006,50.1,Intermédio
 GTM,Guatemala,2007,49.3,Intermédio
@@ -1679,27 +1679,27 @@ GTM,Guatemala,2022,55.3,Moderado
 GTM,Guatemala,2023,56.2,Moderado
 GTM,Guatemala,2024,59.6,Moderado
 GTM,Guatemala,2025,61.9,Moderado
-GUM,Guame,2005,,
-GUM,Guame,2006,,
-GUM,Guame,2007,,
-GUM,Guame,2008,,
-GUM,Guame,2009,,
-GUM,Guame,2010,,
-GUM,Guame,2011,,
-GUM,Guame,2012,,
-GUM,Guame,2013,,
-GUM,Guame,2014,,
-GUM,Guame,2015,,
-GUM,Guame,2016,,
-GUM,Guame,2017,,
-GUM,Guame,2018,,
-GUM,Guame,2019,,
-GUM,Guame,2020,,
-GUM,Guame,2021,,
-GUM,Guame,2022,,
-GUM,Guame,2023,,
-GUM,Guame,2024,,
-GUM,Guame,2025,,
+GUM,Guam,2005,,
+GUM,Guam,2006,,
+GUM,Guam,2007,,
+GUM,Guam,2008,,
+GUM,Guam,2009,,
+GUM,Guam,2010,,
+GUM,Guam,2011,,
+GUM,Guam,2012,,
+GUM,Guam,2013,,
+GUM,Guam,2014,,
+GUM,Guam,2015,,
+GUM,Guam,2016,,
+GUM,Guam,2017,,
+GUM,Guam,2018,,
+GUM,Guam,2019,,
+GUM,Guam,2020,,
+GUM,Guam,2021,,
+GUM,Guam,2022,,
+GUM,Guam,2023,,
+GUM,Guam,2024,,
+GUM,Guam,2025,,
 GUY,Guiana,2005,44.2,Frágil
 GUY,Guiana,2006,50.7,Intermédio
 GUY,Guiana,2007,57.9,Moderado
@@ -1910,27 +1910,27 @@ IRL,Irlanda,2022,82.3,Forte
 IRL,Irlanda,2023,79.8,Forte
 IRL,Irlanda,2024,83.7,Forte
 IRL,Irlanda,2025,86.3,Forte
-IRN,Irão,2005,53.9,Intermédio
-IRN,Irão,2006,55.1,Moderado
-IRN,Irão,2007,53.6,Intermédio
-IRN,Irão,2008,47.7,Frágil
-IRN,Irão,2009,48.7,Intermédio
-IRN,Irão,2010,56.5,Moderado
-IRN,Irão,2011,58.9,Intermédio
-IRN,Irão,2012,53.3,Frágil
-IRN,Irão,2013,52.6,Frágil
-IRN,Irão,2014,60.0,Moderado
-IRN,Irão,2015,51.9,Intermédio
-IRN,Irão,2016,61.4,Moderado
-IRN,Irão,2017,59.6,Moderado
-IRN,Irão,2018,54.4,Frágil
-IRN,Irão,2019,49.2,Frágil
-IRN,Irão,2020,52.3,Frágil
-IRN,Irão,2021,55.7,Intermédio
-IRN,Irão,2022,55.2,Intermédio
-IRN,Irão,2023,55.7,Intermédio
-IRN,Irão,2024,57.3,Intermédio
-IRN,Irão,2025,46.8,Crítico
+IRN,Irã,2005,53.9,Intermédio
+IRN,Irã,2006,55.1,Moderado
+IRN,Irã,2007,53.6,Intermédio
+IRN,Irã,2008,47.7,Frágil
+IRN,Irã,2009,48.7,Intermédio
+IRN,Irã,2010,56.5,Moderado
+IRN,Irã,2011,58.9,Intermédio
+IRN,Irã,2012,53.3,Frágil
+IRN,Irã,2013,52.6,Frágil
+IRN,Irã,2014,60.0,Moderado
+IRN,Irã,2015,51.9,Intermédio
+IRN,Irã,2016,61.4,Moderado
+IRN,Irã,2017,59.6,Moderado
+IRN,Irã,2018,54.4,Frágil
+IRN,Irã,2019,49.2,Frágil
+IRN,Irã,2020,52.3,Frágil
+IRN,Irã,2021,55.7,Intermédio
+IRN,Irã,2022,55.2,Intermédio
+IRN,Irã,2023,55.7,Intermédio
+IRN,Irã,2024,57.3,Intermédio
+IRN,Irã,2025,46.8,Crítico
 IRQ,Iraque,2005,36.4,Crítico
 IRQ,Iraque,2006,46.0,Crítico
 IRQ,Iraque,2007,46.0,Crítico
@@ -2099,27 +2099,27 @@ KAZ,Cazaquistão,2022,65.5,Intermédio
 KAZ,Cazaquistão,2023,63.4,Intermédio
 KAZ,Cazaquistão,2024,66.1,Intermédio
 KAZ,Cazaquistão,2025,63.8,Intermédio
-KEN,Quénia,2005,52.0,Intermédio
-KEN,Quénia,2006,53.4,Intermédio
-KEN,Quénia,2007,57.4,Moderado
-KEN,Quénia,2008,42.7,Intermédio
-KEN,Quénia,2009,44.4,Intermédio
-KEN,Quénia,2010,51.4,Intermédio
-KEN,Quénia,2011,48.1,Intermédio
-KEN,Quénia,2012,46.0,Intermédio
-KEN,Quénia,2013,51.3,Intermédio
-KEN,Quénia,2014,52.5,Intermédio
-KEN,Quénia,2015,48.8,Intermédio
-KEN,Quénia,2016,48.0,Intermédio
-KEN,Quénia,2017,44.3,Intermédio
-KEN,Quénia,2018,43.1,Frágil
-KEN,Quénia,2019,44.2,Frágil
-KEN,Quénia,2020,39.7,Frágil
-KEN,Quénia,2021,44.5,Frágil
-KEN,Quénia,2022,43.3,Frágil
-KEN,Quénia,2023,42.3,Crítico
-KEN,Quénia,2024,46.0,Frágil
-KEN,Quénia,2025,49.1,Frágil
+KEN,Quênia,2005,52.0,Intermédio
+KEN,Quênia,2006,53.4,Intermédio
+KEN,Quênia,2007,57.4,Moderado
+KEN,Quênia,2008,42.7,Intermédio
+KEN,Quênia,2009,44.4,Intermédio
+KEN,Quênia,2010,51.4,Intermédio
+KEN,Quênia,2011,48.1,Intermédio
+KEN,Quênia,2012,46.0,Intermédio
+KEN,Quênia,2013,51.3,Intermédio
+KEN,Quênia,2014,52.5,Intermédio
+KEN,Quênia,2015,48.8,Intermédio
+KEN,Quênia,2016,48.0,Intermédio
+KEN,Quênia,2017,44.3,Intermédio
+KEN,Quênia,2018,43.1,Frágil
+KEN,Quênia,2019,44.2,Frágil
+KEN,Quênia,2020,39.7,Frágil
+KEN,Quênia,2021,44.5,Frágil
+KEN,Quênia,2022,43.3,Frágil
+KEN,Quênia,2023,42.3,Crítico
+KEN,Quênia,2024,46.0,Frágil
+KEN,Quênia,2025,49.1,Frágil
 KGZ,Quirguistão,2005,51.6,Intermédio
 KGZ,Quirguistão,2006,53.5,Intermédio
 KGZ,Quirguistão,2007,53.7,Intermédio
@@ -2162,27 +2162,27 @@ KHM,Camboja,2022,54.7,Intermédio
 KHM,Camboja,2023,59.2,Moderado
 KHM,Camboja,2024,60.5,Moderado
 KHM,Camboja,2025,61.1,Moderado
-KIR,Quiribáti,2005,46.6,Intermédio
-KIR,Quiribáti,2006,49.0,Intermédio
-KIR,Quiribáti,2007,51.5,Intermédio
-KIR,Quiribáti,2008,39.9,Frágil
-KIR,Quiribáti,2009,38.9,Frágil
-KIR,Quiribáti,2010,46.8,Intermédio
-KIR,Quiribáti,2011,48.2,Intermédio
-KIR,Quiribáti,2012,55.1,Moderado
-KIR,Quiribáti,2013,52.9,Intermédio
-KIR,Quiribáti,2014,55.9,Moderado
-KIR,Quiribáti,2015,60.7,Moderado
-KIR,Quiribáti,2016,60.4,Moderado
-KIR,Quiribáti,2017,60.4,Moderado
-KIR,Quiribáti,2018,58.1,Moderado
-KIR,Quiribáti,2019,60.4,Moderado
-KIR,Quiribáti,2020,58.5,Moderado
-KIR,Quiribáti,2021,57.9,Moderado
-KIR,Quiribáti,2022,55.8,Moderado
-KIR,Quiribáti,2023,62.7,Moderado
-KIR,Quiribáti,2024,55.9,Moderado
-KIR,Quiribáti,2025,55.7,Moderado
+KIR,Kiribati,2005,46.6,Intermédio
+KIR,Kiribati,2006,49.0,Intermédio
+KIR,Kiribati,2007,51.5,Intermédio
+KIR,Kiribati,2008,39.9,Frágil
+KIR,Kiribati,2009,38.9,Frágil
+KIR,Kiribati,2010,46.8,Intermédio
+KIR,Kiribati,2011,48.2,Intermédio
+KIR,Kiribati,2012,55.1,Moderado
+KIR,Kiribati,2013,52.9,Intermédio
+KIR,Kiribati,2014,55.9,Moderado
+KIR,Kiribati,2015,60.7,Moderado
+KIR,Kiribati,2016,60.4,Moderado
+KIR,Kiribati,2017,60.4,Moderado
+KIR,Kiribati,2018,58.1,Moderado
+KIR,Kiribati,2019,60.4,Moderado
+KIR,Kiribati,2020,58.5,Moderado
+KIR,Kiribati,2021,57.9,Moderado
+KIR,Kiribati,2022,55.8,Moderado
+KIR,Kiribati,2023,62.7,Moderado
+KIR,Kiribati,2024,55.9,Moderado
+KIR,Kiribati,2025,55.7,Moderado
 KNA,São Cristóvão e Neves,2005,79.4,Crítico
 KNA,São Cristóvão e Neves,2006,75.2,Crítico
 KNA,São Cristóvão e Neves,2007,75.2,Intermédio
@@ -2225,27 +2225,27 @@ KOR,Coreia do Sul,2022,78.9,Forte
 KOR,Coreia do Sul,2023,76.6,Forte
 KOR,Coreia do Sul,2024,77.4,Forte
 KOR,Coreia do Sul,2025,76.5,Forte
-KWT,Koweit,2005,72.4,Moderado
-KWT,Koweit,2006,74.0,Moderado
-KWT,Koweit,2007,75.2,Moderado
-KWT,Koweit,2008,71.2,Moderado
-KWT,Koweit,2009,69.0,Intermédio
-KWT,Koweit,2010,69.9,Moderado
-KWT,Koweit,2011,73.4,Moderado
-KWT,Koweit,2012,73.1,Moderado
-KWT,Koweit,2013,69.6,Moderado
-KWT,Koweit,2014,68.5,Moderado
-KWT,Koweit,2015,64.3,Intermédio
-KWT,Koweit,2016,65.9,Moderado
-KWT,Koweit,2017,66.3,Moderado
-KWT,Koweit,2018,72.7,Moderado
-KWT,Koweit,2019,68.9,Moderado
-KWT,Koweit,2020,64.6,Moderado
-KWT,Koweit,2021,66.2,Moderado
-KWT,Koweit,2022,68.6,Moderado
-KWT,Koweit,2023,64.9,Moderado
-KWT,Koweit,2024,64.8,Moderado
-KWT,Koweit,2025,65.0,Moderado
+KWT,Kuwait,2005,72.4,Moderado
+KWT,Kuwait,2006,74.0,Moderado
+KWT,Kuwait,2007,75.2,Moderado
+KWT,Kuwait,2008,71.2,Moderado
+KWT,Kuwait,2009,69.0,Intermédio
+KWT,Kuwait,2010,69.9,Moderado
+KWT,Kuwait,2011,73.4,Moderado
+KWT,Kuwait,2012,73.1,Moderado
+KWT,Kuwait,2013,69.6,Moderado
+KWT,Kuwait,2014,68.5,Moderado
+KWT,Kuwait,2015,64.3,Intermédio
+KWT,Kuwait,2016,65.9,Moderado
+KWT,Kuwait,2017,66.3,Moderado
+KWT,Kuwait,2018,72.7,Moderado
+KWT,Kuwait,2019,68.9,Moderado
+KWT,Kuwait,2020,64.6,Moderado
+KWT,Kuwait,2021,66.2,Moderado
+KWT,Kuwait,2022,68.6,Moderado
+KWT,Kuwait,2023,64.9,Moderado
+KWT,Kuwait,2024,64.8,Moderado
+KWT,Kuwait,2025,65.0,Moderado
 LAO,Laos,2005,37.3,Frágil
 LAO,Laos,2006,41.4,Intermédio
 LAO,Laos,2007,43.9,Intermédio
@@ -2351,48 +2351,48 @@ LCA,Santa Lúcia,2022,58.3,Intermédio
 LCA,Santa Lúcia,2023,60.6,Intermédio
 LCA,Santa Lúcia,2024,65.7,Intermédio
 LCA,Santa Lúcia,2025,58.4,Moderado
-LIE,Listenstaine,2005,,
-LIE,Listenstaine,2006,,
-LIE,Listenstaine,2007,,
-LIE,Listenstaine,2008,,
-LIE,Listenstaine,2009,,
-LIE,Listenstaine,2010,,
-LIE,Listenstaine,2011,,
-LIE,Listenstaine,2012,,
-LIE,Listenstaine,2013,,
-LIE,Listenstaine,2014,,
-LIE,Listenstaine,2015,,
-LIE,Listenstaine,2016,,
-LIE,Listenstaine,2017,,
-LIE,Listenstaine,2018,,
-LIE,Listenstaine,2019,,
-LIE,Listenstaine,2020,78.9,Moderado
-LIE,Listenstaine,2021,83.1,Moderado
-LIE,Listenstaine,2022,79.6,Moderado
-LIE,Listenstaine,2023,81.9,Moderado
-LIE,Listenstaine,2024,77.3,Moderado
-LIE,Listenstaine,2025,76.0,Moderado
-LKA,Sri Lanca,2005,53.2,Intermédio
-LKA,Sri Lanca,2006,51.3,Frágil
-LKA,Sri Lanca,2007,50.8,Frágil
-LKA,Sri Lanca,2008,48.6,Crítico
-LKA,Sri Lanca,2009,56.1,Intermédio / Frágil
-LKA,Sri Lanca,2010,57.6,Moderado
-LKA,Sri Lanca,2011,53.9,Intermédio
-LKA,Sri Lanca,2012,48.8,Intermédio
-LKA,Sri Lanca,2013,52.6,Intermédio
-LKA,Sri Lanca,2014,50.3,Intermédio
-LKA,Sri Lanca,2015,54.1,Frágil
-LKA,Sri Lanca,2016,59.9,Intermédio
-LKA,Sri Lanca,2017,57.9,Intermédio
-LKA,Sri Lanca,2018,54.3,Frágil
-LKA,Sri Lanca,2019,49.6,Frágil
-LKA,Sri Lanca,2020,47.2,Frágil
-LKA,Sri Lanca,2021,46.2,Crítico
-LKA,Sri Lanca,2022,39.1,Crítico
-LKA,Sri Lanca,2023,45.2,Crítico
-LKA,Sri Lanca,2024,54.8,Crítico
-LKA,Sri Lanca,2025,57.7,Moderado
+LIE,Liechtenstein,2005,,
+LIE,Liechtenstein,2006,,
+LIE,Liechtenstein,2007,,
+LIE,Liechtenstein,2008,,
+LIE,Liechtenstein,2009,,
+LIE,Liechtenstein,2010,,
+LIE,Liechtenstein,2011,,
+LIE,Liechtenstein,2012,,
+LIE,Liechtenstein,2013,,
+LIE,Liechtenstein,2014,,
+LIE,Liechtenstein,2015,,
+LIE,Liechtenstein,2016,,
+LIE,Liechtenstein,2017,,
+LIE,Liechtenstein,2018,,
+LIE,Liechtenstein,2019,,
+LIE,Liechtenstein,2020,78.9,Moderado
+LIE,Liechtenstein,2021,83.1,Moderado
+LIE,Liechtenstein,2022,79.6,Moderado
+LIE,Liechtenstein,2023,81.9,Moderado
+LIE,Liechtenstein,2024,77.3,Moderado
+LIE,Liechtenstein,2025,76.0,Moderado
+LKA,Sri Lanka,2005,53.2,Intermédio
+LKA,Sri Lanka,2006,51.3,Frágil
+LKA,Sri Lanka,2007,50.8,Frágil
+LKA,Sri Lanka,2008,48.6,Crítico
+LKA,Sri Lanka,2009,56.1,Intermédio / Frágil
+LKA,Sri Lanka,2010,57.6,Moderado
+LKA,Sri Lanka,2011,53.9,Intermédio
+LKA,Sri Lanka,2012,48.8,Intermédio
+LKA,Sri Lanka,2013,52.6,Intermédio
+LKA,Sri Lanka,2014,50.3,Intermédio
+LKA,Sri Lanka,2015,54.1,Frágil
+LKA,Sri Lanka,2016,59.9,Intermédio
+LKA,Sri Lanka,2017,57.9,Intermédio
+LKA,Sri Lanka,2018,54.3,Frágil
+LKA,Sri Lanka,2019,49.6,Frágil
+LKA,Sri Lanka,2020,47.2,Frágil
+LKA,Sri Lanka,2021,46.2,Crítico
+LKA,Sri Lanka,2022,39.1,Crítico
+LKA,Sri Lanka,2023,45.2,Crítico
+LKA,Sri Lanka,2024,54.8,Crítico
+LKA,Sri Lanka,2025,57.7,Moderado
 LSO,Lesoto,2005,58.2,Moderado
 LSO,Lesoto,2006,60.4,Moderado
 LSO,Lesoto,2007,57.8,Moderado
@@ -2456,27 +2456,27 @@ LUX,Luxemburgo,2022,72.6,Moderado
 LUX,Luxemburgo,2023,75.4,Forte
 LUX,Luxemburgo,2024,75.5,Forte
 LUX,Luxemburgo,2025,72.1,Moderado
-LVA,Letónia,2005,70.1,Moderado
-LVA,Letónia,2006,74.4,Moderado
-LVA,Letónia,2007,72.5,Moderado
-LVA,Letónia,2008,64.3,Moderado
-LVA,Letónia,2009,68.8,Moderado
-LVA,Letónia,2010,70.2,Moderado
-LVA,Letónia,2011,73.7,Moderado
-LVA,Letónia,2012,75.5,Forte
-LVA,Letónia,2013,75.5,Forte
-LVA,Letónia,2014,83.2,Forte
-LVA,Letónia,2015,86.9,Forte
-LVA,Letónia,2016,82.8,Forte
-LVA,Letónia,2017,85.9,Forte
-LVA,Letónia,2018,85.9,Forte
-LVA,Letónia,2019,82.1,Forte
-LVA,Letónia,2020,78.9,Forte
-LVA,Letónia,2021,80.5,Forte
-LVA,Letónia,2022,69.2,Moderado
-LVA,Letónia,2023,68.7,Moderado
-LVA,Letónia,2024,78.6,Forte
-LVA,Letónia,2025,77.3,Forte
+LVA,Letônia,2005,70.1,Moderado
+LVA,Letônia,2006,74.4,Moderado
+LVA,Letônia,2007,72.5,Moderado
+LVA,Letônia,2008,64.3,Moderado
+LVA,Letônia,2009,68.8,Moderado
+LVA,Letônia,2010,70.2,Moderado
+LVA,Letônia,2011,73.7,Moderado
+LVA,Letônia,2012,75.5,Forte
+LVA,Letônia,2013,75.5,Forte
+LVA,Letônia,2014,83.2,Forte
+LVA,Letônia,2015,86.9,Forte
+LVA,Letônia,2016,82.8,Forte
+LVA,Letônia,2017,85.9,Forte
+LVA,Letônia,2018,85.9,Forte
+LVA,Letônia,2019,82.1,Forte
+LVA,Letônia,2020,78.9,Forte
+LVA,Letônia,2021,80.5,Forte
+LVA,Letônia,2022,69.2,Moderado
+LVA,Letônia,2023,68.7,Moderado
+LVA,Letônia,2024,78.6,Forte
+LVA,Letônia,2025,77.3,Forte
 MAC,"Macau, RAE da China",2005,84.1,Moderado
 MAC,"Macau, RAE da China",2006,84.5,Moderado
 MAC,"Macau, RAE da China",2007,82.7,Moderado
@@ -2540,27 +2540,27 @@ MAR,Marrocos,2022,51.2,Crítico
 MAR,Marrocos,2023,61.2,Intermédio
 MAR,Marrocos,2024,64.2,Intermédio
 MAR,Marrocos,2025,63.6,Moderado
-MCO,Mónaco,2005,,
-MCO,Mónaco,2006,,
-MCO,Mónaco,2007,,
-MCO,Mónaco,2008,,
-MCO,Mónaco,2009,,
-MCO,Mónaco,2010,,
-MCO,Mónaco,2011,,
-MCO,Mónaco,2012,,
-MCO,Mónaco,2013,,
-MCO,Mónaco,2014,,
-MCO,Mónaco,2015,,
-MCO,Mónaco,2016,,
-MCO,Mónaco,2017,,
-MCO,Mónaco,2018,,
-MCO,Mónaco,2019,,
-MCO,Mónaco,2020,,
-MCO,Mónaco,2021,,
-MCO,Mónaco,2022,,
-MCO,Mónaco,2023,,
-MCO,Mónaco,2024,,
-MCO,Mónaco,2025,,
+MCO,Mônaco,2005,,
+MCO,Mônaco,2006,,
+MCO,Mônaco,2007,,
+MCO,Mônaco,2008,,
+MCO,Mônaco,2009,,
+MCO,Mônaco,2010,,
+MCO,Mônaco,2011,,
+MCO,Mônaco,2012,,
+MCO,Mônaco,2013,,
+MCO,Mônaco,2014,,
+MCO,Mônaco,2015,,
+MCO,Mônaco,2016,,
+MCO,Mônaco,2017,,
+MCO,Mônaco,2018,,
+MCO,Mônaco,2019,,
+MCO,Mônaco,2020,,
+MCO,Mônaco,2021,,
+MCO,Mônaco,2022,,
+MCO,Mônaco,2023,,
+MCO,Mônaco,2024,,
+MCO,Mônaco,2025,,
 MDA,Moldávia,2005,45.9,Frágil
 MDA,Moldávia,2006,45.2,Frágil
 MDA,Moldávia,2007,51.4,Intermédio
@@ -2582,27 +2582,27 @@ MDA,Moldávia,2022,58.6,Intermédio
 MDA,Moldávia,2023,59.2,Moderado
 MDA,Moldávia,2024,61.5,Moderado
 MDA,Moldávia,2025,62.6,Moderado
-MDG,Madagáscar,2005,43.1,Intermédio
-MDG,Madagáscar,2006,44.4,Intermédio
-MDG,Madagáscar,2007,49.9,Intermédio
-MDG,Madagáscar,2008,49.4,Intermédio
-MDG,Madagáscar,2009,37.5,Frágil
-MDG,Madagáscar,2010,39.8,Frágil
-MDG,Madagáscar,2011,40.3,Intermédio
-MDG,Madagáscar,2012,43.5,Intermédio
-MDG,Madagáscar,2013,40.0,Frágil
-MDG,Madagáscar,2014,48.2,Intermédio
-MDG,Madagáscar,2015,48.1,Intermédio
-MDG,Madagáscar,2016,52.7,Intermédio
-MDG,Madagáscar,2017,49.9,Intermédio
-MDG,Madagáscar,2018,49.9,Intermédio
-MDG,Madagáscar,2019,51.7,Intermédio
-MDG,Madagáscar,2020,38.3,Frágil
-MDG,Madagáscar,2021,44.0,Intermédio
-MDG,Madagáscar,2022,38.6,Frágil
-MDG,Madagáscar,2023,39.9,Frágil
-MDG,Madagáscar,2024,41.7,Intermédio
-MDG,Madagáscar,2025,42.1,Intermédio
+MDG,Madagascar,2005,43.1,Intermédio
+MDG,Madagascar,2006,44.4,Intermédio
+MDG,Madagascar,2007,49.9,Intermédio
+MDG,Madagascar,2008,49.4,Intermédio
+MDG,Madagascar,2009,37.5,Frágil
+MDG,Madagascar,2010,39.8,Frágil
+MDG,Madagascar,2011,40.3,Intermédio
+MDG,Madagascar,2012,43.5,Intermédio
+MDG,Madagascar,2013,40.0,Frágil
+MDG,Madagascar,2014,48.2,Intermédio
+MDG,Madagascar,2015,48.1,Intermédio
+MDG,Madagascar,2016,52.7,Intermédio
+MDG,Madagascar,2017,49.9,Intermédio
+MDG,Madagascar,2018,49.9,Intermédio
+MDG,Madagascar,2019,51.7,Intermédio
+MDG,Madagascar,2020,38.3,Frágil
+MDG,Madagascar,2021,44.0,Intermédio
+MDG,Madagascar,2022,38.6,Frágil
+MDG,Madagascar,2023,39.9,Frágil
+MDG,Madagascar,2024,41.7,Intermédio
+MDG,Madagascar,2025,42.1,Intermédio
 MDV,Maldivas,2005,55.9,Moderado
 MDV,Maldivas,2006,59.5,Moderado
 MDV,Maldivas,2007,56.8,Intermédio
@@ -2666,27 +2666,27 @@ MHL,Ilhas Marshall,2022,62.4,Moderado
 MHL,Ilhas Marshall,2023,61.4,Moderado
 MHL,Ilhas Marshall,2024,66.3,Moderado
 MHL,Ilhas Marshall,2025,67.3,Moderado
-MKD,Macedónia do Norte,2005,63.6,Moderado
-MKD,Macedónia do Norte,2006,64.9,Moderado
-MKD,Macedónia do Norte,2007,64.1,Moderado
-MKD,Macedónia do Norte,2008,63.8,Moderado
-MKD,Macedónia do Norte,2009,57.0,Moderado
-MKD,Macedónia do Norte,2010,65.4,Moderado
-MKD,Macedónia do Norte,2011,59.5,Moderado
-MKD,Macedónia do Norte,2012,54.7,Intermédio
-MKD,Macedónia do Norte,2013,60.0,Moderado
-MKD,Macedónia do Norte,2014,62.6,Moderado
-MKD,Macedónia do Norte,2015,56.6,Intermédio
-MKD,Macedónia do Norte,2016,59.9,Moderado
-MKD,Macedónia do Norte,2017,58.8,Moderado
-MKD,Macedónia do Norte,2018,62.5,Moderado
-MKD,Macedónia do Norte,2019,61.6,Moderado
-MKD,Macedónia do Norte,2020,55.8,Intermédio
-MKD,Macedónia do Norte,2021,65.1,Intermédio
-MKD,Macedónia do Norte,2022,57.5,Intermédio
-MKD,Macedónia do Norte,2023,63.5,Intermédio
-MKD,Macedónia do Norte,2024,66.1,Intermédio
-MKD,Macedónia do Norte,2025,62.2,Moderado
+MKD,Macedônia do Norte,2005,63.6,Moderado
+MKD,Macedônia do Norte,2006,64.9,Moderado
+MKD,Macedônia do Norte,2007,64.1,Moderado
+MKD,Macedônia do Norte,2008,63.8,Moderado
+MKD,Macedônia do Norte,2009,57.0,Moderado
+MKD,Macedônia do Norte,2010,65.4,Moderado
+MKD,Macedônia do Norte,2011,59.5,Moderado
+MKD,Macedônia do Norte,2012,54.7,Intermédio
+MKD,Macedônia do Norte,2013,60.0,Moderado
+MKD,Macedônia do Norte,2014,62.6,Moderado
+MKD,Macedônia do Norte,2015,56.6,Intermédio
+MKD,Macedônia do Norte,2016,59.9,Moderado
+MKD,Macedônia do Norte,2017,58.8,Moderado
+MKD,Macedônia do Norte,2018,62.5,Moderado
+MKD,Macedônia do Norte,2019,61.6,Moderado
+MKD,Macedônia do Norte,2020,55.8,Intermédio
+MKD,Macedônia do Norte,2021,65.1,Intermédio
+MKD,Macedônia do Norte,2022,57.5,Intermédio
+MKD,Macedônia do Norte,2023,63.5,Intermédio
+MKD,Macedônia do Norte,2024,66.1,Intermédio
+MKD,Macedônia do Norte,2025,62.2,Moderado
 MLI,Mali,2005,49.7,Intermédio
 MLI,Mali,2006,61.3,Moderado
 MLI,Mali,2007,49.7,Intermédio
@@ -2855,48 +2855,48 @@ MRT,Mauritânia,2022,45.8,Intermédio
 MRT,Mauritânia,2023,47.3,Intermédio
 MRT,Mauritânia,2024,46.3,Intermédio
 MRT,Mauritânia,2025,46.1,Intermédio
-MUS,Maurícia,2005,64.0,Moderado
-MUS,Maurícia,2006,67.2,Moderado
-MUS,Maurícia,2007,71.2,Moderado
-MUS,Maurícia,2008,72.0,Moderado
-MUS,Maurícia,2009,73.8,Intermédio
-MUS,Maurícia,2010,75.0,Moderado
-MUS,Maurícia,2011,72.2,Moderado
-MUS,Maurícia,2012,73.2,Intermédio
-MUS,Maurícia,2013,71.1,Moderado
-MUS,Maurícia,2014,66.8,Intermédio
-MUS,Maurícia,2015,65.3,Moderado
-MUS,Maurícia,2016,70.2,Moderado
-MUS,Maurícia,2017,71.1,Moderado
-MUS,Maurícia,2018,70.6,Moderado
-MUS,Maurícia,2019,65.4,Intermédio
-MUS,Maurícia,2020,52.5,Frágil
-MUS,Maurícia,2021,66.0,Intermédio
-MUS,Maurícia,2022,60.4,Intermédio
-MUS,Maurícia,2023,61.9,Intermédio
-MUS,Maurícia,2024,64.2,Intermédio
-MUS,Maurícia,2025,69.9,Moderado
-MWI,Maláui,2005,41.0,Frágil
-MWI,Maláui,2006,48.6,Frágil
-MWI,Maláui,2007,52.3,Frágil
-MWI,Maláui,2008,51.8,Frágil
-MWI,Maláui,2009,53.9,Frágil
-MWI,Maláui,2010,55.7,Intermédio
-MWI,Maláui,2011,52.7,Frágil
-MWI,Maláui,2012,48.0,Frágil
-MWI,Maláui,2013,50.3,Crítico
-MWI,Maláui,2014,50.9,Intermédio
-MWI,Maláui,2015,48.6,Intermédio
-MWI,Maláui,2016,43.2,Intermédio
-MWI,Maláui,2017,46.3,Intermédio
-MWI,Maláui,2018,46.3,Intermédio
-MWI,Maláui,2019,47.0,Intermédio
-MWI,Maláui,2020,40.7,Frágil
-MWI,Maláui,2021,47.3,Crítico
-MWI,Maláui,2022,40.7,Crítico
-MWI,Maláui,2023,40.0,Crítico
-MWI,Maláui,2024,37.0,Crítico
-MWI,Maláui,2025,39.4,Crítico
+MUS,Maurício,2005,64.0,Moderado
+MUS,Maurício,2006,67.2,Moderado
+MUS,Maurício,2007,71.2,Moderado
+MUS,Maurício,2008,72.0,Moderado
+MUS,Maurício,2009,73.8,Intermédio
+MUS,Maurício,2010,75.0,Moderado
+MUS,Maurício,2011,72.2,Moderado
+MUS,Maurício,2012,73.2,Intermédio
+MUS,Maurício,2013,71.1,Moderado
+MUS,Maurício,2014,66.8,Intermédio
+MUS,Maurício,2015,65.3,Moderado
+MUS,Maurício,2016,70.2,Moderado
+MUS,Maurício,2017,71.1,Moderado
+MUS,Maurício,2018,70.6,Moderado
+MUS,Maurício,2019,65.4,Intermédio
+MUS,Maurício,2020,52.5,Frágil
+MUS,Maurício,2021,66.0,Intermédio
+MUS,Maurício,2022,60.4,Intermédio
+MUS,Maurício,2023,61.9,Intermédio
+MUS,Maurício,2024,64.2,Intermédio
+MUS,Maurício,2025,69.9,Moderado
+MWI,Malawi,2005,41.0,Frágil
+MWI,Malawi,2006,48.6,Frágil
+MWI,Malawi,2007,52.3,Frágil
+MWI,Malawi,2008,51.8,Frágil
+MWI,Malawi,2009,53.9,Frágil
+MWI,Malawi,2010,55.7,Intermédio
+MWI,Malawi,2011,52.7,Frágil
+MWI,Malawi,2012,48.0,Frágil
+MWI,Malawi,2013,50.3,Crítico
+MWI,Malawi,2014,50.9,Intermédio
+MWI,Malawi,2015,48.6,Intermédio
+MWI,Malawi,2016,43.2,Intermédio
+MWI,Malawi,2017,46.3,Intermédio
+MWI,Malawi,2018,46.3,Intermédio
+MWI,Malawi,2019,47.0,Intermédio
+MWI,Malawi,2020,40.7,Frágil
+MWI,Malawi,2021,47.3,Crítico
+MWI,Malawi,2022,40.7,Crítico
+MWI,Malawi,2023,40.0,Crítico
+MWI,Malawi,2024,37.0,Crítico
+MWI,Malawi,2025,39.4,Crítico
 MYS,Malásia,2005,73.5,Moderado
 MYS,Malásia,2006,75.1,Moderado
 MYS,Malásia,2007,74.3,Moderado
@@ -2939,27 +2939,27 @@ NAM,Namíbia,2022,56.8,Intermédio
 NAM,Namíbia,2023,62.4,Intermédio
 NAM,Namíbia,2024,61.6,Intermédio
 NAM,Namíbia,2025,59.1,Intermédio
-NCL,Nova Caledónia,2005,,
-NCL,Nova Caledónia,2006,,
-NCL,Nova Caledónia,2007,,
-NCL,Nova Caledónia,2008,,
-NCL,Nova Caledónia,2009,,
-NCL,Nova Caledónia,2010,,
-NCL,Nova Caledónia,2011,,
-NCL,Nova Caledónia,2012,,
-NCL,Nova Caledónia,2013,,
-NCL,Nova Caledónia,2014,,
-NCL,Nova Caledónia,2015,,
-NCL,Nova Caledónia,2016,,
-NCL,Nova Caledónia,2017,,
-NCL,Nova Caledónia,2018,,
-NCL,Nova Caledónia,2019,,
-NCL,Nova Caledónia,2020,,
-NCL,Nova Caledónia,2021,,
-NCL,Nova Caledónia,2022,,
-NCL,Nova Caledónia,2023,,
-NCL,Nova Caledónia,2024,,
-NCL,Nova Caledónia,2025,,
+NCL,Nova Caledônia,2005,,
+NCL,Nova Caledônia,2006,,
+NCL,Nova Caledônia,2007,,
+NCL,Nova Caledônia,2008,,
+NCL,Nova Caledônia,2009,,
+NCL,Nova Caledônia,2010,,
+NCL,Nova Caledônia,2011,,
+NCL,Nova Caledônia,2012,,
+NCL,Nova Caledônia,2013,,
+NCL,Nova Caledônia,2014,,
+NCL,Nova Caledônia,2015,,
+NCL,Nova Caledônia,2016,,
+NCL,Nova Caledônia,2017,,
+NCL,Nova Caledônia,2018,,
+NCL,Nova Caledônia,2019,,
+NCL,Nova Caledônia,2020,,
+NCL,Nova Caledônia,2021,,
+NCL,Nova Caledônia,2022,,
+NCL,Nova Caledônia,2023,,
+NCL,Nova Caledônia,2024,,
+NCL,Nova Caledônia,2025,,
 NER,Níger,2005,46.7,Intermédio
 NER,Níger,2006,50.6,Intermédio
 NER,Níger,2007,50.0,Intermédio
@@ -3275,27 +3275,27 @@ PNG,Papua-Nova Guiné,2022,45.0,Intermédio
 PNG,Papua-Nova Guiné,2023,45.8,Frágil
 PNG,Papua-Nova Guiné,2024,50.7,Frágil
 PNG,Papua-Nova Guiné,2025,52.4,Intermédio
-POL,Polónia,2005,76.1,Forte
-POL,Polónia,2006,75.2,Forte
-POL,Polónia,2007,77.4,Forte
-POL,Polónia,2008,76.4,Forte
-POL,Polónia,2009,78.0,Forte
-POL,Polónia,2010,75.1,Forte
-POL,Polónia,2011,76.6,Forte
-POL,Polónia,2012,75.1,Forte
-POL,Polónia,2013,75.7,Forte
-POL,Polónia,2014,82.6,Forte
-POL,Polónia,2015,84.4,Forte
-POL,Polónia,2016,80.5,Forte
-POL,Polónia,2017,82.3,Forte
-POL,Polónia,2018,81.4,Forte
-POL,Polónia,2019,80.3,Forte
-POL,Polónia,2020,69.7,Moderado
-POL,Polónia,2021,76.1,Forte
-POL,Polónia,2022,70.5,Moderado
-POL,Polónia,2023,68.2,Moderado
-POL,Polónia,2024,77.6,Forte
-POL,Polónia,2025,78.3,Forte
+POL,Polônia,2005,76.1,Forte
+POL,Polônia,2006,75.2,Forte
+POL,Polônia,2007,77.4,Forte
+POL,Polônia,2008,76.4,Forte
+POL,Polônia,2009,78.0,Forte
+POL,Polônia,2010,75.1,Forte
+POL,Polônia,2011,76.6,Forte
+POL,Polônia,2012,75.1,Forte
+POL,Polônia,2013,75.7,Forte
+POL,Polônia,2014,82.6,Forte
+POL,Polônia,2015,84.4,Forte
+POL,Polônia,2016,80.5,Forte
+POL,Polônia,2017,82.3,Forte
+POL,Polônia,2018,81.4,Forte
+POL,Polônia,2019,80.3,Forte
+POL,Polônia,2020,69.7,Moderado
+POL,Polônia,2021,76.1,Forte
+POL,Polônia,2022,70.5,Moderado
+POL,Polônia,2023,68.2,Moderado
+POL,Polônia,2024,77.6,Forte
+POL,Polônia,2025,78.3,Forte
 PRI,Porto Rico,2005,,
 PRI,Porto Rico,2006,,
 PRI,Porto Rico,2007,,
@@ -3380,27 +3380,27 @@ PRY,Paraguai,2022,58.3,Moderado
 PRY,Paraguai,2023,70.1,Moderado
 PRY,Paraguai,2024,68.1,Moderado
 PRY,Paraguai,2025,71.7,Moderado
-PSE,Territórios palestinianos,2005,,
-PSE,Territórios palestinianos,2006,,
-PSE,Territórios palestinianos,2007,,
-PSE,Territórios palestinianos,2008,,
-PSE,Territórios palestinianos,2009,,
-PSE,Territórios palestinianos,2010,,
-PSE,Territórios palestinianos,2011,,
-PSE,Territórios palestinianos,2012,,
-PSE,Territórios palestinianos,2013,,
-PSE,Territórios palestinianos,2014,,
-PSE,Territórios palestinianos,2015,,
-PSE,Territórios palestinianos,2016,,
-PSE,Territórios palestinianos,2017,,
-PSE,Territórios palestinianos,2018,,
-PSE,Territórios palestinianos,2019,,
-PSE,Territórios palestinianos,2020,,
-PSE,Territórios palestinianos,2021,,
-PSE,Territórios palestinianos,2022,,
-PSE,Territórios palestinianos,2023,,
-PSE,Territórios palestinianos,2024,,
-PSE,Territórios palestinianos,2025,,
+PSE,Territórios Palestinos,2005,,
+PSE,Territórios Palestinos,2006,,
+PSE,Territórios Palestinos,2007,,
+PSE,Territórios Palestinos,2008,,
+PSE,Territórios Palestinos,2009,,
+PSE,Territórios Palestinos,2010,,
+PSE,Territórios Palestinos,2011,,
+PSE,Territórios Palestinos,2012,,
+PSE,Territórios Palestinos,2013,,
+PSE,Territórios Palestinos,2014,,
+PSE,Territórios Palestinos,2015,,
+PSE,Territórios Palestinos,2016,,
+PSE,Territórios Palestinos,2017,,
+PSE,Territórios Palestinos,2018,,
+PSE,Territórios Palestinos,2019,,
+PSE,Territórios Palestinos,2020,,
+PSE,Territórios Palestinos,2021,,
+PSE,Territórios Palestinos,2022,,
+PSE,Territórios Palestinos,2023,,
+PSE,Territórios Palestinos,2024,,
+PSE,Territórios Palestinos,2025,,
 PYF,Polinésia Francesa,2005,,
 PYF,Polinésia Francesa,2006,,
 PYF,Polinésia Francesa,2007,,
@@ -3443,27 +3443,27 @@ QAT,Catar,2022,72.5,Moderado
 QAT,Catar,2023,70.0,Moderado
 QAT,Catar,2024,73.1,Moderado
 QAT,Catar,2025,70.9,Moderado
-ROU,Roménia,2005,68.1,Moderado
-ROU,Roménia,2006,70.2,Moderado
-ROU,Roménia,2007,72.4,Moderado
-ROU,Roménia,2008,73.4,Moderado
-ROU,Roménia,2009,68.8,Moderado
-ROU,Roménia,2010,67.8,Moderado
-ROU,Roménia,2011,73.0,Moderado
-ROU,Roménia,2012,71.3,Moderado
-ROU,Roménia,2013,71.8,Moderado
-ROU,Roménia,2014,81.5,Forte
-ROU,Roménia,2015,83.6,Forte
-ROU,Roménia,2016,83.5,Forte
-ROU,Roménia,2017,82.7,Forte
-ROU,Roménia,2018,78.2,Forte
-ROU,Roménia,2019,77.1,Forte
-ROU,Roménia,2020,73.7,Moderado
-ROU,Roménia,2021,76.3,Forte
-ROU,Roménia,2022,70.2,Moderado
-ROU,Roménia,2023,67.3,Moderado
-ROU,Roménia,2024,62.9,Moderado
-ROU,Roménia,2025,64.3,Moderado
+ROU,Romênia,2005,68.1,Moderado
+ROU,Romênia,2006,70.2,Moderado
+ROU,Romênia,2007,72.4,Moderado
+ROU,Romênia,2008,73.4,Moderado
+ROU,Romênia,2009,68.8,Moderado
+ROU,Romênia,2010,67.8,Moderado
+ROU,Romênia,2011,73.0,Moderado
+ROU,Romênia,2012,71.3,Moderado
+ROU,Romênia,2013,71.8,Moderado
+ROU,Romênia,2014,81.5,Forte
+ROU,Romênia,2015,83.6,Forte
+ROU,Romênia,2016,83.5,Forte
+ROU,Romênia,2017,82.7,Forte
+ROU,Romênia,2018,78.2,Forte
+ROU,Romênia,2019,77.1,Forte
+ROU,Romênia,2020,73.7,Moderado
+ROU,Romênia,2021,76.3,Forte
+ROU,Romênia,2022,70.2,Moderado
+ROU,Romênia,2023,67.3,Moderado
+ROU,Romênia,2024,62.9,Moderado
+ROU,Romênia,2025,64.3,Moderado
 RUS,Rússia,2005,59.8,Moderado
 RUS,Rússia,2006,60.9,Moderado
 RUS,Rússia,2007,64.2,Moderado
@@ -3569,27 +3569,27 @@ SEN,Senegal,2022,45.8,Frágil
 SEN,Senegal,2023,45.8,Frágil
 SEN,Senegal,2024,46.9,Crítico
 SEN,Senegal,2025,53.4,Frágil
-SGP,Singapura,2005,70.2,Intermédio
-SGP,Singapura,2006,70.5,Moderado
-SGP,Singapura,2007,71.2,Moderado
-SGP,Singapura,2008,65.6,Moderado
-SGP,Singapura,2009,67.1,Intermédio
-SGP,Singapura,2010,74.1,Intermédio
-SGP,Singapura,2011,73.8,Intermédio
-SGP,Singapura,2012,72.6,Intermédio
-SGP,Singapura,2013,72.5,Moderado
-SGP,Singapura,2014,70.3,Moderado
-SGP,Singapura,2015,68.1,Intermédio
-SGP,Singapura,2016,73.5,Moderado
-SGP,Singapura,2017,74.7,Moderado
-SGP,Singapura,2018,73.7,Intermédio
-SGP,Singapura,2019,68.5,Intermédio
-SGP,Singapura,2020,64.7,Intermédio
-SGP,Singapura,2021,70.6,Intermédio
-SGP,Singapura,2022,63.4,Crítico
-SGP,Singapura,2023,64.7,Intermédio
-SGP,Singapura,2024,70.1,Intermédio
-SGP,Singapura,2025,71.3,Intermédio
+SGP,Cingapura,2005,70.2,Intermédio
+SGP,Cingapura,2006,70.5,Moderado
+SGP,Cingapura,2007,71.2,Moderado
+SGP,Cingapura,2008,65.6,Moderado
+SGP,Cingapura,2009,67.1,Intermédio
+SGP,Cingapura,2010,74.1,Intermédio
+SGP,Cingapura,2011,73.8,Intermédio
+SGP,Cingapura,2012,72.6,Intermédio
+SGP,Cingapura,2013,72.5,Moderado
+SGP,Cingapura,2014,70.3,Moderado
+SGP,Cingapura,2015,68.1,Intermédio
+SGP,Cingapura,2016,73.5,Moderado
+SGP,Cingapura,2017,74.7,Moderado
+SGP,Cingapura,2018,73.7,Intermédio
+SGP,Cingapura,2019,68.5,Intermédio
+SGP,Cingapura,2020,64.7,Intermédio
+SGP,Cingapura,2021,70.6,Intermédio
+SGP,Cingapura,2022,63.4,Crítico
+SGP,Cingapura,2023,64.7,Intermédio
+SGP,Cingapura,2024,70.1,Intermédio
+SGP,Cingapura,2025,71.3,Intermédio
 SLB,Ilhas Salomão,2005,47.9,Frágil
 SLB,Ilhas Salomão,2006,49.0,Frágil
 SLB,Ilhas Salomão,2007,49.8,Frágil
@@ -3632,48 +3632,48 @@ SLE,Serra Leoa,2022,37.8,Crítico
 SLE,Serra Leoa,2023,37.6,Crítico
 SLE,Serra Leoa,2024,37.5,Crítico
 SLE,Serra Leoa,2025,41.7,Crítico
-SLV,Salvador,2005,54.4,Intermédio
-SLV,Salvador,2006,55.8,Moderado
-SLV,Salvador,2007,57.0,Moderado
-SLV,Salvador,2008,57.7,Moderado
-SLV,Salvador,2009,53.9,Intermédio
-SLV,Salvador,2010,58.3,Moderado
-SLV,Salvador,2011,59.6,Moderado
-SLV,Salvador,2012,59.9,Moderado
-SLV,Salvador,2013,59.7,Moderado
-SLV,Salvador,2014,60.0,Intermédio
-SLV,Salvador,2015,61.0,Intermédio
-SLV,Salvador,2016,61.2,Intermédio
-SLV,Salvador,2017,61.2,Crítico
-SLV,Salvador,2018,57.6,Crítico
-SLV,Salvador,2019,59.0,Crítico
-SLV,Salvador,2020,50.3,Crítico
-SLV,Salvador,2021,53.2,Crítico
-SLV,Salvador,2022,48.8,Crítico
-SLV,Salvador,2023,55.2,Crítico
-SLV,Salvador,2024,53.9,Crítico
-SLV,Salvador,2025,55.2,Intermédio
-SMR,São Marinho,2005,,
-SMR,São Marinho,2006,,
-SMR,São Marinho,2007,,
-SMR,São Marinho,2008,,
-SMR,São Marinho,2009,72.0,Moderado
-SMR,São Marinho,2010,71.2,Moderado
-SMR,São Marinho,2011,68.7,Moderado
-SMR,São Marinho,2012,67.5,Moderado
-SMR,São Marinho,2013,68.8,Moderado
-SMR,São Marinho,2014,74.9,Moderado
-SMR,São Marinho,2015,74.6,Moderado
-SMR,São Marinho,2016,77.6,Moderado
-SMR,São Marinho,2017,70.0,Moderado
-SMR,São Marinho,2018,75.1,Moderado
-SMR,São Marinho,2019,75.9,Moderado
-SMR,São Marinho,2020,64.2,Moderado
-SMR,São Marinho,2021,67.6,Intermédio
-SMR,São Marinho,2022,73.8,Intermédio
-SMR,São Marinho,2023,67.5,Moderado
-SMR,São Marinho,2024,69.9,Moderado
-SMR,São Marinho,2025,72.6,Moderado
+SLV,El Salvador,2005,54.4,Intermédio
+SLV,El Salvador,2006,55.8,Moderado
+SLV,El Salvador,2007,57.0,Moderado
+SLV,El Salvador,2008,57.7,Moderado
+SLV,El Salvador,2009,53.9,Intermédio
+SLV,El Salvador,2010,58.3,Moderado
+SLV,El Salvador,2011,59.6,Moderado
+SLV,El Salvador,2012,59.9,Moderado
+SLV,El Salvador,2013,59.7,Moderado
+SLV,El Salvador,2014,60.0,Intermédio
+SLV,El Salvador,2015,61.0,Intermédio
+SLV,El Salvador,2016,61.2,Intermédio
+SLV,El Salvador,2017,61.2,Crítico
+SLV,El Salvador,2018,57.6,Crítico
+SLV,El Salvador,2019,59.0,Crítico
+SLV,El Salvador,2020,50.3,Crítico
+SLV,El Salvador,2021,53.2,Crítico
+SLV,El Salvador,2022,48.8,Crítico
+SLV,El Salvador,2023,55.2,Crítico
+SLV,El Salvador,2024,53.9,Crítico
+SLV,El Salvador,2025,55.2,Intermédio
+SMR,San Marino,2005,,
+SMR,San Marino,2006,,
+SMR,San Marino,2007,,
+SMR,San Marino,2008,,
+SMR,San Marino,2009,72.0,Moderado
+SMR,San Marino,2010,71.2,Moderado
+SMR,San Marino,2011,68.7,Moderado
+SMR,San Marino,2012,67.5,Moderado
+SMR,San Marino,2013,68.8,Moderado
+SMR,San Marino,2014,74.9,Moderado
+SMR,San Marino,2015,74.6,Moderado
+SMR,San Marino,2016,77.6,Moderado
+SMR,San Marino,2017,70.0,Moderado
+SMR,San Marino,2018,75.1,Moderado
+SMR,San Marino,2019,75.9,Moderado
+SMR,San Marino,2020,64.2,Moderado
+SMR,San Marino,2021,67.6,Intermédio
+SMR,San Marino,2022,73.8,Intermédio
+SMR,San Marino,2023,67.5,Moderado
+SMR,San Marino,2024,69.9,Moderado
+SMR,San Marino,2025,72.6,Moderado
 SOM,Somália,2005,,
 SOM,Somália,2006,,
 SOM,Somália,2007,,
@@ -3800,27 +3800,27 @@ SVK,Eslováquia,2022,71.3,Moderado
 SVK,Eslováquia,2023,72.1,Moderado
 SVK,Eslováquia,2024,72.6,Moderado
 SVK,Eslováquia,2025,72.3,Moderado
-SVN,Eslovénia,2005,81.3,Forte
-SVN,Eslovénia,2006,81.1,Forte
-SVN,Eslovénia,2007,79.2,Forte
-SVN,Eslovénia,2008,79.2,Forte
-SVN,Eslovénia,2009,72.9,Moderado
-SVN,Eslovénia,2010,74.3,Moderado
-SVN,Eslovénia,2011,73.5,Moderado
-SVN,Eslovénia,2012,71.8,Moderado
-SVN,Eslovénia,2013,69.3,Moderado
-SVN,Eslovénia,2014,76.8,Forte
-SVN,Eslovénia,2015,76.9,Forte
-SVN,Eslovénia,2016,81.2,Forte
-SVN,Eslovénia,2017,83.6,Forte
-SVN,Eslovénia,2018,84.5,Forte
-SVN,Eslovénia,2019,86.7,Forte
-SVN,Eslovénia,2020,73.9,Moderado
-SVN,Eslovénia,2021,80.6,Forte
-SVN,Eslovénia,2022,77.7,Forte
-SVN,Eslovénia,2023,81.0,Forte
-SVN,Eslovénia,2024,80.7,Forte
-SVN,Eslovénia,2025,78.1,Forte
+SVN,Eslovênia,2005,81.3,Forte
+SVN,Eslovênia,2006,81.1,Forte
+SVN,Eslovênia,2007,79.2,Forte
+SVN,Eslovênia,2008,79.2,Forte
+SVN,Eslovênia,2009,72.9,Moderado
+SVN,Eslovênia,2010,74.3,Moderado
+SVN,Eslovênia,2011,73.5,Moderado
+SVN,Eslovênia,2012,71.8,Moderado
+SVN,Eslovênia,2013,69.3,Moderado
+SVN,Eslovênia,2014,76.8,Forte
+SVN,Eslovênia,2015,76.9,Forte
+SVN,Eslovênia,2016,81.2,Forte
+SVN,Eslovênia,2017,83.6,Forte
+SVN,Eslovênia,2018,84.5,Forte
+SVN,Eslovênia,2019,86.7,Forte
+SVN,Eslovênia,2020,73.9,Moderado
+SVN,Eslovênia,2021,80.6,Forte
+SVN,Eslovênia,2022,77.7,Forte
+SVN,Eslovênia,2023,81.0,Forte
+SVN,Eslovênia,2024,80.7,Forte
+SVN,Eslovênia,2025,78.1,Forte
 SWE,Suécia,2005,90.3,Forte
 SWE,Suécia,2006,92.7,Forte
 SWE,Suécia,2007,92.0,Forte
@@ -3884,27 +3884,27 @@ SXM,São Martinho (Sint Maarten),2022,,
 SXM,São Martinho (Sint Maarten),2023,,
 SXM,São Martinho (Sint Maarten),2024,,
 SXM,São Martinho (Sint Maarten),2025,,
-SYC,Seicheles,2005,65.8,Crítico
-SYC,Seicheles,2006,68.5,Crítico
-SYC,Seicheles,2007,62.3,Crítico
-SYC,Seicheles,2008,55.7,Crítico
-SYC,Seicheles,2009,59.3,Crítico
-SYC,Seicheles,2010,64.2,Intermédio
-SYC,Seicheles,2011,65.6,Intermédio
-SYC,Seicheles,2012,68.1,Intermédio
-SYC,Seicheles,2013,65.5,Intermédio
-SYC,Seicheles,2014,66.8,Moderado
-SYC,Seicheles,2015,70.0,Moderado
-SYC,Seicheles,2016,76.7,Forte
-SYC,Seicheles,2017,75.7,Forte
-SYC,Seicheles,2018,83.0,Forte
-SYC,Seicheles,2019,81.6,Forte
-SYC,Seicheles,2020,69.2,Intermédio
-SYC,Seicheles,2021,68.6,Intermédio
-SYC,Seicheles,2022,78.5,Forte
-SYC,Seicheles,2023,79.8,Forte
-SYC,Seicheles,2024,82.8,Forte
-SYC,Seicheles,2025,83.9,Forte
+SYC,Seychelles,2005,65.8,Crítico
+SYC,Seychelles,2006,68.5,Crítico
+SYC,Seychelles,2007,62.3,Crítico
+SYC,Seychelles,2008,55.7,Crítico
+SYC,Seychelles,2009,59.3,Crítico
+SYC,Seychelles,2010,64.2,Intermédio
+SYC,Seychelles,2011,65.6,Intermédio
+SYC,Seychelles,2012,68.1,Intermédio
+SYC,Seychelles,2013,65.5,Intermédio
+SYC,Seychelles,2014,66.8,Moderado
+SYC,Seychelles,2015,70.0,Moderado
+SYC,Seychelles,2016,76.7,Forte
+SYC,Seychelles,2017,75.7,Forte
+SYC,Seychelles,2018,83.0,Forte
+SYC,Seychelles,2019,81.6,Forte
+SYC,Seychelles,2020,69.2,Intermédio
+SYC,Seychelles,2021,68.6,Intermédio
+SYC,Seychelles,2022,78.5,Forte
+SYC,Seychelles,2023,79.8,Forte
+SYC,Seychelles,2024,82.8,Forte
+SYC,Seychelles,2025,83.9,Forte
 SYR,Síria,2005,49.4,Intermédio
 SYR,Síria,2006,54.0,Intermédio
 SYR,Síria,2007,54.6,Intermédio
@@ -4010,48 +4010,48 @@ THA,Tailândia,2022,51.5,Frágil
 THA,Tailândia,2023,59.0,Moderado
 THA,Tailândia,2024,63.3,Moderado
 THA,Tailândia,2025,62.4,Moderado
-TJK,Tajiquistão,2005,39.0,Frágil
-TJK,Tajiquistão,2006,45.5,Frágil
-TJK,Tajiquistão,2007,44.9,Frágil
-TJK,Tajiquistão,2008,43.9,Frágil
-TJK,Tajiquistão,2009,42.3,Frágil
-TJK,Tajiquistão,2010,40.4,Crítico
-TJK,Tajiquistão,2011,41.0,Crítico
-TJK,Tajiquistão,2012,45.5,Frágil
-TJK,Tajiquistão,2013,47.3,Frágil
-TJK,Tajiquistão,2014,50.8,Frágil
-TJK,Tajiquistão,2015,47.5,Frágil
-TJK,Tajiquistão,2016,40.0,Intermédio
-TJK,Tajiquistão,2017,44.7,Intermédio
-TJK,Tajiquistão,2018,46.2,Intermédio
-TJK,Tajiquistão,2019,48.3,Intermédio
-TJK,Tajiquistão,2020,49.0,Frágil
-TJK,Tajiquistão,2021,53.2,Intermédio
-TJK,Tajiquistão,2022,57.1,Moderado
-TJK,Tajiquistão,2023,59.1,Moderado
-TJK,Tajiquistão,2024,61.1,Moderado
-TJK,Tajiquistão,2025,62.7,Moderado
-TKM,Turquemenistão,2005,,
-TKM,Turquemenistão,2006,,
-TKM,Turquemenistão,2007,,
-TKM,Turquemenistão,2008,,
-TKM,Turquemenistão,2009,,
-TKM,Turquemenistão,2010,,
-TKM,Turquemenistão,2011,,
-TKM,Turquemenistão,2012,,
-TKM,Turquemenistão,2013,,
-TKM,Turquemenistão,2014,,
-TKM,Turquemenistão,2015,,
-TKM,Turquemenistão,2016,,
-TKM,Turquemenistão,2017,,
-TKM,Turquemenistão,2018,,
-TKM,Turquemenistão,2019,,
-TKM,Turquemenistão,2020,,
-TKM,Turquemenistão,2021,52.2,Intermédio
-TKM,Turquemenistão,2022,53.6,Intermédio
-TKM,Turquemenistão,2023,56.5,Moderado
-TKM,Turquemenistão,2024,56.4,Moderado
-TKM,Turquemenistão,2025,,
+TJK,Tadjiquistão,2005,39.0,Frágil
+TJK,Tadjiquistão,2006,45.5,Frágil
+TJK,Tadjiquistão,2007,44.9,Frágil
+TJK,Tadjiquistão,2008,43.9,Frágil
+TJK,Tadjiquistão,2009,42.3,Frágil
+TJK,Tadjiquistão,2010,40.4,Crítico
+TJK,Tadjiquistão,2011,41.0,Crítico
+TJK,Tadjiquistão,2012,45.5,Frágil
+TJK,Tadjiquistão,2013,47.3,Frágil
+TJK,Tadjiquistão,2014,50.8,Frágil
+TJK,Tadjiquistão,2015,47.5,Frágil
+TJK,Tadjiquistão,2016,40.0,Intermédio
+TJK,Tadjiquistão,2017,44.7,Intermédio
+TJK,Tadjiquistão,2018,46.2,Intermédio
+TJK,Tadjiquistão,2019,48.3,Intermédio
+TJK,Tadjiquistão,2020,49.0,Frágil
+TJK,Tadjiquistão,2021,53.2,Intermédio
+TJK,Tadjiquistão,2022,57.1,Moderado
+TJK,Tadjiquistão,2023,59.1,Moderado
+TJK,Tadjiquistão,2024,61.1,Moderado
+TJK,Tadjiquistão,2025,62.7,Moderado
+TKM,Turcomenistão,2005,,
+TKM,Turcomenistão,2006,,
+TKM,Turcomenistão,2007,,
+TKM,Turcomenistão,2008,,
+TKM,Turcomenistão,2009,,
+TKM,Turcomenistão,2010,,
+TKM,Turcomenistão,2011,,
+TKM,Turcomenistão,2012,,
+TKM,Turcomenistão,2013,,
+TKM,Turcomenistão,2014,,
+TKM,Turcomenistão,2015,,
+TKM,Turcomenistão,2016,,
+TKM,Turcomenistão,2017,,
+TKM,Turcomenistão,2018,,
+TKM,Turcomenistão,2019,,
+TKM,Turcomenistão,2020,,
+TKM,Turcomenistão,2021,52.2,Intermédio
+TKM,Turcomenistão,2022,53.6,Intermédio
+TKM,Turcomenistão,2023,56.5,Moderado
+TKM,Turcomenistão,2024,56.4,Moderado
+TKM,Turcomenistão,2025,,
 TLS,Timor-Leste,2005,49.3,Intermédio
 TLS,Timor-Leste,2006,49.9,Intermédio
 TLS,Timor-Leste,2007,50.8,Intermédio
@@ -4283,27 +4283,27 @@ USA,Estados Unidos,2022,72.3,Intermédio
 USA,Estados Unidos,2023,72.1,Intermédio
 USA,Estados Unidos,2024,74.9,Intermédio
 USA,Estados Unidos,2025,73.0,Moderado
-UZB,Usbequistão,2005,55.1,Moderado
-UZB,Usbequistão,2006,60.9,Moderado
-UZB,Usbequistão,2007,62.0,Moderado
-UZB,Usbequistão,2008,62.1,Moderado
-UZB,Usbequistão,2009,61.2,Moderado
-UZB,Usbequistão,2010,62.3,Moderado
-UZB,Usbequistão,2011,61.1,Moderado
-UZB,Usbequistão,2012,59.8,Moderado
-UZB,Usbequistão,2013,60.6,Moderado
-UZB,Usbequistão,2014,61.0,Moderado
-UZB,Usbequistão,2015,61.6,Moderado
-UZB,Usbequistão,2016,60.6,Moderado
-UZB,Usbequistão,2017,59.4,Moderado
-UZB,Usbequistão,2018,55.7,Moderado
-UZB,Usbequistão,2019,57.7,Moderado
-UZB,Usbequistão,2020,48.4,Intermédio
-UZB,Usbequistão,2021,51.8,Intermédio
-UZB,Usbequistão,2022,56.1,Moderado
-UZB,Usbequistão,2023,53.8,Intermédio
-UZB,Usbequistão,2024,56.2,Moderado
-UZB,Usbequistão,2025,60.0,Moderado
+UZB,Uzbequistão,2005,55.1,Moderado
+UZB,Uzbequistão,2006,60.9,Moderado
+UZB,Uzbequistão,2007,62.0,Moderado
+UZB,Uzbequistão,2008,62.1,Moderado
+UZB,Uzbequistão,2009,61.2,Moderado
+UZB,Uzbequistão,2010,62.3,Moderado
+UZB,Uzbequistão,2011,61.1,Moderado
+UZB,Uzbequistão,2012,59.8,Moderado
+UZB,Uzbequistão,2013,60.6,Moderado
+UZB,Uzbequistão,2014,61.0,Moderado
+UZB,Uzbequistão,2015,61.6,Moderado
+UZB,Uzbequistão,2016,60.6,Moderado
+UZB,Uzbequistão,2017,59.4,Moderado
+UZB,Uzbequistão,2018,55.7,Moderado
+UZB,Uzbequistão,2019,57.7,Moderado
+UZB,Uzbequistão,2020,48.4,Intermédio
+UZB,Uzbequistão,2021,51.8,Intermédio
+UZB,Uzbequistão,2022,56.1,Moderado
+UZB,Uzbequistão,2023,53.8,Intermédio
+UZB,Uzbequistão,2024,56.2,Moderado
+UZB,Uzbequistão,2025,60.0,Moderado
 VCT,São Vicente e Granadinas,2005,67.5,Intermédio
 VCT,São Vicente e Granadinas,2006,75.8,Forte
 VCT,São Vicente e Granadinas,2007,75.6,Forte
@@ -4388,27 +4388,27 @@ VIR,Ilhas Virgens dos EUA,2022,,
 VIR,Ilhas Virgens dos EUA,2023,,
 VIR,Ilhas Virgens dos EUA,2024,,
 VIR,Ilhas Virgens dos EUA,2025,,
-VNM,Vietname,2005,64.4,Moderado
-VNM,Vietname,2006,67.7,Moderado
-VNM,Vietname,2007,63.9,Moderado
-VNM,Vietname,2008,64.1,Moderado
-VNM,Vietname,2009,59.5,Moderado
-VNM,Vietname,2010,60.9,Crítico
-VNM,Vietname,2011,64.9,Intermédio
-VNM,Vietname,2012,65.8,Moderado
-VNM,Vietname,2013,65.4,Moderado
-VNM,Vietname,2014,68.3,Moderado
-VNM,Vietname,2015,67.7,Intermédio
-VNM,Vietname,2016,69.5,Moderado
-VNM,Vietname,2017,68.5,Moderado
-VNM,Vietname,2018,68.2,Moderado
-VNM,Vietname,2019,67.6,Moderado
-VNM,Vietname,2020,66.2,Moderado
-VNM,Vietname,2021,66.7,Moderado
-VNM,Vietname,2022,67.2,Moderado
-VNM,Vietname,2023,63.6,Moderado
-VNM,Vietname,2024,65.3,Moderado
-VNM,Vietname,2025,68.2,Moderado
+VNM,Vietnã,2005,64.4,Moderado
+VNM,Vietnã,2006,67.7,Moderado
+VNM,Vietnã,2007,63.9,Moderado
+VNM,Vietnã,2008,64.1,Moderado
+VNM,Vietnã,2009,59.5,Moderado
+VNM,Vietnã,2010,60.9,Crítico
+VNM,Vietnã,2011,64.9,Intermédio
+VNM,Vietnã,2012,65.8,Moderado
+VNM,Vietnã,2013,65.4,Moderado
+VNM,Vietnã,2014,68.3,Moderado
+VNM,Vietnã,2015,67.7,Intermédio
+VNM,Vietnã,2016,69.5,Moderado
+VNM,Vietnã,2017,68.5,Moderado
+VNM,Vietnã,2018,68.2,Moderado
+VNM,Vietnã,2019,67.6,Moderado
+VNM,Vietnã,2020,66.2,Moderado
+VNM,Vietnã,2021,66.7,Moderado
+VNM,Vietnã,2022,67.2,Moderado
+VNM,Vietnã,2023,63.6,Moderado
+VNM,Vietnã,2024,65.3,Moderado
+VNM,Vietnã,2025,68.2,Moderado
 VUT,Vanuatu,2005,60.7,Moderado
 VUT,Vanuatu,2006,67.3,Moderado
 VUT,Vanuatu,2007,66.6,Moderado
@@ -4472,27 +4472,27 @@ XKX,Kosovo,2022,,
 XKX,Kosovo,2023,,
 XKX,Kosovo,2024,,
 XKX,Kosovo,2025,,
-YEM,Iémen,2005,38.6,Frágil
-YEM,Iémen,2006,39.7,Frágil
-YEM,Iémen,2007,38.2,Frágil
-YEM,Iémen,2008,37.7,Frágil
-YEM,Iémen,2009,35.2,Frágil
-YEM,Iémen,2010,36.1,Frágil
-YEM,Iémen,2011,30.2,Frágil
-YEM,Iémen,2012,29.8,Frágil
-YEM,Iémen,2013,29.5,Frágil
-YEM,Iémen,2014,28.6,Frágil
-YEM,Iémen,2015,22.5,Crítico
-YEM,Iémen,2016,24.7,Crítico
-YEM,Iémen,2017,29.5,Crítico
-YEM,Iémen,2018,27.7,Crítico
-YEM,Iémen,2019,22.1,Crítico
-YEM,Iémen,2020,19.0,Crítico
-YEM,Iémen,2021,31.7,Crítico
-YEM,Iémen,2022,27.1,Crítico
-YEM,Iémen,2023,23.0,Crítico
-YEM,Iémen,2024,27.2,Frágil
-YEM,Iémen,2025,24.2,Crítico
+YEM,Iêmen,2005,38.6,Frágil
+YEM,Iêmen,2006,39.7,Frágil
+YEM,Iêmen,2007,38.2,Frágil
+YEM,Iêmen,2008,37.7,Frágil
+YEM,Iêmen,2009,35.2,Frágil
+YEM,Iêmen,2010,36.1,Frágil
+YEM,Iêmen,2011,30.2,Frágil
+YEM,Iêmen,2012,29.8,Frágil
+YEM,Iêmen,2013,29.5,Frágil
+YEM,Iêmen,2014,28.6,Frágil
+YEM,Iêmen,2015,22.5,Crítico
+YEM,Iêmen,2016,24.7,Crítico
+YEM,Iêmen,2017,29.5,Crítico
+YEM,Iêmen,2018,27.7,Crítico
+YEM,Iêmen,2019,22.1,Crítico
+YEM,Iêmen,2020,19.0,Crítico
+YEM,Iêmen,2021,31.7,Crítico
+YEM,Iêmen,2022,27.1,Crítico
+YEM,Iêmen,2023,23.0,Crítico
+YEM,Iêmen,2024,27.2,Frágil
+YEM,Iêmen,2025,24.2,Crítico
 ZAF,África do Sul,2005,75.1,Forte
 ZAF,África do Sul,2006,73.6,Moderado
 ZAF,África do Sul,2007,73.7,Moderado
@@ -4535,24 +4535,24 @@ ZMB,Zâmbia,2022,44.3,Crítico
 ZMB,Zâmbia,2023,44.2,Crítico
 ZMB,Zâmbia,2024,47.0,Crítico
 ZMB,Zâmbia,2025,48.8,Intermédio
-ZWE,Zimbabué,2005,28.5,Crítico
-ZWE,Zimbabué,2006,30.6,Crítico
-ZWE,Zimbabué,2007,28.5,Crítico
-ZWE,Zimbabué,2008,25.2,Crítico
-ZWE,Zimbabué,2009,26.3,Crítico
-ZWE,Zimbabué,2010,32.6,Crítico
-ZWE,Zimbabué,2011,32.1,Crítico
-ZWE,Zimbabué,2012,34.9,Crítico
-ZWE,Zimbabué,2013,33.6,Crítico
-ZWE,Zimbabué,2014,32.4,Crítico
-ZWE,Zimbabué,2015,28.6,Crítico
-ZWE,Zimbabué,2016,28.9,Crítico
-ZWE,Zimbabué,2017,36.4,Crítico
-ZWE,Zimbabué,2018,36.1,Crítico
-ZWE,Zimbabué,2019,29.4,Crítico
-ZWE,Zimbabué,2020,28.3,Crítico
-ZWE,Zimbabué,2021,35.9,Crítico
-ZWE,Zimbabué,2022,33.1,Crítico
-ZWE,Zimbabué,2023,28.2,Crítico
-ZWE,Zimbabué,2024,28.8,Crítico
-ZWE,Zimbabué,2025,36.9,Crítico
+ZWE,Zimbábue,2005,28.5,Crítico
+ZWE,Zimbábue,2006,30.6,Crítico
+ZWE,Zimbábue,2007,28.5,Crítico
+ZWE,Zimbábue,2008,25.2,Crítico
+ZWE,Zimbábue,2009,26.3,Crítico
+ZWE,Zimbábue,2010,32.6,Crítico
+ZWE,Zimbábue,2011,32.1,Crítico
+ZWE,Zimbábue,2012,34.9,Crítico
+ZWE,Zimbábue,2013,33.6,Crítico
+ZWE,Zimbábue,2014,32.4,Crítico
+ZWE,Zimbábue,2015,28.6,Crítico
+ZWE,Zimbábue,2016,28.9,Crítico
+ZWE,Zimbábue,2017,36.4,Crítico
+ZWE,Zimbábue,2018,36.1,Crítico
+ZWE,Zimbábue,2019,29.4,Crítico
+ZWE,Zimbábue,2020,28.3,Crítico
+ZWE,Zimbábue,2021,35.9,Crítico
+ZWE,Zimbábue,2022,33.1,Crítico
+ZWE,Zimbábue,2023,28.2,Crítico
+ZWE,Zimbábue,2024,28.8,Crítico
+ZWE,Zimbábue,2025,36.9,Crítico

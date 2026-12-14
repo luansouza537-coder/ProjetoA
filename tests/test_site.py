@@ -88,7 +88,7 @@ def test_margem_da_nota():
 
 
 def test_margem_monte_carlo_centrada_na_nota():
-    """Com os dados em falta «ignorados», a margem fica à volta da nota central (não puxada para 50)."""
+    """Com os dados faltantes “ignorados”, a margem fica à volta da nota central (não puxada para 50)."""
     from motor import analisar, carregar_config
     cfg = carregar_config(RAIZ / "config" / "v7.2.yaml")
     cfg["monte_carlo"].update({"ativo": True, "simulacoes": 200, "excluidos": "ignorar"})
@@ -151,11 +151,11 @@ def test_resumo_regiao_areas_e_tendencia():
 
 
 def test_resumo_explica_classe_baixada_por_alerta():
-    l = {"nome_pt": "Aaa", "score": "62.0", "classe_final": "Intermédio", "regiao_pt": "África Subsariana"}
+    l = {"nome_pt": "Aaa", "score": "62.0", "classe_final": "Intermédio", "regiao_pt": "África Subsaariana"}
     t = resumo_texto(l, _r_resumo("Moderado", "Intermédio", ["inflacao"]), [], {"score": 62.0})
     assert t.startswith("Pela nota (62) seria Moderado, mas fica em <strong>Intermédio</strong> por causa de um "
                         "alerta grave: inflação muito alta.")
-    assert "A nota está em linha com a média da África Subsariana" in t
+    assert "A nota está em linha com a média da África Subsaariana" in t
 
 
 def test_risco_bancario_niveis_e_idade():

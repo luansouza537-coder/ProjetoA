@@ -8,7 +8,7 @@ blocos:
     indicadores:
       # 1. Suicídio: a OMS publica estimativas a cada 3–4 anos (a última cobre 2021). Com a janela dos índices
       #    anuais (3 anos) o dado era sempre descartado; passa à janela das avaliações periódicas (6 anos, marcado
-      #    «antigo» depois de 3).
+      #    “antigo” depois de 3).
       suicidio: {janela: periodico}
       # 2. Pobreza multidimensional (IPM global do PNUD/OPHI, via Our World in Data): passa a ter fonte. Só existe
-      #    para países em desenvolvimento; nos restantes continua em falta, como antes.
+      #    para países em desenvolvimento; nos restantes continua faltando, como antes.

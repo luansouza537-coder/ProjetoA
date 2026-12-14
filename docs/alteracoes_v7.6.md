@@ -9,21 +9,21 @@ crise nos 3 anos seguintes, 1995–2021. Configuração: `config/v7.6.yaml`.
 | Dado | Fonte | Onde entra | Porquê |
 |---|---|---|---|
 | Qualidade das estatísticas (SPI, 0–100) | Banco Mundial `IQ.SPI.OVRL`, 188 países | F1, no lugar do PEFA (que não tinha fonte aberta), como substituição; verde 80, vermelho 50 | Mede a capacidade do Estado de medir o que faz e diz quanto se pode confiar nos outros números. Andorra tem 45, a Dinamarca 95. |
-| Juros da dívida em % da receita, governo central | Banco Mundial `GC.XPN.INTP.RV.ZS` | C, como recurso quando o FMI não tem o dado ou o seu último dado tem 2+ anos a menos | Correlação de 0,93 com o dado do FMI onde há os dois; AUC de 0,70 para defaults. Ganham o dado Nauru, Samoa, Singapura e Somália. |
+| Juros da dívida em % da receita, governo central | Banco Mundial `GC.XPN.INTP.RV.ZS` | C, como recurso quando o FMI não tem o dado ou o seu último dado tem 2+ anos a menos | Correlação de 0,93 com o dado do FMI onde há os dois; AUC de 0,70 para defaults. Ganham o dado Nauru, Samoa, Cingapura e Somália. |
 
 O mecanismo é geral: `alternativa` em `pipeline/fontes.yaml` e `usar_alternativas` na configuração.
 
 ## Testados e deixados de fora da nota
 
 - **Reservas líquidas dos bancos (% dos ativos).** Baixas antes de crises bancárias (mediana de 9% contra 17%), mas
-  por uma razão errada: os bancos dos países ricos financiam-se nos mercados e têm pouca liquidez parada (Dinamarca
+  por uma razão errada: os bancos dos países ricos se financiam nos mercados e têm pouca liquidez parada (Dinamarca
   4%, Nigéria 55%). Na nota, premiariam os sistemas bancários pouco desenvolvidos.
 - **Dívida privada total (FMI).** Repete o crédito privado: AUC de 0,77 para crises bancárias nos dois casos.
 - **Diferença entre juros de empréstimos e de depósitos.** Sinal fraco (AUC de 0,58–0,63).
 
 Ficam como **contexto** nas fichas e nas descargas, sem entrar na nota, com mais 13 séries: massa monetária,
 poupança, rendas de recursos naturais, ajuda externa, exportações de alta tecnologia, bolsa, adultos com conta
-bancária, crianças que não sabem ler aos 10 anos, desnutrição crónica, rendimento dos 10% mais ricos, poluição do
+bancária, crianças que não sabem ler aos 10 anos, desnutrição crônica, renda dos 10% mais ricos, poluição do
 ar, stress hídrico e energia renovável.
 
 ## Efeito em 2025
@@ -33,7 +33,7 @@ ar, stress hídrico e energia renovável.
 - Mudam de classe:
   - Kiribati: Moderado → Intermédio;
   - El Salvador: Frágil → Intermédio;
-  - Nauru: passa a ter classe (Moderado, com «dados limitados»), porque ganha um dado fiscal.
+  - Nauru: passa a ter classe (Moderado, com “dados limitados”), porque ganha um dado fiscal.
 - **Backtest:** AUC de 0,75 para default (igual), 0,72 para crise cambial (0,71) e 0,72 para default ou cambial
   (igual). O SPI só existe desde 2016, por isso pesa pouco no backtest.
 
@@ -46,7 +46,7 @@ dá um resultado idêntico ao de antes.
 
 **Problema.** No backtest, a nota não antecipa as crises bancárias. Entre os países-ano em Forte, 15,9% tiveram uma
 crise bancária nos 3 anos seguintes; entre os Críticos, 0%. Estas crises (sobretudo as de 2007–2009) aconteceram em
-países ricos com crédito a crescer depressa.
+países ricos com crédito crescendo rápido.
 
 **Risco de crise bancária** (`pipeline/risco_bancario.py`). É um indicador à parte, mostrado nas fichas e nos CSV,
 que não entra na nota. É a média de cinco sinais, cada um de 0 a 100, com pelo menos 2 sinais com dados dos últimos
@@ -65,7 +65,7 @@ reais (0,58).
 
 **Resultados do teste:**
 - AUC do índice, 1998–2014: 0,79.
-- Só países de rendimento alto: 0,75, quando o PIB per capita sozinho dá 0,55. O índice não mede só a riqueza.
+- Só países de renda alta: 0,75, quando o PIB per capita sozinho dá 0,55. O índice não mede só a riqueza.
 - No backtest 2005–2014, crise bancária nos 3 anos seguintes:
 
 | Risco | Limiar | Com crise |
@@ -78,7 +78,7 @@ reais (0,58).
   - quase todas as crises são de 2007–2009;
   - os limites dos sinais são números redondos fixados antes do teste.
 
-Em 2025 há 14 países em risco alto: Canadá, China, Coreia, Vietname, Timor-Leste, Japão, Dinamarca, Suécia, Austrália,
+Em 2025 há 14 países em risco alto: Canadá, China, Coreia, Vietnã, Timor-Leste, Japão, Dinamarca, Suécia, Austrália,
 Reino Unido, Suíça, Noruega, Hong Kong e Nova Zelândia.
 
 **Significado da classe.** Cada ficha diz quantos países dessa classe tiveram um default ou uma crise cambial nos 3

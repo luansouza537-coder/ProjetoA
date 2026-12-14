@@ -320,13 +320,13 @@ def test_declaracao_manual_mantem_se_enquanto_a_fonte_nao_tem_edicao_nova():
     assert e["GHA"][2025]["default"] == "nenhum"
     assert e["GHA"][2026]["default"] == "nenhum" and "declaração de 2025" in e["GHA"][2026]["nota_default"]
     assert e["GHA"][2026]["conflito"] == "nenhum" and e["BRA"][2026]["default"] == "nenhum"
-    # com uma edição nova da fonte (nota sem «última edição»), vale o dado automático
+    # com uma edição nova da fonte (nota sem “última edição”), vale o dado automático
     auto2 = {"GHA": {2026: {"default": "default", "nota_default": "credores privados externos: 2% do PIB"}}}
     assert juntar_eventos(auto2, manual)["GHA"][2026]["default"] == "default"
 
 
 def test_base_de_eventos_cobre_o_ano_atual_para_todos_os_paises():
-    """Sem isto, na atualização de janeiro todos os países ficavam «eventos de veto por declarar»."""
+    """Sem isto, na atualização de janeiro todos os países ficavam “eventos de veto por declarar”."""
     import datetime as dt
     eventos = yaml.safe_load((RAIZ / "dados" / "eventos_auto.yaml").read_text(encoding="utf-8"))
     ano = dt.date.today().year - 1           # o ano que a atualização automática avalia
@@ -488,9 +488,9 @@ def test_versao_em_uso_documentada():
 
 def test_decomposicao_soma_a_nota():
     from pipeline.documento import decomposicao, escala_txt
-    f = RAIZ / "dados" / "auto" / "2025" / "BRA.yaml"          # gerado por «python -m pipeline baixar»
+    f = RAIZ / "dados" / "auto" / "2025" / "BRA.yaml"          # gerado por “python -m pipeline baixar”
     if not f.exists():
-        pytest.skip("sem dados descarregados")
+        pytest.skip("sem dados baixados")
     entrada = yaml.safe_load(f.read_text(encoding="utf-8"))
     r = analisar(entrada, carregar_config(RAIZ / "config" / "v7.9.yaml"))
     linhas, composto, pen, score = decomposicao(r)
@@ -502,19 +502,19 @@ def test_decomposicao_soma_a_nota():
 def test_porque_classe_e_limites_em_o_que_mudou():
     from pipeline import site
     from pipeline.paginas_extra import mudancas
-    site.ROT_VETOS.update({"Dívida pública/PIB acima do limiar e crescente": "dívida pública alta e a subir"})
+    site.ROT_VETOS.update({"Dívida pública/PIB acima do limiar e crescente": "dívida pública alta e subindo"})
     assert site.porque_classe("Moderado", 69.4, []) == ""
-    assert "alertas graves: dívida pública alta e a subir e x" in site.porque_classe(
+    assert "alertas graves: dívida pública alta e subindo e x" in site.porque_classe(
         "Crítico", 64.7, ["Dívida pública/PIB acima do limiar e crescente", "x"])
     assert "limite de classe" in site.porque_classe("Moderado", 80, [])
     assert site.porque_classe("Intermédio", 63.4, ["Dívida pública/PIB acima do limiar e crescente"]).startswith(
-        "pela nota seria Moderado; alerta grave: dívida pública alta e a subir")
+        "pela nota seria Moderado; alerta grave: dívida pública alta e subindo")
     v = "Dívida pública/PIB acima do limiar e crescente"
     antes = {"JOR": {"score": "55.6", "classe_final": "Intermédio", "vetos_macro": v}}
     depois = {"JOR": {"score": "54.6", "classe_final": "Frágil", "vetos_macro": v}}
-    m = mudancas(antes, depois, {v: "dívida pública alta e a subir"})[0]
+    m = mudancas(antes, depois, {v: "dívida pública alta e subindo"})[0]
     assert m["razoes"][:2] == ["a nota desceu abaixo de 55, o limite de Moderado",
-                               "mantém o alerta grave «dívida pública alta e a subir», que baixa a classe"]
+                               "mantém o alerta grave “dívida pública alta e subindo”, que baixa a classe"]
 
 
 def test_frases_simples_e_duas_leituras():
@@ -525,7 +525,7 @@ def test_frases_simples_e_duas_leituras():
     assert site.frase_leigo("emp", "x", "bom") == "" and site.frase_leigo("desconhecido", 1, "bom") == ""
     f = RAIZ / "dados" / "auto" / "2025" / "BRA.yaml"
     if not f.exists():
-        pytest.skip("sem dados descarregados")
+        pytest.skip("sem dados baixados")
     r = analisar(yaml.safe_load(f.read_text(encoding="utf-8")), carregar_config(RAIZ / "config" / "v7.9.yaml"))
     lt = site.leituras(r)
     assert min(lt["eco"], lt["soc"]) <= r["score"] <= max(lt["eco"], lt["soc"])    # a nota fica entre as duas

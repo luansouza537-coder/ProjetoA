@@ -1,4 +1,4 @@
-"""Descarga das séries das APIs públicas, com cache local (pasta cache/)."""
+"""Descarga das séries das APIs públicas, com cache local (pasto cache/)."""
 from __future__ import annotations
 
 import json
@@ -21,7 +21,7 @@ def _get_json(url: str, tentativas: int = 4):
                 return json.load(r)
         except Exception as e:  # rede ou resposta inválida: tentar outra vez com espera crescente
             if i == tentativas - 1:
-                raise RuntimeError(f"Falha a descarregar {url}: {e}") from e
+                raise RuntimeError(f"Falha ao baixar {url}: {e}") from e
             time.sleep(2 ** i)
 
 
@@ -78,7 +78,7 @@ def _baixar_owid(serie: dict, anos) -> dict:
             break
         except Exception as e:
             if i == 3:
-                raise RuntimeError(f"Falha a descarregar {url}: {e}") from e
+                raise RuntimeError(f"Falha ao baixar {url}: {e}") from e
             time.sleep(2 ** i)
     mapa = serie.get("mapa")
     saida: dict[str, dict[int, float]] = {}
@@ -118,7 +118,7 @@ def _baixar_ilo(serie: dict, anos) -> dict:
             break
         except Exception as e:
             if i == 3:
-                raise RuntimeError(f"Falha a descarregar {url}: {e}") from e
+                raise RuntimeError(f"Falha ao baixar {url}: {e}") from e
             time.sleep(2 ** i)
     if texto.lstrip().startswith("{"):
         raise RuntimeError(f"Resposta inesperada do ILOSTAT para {serie['codigo']}: {texto[:200]}")
@@ -147,7 +147,7 @@ def chave(serie: dict) -> str:
 
 
 def baixar_serie(serie: dict, anos, cache: pathlib.Path, forcar: bool = False) -> dict:
-    """Série {ISO3: {ano: valor}}; usa a cache se existir."""
+    """Série {ISO3: {ano: valor}}; usa o cache se existir."""
     f = cache / f"{chave(serie)}.json"
     if f.exists() and not forcar:
         bruto = json.loads(f.read_text())

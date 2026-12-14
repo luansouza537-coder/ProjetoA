@@ -1,104 +1,104 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-BHR,Barém,crescimento_pib,Crescimento da economia,3.5,2025,medido,FMI WEO (NGDP_RPCH),
-BHR,Barém,pib_pc_ppp,Rendimento médio por pessoa,70996.7821,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-BHR,Barém,fbkf,Investimento,28.8765,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-BHR,Barém,producao_industrial,Crescimento da indústria,2.3068,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-BHR,Barém,emprego_agricultura,Emprego na agricultura,0.8344,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-BHR,Barém,va_manufatura,Peso da indústria transformadora,19.8945,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-BHR,Barém,inflacao_ipc,Inflação,-0.1,2025,medido,FMI WEO (PCPIPCH),
-BHR,Barém,reer_desvio,Moeda cara ou barata face ao habitual,5.1709,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-BHR,Barém,juros_reais,"Juros, descontada a inflação",15.2532,2015,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
-BHR,Barém,credito_privado,Crédito a famílias e empresas,70.5501,2015,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-BHR,Barém,credit_gap,Crédito acima do ritmo habitual,1.3314,2015,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-BHR,Barém,saldo_fiscal,Saldo do orçamento antes de juros,-6.4821,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-BHR,Barém,receita,Receita do Estado,15.0371,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-BHR,Barém,juros_receita,Juros da dívida pública,44.4244,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-BHR,Barém,divida_publica,Dívida pública,144.3,2025,medido,FMI WEO (GGXWDG_NGDP),
-BHR,Barém,balanca_comercial,Exportações menos importações,17.494,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-BHR,Barém,conta_corrente,Saldo com o exterior,5.0,2025,medido,FMI WEO (BCA_NGDPD),
-BHR,Barém,reservas_meses,Reservas em moeda estrangeira,1.4357,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-BHR,Barém,ied_liquido,Investimento estrangeiro líquido,0.5538,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-BHR,Barém,dep_energia,Energia importada,-48.4511,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
-BHR,Barém,desemprego,Desemprego,1.102,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-BHR,Barém,informalidade,Emprego precário (por conta própria ou familiar),0.7492,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-BHR,Barém,informalidade_oit,Emprego informal (sem contrato nem proteção social),0.7492,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-BHR,Barém,mortalidade_infantil,Mortalidade infantil,7.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-BHR,Barém,oop_saude,Saúde paga do próprio bolso,28.6558,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-BHR,Barém,matricula_superior,Acesso ao ensino superior,58.3677,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
-BHR,Barém,lays,Anos de escola com aprendizagem efetiva,9.2868,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-BHR,Barém,suicidio,Taxa de suicídio,4.66,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-BHR,Barém,wgi_ge,Eficácia do governo,66.1765,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-BHR,Barém,agua,Acesso a água potável,99.9199,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-BHR,Barém,saneamento,Acesso a saneamento,100.0,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-BHR,Barém,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-BHR,Barém,movel,Telemóveis,159.5361,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-BHR,Barém,internet,Utilizadores de internet,100.0,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-BHR,Barém,produtividade,Crescimento da produtividade,2.5753,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-BHR,Barém,pefa,Qualidade das estatísticas oficiais (Banco Mundial),51.9612,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-BHR,Barém,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-BHR,Barém,medicos,Médicos,0.741,2020,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-BHR,Barém,conclusao_primario,Crianças que acabam o ensino primário,94.1088,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-BHR,Barém,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-BHR,Barém,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),11.8812,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-BHR,Barém,wgi_pv,Estabilidade política,33.0097,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-BHR,Barém,wgi_rq,Qualidade das regras para empresas,84.3137,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-BHR,Barém,wgi_cc,Controlo da corrupção,62.1359,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-BHR,Barém,estado_direito,Estado de direito,56.3107,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-BHR,Barém,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,29.8192,2020,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),"Valores de 2021–2024 anulados na revisão de dados: ≈0% desde 2021 contra 45–53% antes, num país exportador de petróleo: falha de registo da fonte"
-BHR,Barém,participacao_feminina,Mulheres no mercado de trabalho,49.2529,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-BHR,Barém,emp,Pressão sobre a moeda,1.1095,2020,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
-BHR,Barém,protecao_social,Pessoas com alguma proteção social,86.4,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-BHR,Barém,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),4.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-BHR,Barém,esperanca_vida,Esperança de vida,81.423,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-BHR,Barém,homicidios,Homicídios,0.1956,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-BHR,Barém,refugiados,Refugiados que fugiram do país,0.0167,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-BHR,Barém,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),65.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-BHR,Barém,anos_escolaridade,Anos de escola esperados para uma criança,15.5659,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-BHR,Barém,spar,"Preparação para epidemias (OMS, 0 a 100)",90.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-BHR,Barém,cpi,Perceção da corrupção (TI; 100 = muito limpo),53.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-BHR,Barém,democracia,"Democracia (V-Dem, 0 a 100)",6.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
-BHR,Barém,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",12.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-BHR,Barém,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",17.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
-BHR,Barém,rsf,Liberdade de imprensa (RSF; 0 = mais livre),61.1,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-BHR,Barém,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",56.8,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
-BHR,Barém,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
-BHR,Barém,tfr,Filhos por mulher,1.805,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-BHR,Barém,dependencia_idosos,População com 65 ou mais anos,4.016,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-BHR,Barém,saldo_migratorio,Saldo migratório,1.1327,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-BHR,Barém,gini,Desigualdade de rendimentos,0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
-BHR,Barém,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
-BHR,Barém,neet,Jovens sem estudar nem trabalhar,16.39,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-BHR,Barém,populacao,População (milhões de habitantes),1.6004,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-BHR,Barém,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),48.9657,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-BHR,Barém,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),2.8232,2020,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
-BHR,Barém,despesa_saude,Despesa total em saúde (% do PIB),3.9956,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-BHR,Barém,despesa_educacao,Despesa pública em educação (% do PIB),1.8878,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-BHR,Barém,despesa_militar,Despesa militar (% do PIB),3.1055,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-BHR,Barém,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.1933,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
-BHR,Barém,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),5.416,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-BHR,Barém,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),16.9916,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-BHR,Barém,mulheres_parlamento,Mulheres no parlamento (% dos lugares),20.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-BHR,Barém,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),23.9,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-BHR,Barém,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),86.1585,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
-BHR,Barém,poupanca,Poupança nacional (% do PIB),33.408,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-BHR,Barém,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",16.64,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-BHR,Barém,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.3873,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-BHR,Barém,bolsa,Valor das empresas cotadas em bolsa (% do PIB),43.5169,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
-BHR,Barém,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),82.3221,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-BHR,Barém,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),30.1657,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-BHR,Barém,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",56.5655,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-BHR,Barém,stress_hidrico,Água doce retirada face à disponível (%),133.7069,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
-BHR,Barém,exportacoes,Exportações de bens e serviços (% do PIB),87.4874,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-BHR,Barém,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.677,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-BHR,Barém,populacao_urbana,População a viver em cidades (%),100.0,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-BHR,Barém,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),72.928,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-BHR,Barém,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1780.188,2020,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
-BHR,Barém,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1590.067,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-BHR,Barém,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),101437.66,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-BHR,Barém,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",451.706,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-BHR,Barém,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.6525,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-BHR,Barém,spi,Qualidade das estatísticas oficiais (pontos em 100),51.9612,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-BHR,Barém,renovaveis,Energia renovável (% do consumo final),0.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-BHR,Barém,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",73.5712,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-BHR,Barém,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),27.479,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
-BHR,Barém,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+BHR,Bahrein,crescimento_pib,Crescimento da economia,3.5,2025,medido,FMI WEO (NGDP_RPCH),
+BHR,Bahrein,pib_pc_ppp,Renda média por pessoa,70996.7821,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+BHR,Bahrein,fbkf,Investimento,28.8765,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+BHR,Bahrein,producao_industrial,Crescimento da indústria,2.3068,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+BHR,Bahrein,emprego_agricultura,Emprego na agricultura,0.8344,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+BHR,Bahrein,va_manufatura,Peso da indústria transformadora,19.8945,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+BHR,Bahrein,inflacao_ipc,Inflação,-0.1,2025,medido,FMI WEO (PCPIPCH),
+BHR,Bahrein,reer_desvio,Moeda cara ou barata face ao habitual,5.1709,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+BHR,Bahrein,juros_reais,"Juros, descontada a inflação",15.2532,2015,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BHR,Bahrein,credito_privado,Crédito a famílias e empresas,70.5501,2015,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+BHR,Bahrein,credit_gap,Crédito acima do ritmo habitual,1.3314,2015,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BHR,Bahrein,saldo_fiscal,Saldo do orçamento antes de juros,-6.4821,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+BHR,Bahrein,receita,Receita do Estado,15.0371,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+BHR,Bahrein,juros_receita,Juros da dívida pública,44.4244,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+BHR,Bahrein,divida_publica,Dívida pública,144.3,2025,medido,FMI WEO (GGXWDG_NGDP),
+BHR,Bahrein,balanca_comercial,Exportações menos importações,17.494,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+BHR,Bahrein,conta_corrente,Saldo com o exterior,5.0,2025,medido,FMI WEO (BCA_NGDPD),
+BHR,Bahrein,reservas_meses,Reservas em moeda estrangeira,1.4357,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+BHR,Bahrein,ied_liquido,Investimento estrangeiro líquido,0.5538,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+BHR,Bahrein,dep_energia,Energia importada,-48.4511,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+BHR,Bahrein,desemprego,Desemprego,1.102,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+BHR,Bahrein,informalidade,Emprego precário (por conta própria ou familiar),0.7492,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+BHR,Bahrein,informalidade_oit,Emprego informal (sem contrato nem proteção social),0.7492,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
+BHR,Bahrein,mortalidade_infantil,Mortalidade infantil,7.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+BHR,Bahrein,oop_saude,Saúde paga do próprio bolso,28.6558,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+BHR,Bahrein,matricula_superior,Acesso ao ensino superior,58.3677,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+BHR,Bahrein,lays,Anos de escola com aprendizagem efetiva,9.2868,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+BHR,Bahrein,suicidio,Taxa de suicídio,4.66,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+BHR,Bahrein,wgi_ge,Eficácia do governo,66.1765,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+BHR,Bahrein,agua,Acesso a água potável,99.9199,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+BHR,Bahrein,saneamento,Acesso a saneamento,100.0,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+BHR,Bahrein,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+BHR,Bahrein,movel,Celulares,159.5361,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+BHR,Bahrein,internet,Usuários de internet,100.0,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+BHR,Bahrein,produtividade,Crescimento da produtividade,2.5753,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+BHR,Bahrein,pefa,Qualidade das estatísticas oficiais (Banco Mundial),51.9612,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+BHR,Bahrein,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+BHR,Bahrein,medicos,Médicos,0.741,2020,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+BHR,Bahrein,conclusao_primario,Crianças que acabam o ensino primário,94.1088,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+BHR,Bahrein,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+BHR,Bahrein,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),11.8812,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+BHR,Bahrein,wgi_pv,Estabilidade política,33.0097,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+BHR,Bahrein,wgi_rq,Qualidade das regras para empresas,84.3137,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+BHR,Bahrein,wgi_cc,Controle da corrupção,62.1359,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+BHR,Bahrein,estado_direito,Estado de direito,56.3107,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+BHR,Bahrein,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,29.8192,2020,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),"Valores de 2021–2024 anulados na revisão de dados: ≈0% desde 2021 contra 45–53% antes, num país exportador de petróleo: falha de registro da fonte"
+BHR,Bahrein,participacao_feminina,Mulheres no mercado de trabalho,49.2529,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+BHR,Bahrein,emp,Pressão sobre a moeda,1.1095,2020,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+BHR,Bahrein,protecao_social,Pessoas com alguma proteção social,86.4,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+BHR,Bahrein,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),4.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+BHR,Bahrein,esperanca_vida,Expectativa de vida,81.423,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+BHR,Bahrein,homicidios,Homicídios,0.1956,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+BHR,Bahrein,refugiados,Refugiados que fugiram do país,0.0167,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+BHR,Bahrein,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),65.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+BHR,Bahrein,anos_escolaridade,Anos de escola esperados para uma criança,15.5659,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+BHR,Bahrein,spar,"Preparação para epidemias (OMS, 0 a 100)",90.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+BHR,Bahrein,cpi,Percepção da corrupção (TI; 100 = muito limpo),53.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+BHR,Bahrein,democracia,"Democracia (V-Dem, 0 a 100)",6.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+BHR,Bahrein,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",12.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+BHR,Bahrein,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",17.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+BHR,Bahrein,rsf,Liberdade de imprensa (RSF; 0 = mais livre),61.1,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+BHR,Bahrein,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",56.8,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+BHR,Bahrein,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+BHR,Bahrein,tfr,Filhos por mulher,1.805,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+BHR,Bahrein,dependencia_idosos,População com 65 ou mais anos,4.016,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+BHR,Bahrein,saldo_migratorio,Saldo migratório,1.1327,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+BHR,Bahrein,gini,Desigualdade de renda,0.268,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos
+BHR,Bahrein,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 40 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos
+BHR,Bahrein,neet,Jovens sem estudar nem trabalhar,16.39,2025,triangulado,Imputação prudente: percentil 25 de 5 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+BHR,Bahrein,populacao,População (milhões de habitantes),1.6004,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+BHR,Bahrein,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),48.9657,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+BHR,Bahrein,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),2.8232,2020,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+BHR,Bahrein,despesa_saude,Despesa total em saúde (% do PIB),3.9956,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+BHR,Bahrein,despesa_educacao,Despesa pública em educação (% do PIB),1.8878,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+BHR,Bahrein,despesa_militar,Despesa militar (% do PIB),3.1055,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+BHR,Bahrein,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.1933,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+BHR,Bahrein,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),5.416,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+BHR,Bahrein,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),16.9916,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+BHR,Bahrein,mulheres_parlamento,Mulheres no parlamento (% dos lugares),20.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+BHR,Bahrein,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),23.9,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+BHR,Bahrein,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),86.1585,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+BHR,Bahrein,poupanca,Poupança nacional (% do PIB),33.408,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+BHR,Bahrein,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",16.64,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+BHR,Bahrein,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.3873,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+BHR,Bahrein,bolsa,Valor das empresas cotadas em bolsa (% do PIB),43.5169,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+BHR,Bahrein,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),82.3221,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+BHR,Bahrein,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),30.1657,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+BHR,Bahrein,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",56.5655,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+BHR,Bahrein,stress_hidrico,Água doce retirada face à disponível (%),133.7069,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+BHR,Bahrein,exportacoes,Exportações de bens e serviços (% do PIB),87.4874,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+BHR,Bahrein,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.677,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+BHR,Bahrein,populacao_urbana,População a viver em cidades (%),100.0,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+BHR,Bahrein,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),72.928,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+BHR,Bahrein,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1780.188,2020,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+BHR,Bahrein,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1590.067,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+BHR,Bahrein,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),101437.66,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+BHR,Bahrein,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",451.706,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+BHR,Bahrein,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.6525,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+BHR,Bahrein,spi,Qualidade das estatísticas oficiais (pontos em 100),51.9612,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+BHR,Bahrein,renovaveis,Energia renovável (% do consumo final),0.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+BHR,Bahrein,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",73.5712,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+BHR,Bahrein,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),27.479,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+BHR,Bahrein,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

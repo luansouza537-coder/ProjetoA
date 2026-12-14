@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-PT">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,8 +18,8 @@
 <main>
 <section class="faixa secao"><p class="migalhas"><a href="tecnico.html#versoes">← Documento técnico</a></p><article class="relatorio"><h2>Alterações da v7.4 (face à v7.3)</h2>
 <p><strong>Motivo.</strong> Segundo sinal de risco bancário. O alerta da v7.2 (credit gap &gt; 10 p.p.) precisa de uma série longa de crédito para estimar a tendência e falha em muitos países. A configuração está em <code>config/v7.4.yaml</code> (herda a v7.3). A nota e as classes não mudam.</p>
-<h3>Alerta «crédito a subir depressa»</h3>
-<ul><li><strong>Regra:</strong> crédito ao setor privado (% do PIB, Banco Mundial <code>FS.AST.PRVT.GD.ZS</code>) mais de 20 p.p. acima do valor de há 5 anos. Categoria <code>alerta</code>: aparece em «A acompanhar» e não conta para a escada de vetos.</li><li><strong>Motor:</strong> o veto genérico por indicador aceita <code>variacao_5a: true</code> (usa valor − valor de há 5 anos).</li><li><strong>Calibração (2005–2014, sem contar países já em crise bancária, 1 398 países-ano):</strong></li></ul>
+<h3>Alerta “crédito subindo rápido”</h3>
+<ul><li><strong>Regra:</strong> crédito ao setor privado (% do PIB, Banco Mundial <code>FS.AST.PRVT.GD.ZS</code>) mais de 20 p.p. acima do valor de há 5 anos. Categoria <code>alerta</code>: aparece em “A acompanhar” e não conta para a escada de vetos.</li><li><strong>Motor:</strong> o veto genérico por indicador aceita <code>variacao_5a: true</code> (usa valor − valor de há 5 anos).</li><li><strong>Calibração (2005–2014, sem contar países já em crise bancária, 1 398 países-ano):</strong></li></ul>
 <p>| Subida em 5 anos | Países-ano | Crise bancária nos 3 anos seguintes | Sem o sinal | |---|---|---|---| | &gt; 10 p.p. | 362 | 10,5% | 1,7% | | &gt; 15 p.p. | 225 | 14,2% | 2,0% | | <strong>&gt; 20 p.p.</strong> | <strong>139</strong> | <strong>18,0%</strong> | <strong>2,5%</strong> | | &gt; 25 p.p. | 90 | 23,3% | 2,7% |</p>
 <p>Com 20 p.p., 55 desses países-ano não tinham o alerta do credit gap; nesses, a taxa de crise foi 12,7% (3× a base).</p>
 <ul><li><strong>Backtest completo (v7.4):</strong> 262 países-ano com o alerta, crise bancária em 18,0% contra 3,6%. AUC da nota igual.</li><li><strong>Em 2025:</strong> China, Timor-Leste e Burundi.</li></ul>
@@ -30,8 +30,8 @@
 <p><strong>Raio-X dos Países</strong> — um retrato de cada país com dados públicos. Resultados automáticos e provisórios;
 não é aconselhamento de investimento. Última atualização do site: 14 de dezembro de 2026 (a maioria dos dados é anual:
 cada ficha diz o ano de cada número).</p>
-<p><a href="../metodo.html">Como funciona</a> · <a href="../validacao.html">O método é fiável?</a> ·
-<a href="../mudou.html">O que mudou</a> · <a href="../explorar.html#descargas">Descarregar os dados</a> ·
+<p><a href="../metodo.html">Como funciona</a> · <a href="../validacao.html">O método é confiável?</a> ·
+<a href="../mudou.html">O que mudou</a> · <a href="../explorar.html#descargas">Baixar os dados</a> ·
 Dados: Banco Mundial, FMI, OMS, OIT, UCDP (Uppsala), Bank of Canada / Bank of England e Our World in Data.
 Mapa-múndi: Natural Earth (domínio público). Mapas das fichas: © colaboradores do OpenStreetMap. Bandeiras:
 flag-icons (licença MIT).</p>

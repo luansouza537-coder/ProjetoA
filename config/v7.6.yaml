@@ -1,4 +1,4 @@
-# v7.6 — dois dados novos na nota e dezasseis de contexto. Ver docs/alteracoes_v7.6.md.
+# v7.6 — dois dados novos na nota e dezesseis de contexto. Ver docs/alteracoes_v7.6.md.
 herda: v7.5.yaml
 versao: "7.6"
 ignorar_dados: []

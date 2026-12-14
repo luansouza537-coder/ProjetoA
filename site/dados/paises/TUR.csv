@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 TUR,Turquia,crescimento_pib,Crescimento da economia,3.7,2025,medido,FMI WEO (NGDP_RPCH),
-TUR,Turquia,pib_pc_ppp,Rendimento médio por pessoa,45288.475,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+TUR,Turquia,pib_pc_ppp,Renda média por pessoa,45288.475,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 TUR,Turquia,fbkf,Investimento,30.5914,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 TUR,Turquia,producao_industrial,Crescimento da indústria,2.0524,2024,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 TUR,Turquia,emprego_agricultura,Emprego na agricultura,14.22,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -26,7 +26,7 @@ TUR,Turquia,desemprego,Desemprego,8.52,2025,medido,Banco Mundial WDI (SL.UEM.TOT
 TUR,Turquia,informalidade,Emprego precário (por conta própria ou familiar),23.907,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 TUR,Turquia,neet,Jovens sem estudar nem trabalhar,23.331,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 TUR,Turquia,informalidade_oit,Emprego informal (sem contrato nem proteção social),26.591,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-TUR,Turquia,gini,Desigualdade de rendimentos,0.437,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+TUR,Turquia,gini,Desigualdade de renda,0.437,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 TUR,Turquia,pobreza_monetaria,Pobreza extrema,0.2,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 TUR,Turquia,mortalidade_infantil,Mortalidade infantil,8.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 TUR,Turquia,oop_saude,Saúde paga do próprio bolso,19.0472,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -38,8 +38,8 @@ TUR,Turquia,wgi_ge,Eficácia do governo,48.5294,2025,calculado pelo método,Banc
 TUR,Turquia,agua,Acesso a água potável,95.9866,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 TUR,Turquia,saneamento,Acesso a saneamento,99.2777,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 TUR,Turquia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-TUR,Turquia,movel,Telemóveis,107.8269,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-TUR,Turquia,internet,Utilizadores de internet,89.7702,2025,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+TUR,Turquia,movel,Celulares,107.8269,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+TUR,Turquia,internet,Usuários de internet,89.7702,2025,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 TUR,Turquia,produtividade,Crescimento da produtividade,1.9621,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 TUR,Turquia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),79.3483,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 TUR,Turquia,vacinacao,Crianças vacinadas contra o sarampo,95.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -49,7 +49,7 @@ TUR,Turquia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,98.0,2024,
 TUR,Turquia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),22.7723,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 TUR,Turquia,wgi_pv,Estabilidade política,15.534,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 TUR,Turquia,wgi_rq,Qualidade das regras para empresas,46.5686,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-TUR,Turquia,wgi_cc,Controlo da corrupção,34.9515,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+TUR,Turquia,wgi_cc,Controle da corrupção,34.9515,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 TUR,Turquia,estado_direito,Estado de direito,26.2136,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 TUR,Turquia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,5.4424,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 TUR,Turquia,participacao_feminina,Mulheres no mercado de trabalho,51.6714,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -59,14 +59,14 @@ TUR,Turquia,divida_curto_prazo,Dívida externa a pagar num ano,114.5197,2024,med
 TUR,Turquia,protecao_social,Pessoas com alguma proteção social,64.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 TUR,Turquia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.722,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 TUR,Turquia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),4.81,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-TUR,Turquia,esperanca_vida,Esperança de vida,77.421,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+TUR,Turquia,esperanca_vida,Expectativa de vida,77.421,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 TUR,Turquia,homicidios,Homicídios,3.2279,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 TUR,Turquia,refugiados,Refugiados que fugiram do país,0.174,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 TUR,Turquia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),82.5,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 TUR,Turquia,anos_escolaridade,Anos de escola esperados para uma criança,18.8003,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 TUR,Turquia,spar,"Preparação para epidemias (OMS, 0 a 100)",73.6923,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-TUR,Turquia,cpi,Perceção da corrupção (TI; 100 = muito limpo),34.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-TUR,Turquia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+TUR,Turquia,cpi,Percepção da corrupção (TI; 100 = muito limpo),34.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+TUR,Turquia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 TUR,Turquia,dep_cereais,Cereais importados,55.4743,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 TUR,Turquia,democracia,"Democracia (V-Dem, 0 a 100)",11.0,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 TUR,Turquia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",32.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -78,7 +78,7 @@ TUR,Turquia,tfr,Filhos por mulher,1.48,2024,projeção,Banco Mundial WDI (SP.DYN
 TUR,Turquia,dependencia_idosos,População com 65 ou mais anos,10.5709,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 TUR,Turquia,saldo_migratorio,Saldo migratório,-0.3007,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 TUR,Turquia,populacao,População (milhões de habitantes),85.8786,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-TUR,Turquia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1597.2932,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+TUR,Turquia,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),1597.2932,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 TUR,Turquia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),17.6239,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 TUR,Turquia,despesa_saude,Despesa total em saúde (% do PIB),4.2752,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 TUR,Turquia,despesa_educacao,Despesa pública em educação (% do PIB),3.0957,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -93,12 +93,12 @@ TUR,Turquia,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),26.1917
 TUR,Turquia,massa_monetaria,Massa monetária (M2) (% do PIB),42.4055,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 TUR,Turquia,poupanca,Poupança nacional (% do PIB),29.9413,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
 TUR,Turquia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.827,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-TUR,Turquia,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),0.1373,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+TUR,Turquia,ajuda_externa,Ajuda externa recebida (% da renda nacional),0.1373,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 TUR,Turquia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),5.1378,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 TUR,Turquia,bolsa,Valor das empresas cotadas em bolsa (% do PIB),25.3145,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
 TUR,Turquia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),81.5545,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 TUR,Turquia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),18.5091,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-TUR,Turquia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),34.4,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+TUR,Turquia,rendimento_top10,Parte da renda dos 10% mais ricos (%),34.4,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 TUR,Turquia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",26.4042,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 TUR,Turquia,stress_hidrico,Água doce retirada face à disponível (%),47.8865,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 TUR,Turquia,exportacoes,Exportações de bens e serviços (% do PIB),24.8498,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -113,5 +113,5 @@ TUR,Turquia,capital_humano,"Capital humano: produtividade que uma criança nasci
 TUR,Turquia,spi,Qualidade das estatísticas oficiais (pontos em 100),79.3483,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 TUR,Turquia,renovaveis,Energia renovável (% do consumo final),12.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 TUR,Turquia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",16.9868,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-TUR,Turquia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),41.126,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+TUR,Turquia,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),41.126,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 TUR,Turquia,inflacao_dezembro,Inflação de dezembro a dezembro (%),30.9,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

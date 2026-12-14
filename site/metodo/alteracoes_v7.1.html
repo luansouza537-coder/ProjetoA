@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-PT">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,31 +18,31 @@
 <main>
 <section class="faixa secao"><p class="migalhas"><a href="tecnico.html#versoes">← Documento técnico</a></p><article class="relatorio"><h2>Alterações da v7.1 (face à v7.0)</h2>
 <p><strong>Motivo.</strong> Preencher lacunas do método com fontes automáticas verificadas e evitar que a educação fique sem dados em 2026. A configuração está em <code>config/v7.1.yaml</code> (herda a v7.0).</p>
-<p>Não confundir com a proposta <code>v7.1-rascunho</code> (dois scores, novos vetos), que continua a ser rascunho.</p>
+<p>Não confundir com a proposta <code>v7.1-rascunho</code> (dois scores, novos vetos), que continua sendo rascunho.</p>
 <h3>Dados novos</h3>
-<div class="tabela"><table><thead><tr><th>Indicador</th><th>Bloco</th><th>Fonte</th><th>Escala (0 → 100)</th></tr></thead><tbody><tr><td><strong>Anos esperados de escolaridade</strong></td><td>E (educação, 40%)</td><td>PNUD via Our World in Data</td><td>10 → 15 anos</td></tr><tr><td><strong>Subnutrição</strong> (% da população)</td><td>E (saúde e alimentação, 20%)</td><td>FAO via Banco Mundial SN.ITK.DEFC.ZS</td><td>15% → 2,5%</td></tr><tr><td><strong>Preparação para emergências de saúde (SPAR)</strong></td><td>E (linha que já existia)</td><td>OMS, ODS 3.d.1, via Our World in Data</td><td>60 → 80</td></tr><tr><td><strong>Índice de Perceção da Corrupção</strong></td><td>F2 (metade do peso da corrupção)</td><td>Transparência Internacional via Our World in Data</td><td>30 → 70</td></tr><tr><td><strong>Dependência de importação de cereais</strong></td><td>D (linha que já existia, peso 8)</td><td>FAO via Our World in Data, calculada</td><td>60% → 30%</td></tr></tbody></table></div>
+<div class="tabela"><table><thead><tr><th>Indicador</th><th>Bloco</th><th>Fonte</th><th>Escala (0 → 100)</th></tr></thead><tbody><tr><td><strong>Anos esperados de escolaridade</strong></td><td>E (educação, 40%)</td><td>PNUD via Our World in Data</td><td>10 → 15 anos</td></tr><tr><td><strong>Subnutrição</strong> (% da população)</td><td>E (saúde e alimentação, 20%)</td><td>FAO via Banco Mundial SN.ITK.DEFC.ZS</td><td>15% → 2,5%</td></tr><tr><td><strong>Preparação para emergências de saúde (SPAR)</strong></td><td>E (linha que já existia)</td><td>OMS, ODS 3.d.1, via Our World in Data</td><td>60 → 80</td></tr><tr><td><strong>Índice de Percepção da Corrupção</strong></td><td>F2 (metade do peso da corrupção)</td><td>Transparência Internacional via Our World in Data</td><td>30 → 70</td></tr><tr><td><strong>Dependência de importação de cereais</strong></td><td>D (linha que já existia, peso 8)</td><td>FAO via Our World in Data, calculada</td><td>60% → 30%</td></tr></tbody></table></div>
 <p>Notas sobre o cálculo:</p>
 <ul><li><strong>SPAR:</strong> média das capacidades do Regulamento Sanitário Internacional avaliadas no ano, com pelo menos 7. Duas capacidades deixaram de ser avaliadas em 2020.</li><li><strong>Dependência de cereais:</strong> importações / (produção + importações − exportações), a definição da FAO, limitada a 0–100%.</li></ul>
 <h3>Pesos que mudam</h3>
-<ul><li><strong>D:</strong> dependência de cereais 2 → 8, balança comercial 7 → 4, remessas 8 → 5.</li><li><strong>E, saúde:</strong> mortalidade infantil 30, despesa do próprio bolso 20, esperança de vida 30, subnutrição 20.</li><li><strong>E, educação:</strong> matrícula no superior 40, LAYS 20, anos esperados de escolaridade 40.</li><li><strong>F2, governação:</strong> estabilidade política 34, qualidade regulatória 33, corrupção 33. A corrupção divide-se em WGI 17 e Índice de Perceção da Corrupção 16.</li></ul>
+<ul><li><strong>D:</strong> dependência de cereais 2 → 8, balança comercial 7 → 4, remessas 8 → 5.</li><li><strong>E, saúde:</strong> mortalidade infantil 30, despesa do próprio bolso 20, expectativa de vida 30, subnutrição 20.</li><li><strong>E, educação:</strong> matrícula no superior 40, LAYS 20, anos esperados de escolaridade 40.</li><li><strong>F2, governação:</strong> estabilidade política 34, qualidade regulatória 33, corrupção 33. A corrupção se divide em WGI 17 e Índice de Percepção da Corrupção 16.</li></ul>
 <h3>Fica de fora</h3>
-<ul><li><strong>Pobreza multidimensional:</strong> o Our World in Data só publica o índice MPI, não a percentagem de pobres que o método pede.</li></ul>
+<ul><li><strong>Pobreza multidimensional:</strong> o Our World in Data só publica o índice MPI, não a porcentagem de pobres que o método pede.</li></ul>
 <h3>Pipeline</h3>
-<ul><li><code>fonte: owid</code> aceita <code>colunas</code> (prefixos), para calcular a média de várias colunas, e <code>minimo_colunas</code>.</li><li>A chave da cache das séries do Our World in Data inclui a coluna, porque o mesmo gráfico pode ter várias.</li><li>Os pedidos ao Our World in Data levam um User-Agent genérico. O site passou a recusar o User-Agent por omissão do Python.</li><li><code>ignorar_dados</code>: a v7.0 ignora <code>spar</code> e <code>dep_cereais</code>, e a v6.x também. Verificado: a v7.0 dá exatamente os mesmos resultados de antes.</li></ul>
+<ul><li><code>fonte: owid</code> aceita <code>colunas</code> (prefixos), para calcular a média de várias colunas, e <code>minimo_colunas</code>.</li><li>A chave do cache das séries do Our World in Data inclui a coluna, porque o mesmo gráfico pode ter várias.</li><li>Os pedidos ao Our World in Data levam um User-Agent genérico. O site passou a recusar o User-Agent por padrão do Python.</li><li><code>ignorar_dados</code>: a v7.0 ignora <code>spar</code> e <code>dep_cereais</code>, e a v6.x também. Verificado: a v7.0 dá exatamente os mesmos resultados de antes.</li></ul>
 <h3>Efeito no ranking de 2025</h3>
 <ul><li><strong>Distribuição:</strong> 187 países com nota. Forte 33, Moderado 74, Intermédio 38, Frágil 24, Crítico 18.</li><li><strong>Mudam de classe 3 países:</strong></li><li><strong>Japão</strong> (Forte → Moderado, 76,7 → 74,9): importa 70% dos cereais. Fica a 0,1 pontos do corte.</li><li><strong>Luxemburgo</strong> (Forte → Moderado, 75,1 → 71,9): a dependência de cereais chega a 100% por causa das reexportações, e o SPAR é de 69.</li><li><strong>Kosovo</strong> (passa a sem nota): não tem dados de cereais na FAO. Com o peso maior desse indicador, a cobertura do bloco D desce de 55% para 48% e deixa de haver um bloco macro com dados suficientes.</li><li><strong>Mais dados:</strong> fit share mediano 82%, máximo 88%. O peso do método sem fonte automática desce para 11%.</li></ul>
 <h3>Backtest 2005–2021 (<code>resultados/backtest/v7.1/</code>)</h3>
 <div class="tabela"><table><thead><tr><th></th><th>v7.0</th><th>v7.1</th></tr></thead><tbody><tr><td>AUC default soberano</td><td>0,75</td><td>0,75</td></tr><tr><td>AUC crise cambial</td><td>0,72</td><td>0,71</td></tr><tr><td>AUC default ou cambial</td><td>0,72</td><td>0,72</td></tr><tr><td>Default ou cambial em 3 anos — classe Forte</td><td>0,7%</td><td>0,8%</td></tr></tbody></table></div>
 <p>A capacidade de antecipar crises fica praticamente igual. Os dados novos servem sobretudo o retrato do país: educação, fome, saúde e corrupção.</p>
 <h3>Limite conhecido</h3>
-<p>A dependência de cereais trata da mesma forma um país pobre que depende de importações e um país rico do mercado único europeu (Luxemburgo) ou uma economia que paga as importações com facilidade (Japão). Uma revisão futura pode ponderá-la pelo rendimento ou pelas reservas.</p></article></section>
+<p>A dependência de cereais trata da mesma forma um país pobre que depende de importações e um país rico do mercado único europeu (Luxemburgo) ou uma economia que paga as importações com facilidade (Japão). Uma revisão futura pode ponderá-la pela renda ou pelas reservas.</p></article></section>
 </main>
 <footer class="rodape"><div class="faixa">
 <p><strong>Raio-X dos Países</strong> — um retrato de cada país com dados públicos. Resultados automáticos e provisórios;
 não é aconselhamento de investimento. Última atualização do site: 14 de dezembro de 2026 (a maioria dos dados é anual:
 cada ficha diz o ano de cada número).</p>
-<p><a href="../metodo.html">Como funciona</a> · <a href="../validacao.html">O método é fiável?</a> ·
-<a href="../mudou.html">O que mudou</a> · <a href="../explorar.html#descargas">Descarregar os dados</a> ·
+<p><a href="../metodo.html">Como funciona</a> · <a href="../validacao.html">O método é confiável?</a> ·
+<a href="../mudou.html">O que mudou</a> · <a href="../explorar.html#descargas">Baixar os dados</a> ·
 Dados: Banco Mundial, FMI, OMS, OIT, UCDP (Uppsala), Bank of Canada / Bank of England e Our World in Data.
 Mapa-múndi: Natural Earth (domínio público). Mapas das fichas: © colaboradores do OpenStreetMap. Bandeiras:
 flag-icons (licença MIT).</p>

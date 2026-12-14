@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 NER,Níger,crescimento_pib,Crescimento da economia,6.9,2025,medido,FMI WEO (NGDP_RPCH),
-NER,Níger,pib_pc_ppp,Rendimento médio por pessoa,2177.2501,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+NER,Níger,pib_pc_ppp,Renda média por pessoa,2177.2501,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 NER,Níger,fbkf,Investimento,20.9413,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 NER,Níger,producao_industrial,Crescimento da indústria,8.5,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 NER,Níger,emprego_agricultura,Emprego na agricultura,72.9925,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -24,7 +24,7 @@ NER,Níger,desemprego,Desemprego,0.394,2025,medido,Banco Mundial WDI (SL.UEM.TOT
 NER,Níger,informalidade,Emprego precário (por conta própria ou familiar),83.7302,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 NER,Níger,neet,Jovens sem estudar nem trabalhar,15.657,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 NER,Níger,informalidade_oit,Emprego informal (sem contrato nem proteção social),83.7302,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-NER,Níger,gini,Desigualdade de rendimentos,0.329,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+NER,Níger,gini,Desigualdade de renda,0.329,2021,medido,Banco Mundial WDI (SI.POV.GINI),
 NER,Níger,pobreza_monetaria,Pobreza extrema,60.5,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
 NER,Níger,mortalidade_infantil,Mortalidade infantil,65.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 NER,Níger,oop_saude,Saúde paga do próprio bolso,51.4802,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -37,8 +37,8 @@ NER,Níger,wgi_ge,Eficácia do governo,15.6863,2025,calculado pelo método,Banco
 NER,Níger,agua,Acesso a água potável,53.4275,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 NER,Níger,saneamento,Acesso a saneamento,16.336,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 NER,Níger,eletricidade,Acesso a eletricidade,21.3,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-NER,Níger,movel,Telemóveis,60.594,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-NER,Níger,internet,Utilizadores de internet,15.5576,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+NER,Níger,movel,Celulares,60.594,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+NER,Níger,internet,Usuários de internet,15.5576,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 NER,Níger,produtividade,Crescimento da produtividade,2.6784,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 NER,Níger,pefa,Qualidade das estatísticas oficiais (Banco Mundial),70.4654,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 NER,Níger,vacinacao,Crianças vacinadas contra o sarampo,81.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -48,21 +48,21 @@ NER,Níger,cozinha_limpa,Casas que cozinham com gás ou eletricidade,6.0,2024,me
 NER,Níger,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),21.7822,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 NER,Níger,wgi_pv,Estabilidade política,6.7961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 NER,Níger,wgi_rq,Qualidade das regras para empresas,22.0588,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-NER,Níger,wgi_cc,Controlo da corrupção,27.1845,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+NER,Níger,wgi_cc,Controle da corrupção,27.1845,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 NER,Níger,estado_direito,Estado de direito,16.5049,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-NER,Níger,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,87.9927,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),"Aviso: 88% em 2024 contra 18–33% antes; coincide com o início da exportação de crude pelo oleoduto do Benim, mas o salto está por confirmar"
+NER,Níger,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,87.9927,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),"Aviso: 88% em 2024 contra 18–33% antes; coincide com o início da exportação de crude pelo oleoduto do Benin, mas o salto está por confirmar"
 NER,Níger,participacao_feminina,Mulheres no mercado de trabalho,84.1302,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 NER,Níger,protecao_social,Pessoas com alguma proteção social,20.6,2015,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 NER,Níger,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.304,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 NER,Níger,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.65,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-NER,Níger,esperanca_vida,Esperança de vida,61.433,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+NER,Níger,esperanca_vida,Expectativa de vida,61.433,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 NER,Níger,homicidios,Homicídios,4.4178,2012,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 NER,Níger,refugiados,Refugiados que fugiram do país,0.3066,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 NER,Níger,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),53.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 NER,Níger,anos_escolaridade,Anos de escola esperados para uma criança,9.2506,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 NER,Níger,spar,"Preparação para epidemias (OMS, 0 a 100)",53.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-NER,Níger,cpi,Perceção da corrupção (TI; 100 = muito limpo),34.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-NER,Níger,subnutricao,Pessoas subnutridas,12.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+NER,Níger,cpi,Percepção da corrupção (TI; 100 = muito limpo),34.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+NER,Níger,subnutricao,Pessoas subnutridas,12.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 NER,Níger,dep_cereais,Cereais importados,16.151,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 NER,Níger,democracia,"Democracia (V-Dem, 0 a 100)",17.7,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 NER,Níger,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",27.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -74,7 +74,7 @@ NER,Níger,tfr,Filhos por mulher,5.935,2024,projeção,Banco Mundial WDI (SP.DYN
 NER,Níger,dependencia_idosos,População com 65 ou mais anos,2.618,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 NER,Níger,saldo_migratorio,Saldo migratório,-0.0276,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 NER,Níger,populacao,População (milhões de habitantes),27.9178,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-NER,Níger,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),21.6462,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+NER,Níger,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),21.6462,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 NER,Níger,despesa_saude,Despesa total em saúde (% do PIB),4.049,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 NER,Níger,despesa_educacao,Despesa pública em educação (% do PIB),4.0741,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 NER,Níger,despesa_militar,Despesa militar (% do PIB),2.1358,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
@@ -87,12 +87,12 @@ NER,Níger,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),7.0839,2
 NER,Níger,massa_monetaria,Massa monetária (M2) (% do PIB),17.3206,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 NER,Níger,poupanca,Poupança nacional (% do PIB),17.469,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
 NER,Níger,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",6.4091,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-NER,Níger,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),7.6558,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+NER,Níger,ajuda_externa,Ajuda externa recebida (% da renda nacional),7.6558,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 NER,Níger,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),8.6177,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 NER,Níger,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),14.8269,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 NER,Níger,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),90.4368,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
 NER,Níger,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),47.7,2022,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-NER,Níger,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),27.8,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+NER,Níger,rendimento_top10,Parte da renda dos 10% mais ricos (%),27.8,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 NER,Níger,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",65.2303,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 NER,Níger,stress_hidrico,Água doce retirada face à disponível (%),11.0209,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 NER,Níger,exportacoes,Exportações de bens e serviços (% do PIB),15.7618,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -107,6 +107,6 @@ NER,Níger,capital_humano,"Capital humano: produtividade que uma criança nascid
 NER,Níger,spi,Qualidade das estatísticas oficiais (pontos em 100),70.4654,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 NER,Níger,renovaveis,Energia renovável (% do consumo final),79.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 NER,Níger,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",4.3433,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-NER,Níger,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),27.758,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+NER,Níger,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),27.758,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 NER,Níger,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),50.3,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 NER,Níger,inflacao_dezembro,Inflação de dezembro a dezembro (%),-9.4,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

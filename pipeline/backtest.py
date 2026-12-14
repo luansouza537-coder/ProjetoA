@@ -6,7 +6,7 @@ o país sai da amostra desse tipo se teve um início de crise do mesmo tipo em t
 no caso do default, já está em default em t.
 
 Mede-se o score SEM os vetos existenciais (o veto de default usaria o próprio evento) e a classe
-após os vetos macro («classe provisória»).
+após os vetos macro (“classe provisória”).
 
 Limites: as séries são as revistas de hoje (não as conhecidas na altura) e há dados de t que só
 são publicados em t+1; o resultado é por isso um pouco otimista.
@@ -152,7 +152,7 @@ def relatorio(linhas, anos, cfg, horizonte=3) -> str:
         out.append(f"| {NOMES[alvo]} | " + " | ".join(cel) + " |")
 
     out += ["", "## 2. Taxa de crise por classe", "",
-            "Percentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos seguintes.", "",
+            "Porcentagem de país-anos de cada classe que tiveram uma crise nova nos 3 anos seguintes.", "",
             "| Classe | " + " | ".join(NOMES[a] for a in alvos) + " |",
             "|---|" + "---|" * len(alvos)]
     for c in CLASSES:
@@ -219,7 +219,7 @@ def relatorio(linhas, anos, cfg, horizonte=3) -> str:
         nome = "Fit share" if b == "fit_share" else b
         out.append(f"| {nome} | " + " | ".join(cel) + " |")
 
-    out += ["", "## 4. Por grupo de rendimento (default ou cambial)", "",
+    out += ["", "## 4. Por grupo de renda (default ou cambial)", "",
             "| Grupo | Obs. | Com crise | AUC |", "|---|---|---|---|"]
     for g in ["alto", "medio_alto", "medio_baixo", "baixo"]:
         sub = [l for l in linhas if l["rendimento"] == g]

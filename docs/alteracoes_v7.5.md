@@ -3,20 +3,20 @@
 **Motivo.** Países com poucos dados pareciam melhores do que são. Andorra estava em 5.º lugar com classe Forte,
 com dados para só 56% do que o método avalia (a Dinamarca tem 79%). A nota usa apenas os indicadores que existem:
 se faltam justamente os que poderiam correr mal (bancos, dívida externa, desemprego), a falta não pesa. Em Andorra
-a área «Preços, moeda e bancos» tinha 100 só com a inflação. O mesmo acontecia com Liechtenstein (41% dos dados,
+a área “Preços, moeda e bancos” tinha 100 só com a inflação. O mesmo acontecia com Liechtenstein (41% dos dados,
 Forte), Aruba (50%, Forte) e Antígua e Barbuda (60%, Forte). A configuração está em `config/v7.5.yaml`.
 
 ## 1. Áreas com poucos dados
 
 Uma área com cobertura abaixo de 0,5 é puxada para 50 em proporção ao que falta:
 nota = 50 + (nota − 50) × cobertura ÷ 0,5. **Só para baixo:** uma área má com poucos dados não sobe. Numa
-primeira versão, simétrica, o Iémen subia de Crítico para Frágil, o que contraria a regra do método de que a falta
+primeira versão, simétrica, o Iêmen subia de Crítico para Frágil, o que contraria a regra do método de que a falta
 de dados nunca dá vantagem.
 
 ## 2. Teto por falta de dados
 
 Sem dados para pelo menos 65% do que o método avalia, a classe não passa de Moderado. O valor de 65% é o limiar a
-partir do qual o site já dizia «dados disponíveis: boa».
+partir do qual o site já dizia “dados disponíveis: boa”.
 
 ## Efeito em 2025
 
@@ -33,13 +33,13 @@ Os países com dados completos não mudam. Backtest: AUC 0,75 (default) e 0,72 (
 
 ## Site
 
-- Os países com menos de 65% dos dados têm a etiqueta «dados limitados» no Explorar e não entram nos destaques
-  («Notas mais altas / mais baixas») da página inicial.
-- O resumo da ficha explica o teto: «só há dados para 56% do que o método avalia…».
+- Os países com menos de 65% dos dados têm a etiqueta “dados limitados” no Explorar e não entram nos destaques
+  (“Notas mais altas / mais baixas”) da página inicial.
+- O resumo da ficha explica o teto: “só há dados para 56% do que o método avalia…”.
 
 ## O que fica por resolver
 
-A nota de Andorra continua alta (83,6) porque o que se mede é de facto bom: rendimento alto, dívida pública de
+A nota de Andorra continua alta (83,6) porque o que se mede é de fato bom: renda alta, dívida pública de
 30% do PIB, excedente orçamental e inflação de 2,4%. Para a avaliar por completo faltam dados que as fontes
 internacionais não publicam para microestados: setor bancário (crédito, malparado, capital), dívida externa,
 reservas e desemprego.

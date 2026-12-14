@@ -12,8 +12,8 @@ PRK,Coreia do Norte,wgi_ge,Eficácia do governo,7.3529,2025,calculado pelo méto
 PRK,Coreia do Norte,agua,Acesso a água potável,93.9109,2023,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 PRK,Coreia do Norte,saneamento,Acesso a saneamento,84.8185,2023,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 PRK,Coreia do Norte,eletricidade,Acesso a eletricidade,61.4,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-PRK,Coreia do Norte,movel,Telemóveis,24.1311,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-PRK,Coreia do Norte,internet,Utilizadores de internet,0.0,2004,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+PRK,Coreia do Norte,movel,Celulares,24.1311,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+PRK,Coreia do Norte,internet,Usuários de internet,0.0,2004,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 PRK,Coreia do Norte,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 PRK,Coreia do Norte,medicos,Médicos,3.628,2017,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
 PRK,Coreia do Norte,conclusao_primario,Crianças que acabam o ensino primário,97.0886,2009,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
@@ -21,15 +21,15 @@ PRK,Coreia do Norte,cozinha_limpa,Casas que cozinham com gás ou eletricidade,22
 PRK,Coreia do Norte,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),0.9901,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 PRK,Coreia do Norte,wgi_pv,Estabilidade política,46.1165,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 PRK,Coreia do Norte,wgi_rq,Qualidade das regras para empresas,0.4902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-PRK,Coreia do Norte,wgi_cc,Controlo da corrupção,2.9126,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+PRK,Coreia do Norte,wgi_cc,Controle da corrupção,2.9126,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 PRK,Coreia do Norte,estado_direito,Estado de direito,7.2816,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 PRK,Coreia do Norte,participacao_feminina,Mulheres no mercado de trabalho,89.5755,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-PRK,Coreia do Norte,esperanca_vida,Esperança de vida,73.743,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+PRK,Coreia do Norte,esperanca_vida,Expectativa de vida,73.743,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 PRK,Coreia do Norte,refugiados,Refugiados que fugiram do país,0.001,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 PRK,Coreia do Norte,anos_escolaridade,Anos de escola esperados para uma criança,12.2421,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 PRK,Coreia do Norte,spar,"Preparação para epidemias (OMS, 0 a 100)",56.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-PRK,Coreia do Norte,cpi,Perceção da corrupção (TI; 100 = muito limpo),15.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-PRK,Coreia do Norte,subnutricao,Pessoas subnutridas,47.0,2018,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+PRK,Coreia do Norte,cpi,Percepção da corrupção (TI; 100 = muito limpo),15.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+PRK,Coreia do Norte,subnutricao,Pessoas subnutridas,47.0,2018,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 PRK,Coreia do Norte,dep_cereais,Cereais importados,18.2368,2018,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 PRK,Coreia do Norte,democracia,"Democracia (V-Dem, 0 a 100)",1.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 PRK,Coreia do Norte,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",3.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -40,9 +40,9 @@ PRK,Coreia do Norte,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) v
 PRK,Coreia do Norte,tfr,Filhos por mulher,1.784,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 PRK,Coreia do Norte,dependencia_idosos,População com 65 ou mais anos,12.7101,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 PRK,Coreia do Norte,saldo_migratorio,Saldo migratório,-0.0105,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-PRK,Coreia do Norte,gini,Desigualdade de rendimentos,0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
-PRK,Coreia do Norte,pobreza_monetaria,Pobreza extrema,38.6,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
-PRK,Coreia do Norte,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
+PRK,Coreia do Norte,gini,Desigualdade de renda,0.388,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos
+PRK,Coreia do Norte,pobreza_monetaria,Pobreza extrema,38.6,2025,triangulado,Imputação prudente: percentil 25 de 15 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos
+PRK,Coreia do Norte,neet,Jovens sem estudar nem trabalhar,39.419,2025,triangulado,Imputação prudente: percentil 25 de 17 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos
 PRK,Coreia do Norte,populacao,População (milhões de habitantes),26.571,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
 PRK,Coreia do Norte,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),7.899,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
 PRK,Coreia do Norte,mulheres_parlamento,Mulheres no parlamento (% dos lugares),17.6128,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
@@ -52,4 +52,4 @@ PRK,Coreia do Norte,stress_hidrico,Água doce retirada face à disponível (%),2
 PRK,Coreia do Norte,populacao_urbana,População a viver em cidades (%),64.1898,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
 PRK,Coreia do Norte,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),89.274,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
 PRK,Coreia do Norte,renovaveis,Energia renovável (% do consumo final),14.7,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-PRK,Coreia do Norte,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),38.554,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+PRK,Coreia do Norte,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),38.554,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

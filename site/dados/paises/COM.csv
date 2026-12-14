@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 COM,Comores,crescimento_pib,Crescimento da economia,3.8,2025,medido,FMI WEO (NGDP_RPCH),
-COM,Comores,pib_pc_ppp,Rendimento médio por pessoa,4238.2613,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+COM,Comores,pib_pc_ppp,Renda média por pessoa,4238.2613,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 COM,Comores,fbkf,Investimento,11.8452,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 COM,Comores,producao_industrial,Crescimento da indústria,5.333,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 COM,Comores,emprego_agricultura,Emprego na agricultura,33.5567,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -26,7 +26,7 @@ COM,Comores,desemprego,Desemprego,3.819,2025,medido,Banco Mundial WDI (SL.UEM.TO
 COM,Comores,informalidade,Emprego precário (por conta própria ou familiar),56.8448,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 COM,Comores,neet,Jovens sem estudar nem trabalhar,21.168,2021,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 COM,Comores,informalidade_oit,Emprego informal (sem contrato nem proteção social),56.8448,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-COM,Comores,gini,Desigualdade de rendimentos,0.303,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+COM,Comores,gini,Desigualdade de renda,0.303,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 COM,Comores,pobreza_monetaria,Pobreza extrema,5.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 COM,Comores,mortalidade_infantil,Mortalidade infantil,35.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 COM,Comores,oop_saude,Saúde paga do próprio bolso,56.5667,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -39,8 +39,8 @@ COM,Comores,wgi_ge,Eficácia do governo,10.7843,2025,calculado pelo método,Banc
 COM,Comores,agua,Acesso a água potável,85.0539,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 COM,Comores,saneamento,Acesso a saneamento,57.2231,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 COM,Comores,eletricidade,Acesso a eletricidade,91.7,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-COM,Comores,movel,Telemóveis,109.8556,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-COM,Comores,internet,Utilizadores de internet,32.5175,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+COM,Comores,movel,Celulares,109.8556,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+COM,Comores,internet,Usuários de internet,32.5175,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 COM,Comores,produtividade,Crescimento da produtividade,0.7487,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 COM,Comores,pefa,Qualidade das estatísticas oficiais (Banco Mundial),50.5037,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 COM,Comores,vacinacao,Crianças vacinadas contra o sarampo,70.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -50,7 +50,7 @@ COM,Comores,cozinha_limpa,Casas que cozinham com gás ou eletricidade,11.0,2024,
 COM,Comores,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),24.2574,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 COM,Comores,wgi_pv,Estabilidade política,35.4369,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 COM,Comores,wgi_rq,Qualidade das regras para empresas,11.7647,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-COM,Comores,wgi_cc,Controlo da corrupção,22.8155,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+COM,Comores,wgi_cc,Controle da corrupção,22.8155,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 COM,Comores,estado_direito,Estado de direito,21.8447,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 COM,Comores,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.0049,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 COM,Comores,participacao_feminina,Mulheres no mercado de trabalho,74.5891,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -59,13 +59,13 @@ COM,Comores,divida_curto_prazo,Dívida externa a pagar num ano,0.0,2024,medido,B
 COM,Comores,protecao_social,Pessoas com alguma proteção social,3.1,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 COM,Comores,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.419,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 COM,Comores,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.35,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-COM,Comores,esperanca_vida,Esperança de vida,67.023,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+COM,Comores,esperanca_vida,Expectativa de vida,67.023,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 COM,Comores,refugiados,Refugiados que fugiram do país,0.2648,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 COM,Comores,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),65.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 COM,Comores,anos_escolaridade,Anos de escola esperados para uma criança,14.8356,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 COM,Comores,spar,"Preparação para epidemias (OMS, 0 a 100)",48.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-COM,Comores,cpi,Perceção da corrupção (TI; 100 = muito limpo),21.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-COM,Comores,subnutricao,Pessoas subnutridas,16.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+COM,Comores,cpi,Percepção da corrupção (TI; 100 = muito limpo),21.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+COM,Comores,subnutricao,Pessoas subnutridas,16.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 COM,Comores,dep_cereais,Cereais importados,91.0268,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 COM,Comores,democracia,"Democracia (V-Dem, 0 a 100)",13.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 COM,Comores,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",41.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -77,7 +77,7 @@ COM,Comores,tfr,Filhos por mulher,3.822,2024,projeção,Banco Mundial WDI (SP.DY
 COM,Comores,dependencia_idosos,População com 65 ou mais anos,4.4543,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 COM,Comores,saldo_migratorio,Saldo migratório,-0.2409,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 COM,Comores,populacao,População (milhões de habitantes),0.8828,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-COM,Comores,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1.8149,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+COM,Comores,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),1.8149,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 COM,Comores,despesa_saude,Despesa total em saúde (% do PIB),6.5521,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 COM,Comores,despesa_educacao,Despesa pública em educação (% do PIB),2.3415,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 COM,Comores,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),8.753,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
@@ -90,11 +90,11 @@ COM,Comores,spread_juros,Diferença entre juros de empréstimos e de depósitos 
 COM,Comores,massa_monetaria,Massa monetária (M2) (% do PIB),36.1008,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 COM,Comores,poupanca,Poupança nacional (% do PIB),12.048,2023,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
 COM,Comores,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",1.6284,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-COM,Comores,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),11.2906,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+COM,Comores,ajuda_externa,Ajuda externa recebida (% da renda nacional),11.2906,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 COM,Comores,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),3.1391,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 COM,Comores,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),45.4594,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 COM,Comores,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),18.2,2022,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-COM,Comores,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),24.6,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+COM,Comores,rendimento_top10,Parte da renda dos 10% mais ricos (%),24.6,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 COM,Comores,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",10.1728,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 COM,Comores,stress_hidrico,Água doce retirada face à disponível (%),0.8333,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 COM,Comores,exportacoes,Exportações de bens e serviços (% do PIB),9.2978,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -109,6 +109,6 @@ COM,Comores,capital_humano,"Capital humano: produtividade que uma criança nasci
 COM,Comores,spi,Qualidade das estatísticas oficiais (pontos em 100),50.5037,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 COM,Comores,renovaveis,Energia renovável (% do consumo final),39.3,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 COM,Comores,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",89.775,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-COM,Comores,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),42.333,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+COM,Comores,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),42.333,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 COM,Comores,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),79.7,2023,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 COM,Comores,inflacao_dezembro,Inflação de dezembro a dezembro (%),1.6,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

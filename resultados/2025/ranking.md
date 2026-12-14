@@ -6,7 +6,7 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 
 - Só entram os indicadores automáticos; os restantes contam como Excluídos e baixam o fit share.
 - **Classe** = classe final após a escada de vetos. Conflito armado (UCDP/PRIO) e default soberano (BoC–BoE) vêm da base de eventos (`python -m pipeline eventos`); correções manuais em `dados/eventos.yaml`.
-- O default usa o estado de 2024 (última edição BoC–BoE); com veto existencial e Estado por declarar mostram-se as duas saídas (funcional / não funcional).
+- O default usa o estado de 2024 (última edição BoC–BoE); com veto existencial e Estado por declarar são mostradas as duas saídas (funcional / não funcional).
 - Perfis, acesso a mercado e dívida em moeda estrangeira são atribuídos automaticamente e devem ser revistos.
 
 | # | País | Score | Classe | Fit share | Vetos | Alertas |
@@ -101,7 +101,7 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 | 88 | [Bahamas, The](paises/BHS.md) | 64,3 | Moderado | 66% |  | Dívida pública/PIB acima do limiar e crescente |
 | 89 | [Romania](paises/ROU.md) | 64,3 | Moderado | 82% |  |  |
 | 90 | [Guyana](paises/GUY.md) | 64,2 | Intermédio | 77% | Reservas < 2 meses de importações |  |
-| 91 | [China](paises/CHN.md) | 64,0 | Intermédio | 83% | Dívida pública/PIB acima do limiar e crescente | Crédito a subir depressa: > 20 p.p. do PIB em 5 anos |
+| 91 | [China](paises/CHN.md) | 64,0 | Intermédio | 83% | Dívida pública/PIB acima do limiar e crescente | Crédito subindo rápido: > 20 p.p. do PIB em 5 anos |
 | 92 | [St. Kitts and Nevis](paises/KNA.md) | 64,0 | Moderado | 57% |  |  |
 | 93 | [Kazakhstan](paises/KAZ.md) | 63,8 | Intermédio | 84% | Serviço da dívida/exportações > 40% |  |
 | 94 | [Morocco](paises/MAR.md) | 63,6 | Moderado | 83% |  | Dívida pública/PIB acima do limiar e crescente |
@@ -118,7 +118,7 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 | 105 | [North Macedonia](paises/MKD.md) | 62,2 | Moderado | 85% |  | Dívida pública/PIB acima do limiar e crescente |
 | 106 | [Guatemala](paises/GTM.md) | 61,9 | Moderado | 84% |  |  |
 | 107 | [Jamaica](paises/JAM.md) | 61,7 | Intermédio | 80% | Serviço da dívida/exportações > 40% | Dívida pública/PIB acima do limiar e crescente |
-| 108 | [Timor-Leste](paises/TLS.md) | 61,7 | Moderado | 78% |  | Risco bancário: crédito > 10 p.p. do PIB acima da tendência; Crédito a subir depressa: > 20 p.p. do PIB em 5 anos |
+| 108 | [Timor-Leste](paises/TLS.md) | 61,7 | Moderado | 78% |  | Risco bancário: crédito > 10 p.p. do PIB acima da tendência; Crédito subindo rápido: > 20 p.p. do PIB em 5 anos |
 | 109 | [Ghana](paises/GHA.md) | 61,2 | Moderado | 83% |  |  |
 | 110 | [Cambodia](paises/KHM.md) | 61,1 | Moderado | 81% |  | Conflito armado ativo |
 | 111 | [St. Vincent and the Grenadines](paises/VCT.md) | 61,1 | Intermédio | 71% | Dívida pública/PIB acima do limiar e crescente |  |
@@ -190,7 +190,7 @@ Gerado pelo pipeline com os dados das APIs do Banco Mundial e do FMI. **Resultad
 | 177 | [Central African Republic](paises/CAF.md) | 40,3 | Intermédio | 74% |  | Conflito armado ativo |
 | 178 | [Guinea](paises/GIN.md) | 39,4 | Frágil | 73% | Reservas < 2 meses de importações |  |
 | 179 | [Malawi](paises/MWI.md) | 39,4 | Crítico | 75% | Default / debt distress; Dívida pública/PIB acima do limiar e crescente; Inflação > 25% ou deflação persistente com recessão |  |
-| 180 | [Burundi](paises/BDI.md) | 38,8 | Crítico | 79% | Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão; EMP > 2 dp | Crédito a subir depressa: > 20 p.p. do PIB em 5 anos |
+| 180 | [Burundi](paises/BDI.md) | 38,8 | Crítico | 79% | Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão; EMP > 2 dp | Crédito subindo rápido: > 20 p.p. do PIB em 5 anos |
 | 181 | [Zimbabwe](paises/ZWE.md) | 36,9 | Crítico | 77% | Default / debt distress; Reservas < 2 meses de importações; Inflação > 25% ou deflação persistente com recessão |  |
 | 182 | [Angola](paises/AGO.md) | 35,4 | Frágil | 83% |  | Dívida pública/PIB acima do limiar e crescente; Conflito armado ativo |
 | 183 | [Congo, Rep.](paises/COG.md) | 34,4 | Frágil | 76% | Default / debt distress | Dívida pública/PIB acima do limiar e crescente |

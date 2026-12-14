@@ -1,8 +1,8 @@
 """Pacote de reprodução para revisão externa e verificação dos resultados publicados.
 
-`pacote` junta num .zip tudo o que é preciso para refazer um ano: os dados brutos tal como foram descarregados
+`pacote` junta num .zip tudo o que é preciso para refazer um ano: os dados brutos tal como foram baixados
 (cache/), o código, a configuração, as correções manuais, a base de eventos e os resultados publicados, com um
-manifesto SHA-256 de cada ficheiro. Quem o recebe corre `python -m pipeline verificar --ano ANO --cache cache
+manifesto SHA-256 de cada arquivo. Quem o recebe corre `python -m pipeline verificar --ano ANO --cache cache
 --hoje ANO_DOS_DADOS` e confirma que obtém as mesmas notas, sem depender de as fontes terem mudado entretanto.
 """
 from __future__ import annotations
@@ -47,9 +47,9 @@ def leia_me(ano: int, versao: str, hoje: int, commit: str) -> str:
 
 Criado em {dt.date.today().isoformat()}{f" a partir do commit {commit}" if commit else ""}.
 
-Este pacote contém os dados brutos exatamente como foram descarregados (pasta `cache/`), o código, a configuração
+Este pacote contém os dados brutos exatamente como foram baixados (pasta `cache/`), o código, a configuração
 do método (`config/v{versao}.yaml`), as correções manuais (`dados/correcoes.yaml`), a base de eventos e os
-resultados publicados (`resultados/`). `MANIFESTO.sha256` tem a impressão digital de cada ficheiro.
+resultados publicados (`resultados/`). `MANIFESTO.sha256` tem a impressão digital de cada arquivo.
 
 ## Refazer o cálculo
 
@@ -62,8 +62,8 @@ python -m pipeline verificar --ano {ano} --cache cache --hoje {hoje}
 ```
 
 O último comando recalcula a nota e a classe de todos os países com os dados da pasta `cache/` e compara com
-`resultados/{ano}/resumo.csv`. Termina com «Reprodução exata» se tudo coincidir (diferença de nota abaixo de
-{str(TOLERANCIA).replace(".", ",")} pontos). `--hoje {hoje}` fixa o ano em que os dados foram descarregados, que
+`resultados/{ano}/resumo.csv`. Termina com “Reprodução exata” se tudo coincidir (diferença de nota abaixo de
+{str(TOLERANCIA).replace(".", ",")} pontos). `--hoje {hoje}` fixa o ano em que os dados foram baixados, que
 decide que valores do FMI contam como projeção.
 
 Para refazer também o teste histórico (cerca de 5 minutos):
@@ -82,16 +82,16 @@ e comparar `resultados/backtest/v{versao}/backtest.md` com a versão do pacote.
 | Cálculo da nota | `motor/motor.py` |
 | Fonte de cada indicador | `pipeline/fontes.yaml` |
 | Transformação dos dados brutos | `pipeline/montar.py` |
-| Datas de incumprimento, crises e conflitos | `pipeline/eventos.py`, `dados/eventos_auto.yaml`, `resultados/crises.csv` |
+| Datas de calote, crises e conflitos | `pipeline/eventos.py`, `dados/eventos_auto.yaml`, `resultados/crises.csv` |
 | Teste histórico | `pipeline/backtest.py`; conclusões em `docs/backtest_conclusoes.md` |
 | Teste dos pesos | `pipeline/sensibilidade.py` |
 | Mudanças de cada versão | `docs/alteracoes_v*.md` |
 
 ## O que vale a pena rever
 
-- Se os pesos e os limiares de `config/v{versao}.yaml` são defensáveis (ver `docs/` e a página «E se os pesos fossem
-  outros?» do site).
-- Se as regras de `pipeline/eventos.py` datam bem os incumprimentos e as crises (o backtest depende delas).
+- Se os pesos e os limiares de `config/v{versao}.yaml` são defensáveis (ver `docs/` e a página “E se os pesos fossem
+  outros?” do site).
+- Se as regras de `pipeline/eventos.py` datam bem os calotes e as crises (o backtest depende delas).
 - Se os substitutos de `pipeline/fontes.yaml` (`tipo: substituicao`) medem o que dizem medir.
 - Se o backtest tem fugas de informação: cada ano usa só dados publicados até esse ano?
 """

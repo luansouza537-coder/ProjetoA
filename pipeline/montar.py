@@ -1,4 +1,4 @@
-"""Montagem dos ficheiros de entrada do motor, por país e ano de referência."""
+"""Montagem dos arquivos de entrada do motor, por país e ano de referência."""
 from __future__ import annotations
 
 import datetime as dt
@@ -64,7 +64,7 @@ def tendencia_hp(y: list[float], lam: float) -> list[float]:
 
 
 def emendar_credito(atual: dict, historico: dict, max_buraco: int = 2) -> dict:
-    """Completa a série atual com a histórica (escalada pelo rácio no 1.º ano comum) nos anos em falta,
+    """Completa a série atual com a histórica (escalada pelo rácio no 1.º ano comum) nos anos faltando,
     e interpola buracos de até `max_buraco` anos. Nos países do euro a série do WDI só começa em 2001."""
     c = dict(atual)
     comuns = sorted(set(atual) & set(historico))
@@ -125,7 +125,7 @@ def _emp(s):
 
 
 def _dep_cereais(s):
-    """Rácio de dependência de importação de cereais (FAO): importações / (produção + importações − exportações).
+    """Razão de dependência de importação de cereais (FAO): importações / (produção + importações − exportações).
 
     Exportadores líquidos (exportações > importações): importações / (produção + importações). Nos grandes
     exportadores as exportações de um ano civil incluem stocks da colheita anterior e o consumo aparente fica
@@ -202,9 +202,9 @@ def aplicar_correcoes(finais: dict, correcoes: list[dict]) -> dict:
     - anular: apaga os valores do intervalo de anos (erro da fonte); o país usa o último valor anterior,
       se ainda estiver dentro da janela de idade, ou fica sem o indicador.
     - valor: substitui o valor (com a fonte da correção).
-    - aviso: mantém o valor e mostra o aviso no site (dado oficial duvidoso, sem alternativa fiável).
+    - aviso: mantém o valor e mostra o aviso no site (dado oficial duvidoso, sem alternativa confiável).
     Guarda as correções em finais[CHAVE_CORRECOES] para o site as mostrar."""
-    registo = finais.setdefault(CHAVE_CORRECOES, {})
+    registro = finais.setdefault(CHAVE_CORRECOES, {})
     for c in correcoes or []:
         acao = c.get("acao")
         if acao not in ACOES:
@@ -224,7 +224,7 @@ def aplicar_correcoes(finais: dict, correcoes: list[dict]) -> dict:
                 texto = f"Valor corrigido manualmente: {c['motivo']}" + (f" (fonte: {c['fonte']})" if c.get("fonte") else "")
             else:
                 texto = f"Aviso: {c['motivo']}"
-            registo.setdefault((pais, ind), []).append(
+            registro.setdefault((pais, ind), []).append(
                 {"acao": acao, "de": de, "ate": ate, "motivo": c["motivo"], "texto": texto})
     return finais
 
@@ -244,7 +244,7 @@ def calcular_finais(fontes: dict, brutos: dict, isos: set[str], correcoes: list[
 
 CHAVE_OUTROS = "__outros__"
 CHAVE_ALTERNATIVAS = "__alternativas__"     # v7.6: fonte de recurso de um indicador (`alternativa` em fontes.yaml)
-IDADE_MAX_OUTROS = 6        # «outros dados» mais antigos do que isto não se mostram
+IDADE_MAX_OUTROS = 6        # “outros dados” mais antigos do que isto não se mostram
 
 
 def outros_dados(iso: str, ano_ref: int, finais: dict, fontes: dict) -> dict:
@@ -265,8 +265,8 @@ CHAVE_QUOTA_FX = "__quota_divida_externa__"
 
 def quota_divida_externa(fontes: dict, brutos: dict, divida_publica: dict) -> dict:
     """{ISO3: {ano: %}} da dívida pública que é externa (IDS ÷ PIB em USD ÷ dívida pública/PIB do FMI).
-    Aproximação da dívida em moeda estrangeira: nos países de rendimento baixo e médio quase toda a dívida
-    externa do Estado é em moeda estrangeira. Vazio se as séries auxiliares não estiverem na cache."""
+    Aproximação da dívida em moeda estrangeira: nos países de renda baixa e média quase toda a dívida
+    externa do Estado é em moeda estrangeira. Vazio se as séries auxiliares não estiverem no cache."""
     aux = fontes.get("auxiliares") or {}
     if "divida_externa_publica_usd" not in aux or chave(aux["divida_externa_publica_usd"]) not in brutos:
         return {}
@@ -410,10 +410,10 @@ def _folhas_cfg(cfg: dict) -> dict:
 
 
 def imputar(metas: list[dict], entradas: list[dict], cfg: dict) -> None:
-    """Preenche indicadores em falta com um valor prudente dos países parecidos (config `imputacao`).
+    """Preenche indicadores faltando com um valor prudente dos países parecidos (config `imputacao`).
 
-    Dadores: países com dado dentro da janela, da mesma região e grupo de rendimento (pelo menos
-    `minimo_dadores`); se não houver que cheguem, do mesmo grupo de rendimento em todo o mundo.
+    Dadores: países com dado dentro da janela, da mesma região e grupo de renda (pelo menos
+    `minimo_dadores`); se não houver que cheguem, do mesmo grupo de renda em todo o mundo.
     Valor: o do dador no percentil `percentil` do *score* (25 = pior quartil) — quem não publica
     não fica com uma nota média de graça. Entra como Triangulado (perde metade do peso no fit share)."""
     imp = cfg.get("imputacao") or {}
@@ -445,9 +445,9 @@ def imputar(metas: list[dict], entradas: list[dict], cfg: dict) -> None:
             if fresco(ent["dados"].get(ind), ent):
                 continue
             grupo = [d for d in dadores if d[0] == m["regiao"] and d[1] == ent["grupo_rendimento"]]
-            onde = "mesma região e rendimento"
+            onde = "mesma região e renda"
             if len(grupo) < minimo:
-                grupo, onde = [d for d in dadores if d[1] == ent["grupo_rendimento"]], "mesmo grupo de rendimento"
+                grupo, onde = [d for d in dadores if d[1] == ent["grupo_rendimento"]], "mesmo grupo de renda"
             if len(grupo) < minimo:
                 continue
             grupo.sort(key=lambda d: d[2])

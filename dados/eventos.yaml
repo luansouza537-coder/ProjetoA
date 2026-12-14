@@ -1,6 +1,6 @@
 # Eventos de veto e dados de julgamento, declarados pelo analista, por país (ISO3) e ano de referência.
 # O pipeline junta-os aos dados automáticos. Sem conflito e default declarados, a classificação final
-# fica «Indeterminada — eventos de veto por declarar» (regra da v6.7).
+# fica “Indeterminada — eventos de veto por declarar” (regra da v6.7).
 #
 # Exemplo:
 # BRA:
@@ -12,15 +12,15 @@
 #     racionamento_divisas: false
 #     teste_funcionalidade: {}    # só com conflito ativo
 
-# Eritreia: a base BoC–BoE regista atrasados a bancos estrangeiros desde os anos 2000, mas o Banco Mundial só
+# Eritreia: a base BoC–BoE registra atrasados a bancos estrangeiros desde os anos 2000, mas o Banco Mundial só
 # publica o PIB até 2011 (fora dos 5 anos que o pipeline aceita para o rácio). Com o PIB de 2011, o
-# incumprimento a privados é de 18% do PIB (2024) — declara-se o default à mão.
+# calote a privados é de 18% do PIB (2024) — declara-se o default à mão.
 ERI:
   2024: {default: default, nota_default: "declarado: atrasados a credores privados de ~18% do PIB (BoC–BoE 2025; PIB de 2011)"}
   2025: {default: default, nota_default: "declarado: atrasados a credores privados de ~18% do PIB (BoC–BoE 2025; PIB de 2011)"}
 
 # Revisão de dados de dezembro de 2026: defaults que a base BoC–BoE (estado de 2024) ainda dava como ativos,
-# mas que já foram resolvidos (reestruturação concluída e saída do «default seletivo» nas agências de rating).
+# mas que já foram resolvidos (reestruturação concluída e saída do “default seletivo” nas agências de rating).
 GHA:
   2025: {default: nenhum, nota_default: "revisto: troca de eurobonds em out. 2024 e acordo com credores oficiais em jan. 2025; S&P retirou o default em 2025"}
 ZMB:
@@ -30,19 +30,19 @@ LKA:
 SUR:
   2024: {default: nenhum, nota_default: "revisto: troca das obrigações em dólares concluída em dez. 2023; S&P retirou o default em dez. 2023"}
   2025: {default: nenhum, nota_default: "revisto: troca das obrigações em dólares concluída em dez. 2023; S&P retirou o default em dez. 2023"}
-# Confirmados como ainda em incumprimento em 2025 (o estado de 2024 mantém-se):
+# Confirmados como ainda em default em 2025 (o estado de 2024 mantém-se):
 UKR:
   2025: {default: default, nota_default: "confirmado: pagamento dos GDP warrants suspenso em jun. 2025 (reestruturados só em dez. 2025)"}
 ETH:
-  2025: {default: default, nota_default: "confirmado: eurobond em incumprimento desde dez. 2023, ainda por reestruturar"}
+  2025: {default: default, nota_default: "confirmado: eurobond em default desde dez. 2023, ainda por reestruturar"}
 LBN:
-  2025: {default: default, nota_default: "confirmado: eurobonds em incumprimento desde 2020"}
+  2025: {default: default, nota_default: "confirmado: eurobonds em default desde 2020"}
 VEN:
-  2025: {default: default, nota_default: "confirmado: obrigações em incumprimento desde 2017"}
+  2025: {default: default, nota_default: "confirmado: obrigações em default desde 2017"}
 BLR:
-  2025: {default: default, nota_default: "confirmado: incumprimento das obrigações externas desde 2022 (sanções)"}
+  2025: {default: default, nota_default: "confirmado: calote das obrigações externas desde 2022 (sanções)"}
 RUS:
-  2025: {default: default, nota_default: "confirmado: incumprimento declarado em 2022 (sanções); pagamentos bloqueados"}
+  2025: {default: default, nota_default: "confirmado: calote declarado em 2022 (sanções); pagamentos bloqueados"}
 SDN:
   2025: {default: default, nota_default: "confirmado: atrasados antigos a credores privados; guerra civil"}
 ZWE:
@@ -51,14 +51,14 @@ CUB:
   2025: {default: default, nota_default: "confirmado: atrasados a credores privados (London Club) e oficiais"}
 MWI:
   2025: {default: default, nota_default: "confirmado: reestruturação com credores comerciais ainda por concluir"}
-# Por confirmar (aparecem no site como «estado de 2024, ainda não confirmado»): COG, DMA, MOZ, SLE.
+# Por confirmar (aparecem no site como “estado de 2024, ainda não confirmado”): COG, DMA, MOZ, SLE.
 
 # Teste de funcionalidade do Estado (5.2) para países em guerra cuja classe dependia dele (revisão de dez. 2026).
 ISR:
   2025:
     teste_funcionalidade:
       financiamento_externo: cumprido     # rating A (S&P, Moody's, Fitch) e emissões regulares
-      reservas_3_meses: cumprido          # reservas de mais de 200 mil milhões de dólares (Banco de Israel)
+      reservas_3_meses: cumprido          # reservas de mais de 200 bilhões de dólares (Banco de Israel)
       banco_central_independente: cumprido
       instituicoes_eleitorais: cumprido   # eleições regulares; V-Dem e Freedom House
       servicos_publicos: cumprido         # serviços públicos em todo o território do Estado

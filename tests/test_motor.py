@@ -384,7 +384,7 @@ def test_v70_sem_bloco_macro_nao_ha_nota():
     cub = RAIZ / "dados" / "auto" / "2025" / "CUB.yaml"
     if cub.exists():
         r = analisar(yaml.safe_load(cub.read_text(encoding="utf-8")), v70)
-        assert "sem dados económicos centrais" in r["motivo_condicional"]
+        assert "sem dados econômicos centrais" in r["motivo_condicional"]
 
 
 def test_v71_novos_indicadores_e_pesos():
@@ -408,7 +408,7 @@ def test_v72_servico_da_divida_com_nota_minima_em_default():
     p["eventos"]["default"] = "default"
     r = analisar(p, v72)
     f = _folha(r, "servico_divida")
-    assert f.score == 0 and "incumprimento" in f.motivo
+    assert f.score == 0 and "default" in f.motivo
     assert f.score_5a in (None, 0)                     # a nota mínima não conta como deterioração na trajetória
 
 

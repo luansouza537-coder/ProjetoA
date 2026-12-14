@@ -1,118 +1,118 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-MDG,Madagáscar,crescimento_pib,Crescimento da economia,3.1,2025,medido,FMI WEO (NGDP_RPCH),
-MDG,Madagáscar,pib_pc_ppp,Rendimento médio por pessoa,1952.4843,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-MDG,Madagáscar,fbkf,Investimento,21.0363,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-MDG,Madagáscar,producao_industrial,Crescimento da indústria,4.4953,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-MDG,Madagáscar,emprego_agricultura,Emprego na agricultura,69.2089,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-MDG,Madagáscar,va_manufatura,Peso da indústria transformadora,13.1203,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-MDG,Madagáscar,inflacao_ipc,Inflação,8.0,2025,medido,FMI WEO (PCPIPCH),
-MDG,Madagáscar,juros_reais,"Juros, descontada a inflação",47.6325,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
-MDG,Madagáscar,credito_privado,Crédito a famílias e empresas,16.4779,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-MDG,Madagáscar,npl,Crédito malparado,7.6271,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-MDG,Madagáscar,credit_gap,Crédito acima do ritmo habitual,-0.5601,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-MDG,Madagáscar,capital_bancario,capital_bancario,7.4642,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
-MDG,Madagáscar,saldo_fiscal,Saldo do orçamento antes de juros,-1.4135,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-MDG,Madagáscar,receita,Receita do Estado,11.4347,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-MDG,Madagáscar,juros_receita,Juros da dívida pública,5.9635,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-MDG,Madagáscar,divida_publica,Dívida pública,47.7,2025,medido,FMI WEO (GGXWDG_NGDP),
-MDG,Madagáscar,balanca_comercial,Exportações menos importações,-11.5749,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-MDG,Madagáscar,conta_corrente,Saldo com o exterior,-6.0,2025,medido,FMI WEO (BCA_NGDPD),
-MDG,Madagáscar,reservas_meses,Reservas em moeda estrangeira,5.5463,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-MDG,Madagáscar,divida_externa,Dívida externa,40.5002,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
-MDG,Madagáscar,servico_divida,Pagamento da dívida externa,9.0351,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
-MDG,Madagáscar,ied_liquido,Investimento estrangeiro líquido,3.8295,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-MDG,Madagáscar,remessas,Dinheiro enviado por emigrantes,3.1415,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-MDG,Madagáscar,dep_energia,Energia importada,13.7002,2017,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
-MDG,Madagáscar,desemprego,Desemprego,3.041,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-MDG,Madagáscar,informalidade,Emprego precário (por conta própria ou familiar),84.4152,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-MDG,Madagáscar,neet,Jovens sem estudar nem trabalhar,24.327,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
-MDG,Madagáscar,informalidade_oit,Emprego informal (sem contrato nem proteção social),84.4152,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-MDG,Madagáscar,gini,Desigualdade de rendimentos,0.368,2021,medido,Banco Mundial WDI (SI.POV.GINI),
-MDG,Madagáscar,pobreza_monetaria,Pobreza extrema,69.2,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
-MDG,Madagáscar,mortalidade_infantil,Mortalidade infantil,43.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-MDG,Madagáscar,oop_saude,Saúde paga do próprio bolso,27.4221,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-MDG,Madagáscar,matricula_superior,Acesso ao ensino superior,6.1467,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
-MDG,Madagáscar,lays,Anos de escola com aprendizagem efetiva,4.7134,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-MDG,Madagáscar,suicidio,Taxa de suicídio,6.09,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-MDG,Madagáscar,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",68.4189,2021,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
-MDG,Madagáscar,casamento_infantil,Casamento antes dos 18 anos,38.8,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
-MDG,Madagáscar,wgi_ge,Eficácia do governo,15.1961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-MDG,Madagáscar,agua,Acesso a água potável,55.339,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-MDG,Madagáscar,saneamento,Acesso a saneamento,15.3671,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-MDG,Madagáscar,eletricidade,Acesso a eletricidade,42.5,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-MDG,Madagáscar,movel,Telemóveis,75.4563,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-MDG,Madagáscar,internet,Utilizadores de internet,18.6779,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-MDG,Madagáscar,produtividade,Crescimento da produtividade,0.0015,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-MDG,Madagáscar,pefa,Qualidade das estatísticas oficiais (Banco Mundial),57.4971,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-MDG,Madagáscar,vacinacao,Crianças vacinadas contra o sarampo,46.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-MDG,Madagáscar,medicos,Médicos,0.172,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-MDG,Madagáscar,conclusao_primario,Crianças que acabam o ensino primário,60.7107,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-MDG,Madagáscar,cozinha_limpa,Casas que cozinham com gás ou eletricidade,2.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-MDG,Madagáscar,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),35.1485,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-MDG,Madagáscar,wgi_pv,Estabilidade política,25.2427,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-MDG,Madagáscar,wgi_rq,Qualidade das regras para empresas,18.6275,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-MDG,Madagáscar,wgi_cc,Controlo da corrupção,17.4757,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-MDG,Madagáscar,estado_direito,Estado de direito,22.8155,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-MDG,Madagáscar,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,2.5501,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-MDG,Madagáscar,participacao_feminina,Mulheres no mercado de trabalho,94.1188,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-MDG,Madagáscar,emp,Pressão sobre a moeda,-0.069,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
-MDG,Madagáscar,divida_curto_prazo,Dívida externa a pagar num ano,3.649,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-MDG,Madagáscar,protecao_social,Pessoas com alguma proteção social,15.4,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-MDG,Madagáscar,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.33,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-MDG,Madagáscar,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.06,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-MDG,Madagáscar,esperanca_vida,Esperança de vida,63.835,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-MDG,Madagáscar,refugiados,Refugiados que fugiram do país,0.0019,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-MDG,Madagáscar,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),81.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-MDG,Madagáscar,anos_escolaridade,Anos de escola esperados para uma criança,8.4954,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-MDG,Madagáscar,spar,"Preparação para epidemias (OMS, 0 a 100)",58.3846,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-MDG,Madagáscar,cpi,Perceção da corrupção (TI; 100 = muito limpo),26.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-MDG,Madagáscar,subnutricao,Pessoas subnutridas,41.8,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-MDG,Madagáscar,dep_cereais,Cereais importados,12.7449,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-MDG,Madagáscar,democracia,"Democracia (V-Dem, 0 a 100)",18.7,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
-MDG,Madagáscar,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",50.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-MDG,Madagáscar,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",63.5,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
-MDG,Madagáscar,rsf,Liberdade de imprensa (RSF; 0 = mais livre),28.24,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-MDG,Madagáscar,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",70.4,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
-MDG,Madagáscar,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
-MDG,Madagáscar,tfr,Filhos por mulher,3.912,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-MDG,Madagáscar,dependencia_idosos,População com 65 ou mais anos,3.4729,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-MDG,Madagáscar,saldo_migratorio,Saldo migratório,-0.0068,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-MDG,Madagáscar,populacao,População (milhões de habitantes),32.7407,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-MDG,Madagáscar,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),19.6204,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-MDG,Madagáscar,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),10.9447,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
-MDG,Madagáscar,despesa_saude,Despesa total em saúde (% do PIB),3.4282,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-MDG,Madagáscar,despesa_educacao,Despesa pública em educação (% do PIB),3.0477,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-MDG,Madagáscar,despesa_militar,Despesa militar (% do PIB),0.6189,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-MDG,Madagáscar,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),5.247,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-MDG,Madagáscar,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.1245,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-MDG,Madagáscar,mulheres_parlamento,Mulheres no parlamento (% dos lugares),14.1104,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-MDG,Madagáscar,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.1465,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-MDG,Madagáscar,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),16.4397,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
-MDG,Madagáscar,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),21.7125,2024,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
-MDG,Madagáscar,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),47.9233,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
-MDG,Madagáscar,massa_monetaria,Massa monetária (M2) (% do PIB),27.2856,2024,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
-MDG,Madagáscar,poupanca,Poupança nacional (% do PIB),16.5059,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-MDG,Madagáscar,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",5.5312,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-MDG,Madagáscar,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),7.9947,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
-MDG,Madagáscar,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.9588,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-MDG,Madagáscar,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),24.4501,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-MDG,Madagáscar,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),95.242,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-MDG,Madagáscar,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),39.8,2021,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-MDG,Madagáscar,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),29.6,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
-MDG,Madagáscar,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",12.3866,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-MDG,Madagáscar,stress_hidrico,Água doce retirada face à disponível (%),11.2615,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
-MDG,Madagáscar,exportacoes,Exportações de bens e serviços (% do PIB),21.3333,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-MDG,Madagáscar,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.5309,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-MDG,Madagáscar,populacao_urbana,População a viver em cidades (%),32.9017,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-MDG,Madagáscar,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),86.886,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-MDG,Madagáscar,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),0.43,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
-MDG,Madagáscar,salario_minimo,Salário mínimo nacional (dólares PPP por mês),210.266,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-MDG,Madagáscar,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),3745.18,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-MDG,Madagáscar,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",350.7733,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-MDG,Madagáscar,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.392,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-MDG,Madagáscar,spi,Qualidade das estatísticas oficiais (pontos em 100),57.4971,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-MDG,Madagáscar,renovaveis,Energia renovável (% do consumo final),83.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-MDG,Madagáscar,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",64.9105,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-MDG,Madagáscar,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),37.835,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
-MDG,Madagáscar,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),61.1,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
-MDG,Madagáscar,inflacao_dezembro,Inflação de dezembro a dezembro (%),7.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+MDG,Madagascar,crescimento_pib,Crescimento da economia,3.1,2025,medido,FMI WEO (NGDP_RPCH),
+MDG,Madagascar,pib_pc_ppp,Renda média por pessoa,1952.4843,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+MDG,Madagascar,fbkf,Investimento,21.0363,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+MDG,Madagascar,producao_industrial,Crescimento da indústria,4.4953,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+MDG,Madagascar,emprego_agricultura,Emprego na agricultura,69.2089,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+MDG,Madagascar,va_manufatura,Peso da indústria transformadora,13.1203,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+MDG,Madagascar,inflacao_ipc,Inflação,8.0,2025,medido,FMI WEO (PCPIPCH),
+MDG,Madagascar,juros_reais,"Juros, descontada a inflação",47.6325,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+MDG,Madagascar,credito_privado,Crédito a famílias e empresas,16.4779,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+MDG,Madagascar,npl,Crédito malparado,7.6271,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+MDG,Madagascar,credit_gap,Crédito acima do ritmo habitual,-0.5601,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+MDG,Madagascar,capital_bancario,capital_bancario,7.4642,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+MDG,Madagascar,saldo_fiscal,Saldo do orçamento antes de juros,-1.4135,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+MDG,Madagascar,receita,Receita do Estado,11.4347,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+MDG,Madagascar,juros_receita,Juros da dívida pública,5.9635,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+MDG,Madagascar,divida_publica,Dívida pública,47.7,2025,medido,FMI WEO (GGXWDG_NGDP),
+MDG,Madagascar,balanca_comercial,Exportações menos importações,-11.5749,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+MDG,Madagascar,conta_corrente,Saldo com o exterior,-6.0,2025,medido,FMI WEO (BCA_NGDPD),
+MDG,Madagascar,reservas_meses,Reservas em moeda estrangeira,5.5463,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+MDG,Madagascar,divida_externa,Dívida externa,40.5002,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+MDG,Madagascar,servico_divida,Pagamento da dívida externa,9.0351,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+MDG,Madagascar,ied_liquido,Investimento estrangeiro líquido,3.8295,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+MDG,Madagascar,remessas,Dinheiro enviado por emigrantes,3.1415,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+MDG,Madagascar,dep_energia,Energia importada,13.7002,2017,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+MDG,Madagascar,desemprego,Desemprego,3.041,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+MDG,Madagascar,informalidade,Emprego precário (por conta própria ou familiar),84.4152,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+MDG,Madagascar,neet,Jovens sem estudar nem trabalhar,24.327,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+MDG,Madagascar,informalidade_oit,Emprego informal (sem contrato nem proteção social),84.4152,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
+MDG,Madagascar,gini,Desigualdade de renda,0.368,2021,medido,Banco Mundial WDI (SI.POV.GINI),
+MDG,Madagascar,pobreza_monetaria,Pobreza extrema,69.2,2021,medido,Banco Mundial WDI (SI.POV.DDAY),
+MDG,Madagascar,mortalidade_infantil,Mortalidade infantil,43.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+MDG,Madagascar,oop_saude,Saúde paga do próprio bolso,27.4221,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+MDG,Madagascar,matricula_superior,Acesso ao ensino superior,6.1467,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+MDG,Madagascar,lays,Anos de escola com aprendizagem efetiva,4.7134,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+MDG,Madagascar,suicidio,Taxa de suicídio,6.09,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+MDG,Madagascar,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",68.4189,2021,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
+MDG,Madagascar,casamento_infantil,Casamento antes dos 18 anos,38.8,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+MDG,Madagascar,wgi_ge,Eficácia do governo,15.1961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+MDG,Madagascar,agua,Acesso a água potável,55.339,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+MDG,Madagascar,saneamento,Acesso a saneamento,15.3671,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+MDG,Madagascar,eletricidade,Acesso a eletricidade,42.5,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+MDG,Madagascar,movel,Celulares,75.4563,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+MDG,Madagascar,internet,Usuários de internet,18.6779,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+MDG,Madagascar,produtividade,Crescimento da produtividade,0.0015,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+MDG,Madagascar,pefa,Qualidade das estatísticas oficiais (Banco Mundial),57.4971,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+MDG,Madagascar,vacinacao,Crianças vacinadas contra o sarampo,46.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+MDG,Madagascar,medicos,Médicos,0.172,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+MDG,Madagascar,conclusao_primario,Crianças que acabam o ensino primário,60.7107,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+MDG,Madagascar,cozinha_limpa,Casas que cozinham com gás ou eletricidade,2.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+MDG,Madagascar,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),35.1485,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+MDG,Madagascar,wgi_pv,Estabilidade política,25.2427,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+MDG,Madagascar,wgi_rq,Qualidade das regras para empresas,18.6275,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+MDG,Madagascar,wgi_cc,Controle da corrupção,17.4757,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+MDG,Madagascar,estado_direito,Estado de direito,22.8155,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+MDG,Madagascar,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,2.5501,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+MDG,Madagascar,participacao_feminina,Mulheres no mercado de trabalho,94.1188,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+MDG,Madagascar,emp,Pressão sobre a moeda,-0.069,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+MDG,Madagascar,divida_curto_prazo,Dívida externa a pagar num ano,3.649,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+MDG,Madagascar,protecao_social,Pessoas com alguma proteção social,15.4,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+MDG,Madagascar,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.33,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+MDG,Madagascar,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),2.06,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+MDG,Madagascar,esperanca_vida,Expectativa de vida,63.835,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+MDG,Madagascar,refugiados,Refugiados que fugiram do país,0.0019,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+MDG,Madagascar,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),81.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+MDG,Madagascar,anos_escolaridade,Anos de escola esperados para uma criança,8.4954,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+MDG,Madagascar,spar,"Preparação para epidemias (OMS, 0 a 100)",58.3846,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+MDG,Madagascar,cpi,Percepção da corrupção (TI; 100 = muito limpo),26.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+MDG,Madagascar,subnutricao,Pessoas subnutridas,41.8,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+MDG,Madagascar,dep_cereais,Cereais importados,12.7449,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+MDG,Madagascar,democracia,"Democracia (V-Dem, 0 a 100)",18.7,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+MDG,Madagascar,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",50.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+MDG,Madagascar,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",63.5,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+MDG,Madagascar,rsf,Liberdade de imprensa (RSF; 0 = mais livre),28.24,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+MDG,Madagascar,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",70.4,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+MDG,Madagascar,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+MDG,Madagascar,tfr,Filhos por mulher,3.912,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+MDG,Madagascar,dependencia_idosos,População com 65 ou mais anos,3.4729,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+MDG,Madagascar,saldo_migratorio,Saldo migratório,-0.0068,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+MDG,Madagascar,populacao,População (milhões de habitantes),32.7407,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+MDG,Madagascar,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),19.6204,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+MDG,Madagascar,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),10.9447,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+MDG,Madagascar,despesa_saude,Despesa total em saúde (% do PIB),3.4282,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+MDG,Madagascar,despesa_educacao,Despesa pública em educação (% do PIB),3.0477,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+MDG,Madagascar,despesa_militar,Despesa militar (% do PIB),0.6189,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+MDG,Madagascar,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),5.247,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+MDG,Madagascar,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),0.1245,2023,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+MDG,Madagascar,mulheres_parlamento,Mulheres no parlamento (% dos lugares),14.1104,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+MDG,Madagascar,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.1465,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+MDG,Madagascar,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),16.4397,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+MDG,Madagascar,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),21.7125,2024,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+MDG,Madagascar,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),47.9233,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+MDG,Madagascar,massa_monetaria,Massa monetária (M2) (% do PIB),27.2856,2024,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+MDG,Madagascar,poupanca,Poupança nacional (% do PIB),16.5059,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+MDG,Madagascar,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",5.5312,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+MDG,Madagascar,ajuda_externa,Ajuda externa recebida (% da renda nacional),7.9947,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+MDG,Madagascar,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.9588,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+MDG,Madagascar,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),24.4501,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+MDG,Madagascar,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),95.242,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+MDG,Madagascar,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),39.8,2021,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+MDG,Madagascar,rendimento_top10,Parte da renda dos 10% mais ricos (%),29.6,2021,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+MDG,Madagascar,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",12.3866,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+MDG,Madagascar,stress_hidrico,Água doce retirada face à disponível (%),11.2615,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+MDG,Madagascar,exportacoes,Exportações de bens e serviços (% do PIB),21.3333,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+MDG,Madagascar,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.5309,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+MDG,Madagascar,populacao_urbana,População a viver em cidades (%),32.9017,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+MDG,Madagascar,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),86.886,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+MDG,Madagascar,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),0.43,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+MDG,Madagascar,salario_minimo,Salário mínimo nacional (dólares PPP por mês),210.266,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+MDG,Madagascar,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),3745.18,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+MDG,Madagascar,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",350.7733,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+MDG,Madagascar,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.392,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+MDG,Madagascar,spi,Qualidade das estatísticas oficiais (pontos em 100),57.4971,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+MDG,Madagascar,renovaveis,Energia renovável (% do consumo final),83.1,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+MDG,Madagascar,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",64.9105,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+MDG,Madagascar,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),37.835,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+MDG,Madagascar,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),61.1,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+MDG,Madagascar,inflacao_dezembro,Inflação de dezembro a dezembro (%),7.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

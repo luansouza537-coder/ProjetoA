@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 NOR,Noruega,crescimento_pib,Crescimento da economia,1.1,2025,medido,FMI WEO (NGDP_RPCH),
-NOR,Noruega,pib_pc_ppp,Rendimento médio por pessoa,104043.6664,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+NOR,Noruega,pib_pc_ppp,Renda média por pessoa,104043.6664,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 NOR,Noruega,fbkf,Investimento,23.3788,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 NOR,Noruega,producao_industrial,Crescimento da indústria,0.0192,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 NOR,Noruega,emprego_agricultura,Emprego na agricultura,2.5006,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -26,7 +26,7 @@ NOR,Noruega,desemprego,Desemprego,4.637,2025,medido,Banco Mundial WDI (SL.UEM.TO
 NOR,Noruega,informalidade,Emprego precário (por conta própria ou familiar),4.166,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 NOR,Noruega,neet,Jovens sem estudar nem trabalhar,6.153,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 NOR,Noruega,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.15,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-NOR,Noruega,gini,Desigualdade de rendimentos,0.265,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+NOR,Noruega,gini,Desigualdade de renda,0.265,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 NOR,Noruega,pobreza_monetaria,Pobreza extrema,0.2,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 NOR,Noruega,mortalidade_infantil,Mortalidade infantil,2.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 NOR,Noruega,oop_saude,Saúde paga do próprio bolso,13.6872,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -38,8 +38,8 @@ NOR,Noruega,wgi_ge,Eficácia do governo,96.5686,2025,calculado pelo método,Banc
 NOR,Noruega,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 NOR,Noruega,saneamento,Acesso a saneamento,98.047,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 NOR,Noruega,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-NOR,Noruega,movel,Telemóveis,109.3486,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-NOR,Noruega,internet,Utilizadores de internet,99.0,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+NOR,Noruega,movel,Celulares,109.3486,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+NOR,Noruega,internet,Usuários de internet,99.0,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 NOR,Noruega,produtividade,Crescimento da produtividade,1.0927,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 NOR,Noruega,pefa,Qualidade das estatísticas oficiais (Banco Mundial),94.1433,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 NOR,Noruega,vacinacao,Crianças vacinadas contra o sarampo,96.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -49,7 +49,7 @@ NOR,Noruega,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024
 NOR,Noruega,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),100.0,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 NOR,Noruega,wgi_pv,Estabilidade política,83.4951,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 NOR,Noruega,wgi_rq,Qualidade das regras para empresas,95.5882,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-NOR,Noruega,wgi_cc,Controlo da corrupção,97.5728,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+NOR,Noruega,wgi_cc,Controle da corrupção,97.5728,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 NOR,Noruega,estado_direito,Estado de direito,99.0291,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 NOR,Noruega,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,62.0938,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 NOR,Noruega,participacao_feminina,Mulheres no mercado de trabalho,89.8586,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -58,14 +58,14 @@ NOR,Noruega,divida_familias,Dívida das famílias,88.6161,2024,medido,FMI Global
 NOR,Noruega,protecao_social,Pessoas com alguma proteção social,99.3,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 NOR,Noruega,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.93,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 NOR,Noruega,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-NOR,Noruega,esperanca_vida,Esperança de vida,83.161,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+NOR,Noruega,esperanca_vida,Expectativa de vida,83.161,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 NOR,Noruega,homicidios,Homicídios,0.7247,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 NOR,Noruega,refugiados,Refugiados que fugiram do país,0.0004,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 NOR,Noruega,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),96.875,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 NOR,Noruega,anos_escolaridade,Anos de escola esperados para uma criança,18.5038,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 NOR,Noruega,spar,"Preparação para epidemias (OMS, 0 a 100)",94.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-NOR,Noruega,cpi,Perceção da corrupção (TI; 100 = muito limpo),81.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-NOR,Noruega,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+NOR,Noruega,cpi,Percepção da corrupção (TI; 100 = muito limpo),81.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+NOR,Noruega,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 NOR,Noruega,dep_cereais,Cereais importados,79.4597,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 NOR,Noruega,democracia,"Democracia (V-Dem, 0 a 100)",84.7,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 NOR,Noruega,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",99.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -77,7 +77,7 @@ NOR,Noruega,tfr,Filhos por mulher,1.45,2024,projeção,Banco Mundial WDI (SP.DYN
 NOR,Noruega,dependencia_idosos,População com 65 ou mais anos,19.0802,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 NOR,Noruega,saldo_migratorio,Saldo migratório,0.5311,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 NOR,Noruega,populacao,População (milhões de habitantes),5.6109,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-NOR,Noruega,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),530.7557,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+NOR,Noruega,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),530.7557,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 NOR,Noruega,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),24.5425,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 NOR,Noruega,despesa_saude,Despesa total em saúde (% do PIB),9.4293,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 NOR,Noruega,despesa_educacao,Despesa pública em educação (% do PIB),5.4323,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -97,7 +97,7 @@ NOR,Noruega,alta_tecnologia,Exportações de alta tecnologia (% das exportaçõe
 NOR,Noruega,bolsa,Valor das empresas cotadas em bolsa (% do PIB),69.6646,2019,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
 NOR,Noruega,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),98.5562,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 NOR,Noruega,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),4.2941,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-NOR,Noruega,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),21.6,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+NOR,Noruega,rendimento_top10,Parte da renda dos 10% mais ricos (%),21.6,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 NOR,Noruega,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",5.5214,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 NOR,Noruega,stress_hidrico,Água doce retirada face à disponível (%),2.044,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 NOR,Noruega,exportacoes,Exportações de bens e serviços (% do PIB),45.373,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -111,6 +111,6 @@ NOR,Noruega,capital_humano,"Capital humano: produtividade que uma criança nasci
 NOR,Noruega,spi,Qualidade das estatísticas oficiais (pontos em 100),94.1433,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 NOR,Noruega,renovaveis,Energia renovável (% do consumo final),61.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 NOR,Noruega,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",17.0098,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-NOR,Noruega,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),45.928,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+NOR,Noruega,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),45.928,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 NOR,Noruega,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),7.6,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 NOR,Noruega,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

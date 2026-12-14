@@ -1,30 +1,30 @@
 # Alterações da v7.3 (face à v7.2)
 
 **Motivo.** Dar dados a indicadores do método que nenhum país tinha, usando fontes abertas que já são
-descarregadas automaticamente e atualizadas todos os anos. A configuração está em `config/v7.3.yaml` (herda a v7.2).
+baixadas automaticamente e atualizadas todos os anos. A configuração está em `config/v7.3.yaml` (herda a v7.2).
 Pesos, escalas e regras não mudam.
 
 ## 1. Taxa de suicídio
 
-- **Fonte:** OMS via Banco Mundial (`SH.STA.SUIC.P5`), já descarregada desde a v6.7.
+- **Fonte:** OMS via Banco Mundial (`SH.STA.SUIC.P5`), já baixada desde a v6.7.
 - **Problema:** a OMS publica estimativas a cada 3–4 anos (a última cobre 2021). Com a janela dos índices anuais
   (3 anos), o dado era descartado em todos os países.
-- **Mudança:** passa à janela das avaliações periódicas (6 anos; aviso «Antigo» depois de 3).
+- **Mudança:** passa à janela das avaliações periódicas (6 anos; aviso “Antigo” depois de 3).
 
 ## 2. Pobreza multidimensional
 
 - **Fonte:** Índice de Pobreza Multidimensional global do PNUD e da OPHI, via Our World in Data
   (`share-multi-poverty`, % da população). É o indicador que o método pede, sem substituição.
-- **Cobertura:** só países em desenvolvimento, com inquérito nos últimos 5 anos. Nos restantes continua em falta,
+- **Cobertura:** só países em desenvolvimento, com pesquisa nos últimos 5 anos. Nos restantes continua faltando,
   como antes (não há imputação).
 - As versões anteriores ignoram este dado (`ignorar_dados`), para os seus resultados continuarem iguais.
 
 ## 3. Outros dados (não entram na nota)
 
-Secção nova `outros` em `pipeline/fontes.yaml`, mostrada na ficha de cada país (com a mediana da região) e nas
+Seção nova `outros` em `pipeline/fontes.yaml`, mostrada na ficha de cada país (com a mediana da região) e nas
 descargas em CSV: população, tamanho da economia, impostos, despesa em saúde, em educação e militar, investigação e
 desenvolvimento, desemprego jovem, banda larga, mulheres no parlamento e emissões de CO₂ por pessoa (todos do Banco
-Mundial). Para acrescentar outro basta uma linha nesse ficheiro.
+Mundial). Para acrescentar outro basta uma linha nesse arquivo.
 
 ## Efeito em 2025
 

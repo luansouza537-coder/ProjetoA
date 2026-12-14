@@ -1,52 +1,52 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-CYM,Ilhas Caimão,pib_pc_ppp,Rendimento médio por pessoa,92201.0864,2024,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-CYM,Ilhas Caimão,producao_industrial,Crescimento da indústria,2.0264,2024,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-CYM,Ilhas Caimão,va_manufatura,Peso da indústria transformadora,0.8655,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-CYM,Ilhas Caimão,balanca_comercial,Exportações menos importações,13.7944,2020,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-CYM,Ilhas Caimão,reservas_meses,Reservas em moeda estrangeira,0.2647,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-CYM,Ilhas Caimão,ied_liquido,Investimento estrangeiro líquido,63.3444,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-CYM,Ilhas Caimão,remessas,Dinheiro enviado por emigrantes,0.148,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-CYM,Ilhas Caimão,matricula_superior,Acesso ao ensino superior,33.0196,2008,medido,Banco Mundial WDI (SE.TER.ENRR),
-CYM,Ilhas Caimão,wgi_ge,Eficácia do governo,82.3529,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-CYM,Ilhas Caimão,agua,Acesso a água potável,95.4601,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-CYM,Ilhas Caimão,saneamento,Acesso a saneamento,83.2442,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-CYM,Ilhas Caimão,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-CYM,Ilhas Caimão,movel,Telemóveis,139.315,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-CYM,Ilhas Caimão,internet,Utilizadores de internet,81.0677,2017,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-CYM,Ilhas Caimão,conclusao_primario,Crianças que acabam o ensino primário,106.4644,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-CYM,Ilhas Caimão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),85.6436,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-CYM,Ilhas Caimão,wgi_pv,Estabilidade política,97.5728,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-CYM,Ilhas Caimão,wgi_rq,Qualidade das regras para empresas,78.4314,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-CYM,Ilhas Caimão,wgi_cc,Controlo da corrupção,72.8155,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-CYM,Ilhas Caimão,estado_direito,Estado de direito,82.0388,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-CYM,Ilhas Caimão,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,52.3114,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-CYM,Ilhas Caimão,protecao_social,Pessoas com alguma proteção social,94.2,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-CYM,Ilhas Caimão,esperanca_vida,Esperança de vida,80.54,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-CYM,Ilhas Caimão,homicidios,Homicídios,4.3678,2020,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-CYM,Ilhas Caimão,refugiados,Refugiados que fugiram do país,0.0,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-CYM,Ilhas Caimão,tfr,Filhos por mulher,1.525,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-CYM,Ilhas Caimão,dependencia_idosos,População com 65 ou mais anos,9.5137,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-CYM,Ilhas Caimão,saldo_migratorio,Saldo migratório,1.1708,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-CYM,Ilhas Caimão,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-CYM,Ilhas Caimão,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",90.0,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-CYM,Ilhas Caimão,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-CYM,Ilhas Caimão,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-CYM,Ilhas Caimão,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-CYM,Ilhas Caimão,gini,Desigualdade de rendimentos,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-CYM,Ilhas Caimão,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-CYM,Ilhas Caimão,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-CYM,Ilhas Caimão,informalidade_oit,Emprego informal (sem contrato nem proteção social),36.11,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-CYM,Ilhas Caimão,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-CYM,Ilhas Caimão,populacao,População (milhões de habitantes),0.0758,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-CYM,Ilhas Caimão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),7.7653,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-CYM,Ilhas Caimão,despesa_educacao,Despesa pública em educação (% do PIB),1.5702,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-CYM,Ilhas Caimão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),56.3604,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-CYM,Ilhas Caimão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.9962,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-CYM,Ilhas Caimão,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-CYM,Ilhas Caimão,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),85.5232,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-CYM,Ilhas Caimão,bolsa,Valor das empresas cotadas em bolsa (% do PIB),11.3931,2020,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
-CYM,Ilhas Caimão,exportacoes,Exportações de bens e serviços (% do PIB),59.6336,2020,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-CYM,Ilhas Caimão,ied_entradas,Investimento estrangeiro que entra (% do PIB),40.9173,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-CYM,Ilhas Caimão,populacao_urbana,População a viver em cidades (%),100.0,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-CYM,Ilhas Caimão,renovaveis,Energia renovável (% do consumo final),0.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-CYM,Ilhas Caimão,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",7.863,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+CYM,Ilhas Cayman,pib_pc_ppp,Renda média por pessoa,92201.0864,2024,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+CYM,Ilhas Cayman,producao_industrial,Crescimento da indústria,2.0264,2024,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+CYM,Ilhas Cayman,va_manufatura,Peso da indústria transformadora,0.8655,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+CYM,Ilhas Cayman,balanca_comercial,Exportações menos importações,13.7944,2020,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+CYM,Ilhas Cayman,reservas_meses,Reservas em moeda estrangeira,0.2647,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+CYM,Ilhas Cayman,ied_liquido,Investimento estrangeiro líquido,63.3444,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+CYM,Ilhas Cayman,remessas,Dinheiro enviado por emigrantes,0.148,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+CYM,Ilhas Cayman,matricula_superior,Acesso ao ensino superior,33.0196,2008,medido,Banco Mundial WDI (SE.TER.ENRR),
+CYM,Ilhas Cayman,wgi_ge,Eficácia do governo,82.3529,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+CYM,Ilhas Cayman,agua,Acesso a água potável,95.4601,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+CYM,Ilhas Cayman,saneamento,Acesso a saneamento,83.2442,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+CYM,Ilhas Cayman,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+CYM,Ilhas Cayman,movel,Celulares,139.315,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+CYM,Ilhas Cayman,internet,Usuários de internet,81.0677,2017,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+CYM,Ilhas Cayman,conclusao_primario,Crianças que acabam o ensino primário,106.4644,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+CYM,Ilhas Cayman,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),85.6436,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+CYM,Ilhas Cayman,wgi_pv,Estabilidade política,97.5728,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+CYM,Ilhas Cayman,wgi_rq,Qualidade das regras para empresas,78.4314,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+CYM,Ilhas Cayman,wgi_cc,Controle da corrupção,72.8155,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+CYM,Ilhas Cayman,estado_direito,Estado de direito,82.0388,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+CYM,Ilhas Cayman,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,52.3114,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+CYM,Ilhas Cayman,protecao_social,Pessoas com alguma proteção social,94.2,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+CYM,Ilhas Cayman,esperanca_vida,Expectativa de vida,80.54,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+CYM,Ilhas Cayman,homicidios,Homicídios,4.3678,2020,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+CYM,Ilhas Cayman,refugiados,Refugiados que fugiram do país,0.0,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+CYM,Ilhas Cayman,tfr,Filhos por mulher,1.525,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+CYM,Ilhas Cayman,dependencia_idosos,População com 65 ou mais anos,9.5137,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+CYM,Ilhas Cayman,saldo_migratorio,Saldo migratório,1.1708,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+CYM,Ilhas Cayman,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+CYM,Ilhas Cayman,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",90.0,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+CYM,Ilhas Cayman,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",91.1,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+CYM,Ilhas Cayman,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",89.5,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+CYM,Ilhas Cayman,rsf,Liberdade de imprensa (RSF; 0 = mais livre),27.89,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+CYM,Ilhas Cayman,gini,Desigualdade de renda,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+CYM,Ilhas Cayman,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+CYM,Ilhas Cayman,neet,Jovens sem estudar nem trabalhar,19.431,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+CYM,Ilhas Cayman,informalidade_oit,Emprego informal (sem contrato nem proteção social),36.11,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+CYM,Ilhas Cayman,participacao_feminina,Mulheres no mercado de trabalho,70.5538,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+CYM,Ilhas Cayman,populacao,População (milhões de habitantes),0.0758,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+CYM,Ilhas Cayman,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),7.7653,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+CYM,Ilhas Cayman,despesa_educacao,Despesa pública em educação (% do PIB),1.5702,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+CYM,Ilhas Cayman,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),56.3604,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+CYM,Ilhas Cayman,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.9962,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+CYM,Ilhas Cayman,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+CYM,Ilhas Cayman,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),85.5232,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+CYM,Ilhas Cayman,bolsa,Valor das empresas cotadas em bolsa (% do PIB),11.3931,2020,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+CYM,Ilhas Cayman,exportacoes,Exportações de bens e serviços (% do PIB),59.6336,2020,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+CYM,Ilhas Cayman,ied_entradas,Investimento estrangeiro que entra (% do PIB),40.9173,2024,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+CYM,Ilhas Cayman,populacao_urbana,População a viver em cidades (%),100.0,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+CYM,Ilhas Cayman,renovaveis,Energia renovável (% do consumo final),0.0,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+CYM,Ilhas Cayman,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",7.863,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),

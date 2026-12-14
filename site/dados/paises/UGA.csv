@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 UGA,Uganda,crescimento_pib,Crescimento da economia,6.7,2025,medido,FMI WEO (NGDP_RPCH),
-UGA,Uganda,pib_pc_ppp,Rendimento médio por pessoa,3487.698,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+UGA,Uganda,pib_pc_ppp,Renda média por pessoa,3487.698,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 UGA,Uganda,fbkf,Investimento,21.8564,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 UGA,Uganda,producao_industrial,Crescimento da indústria,6.9122,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 UGA,Uganda,emprego_agricultura,Emprego na agricultura,64.8536,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -28,7 +28,7 @@ UGA,Uganda,desemprego,Desemprego,2.746,2025,medido,Banco Mundial WDI (SL.UEM.TOT
 UGA,Uganda,informalidade,Emprego precário (por conta própria ou familiar),74.393,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 UGA,Uganda,neet,Jovens sem estudar nem trabalhar,13.765,2021,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 UGA,Uganda,informalidade_oit,Emprego informal (sem contrato nem proteção social),74.393,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-UGA,Uganda,gini,Desigualdade de rendimentos,0.382,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+UGA,Uganda,gini,Desigualdade de renda,0.382,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 UGA,Uganda,pobreza_monetaria,Pobreza extrema,54.4,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 UGA,Uganda,mortalidade_infantil,Mortalidade infantil,35.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 UGA,Uganda,oop_saude,Saúde paga do próprio bolso,32.1718,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -41,8 +41,8 @@ UGA,Uganda,wgi_ge,Eficácia do governo,35.2941,2025,calculado pelo método,Banco
 UGA,Uganda,agua,Acesso a água potável,63.0058,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 UGA,Uganda,saneamento,Acesso a saneamento,23.8964,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 UGA,Uganda,eletricidade,Acesso a eletricidade,55.3,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-UGA,Uganda,movel,Telemóveis,83.165,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-UGA,Uganda,internet,Utilizadores de internet,8.9498,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+UGA,Uganda,movel,Celulares,83.165,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+UGA,Uganda,internet,Usuários de internet,8.9498,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 UGA,Uganda,produtividade,Crescimento da produtividade,2.6456,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 UGA,Uganda,pefa,Qualidade das estatísticas oficiais (Banco Mundial),68.6996,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 UGA,Uganda,vacinacao,Crianças vacinadas contra o sarampo,90.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -52,7 +52,7 @@ UGA,Uganda,cozinha_limpa,Casas que cozinham com gás ou eletricidade,2.0,2024,me
 UGA,Uganda,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),26.2376,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 UGA,Uganda,wgi_pv,Estabilidade política,16.5049,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 UGA,Uganda,wgi_rq,Qualidade das regras para empresas,30.3922,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-UGA,Uganda,wgi_cc,Controlo da corrupção,14.5631,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+UGA,Uganda,wgi_cc,Controle da corrupção,14.5631,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 UGA,Uganda,estado_direito,Estado de direito,29.1262,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 UGA,Uganda,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,2.325,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 UGA,Uganda,participacao_feminina,Mulheres no mercado de trabalho,89.3115,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -61,14 +61,14 @@ UGA,Uganda,divida_curto_prazo,Dívida externa a pagar num ano,14.9022,2024,medid
 UGA,Uganda,protecao_social,Pessoas com alguma proteção social,3.1,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 UGA,Uganda,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.403,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 UGA,Uganda,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.26,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-UGA,Uganda,esperanca_vida,Esperança de vida,68.487,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+UGA,Uganda,esperanca_vida,Expectativa de vida,68.487,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 UGA,Uganda,homicidios,Homicídios,8.9731,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 UGA,Uganda,refugiados,Refugiados que fugiram do país,0.0249,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 UGA,Uganda,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),80.625,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 UGA,Uganda,anos_escolaridade,Anos de escola esperados para uma criança,11.8075,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 UGA,Uganda,spar,"Preparação para epidemias (OMS, 0 a 100)",58.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-UGA,Uganda,cpi,Perceção da corrupção (TI; 100 = muito limpo),26.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-UGA,Uganda,subnutricao,Pessoas subnutridas,20.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+UGA,Uganda,cpi,Percepção da corrupção (TI; 100 = muito limpo),26.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+UGA,Uganda,subnutricao,Pessoas subnutridas,20.9,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 UGA,Uganda,dep_cereais,Cereais importados,22.2154,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 UGA,Uganda,democracia,"Democracia (V-Dem, 0 a 100)",16.5,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 UGA,Uganda,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",33.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -80,7 +80,7 @@ UGA,Uganda,tfr,Filhos por mulher,4.165,2024,projeção,Banco Mundial WDI (SP.DYN
 UGA,Uganda,dependencia_idosos,População com 65 ou mais anos,2.2285,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 UGA,Uganda,saldo_migratorio,Saldo migratório,-0.2317,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 UGA,Uganda,populacao,População (milhões de habitantes),51.3849,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-UGA,Uganda,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),61.9858,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+UGA,Uganda,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),61.9858,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 UGA,Uganda,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),12.6256,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 UGA,Uganda,despesa_saude,Despesa total em saúde (% do PIB),4.236,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 UGA,Uganda,despesa_educacao,Despesa pública em educação (% do PIB),2.5611,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -95,11 +95,11 @@ UGA,Uganda,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),24.9128,
 UGA,Uganda,massa_monetaria,Massa monetária (M2) (% do PIB),22.2968,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 UGA,Uganda,poupanca,Poupança nacional (% do PIB),25.6068,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
 UGA,Uganda,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",7.4755,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-UGA,Uganda,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),4.7469,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+UGA,Uganda,ajuda_externa,Ajuda externa recebida (% da renda nacional),4.7469,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 UGA,Uganda,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),1.9159,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 UGA,Uganda,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),72.8274,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 UGA,Uganda,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),24.4,2022,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-UGA,Uganda,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),29.3,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+UGA,Uganda,rendimento_top10,Parte da renda dos 10% mais ricos (%),29.3,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 UGA,Uganda,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",31.2148,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 UGA,Uganda,stress_hidrico,Água doce retirada face à disponível (%),5.828,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 UGA,Uganda,exportacoes,Exportações de bens e serviços (% do PIB),21.4396,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -113,6 +113,6 @@ UGA,Uganda,capital_humano,"Capital humano: produtividade que uma criança nascid
 UGA,Uganda,spi,Qualidade das estatísticas oficiais (pontos em 100),68.6996,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 UGA,Uganda,renovaveis,Energia renovável (% do consumo final),90.9,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 UGA,Uganda,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",41.3836,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-UGA,Uganda,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),37.571,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+UGA,Uganda,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),37.571,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 UGA,Uganda,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),51.6,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 UGA,Uganda,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.1,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

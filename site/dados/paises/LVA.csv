@@ -1,112 +1,112 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-LVA,Letónia,crescimento_pib,Crescimento da economia,2.1,2025,medido,FMI WEO (NGDP_RPCH),
-LVA,Letónia,pib_pc_ppp,Rendimento médio por pessoa,46136.6894,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-LVA,Letónia,fbkf,Investimento,23.4688,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-LVA,Letónia,producao_industrial,Crescimento da indústria,4.383,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-LVA,Letónia,emprego_agricultura,Emprego na agricultura,6.6637,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-LVA,Letónia,va_manufatura,Peso da indústria transformadora,9.9878,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-LVA,Letónia,inflacao_ipc,Inflação,3.8,2025,medido,FMI WEO (PCPIPCH),
-LVA,Letónia,reer_desvio,Moeda cara ou barata face ao habitual,10.6589,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-LVA,Letónia,credito_privado,Crédito a famílias e empresas,29.3267,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-LVA,Letónia,npl,Crédito malparado,2.4728,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-LVA,Letónia,credit_gap,Crédito acima do ritmo habitual,-5.6743,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-LVA,Letónia,capital_bancario,capital_bancario,8.8905,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
-LVA,Letónia,saldo_fiscal,Saldo do orçamento antes de juros,-3.0606,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-LVA,Letónia,receita,Receita do Estado,41.3183,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-LVA,Letónia,juros_receita,Juros da dívida pública,2.3842,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-LVA,Letónia,divida_publica,Dívida pública,46.9,2025,medido,FMI WEO (GGXWDG_NGDP),
-LVA,Letónia,balanca_comercial,Exportações menos importações,-4.5785,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-LVA,Letónia,conta_corrente,Saldo com o exterior,-5.3,2025,medido,FMI WEO (BCA_NGDPD),
-LVA,Letónia,reservas_meses,Reservas em moeda estrangeira,2.0092,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-LVA,Letónia,ied_liquido,Investimento estrangeiro líquido,0.1153,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-LVA,Letónia,remessas,Dinheiro enviado por emigrantes,2.9681,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-LVA,Letónia,dep_energia,Energia importada,30.556,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
-LVA,Letónia,desemprego,Desemprego,6.568,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-LVA,Letónia,informalidade,Emprego precário (por conta própria ou familiar),8.6151,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-LVA,Letónia,neet,Jovens sem estudar nem trabalhar,9.121,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
-LVA,Letónia,informalidade_oit,Emprego informal (sem contrato nem proteção social),8.906,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LVA,Letónia,gini,Desigualdade de rendimentos,0.34,2023,medido,Banco Mundial WDI (SI.POV.GINI),
-LVA,Letónia,pobreza_monetaria,Pobreza extrema,0.4,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
-LVA,Letónia,mortalidade_infantil,Mortalidade infantil,2.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-LVA,Letónia,oop_saude,Saúde paga do próprio bolso,35.0576,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-LVA,Letónia,matricula_superior,Acesso ao ensino superior,82.9174,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
-LVA,Letónia,lays,Anos de escola com aprendizagem efetiva,10.9788,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-LVA,Letónia,suicidio,Taxa de suicídio,15.21,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-LVA,Letónia,wgi_ge,Eficácia do governo,75.9804,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-LVA,Letónia,agua,Acesso a água potável,98.7726,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-LVA,Letónia,saneamento,Acesso a saneamento,92.5346,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-LVA,Letónia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-LVA,Letónia,movel,Telemóveis,121.2622,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-LVA,Letónia,internet,Utilizadores de internet,92.7076,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-LVA,Letónia,produtividade,Crescimento da produtividade,3.0495,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-LVA,Letónia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),88.0812,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-LVA,Letónia,vacinacao,Crianças vacinadas contra o sarampo,98.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-LVA,Letónia,medicos,Médicos,3.398,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-LVA,Letónia,conclusao_primario,Crianças que acabam o ensino primário,98.0545,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-LVA,Letónia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,92.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-LVA,Letónia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),87.1287,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-LVA,Letónia,wgi_pv,Estabilidade política,72.8155,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-LVA,Letónia,wgi_rq,Qualidade das regras para empresas,85.7843,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-LVA,Letónia,wgi_cc,Controlo da corrupção,76.699,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-LVA,Letónia,estado_direito,Estado de direito,84.9515,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-LVA,Letónia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,8.5208,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-LVA,Letónia,participacao_feminina,Mulheres no mercado de trabalho,82.6509,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-LVA,Letónia,emp,Pressão sobre a moeda,-0.601,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
-LVA,Letónia,divida_familias,Dívida das famílias,19.3641,2024,medido,FMI Global Debt Database (HH_LS),
-LVA,Letónia,protecao_social,Pessoas com alguma proteção social,99.4,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-LVA,Letónia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.805,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-LVA,Letónia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-LVA,Letónia,esperanca_vida,Esperança de vida,76.4293,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-LVA,Letónia,homicidios,Homicídios,2.4968,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-LVA,Letónia,refugiados,Refugiados que fugiram do país,0.0102,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-LVA,Letónia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),100.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-LVA,Letónia,anos_escolaridade,Anos de escola esperados para uma criança,15.9554,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-LVA,Letónia,spar,"Preparação para epidemias (OMS, 0 a 100)",66.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-LVA,Letónia,cpi,Perceção da corrupção (TI; 100 = muito limpo),59.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-LVA,Letónia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-LVA,Letónia,dep_cereais,Cereais importados,30.2782,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-LVA,Letónia,democracia,"Democracia (V-Dem, 0 a 100)",75.1,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
-LVA,Letónia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",89.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-LVA,Letónia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",93.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
-LVA,Letónia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),19.26,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-LVA,Letónia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",95.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
-LVA,Letónia,regime,regime,3.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
-LVA,Letónia,tfr,Filhos por mulher,1.24,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-LVA,Letónia,dependencia_idosos,População com 65 ou mais anos,22.1951,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-LVA,Letónia,saldo_migratorio,Saldo migratório,-0.3967,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-LVA,Letónia,populacao,População (milhões de habitantes),1.8478,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-LVA,Letónia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),48.6189,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-LVA,Letónia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),17.647,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
-LVA,Letónia,despesa_saude,Despesa total em saúde (% do PIB),7.2778,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-LVA,Letónia,despesa_educacao,Despesa pública em educação (% do PIB),4.3197,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-LVA,Letónia,despesa_militar,Despesa militar (% do PIB),3.6077,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-LVA,Letónia,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.8236,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
-LVA,Letónia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),12.95,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-LVA,Letónia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),25.7543,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-LVA,Letónia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),31.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-LVA,Letónia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.6478,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-LVA,Letónia,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),68.2892,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
-LVA,Letónia,poupanca,Poupança nacional (% do PIB),19.9928,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-LVA,Letónia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",1.1651,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-LVA,Letónia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),17.4902,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-LVA,Letónia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),94.9733,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-LVA,Letónia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),8.4379,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-LVA,Letónia,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),0.5,2021,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-LVA,Letónia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),26.2,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
-LVA,Letónia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",13.0122,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-LVA,Letónia,stress_hidrico,Água doce retirada face à disponível (%),1.0155,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
-LVA,Letónia,exportacoes,Exportações de bens e serviços (% do PIB),62.573,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-LVA,Letónia,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.8281,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-LVA,Letónia,populacao_urbana,População a viver em cidades (%),68.6326,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-LVA,Letónia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),76.585,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-LVA,Letónia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4206.382,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
-LVA,Letónia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1340.276,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-LVA,Letónia,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),79936.02,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-LVA,Letónia,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",503.8698,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-LVA,Letónia,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.7066,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-LVA,Letónia,spi,Qualidade das estatísticas oficiais (pontos em 100),88.0812,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-LVA,Letónia,renovaveis,Energia renovável (% do consumo final),44.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-LVA,Letónia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",33.6532,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-LVA,Letónia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),66.504,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
-LVA,Letónia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),11.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
-LVA,Letónia,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.4,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+LVA,Letônia,crescimento_pib,Crescimento da economia,2.1,2025,medido,FMI WEO (NGDP_RPCH),
+LVA,Letônia,pib_pc_ppp,Renda média por pessoa,46136.6894,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+LVA,Letônia,fbkf,Investimento,23.4688,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+LVA,Letônia,producao_industrial,Crescimento da indústria,4.383,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+LVA,Letônia,emprego_agricultura,Emprego na agricultura,6.6637,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+LVA,Letônia,va_manufatura,Peso da indústria transformadora,9.9878,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+LVA,Letônia,inflacao_ipc,Inflação,3.8,2025,medido,FMI WEO (PCPIPCH),
+LVA,Letônia,reer_desvio,Moeda cara ou barata face ao habitual,10.6589,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+LVA,Letônia,credito_privado,Crédito a famílias e empresas,29.3267,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+LVA,Letônia,npl,Crédito malparado,2.4728,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+LVA,Letônia,credit_gap,Crédito acima do ritmo habitual,-5.6743,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+LVA,Letônia,capital_bancario,capital_bancario,8.8905,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+LVA,Letônia,saldo_fiscal,Saldo do orçamento antes de juros,-3.0606,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+LVA,Letônia,receita,Receita do Estado,41.3183,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+LVA,Letônia,juros_receita,Juros da dívida pública,2.3842,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+LVA,Letônia,divida_publica,Dívida pública,46.9,2025,medido,FMI WEO (GGXWDG_NGDP),
+LVA,Letônia,balanca_comercial,Exportações menos importações,-4.5785,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+LVA,Letônia,conta_corrente,Saldo com o exterior,-5.3,2025,medido,FMI WEO (BCA_NGDPD),
+LVA,Letônia,reservas_meses,Reservas em moeda estrangeira,2.0092,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+LVA,Letônia,ied_liquido,Investimento estrangeiro líquido,0.1153,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+LVA,Letônia,remessas,Dinheiro enviado por emigrantes,2.9681,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+LVA,Letônia,dep_energia,Energia importada,30.556,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+LVA,Letônia,desemprego,Desemprego,6.568,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+LVA,Letônia,informalidade,Emprego precário (por conta própria ou familiar),8.6151,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+LVA,Letônia,neet,Jovens sem estudar nem trabalhar,9.121,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+LVA,Letônia,informalidade_oit,Emprego informal (sem contrato nem proteção social),8.906,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
+LVA,Letônia,gini,Desigualdade de renda,0.34,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+LVA,Letônia,pobreza_monetaria,Pobreza extrema,0.4,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+LVA,Letônia,mortalidade_infantil,Mortalidade infantil,2.2,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+LVA,Letônia,oop_saude,Saúde paga do próprio bolso,35.0576,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+LVA,Letônia,matricula_superior,Acesso ao ensino superior,82.9174,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+LVA,Letônia,lays,Anos de escola com aprendizagem efetiva,10.9788,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+LVA,Letônia,suicidio,Taxa de suicídio,15.21,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+LVA,Letônia,wgi_ge,Eficácia do governo,75.9804,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+LVA,Letônia,agua,Acesso a água potável,98.7726,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+LVA,Letônia,saneamento,Acesso a saneamento,92.5346,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+LVA,Letônia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+LVA,Letônia,movel,Celulares,121.2622,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+LVA,Letônia,internet,Usuários de internet,92.7076,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+LVA,Letônia,produtividade,Crescimento da produtividade,3.0495,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+LVA,Letônia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),88.0812,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+LVA,Letônia,vacinacao,Crianças vacinadas contra o sarampo,98.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+LVA,Letônia,medicos,Médicos,3.398,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+LVA,Letônia,conclusao_primario,Crianças que acabam o ensino primário,98.0545,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+LVA,Letônia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,92.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+LVA,Letônia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),87.1287,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+LVA,Letônia,wgi_pv,Estabilidade política,72.8155,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+LVA,Letônia,wgi_rq,Qualidade das regras para empresas,85.7843,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+LVA,Letônia,wgi_cc,Controle da corrupção,76.699,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+LVA,Letônia,estado_direito,Estado de direito,84.9515,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+LVA,Letônia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,8.5208,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+LVA,Letônia,participacao_feminina,Mulheres no mercado de trabalho,82.6509,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+LVA,Letônia,emp,Pressão sobre a moeda,-0.601,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+LVA,Letônia,divida_familias,Dívida das famílias,19.3641,2024,medido,FMI Global Debt Database (HH_LS),
+LVA,Letônia,protecao_social,Pessoas com alguma proteção social,99.4,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+LVA,Letônia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.805,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+LVA,Letônia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+LVA,Letônia,esperanca_vida,Expectativa de vida,76.4293,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+LVA,Letônia,homicidios,Homicídios,2.4968,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+LVA,Letônia,refugiados,Refugiados que fugiram do país,0.0102,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+LVA,Letônia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),100.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+LVA,Letônia,anos_escolaridade,Anos de escola esperados para uma criança,15.9554,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+LVA,Letônia,spar,"Preparação para epidemias (OMS, 0 a 100)",66.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+LVA,Letônia,cpi,Percepção da corrupção (TI; 100 = muito limpo),59.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+LVA,Letônia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+LVA,Letônia,dep_cereais,Cereais importados,30.2782,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+LVA,Letônia,democracia,"Democracia (V-Dem, 0 a 100)",75.1,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+LVA,Letônia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",89.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+LVA,Letônia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",93.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+LVA,Letônia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),19.26,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+LVA,Letônia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",95.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+LVA,Letônia,regime,regime,3.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+LVA,Letônia,tfr,Filhos por mulher,1.24,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+LVA,Letônia,dependencia_idosos,População com 65 ou mais anos,22.1951,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+LVA,Letônia,saldo_migratorio,Saldo migratório,-0.3967,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+LVA,Letônia,populacao,População (milhões de habitantes),1.8478,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+LVA,Letônia,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),48.6189,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+LVA,Letônia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),17.647,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+LVA,Letônia,despesa_saude,Despesa total em saúde (% do PIB),7.2778,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+LVA,Letônia,despesa_educacao,Despesa pública em educação (% do PIB),4.3197,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+LVA,Letônia,despesa_militar,Despesa militar (% do PIB),3.6077,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+LVA,Letônia,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.8236,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+LVA,Letônia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),12.95,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+LVA,Letônia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),25.7543,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+LVA,Letônia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),31.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+LVA,Letônia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),3.6478,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+LVA,Letônia,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),68.2892,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+LVA,Letônia,poupanca,Poupança nacional (% do PIB),19.9928,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+LVA,Letônia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",1.1651,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+LVA,Letônia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),17.4902,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+LVA,Letônia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),94.9733,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+LVA,Letônia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),8.4379,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+LVA,Letônia,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),0.5,2021,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+LVA,Letônia,rendimento_top10,Parte da renda dos 10% mais ricos (%),26.2,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+LVA,Letônia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",13.0122,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+LVA,Letônia,stress_hidrico,Água doce retirada face à disponível (%),1.0155,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+LVA,Letônia,exportacoes,Exportações de bens e serviços (% do PIB),62.573,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+LVA,Letônia,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.8281,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+LVA,Letônia,populacao_urbana,População a viver em cidades (%),68.6326,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+LVA,Letônia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),76.585,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+LVA,Letônia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4206.382,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+LVA,Letônia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1340.276,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+LVA,Letônia,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),79936.02,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+LVA,Letônia,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",503.8698,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+LVA,Letônia,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.7066,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+LVA,Letônia,spi,Qualidade das estatísticas oficiais (pontos em 100),88.0812,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+LVA,Letônia,renovaveis,Energia renovável (% do consumo final),44.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+LVA,Letônia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",33.6532,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+LVA,Letônia,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),66.504,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+LVA,Letônia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),11.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+LVA,Letônia,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.4,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

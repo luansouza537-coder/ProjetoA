@@ -1,118 +1,118 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-UZB,Usbequistão,crescimento_pib,Crescimento da economia,7.7,2025,medido,FMI WEO (NGDP_RPCH),
-UZB,Usbequistão,pib_pc_ppp,Rendimento médio por pessoa,13601.2917,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-UZB,Usbequistão,fbkf,Investimento,34.0135,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-UZB,Usbequistão,producao_industrial,Crescimento da indústria,8.3935,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-UZB,Usbequistão,emprego_agricultura,Emprego na agricultura,25.1979,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-UZB,Usbequistão,va_manufatura,Peso da indústria transformadora,20.7717,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-UZB,Usbequistão,inflacao_ipc,Inflação,8.8,2025,medido,FMI WEO (PCPIPCH),
-UZB,Usbequistão,juros_reais,"Juros, descontada a inflação",7.9462,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
-UZB,Usbequistão,credito_privado,Crédito a famílias e empresas,31.209,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-UZB,Usbequistão,npl,Crédito malparado,3.8879,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-UZB,Usbequistão,credit_gap,Crédito acima do ritmo habitual,-5.3227,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-UZB,Usbequistão,capital_bancario,capital_bancario,13.3386,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
-UZB,Usbequistão,saldo_fiscal,Saldo do orçamento antes de juros,-0.9247,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-UZB,Usbequistão,receita,Receita do Estado,25.7222,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-UZB,Usbequistão,juros_receita,Juros da dívida pública,2.8068,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-UZB,Usbequistão,divida_publica,Dívida pública,28.6,2025,medido,FMI WEO (GGXWDG_NGDP),
-UZB,Usbequistão,balanca_comercial,Exportações menos importações,-13.3285,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-UZB,Usbequistão,conta_corrente,Saldo com o exterior,-3.9,2025,medido,FMI WEO (BCA_NGDPD),
-UZB,Usbequistão,reservas_meses,Reservas em moeda estrangeira,13.5932,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-UZB,Usbequistão,divida_externa,Dívida externa,59.7207,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
-UZB,Usbequistão,servico_divida,Pagamento da dívida externa,29.2304,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
-UZB,Usbequistão,ied_liquido,Investimento estrangeiro líquido,2.9342,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-UZB,Usbequistão,remessas,Dinheiro enviado por emigrantes,14.3506,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-UZB,Usbequistão,dep_energia,Energia importada,27.6539,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
-UZB,Usbequistão,desemprego,Desemprego,4.622,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-UZB,Usbequistão,informalidade,Emprego precário (por conta própria ou familiar),33.3154,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-UZB,Usbequistão,informalidade_oit,Emprego informal (sem contrato nem proteção social),33.3154,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-UZB,Usbequistão,gini,Desigualdade de rendimentos,0.327,2025,medido,Banco Mundial WDI (SI.POV.GINI),
-UZB,Usbequistão,pobreza_monetaria,Pobreza extrema,2.3,2025,medido,Banco Mundial WDI (SI.POV.DDAY),
-UZB,Usbequistão,mortalidade_infantil,Mortalidade infantil,12.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-UZB,Usbequistão,oop_saude,Saúde paga do próprio bolso,64.0592,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-UZB,Usbequistão,matricula_superior,Acesso ao ensino superior,59.8087,2025,medido,Banco Mundial WDI (SE.TER.ENRR),
-UZB,Usbequistão,lays,Anos de escola com aprendizagem efetiva,9.1334,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-UZB,Usbequistão,suicidio,Taxa de suicídio,8.34,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-UZB,Usbequistão,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",1.7295,2021,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
-UZB,Usbequistão,casamento_infantil,Casamento antes dos 18 anos,3.4,2022,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
-UZB,Usbequistão,wgi_ge,Eficácia do governo,39.7059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-UZB,Usbequistão,agua,Acesso a água potável,97.2905,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-UZB,Usbequistão,saneamento,Acesso a saneamento,96.5478,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-UZB,Usbequistão,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-UZB,Usbequistão,movel,Telemóveis,110.492,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-UZB,Usbequistão,internet,Utilizadores de internet,89.5055,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-UZB,Usbequistão,produtividade,Crescimento da produtividade,6.555,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-UZB,Usbequistão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),81.4908,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-UZB,Usbequistão,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-UZB,Usbequistão,medicos,Médicos,2.805,2021,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-UZB,Usbequistão,conclusao_primario,Crianças que acabam o ensino primário,83.5769,2025,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-UZB,Usbequistão,cozinha_limpa,Casas que cozinham com gás ou eletricidade,94.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-UZB,Usbequistão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),18.8119,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-UZB,Usbequistão,wgi_pv,Estabilidade política,47.5728,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-UZB,Usbequistão,wgi_rq,Qualidade das regras para empresas,33.3333,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-UZB,Usbequistão,wgi_cc,Controlo da corrupção,29.6117,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-UZB,Usbequistão,estado_direito,Estado de direito,30.5825,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-UZB,Usbequistão,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,6.5285,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-UZB,Usbequistão,participacao_feminina,Mulheres no mercado de trabalho,55.6964,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-UZB,Usbequistão,emp,Pressão sobre a moeda,-5.345,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
-UZB,Usbequistão,divida_curto_prazo,Dívida externa a pagar num ano,13.8208,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-UZB,Usbequistão,protecao_social,Pessoas com alguma proteção social,56.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-UZB,Usbequistão,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.692,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-UZB,Usbequistão,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),5.71,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-UZB,Usbequistão,esperanca_vida,Esperança de vida,72.528,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-UZB,Usbequistão,homicidios,Homicídios,1.3988,2021,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-UZB,Usbequistão,refugiados,Refugiados que fugiram do país,0.0139,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-UZB,Usbequistão,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),82.5,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-UZB,Usbequistão,anos_escolaridade,Anos de escola esperados para uma criança,13.6688,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-UZB,Usbequistão,spar,"Preparação para epidemias (OMS, 0 a 100)",71.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-UZB,Usbequistão,cpi,Perceção da corrupção (TI; 100 = muito limpo),32.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-UZB,Usbequistão,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-UZB,Usbequistão,dep_cereais,Cereais importados,55.7214,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-UZB,Usbequistão,democracia,"Democracia (V-Dem, 0 a 100)",7.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
-UZB,Usbequistão,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",12.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-UZB,Usbequistão,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",23.4,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
-UZB,Usbequistão,rsf,Liberdade de imprensa (RSF; 0 = mais livre),50.74,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-UZB,Usbequistão,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",64.3,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
-UZB,Usbequistão,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
-UZB,Usbequistão,tfr,Filhos por mulher,3.486,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-UZB,Usbequistão,dependencia_idosos,População com 65 ou mais anos,6.0693,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-UZB,Usbequistão,saldo_migratorio,Saldo migratório,-0.0189,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-UZB,Usbequistão,neet,Jovens sem estudar nem trabalhar,25.781,2025,triangulado,Imputação prudente: percentil 25 de 35 países (mesmo grupo de rendimento),Sem dado recente: valor estimado a partir de países parecidos
-UZB,Usbequistão,populacao,População (milhões de habitantes),37.0534,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-UZB,Usbequistão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),147.0381,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-UZB,Usbequistão,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),11.0059,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
-UZB,Usbequistão,despesa_saude,Despesa total em saúde (% do PIB),6.7431,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-UZB,Usbequistão,despesa_educacao,Despesa pública em educação (% do PIB),5.4729,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-UZB,Usbequistão,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.1042,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
-UZB,Usbequistão,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),11.381,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-UZB,Usbequistão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),34.7381,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-UZB,Usbequistão,mulheres_parlamento,Mulheres no parlamento (% dos lugares),38.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-UZB,Usbequistão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.085,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-UZB,Usbequistão,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),13.0578,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
-UZB,Usbequistão,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),5.0123,2024,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
-UZB,Usbequistão,massa_monetaria,Massa monetária (M2) (% do PIB),20.4676,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
-UZB,Usbequistão,poupanca,Poupança nacional (% do PIB),29.6046,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-UZB,Usbequistão,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",20.4652,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-UZB,Usbequistão,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),1.1058,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
-UZB,Usbequistão,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),1.7339,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-UZB,Usbequistão,bolsa,Valor das empresas cotadas em bolsa (% do PIB),16.1182,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
-UZB,Usbequistão,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),59.6584,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-UZB,Usbequistão,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),32.3653,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-UZB,Usbequistão,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),6.5,2021,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-UZB,Usbequistão,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),24.2,2025,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
-UZB,Usbequistão,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",32.7714,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-UZB,Usbequistão,stress_hidrico,Água doce retirada face à disponível (%),123.0284,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
-UZB,Usbequistão,exportacoes,Exportações de bens e serviços (% do PIB),22.036,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-UZB,Usbequistão,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.0418,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-UZB,Usbequistão,populacao_urbana,População a viver em cidades (%),51.0173,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-UZB,Usbequistão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),62.871,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-UZB,Usbequistão,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1294.37,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
-UZB,Usbequistão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),311.296,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-UZB,Usbequistão,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),30559.9,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-UZB,Usbequistão,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",474.0751,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-UZB,Usbequistão,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.6228,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-UZB,Usbequistão,spi,Qualidade das estatísticas oficiais (pontos em 100),81.4908,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-UZB,Usbequistão,renovaveis,Energia renovável (% do consumo final),1.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-UZB,Usbequistão,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",20.7224,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-UZB,Usbequistão,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),44.384,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
-UZB,Usbequistão,inflacao_dezembro,Inflação de dezembro a dezembro (%),7.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+UZB,Uzbequistão,crescimento_pib,Crescimento da economia,7.7,2025,medido,FMI WEO (NGDP_RPCH),
+UZB,Uzbequistão,pib_pc_ppp,Renda média por pessoa,13601.2917,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+UZB,Uzbequistão,fbkf,Investimento,34.0135,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+UZB,Uzbequistão,producao_industrial,Crescimento da indústria,8.3935,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+UZB,Uzbequistão,emprego_agricultura,Emprego na agricultura,25.1979,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+UZB,Uzbequistão,va_manufatura,Peso da indústria transformadora,20.7717,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+UZB,Uzbequistão,inflacao_ipc,Inflação,8.8,2025,medido,FMI WEO (PCPIPCH),
+UZB,Uzbequistão,juros_reais,"Juros, descontada a inflação",7.9462,2024,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+UZB,Uzbequistão,credito_privado,Crédito a famílias e empresas,31.209,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+UZB,Uzbequistão,npl,Crédito malparado,3.8879,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+UZB,Uzbequistão,credit_gap,Crédito acima do ritmo habitual,-5.3227,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+UZB,Uzbequistão,capital_bancario,capital_bancario,13.3386,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+UZB,Uzbequistão,saldo_fiscal,Saldo do orçamento antes de juros,-0.9247,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+UZB,Uzbequistão,receita,Receita do Estado,25.7222,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+UZB,Uzbequistão,juros_receita,Juros da dívida pública,2.8068,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+UZB,Uzbequistão,divida_publica,Dívida pública,28.6,2025,medido,FMI WEO (GGXWDG_NGDP),
+UZB,Uzbequistão,balanca_comercial,Exportações menos importações,-13.3285,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+UZB,Uzbequistão,conta_corrente,Saldo com o exterior,-3.9,2025,medido,FMI WEO (BCA_NGDPD),
+UZB,Uzbequistão,reservas_meses,Reservas em moeda estrangeira,13.5932,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+UZB,Uzbequistão,divida_externa,Dívida externa,59.7207,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+UZB,Uzbequistão,servico_divida,Pagamento da dívida externa,29.2304,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+UZB,Uzbequistão,ied_liquido,Investimento estrangeiro líquido,2.9342,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+UZB,Uzbequistão,remessas,Dinheiro enviado por emigrantes,14.3506,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+UZB,Uzbequistão,dep_energia,Energia importada,27.6539,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+UZB,Uzbequistão,desemprego,Desemprego,4.622,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+UZB,Uzbequistão,informalidade,Emprego precário (por conta própria ou familiar),33.3154,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+UZB,Uzbequistão,informalidade_oit,Emprego informal (sem contrato nem proteção social),33.3154,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
+UZB,Uzbequistão,gini,Desigualdade de renda,0.327,2025,medido,Banco Mundial WDI (SI.POV.GINI),
+UZB,Uzbequistão,pobreza_monetaria,Pobreza extrema,2.3,2025,medido,Banco Mundial WDI (SI.POV.DDAY),
+UZB,Uzbequistão,mortalidade_infantil,Mortalidade infantil,12.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+UZB,Uzbequistão,oop_saude,Saúde paga do próprio bolso,64.0592,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+UZB,Uzbequistão,matricula_superior,Acesso ao ensino superior,59.8087,2025,medido,Banco Mundial WDI (SE.TER.ENRR),
+UZB,Uzbequistão,lays,Anos de escola com aprendizagem efetiva,9.1334,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+UZB,Uzbequistão,suicidio,Taxa de suicídio,8.34,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+UZB,Uzbequistão,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",1.7295,2021,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
+UZB,Uzbequistão,casamento_infantil,Casamento antes dos 18 anos,3.4,2022,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+UZB,Uzbequistão,wgi_ge,Eficácia do governo,39.7059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+UZB,Uzbequistão,agua,Acesso a água potável,97.2905,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+UZB,Uzbequistão,saneamento,Acesso a saneamento,96.5478,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+UZB,Uzbequistão,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+UZB,Uzbequistão,movel,Celulares,110.492,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+UZB,Uzbequistão,internet,Usuários de internet,89.5055,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+UZB,Uzbequistão,produtividade,Crescimento da produtividade,6.555,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+UZB,Uzbequistão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),81.4908,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+UZB,Uzbequistão,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+UZB,Uzbequistão,medicos,Médicos,2.805,2021,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+UZB,Uzbequistão,conclusao_primario,Crianças que acabam o ensino primário,83.5769,2025,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+UZB,Uzbequistão,cozinha_limpa,Casas que cozinham com gás ou eletricidade,94.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+UZB,Uzbequistão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),18.8119,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+UZB,Uzbequistão,wgi_pv,Estabilidade política,47.5728,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+UZB,Uzbequistão,wgi_rq,Qualidade das regras para empresas,33.3333,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+UZB,Uzbequistão,wgi_cc,Controle da corrupção,29.6117,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+UZB,Uzbequistão,estado_direito,Estado de direito,30.5825,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+UZB,Uzbequistão,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,6.5285,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+UZB,Uzbequistão,participacao_feminina,Mulheres no mercado de trabalho,55.6964,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+UZB,Uzbequistão,emp,Pressão sobre a moeda,-5.345,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+UZB,Uzbequistão,divida_curto_prazo,Dívida externa a pagar num ano,13.8208,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+UZB,Uzbequistão,protecao_social,Pessoas com alguma proteção social,56.0,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+UZB,Uzbequistão,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.692,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+UZB,Uzbequistão,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),5.71,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+UZB,Uzbequistão,esperanca_vida,Expectativa de vida,72.528,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+UZB,Uzbequistão,homicidios,Homicídios,1.3988,2021,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+UZB,Uzbequistão,refugiados,Refugiados que fugiram do país,0.0139,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+UZB,Uzbequistão,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),82.5,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+UZB,Uzbequistão,anos_escolaridade,Anos de escola esperados para uma criança,13.6688,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+UZB,Uzbequistão,spar,"Preparação para epidemias (OMS, 0 a 100)",71.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+UZB,Uzbequistão,cpi,Percepção da corrupção (TI; 100 = muito limpo),32.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+UZB,Uzbequistão,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+UZB,Uzbequistão,dep_cereais,Cereais importados,55.7214,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+UZB,Uzbequistão,democracia,"Democracia (V-Dem, 0 a 100)",7.9,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+UZB,Uzbequistão,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",12.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+UZB,Uzbequistão,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",23.4,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+UZB,Uzbequistão,rsf,Liberdade de imprensa (RSF; 0 = mais livre),50.74,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+UZB,Uzbequistão,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",64.3,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+UZB,Uzbequistão,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+UZB,Uzbequistão,tfr,Filhos por mulher,3.486,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+UZB,Uzbequistão,dependencia_idosos,População com 65 ou mais anos,6.0693,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+UZB,Uzbequistão,saldo_migratorio,Saldo migratório,-0.0189,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+UZB,Uzbequistão,neet,Jovens sem estudar nem trabalhar,25.781,2025,triangulado,Imputação prudente: percentil 25 de 35 países (mesmo grupo de renda),Sem dado recente: valor estimado a partir de países parecidos
+UZB,Uzbequistão,populacao,População (milhões de habitantes),37.0534,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+UZB,Uzbequistão,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),147.0381,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+UZB,Uzbequistão,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),11.0059,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+UZB,Uzbequistão,despesa_saude,Despesa total em saúde (% do PIB),6.7431,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+UZB,Uzbequistão,despesa_educacao,Despesa pública em educação (% do PIB),5.4729,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+UZB,Uzbequistão,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.1042,2024,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+UZB,Uzbequistão,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),11.381,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+UZB,Uzbequistão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),34.7381,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+UZB,Uzbequistão,mulheres_parlamento,Mulheres no parlamento (% dos lugares),38.0,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+UZB,Uzbequistão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.085,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+UZB,Uzbequistão,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),13.0578,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+UZB,Uzbequistão,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),5.0123,2024,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+UZB,Uzbequistão,massa_monetaria,Massa monetária (M2) (% do PIB),20.4676,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+UZB,Uzbequistão,poupanca,Poupança nacional (% do PIB),29.6046,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+UZB,Uzbequistão,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",20.4652,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+UZB,Uzbequistão,ajuda_externa,Ajuda externa recebida (% da renda nacional),1.1058,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+UZB,Uzbequistão,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),1.7339,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+UZB,Uzbequistão,bolsa,Valor das empresas cotadas em bolsa (% do PIB),16.1182,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+UZB,Uzbequistão,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),59.6584,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+UZB,Uzbequistão,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),32.3653,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+UZB,Uzbequistão,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),6.5,2021,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+UZB,Uzbequistão,rendimento_top10,Parte da renda dos 10% mais ricos (%),24.2,2025,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+UZB,Uzbequistão,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",32.7714,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+UZB,Uzbequistão,stress_hidrico,Água doce retirada face à disponível (%),123.0284,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+UZB,Uzbequistão,exportacoes,Exportações de bens e serviços (% do PIB),22.036,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+UZB,Uzbequistão,ied_entradas,Investimento estrangeiro que entra (% do PIB),3.0418,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+UZB,Uzbequistão,populacao_urbana,População a viver em cidades (%),51.0173,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+UZB,Uzbequistão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),62.871,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+UZB,Uzbequistão,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1294.37,2022,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+UZB,Uzbequistão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),311.296,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+UZB,Uzbequistão,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),30559.9,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+UZB,Uzbequistão,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",474.0751,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+UZB,Uzbequistão,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.6228,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+UZB,Uzbequistão,spi,Qualidade das estatísticas oficiais (pontos em 100),81.4908,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+UZB,Uzbequistão,renovaveis,Energia renovável (% do consumo final),1.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+UZB,Uzbequistão,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",20.7224,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+UZB,Uzbequistão,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),44.384,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+UZB,Uzbequistão,inflacao_dezembro,Inflação de dezembro a dezembro (%),7.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

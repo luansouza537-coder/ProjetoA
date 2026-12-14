@@ -7,7 +7,7 @@ versao: "7.0"
 ignorar_dados: [spar, dep_cereais, pobreza_multidim, pefa]   # acrescentados na v7.1, v7.3 e v7.6
 
 # 8. Sem nota sem economia (correção de dezembro de 2026, caso de Cuba): além de 5 blocos com dados, é
-#    preciso pelo menos um dos blocos macroeconómicos centrais com ≥ 50% dos dados. Sem isso a nota
+#    preciso pelo menos um dos blocos macroeconômicos centrais com ≥ 50% dos dados. Sem isso a nota
 #    vinha só de indicadores sociais e políticos (e de valores estimados) e parecia mais precisa do que é.
 cobertura_minima:
   pelo_menos_um_macro: [B, C, D]
@@ -15,7 +15,7 @@ cobertura_minima:
 blocos:
   B:
     indicadores:
-      # 1. EMP (pressão cambial) passa a ser calculada: liga também o alerta grave «EMP > 2 dp».
+      # 1. EMP (pressão cambial) passa a ser calculada: liga também o alerta grave “EMP > 2 dp”.
       # 2. Endividamento privado: crédito (em U, como na v6.8) + dívida das famílias (FMI Global Debt Database).
       credito_privado: null
       endividamento_privado:
@@ -36,12 +36,12 @@ blocos:
       divida_curto_prazo: {nome: "Dívida externa de curto prazo (% das reservas)", peso: 6, escala: {tipo: banda, verde: 30, vermelho: 100}, janela: macro}
   E:
     indicadores:
-      # 5. Saúde: entra a esperança de vida.
+      # 5. Saúde: entra a expectativa de vida.
       saude_linha:
         sub:
           mortalidade_infantil: {peso: 35}
           oop_saude: {peso: 25}
-          esperanca_vida: {nome: "Esperança de vida à nascença (anos)", peso: 40, escala: {tipo: banda, verde: 80, vermelho: 65}, janela: indice_anual}
+          esperanca_vida: {nome: "Expectativa de vida à nascença (anos)", peso: 40, escala: {tipo: banda, verde: 80, vermelho: 65}, janela: indice_anual}
       # 6. Direitos laborais: cumprimento medido pela OIT (ODS 8.8.2; 0 = melhor, 10 = pior) em vez do ITUC.
       ituc: {nome: "Direitos laborais — cumprimento (OIT, 0 a 10; 0 = melhor)", escala: {tipo: banda, verde: 1, vermelho: 5, mid: null}}
   F1:

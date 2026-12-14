@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 USA,Estados Unidos,crescimento_pib,Crescimento da economia,2.3,2025,medido,FMI WEO (NGDP_RPCH),
-USA,Estados Unidos,pib_pc_ppp,Rendimento médio por pessoa,90026.5163,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+USA,Estados Unidos,pib_pc_ppp,Renda média por pessoa,90026.5163,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 USA,Estados Unidos,fbkf,Investimento,21.3498,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 USA,Estados Unidos,emprego_agricultura,Emprego na agricultura,1.5249,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
 USA,Estados Unidos,va_manufatura,Peso da indústria transformadora,10.525,2021,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
@@ -25,7 +25,7 @@ USA,Estados Unidos,desemprego,Desemprego,4.198,2025,medido,Banco Mundial WDI (SL
 USA,Estados Unidos,informalidade,Emprego precário (por conta própria ou familiar),3.8098,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 USA,Estados Unidos,neet,Jovens sem estudar nem trabalhar,11.59,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 USA,Estados Unidos,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.8098,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-USA,Estados Unidos,gini,Desigualdade de rendimentos,0.418,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+USA,Estados Unidos,gini,Desigualdade de renda,0.418,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 USA,Estados Unidos,pobreza_monetaria,Pobreza extrema,1.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 USA,Estados Unidos,mortalidade_infantil,Mortalidade infantil,5.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 USA,Estados Unidos,oop_saude,Saúde paga do próprio bolso,10.9272,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -36,8 +36,8 @@ USA,Estados Unidos,wgi_ge,Eficácia do governo,84.8039,2025,calculado pelo méto
 USA,Estados Unidos,agua,Acesso a água potável,99.9804,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 USA,Estados Unidos,saneamento,Acesso a saneamento,99.6183,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 USA,Estados Unidos,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-USA,Estados Unidos,movel,Telemóveis,113.1905,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-USA,Estados Unidos,internet,Utilizadores de internet,94.6938,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+USA,Estados Unidos,movel,Celulares,113.1905,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+USA,Estados Unidos,internet,Usuários de internet,94.6938,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 USA,Estados Unidos,produtividade,Crescimento da produtividade,1.9578,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 USA,Estados Unidos,pefa,Qualidade das estatísticas oficiais (Banco Mundial),90.0588,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 USA,Estados Unidos,vacinacao,Crianças vacinadas contra o sarampo,92.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -47,7 +47,7 @@ USA,Estados Unidos,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100
 USA,Estados Unidos,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),72.2772,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 USA,Estados Unidos,wgi_pv,Estabilidade política,34.466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 USA,Estados Unidos,wgi_rq,Qualidade das regras para empresas,85.2941,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-USA,Estados Unidos,wgi_cc,Controlo da corrupção,79.1262,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+USA,Estados Unidos,wgi_cc,Controle da corrupção,79.1262,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 USA,Estados Unidos,estado_direito,Estado de direito,77.6699,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 USA,Estados Unidos,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,17.2956,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 USA,Estados Unidos,participacao_feminina,Mulheres no mercado de trabalho,84.0213,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -55,14 +55,14 @@ USA,Estados Unidos,divida_familias,Dívida das famílias,69.3537,2024,medido,FMI
 USA,Estados Unidos,protecao_social,Pessoas com alguma proteção social,78.8,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 USA,Estados Unidos,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.824,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 USA,Estados Unidos,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),3.83,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-USA,Estados Unidos,esperanca_vida,Esperança de vida,78.8902,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+USA,Estados Unidos,esperanca_vida,Expectativa de vida,78.8902,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 USA,Estados Unidos,homicidios,Homicídios,5.7634,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 USA,Estados Unidos,refugiados,Refugiados que fugiram do país,0.0011,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 USA,Estados Unidos,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),91.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 USA,Estados Unidos,anos_escolaridade,Anos de escola esperados para uma criança,15.7784,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 USA,Estados Unidos,spar,"Preparação para epidemias (OMS, 0 a 100)",84.4615,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-USA,Estados Unidos,cpi,Perceção da corrupção (TI; 100 = muito limpo),65.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-USA,Estados Unidos,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+USA,Estados Unidos,cpi,Percepção da corrupção (TI; 100 = muito limpo),65.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+USA,Estados Unidos,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 USA,Estados Unidos,dep_cereais,Cereais importados,4.6175,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 USA,Estados Unidos,democracia,"Democracia (V-Dem, 0 a 100)",57.1,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 USA,Estados Unidos,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",81.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -74,7 +74,7 @@ USA,Estados Unidos,tfr,Filhos por mulher,1.6265,2024,projeção,Banco Mundial WD
 USA,Estados Unidos,dependencia_idosos,População com 65 ou mais anos,18.3872,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 USA,Estados Unidos,saldo_migratorio,Saldo migratório,0.3601,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 USA,Estados Unidos,populacao,População (milhões de habitantes),341.7849,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-USA,Estados Unidos,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),30769.7,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+USA,Estados Unidos,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),30769.7,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 USA,Estados Unidos,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),10.7695,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 USA,Estados Unidos,despesa_saude,Despesa total em saúde (% do PIB),16.6941,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 USA,Estados Unidos,despesa_educacao,Despesa pública em educação (% do PIB),5.4204,2021,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -94,7 +94,7 @@ USA,Estados Unidos,bolsa,Valor das empresas cotadas em bolsa (% do PIB),224.0446
 USA,Estados Unidos,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),97.0231,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 USA,Estados Unidos,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),9.6916,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
 USA,Estados Unidos,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),3.8,2022,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-USA,Estados Unidos,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),30.7,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+USA,Estados Unidos,rendimento_top10,Parte da renda dos 10% mais ricos (%),30.7,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 USA,Estados Unidos,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",6.968,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 USA,Estados Unidos,stress_hidrico,Água doce retirada face à disponível (%),28.1553,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 USA,Estados Unidos,exportacoes,Exportações de bens e serviços (% do PIB),10.9747,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -109,6 +109,6 @@ USA,Estados Unidos,capital_humano,"Capital humano: produtividade que uma crianç
 USA,Estados Unidos,spi,Qualidade das estatísticas oficiais (pontos em 100),90.0588,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 USA,Estados Unidos,renovaveis,Energia renovável (% do consumo final),10.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 USA,Estados Unidos,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",13.4639,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-USA,Estados Unidos,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),55.807,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+USA,Estados Unidos,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),55.807,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 USA,Estados Unidos,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),10.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 USA,Estados Unidos,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.8,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

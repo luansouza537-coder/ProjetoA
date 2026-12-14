@@ -1,108 +1,108 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-IRN,Irão,crescimento_pib,Crescimento da economia,-0.9,2025,medido,FMI WEO (NGDP_RPCH),
-IRN,Irão,pib_pc_ppp,Rendimento médio por pessoa,19699.2194,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-IRN,Irão,fbkf,Investimento,28.7981,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-IRN,Irão,producao_industrial,Crescimento da indústria,-4.7759,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-IRN,Irão,emprego_agricultura,Emprego na agricultura,13.6239,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-IRN,Irão,va_manufatura,Peso da indústria transformadora,20.5909,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-IRN,Irão,inflacao_ipc,Inflação,50.6,2025,medido,FMI WEO (PCPIPCH),
-IRN,Irão,juros_reais,"Juros, descontada a inflação",3.4498,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
-IRN,Irão,credito_privado,Crédito a famílias e empresas,57.8313,2016,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-IRN,Irão,credit_gap,Crédito acima do ritmo habitual,1.5166,2016,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-IRN,Irão,saldo_fiscal,Saldo do orçamento antes de juros,-3.2892,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-IRN,Irão,receita,Receita do Estado,9.2732,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-IRN,Irão,juros_receita,Juros da dívida pública,21.6966,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-IRN,Irão,divida_publica,Dívida pública,35.6,2025,medido,FMI WEO (GGXWDG_NGDP),
-IRN,Irão,balanca_comercial,Exportações menos importações,-8.7339,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-IRN,Irão,conta_corrente,Saldo com o exterior,3.3,2025,medido,FMI WEO (BCA_NGDPD),
-IRN,Irão,divida_externa,Dívida externa,2.7541,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
-IRN,Irão,servico_divida,Pagamento da dívida externa,0.2338,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
-IRN,Irão,ied_liquido,Investimento estrangeiro líquido,0.0356,2000,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-IRN,Irão,remessas,Dinheiro enviado por emigrantes,0.5497,2004,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-IRN,Irão,dep_energia,Energia importada,-27.7552,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
-IRN,Irão,desemprego,Desemprego,8.301,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-IRN,Irão,informalidade,Emprego precário (por conta própria ou familiar),39.5226,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-IRN,Irão,neet,Jovens sem estudar nem trabalhar,24.322,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
-IRN,Irão,informalidade_oit,Emprego informal (sem contrato nem proteção social),39.5226,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-IRN,Irão,gini,Desigualdade de rendimentos,0.359,2023,medido,Banco Mundial WDI (SI.POV.GINI),
-IRN,Irão,pobreza_monetaria,Pobreza extrema,2.5,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
-IRN,Irão,mortalidade_infantil,Mortalidade infantil,10.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-IRN,Irão,oop_saude,Saúde paga do próprio bolso,43.1453,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-IRN,Irão,matricula_superior,Acesso ao ensino superior,58.6839,2022,medido,Banco Mundial WDI (SE.TER.ENRR),
-IRN,Irão,lays,Anos de escola com aprendizagem efetiva,8.1925,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-IRN,Irão,suicidio,Taxa de suicídio,4.07,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-IRN,Irão,casamento_infantil,Casamento antes dos 18 anos,16.7,2010,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
-IRN,Irão,wgi_ge,Eficácia do governo,16.1765,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-IRN,Irão,agua,Acesso a água potável,97.8521,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-IRN,Irão,saneamento,Acesso a saneamento,90.4583,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-IRN,Irão,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-IRN,Irão,movel,Telemóveis,174.0664,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-IRN,Irão,internet,Utilizadores de internet,85.3404,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-IRN,Irão,produtividade,Crescimento da produtividade,-3.37,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-IRN,Irão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),63.5175,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-IRN,Irão,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-IRN,Irão,medicos,Médicos,1.811,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-IRN,Irão,conclusao_primario,Crianças que acabam o ensino primário,97.4372,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-IRN,Irão,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-IRN,Irão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),8.9109,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-IRN,Irão,wgi_pv,Estabilidade política,8.7379,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-IRN,Irão,wgi_rq,Qualidade das regras para empresas,4.902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-IRN,Irão,wgi_cc,Controlo da corrupção,14.0777,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-IRN,Irão,estado_direito,Estado de direito,13.1068,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-IRN,Irão,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,68.034,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-IRN,Irão,participacao_feminina,Mulheres no mercado de trabalho,20.8406,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-IRN,Irão,protecao_social,Pessoas com alguma proteção social,100.0,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-IRN,Irão,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.673,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-IRN,Irão,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),10.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-IRN,Irão,esperanca_vida,Esperança de vida,77.854,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-IRN,Irão,homicidios,Homicídios,2.3754,2014,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-IRN,Irão,refugiados,Refugiados que fugiram do país,0.1709,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-IRN,Irão,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),31.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-IRN,Irão,anos_escolaridade,Anos de escola esperados para uma criança,14.095,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-IRN,Irão,spar,"Preparação para epidemias (OMS, 0 a 100)",73.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-IRN,Irão,cpi,Perceção da corrupção (TI; 100 = muito limpo),23.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-IRN,Irão,subnutricao,Pessoas subnutridas,6.7,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-IRN,Irão,dep_cereais,Cereais importados,21.8529,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-IRN,Irão,democracia,"Democracia (V-Dem, 0 a 100)",10.3,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
-IRN,Irão,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",10.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-IRN,Irão,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",16.6,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
-IRN,Irão,rsf,Liberdade de imprensa (RSF; 0 = mais livre),72.7,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-IRN,Irão,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",32.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
-IRN,Irão,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
-IRN,Irão,tfr,Filhos por mulher,1.684,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-IRN,Irão,dependencia_idosos,População com 65 ou mais anos,8.5811,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-IRN,Irão,saldo_migratorio,Saldo migratório,0.1264,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-IRN,Irão,populacao,População (milhões de habitantes),92.4177,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-IRN,Irão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),362.6821,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-IRN,Irão,despesa_saude,Despesa total em saúde (% do PIB),6.0254,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-IRN,Irão,despesa_educacao,Despesa pública em educação (% do PIB),2.8244,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-IRN,Irão,despesa_militar,Despesa militar (% do PIB),2.0916,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-IRN,Irão,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.7267,2021,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
-IRN,Irão,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),21.9,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-IRN,Irão,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),12.0604,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-IRN,Irão,mulheres_parlamento,Mulheres no parlamento (% dos lugares),4.9123,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-IRN,Irão,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),9.0533,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-IRN,Irão,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),39.6671,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
-IRN,Irão,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",30.4481,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-IRN,Irão,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),0.0527,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
-IRN,Irão,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.814,2022,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-IRN,Irão,bolsa,Valor das empresas cotadas em bolsa (% do PIB),51.1842,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
-IRN,Irão,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),91.061,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-IRN,Irão,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),41.5363,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-IRN,Irão,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),28.2,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
-IRN,Irão,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",40.2454,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-IRN,Irão,stress_hidrico,Água doce retirada face à disponível (%),81.2891,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
-IRN,Irão,exportacoes,Exportações de bens e serviços (% do PIB),25.7544,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-IRN,Irão,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.454,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-IRN,Irão,populacao_urbana,População a viver em cidades (%),77.3762,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-IRN,Irão,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),45.015,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-IRN,Irão,salario_minimo,Salário mínimo nacional (dólares PPP por mês),465.617,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-IRN,Irão,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),58071.89,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-IRN,Irão,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",432.1082,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-IRN,Irão,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.5934,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-IRN,Irão,spi,Qualidade das estatísticas oficiais (pontos em 100),63.5175,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-IRN,Irão,renovaveis,Energia renovável (% do consumo final),0.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-IRN,Irão,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",10.5654,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-IRN,Irão,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),34.953,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
-IRN,Irão,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),37.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
-IRN,Irão,inflacao_dezembro,Inflação de dezembro a dezembro (%),71.8,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+IRN,Irã,crescimento_pib,Crescimento da economia,-0.9,2025,medido,FMI WEO (NGDP_RPCH),
+IRN,Irã,pib_pc_ppp,Renda média por pessoa,19699.2194,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+IRN,Irã,fbkf,Investimento,28.7981,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+IRN,Irã,producao_industrial,Crescimento da indústria,-4.7759,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+IRN,Irã,emprego_agricultura,Emprego na agricultura,13.6239,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+IRN,Irã,va_manufatura,Peso da indústria transformadora,20.5909,2024,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+IRN,Irã,inflacao_ipc,Inflação,50.6,2025,medido,FMI WEO (PCPIPCH),
+IRN,Irã,juros_reais,"Juros, descontada a inflação",3.4498,2016,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+IRN,Irã,credito_privado,Crédito a famílias e empresas,57.8313,2016,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+IRN,Irã,credit_gap,Crédito acima do ritmo habitual,1.5166,2016,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+IRN,Irã,saldo_fiscal,Saldo do orçamento antes de juros,-3.2892,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+IRN,Irã,receita,Receita do Estado,9.2732,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+IRN,Irã,juros_receita,Juros da dívida pública,21.6966,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+IRN,Irã,divida_publica,Dívida pública,35.6,2025,medido,FMI WEO (GGXWDG_NGDP),
+IRN,Irã,balanca_comercial,Exportações menos importações,-8.7339,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+IRN,Irã,conta_corrente,Saldo com o exterior,3.3,2025,medido,FMI WEO (BCA_NGDPD),
+IRN,Irã,divida_externa,Dívida externa,2.7541,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+IRN,Irã,servico_divida,Pagamento da dívida externa,0.2338,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+IRN,Irã,ied_liquido,Investimento estrangeiro líquido,0.0356,2000,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+IRN,Irã,remessas,Dinheiro enviado por emigrantes,0.5497,2004,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+IRN,Irã,dep_energia,Energia importada,-27.7552,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+IRN,Irã,desemprego,Desemprego,8.301,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+IRN,Irã,informalidade,Emprego precário (por conta própria ou familiar),39.5226,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+IRN,Irã,neet,Jovens sem estudar nem trabalhar,24.322,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+IRN,Irã,informalidade_oit,Emprego informal (sem contrato nem proteção social),39.5226,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
+IRN,Irã,gini,Desigualdade de renda,0.359,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+IRN,Irã,pobreza_monetaria,Pobreza extrema,2.5,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+IRN,Irã,mortalidade_infantil,Mortalidade infantil,10.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+IRN,Irã,oop_saude,Saúde paga do próprio bolso,43.1453,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+IRN,Irã,matricula_superior,Acesso ao ensino superior,58.6839,2022,medido,Banco Mundial WDI (SE.TER.ENRR),
+IRN,Irã,lays,Anos de escola com aprendizagem efetiva,8.1925,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+IRN,Irã,suicidio,Taxa de suicídio,4.07,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+IRN,Irã,casamento_infantil,Casamento antes dos 18 anos,16.7,2010,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+IRN,Irã,wgi_ge,Eficácia do governo,16.1765,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+IRN,Irã,agua,Acesso a água potável,97.8521,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+IRN,Irã,saneamento,Acesso a saneamento,90.4583,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+IRN,Irã,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+IRN,Irã,movel,Celulares,174.0664,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+IRN,Irã,internet,Usuários de internet,85.3404,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+IRN,Irã,produtividade,Crescimento da produtividade,-3.37,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+IRN,Irã,pefa,Qualidade das estatísticas oficiais (Banco Mundial),63.5175,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+IRN,Irã,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+IRN,Irã,medicos,Médicos,1.811,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+IRN,Irã,conclusao_primario,Crianças que acabam o ensino primário,97.4372,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+IRN,Irã,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+IRN,Irã,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),8.9109,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+IRN,Irã,wgi_pv,Estabilidade política,8.7379,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+IRN,Irã,wgi_rq,Qualidade das regras para empresas,4.902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+IRN,Irã,wgi_cc,Controle da corrupção,14.0777,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+IRN,Irã,estado_direito,Estado de direito,13.1068,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+IRN,Irã,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,68.034,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+IRN,Irã,participacao_feminina,Mulheres no mercado de trabalho,20.8406,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+IRN,Irã,protecao_social,Pessoas com alguma proteção social,100.0,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+IRN,Irã,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.673,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+IRN,Irã,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),10.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+IRN,Irã,esperanca_vida,Expectativa de vida,77.854,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+IRN,Irã,homicidios,Homicídios,2.3754,2014,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+IRN,Irã,refugiados,Refugiados que fugiram do país,0.1709,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+IRN,Irã,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),31.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+IRN,Irã,anos_escolaridade,Anos de escola esperados para uma criança,14.095,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+IRN,Irã,spar,"Preparação para epidemias (OMS, 0 a 100)",73.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+IRN,Irã,cpi,Percepção da corrupção (TI; 100 = muito limpo),23.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+IRN,Irã,subnutricao,Pessoas subnutridas,6.7,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+IRN,Irã,dep_cereais,Cereais importados,21.8529,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+IRN,Irã,democracia,"Democracia (V-Dem, 0 a 100)",10.3,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+IRN,Irã,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",10.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+IRN,Irã,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",16.6,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+IRN,Irã,rsf,Liberdade de imprensa (RSF; 0 = mais livre),72.7,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+IRN,Irã,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",32.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+IRN,Irã,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+IRN,Irã,tfr,Filhos por mulher,1.684,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+IRN,Irã,dependencia_idosos,População com 65 ou mais anos,8.5811,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+IRN,Irã,saldo_migratorio,Saldo migratório,0.1264,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+IRN,Irã,populacao,População (milhões de habitantes),92.4177,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+IRN,Irã,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),362.6821,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+IRN,Irã,despesa_saude,Despesa total em saúde (% do PIB),6.0254,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+IRN,Irã,despesa_educacao,Despesa pública em educação (% do PIB),2.8244,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+IRN,Irã,despesa_militar,Despesa militar (% do PIB),2.0916,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+IRN,Irã,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.7267,2021,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+IRN,Irã,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),21.9,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+IRN,Irã,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),12.0604,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+IRN,Irã,mulheres_parlamento,Mulheres no parlamento (% dos lugares),4.9123,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+IRN,Irã,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),9.0533,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+IRN,Irã,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),39.6671,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+IRN,Irã,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",30.4481,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+IRN,Irã,ajuda_externa,Ajuda externa recebida (% da renda nacional),0.0527,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+IRN,Irã,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),0.814,2022,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+IRN,Irã,bolsa,Valor das empresas cotadas em bolsa (% do PIB),51.1842,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+IRN,Irã,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),91.061,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+IRN,Irã,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),41.5363,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+IRN,Irã,rendimento_top10,Parte da renda dos 10% mais ricos (%),28.2,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+IRN,Irã,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",40.2454,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+IRN,Irã,stress_hidrico,Água doce retirada face à disponível (%),81.2891,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+IRN,Irã,exportacoes,Exportações de bens e serviços (% do PIB),25.7544,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+IRN,Irã,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.454,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+IRN,Irã,populacao_urbana,População a viver em cidades (%),77.3762,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+IRN,Irã,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),45.015,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+IRN,Irã,salario_minimo,Salário mínimo nacional (dólares PPP por mês),465.617,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+IRN,Irã,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),58071.89,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+IRN,Irã,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",432.1082,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+IRN,Irã,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.5934,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+IRN,Irã,spi,Qualidade das estatísticas oficiais (pontos em 100),63.5175,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+IRN,Irã,renovaveis,Energia renovável (% do consumo final),0.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+IRN,Irã,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",10.5654,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+IRN,Irã,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),34.953,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+IRN,Irã,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),37.7,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+IRN,Irã,inflacao_dezembro,Inflação de dezembro a dezembro (%),71.8,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

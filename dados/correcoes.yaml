@@ -48,7 +48,7 @@ correcoes:
     acao: anular
     motivo: "série modelada da ONU (−0,2% por ano) que ignora o êxodo de 2022–2024, estimado em mais de 1 milhão de pessoas"
 
-  # --- dados oficiais duvidosos, sem alternativa fiável: ficam com aviso ---
+  # --- dados oficiais duvidosos, sem alternativa confiável: ficam com aviso ---
   - pais: VEN
     indicadores: [homicidios, subnutricao]
     anos: [2019, 2025]
@@ -63,7 +63,7 @@ correcoes:
     indicador: gini
     anos: [2015, 2025]
     acao: aviso
-    motivo: "Gini calculado sobre o consumo e não sobre o rendimento: subestima a desigualdade face aos outros países"
+    motivo: "Gini calculado sobre o consumo e não sobre a renda: subestima a desigualdade face aos outros países"
   - pais: SLV
     indicador: servico_divida
     anos: [2023, 2025]
@@ -78,7 +78,7 @@ correcoes:
     indicador: combustiveis_exportacoes
     anos: [2021, 2024]
     acao: anular
-    motivo: "≈0% desde 2021 contra 45–53% antes, num país exportador de petróleo: falha de registo da fonte"
+    motivo: "≈0% desde 2021 contra 45–53% antes, num país exportador de petróleo: falha de registro da fonte"
   - pais: LAO
     indicador: combustiveis_exportacoes
     ano: 2023
@@ -88,7 +88,7 @@ correcoes:
     indicador: combustiveis_exportacoes
     ano: 2024
     acao: aviso
-    motivo: "88% em 2024 contra 18–33% antes; coincide com o início da exportação de crude pelo oleoduto do Benim, mas o salto está por confirmar"
+    motivo: "88% em 2024 contra 18–33% antes; coincide com o início da exportação de crude pelo oleoduto do Benin, mas o salto está por confirmar"
   - pais: [GNQ, TCD]
     indicador: capital_bancario
     ano: 2023

@@ -5,7 +5,7 @@ versao: "7.8"
 
 # Os indicadores do Banco Mundial (WGI) são percentis: metade dos países fica sempre abaixo de 50. Na v6.9 a escala
 # passou a 30 → 0 e 85 → 100, o que dava 36 a um país exatamente a meio da tabela e 0 a um terço dos países
-# (o Brasil, entre os percentis 31 e 41, tinha 9 em 100 em «Governação e justiça»). A escala volta a ser quase
+# (o Brasil, entre os percentis 31 e 41, tinha 9 em 100 em “Governação e justiça”). A escala volta a ser quase
 # linear: percentil 10 → 0, percentil 90 → 100 (a meio da tabela, 50). A proteção que a v6.9 queria — países ricos
 # sem liberdades não chegarem a Forte — é feita pelo teto das liberdades (área H < 25), que se mantém.
 blocos:
@@ -21,7 +21,7 @@ blocos:
           wgi_pv: {escala: {tipo: banda, verde: 90, vermelho: 10}}
           wgi_rq: {escala: {tipo: banda, verde: 90, vermelho: 10}}
           wgi_cc: {escala: {tipo: banda, verde: 90, vermelho: 10}}
-          # Índice de Perceção da Corrupção (0–100, absoluto; mediana mundial ≈ 42): 15 → 0, 75 → 100.
+          # Índice de Percepção da Corrupção (0–100, absoluto; mediana mundial ≈ 42): 15 → 0, 75 → 100.
           cpi: {escala: {tipo: banda, verde: 75, vermelho: 15}}
       estado_direito: {escala: {tipo: banda, verde: 90, vermelho: 10}}
   H:

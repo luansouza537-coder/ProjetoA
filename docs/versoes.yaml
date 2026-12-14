@@ -1,8 +1,8 @@
 # Cada versão do método: data em que passou a ser a usada no site (vigência) e resumo de uma linha.
-# Ao criar uma versão nova, acrescentar aqui uma entrada; o documento técnico do site lê este ficheiro.
+# Ao criar uma versão nova, acrescentar aqui uma entrada; o documento técnico do site lê este arquivo.
 v6.7: {data: 2026-12-12, resumo: "Documento original completo do método (base de todas as versões seguintes)."}
 v6.8: {data: 2026-12-12, resumo: "Teto institucional (sem instituições mínimas não há Forte), crédito privado em U e informalidade automática."}
-v6.9: {data: 2026-12-12, resumo: "A democracia passa a pesar mais e os dados políticos em falta deixam de favorecer regimes fechados."}
+v6.9: {data: 2026-12-12, resumo: "A democracia passa a pesar mais e os dados políticos faltantes deixam de favorecer regimes fechados."}
 v7.0: {data: 2026-12-12, resumo: "Dados novos (pressão sobre a moeda, dívida das famílias, dívida de curto prazo) e pesos revistos."}
 v7.1: {data: 2026-12-12, resumo: "Mais fontes automáticas (capacidade sanitária, dependência de cereais) e pesos da saúde revistos."}
 v7.2: {data: 2026-12-13, resumo: "Dívida sobretudo em moeda estrangeira tem limites mais baixos; alerta de risco bancário."}

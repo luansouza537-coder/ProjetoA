@@ -25,7 +25,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="motor", description="Sistema de Análise de País — motor de cálculo")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    a = sub.add_parser("analisar", help="analisar um país a partir de um ficheiro de dados YAML")
+    a = sub.add_parser("analisar", help="analisar um país a partir de um arquivo de dados YAML")
     a.add_argument("dados")
     a.add_argument("--config", default=str(RAIZ / "config" / "v6.7.yaml"))
     a.add_argument("--saida", default=str(RAIZ / "relatorios"))

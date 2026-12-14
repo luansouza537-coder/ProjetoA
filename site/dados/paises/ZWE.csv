@@ -1,113 +1,113 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-ZWE,Zimbabué,crescimento_pib,Crescimento da economia,8.3,2025,medido,FMI WEO (NGDP_RPCH),
-ZWE,Zimbabué,pib_pc_ppp,Rendimento médio por pessoa,6470.4161,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-ZWE,Zimbabué,fbkf,Investimento,7.9296,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-ZWE,Zimbabué,producao_industrial,Crescimento da indústria,7.7802,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-ZWE,Zimbabué,emprego_agricultura,Emprego na agricultura,54.3115,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-ZWE,Zimbabué,va_manufatura,Peso da indústria transformadora,14.9081,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-ZWE,Zimbabué,inflacao_ipc,Inflação,81.4,2025,medido,FMI WEO (PCPIPCH),
-ZWE,Zimbabué,juros_reais,"Juros, descontada a inflação",-20.0745,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
-ZWE,Zimbabué,credito_privado,Crédito a famílias e empresas,6.4777,2023,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-ZWE,Zimbabué,credit_gap,Crédito acima do ritmo habitual,2.1944,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-ZWE,Zimbabué,saldo_fiscal,Saldo do orçamento antes de juros,0.6433,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-ZWE,Zimbabué,receita,Receita do Estado,14.3232,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-ZWE,Zimbabué,juros_receita,Juros da dívida pública,3.6209,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-ZWE,Zimbabué,divida_publica,Dívida pública,38.0,2025,medido,FMI WEO (GGXWDG_NGDP),
-ZWE,Zimbabué,balanca_comercial,Exportações menos importações,-5.3911,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-ZWE,Zimbabué,conta_corrente,Saldo com o exterior,3.6,2025,medido,FMI WEO (BCA_NGDPD),
-ZWE,Zimbabué,reservas_meses,Reservas em moeda estrangeira,0.5194,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-ZWE,Zimbabué,divida_externa,Dívida externa,31.5941,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
-ZWE,Zimbabué,servico_divida,Pagamento da dívida externa,18.8559,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
-ZWE,Zimbabué,ied_liquido,Investimento estrangeiro líquido,1.1209,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-ZWE,Zimbabué,remessas,Dinheiro enviado por emigrantes,8.4531,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-ZWE,Zimbabué,dep_energia,Energia importada,15.1658,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
-ZWE,Zimbabué,desemprego,Desemprego,9.293,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-ZWE,Zimbabué,informalidade,Emprego precário (por conta própria ou familiar),68.2139,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-ZWE,Zimbabué,neet,Jovens sem estudar nem trabalhar,28.821,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
-ZWE,Zimbabué,informalidade_oit,Emprego informal (sem contrato nem proteção social),84.306,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-ZWE,Zimbabué,gini,Desigualdade de rendimentos,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-ZWE,Zimbabué,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-ZWE,Zimbabué,mortalidade_infantil,Mortalidade infantil,62.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-ZWE,Zimbabué,oop_saude,Saúde paga do próprio bolso,10.6348,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-ZWE,Zimbabué,matricula_superior,Acesso ao ensino superior,7.7491,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
-ZWE,Zimbabué,lays,Anos de escola com aprendizagem efetiva,7.0066,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-ZWE,Zimbabué,suicidio,Taxa de suicídio,17.34,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-ZWE,Zimbabué,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",25.8,2019,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
-ZWE,Zimbabué,casamento_infantil,Casamento antes dos 18 anos,33.7,2019,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
-ZWE,Zimbabué,wgi_ge,Eficácia do governo,14.7059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-ZWE,Zimbabué,agua,Acesso a água potável,67.211,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-ZWE,Zimbabué,saneamento,Acesso a saneamento,34.6415,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-ZWE,Zimbabué,eletricidade,Acesso a eletricidade,62.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-ZWE,Zimbabué,movel,Telemóveis,94.2452,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-ZWE,Zimbabué,internet,Utilizadores de internet,41.6428,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-ZWE,Zimbabué,produtividade,Crescimento da produtividade,4.888,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-ZWE,Zimbabué,pefa,Qualidade das estatísticas oficiais (Banco Mundial),66.8021,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-ZWE,Zimbabué,vacinacao,Crianças vacinadas contra o sarampo,90.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-ZWE,Zimbabué,medicos,Médicos,0.136,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-ZWE,Zimbabué,conclusao_primario,Crianças que acabam o ensino primário,85.9608,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-ZWE,Zimbabué,cozinha_limpa,Casas que cozinham com gás ou eletricidade,37.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-ZWE,Zimbabué,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),14.8515,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-ZWE,Zimbabué,wgi_pv,Estabilidade política,16.0194,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-ZWE,Zimbabué,wgi_rq,Qualidade das regras para empresas,8.8235,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-ZWE,Zimbabué,wgi_cc,Controlo da corrupção,10.1942,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-ZWE,Zimbabué,estado_direito,Estado de direito,12.6214,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-ZWE,Zimbabué,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,2.9112,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-ZWE,Zimbabué,participacao_feminina,Mulheres no mercado de trabalho,83.6947,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-ZWE,Zimbabué,emp,Pressão sobre a moeda,37129.9881,2008,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
-ZWE,Zimbabué,divida_curto_prazo,Dívida externa a pagar num ano,818.0164,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-ZWE,Zimbabué,protecao_social,Pessoas com alguma proteção social,16.4,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-ZWE,Zimbabué,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.425,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-ZWE,Zimbabué,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),5.8,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-ZWE,Zimbabué,esperanca_vida,Esperança de vida,63.064,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-ZWE,Zimbabué,homicidios,Homicídios,6.7583,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-ZWE,Zimbabué,refugiados,Refugiados que fugiram do país,0.0391,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-ZWE,Zimbabué,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),86.875,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-ZWE,Zimbabué,anos_escolaridade,Anos de escola esperados para uma criança,10.7913,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-ZWE,Zimbabué,spar,"Preparação para epidemias (OMS, 0 a 100)",54.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-ZWE,Zimbabué,cpi,Perceção da corrupção (TI; 100 = muito limpo),21.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-ZWE,Zimbabué,subnutricao,Pessoas subnutridas,18.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-ZWE,Zimbabué,dep_cereais,Cereais importados,67.3284,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-ZWE,Zimbabué,democracia,"Democracia (V-Dem, 0 a 100)",14.7,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
-ZWE,Zimbabué,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",25.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-ZWE,Zimbabué,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",41.4,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
-ZWE,Zimbabué,rsf,Liberdade de imprensa (RSF; 0 = mais livre),43.12,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-ZWE,Zimbabué,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",72.7,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
-ZWE,Zimbabué,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
-ZWE,Zimbabué,tfr,Filhos por mulher,3.674,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-ZWE,Zimbabué,dependencia_idosos,População com 65 ou mais anos,3.5615,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-ZWE,Zimbabué,saldo_migratorio,Saldo migratório,-0.3218,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-ZWE,Zimbabué,populacao,População (milhões de habitantes),16.9508,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-ZWE,Zimbabué,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),51.2156,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-ZWE,Zimbabué,despesa_saude,Despesa total em saúde (% do PIB),2.926,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-ZWE,Zimbabué,despesa_educacao,Despesa pública em educação (% do PIB),0.3848,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-ZWE,Zimbabué,despesa_militar,Despesa militar (% do PIB),0.5646,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-ZWE,Zimbabué,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),15.548,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-ZWE,Zimbabué,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),1.9387,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-ZWE,Zimbabué,mulheres_parlamento,Mulheres no parlamento (% dos lugares),30.1075,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-ZWE,Zimbabué,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.7728,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-ZWE,Zimbabué,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),8.1786,2023,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
-ZWE,Zimbabué,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),34.6161,2023,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
-ZWE,Zimbabué,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),40.1199,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
-ZWE,Zimbabué,massa_monetaria,Massa monetária (M2) (% do PIB),11.2046,2023,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
-ZWE,Zimbabué,poupanca,Poupança nacional (% do PIB),10.7047,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-ZWE,Zimbabué,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",6.3985,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-ZWE,Zimbabué,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),2.2284,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
-ZWE,Zimbabué,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),2.798,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-ZWE,Zimbabué,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),49.5216,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-ZWE,Zimbabué,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),25.9,2024,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-ZWE,Zimbabué,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),40.5,2019,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
-ZWE,Zimbabué,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",15.0255,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-ZWE,Zimbabué,stress_hidrico,Água doce retirada face à disponível (%),46.0916,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
-ZWE,Zimbabué,exportacoes,Exportações de bens e serviços (% do PIB),18.0564,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-ZWE,Zimbabué,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.8842,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-ZWE,Zimbabué,populacao_urbana,População a viver em cidades (%),40.4951,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-ZWE,Zimbabué,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),68.538,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-ZWE,Zimbabué,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),15546.22,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-ZWE,Zimbabué,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",396.1388,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-ZWE,Zimbabué,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.4669,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-ZWE,Zimbabué,spi,Qualidade das estatísticas oficiais (pontos em 100),66.8021,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-ZWE,Zimbabué,renovaveis,Energia renovável (% do consumo final),82.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-ZWE,Zimbabué,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",56.3649,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-ZWE,Zimbabué,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),60.333,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
-ZWE,Zimbabué,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),70.1,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
-ZWE,Zimbabué,inflacao_dezembro,Inflação de dezembro a dezembro (%),15.0,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+ZWE,Zimbábue,crescimento_pib,Crescimento da economia,8.3,2025,medido,FMI WEO (NGDP_RPCH),
+ZWE,Zimbábue,pib_pc_ppp,Renda média por pessoa,6470.4161,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+ZWE,Zimbábue,fbkf,Investimento,7.9296,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+ZWE,Zimbábue,producao_industrial,Crescimento da indústria,7.7802,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+ZWE,Zimbábue,emprego_agricultura,Emprego na agricultura,54.3115,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+ZWE,Zimbábue,va_manufatura,Peso da indústria transformadora,14.9081,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+ZWE,Zimbábue,inflacao_ipc,Inflação,81.4,2025,medido,FMI WEO (PCPIPCH),
+ZWE,Zimbábue,juros_reais,"Juros, descontada a inflação",-20.0745,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+ZWE,Zimbábue,credito_privado,Crédito a famílias e empresas,6.4777,2023,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+ZWE,Zimbábue,credit_gap,Crédito acima do ritmo habitual,2.1944,2023,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+ZWE,Zimbábue,saldo_fiscal,Saldo do orçamento antes de juros,0.6433,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+ZWE,Zimbábue,receita,Receita do Estado,14.3232,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+ZWE,Zimbábue,juros_receita,Juros da dívida pública,3.6209,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+ZWE,Zimbábue,divida_publica,Dívida pública,38.0,2025,medido,FMI WEO (GGXWDG_NGDP),
+ZWE,Zimbábue,balanca_comercial,Exportações menos importações,-5.3911,2024,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+ZWE,Zimbábue,conta_corrente,Saldo com o exterior,3.6,2025,medido,FMI WEO (BCA_NGDPD),
+ZWE,Zimbábue,reservas_meses,Reservas em moeda estrangeira,0.5194,2024,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+ZWE,Zimbábue,divida_externa,Dívida externa,31.5941,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+ZWE,Zimbábue,servico_divida,Pagamento da dívida externa,18.8559,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+ZWE,Zimbábue,ied_liquido,Investimento estrangeiro líquido,1.1209,2024,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+ZWE,Zimbábue,remessas,Dinheiro enviado por emigrantes,8.4531,2024,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+ZWE,Zimbábue,dep_energia,Energia importada,15.1658,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+ZWE,Zimbábue,desemprego,Desemprego,9.293,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+ZWE,Zimbábue,informalidade,Emprego precário (por conta própria ou familiar),68.2139,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+ZWE,Zimbábue,neet,Jovens sem estudar nem trabalhar,28.821,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+ZWE,Zimbábue,informalidade_oit,Emprego informal (sem contrato nem proteção social),84.306,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
+ZWE,Zimbábue,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+ZWE,Zimbábue,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+ZWE,Zimbábue,mortalidade_infantil,Mortalidade infantil,62.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+ZWE,Zimbábue,oop_saude,Saúde paga do próprio bolso,10.6348,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+ZWE,Zimbábue,matricula_superior,Acesso ao ensino superior,7.7491,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+ZWE,Zimbábue,lays,Anos de escola com aprendizagem efetiva,7.0066,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+ZWE,Zimbábue,suicidio,Taxa de suicídio,17.34,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+ZWE,Zimbábue,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",25.8,2019,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
+ZWE,Zimbábue,casamento_infantil,Casamento antes dos 18 anos,33.7,2019,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+ZWE,Zimbábue,wgi_ge,Eficácia do governo,14.7059,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+ZWE,Zimbábue,agua,Acesso a água potável,67.211,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+ZWE,Zimbábue,saneamento,Acesso a saneamento,34.6415,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+ZWE,Zimbábue,eletricidade,Acesso a eletricidade,62.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+ZWE,Zimbábue,movel,Celulares,94.2452,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+ZWE,Zimbábue,internet,Usuários de internet,41.6428,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+ZWE,Zimbábue,produtividade,Crescimento da produtividade,4.888,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+ZWE,Zimbábue,pefa,Qualidade das estatísticas oficiais (Banco Mundial),66.8021,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+ZWE,Zimbábue,vacinacao,Crianças vacinadas contra o sarampo,90.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+ZWE,Zimbábue,medicos,Médicos,0.136,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+ZWE,Zimbábue,conclusao_primario,Crianças que acabam o ensino primário,85.9608,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+ZWE,Zimbábue,cozinha_limpa,Casas que cozinham com gás ou eletricidade,37.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+ZWE,Zimbábue,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),14.8515,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+ZWE,Zimbábue,wgi_pv,Estabilidade política,16.0194,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+ZWE,Zimbábue,wgi_rq,Qualidade das regras para empresas,8.8235,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+ZWE,Zimbábue,wgi_cc,Controle da corrupção,10.1942,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+ZWE,Zimbábue,estado_direito,Estado de direito,12.6214,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+ZWE,Zimbábue,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,2.9112,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+ZWE,Zimbábue,participacao_feminina,Mulheres no mercado de trabalho,83.6947,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+ZWE,Zimbábue,emp,Pressão sobre a moeda,37129.9881,2008,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+ZWE,Zimbábue,divida_curto_prazo,Dívida externa a pagar num ano,818.0164,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+ZWE,Zimbábue,protecao_social,Pessoas com alguma proteção social,16.4,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+ZWE,Zimbábue,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.425,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+ZWE,Zimbábue,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),5.8,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+ZWE,Zimbábue,esperanca_vida,Expectativa de vida,63.064,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+ZWE,Zimbábue,homicidios,Homicídios,6.7583,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+ZWE,Zimbábue,refugiados,Refugiados que fugiram do país,0.0391,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+ZWE,Zimbábue,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),86.875,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+ZWE,Zimbábue,anos_escolaridade,Anos de escola esperados para uma criança,10.7913,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+ZWE,Zimbábue,spar,"Preparação para epidemias (OMS, 0 a 100)",54.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+ZWE,Zimbábue,cpi,Percepção da corrupção (TI; 100 = muito limpo),21.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+ZWE,Zimbábue,subnutricao,Pessoas subnutridas,18.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+ZWE,Zimbábue,dep_cereais,Cereais importados,67.3284,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+ZWE,Zimbábue,democracia,"Democracia (V-Dem, 0 a 100)",14.7,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+ZWE,Zimbábue,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",25.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+ZWE,Zimbábue,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",41.4,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+ZWE,Zimbábue,rsf,Liberdade de imprensa (RSF; 0 = mais livre),43.12,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+ZWE,Zimbábue,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",72.7,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+ZWE,Zimbábue,regime,regime,1.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+ZWE,Zimbábue,tfr,Filhos por mulher,3.674,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+ZWE,Zimbábue,dependencia_idosos,População com 65 ou mais anos,3.5615,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+ZWE,Zimbábue,saldo_migratorio,Saldo migratório,-0.3218,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+ZWE,Zimbábue,populacao,População (milhões de habitantes),16.9508,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+ZWE,Zimbábue,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),51.2156,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+ZWE,Zimbábue,despesa_saude,Despesa total em saúde (% do PIB),2.926,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+ZWE,Zimbábue,despesa_educacao,Despesa pública em educação (% do PIB),0.3848,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+ZWE,Zimbábue,despesa_militar,Despesa militar (% do PIB),0.5646,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+ZWE,Zimbábue,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),15.548,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+ZWE,Zimbábue,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),1.9387,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+ZWE,Zimbábue,mulheres_parlamento,Mulheres no parlamento (% dos lugares),30.1075,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+ZWE,Zimbábue,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.7728,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+ZWE,Zimbábue,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),8.1786,2023,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+ZWE,Zimbábue,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),34.6161,2023,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+ZWE,Zimbábue,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),40.1199,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+ZWE,Zimbábue,massa_monetaria,Massa monetária (M2) (% do PIB),11.2046,2023,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+ZWE,Zimbábue,poupanca,Poupança nacional (% do PIB),10.7047,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+ZWE,Zimbábue,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",6.3985,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+ZWE,Zimbábue,ajuda_externa,Ajuda externa recebida (% da renda nacional),2.2284,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+ZWE,Zimbábue,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),2.798,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+ZWE,Zimbábue,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),49.5216,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+ZWE,Zimbábue,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),25.9,2024,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+ZWE,Zimbábue,rendimento_top10,Parte da renda dos 10% mais ricos (%),40.5,2019,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+ZWE,Zimbábue,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",15.0255,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+ZWE,Zimbábue,stress_hidrico,Água doce retirada face à disponível (%),46.0916,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+ZWE,Zimbábue,exportacoes,Exportações de bens e serviços (% do PIB),18.0564,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+ZWE,Zimbábue,ied_entradas,Investimento estrangeiro que entra (% do PIB),1.8842,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+ZWE,Zimbábue,populacao_urbana,População a viver em cidades (%),40.4951,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+ZWE,Zimbábue,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),68.538,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+ZWE,Zimbábue,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),15546.22,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+ZWE,Zimbábue,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",396.1388,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+ZWE,Zimbábue,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.4669,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+ZWE,Zimbábue,spi,Qualidade das estatísticas oficiais (pontos em 100),66.8021,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+ZWE,Zimbábue,renovaveis,Energia renovável (% do consumo final),82.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+ZWE,Zimbábue,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",56.3649,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+ZWE,Zimbábue,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),60.333,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+ZWE,Zimbábue,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),70.1,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+ZWE,Zimbábue,inflacao_dezembro,Inflação de dezembro a dezembro (%),15.0,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

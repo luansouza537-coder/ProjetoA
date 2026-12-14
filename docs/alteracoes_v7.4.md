@@ -4,10 +4,10 @@
 crédito para estimar a tendência e falha em muitos países. A configuração está em `config/v7.4.yaml` (herda a v7.3).
 A nota e as classes não mudam.
 
-## Alerta «crédito a subir depressa»
+## Alerta “crédito subindo rápido”
 
 - **Regra:** crédito ao setor privado (% do PIB, Banco Mundial `FS.AST.PRVT.GD.ZS`) mais de 20 p.p. acima do valor
-  de há 5 anos. Categoria `alerta`: aparece em «A acompanhar» e não conta para a escada de vetos.
+  de há 5 anos. Categoria `alerta`: aparece em “A acompanhar” e não conta para a escada de vetos.
 - **Motor:** o veto genérico por indicador aceita `variacao_5a: true` (usa valor − valor de há 5 anos).
 - **Calibração (2005–2014, sem contar países já em crise bancária, 1 398 países-ano):**
 

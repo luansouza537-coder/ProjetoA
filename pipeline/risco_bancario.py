@@ -1,7 +1,7 @@
 """Risco de crise bancária: um indicador à parte, fora da nota.
 
 Porquê à parte: no backtest a nota antecipa defaults e crises cambiais (AUC 0,75), mas não as bancárias.
-As crises bancárias acontecem sobretudo em países ricos com crédito a crescer depressa (2007–2008), que têm notas
+As crises bancárias acontecem sobretudo em países ricos com crédito crescendo rápido (2007–2008), que têm notas
 altas. Este índice usa só os sinais que antecipam crises bancárias:
 
     sinal                                         0 (seguro) … 100 (risco)   AUC sozinho (1998–2014)
@@ -12,7 +12,7 @@ altas. Este índice usa só os sinais que antecipam crises bancárias:
     capital dos bancos (baixo = risco)            12 → 6% dos ativos          0,68
 
 Índice = média dos sinais com dados recentes (pelo menos 2). Calibração: crise bancária nos 3 anos seguintes,
-1998–2014. AUC do índice 0,79; só entre países de rendimento alto 0,75, contra 0,55 do PIB per capita, por isso
+1998–2014. AUC do índice 0,79; só entre países de renda alta 0,75, contra 0,55 do PIB per capita, por isso
 não mede só a riqueza. Os limites dos sinais são números redondos escolhidos antes do teste, não ajustados a ele.
 """
 from __future__ import annotations

@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 PER,Peru,crescimento_pib,Crescimento da economia,3.4,2025,medido,FMI WEO (NGDP_RPCH),
-PER,Peru,pib_pc_ppp,Rendimento médio por pessoa,18816.1046,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+PER,Peru,pib_pc_ppp,Renda média por pessoa,18816.1046,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 PER,Peru,fbkf,Investimento,20.5153,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 PER,Peru,producao_industrial,Crescimento da indústria,2.9304,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 PER,Peru,emprego_agricultura,Emprego na agricultura,23.1346,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -27,7 +27,7 @@ PER,Peru,desemprego,Desemprego,5.117,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.
 PER,Peru,informalidade,Emprego precário (por conta própria ou familiar),47.5135,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 PER,Peru,neet,Jovens sem estudar nem trabalhar,22.779,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 PER,Peru,informalidade_oit,Emprego informal (sem contrato nem proteção social),70.463,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-PER,Peru,gini,Desigualdade de rendimentos,0.401,2024,medido,Banco Mundial WDI (SI.POV.GINI),
+PER,Peru,gini,Desigualdade de renda,0.401,2024,medido,Banco Mundial WDI (SI.POV.GINI),
 PER,Peru,pobreza_monetaria,Pobreza extrema,5.1,2024,medido,Banco Mundial WDI (SI.POV.DDAY),
 PER,Peru,mortalidade_infantil,Mortalidade infantil,11.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 PER,Peru,oop_saude,Saúde paga do próprio bolso,26.9829,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -40,8 +40,8 @@ PER,Peru,wgi_ge,Eficácia do governo,42.1569,2025,calculado pelo método,Banco M
 PER,Peru,agua,Acesso a água potável,95.6371,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 PER,Peru,saneamento,Acesso a saneamento,78.7732,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 PER,Peru,eletricidade,Acesso a eletricidade,96.5,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-PER,Peru,movel,Telemóveis,124.6235,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-PER,Peru,internet,Utilizadores de internet,81.9571,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+PER,Peru,movel,Celulares,124.6235,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+PER,Peru,internet,Usuários de internet,81.9571,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 PER,Peru,produtividade,Crescimento da produtividade,1.7265,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 PER,Peru,pefa,Qualidade das estatísticas oficiais (Banco Mundial),81.9813,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 PER,Peru,vacinacao,Crianças vacinadas contra o sarampo,89.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -51,7 +51,7 @@ PER,Peru,cozinha_limpa,Casas que cozinham com gás ou eletricidade,93.0,2024,med
 PER,Peru,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),49.505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 PER,Peru,wgi_pv,Estabilidade política,25.7282,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 PER,Peru,wgi_rq,Qualidade das regras para empresas,59.3137,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-PER,Peru,wgi_cc,Controlo da corrupção,26.699,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+PER,Peru,wgi_cc,Controle da corrupção,26.699,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 PER,Peru,estado_direito,Estado de direito,29.6117,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 PER,Peru,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,5.719,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 PER,Peru,participacao_feminina,Mulheres no mercado de trabalho,80.4303,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -61,14 +61,14 @@ PER,Peru,divida_curto_prazo,Dívida externa a pagar num ano,13.2177,2024,medido,
 PER,Peru,protecao_social,Pessoas com alguma proteção social,30.15,2024,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 PER,Peru,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.654,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 PER,Peru,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),4.81,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-PER,Peru,esperanca_vida,Esperança de vida,77.941,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+PER,Peru,esperanca_vida,Expectativa de vida,77.941,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 PER,Peru,homicidios,Homicídios,8.6048,2021,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 PER,Peru,refugiados,Refugiados que fugiram do país,0.0228,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 PER,Peru,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),95.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 PER,Peru,anos_escolaridade,Anos de escola esperados para uma criança,15.6211,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 PER,Peru,spar,"Preparação para epidemias (OMS, 0 a 100)",38.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-PER,Peru,cpi,Perceção da corrupção (TI; 100 = muito limpo),31.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-PER,Peru,subnutricao,Pessoas subnutridas,5.7,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+PER,Peru,cpi,Percepção da corrupção (TI; 100 = muito limpo),31.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+PER,Peru,subnutricao,Pessoas subnutridas,5.7,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 PER,Peru,dep_cereais,Cereais importados,55.3587,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 PER,Peru,democracia,"Democracia (V-Dem, 0 a 100)",50.6,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 PER,Peru,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",66.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -80,7 +80,7 @@ PER,Peru,tfr,Filhos por mulher,1.965,2024,projeção,Banco Mundial WDI (SP.DYN.T
 PER,Peru,dependencia_idosos,População com 65 ou mais anos,9.4666,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 PER,Peru,saldo_migratorio,Saldo migratório,0.0345,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 PER,Peru,populacao,População (milhões de habitantes),34.5767,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-PER,Peru,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),334.8547,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+PER,Peru,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),334.8547,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 PER,Peru,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),15.9189,2021,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 PER,Peru,despesa_saude,Despesa total em saúde (% do PIB),5.6379,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 PER,Peru,despesa_educacao,Despesa pública em educação (% do PIB),4.3578,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -96,13 +96,13 @@ PER,Peru,spread_juros,Diferença entre juros de empréstimos e de depósitos (po
 PER,Peru,massa_monetaria,Massa monetária (M2) (% do PIB),61.5778,2022,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 PER,Peru,poupanca,Poupança nacional (% do PIB),24.0476,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
 PER,Peru,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",12.7247,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-PER,Peru,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),0.231,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+PER,Peru,ajuda_externa,Ajuda externa recebida (% da renda nacional),0.231,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 PER,Peru,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),5.2137,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 PER,Peru,bolsa,Valor das empresas cotadas em bolsa (% do PIB),31.4052,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
 PER,Peru,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),59.3099,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 PER,Peru,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),44.4424,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
 PER,Peru,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),11.5,2023,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-PER,Peru,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),30.3,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+PER,Peru,rendimento_top10,Parte da renda dos 10% mais ricos (%),30.3,2024,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 PER,Peru,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",31.0939,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 PER,Peru,stress_hidrico,Água doce retirada face à disponível (%),4.8284,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 PER,Peru,exportacoes,Exportações de bens e serviços (% do PIB),29.9698,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -117,6 +117,6 @@ PER,Peru,capital_humano,"Capital humano: produtividade que uma criança nascida 
 PER,Peru,spi,Qualidade das estatísticas oficiais (pontos em 100),81.9813,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 PER,Peru,renovaveis,Energia renovável (% do consumo final),30.6,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 PER,Peru,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",69.6421,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-PER,Peru,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),43.619,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+PER,Peru,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),43.619,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 PER,Peru,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),33.6,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 PER,Peru,inflacao_dezembro,Inflação de dezembro a dezembro (%),1.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

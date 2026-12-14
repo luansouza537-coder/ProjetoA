@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 ISL,Islândia,crescimento_pib,Crescimento da economia,1.1,2025,medido,FMI WEO (NGDP_RPCH),
-ISL,Islândia,pib_pc_ppp,Rendimento médio por pessoa,83431.2131,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+ISL,Islândia,pib_pc_ppp,Renda média por pessoa,83431.2131,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 ISL,Islândia,fbkf,Investimento,26.6612,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 ISL,Islândia,producao_industrial,Crescimento da indústria,-1.2253,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 ISL,Islândia,emprego_agricultura,Emprego na agricultura,3.6066,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -26,8 +26,8 @@ ISL,Islândia,desemprego,Desemprego,3.625,2025,medido,Banco Mundial WDI (SL.UEM.
 ISL,Islândia,informalidade,Emprego precário (por conta própria ou familiar),8.3973,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ISL,Islândia,neet,Jovens sem estudar nem trabalhar,3.998,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ISL,Islândia,informalidade_oit,Emprego informal (sem contrato nem proteção social),8.3973,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-ISL,Islândia,gini,Desigualdade de rendimentos,0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
-ISL,Islândia,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+ISL,Islândia,gini,Desigualdade de renda,0.337,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+ISL,Islândia,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 29 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 ISL,Islândia,mortalidade_infantil,Mortalidade infantil,2.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ISL,Islândia,oop_saude,Saúde paga do próprio bolso,14.8799,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 ISL,Islândia,matricula_superior,Acesso ao ensino superior,76.5201,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -37,8 +37,8 @@ ISL,Islândia,wgi_ge,Eficácia do governo,92.6471,2025,calculado pelo método,Ba
 ISL,Islândia,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 ISL,Islândia,saneamento,Acesso a saneamento,98.778,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 ISL,Islândia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-ISL,Islândia,movel,Telemóveis,120.9275,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-ISL,Islândia,internet,Utilizadores de internet,98.2092,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+ISL,Islândia,movel,Celulares,120.9275,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+ISL,Islândia,internet,Usuários de internet,98.2092,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 ISL,Islândia,produtividade,Crescimento da produtividade,-0.2117,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 ISL,Islândia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),81.4704,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 ISL,Islândia,vacinacao,Crianças vacinadas contra o sarampo,97.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -48,7 +48,7 @@ ISL,Islândia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,20
 ISL,Islândia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),92.5743,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 ISL,Islândia,wgi_pv,Estabilidade política,94.1748,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 ISL,Islândia,wgi_rq,Qualidade das regras para empresas,86.2745,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-ISL,Islândia,wgi_cc,Controlo da corrupção,95.1456,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+ISL,Islândia,wgi_cc,Controle da corrupção,95.1456,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 ISL,Islândia,estado_direito,Estado de direito,94.6602,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 ISL,Islândia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,1.4601,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 ISL,Islândia,participacao_feminina,Mulheres no mercado de trabalho,87.9426,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -57,14 +57,14 @@ ISL,Islândia,divida_familias,Dívida das famílias,72.6556,2023,medido,FMI Glob
 ISL,Islândia,protecao_social,Pessoas com alguma proteção social,81.9,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 ISL,Islândia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.92,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 ISL,Islândia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.0,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-ISL,Islândia,esperanca_vida,Esperança de vida,82.8098,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+ISL,Islândia,esperanca_vida,Expectativa de vida,82.8098,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 ISL,Islândia,homicidios,Homicídios,1.2901,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 ISL,Islândia,refugiados,Refugiados que fugiram do país,0.0,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 ISL,Islândia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),97.5,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 ISL,Islândia,anos_escolaridade,Anos de escola esperados para uma criança,18.1349,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 ISL,Islândia,spar,"Preparação para epidemias (OMS, 0 a 100)",78.2308,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-ISL,Islândia,cpi,Perceção da corrupção (TI; 100 = muito limpo),77.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-ISL,Islândia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+ISL,Islândia,cpi,Percepção da corrupção (TI; 100 = muito limpo),77.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+ISL,Islândia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 ISL,Islândia,dep_cereais,Cereais importados,96.922,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 ISL,Islândia,democracia,"Democracia (V-Dem, 0 a 100)",72.0,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 ISL,Islândia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",95.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -76,7 +76,7 @@ ISL,Islândia,tfr,Filhos por mulher,1.56,2024,projeção,Banco Mundial WDI (SP.D
 ISL,Islândia,dependencia_idosos,População com 65 ou mais anos,15.977,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 ISL,Islândia,saldo_migratorio,Saldo migratório,0.6904,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 ISL,Islândia,populacao,População (milhões de habitantes),0.3924,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-ISL,Islândia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),38.5825,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+ISL,Islândia,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),38.5825,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 ISL,Islândia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),23.1575,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 ISL,Islândia,despesa_saude,Despesa total em saúde (% do PIB),8.9836,2024,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 ISL,Islândia,despesa_educacao,Despesa pública em educação (% do PIB),7.308,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -93,7 +93,7 @@ ISL,Islândia,poupanca,Poupança nacional (% do PIB),22.6014,2025,contexto (não
 ISL,Islândia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0001,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
 ISL,Islândia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),53.9723,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 ISL,Islândia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),99.8548,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-ISL,Islândia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),22.4,2019,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+ISL,Islândia,rendimento_top10,Parte da renda dos 10% mais ricos (%),22.4,2019,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 ISL,Islândia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",4.933,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 ISL,Islândia,stress_hidrico,Água doce retirada face à disponível (%),0.3941,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 ISL,Islândia,exportacoes,Exportações de bens e serviços (% do PIB),40.1138,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -108,6 +108,6 @@ ISL,Islândia,capital_humano,"Capital humano: produtividade que uma criança nas
 ISL,Islândia,spi,Qualidade das estatísticas oficiais (pontos em 100),81.4704,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 ISL,Islândia,renovaveis,Energia renovável (% do consumo final),82.4,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 ISL,Islândia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",83.6455,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-ISL,Islândia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),63.627,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+ISL,Islândia,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),63.627,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 ISL,Islândia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),7.9,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 ISL,Islândia,inflacao_dezembro,Inflação de dezembro a dezembro (%),4.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

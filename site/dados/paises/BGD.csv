@@ -1,119 +1,119 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-BGD,Bangladeche,crescimento_pib,Crescimento da economia,3.5,2025,medido,FMI WEO (NGDP_RPCH),
-BGD,Bangladeche,pib_pc_ppp,Rendimento médio por pessoa,10153.7084,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-BGD,Bangladeche,fbkf,Investimento,28.5411,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-BGD,Bangladeche,producao_industrial,Crescimento da indústria,3.7108,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-BGD,Bangladeche,emprego_agricultura,Emprego na agricultura,44.2601,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-BGD,Bangladeche,va_manufatura,Peso da indústria transformadora,22.4414,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-BGD,Bangladeche,inflacao_ipc,Inflação,10.0,2025,medido,FMI WEO (PCPIPCH),
-BGD,Bangladeche,juros_reais,"Juros, descontada a inflação",1.9704,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
-BGD,Bangladeche,credito_privado,Crédito a famílias e empresas,34.5043,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-BGD,Bangladeche,npl,Crédito malparado,18.9608,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-BGD,Bangladeche,credit_gap,Crédito acima do ritmo habitual,-5.6089,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-BGD,Bangladeche,capital_bancario,capital_bancario,2.2941,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
-BGD,Bangladeche,saldo_fiscal,Saldo do orçamento antes de juros,-0.8772,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-BGD,Bangladeche,receita,Receita do Estado,7.9678,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-BGD,Bangladeche,juros_receita,Juros da dívida pública,28.3912,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-BGD,Bangladeche,divida_publica,Dívida pública,42.0,2025,medido,FMI WEO (GGXWDG_NGDP),
-BGD,Bangladeche,balanca_comercial,Exportações menos importações,-5.7184,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-BGD,Bangladeche,conta_corrente,Saldo com o exterior,0.0,2025,medido,FMI WEO (BCA_NGDPD),
-BGD,Bangladeche,reservas_meses,Reservas em moeda estrangeira,3.9121,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-BGD,Bangladeche,divida_externa,Dívida externa,23.5654,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
-BGD,Bangladeche,servico_divida,Pagamento da dívida externa,15.7254,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
-BGD,Bangladeche,ied_liquido,Investimento estrangeiro líquido,0.3835,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-BGD,Bangladeche,remessas,Dinheiro enviado por emigrantes,7.4244,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-BGD,Bangladeche,dep_energia,Energia importada,48.476,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
-BGD,Bangladeche,desemprego,Desemprego,3.778,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-BGD,Bangladeche,informalidade,Emprego precário (por conta própria ou familiar),57.3483,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-BGD,Bangladeche,neet,Jovens sem estudar nem trabalhar,15.431,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
-BGD,Bangladeche,informalidade_oit,Emprego informal (sem contrato nem proteção social),84.037,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-BGD,Bangladeche,gini,Desigualdade de rendimentos,0.309,2022,medido,Banco Mundial WDI (SI.POV.GINI),
-BGD,Bangladeche,pobreza_monetaria,Pobreza extrema,5.9,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
-BGD,Bangladeche,mortalidade_infantil,Mortalidade infantil,24.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-BGD,Bangladeche,oop_saude,Saúde paga do próprio bolso,79.3071,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-BGD,Bangladeche,matricula_superior,Acesso ao ensino superior,23.7296,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
-BGD,Bangladeche,lays,Anos de escola com aprendizagem efetiva,5.9894,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-BGD,Bangladeche,suicidio,Taxa de suicídio,2.81,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-BGD,Bangladeche,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",14.9393,2022,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
-BGD,Bangladeche,casamento_infantil,Casamento antes dos 18 anos,47.2,2025,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
-BGD,Bangladeche,wgi_ge,Eficácia do governo,31.3725,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-BGD,Bangladeche,agua,Acesso a água potável,98.7825,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-BGD,Bangladeche,saneamento,Acesso a saneamento,67.6172,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-BGD,Bangladeche,eletricidade,Acesso a eletricidade,99.5,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-BGD,Bangladeche,movel,Telemóveis,108.077,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-BGD,Bangladeche,internet,Utilizadores de internet,53.4217,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-BGD,Bangladeche,produtividade,Crescimento da produtividade,2.0916,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-BGD,Bangladeche,pefa,Qualidade das estatísticas oficiais (Banco Mundial),71.6383,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-BGD,Bangladeche,vacinacao,Crianças vacinadas contra o sarampo,96.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-BGD,Bangladeche,medicos,Médicos,0.722,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-BGD,Bangladeche,conclusao_primario,Crianças que acabam o ensino primário,94.3022,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-BGD,Bangladeche,cozinha_limpa,Casas que cozinham com gás ou eletricidade,29.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-BGD,Bangladeche,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),33.1683,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-BGD,Bangladeche,wgi_pv,Estabilidade política,14.0777,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-BGD,Bangladeche,wgi_rq,Qualidade das regras para empresas,15.6863,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-BGD,Bangladeche,wgi_cc,Controlo da corrupção,18.932,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-BGD,Bangladeche,estado_direito,Estado de direito,24.7573,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-BGD,Bangladeche,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,1.0969,2018,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-BGD,Bangladeche,participacao_feminina,Mulheres no mercado de trabalho,48.0685,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-BGD,Bangladeche,emp,Pressão sobre a moeda,-0.2078,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
-BGD,Bangladeche,divida_familias,Dívida das famílias,6.2179,2024,medido,FMI Global Debt Database (HH_LS),
-BGD,Bangladeche,divida_curto_prazo,Dívida externa a pagar num ano,60.5064,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-BGD,Bangladeche,protecao_social,Pessoas com alguma proteção social,22.0,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-BGD,Bangladeche,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.487,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-BGD,Bangladeche,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),9.06,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-BGD,Bangladeche,esperanca_vida,Esperança de vida,74.93,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-BGD,Bangladeche,homicidios,Homicídios,2.3422,2018,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-BGD,Bangladeche,refugiados,Refugiados que fugiram do país,0.0181,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-BGD,Bangladeche,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),49.375,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-BGD,Bangladeche,anos_escolaridade,Anos de escola esperados para uma criança,11.1183,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-BGD,Bangladeche,spar,"Preparação para epidemias (OMS, 0 a 100)",67.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-BGD,Bangladeche,cpi,Perceção da corrupção (TI; 100 = muito limpo),23.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-BGD,Bangladeche,subnutricao,Pessoas subnutridas,8.2,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-BGD,Bangladeche,dep_cereais,Cereais importados,12.2125,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-BGD,Bangladeche,democracia,"Democracia (V-Dem, 0 a 100)",11.6,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
-BGD,Bangladeche,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",44.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-BGD,Bangladeche,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",52.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
-BGD,Bangladeche,rsf,Liberdade de imprensa (RSF; 0 = mais livre),49.71,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-BGD,Bangladeche,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",53.7,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
-BGD,Bangladeche,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
-BGD,Bangladeche,tfr,Filhos por mulher,2.138,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-BGD,Bangladeche,dependencia_idosos,População com 65 ou mais anos,6.6684,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-BGD,Bangladeche,saldo_migratorio,Saldo migratório,-0.2289,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-BGD,Bangladeche,populacao,População (milhões de habitantes),175.6869,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-BGD,Bangladeche,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),456.3192,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-BGD,Bangladeche,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),7.6424,2021,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
-BGD,Bangladeche,despesa_saude,Despesa total em saúde (% do PIB),2.1701,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-BGD,Bangladeche,despesa_educacao,Despesa pública em educação (% do PIB),2.0344,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-BGD,Bangladeche,despesa_militar,Despesa militar (% do PIB),0.8106,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-BGD,Bangladeche,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),9.385,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-BGD,Bangladeche,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),8.0893,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-BGD,Bangladeche,mulheres_parlamento,Mulheres no parlamento (% dos lugares),20.8571,2023,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-BGD,Bangladeche,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.7155,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-BGD,Bangladeche,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),35.1353,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
-BGD,Bangladeche,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),7.8171,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
-BGD,Bangladeche,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),-0.7299,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
-BGD,Bangladeche,massa_monetaria,Massa monetária (M2) (% do PIB),47.8545,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
-BGD,Bangladeche,poupanca,Poupança nacional (% do PIB),34.8134,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-BGD,Bangladeche,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.6101,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-BGD,Bangladeche,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),1.2495,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
-BGD,Bangladeche,bolsa,Valor das empresas cotadas em bolsa (% do PIB),5.7454,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
-BGD,Bangladeche,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),43.284,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-BGD,Bangladeche,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),51.22,2022,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-BGD,Bangladeche,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),23.6,2022,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-BGD,Bangladeche,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),25.5,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
-BGD,Bangladeche,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",69.2526,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-BGD,Bangladeche,stress_hidrico,Água doce retirada face à disponível (%),5.7233,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
-BGD,Bangladeche,exportacoes,Exportações de bens e serviços (% do PIB),11.1161,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-BGD,Bangladeche,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.3911,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-BGD,Bangladeche,populacao_urbana,População a viver em cidades (%),33.2396,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-BGD,Bangladeche,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),61.294,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-BGD,Bangladeche,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),470.333,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
-BGD,Bangladeche,salario_minimo,Salário mínimo nacional (dólares PPP por mês),378.896,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-BGD,Bangladeche,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),21299.32,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-BGD,Bangladeche,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",368.3153,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-BGD,Bangladeche,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.464,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-BGD,Bangladeche,spi,Qualidade das estatísticas oficiais (pontos em 100),71.6383,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-BGD,Bangladeche,renovaveis,Energia renovável (% do consumo final),25.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-BGD,Bangladeche,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),49.029,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
-BGD,Bangladeche,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),26.2,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
-BGD,Bangladeche,inflacao_dezembro,Inflação de dezembro a dezembro (%),8.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+BGD,Bangladesh,crescimento_pib,Crescimento da economia,3.5,2025,medido,FMI WEO (NGDP_RPCH),
+BGD,Bangladesh,pib_pc_ppp,Renda média por pessoa,10153.7084,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+BGD,Bangladesh,fbkf,Investimento,28.5411,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+BGD,Bangladesh,producao_industrial,Crescimento da indústria,3.7108,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+BGD,Bangladesh,emprego_agricultura,Emprego na agricultura,44.2601,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+BGD,Bangladesh,va_manufatura,Peso da indústria transformadora,22.4414,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+BGD,Bangladesh,inflacao_ipc,Inflação,10.0,2025,medido,FMI WEO (PCPIPCH),
+BGD,Bangladesh,juros_reais,"Juros, descontada a inflação",1.9704,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+BGD,Bangladesh,credito_privado,Crédito a famílias e empresas,34.5043,2025,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+BGD,Bangladesh,npl,Crédito malparado,18.9608,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+BGD,Bangladesh,credit_gap,Crédito acima do ritmo habitual,-5.6089,2025,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+BGD,Bangladesh,capital_bancario,capital_bancario,2.2941,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+BGD,Bangladesh,saldo_fiscal,Saldo do orçamento antes de juros,-0.8772,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+BGD,Bangladesh,receita,Receita do Estado,7.9678,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+BGD,Bangladesh,juros_receita,Juros da dívida pública,28.3912,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+BGD,Bangladesh,divida_publica,Dívida pública,42.0,2025,medido,FMI WEO (GGXWDG_NGDP),
+BGD,Bangladesh,balanca_comercial,Exportações menos importações,-5.7184,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+BGD,Bangladesh,conta_corrente,Saldo com o exterior,0.0,2025,medido,FMI WEO (BCA_NGDPD),
+BGD,Bangladesh,reservas_meses,Reservas em moeda estrangeira,3.9121,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+BGD,Bangladesh,divida_externa,Dívida externa,23.5654,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+BGD,Bangladesh,servico_divida,Pagamento da dívida externa,15.7254,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+BGD,Bangladesh,ied_liquido,Investimento estrangeiro líquido,0.3835,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+BGD,Bangladesh,remessas,Dinheiro enviado por emigrantes,7.4244,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+BGD,Bangladesh,dep_energia,Energia importada,48.476,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+BGD,Bangladesh,desemprego,Desemprego,3.778,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+BGD,Bangladesh,informalidade,Emprego precário (por conta própria ou familiar),57.3483,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+BGD,Bangladesh,neet,Jovens sem estudar nem trabalhar,15.431,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+BGD,Bangladesh,informalidade_oit,Emprego informal (sem contrato nem proteção social),84.037,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
+BGD,Bangladesh,gini,Desigualdade de renda,0.309,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+BGD,Bangladesh,pobreza_monetaria,Pobreza extrema,5.9,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
+BGD,Bangladesh,mortalidade_infantil,Mortalidade infantil,24.4,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+BGD,Bangladesh,oop_saude,Saúde paga do próprio bolso,79.3071,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+BGD,Bangladesh,matricula_superior,Acesso ao ensino superior,23.7296,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+BGD,Bangladesh,lays,Anos de escola com aprendizagem efetiva,5.9894,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+BGD,Bangladesh,suicidio,Taxa de suicídio,2.81,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+BGD,Bangladesh,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",14.9393,2022,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
+BGD,Bangladesh,casamento_infantil,Casamento antes dos 18 anos,47.2,2025,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+BGD,Bangladesh,wgi_ge,Eficácia do governo,31.3725,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+BGD,Bangladesh,agua,Acesso a água potável,98.7825,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+BGD,Bangladesh,saneamento,Acesso a saneamento,67.6172,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+BGD,Bangladesh,eletricidade,Acesso a eletricidade,99.5,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+BGD,Bangladesh,movel,Celulares,108.077,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+BGD,Bangladesh,internet,Usuários de internet,53.4217,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+BGD,Bangladesh,produtividade,Crescimento da produtividade,2.0916,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+BGD,Bangladesh,pefa,Qualidade das estatísticas oficiais (Banco Mundial),71.6383,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+BGD,Bangladesh,vacinacao,Crianças vacinadas contra o sarampo,96.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+BGD,Bangladesh,medicos,Médicos,0.722,2023,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+BGD,Bangladesh,conclusao_primario,Crianças que acabam o ensino primário,94.3022,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+BGD,Bangladesh,cozinha_limpa,Casas que cozinham com gás ou eletricidade,29.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+BGD,Bangladesh,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),33.1683,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+BGD,Bangladesh,wgi_pv,Estabilidade política,14.0777,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+BGD,Bangladesh,wgi_rq,Qualidade das regras para empresas,15.6863,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+BGD,Bangladesh,wgi_cc,Controle da corrupção,18.932,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+BGD,Bangladesh,estado_direito,Estado de direito,24.7573,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+BGD,Bangladesh,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,1.0969,2018,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+BGD,Bangladesh,participacao_feminina,Mulheres no mercado de trabalho,48.0685,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+BGD,Bangladesh,emp,Pressão sobre a moeda,-0.2078,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+BGD,Bangladesh,divida_familias,Dívida das famílias,6.2179,2024,medido,FMI Global Debt Database (HH_LS),
+BGD,Bangladesh,divida_curto_prazo,Dívida externa a pagar num ano,60.5064,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+BGD,Bangladesh,protecao_social,Pessoas com alguma proteção social,22.0,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+BGD,Bangladesh,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.487,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+BGD,Bangladesh,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),9.06,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+BGD,Bangladesh,esperanca_vida,Expectativa de vida,74.93,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+BGD,Bangladesh,homicidios,Homicídios,2.3422,2018,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+BGD,Bangladesh,refugiados,Refugiados que fugiram do país,0.0181,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+BGD,Bangladesh,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),49.375,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+BGD,Bangladesh,anos_escolaridade,Anos de escola esperados para uma criança,11.1183,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+BGD,Bangladesh,spar,"Preparação para epidemias (OMS, 0 a 100)",67.0769,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+BGD,Bangladesh,cpi,Percepção da corrupção (TI; 100 = muito limpo),23.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+BGD,Bangladesh,subnutricao,Pessoas subnutridas,8.2,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+BGD,Bangladesh,dep_cereais,Cereais importados,12.2125,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+BGD,Bangladesh,democracia,"Democracia (V-Dem, 0 a 100)",11.6,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+BGD,Bangladesh,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",44.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+BGD,Bangladesh,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",52.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+BGD,Bangladesh,rsf,Liberdade de imprensa (RSF; 0 = mais livre),49.71,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+BGD,Bangladesh,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",53.7,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+BGD,Bangladesh,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+BGD,Bangladesh,tfr,Filhos por mulher,2.138,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+BGD,Bangladesh,dependencia_idosos,População com 65 ou mais anos,6.6684,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+BGD,Bangladesh,saldo_migratorio,Saldo migratório,-0.2289,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+BGD,Bangladesh,populacao,População (milhões de habitantes),175.6869,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+BGD,Bangladesh,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),456.3192,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+BGD,Bangladesh,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),7.6424,2021,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+BGD,Bangladesh,despesa_saude,Despesa total em saúde (% do PIB),2.1701,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+BGD,Bangladesh,despesa_educacao,Despesa pública em educação (% do PIB),2.0344,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+BGD,Bangladesh,despesa_militar,Despesa militar (% do PIB),0.8106,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+BGD,Bangladesh,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),9.385,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+BGD,Bangladesh,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),8.0893,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+BGD,Bangladesh,mulheres_parlamento,Mulheres no parlamento (% dos lugares),20.8571,2023,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+BGD,Bangladesh,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.7155,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+BGD,Bangladesh,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),35.1353,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+BGD,Bangladesh,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),7.8171,2025,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+BGD,Bangladesh,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),-0.7299,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+BGD,Bangladesh,massa_monetaria,Massa monetária (M2) (% do PIB),47.8545,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+BGD,Bangladesh,poupanca,Poupança nacional (% do PIB),34.8134,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+BGD,Bangladesh,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.6101,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+BGD,Bangladesh,ajuda_externa,Ajuda externa recebida (% da renda nacional),1.2495,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+BGD,Bangladesh,bolsa,Valor das empresas cotadas em bolsa (% do PIB),5.7454,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+BGD,Bangladesh,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),43.284,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+BGD,Bangladesh,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),51.22,2022,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+BGD,Bangladesh,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),23.6,2022,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+BGD,Bangladesh,rendimento_top10,Parte da renda dos 10% mais ricos (%),25.5,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+BGD,Bangladesh,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",69.2526,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+BGD,Bangladesh,stress_hidrico,Água doce retirada face à disponível (%),5.7233,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+BGD,Bangladesh,exportacoes,Exportações de bens e serviços (% do PIB),11.1161,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+BGD,Bangladesh,ied_entradas,Investimento estrangeiro que entra (% do PIB),0.3911,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+BGD,Bangladesh,populacao_urbana,População a viver em cidades (%),33.2396,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+BGD,Bangladesh,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),61.294,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+BGD,Bangladesh,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),470.333,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+BGD,Bangladesh,salario_minimo,Salário mínimo nacional (dólares PPP por mês),378.896,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+BGD,Bangladesh,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),21299.32,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+BGD,Bangladesh,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",368.3153,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+BGD,Bangladesh,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.464,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+BGD,Bangladesh,spi,Qualidade das estatísticas oficiais (pontos em 100),71.6383,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+BGD,Bangladesh,renovaveis,Energia renovável (% do consumo final),25.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+BGD,Bangladesh,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),49.029,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+BGD,Bangladesh,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),26.2,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+BGD,Bangladesh,inflacao_dezembro,Inflação de dezembro a dezembro (%),8.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

@@ -1,44 +1,44 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-GUM,Guame,emprego_agricultura,Emprego na agricultura,1.5612,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-GUM,Guame,balanca_comercial,Exportações menos importações,-56.0926,2022,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-GUM,Guame,desemprego,Desemprego,5.569,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-GUM,Guame,informalidade,Emprego precário (por conta própria ou familiar),11.7523,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-GUM,Guame,informalidade_oit,Emprego informal (sem contrato nem proteção social),11.7523,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-GUM,Guame,wgi_ge,Eficácia do governo,86.2745,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-GUM,Guame,agua,Acesso a água potável,99.5293,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-GUM,Guame,saneamento,Acesso a saneamento,90.3766,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-GUM,Guame,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-GUM,Guame,movel,Telemóveis,59.8254,2004,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-GUM,Guame,internet,Utilizadores de internet,80.5055,2017,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-GUM,Guame,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),83.8235,2024,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-GUM,Guame,wgi_pv,Estabilidade política,86.8932,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-GUM,Guame,wgi_rq,Qualidade das regras para empresas,68.1373,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-GUM,Guame,wgi_cc,Controlo da corrupção,84.466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-GUM,Guame,estado_direito,Estado de direito,83.4951,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-GUM,Guame,participacao_feminina,Mulheres no mercado de trabalho,83.1788,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-GUM,Guame,esperanca_vida,Esperança de vida,77.422,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-GUM,Guame,homicidios,Homicídios,4.3261,2019,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-GUM,Guame,tfr,Filhos por mulher,2.748,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-GUM,Guame,dependencia_idosos,População com 65 ou mais anos,13.0951,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-GUM,Guame,saldo_migratorio,Saldo migratório,-0.2917,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-GUM,Guame,democracia,"Democracia (V-Dem, 0 a 100)",36.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-GUM,Guame,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",48.0,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-GUM,Guame,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",40.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-GUM,Guame,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.1,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-GUM,Guame,rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.44,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-GUM,Guame,gini,Desigualdade de rendimentos,0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-GUM,Guame,pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-GUM,Guame,neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-GUM,Guame,populacao,População (milhões de habitantes),0.169,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-GUM,Guame,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),6.91,2022,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-GUM,Guame,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),13.813,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-GUM,Guame,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),1.8392,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-GUM,Guame,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0018,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-GUM,Guame,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-GUM,Guame,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",3.4708,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-GUM,Guame,exportacoes,Exportações de bens e serviços (% do PIB),7.8871,2022,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-GUM,Guame,populacao_urbana,População a viver em cidades (%),94.2197,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-GUM,Guame,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),70.525,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-GUM,Guame,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),150309.96,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-GUM,Guame,renovaveis,Energia renovável (% do consumo final),6.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-GUM,Guame,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),51.664,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+GUM,Guam,emprego_agricultura,Emprego na agricultura,1.5612,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+GUM,Guam,balanca_comercial,Exportações menos importações,-56.0926,2022,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+GUM,Guam,desemprego,Desemprego,5.569,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+GUM,Guam,informalidade,Emprego precário (por conta própria ou familiar),11.7523,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+GUM,Guam,informalidade_oit,Emprego informal (sem contrato nem proteção social),11.7523,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
+GUM,Guam,wgi_ge,Eficácia do governo,86.2745,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+GUM,Guam,agua,Acesso a água potável,99.5293,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+GUM,Guam,saneamento,Acesso a saneamento,90.3766,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+GUM,Guam,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+GUM,Guam,movel,Celulares,59.8254,2004,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+GUM,Guam,internet,Usuários de internet,80.5055,2017,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+GUM,Guam,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),83.8235,2024,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+GUM,Guam,wgi_pv,Estabilidade política,86.8932,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+GUM,Guam,wgi_rq,Qualidade das regras para empresas,68.1373,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+GUM,Guam,wgi_cc,Controle da corrupção,84.466,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+GUM,Guam,estado_direito,Estado de direito,83.4951,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+GUM,Guam,participacao_feminina,Mulheres no mercado de trabalho,83.1788,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+GUM,Guam,esperanca_vida,Expectativa de vida,77.422,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+GUM,Guam,homicidios,Homicídios,4.3261,2019,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+GUM,Guam,tfr,Filhos por mulher,2.748,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+GUM,Guam,dependencia_idosos,População com 65 ou mais anos,13.0951,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+GUM,Guam,saldo_migratorio,Saldo migratório,-0.2917,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+GUM,Guam,democracia,"Democracia (V-Dem, 0 a 100)",36.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+GUM,Guam,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",48.0,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+GUM,Guam,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",40.0,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+GUM,Guam,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.1,2025,triangulado,Imputação prudente: percentil 25 de 6 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+GUM,Guam,rsf,Liberdade de imprensa (RSF; 0 = mais livre),30.44,2025,triangulado,Imputação prudente: percentil 25 de 7 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+GUM,Guam,gini,Desigualdade de renda,0.338,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+GUM,Guam,pobreza_monetaria,Pobreza extrema,0.9,2025,triangulado,Imputação prudente: percentil 25 de 3 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+GUM,Guam,neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+GUM,Guam,populacao,População (milhões de habitantes),0.169,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+GUM,Guam,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),6.91,2022,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+GUM,Guam,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),13.813,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+GUM,Guam,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),1.8392,2022,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+GUM,Guam,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),0.0018,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+GUM,Guam,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+GUM,Guam,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",3.4708,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+GUM,Guam,exportacoes,Exportações de bens e serviços (% do PIB),7.8871,2022,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+GUM,Guam,populacao_urbana,População a viver em cidades (%),94.2197,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+GUM,Guam,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),70.525,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+GUM,Guam,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),150309.96,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+GUM,Guam,renovaveis,Energia renovável (% do consumo final),6.7,2022,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+GUM,Guam,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),51.664,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),

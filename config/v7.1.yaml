@@ -36,6 +36,6 @@ blocos:
     indicadores:
       governanca:
         sub:
-          # 5. Corrupção: metade WGI, metade Índice de Perceção da Corrupção (Transparência Internacional).
+          # 5. Corrupção: metade WGI, metade Índice de Percepção da Corrupção (Transparência Internacional).
           wgi_cc: {peso: 17}
-          cpi: {nome: "Índice de Perceção da Corrupção (TI, 0–100)", peso: 16, escala: {tipo: banda, verde: 70, vermelho: 30}, janela: indice_anual}
+          cpi: {nome: "Índice de Percepção da Corrupção (TI, 0–100)", peso: 16, escala: {tipo: banda, verde: 70, vermelho: 30}, janela: indice_anual}

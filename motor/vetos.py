@@ -1,4 +1,4 @@
-"""Vetos (Passo 5, Secções 4.9 e 5)."""
+"""Vetos (Passo 5, Seções 4.9 e 5)."""
 from __future__ import annotations
 
 from .escalas import limiar_vermelho
@@ -108,10 +108,10 @@ def avaliar_vetos(pais: dict, folhas: dict, cfg: dict, ctx: dict) -> list[dict]:
             if ev is None:
                 linhas.append(_linha(vid, cv, estado="nao_verificavel", nota="Evento não declarado", por_declarar=True))
             elif ev in EVENTOS_CONFLITO:
-                linhas.append(_linha(vid, cv, ev, "guerra (≥1.000 mortes/ano) ou controlo territorial", "acionado"))
+                linhas.append(_linha(vid, cv, ev, "guerra (≥1.000 mortes/ano) ou controle territorial", "acionado"))
             else:
                 alerta = ev == "baixa_intensidade"
-                linhas.append(_linha(vid, cv, ev, "guerra (≥1.000 mortes/ano) ou controlo territorial", "nao", alerta,
+                linhas.append(_linha(vid, cv, ev, "guerra (≥1.000 mortes/ano) ou controle territorial", "nao", alerta,
                                      "Conflito de baixa intensidade (UCDP 25–999): alerta qualitativo" if alerta else ""))
 
         elif vid == "default":
@@ -123,9 +123,9 @@ def avaliar_vetos(pais: dict, folhas: dict, cfg: dict, ctx: dict) -> list[dict]:
                 continue
             ativo = (ev in EVENTOS_DEFAULT) or dsa_v == "em_distress"
             alerta = not ativo and dsa_v == "alto"
-            linhas.append(_linha(vid, cv, ev or f"DSA: {dsa_v}", "incumprimento, atrasados, reestruturação ou DSA «em distress»",
+            linhas.append(_linha(vid, cv, ev or f"DSA: {dsa_v}", "calote, atrasados, reestruturação ou DSA “em distress”",
                                  "acionado" if ativo else "nao", alerta,
-                                 "DSA com risco «alto»: alerta qualitativo" if alerta else ""))
+                                 "DSA com risco “alto”: alerta qualitativo" if alerta else ""))
 
         elif vid in ("crise_bancaria", "golpe"):
             chave = {"crise_bancaria": "crise_bancaria", "golpe": "golpe_24m"}[vid]

@@ -1,119 +1,119 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-VNM,Vietname,crescimento_pib,Crescimento da economia,8.0,2025,medido,FMI WEO (NGDP_RPCH),
-VNM,Vietname,pib_pc_ppp,Rendimento médio por pessoa,18088.4916,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-VNM,Vietname,fbkf,Investimento,29.2055,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-VNM,Vietname,producao_industrial,Crescimento da indústria,8.9457,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-VNM,Vietname,emprego_agricultura,Emprego na agricultura,25.0434,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-VNM,Vietname,va_manufatura,Peso da indústria transformadora,24.528,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-VNM,Vietname,inflacao_ipc,Inflação,3.3,2025,medido,FMI WEO (PCPIPCH),
-VNM,Vietname,juros_reais,"Juros, descontada a inflação",7.0063,2023,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
-VNM,Vietname,credito_privado,Crédito a famílias e empresas,124.9615,2022,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-VNM,Vietname,npl,Crédito malparado,4.8481,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-VNM,Vietname,credit_gap,Crédito acima do ritmo habitual,2.5988,2022,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-VNM,Vietname,capital_bancario,capital_bancario,8.5537,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
-VNM,Vietname,saldo_fiscal,Saldo do orçamento antes de juros,0.7975,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-VNM,Vietname,receita,Receita do Estado,20.9305,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-VNM,Vietname,juros_receita,Juros da dívida pública,4.0213,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-VNM,Vietname,divida_publica,Dívida pública,30.5,2025,medido,FMI WEO (GGXWDG_NGDP),
-VNM,Vietname,balanca_comercial,Exportações menos importações,6.152,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-VNM,Vietname,conta_corrente,Saldo com o exterior,6.7,2025,medido,FMI WEO (BCA_NGDPD),
-VNM,Vietname,reservas_meses,Reservas em moeda estrangeira,2.081,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-VNM,Vietname,divida_externa,Dívida externa,26.3445,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
-VNM,Vietname,servico_divida,Pagamento da dívida externa,5.5118,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
-VNM,Vietname,ied_liquido,Investimento estrangeiro líquido,4.1364,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-VNM,Vietname,remessas,Dinheiro enviado por emigrantes,5.085,2004,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-VNM,Vietname,dep_energia,Energia importada,48.2623,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
-VNM,Vietname,desemprego,Desemprego,1.523,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-VNM,Vietname,informalidade,Emprego precário (por conta própria ou familiar),51.3971,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-VNM,Vietname,neet,Jovens sem estudar nem trabalhar,10.253,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
-VNM,Vietname,informalidade_oit,Emprego informal (sem contrato nem proteção social),67.032,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-VNM,Vietname,gini,Desigualdade de rendimentos,0.361,2022,medido,Banco Mundial WDI (SI.POV.GINI),
-VNM,Vietname,pobreza_monetaria,Pobreza extrema,1.6,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
-VNM,Vietname,mortalidade_infantil,Mortalidade infantil,12.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-VNM,Vietname,oop_saude,Saúde paga do próprio bolso,39.2028,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-VNM,Vietname,matricula_superior,Acesso ao ensino superior,37.5924,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
-VNM,Vietname,lays,Anos de escola com aprendizagem efetiva,10.6805,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-VNM,Vietname,suicidio,Taxa de suicídio,7.3,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-VNM,Vietname,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",1.9191,2020,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
-VNM,Vietname,casamento_infantil,Casamento antes dos 18 anos,14.6,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
-VNM,Vietname,wgi_ge,Eficácia do governo,54.902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-VNM,Vietname,agua,Acesso a água potável,98.7612,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-VNM,Vietname,saneamento,Acesso a saneamento,95.447,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-VNM,Vietname,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-VNM,Vietname,movel,Telemóveis,127.6065,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-VNM,Vietname,internet,Utilizadores de internet,84.15,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-VNM,Vietname,produtividade,Crescimento da produtividade,7.2941,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-VNM,Vietname,pefa,Qualidade das estatísticas oficiais (Banco Mundial),67.2383,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-VNM,Vietname,vacinacao,Crianças vacinadas contra o sarampo,98.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-VNM,Vietname,medicos,Médicos,1.107,2021,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-VNM,Vietname,conclusao_primario,Crianças que acabam o ensino primário,100.5882,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-VNM,Vietname,cozinha_limpa,Casas que cozinham com gás ou eletricidade,91.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-VNM,Vietname,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),17.3267,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-VNM,Vietname,wgi_pv,Estabilidade política,49.0291,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-VNM,Vietname,wgi_rq,Qualidade das regras para empresas,48.5294,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-VNM,Vietname,wgi_cc,Controlo da corrupção,53.8835,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-VNM,Vietname,estado_direito,Estado de direito,47.0874,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-VNM,Vietname,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.9529,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-VNM,Vietname,participacao_feminina,Mulheres no mercado de trabalho,88.6496,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-VNM,Vietname,emp,Pressão sobre a moeda,0.4255,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
-VNM,Vietname,divida_curto_prazo,Dívida externa a pagar num ano,44.6396,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
-VNM,Vietname,protecao_social,Pessoas com alguma proteção social,38.3,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-VNM,Vietname,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.646,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-VNM,Vietname,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),9.14,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-VNM,Vietname,esperanca_vida,Esperança de vida,74.736,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-VNM,Vietname,homicidios,Homicídios,1.535,2011,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-VNM,Vietname,refugiados,Refugiados que fugiram do país,0.0203,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-VNM,Vietname,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),88.125,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-VNM,Vietname,anos_escolaridade,Anos de escola esperados para uma criança,14.6154,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-VNM,Vietname,spar,"Preparação para epidemias (OMS, 0 a 100)",56.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-VNM,Vietname,cpi,Perceção da corrupção (TI; 100 = muito limpo),40.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-VNM,Vietname,subnutricao,Pessoas subnutridas,6.1,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-VNM,Vietname,dep_cereais,Cereais importados,38.9065,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-VNM,Vietname,democracia,"Democracia (V-Dem, 0 a 100)",10.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
-VNM,Vietname,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",20.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-VNM,Vietname,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",10.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
-VNM,Vietname,rsf,Liberdade de imprensa (RSF; 0 = mais livre),78.46,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-VNM,Vietname,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.8,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
-VNM,Vietname,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
-VNM,Vietname,tfr,Filhos por mulher,1.895,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-VNM,Vietname,dependencia_idosos,População com 65 ou mais anos,9.4945,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-VNM,Vietname,saldo_migratorio,Saldo migratório,-0.0474,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-VNM,Vietname,populacao,População (milhões de habitantes),101.5985,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-VNM,Vietname,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),514.6972,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-VNM,Vietname,despesa_saude,Despesa total em saúde (% do PIB),4.5611,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-VNM,Vietname,despesa_educacao,Despesa pública em educação (% do PIB),2.8874,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-VNM,Vietname,despesa_militar,Despesa militar (% do PIB),2.1538,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-VNM,Vietname,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.4146,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
-VNM,Vietname,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),6.165,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-VNM,Vietname,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),23.7113,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-VNM,Vietname,mulheres_parlamento,Mulheres no parlamento (% dos lugares),31.3808,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-VNM,Vietname,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.2661,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-VNM,Vietname,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),124.9615,2022,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
-VNM,Vietname,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),4.542,2023,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
-VNM,Vietname,massa_monetaria,Massa monetária (M2) (% do PIB),136.2556,2022,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
-VNM,Vietname,poupanca,Poupança nacional (% do PIB),37.6804,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-VNM,Vietname,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",2.547,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-VNM,Vietname,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),0.2021,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
-VNM,Vietname,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),44.2569,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-VNM,Vietname,bolsa,Valor das empresas cotadas em bolsa (% do PIB),61.3952,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
-VNM,Vietname,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),70.5508,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-VNM,Vietname,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),18.1209,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-VNM,Vietname,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),18.2,2023,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-VNM,Vietname,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),28.1,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
-VNM,Vietname,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",24.7845,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-VNM,Vietname,stress_hidrico,Água doce retirada face à disponível (%),18.1303,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
-VNM,Vietname,exportacoes,Exportações de bens e serviços (% do PIB),98.2444,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-VNM,Vietname,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.2724,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-VNM,Vietname,populacao_urbana,População a viver em cidades (%),38.8299,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-VNM,Vietname,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),78.388,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-VNM,Vietname,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1198.144,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
-VNM,Vietname,salario_minimo,Salário mínimo nacional (dólares PPP por mês),692.668,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-VNM,Vietname,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),27867.37,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-VNM,Vietname,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",519.1003,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-VNM,Vietname,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.69,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-VNM,Vietname,spi,Qualidade das estatísticas oficiais (pontos em 100),67.2383,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-VNM,Vietname,renovaveis,Energia renovável (% do consumo final),24.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-VNM,Vietname,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",12.3737,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-VNM,Vietname,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),47.32,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
-VNM,Vietname,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),9.4,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
-VNM,Vietname,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+VNM,Vietnã,crescimento_pib,Crescimento da economia,8.0,2025,medido,FMI WEO (NGDP_RPCH),
+VNM,Vietnã,pib_pc_ppp,Renda média por pessoa,18088.4916,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+VNM,Vietnã,fbkf,Investimento,29.2055,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+VNM,Vietnã,producao_industrial,Crescimento da indústria,8.9457,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+VNM,Vietnã,emprego_agricultura,Emprego na agricultura,25.0434,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+VNM,Vietnã,va_manufatura,Peso da indústria transformadora,24.528,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+VNM,Vietnã,inflacao_ipc,Inflação,3.3,2025,medido,FMI WEO (PCPIPCH),
+VNM,Vietnã,juros_reais,"Juros, descontada a inflação",7.0063,2023,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+VNM,Vietnã,credito_privado,Crédito a famílias e empresas,124.9615,2022,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+VNM,Vietnã,npl,Crédito malparado,4.8481,2024,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+VNM,Vietnã,credit_gap,Crédito acima do ritmo habitual,2.5988,2022,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+VNM,Vietnã,capital_bancario,capital_bancario,8.5537,2024,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+VNM,Vietnã,saldo_fiscal,Saldo do orçamento antes de juros,0.7975,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+VNM,Vietnã,receita,Receita do Estado,20.9305,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+VNM,Vietnã,juros_receita,Juros da dívida pública,4.0213,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+VNM,Vietnã,divida_publica,Dívida pública,30.5,2025,medido,FMI WEO (GGXWDG_NGDP),
+VNM,Vietnã,balanca_comercial,Exportações menos importações,6.152,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+VNM,Vietnã,conta_corrente,Saldo com o exterior,6.7,2025,medido,FMI WEO (BCA_NGDPD),
+VNM,Vietnã,reservas_meses,Reservas em moeda estrangeira,2.081,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+VNM,Vietnã,divida_externa,Dívida externa,26.3445,2025,substituto (indicador parecido),Banco Mundial WDI (DT.DOD.DECT.GN.ZS),"Em % do RNB, não do PIB"
+VNM,Vietnã,servico_divida,Pagamento da dívida externa,5.5118,2025,medido,Banco Mundial WDI (DT.TDS.DECT.EX.ZS),
+VNM,Vietnã,ied_liquido,Investimento estrangeiro líquido,4.1364,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+VNM,Vietnã,remessas,Dinheiro enviado por emigrantes,5.085,2004,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+VNM,Vietnã,dep_energia,Energia importada,48.2623,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+VNM,Vietnã,desemprego,Desemprego,1.523,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+VNM,Vietnã,informalidade,Emprego precário (por conta própria ou familiar),51.3971,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+VNM,Vietnã,neet,Jovens sem estudar nem trabalhar,10.253,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+VNM,Vietnã,informalidade_oit,Emprego informal (sem contrato nem proteção social),67.032,2024,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
+VNM,Vietnã,gini,Desigualdade de renda,0.361,2022,medido,Banco Mundial WDI (SI.POV.GINI),
+VNM,Vietnã,pobreza_monetaria,Pobreza extrema,1.6,2022,medido,Banco Mundial WDI (SI.POV.DDAY),
+VNM,Vietnã,mortalidade_infantil,Mortalidade infantil,12.0,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+VNM,Vietnã,oop_saude,Saúde paga do próprio bolso,39.2028,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+VNM,Vietnã,matricula_superior,Acesso ao ensino superior,37.5924,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
+VNM,Vietnã,lays,Anos de escola com aprendizagem efetiva,10.6805,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+VNM,Vietnã,suicidio,Taxa de suicídio,7.3,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+VNM,Vietnã,pobreza_multidim,"Pobreza multidimensional (falta de saúde, educação e condições de vida)",1.9191,2020,medido,PNUD/OPHI (Índice de Pobreza Multidimensional) via Our World in Data (share-multi-poverty),% da população em pobreza multidimensional (IPM global; só países em desenvolvimento)
+VNM,Vietnã,casamento_infantil,Casamento antes dos 18 anos,14.6,2021,medido,Banco Mundial WDI (SP.M18.2024.FE.ZS),
+VNM,Vietnã,wgi_ge,Eficácia do governo,54.902,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+VNM,Vietnã,agua,Acesso a água potável,98.7612,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+VNM,Vietnã,saneamento,Acesso a saneamento,95.447,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+VNM,Vietnã,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+VNM,Vietnã,movel,Celulares,127.6065,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+VNM,Vietnã,internet,Usuários de internet,84.15,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+VNM,Vietnã,produtividade,Crescimento da produtividade,7.2941,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+VNM,Vietnã,pefa,Qualidade das estatísticas oficiais (Banco Mundial),67.2383,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+VNM,Vietnã,vacinacao,Crianças vacinadas contra o sarampo,98.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+VNM,Vietnã,medicos,Médicos,1.107,2021,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+VNM,Vietnã,conclusao_primario,Crianças que acabam o ensino primário,100.5882,2024,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+VNM,Vietnã,cozinha_limpa,Casas que cozinham com gás ou eletricidade,91.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+VNM,Vietnã,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),17.3267,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+VNM,Vietnã,wgi_pv,Estabilidade política,49.0291,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+VNM,Vietnã,wgi_rq,Qualidade das regras para empresas,48.5294,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+VNM,Vietnã,wgi_cc,Controle da corrupção,53.8835,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+VNM,Vietnã,estado_direito,Estado de direito,47.0874,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+VNM,Vietnã,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.9529,2023,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+VNM,Vietnã,participacao_feminina,Mulheres no mercado de trabalho,88.6496,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+VNM,Vietnã,emp,Pressão sobre a moeda,0.4255,2024,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+VNM,Vietnã,divida_curto_prazo,Dívida externa a pagar num ano,44.6396,2024,medido,Banco Mundial WDI (DT.DOD.DSTC.IR.ZS),
+VNM,Vietnã,protecao_social,Pessoas com alguma proteção social,38.3,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+VNM,Vietnã,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.646,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+VNM,Vietnã,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),9.14,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+VNM,Vietnã,esperanca_vida,Expectativa de vida,74.736,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+VNM,Vietnã,homicidios,Homicídios,1.535,2011,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+VNM,Vietnã,refugiados,Refugiados que fugiram do país,0.0203,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+VNM,Vietnã,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),88.125,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+VNM,Vietnã,anos_escolaridade,Anos de escola esperados para uma criança,14.6154,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+VNM,Vietnã,spar,"Preparação para epidemias (OMS, 0 a 100)",56.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+VNM,Vietnã,cpi,Percepção da corrupção (TI; 100 = muito limpo),40.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+VNM,Vietnã,subnutricao,Pessoas subnutridas,6.1,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+VNM,Vietnã,dep_cereais,Cereais importados,38.9065,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+VNM,Vietnã,democracia,"Democracia (V-Dem, 0 a 100)",10.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+VNM,Vietnã,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",20.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+VNM,Vietnã,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",10.2,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+VNM,Vietnã,rsf,Liberdade de imprensa (RSF; 0 = mais livre),78.46,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+VNM,Vietnã,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",80.8,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+VNM,Vietnã,regime,regime,0.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+VNM,Vietnã,tfr,Filhos por mulher,1.895,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+VNM,Vietnã,dependencia_idosos,População com 65 ou mais anos,9.4945,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+VNM,Vietnã,saldo_migratorio,Saldo migratório,-0.0474,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+VNM,Vietnã,populacao,População (milhões de habitantes),101.5985,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+VNM,Vietnã,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),514.6972,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+VNM,Vietnã,despesa_saude,Despesa total em saúde (% do PIB),4.5611,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+VNM,Vietnã,despesa_educacao,Despesa pública em educação (% do PIB),2.8874,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+VNM,Vietnã,despesa_militar,Despesa militar (% do PIB),2.1538,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+VNM,Vietnã,investigacao,Investimento em investigação e desenvolvimento (% do PIB),0.4146,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+VNM,Vietnã,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),6.165,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+VNM,Vietnã,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),23.7113,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+VNM,Vietnã,mulheres_parlamento,Mulheres no parlamento (% dos lugares),31.3808,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+VNM,Vietnã,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),4.2661,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+VNM,Vietnã,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),124.9615,2022,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+VNM,Vietnã,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),4.542,2023,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+VNM,Vietnã,massa_monetaria,Massa monetária (M2) (% do PIB),136.2556,2022,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+VNM,Vietnã,poupanca,Poupança nacional (% do PIB),37.6804,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+VNM,Vietnã,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",2.547,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+VNM,Vietnã,ajuda_externa,Ajuda externa recebida (% da renda nacional),0.2021,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+VNM,Vietnã,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),44.2569,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+VNM,Vietnã,bolsa,Valor das empresas cotadas em bolsa (% do PIB),61.3952,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+VNM,Vietnã,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),70.5508,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+VNM,Vietnã,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),18.1209,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+VNM,Vietnã,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),18.2,2023,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
+VNM,Vietnã,rendimento_top10,Parte da renda dos 10% mais ricos (%),28.1,2022,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+VNM,Vietnã,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",24.7845,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+VNM,Vietnã,stress_hidrico,Água doce retirada face à disponível (%),18.1303,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+VNM,Vietnã,exportacoes,Exportações de bens e serviços (% do PIB),98.2444,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+VNM,Vietnã,ied_entradas,Investimento estrangeiro que entra (% do PIB),4.2724,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+VNM,Vietnã,populacao_urbana,População a viver em cidades (%),38.8299,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+VNM,Vietnã,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),78.388,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+VNM,Vietnã,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),1198.144,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+VNM,Vietnã,salario_minimo,Salário mínimo nacional (dólares PPP por mês),692.668,2024,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+VNM,Vietnã,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),27867.37,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+VNM,Vietnã,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",519.1003,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+VNM,Vietnã,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.69,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+VNM,Vietnã,spi,Qualidade das estatísticas oficiais (pontos em 100),67.2383,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+VNM,Vietnã,renovaveis,Energia renovável (% do consumo final),24.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+VNM,Vietnã,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",12.3737,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+VNM,Vietnã,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),47.32,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+VNM,Vietnã,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),9.4,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+VNM,Vietnã,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

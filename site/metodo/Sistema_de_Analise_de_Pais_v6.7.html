@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-PT" xml:lang="pt-PT">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR">
 <head>
   <meta charset="utf-8" />
   <meta name="generator" content="pandoc" />
@@ -109,23 +109,23 @@ header#title-block-header { display: none; }
 <h1 id="sistema-de-análise-de-país-v6.7">Sistema de Análise de País —
 v6.7</h1>
 <p>Documento único. É a v6.6 com três correções encontradas ao testar o
-motor e a definição da dependência de idosos (Secção 11.1). A v6.6 já
+motor e a definição da dependência de idosos (Seção 11.1). A v6.6 já
 integrava as correções da auditoria à v6.5 que <strong>não dependem de
-decisões de desenho do construto</strong> (Secção 11.2). A v6.7 tem um
+decisões de desenho do construto</strong> (Seção 11.2). A v6.7 tem um
 <strong>motor de cálculo em código</strong> (<code>motor/</code>) e uma
 configuração versionada (<code>config/v6.7.yaml</code>) que contém todas
 as regras numéricas deste documento. O chat deixa de fazer as contas:
 recolhe e valida os dados, corre o motor (ou confere-o) e escreve o
 parecer. As decisões estruturais ficam num rascunho da v7
-(<code>config/v7-rascunho.yaml</code>, Secção 9), que se liga e desliga
+(<code>config/v7-rascunho.yaml</code>, Seção 9), que se liga e desliga
 por configuração.</p>
 <h2 id="declaração-de-propósito">0. Declaração de propósito</h2>
 <p>O score composto mede <strong>robustez estrutural</strong>: a
 capacidade do país de absorver choques sem rutura institucional,
-económica ou social. Não mede prosperidade, felicidade, qualidade de
-vida ou justiça social. A classe «Intermédio» (40–54) reconhece países
+econômica ou social. Não mede prosperidade, felicidade, qualidade de
+vida ou justiça social. A classe “Intermédio” (40–54) reconhece países
 em transição. Nota: alguns indicadores dos Blocos E, F2 e H são
-normativos. A proposta da v7 é separá-los num índice próprio (Secção
+normativos. A proposta da v7 é separá-los num índice próprio (Seção
 9.1).</p>
 <h2 id="arquitetura">1. Arquitetura</h2>
 <table>
@@ -151,42 +151,42 @@ relatório</td>
 <tr class="even">
 <td>Analista (Claude)</td>
 <td>Executa no chat</td>
-<td>Extração e tipificação dos dados, ficheiro de entrada, verificação,
+<td>Extração e tipificação dos dados, arquivo de entrada, verificação,
 parecer</td>
 </tr>
 <tr class="odd">
-<td>Utilizador</td>
+<td>Usuário</td>
 <td>Valida</td>
 <td>Confirma o perfil e o peer group, revê os dados, aprova o
 parecer</td>
 </tr>
 </tbody>
 </table>
-<p>Regra de ouro: cada passo é mostrado; o utilizador pode interromper,
+<p>Regra de ouro: cada passo é mostrado; o usuário pode interromper,
 corrigir ou pedir recálculo a qualquer momento. Sem acesso ao motor, o
-analista aplica as mesmas regras à mão e declara «cálculo manual».</p>
+analista aplica as mesmas regras à mão e declara “cálculo manual”.</p>
 <p><strong>Níveis.</strong> <strong>Tier 1</strong> = filtros (perfil de
 país, peer group e vetos: Passos 1 e 5). <strong>Tier 2</strong> = score
-(9 blocos: Secção 3). <strong>Tier 3</strong> = módulos qualitativos
-(Secção 7), sem efeito no score. Todo o resultado indica a
+(9 blocos: Seção 3). <strong>Tier 3</strong> = módulos qualitativos
+(Seção 7), sem efeito no score. Todo o resultado indica a
 <strong>versão do método</strong> (v6.7).</p>
 <h2 id="protocolo-de-execução-7-passos">2. Protocolo de execução — 7
 passos</h2>
 <h3 id="passo-1-contexto-perfil-e-peer-group">Passo 1 — Contexto, perfil
 e peer group</h3>
 <ul>
-<li>Identificar país, região, nível de rendimento (Banco Mundial),
+<li>Identificar país, região, nível de renda (Banco Mundial),
 regime cambial e acesso a mercado (FMI).</li>
 <li>Declarar o <strong>perfil de aplicabilidade</strong> (tabela abaixo)
 e o <strong>grupo de dívida</strong> (avançada, emergente, fronteira ou
 FX).</li>
 <li>Declarar o <strong>acesso a mercado</strong> (classificação do FMI).
-Com acesso a mercado, o DSA de baixo rendimento (Bloco C) é Não
+Com acesso a mercado, o DSA de baixo renda (Bloco C) é Não
 aplicável.</li>
 <li>Peer group (opcional): (1) PIB per capita PPP ±30%; (2) mesma
 região; (3) mesmo regime cambial; (4) mesmo acesso a mercado; (5)
 excluir países com 2+ vetos ativos; (6) mínimo 4 países. Fallback: ±40%;
-depois global; depois «país isolado». <strong>Na v6.7 o peer group só
+depois global; depois “país isolado”. <strong>Na v6.7 o peer group só
 serve para o limiar do veto de dívida (P75); nenhum score depende
 dele.</strong> Sem peer group, usam-se os thresholds fixos e declara-se
 isso.</li>
@@ -202,7 +202,7 @@ isso.</li>
 <tr class="header">
 <th>Perfil</th>
 <th>Critério</th>
-<th>Indicadores e vetos «Não aplicável»</th>
+<th>Indicadores e vetos “Não aplicável”</th>
 </tr>
 </thead>
 <tbody>
@@ -237,7 +237,7 @@ capita)</td>
 </table>
 <p>Um país pode ter dois perfis (por exemplo P1 e P3); aplicam-se as
 isenções de ambos.</p>
-<p><strong>Grupo de dívida:</strong> P1 → avançada; rendimento alto ou
+<p><strong>Grupo de dívida:</strong> P1 → avançada; renda alta ou
 médio-alto → emergente; restantes → fronteira. Dívida predominantemente
 em moeda estrangeira → FX, qualquer que seja o grupo.</p>
 <h3 id="passo-2-extração-de-dados-com-fontes-e-tipo">Passo 2 — Extração
@@ -332,21 +332,21 @@ juros reais com inflação projetada = Projeção).</p>
 <td>WGI, GRI, SPAR, IDH-D, RSF, ITUC, mortalidade infantil</td>
 </tr>
 <tr class="odd">
-<td>Inquérito</td>
+<td>Pesquisa</td>
 <td>5 anos</td>
 <td>Gini, informalidade, pobreza, NEET, OOP, LAYS, casamento
 infantil</td>
 </tr>
 <tr class="even">
 <td>Avaliação periódica</td>
-<td>6 anos, marcada «antigo» acima de 3</td>
+<td>6 anos, marcada “antigo” acima de 3</td>
 <td>PEFA, SIGI, EGDI, emigração de qualificados (DIOC), execução do
 investimento</td>
 </tr>
 </tbody>
 </table>
 <p>A idade conta-se em anos entre o ano do dado e o ano de referência, e
-o ano do inquérito fica visível. A classe de cada indicador está na
+o ano da pesquisa fica visível. A classe de cada indicador está na
 configuração.</p>
 <p>Regras: o realizado tem preferência sobre a projeção. Valor assumido
 é proibido. Rácios com PIB nominal usam numerador e denominador do mesmo
@@ -494,11 +494,11 @@ composto.</li>
 <strong>Não aplicável</strong> (pelo perfil) e <strong>Não
 verificável</strong> (sem dado ou tendência; não conta como veto e é
 declarado). Alerta = |valor − limiar| / limiar ≤ 0,10, ou alerta
-qualitativo declarado (ex.: DSA com risco «alto»); o alerta não altera a
+qualitativo declarado (ex.: DSA com risco “alto”); o alerta não altera a
 classe. <strong>Eventos por declarar:</strong> conflito armado e default
-são declarados em todas as análises, mesmo quando a resposta é «nenhum».
-Um veto existencial por declarar torna a classificação «Indeterminada —
-eventos de veto por declarar» até ser declarado; um veto macro por
+são declarados em todas as análises, mesmo quando a resposta é “nenhum”.
+Um veto existencial por declarar torna a classificação “Indeterminada —
+eventos de veto por declarar” até ser declarado; um veto macro por
 declarar gera um aviso no topo do relatório. Com conflito armado ativo,
 aplicar o teste de funcionalidade do Estado (5.2).</p>
 <h3 id="passo-6-fit-share-cobertura-e-classificação">Passo 6 — Fit
@@ -516,7 +516,7 @@ Incerteza: [±W] · Confiança: [Alta, Média ou Baixa]</strong>, seguida da
 faixa de classe e dos limites extremos (4.10). Com Estado indeterminado
 (4.9), a saída tem <strong>duas linhas</strong>, uma por resultado.</p>
 <h2 id="tier-2-9-blocos">3. Tier 2 — 9 blocos</h2>
-<p><strong>Regra geral de midpoint:</strong> sem midpoint indicado,
+<p><strong>Em geral de midpoint:</strong> sem midpoint indicado,
 usa-se o centro da banda amarela. <strong>Renormalização:</strong> se um
 indicador é Excluído ou Não aplicável, o seu peso interno é
 redistribuído proporcionalmente pelos restantes da linha e depois do
@@ -677,7 +677,7 @@ passo (3) do pipeline.</p>
 <tr class="odd">
 <td>Saldo primário (governo geral)</td>
 <td>22%</td>
-<td>🟢 superávit primário · 🟡 défice 0 a −5% · 🔴 défice &gt;5%</td>
+<td>🟢 superávit primário · 🟡 déficit 0 a −5% · 🔴 déficit &gt;5%</td>
 <td>−2,5%</td>
 </tr>
 <tr class="even">
@@ -854,7 +854,7 @@ autor confirmar, sem penalização)</td>
 aplicável)</td>
 </tr>
 <tr class="even">
-<td>SIGI (género)</td>
+<td>SIGI (gênero)</td>
 <td>5%</td>
 <td>—</td>
 </tr>
@@ -1182,7 +1182,7 @@ percentil global)</td>
 <p><strong>4.1 Interpolação.</strong> Limiar verde = 100; midpoint da
 banda amarela = 50; limiar vermelho = 0; linear entre pontos; dentro da
 banda verde = 100; para lá do vermelho = 0. Em indicadores em U (juros
-reais, TFR) interpola-se de cada lado ao respetivo midpoint.</p>
+reais, TFR) interpola-se de cada lado ao respectivo midpoint.</p>
 <p><strong>4.2 Score do bloco.</strong> Média ponderada com pesos
 internos renormalizados (primeiro dentro da linha, depois no bloco).</p>
 <p><strong>4.3 Score composto ponderado pela cobertura.</strong> Score =
@@ -1202,7 +1202,7 @@ contágio.</li>
 D/SD 0. Com ratings discordantes, usar a mediana das agências.</li>
 <li>Parceiro sem rating ou sem EMP: excluído; os pesos de comércio dos
 restantes são renormalizados para somar 1. Com menos de 3 parceiros
-utilizáveis, ICR = «não calculado», sem penalização, declarado.</li>
+utilizáveis, ICR = “não calculado”, sem penalização, declarado.</li>
 <li>ICR = 0,5 × EMP_norm ponderado + 0,5 × (1 − Rating_norm ponderado).
 Se ICR &gt; 0,75 → −5 pontos.</li>
 </ul>
@@ -1213,7 +1213,7 @@ da linha × peso do sub-indicador (antes da renormalização). Indicadores
 Não aplicáveis saem do denominador.</li>
 <li><strong>Fit share = 100% × [1 − Σ(peso global × penalização do tipo)
 / Σ(peso global aplicável)]</strong>, com as penalizações do Passo 2.
-Sem piso: se o resultado for &lt;20%, aplica-se a Secção 6.</li>
+Sem piso: se o resultado for &lt;20%, aplica-se a Seção 6.</li>
 </ul>
 <table>
 <thead>
@@ -1245,7 +1245,7 @@ Sem piso: se o resultado for &lt;20%, aplica-se a Secção 6.</li>
 </tr>
 <tr class="even">
 <td>&lt;20%</td>
-<td>Classificação condicional (Secção 6)</td>
+<td>Classificação condicional (Seção 6)</td>
 </tr>
 </tbody>
 </table>
@@ -1254,7 +1254,7 @@ por substituição, soma-se <strong>+5 uma única vez</strong> à incerteza.
 Os Derivados por método não contam.</p>
 <p><strong>4.7 Cobertura mínima.</strong> É obrigatório ter
 <strong>cobertura interna ≥ 50% em pelo menos 5 blocos</strong>,
-incluindo pelo menos um de E, F1 ou F2. Se falhar, aplica-se a Secção 6,
+incluindo pelo menos um de E, F1 ou F2. Se falhar, aplica-se a Seção 6,
 qualquer que seja o fit share.</p>
 <p><strong>4.8 Classificação base.</strong> 75–100 Forte · 55–74
 Moderado · 40–54 Intermédio · 25–39 Frágil · 0–24 Crítico. Cutoffs
@@ -1283,8 +1283,8 @@ Forte &gt; Moderado &gt; Intermédio &gt; Frágil &gt; Crítico.</p>
 </tr>
 <tr class="odd">
 <td>1 existencial + Estado funcional</td>
-<td>Base −1 classe, com teto Moderado, mais etiqueta «alerta
-geopolítico» (piso: Frágil)</td>
+<td>Base −1 classe, com teto Moderado, mais etiqueta “alerta
+geopolítico” (piso: Frágil)</td>
 </tr>
 <tr class="even">
 <td>1 existencial + Estado não funcional</td>
@@ -1306,7 +1306,7 @@ geopolítico» (piso: Frágil)</td>
 </table>
 <p>O teste de funcionalidade (5.2) só se aplica ao conflito armado.
 <strong>Um veto existencial sem teste (default / debt distress) segue a
-linha «Estado funcional».</strong></p>
+linha “Estado funcional”.</strong></p>
 <p><strong>4.10 Limites extremos e confiança (obrigatórios se o fit
 share &lt;50%; sempre calculados pelo motor).</strong></p>
 <ul>
@@ -1317,12 +1317,12 @@ cenário central mantém-se, por isso o score central fica sempre entre os
 dois. Informativos; não são cenários.</li>
 <li><strong>(b) Faixa de classe final.</strong> Aplicar a classificação
 base (4.8) e a regra de veto (4.9) ao score central, a (score − W) e a
-(score + W), onde W é a incerteza (4.6). Reportar «Classe central; faixa
-X a Y».</li>
+(score + W), onde W é a incerteza (4.6). Reportar “Classe central; faixa
+X a Y”.</li>
 <li><strong>(c) Confiança.</strong> Alta se a faixa cobre 1 classe;
 Média se cobre 2; Baixa se cobre 3 ou mais. A faixa <strong>não</strong>
 torna a classificação condicional; a classificação só é condicional nos
-casos da Secção 6.</li>
+casos da Seção 6.</li>
 </ul>
 <h2 id="regra-de-veto">5. Regra de veto</h2>
 <p><strong>5.1 Tipologia.</strong></p>
@@ -1343,7 +1343,7 @@ casos da Secção 6.</li>
 <td>Conflito armado ativo · Default · Debt distress</td>
 </tr>
 <tr class="even">
-<td>Macroeconómico</td>
+<td>Macroeconômico</td>
 <td>Dívida/PIB acima do limiar e crescente · Reservas &lt;2 meses ·
 Inflação &gt;25% ou deflação persistente com recessão · EMP &gt;2 dp ·
 Serviço da dívida/exportações &gt;40%</td>
@@ -1351,11 +1351,11 @@ Serviço da dívida/exportações &gt;40%</td>
 </tbody>
 </table>
 <ul>
-<li><strong>Dívida «acima do limiar»:</strong> acima do percentil 75 do
+<li><strong>Dívida “acima do limiar”:</strong> acima do percentil 75 do
 peer group, se existir; senão, acima do limiar vermelho do grupo de
 dívida (avançada 90%, emergente 70%, fronteira 55%, FX 50%).
-<strong>«Crescente»:</strong> +3 p.p. do PIB em 5 anos. Se a tendência
-não for verificável, o veto é «Não verificável» (não «Não»), com
+<strong>“Crescente”:</strong> +3 p.p. do PIB em 5 anos. Se a tendência
+não for verificável, o veto é “Não verificável” (não “Não”), com
 alerta.</li>
 <li><strong>Deflação persistente:</strong> IPC negativo em 12 meses por
 2 anos consecutivos <strong>e</strong> PIB real em queda no mesmo
@@ -1368,16 +1368,16 @@ indicadores que estão no score e nos vetos (EMP, inflação, reservas,
 serviço da dívida, DSA): o score mede o nível de stress; o veto sinaliza
 rutura e não é aditivo. EMP Não aplicável aos perfis P1 e P2.</li>
 <li><strong>Conflito armado ativo</strong> (qualquer uma): (a) conflito
-classificado como «guerra» pelo UCDP (pelo menos 1.000 mortes em combate
-por ano); (b) ator armado não estatal com controlo territorial
+classificado como “guerra” pelo UCDP (pelo menos 1.000 mortes em combate
+por ano); (b) ator armado não estatal com controle territorial
 sustentado de área relevante (a capital, ou pelo menos 10% do território
 ou da população) e violência letal em curso. Conflitos de menor
 intensidade (UCDP 25 a 999 mortes) geram <strong>alerta
-qualitativo</strong>, não veto. Homicídio criminal sem controlo
+qualitativo</strong>, não veto. Homicídio criminal sem controle
 territorial não conta.</li>
 <li><strong>Default / debt distress:</strong> só se houver
-incumprimento, atrasados, reestruturação em curso ou DSA que classifique
-o país «em debt distress». Risco «alto» é <strong>alerta
+calote, atrasados, reestruturação em curso ou DSA que classifique
+o país “em debt distress”. Risco “alto” é <strong>alerta
 qualitativo</strong>, não veto (e entra no score pelo indicador do DSA,
 Bloco C).</li>
 </ul>
@@ -1422,23 +1422,23 @@ equivalente; fonte a nomear</td>
 </table>
 <p><strong>≥3 Cumpridos = Estado funcional. ≥3 Falhados = não funcional.
 Caso contrário = indeterminado</strong> (aplica-se a linha
-«indeterminado» de 4.9).</p>
+“indeterminado” de 4.9).</p>
 <p><strong>5.3 Tabela de verificação de vetos:</strong> obrigatória
 (Passo 5); o motor gera-a.</p>
 <h2 id="classificação-condicional">6. Classificação condicional</h2>
 <p>Aplica-se quando o fit share &lt;20%, quando a cobertura mínima (4.7)
 falha, ou quando há vetos existenciais por declarar (Passo 5). A
-classificação é «Indeterminada — dados insuficientes», com três
+classificação é “Indeterminada — dados insuficientes”, com três
 referências coerentes com 4.10: <strong>Pessimista</strong> = score
 mínimo (Excluídos a 0); <strong>Central</strong> = score renormalizado
 dos dados observados; <strong>Optimista</strong> = score máximo
-(Excluídos a 100). Nenhum dado em falta é preenchido com medianas ou
-estimativas. O relatório declara: «Classificação indeterminada. Cenário
-central: X. Cenário pessimista: Y. Cenário optimista: Z.»</p>
+(Excluídos a 100). Nenhum dado faltando é preenchido com medianas ou
+estimativas. O relatório declara: “Classificação indeterminada. Cenário
+central: X. Cenário pessimista: Y. Cenário optimista: Z.”</p>
 <h2 id="tier-3-módulos-qualitativos-m1m16">7. Tier 3 — módulos
 qualitativos (M1–M16)</h2>
 <p>Geografia, Segurança, Política, Opinião Pública, Pesquisas
-Domiciliares, História, Qualidade dos Dados, Género, Juventude/STEM,
+Domiciliares, História, Qualidade dos Dados, Gênero, Juventude/STEM,
 Digitalização, Segurança Alimentar/Saúde, Migração/Energia, Cultura,
 Saúde/Ética, Habitação, Condicionais, e o ND-GAIN (risco climático).
 Leitura qualitativa: não altera os números; entra no parecer como
@@ -1459,16 +1459,16 @@ fatores idiossincráticos.</p>
 <tr class="odd">
 <td>Dados em tempo real</td>
 <td>Sem busca, uso o que conheço e declaro a data de referência. O motor
-ainda não descarrega dados (exige acesso de rede às APIs do Banco
+ainda não baixa dados (exige acesso de rede às APIs do Banco
 Mundial e do FMI)</td>
 </tr>
 <tr class="even">
 <td>Backtest</td>
-<td>Exige dados históricos; o protocolo está na Secção 9.6</td>
+<td>Exige dados históricos; o protocolo está na Seção 9.6</td>
 </tr>
 <tr class="odd">
 <td>Validação por segundo analista</td>
-<td>O ficheiro de entrada e o relatório JSON permitem refazer e comparar
+<td>O arquivo de entrada e o relatório JSON permitem refazer e comparar
 o cálculo</td>
 </tr>
 <tr class="even">
@@ -1483,7 +1483,7 @@ primária</td>
 </tr>
 <tr class="even">
 <td>Cálculo manual</td>
-<td>Resolvido pelo motor; sem motor, declarar «cálculo manual» e pedir
+<td>Resolvido pelo motor; sem motor, declarar “cálculo manual” e pedir
 verificação da aritmética</td>
 </tr>
 </tbody>
@@ -1495,7 +1495,7 @@ liga-se ou desliga-se por configuração; correr o mesmo país com as duas
 configurações mostra o efeito de cada decisão.</p>
 <p><strong>9.1 Construto — dois scores (decisão do autor).</strong> O
 <strong>Score de Robustez</strong> (A, B, C, D, F1, G e a parte
-económica de E) classifica. O <strong>Índice de Coesão e
+econômica de E) classifica. O <strong>Índice de Coesão e
 Legitimidade</strong> (F2, H e as linhas normativas de E: SIGI, ITUC,
 suicídio, casamento infantil) é reportado ao lado, sem alterar a classe.
 Os pesos globais originais mantêm-se dentro de cada score. A cobertura
@@ -1504,7 +1504,7 @@ mínima passa a exigir um de E ou F1.</p>
 autor).</strong> Se B, C ou D (com cobertura ≥ 50%) tiver score ajustado
 &lt; 25 → classe máxima Intermédio; dois desses blocos → classe máxima
 Frágil. Aplica-se antes da escada de vetos.</p>
-<p><strong>9.3 Novos vetos.</strong> Macro: crise bancária sistémica
+<p><strong>9.3 Novos vetos.</strong> Macro: crise bancária sistêmica
 (critérios Laeven–Valencia); racionamento de divisas (passa de −20 a
 veto). Existencial: hiperinflação (&gt; 100% ao ano; também aciona o
 veto de inflação, e portanto leva a Crítico); mudança inconstitucional
@@ -1527,7 +1527,7 @@ de governo nos últimos 24 meses (com teste de funcionalidade).</p>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Rácio de capital bancário (% RWA)</td>
+<td>Razão de capital bancário (% RWA)</td>
 <td>B</td>
 <td>10%</td>
 <td>🟢 &gt;15% · 🟡 10–15% · 🔴 &lt;10%</td>
@@ -1566,7 +1566,7 @@ informação adicional.</p>
 <p><strong>9.6 Backtest e calibração (protocolo).</strong></p>
 <ul>
 <li><strong>Eventos-alvo:</strong> default soberano, crise bancária
-sistémica e crise cambial (depreciação &gt; 30% num ano), a partir das
+sistêmica e crise cambial (depreciação &gt; 30% num ano), a partir das
 bases Laeven–Valencia e da base de defaults do Bank of Canada.</li>
 <li><strong>Teste:</strong> score em t−1 contra evento em t; medida
 principal AUC; ajustar cutoffs e pesos para maximizar o poder preditivo,
@@ -1580,13 +1580,13 @@ sintéticas (perfil forte → Forte; crise → Crítico).</li>
 <ul>
 <li>Âmbito: cobrir economias avançadas e emissores de moeda de reserva,
 ou só emergentes e fronteira? (Os perfis P1 a P3 são provisórios.)</li>
-<li>Significado do SSFSSR e do «CBLD» do documento original (hoje,
+<li>Significado do SSFSSR e do “CBLD” do documento original (hoje,
 SSFSSR Não aplicável).</li>
 <li>Peer group: substituir por distribuição de referência fixa por grupo
-de rendimento.</li>
+de renda.</li>
 <li>Escala estendida abaixo do limiar vermelho; limiares por grupo de
 rendimento; contágio com canal financeiro.</li>
-<li>Nomes das classes («Moderado» e «Intermédio» soam ambos a
+<li>Nomes das classes (“Moderado” e “Intermédio” soam ambos a
 meio).</li>
 <li>Limiares provisórios: veto de dívida, REER, juros reais, TFR,
 conflito armado, janelas de idade, escala do DSA, trajetória (±5
@@ -1597,7 +1597,7 @@ grupo).</li>
 <h2 id="como-pedir-uma-análise">10. Como pedir uma análise</h2>
 <p>Indica: (1) o país; (2) o ano de referência; (3) se usas o perfil e o
 peer group propostos ou defines outros; (4) a configuração (v6.7 ou
-v7-rascunho). O analista preenche o ficheiro de entrada (modelo:
+v7-rascunho). O analista preenche o arquivo de entrada (modelo:
 <code>dados/exemplaria.yaml</code>) e corre:</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> motor analisar dados/<span class="op">&lt;</span>pais<span class="op">&gt;</span>.yaml <span class="at">--config</span> config/v6.7.yaml <span class="at">--html</span></span></code></pre></div>
 <h2 id="resumo-das-correções">11. Resumo das correções</h2>
@@ -1623,18 +1623,18 @@ restantes estavam nos 100 e saíam da média)</td>
 <td>O DSA só existe para países de baixo rendimento: os emergentes com
 acesso a mercado ficavam sempre com o indicador Excluído (−10% do Bloco
 C e menos fit share)</td>
-<td>Novo campo «acesso a mercado»: com acesso, o DSA é Não
+<td>Novo campo “acesso a mercado”: com acesso, o DSA é Não
 aplicável</td>
 </tr>
 <tr class="odd">
 <td>Um evento de veto não declarado (conflito, default) passava como
-«Não verificável» sem consequência</td>
+“Não verificável” sem consequência</td>
 <td>Veto existencial por declarar → classificação indeterminada; veto
 macro por declarar → aviso no topo</td>
 </tr>
 <tr class="even">
-<td>«Dependência de idosos» ambígua: os limiares (7–14%) não servem para
-o rácio de dependência (10–50)</td>
+<td>“Dependência de idosos” ambígua: os limiares (7–14%) não servem para
+o razão de dependência (10–50)</td>
 <td>Fixado como % da população com 65+ anos</td>
 </tr>
 </tbody>
@@ -1655,8 +1655,8 @@ o rácio de dependência (10–50)</td>
 <tr class="odd">
 <td>Derivados por construção (juros reais, reservas em meses, médias de
 sub-scores) penalizavam ~45 p.p. com dados perfeitos</td>
-<td>Tipo «Derivado por método» sem penalização; «Derivado por
-substituição» a 25%</td>
+<td>Tipo “Derivado por método” sem penalização; “Derivado por
+substituição” a 25%</td>
 </tr>
 <tr class="even">
 <td>Penalização fixa de 5 p.p. tornava excluir mais barato do que
@@ -1691,7 +1691,7 @@ renormalização</td>
 <td>Cobertura sobre os pesos aplicáveis</td>
 </tr>
 <tr class="even">
-<td>Cobertura mínima vaga («dados em 5 blocos»)</td>
+<td>Cobertura mínima vaga (“dados em 5 blocos”)</td>
 <td>Cobertura interna ≥ 50% em 5 blocos</td>
 </tr>
 <tr class="odd">
@@ -1714,7 +1714,7 @@ eram sempre Excluídos</td>
 PEFA por letra, ITUC 5+ = 5</td>
 </tr>
 <tr class="odd">
-<td>Unidades em falta (balança, produção industrial, varejo)</td>
+<td>Unidades faltando (balança, produção industrial, varejo)</td>
 <td>Unidades fixadas</td>
 </tr>
 <tr class="even">
@@ -1723,11 +1723,11 @@ PEFA por letra, ITUC 5+ = 5</td>
 </tr>
 <tr class="odd">
 <td>Dupla contagem só justificada para o EMP</td>
-<td>Regra geral para todos os indicadores no score e nos vetos</td>
+<td>Em geral para todos os indicadores no score e nos vetos</td>
 </tr>
 <tr class="even">
 <td>Veto existencial sem teste (default) sem linha na escada</td>
-<td>Segue a linha «Estado funcional»</td>
+<td>Segue a linha “Estado funcional”</td>
 </tr>
 <tr class="odd">
 <td>SSFSSR Excluído penalizava o fit share por falta de definição do
@@ -1784,7 +1784,7 @@ Mundial)</td>
 </tr>
 <tr class="even">
 <td>SIGI</td>
-<td>Índice de instituições sociais e género (OCDE)</td>
+<td>Índice de instituições sociais e gênero (OCDE)</td>
 </tr>
 <tr class="odd">
 <td>SPAR</td>
@@ -1815,7 +1815,7 @@ governamental)</td>
 </tr>
 <tr class="odd">
 <td>EGDI</td>
-<td>Índice de desenvolvimento de governo eletrónico da ONU</td>
+<td>Índice de desenvolvimento de governo eletrônico da ONU</td>
 </tr>
 <tr class="even">
 <td>ND-GAIN</td>

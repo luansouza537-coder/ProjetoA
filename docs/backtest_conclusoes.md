@@ -55,8 +55,8 @@ serviço da dívida > 40% das exportações (default 11% contra 4%).
 
 - **O credit gap sozinho antecipa crises bancárias com AUC 0,78**, o nível da literatura do BIS. Diluído na média
   do bloco B perde-se; como veto funciona: o boom de crédito foi acionado antes das crises da Irlanda, Espanha,
-  Islândia, Dinamarca, Suécia, Chipre, Grécia, Eslovénia, Letónia, Hungria, Cazaquistão, Mongólia e Ucrânia.
-- A v7.1 recupera o nível da v6.7 nos defaults e torna a classe Forte mais fiável
+  Islândia, Dinamarca, Suécia, Chipre, Grécia, Eslovênia, Letônia, Hungria, Cazaquistão, Mongólia e Ucrânia.
+- A v7.1 recupera o nível da v6.7 nos defaults e torna a classe Forte mais confiável
   (1,7% de crises em 3 anos contra 2,9%).
 - O AUC do score para crises bancárias continua baixo: o score mede robustez estrutural e os países ricos
   continuam a ter score alto. **A crise bancária é vista pelo veto, não pelo score** — é assim que deve ser lida.

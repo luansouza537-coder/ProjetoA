@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 FSM,Micronésia,crescimento_pib,Crescimento da economia,2.1,2025,medido,FMI WEO (NGDP_RPCH),
-FSM,Micronésia,pib_pc_ppp,Rendimento médio por pessoa,4604.3954,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+FSM,Micronésia,pib_pc_ppp,Renda média por pessoa,4604.3954,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 FSM,Micronésia,producao_industrial,Crescimento da indústria,19.1017,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 FSM,Micronésia,va_manufatura,Peso da indústria transformadora,0.4807,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
 FSM,Micronésia,inflacao_ipc,Inflação,2.8,2025,medido,FMI WEO (PCPIPCH),
@@ -18,9 +18,9 @@ FSM,Micronésia,conta_corrente,Saldo com o exterior,3.7,2025,medido,FMI WEO (BCA
 FSM,Micronésia,reservas_meses,Reservas em moeda estrangeira,5.2823,2014,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
 FSM,Micronésia,ied_liquido,Investimento estrangeiro líquido,6.5573,2014,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
 FSM,Micronésia,remessas,Dinheiro enviado por emigrantes,7.3857,2014,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-FSM,Micronésia,neet,Jovens sem estudar nem trabalhar,34.349,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
-FSM,Micronésia,gini,Desigualdade de rendimentos,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
-FSM,Micronésia,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+FSM,Micronésia,neet,Jovens sem estudar nem trabalhar,34.349,2025,triangulado,Imputação prudente: percentil 25 de 11 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2014)
+FSM,Micronésia,gini,Desigualdade de renda,0.361,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
+FSM,Micronésia,pobreza_monetaria,Pobreza extrema,0.0,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2013)
 FSM,Micronésia,mortalidade_infantil,Mortalidade infantil,20.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 FSM,Micronésia,oop_saude,Saúde paga do próprio bolso,2.5811,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 FSM,Micronésia,matricula_superior,Acesso ao ensino superior,13.3582,2000,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -30,8 +30,8 @@ FSM,Micronésia,wgi_ge,Eficácia do governo,45.098,2025,calculado pelo método,B
 FSM,Micronésia,agua,Acesso a água potável,89.882,2020,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 FSM,Micronésia,saneamento,Acesso a saneamento,90.4539,2020,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 FSM,Micronésia,eletricidade,Acesso a eletricidade,88.9,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-FSM,Micronésia,movel,Telemóveis,19.9886,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-FSM,Micronésia,internet,Utilizadores de internet,39.5236,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+FSM,Micronésia,movel,Celulares,19.9886,2022,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+FSM,Micronésia,internet,Usuários de internet,39.5236,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 FSM,Micronésia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),37.1033,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 FSM,Micronésia,vacinacao,Crianças vacinadas contra o sarampo,81.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
 FSM,Micronésia,medicos,Médicos,0.974,2020,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
@@ -40,11 +40,11 @@ FSM,Micronésia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,35.0,2
 FSM,Micronésia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),79.2079,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 FSM,Micronésia,wgi_pv,Estabilidade política,98.5437,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 FSM,Micronésia,wgi_rq,Qualidade das regras para empresas,21.5686,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-FSM,Micronésia,wgi_cc,Controlo da corrupção,75.2427,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+FSM,Micronésia,wgi_cc,Controle da corrupção,75.2427,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 FSM,Micronésia,estado_direito,Estado de direito,83.0097,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 FSM,Micronésia,protecao_social,Pessoas com alguma proteção social,20.0,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 FSM,Micronésia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.494,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-FSM,Micronésia,esperanca_vida,Esperança de vida,67.357,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+FSM,Micronésia,esperanca_vida,Expectativa de vida,67.357,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 FSM,Micronésia,homicidios,Homicídios,0.9068,2019,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 FSM,Micronésia,refugiados,Refugiados que fugiram do país,0.0,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 FSM,Micronésia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),61.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
@@ -55,14 +55,14 @@ FSM,Micronésia,direitos_fh,"Direitos políticos e liberdades civis (Freedom Hou
 FSM,Micronésia,tfr,Filhos por mulher,2.743,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 FSM,Micronésia,dependencia_idosos,População com 65 ou mais anos,6.183,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 FSM,Micronésia,saldo_migratorio,Saldo migratório,-0.9896,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-FSM,Micronésia,democracia,"Democracia (V-Dem, 0 a 100)",29.1,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-FSM,Micronésia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",58.6,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-FSM,Micronésia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",68.8,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-FSM,Micronésia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),45.22,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-FSM,Micronésia,informalidade_oit,Emprego informal (sem contrato nem proteção social),45.702,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-FSM,Micronésia,participacao_feminina,Mulheres no mercado de trabalho,65.1968,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+FSM,Micronésia,democracia,"Democracia (V-Dem, 0 a 100)",29.1,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+FSM,Micronésia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",58.6,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+FSM,Micronésia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",68.8,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+FSM,Micronésia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),45.22,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+FSM,Micronésia,informalidade_oit,Emprego informal (sem contrato nem proteção social),45.702,2025,triangulado,Imputação prudente: percentil 25 de 12 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+FSM,Micronésia,participacao_feminina,Mulheres no mercado de trabalho,65.1968,2025,triangulado,Imputação prudente: percentil 25 de 10 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 FSM,Micronésia,populacao,População (milhões de habitantes),0.1137,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-FSM,Micronésia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),0.5018,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+FSM,Micronésia,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),0.5018,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 FSM,Micronésia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),7.0312,2020,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 FSM,Micronésia,despesa_saude,Despesa total em saúde (% do PIB),12.8809,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 FSM,Micronésia,despesa_educacao,Despesa pública em educação (% do PIB),11.5591,2020,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -73,7 +73,7 @@ FSM,Micronésia,divida_privada_total,Dívida privada total (empresas e famílias
 FSM,Micronésia,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),12.58,2021,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
 FSM,Micronésia,massa_monetaria,Massa monetária (M2) (% do PIB),84.8734,2021,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 FSM,Micronésia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0178,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-FSM,Micronésia,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),25.0856,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+FSM,Micronésia,ajuda_externa,Ajuda externa recebida (% da renda nacional),25.0856,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 FSM,Micronésia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",3.5167,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 FSM,Micronésia,exportacoes,Exportações de bens e serviços (% do PIB),22.1205,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
 FSM,Micronésia,populacao_urbana,População a viver em cidades (%),22.4809,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),

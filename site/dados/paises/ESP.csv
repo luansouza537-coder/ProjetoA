@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 ESP,Espanha,crescimento_pib,Crescimento da economia,2.6,2025,medido,FMI WEO (NGDP_RPCH),
-ESP,Espanha,pib_pc_ppp,Rendimento médio por pessoa,59867.6945,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+ESP,Espanha,pib_pc_ppp,Renda média por pessoa,59867.6945,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 ESP,Espanha,fbkf,Investimento,20.6086,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 ESP,Espanha,producao_industrial,Crescimento da indústria,3.2574,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 ESP,Espanha,emprego_agricultura,Emprego na agricultura,3.3744,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -25,7 +25,7 @@ ESP,Espanha,desemprego,Desemprego,10.376,2025,medido,Banco Mundial WDI (SL.UEM.T
 ESP,Espanha,informalidade,Emprego precário (por conta própria ou familiar),10.0735,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ESP,Espanha,neet,Jovens sem estudar nem trabalhar,9.417,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ESP,Espanha,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.799,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-ESP,Espanha,gini,Desigualdade de rendimentos,0.334,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+ESP,Espanha,gini,Desigualdade de renda,0.334,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 ESP,Espanha,pobreza_monetaria,Pobreza extrema,0.8,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 ESP,Espanha,mortalidade_infantil,Mortalidade infantil,2.6,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ESP,Espanha,oop_saude,Saúde paga do próprio bolso,20.8554,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -36,8 +36,8 @@ ESP,Espanha,wgi_ge,Eficácia do governo,83.8235,2025,calculado pelo método,Banc
 ESP,Espanha,agua,Acesso a água potável,99.9247,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 ESP,Espanha,saneamento,Acesso a saneamento,99.9181,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 ESP,Espanha,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-ESP,Espanha,movel,Telemóveis,130.261,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-ESP,Espanha,internet,Utilizadores de internet,95.7575,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+ESP,Espanha,movel,Celulares,130.261,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+ESP,Espanha,internet,Usuários de internet,95.7575,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 ESP,Espanha,produtividade,Crescimento da produtividade,1.0156,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 ESP,Espanha,pefa,Qualidade das estatísticas oficiais (Banco Mundial),91.8229,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 ESP,Espanha,vacinacao,Crianças vacinadas contra o sarampo,97.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -47,7 +47,7 @@ ESP,Espanha,cozinha_limpa,Casas que cozinham com gás ou eletricidade,97.0,2024,
 ESP,Espanha,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),86.6337,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 ESP,Espanha,wgi_pv,Estabilidade política,51.9417,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 ESP,Espanha,wgi_rq,Qualidade das regras para empresas,71.0784,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-ESP,Espanha,wgi_cc,Controlo da corrupção,74.2718,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+ESP,Espanha,wgi_cc,Controle da corrupção,74.2718,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 ESP,Espanha,estado_direito,Estado de direito,79.1262,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 ESP,Espanha,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,4.9725,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 ESP,Espanha,participacao_feminina,Mulheres no mercado de trabalho,84.8867,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -56,14 +56,14 @@ ESP,Espanha,divida_familias,Dívida das famílias,43.7047,2024,medido,FMI Global
 ESP,Espanha,protecao_social,Pessoas com alguma proteção social,78.1,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 ESP,Espanha,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.813,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 ESP,Espanha,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.33,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-ESP,Espanha,esperanca_vida,Esperança de vida,83.8878,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+ESP,Espanha,esperanca_vida,Expectativa de vida,83.8878,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 ESP,Espanha,homicidios,Homicídios,0.6909,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 ESP,Espanha,refugiados,Refugiados que fugiram do país,0.0004,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 ESP,Espanha,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),100.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 ESP,Espanha,anos_escolaridade,Anos de escola esperados para uma criança,17.7382,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 ESP,Espanha,spar,"Preparação para epidemias (OMS, 0 a 100)",75.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-ESP,Espanha,cpi,Perceção da corrupção (TI; 100 = muito limpo),56.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-ESP,Espanha,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+ESP,Espanha,cpi,Percepção da corrupção (TI; 100 = muito limpo),56.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+ESP,Espanha,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 ESP,Espanha,dep_cereais,Cereais importados,56.7122,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 ESP,Espanha,democracia,"Democracia (V-Dem, 0 a 100)",74.1,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 ESP,Espanha,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",91.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -75,7 +75,7 @@ ESP,Espanha,tfr,Filhos por mulher,1.1,2024,projeção,Banco Mundial WDI (SP.DYN.
 ESP,Espanha,dependencia_idosos,População com 65 ou mais anos,21.6421,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 ESP,Espanha,saldo_migratorio,Saldo migratório,0.1958,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 ESP,Espanha,populacao,População (milhões de habitantes),49.3551,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-ESP,Espanha,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),1906.4533,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+ESP,Espanha,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),1906.4533,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 ESP,Espanha,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),14.9344,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 ESP,Espanha,despesa_saude,Despesa total em saúde (% do PIB),9.2207,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 ESP,Espanha,despesa_educacao,Despesa pública em educação (% do PIB),4.5855,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -92,7 +92,7 @@ ESP,Espanha,alta_tecnologia,Exportações de alta tecnologia (% das exportaçõe
 ESP,Espanha,bolsa,Valor das empresas cotadas em bolsa (% do PIB),68.065,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
 ESP,Espanha,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),98.3807,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 ESP,Espanha,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),7.3001,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-ESP,Espanha,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),24.5,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+ESP,Espanha,rendimento_top10,Parte da renda dos 10% mais ricos (%),24.5,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 ESP,Espanha,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",10.0808,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 ESP,Espanha,stress_hidrico,Água doce retirada face à disponível (%),43.254,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 ESP,Espanha,exportacoes,Exportações de bens e serviços (% do PIB),36.6375,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -107,6 +107,6 @@ ESP,Espanha,capital_humano,"Capital humano: produtividade que uma criança nasci
 ESP,Espanha,spi,Qualidade das estatísticas oficiais (pontos em 100),91.8229,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 ESP,Espanha,renovaveis,Energia renovável (% do consumo final),19.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 ESP,Espanha,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",24.1813,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-ESP,Espanha,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),59.684,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+ESP,Espanha,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),59.684,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 ESP,Espanha,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),7.4,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 ESP,Espanha,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.0,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

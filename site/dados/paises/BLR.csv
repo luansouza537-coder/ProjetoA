@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 BLR,Bielorrússia,crescimento_pib,Crescimento da economia,1.3,2025,medido,FMI WEO (NGDP_RPCH),
-BLR,Bielorrússia,pib_pc_ppp,Rendimento médio por pessoa,34715.9779,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+BLR,Bielorrússia,pib_pc_ppp,Renda média por pessoa,34715.9779,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 BLR,Bielorrússia,fbkf,Investimento,25.0822,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 BLR,Bielorrússia,producao_industrial,Crescimento da indústria,0.2182,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 BLR,Bielorrússia,emprego_agricultura,Emprego na agricultura,9.4784,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -27,7 +27,7 @@ BLR,Bielorrússia,desemprego,Desemprego,3.38,2025,medido,Banco Mundial WDI (SL.U
 BLR,Bielorrússia,informalidade,Emprego precário (por conta própria ou familiar),6.3268,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 BLR,Bielorrússia,neet,Jovens sem estudar nem trabalhar,5.149,2022,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),"Valores de 2024 anulados na revisão de dados: 65,7% em 2024 contra 5–8% em todos os anos anteriores: erro da série do Banco Mundial/OIT"
 BLR,Bielorrússia,informalidade_oit,Emprego informal (sem contrato nem proteção social),6.3268,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-BLR,Bielorrússia,gini,Desigualdade de rendimentos,0.244,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+BLR,Bielorrússia,gini,Desigualdade de renda,0.244,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 BLR,Bielorrússia,pobreza_monetaria,Pobreza extrema,0.0,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
 BLR,Bielorrússia,mortalidade_infantil,Mortalidade infantil,1.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 BLR,Bielorrússia,oop_saude,Saúde paga do próprio bolso,28.4818,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -39,8 +39,8 @@ BLR,Bielorrússia,wgi_ge,Eficácia do governo,19.1176,2025,calculado pelo métod
 BLR,Bielorrússia,agua,Acesso a água potável,99.8925,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 BLR,Bielorrússia,saneamento,Acesso a saneamento,99.7474,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 BLR,Bielorrússia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-BLR,Bielorrússia,movel,Telemóveis,131.123,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-BLR,Bielorrússia,internet,Utilizadores de internet,94.2618,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+BLR,Bielorrússia,movel,Celulares,131.123,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+BLR,Bielorrússia,internet,Usuários de internet,94.2618,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 BLR,Bielorrússia,produtividade,Crescimento da produtividade,2.066,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 BLR,Bielorrússia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),77.1975,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 BLR,Bielorrússia,vacinacao,Crianças vacinadas contra o sarampo,98.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -50,7 +50,7 @@ BLR,Bielorrússia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.
 BLR,Bielorrússia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),5.9406,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 BLR,Bielorrússia,wgi_pv,Estabilidade política,37.3786,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 BLR,Bielorrússia,wgi_rq,Qualidade das regras para empresas,9.3137,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-BLR,Bielorrússia,wgi_cc,Controlo da corrupção,33.0097,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+BLR,Bielorrússia,wgi_cc,Controle da corrupção,33.0097,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 BLR,Bielorrússia,estado_direito,Estado de direito,11.6505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 BLR,Bielorrússia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,12.6129,2020,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 BLR,Bielorrússia,participacao_feminina,Mulheres no mercado de trabalho,81.2634,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -59,14 +59,14 @@ BLR,Bielorrússia,divida_curto_prazo,Dívida externa a pagar num ano,111.4073,20
 BLR,Bielorrússia,protecao_social,Pessoas com alguma proteção social,36.0,2019,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 BLR,Bielorrússia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.771,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 BLR,Bielorrússia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),9.92,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-BLR,Bielorrússia,esperanca_vida,Esperança de vida,74.3653,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+BLR,Bielorrússia,esperanca_vida,Expectativa de vida,74.3653,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 BLR,Bielorrússia,homicidios,Homicídios,2.3846,2019,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 BLR,Bielorrússia,refugiados,Refugiados que fugiram do país,0.2142,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 BLR,Bielorrússia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),75.625,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 BLR,Bielorrússia,anos_escolaridade,Anos de escola esperados para uma criança,14.1603,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 BLR,Bielorrússia,spar,"Preparação para epidemias (OMS, 0 a 100)",95.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-BLR,Bielorrússia,cpi,Perceção da corrupção (TI; 100 = muito limpo),33.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-BLR,Bielorrússia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+BLR,Bielorrússia,cpi,Percepção da corrupção (TI; 100 = muito limpo),33.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+BLR,Bielorrússia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 BLR,Bielorrússia,dep_cereais,Cereais importados,3.9292,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 BLR,Bielorrússia,democracia,"Democracia (V-Dem, 0 a 100)",3.8,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 BLR,Bielorrússia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",7.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -78,7 +78,7 @@ BLR,Bielorrússia,tfr,Filhos por mulher,1.217,2024,projeção,Banco Mundial WDI 
 BLR,Bielorrússia,dependencia_idosos,População com 65 ou mais anos,18.2846,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 BLR,Bielorrússia,saldo_migratorio,Saldo migratório,-0.0332,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 BLR,Bielorrússia,populacao,População (milhões de habitantes),9.086,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-BLR,Bielorrússia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),93.3972,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+BLR,Bielorrússia,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),93.3972,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 BLR,Bielorrússia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),13.0395,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 BLR,Bielorrússia,despesa_saude,Despesa total em saúde (% do PIB),7.0817,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 BLR,Bielorrússia,despesa_educacao,Despesa pública em educação (% do PIB),5.0459,2024,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -93,11 +93,11 @@ BLR,Bielorrússia,spread_juros,Diferença entre juros de empréstimos e de depó
 BLR,Bielorrússia,massa_monetaria,Massa monetária (M2) (% do PIB),30.728,2021,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 BLR,Bielorrússia,poupanca,Poupança nacional (% do PIB),25.3811,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
 BLR,Bielorrússia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",1.8633,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-BLR,Bielorrússia,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),0.1636,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+BLR,Bielorrússia,ajuda_externa,Ajuda externa recebida (% da renda nacional),0.1636,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 BLR,Bielorrússia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),6.0158,2021,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 BLR,Bielorrússia,bolsa,Valor das empresas cotadas em bolsa (% do PIB),5.9302,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
 BLR,Bielorrússia,desnutricao_cronica,Crianças com menos de 5 anos com baixa altura para a idade (%),1.2,2023,contexto (não entra na nota),Banco Mundial WDI (SH.STA.STNT.ZS),
-BLR,Bielorrússia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),20.7,2020,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+BLR,Bielorrússia,rendimento_top10,Parte da renda dos 10% mais ricos (%),20.7,2020,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 BLR,Bielorrússia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",11.9844,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 BLR,Bielorrússia,stress_hidrico,Água doce retirada face à disponível (%),4.6605,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 BLR,Bielorrússia,exportacoes,Exportações de bens e serviços (% do PIB),55.0806,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -111,6 +111,6 @@ BLR,Bielorrússia,capital_humano,"Capital humano: produtividade que uma criança
 BLR,Bielorrússia,spi,Qualidade das estatísticas oficiais (pontos em 100),77.1975,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 BLR,Bielorrússia,renovaveis,Energia renovável (% do consumo final),8.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 BLR,Bielorrússia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",21.351,2021,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-BLR,Bielorrússia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),54.564,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+BLR,Bielorrússia,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),54.564,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 BLR,Bielorrússia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),1.0,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 BLR,Bielorrússia,inflacao_dezembro,Inflação de dezembro a dezembro (%),6.8,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 LUX,Luxemburgo,crescimento_pib,Crescimento da economia,0.6,2025,medido,FMI WEO (NGDP_RPCH),
-LUX,Luxemburgo,pib_pc_ppp,Rendimento médio por pessoa,156542.0758,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+LUX,Luxemburgo,pib_pc_ppp,Renda média por pessoa,156542.0758,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 LUX,Luxemburgo,fbkf,Investimento,14.9746,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 LUX,Luxemburgo,producao_industrial,Crescimento da indústria,-4.8082,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 LUX,Luxemburgo,emprego_agricultura,Emprego na agricultura,0.8782,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -25,7 +25,7 @@ LUX,Luxemburgo,desemprego,Desemprego,6.343,2025,medido,Banco Mundial WDI (SL.UEM
 LUX,Luxemburgo,informalidade,Emprego precário (por conta própria ou familiar),6.9475,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 LUX,Luxemburgo,neet,Jovens sem estudar nem trabalhar,7.732,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 LUX,Luxemburgo,informalidade_oit,Emprego informal (sem contrato nem proteção social),4.435,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-LUX,Luxemburgo,gini,Desigualdade de rendimentos,0.336,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+LUX,Luxemburgo,gini,Desigualdade de renda,0.336,2023,medido,Banco Mundial WDI (SI.POV.GINI),
 LUX,Luxemburgo,pobreza_monetaria,Pobreza extrema,0.1,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
 LUX,Luxemburgo,mortalidade_infantil,Mortalidade infantil,1.9,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 LUX,Luxemburgo,oop_saude,Saúde paga do próprio bolso,8.5046,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -36,8 +36,8 @@ LUX,Luxemburgo,wgi_ge,Eficácia do governo,99.0196,2025,calculado pelo método,B
 LUX,Luxemburgo,agua,Acesso a água potável,100.0,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 LUX,Luxemburgo,saneamento,Acesso a saneamento,97.6012,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 LUX,Luxemburgo,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-LUX,Luxemburgo,movel,Telemóveis,144.4749,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-LUX,Luxemburgo,internet,Utilizadores de internet,99.129,2025,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+LUX,Luxemburgo,movel,Celulares,144.4749,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+LUX,Luxemburgo,internet,Usuários de internet,99.129,2025,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 LUX,Luxemburgo,produtividade,Crescimento da produtividade,-0.4965,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 LUX,Luxemburgo,pefa,Qualidade das estatísticas oficiais (Banco Mundial),85.8179,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 LUX,Luxemburgo,vacinacao,Crianças vacinadas contra o sarampo,99.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -47,7 +47,7 @@ LUX,Luxemburgo,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2
 LUX,Luxemburgo,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),97.0297,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 LUX,Luxemburgo,wgi_pv,Estabilidade política,87.3786,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 LUX,Luxemburgo,wgi_rq,Qualidade das regras para empresas,97.549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-LUX,Luxemburgo,wgi_cc,Controlo da corrupção,97.0874,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+LUX,Luxemburgo,wgi_cc,Controle da corrupção,97.0874,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 LUX,Luxemburgo,estado_direito,Estado de direito,97.0874,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 LUX,Luxemburgo,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,0.1252,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 LUX,Luxemburgo,participacao_feminina,Mulheres no mercado de trabalho,87.7506,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -56,14 +56,14 @@ LUX,Luxemburgo,divida_familias,Dívida das famílias,61.867,2024,medido,FMI Glob
 LUX,Luxemburgo,protecao_social,Pessoas com alguma proteção social,100.0,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 LUX,Luxemburgo,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.852,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 LUX,Luxemburgo,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.17,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-LUX,Luxemburgo,esperanca_vida,Esperança de vida,83.1951,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+LUX,Luxemburgo,esperanca_vida,Expectativa de vida,83.1951,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 LUX,Luxemburgo,homicidios,Homicídios,1.5307,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 LUX,Luxemburgo,refugiados,Refugiados que fugiram do país,0.0029,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 LUX,Luxemburgo,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),100.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 LUX,Luxemburgo,anos_escolaridade,Anos de escola esperados para uma criança,14.4552,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 LUX,Luxemburgo,spar,"Preparação para epidemias (OMS, 0 a 100)",68.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-LUX,Luxemburgo,cpi,Perceção da corrupção (TI; 100 = muito limpo),81.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-LUX,Luxemburgo,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+LUX,Luxemburgo,cpi,Percepção da corrupção (TI; 100 = muito limpo),81.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+LUX,Luxemburgo,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 LUX,Luxemburgo,dep_cereais,Cereais importados,100.0,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 LUX,Luxemburgo,democracia,"Democracia (V-Dem, 0 a 100)",77.7,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 LUX,Luxemburgo,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",97.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -75,7 +75,7 @@ LUX,Luxemburgo,tfr,Filhos por mulher,1.25,2024,projeção,Banco Mundial WDI (SP.
 LUX,Luxemburgo,dependencia_idosos,População com 65 ou mais anos,15.8124,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 LUX,Luxemburgo,saldo_migratorio,Saldo migratório,0.7623,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 LUX,Luxemburgo,populacao,População (milhões de habitantes),0.687,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-LUX,Luxemburgo,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),101.1578,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+LUX,Luxemburgo,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),101.1578,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 LUX,Luxemburgo,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),28.6369,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 LUX,Luxemburgo,despesa_saude,Despesa total em saúde (% do PIB),5.8914,2024,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 LUX,Luxemburgo,despesa_educacao,Despesa pública em educação (% do PIB),3.7445,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -90,7 +90,7 @@ LUX,Luxemburgo,poupanca,Poupança nacional (% do PIB),13.5859,2025,contexto (nã
 LUX,Luxemburgo,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.0048,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
 LUX,Luxemburgo,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),5.0736,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 LUX,Luxemburgo,bolsa,Valor das empresas cotadas em bolsa (% do PIB),68.613,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
-LUX,Luxemburgo,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),25.0,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+LUX,Luxemburgo,rendimento_top10,Parte da renda dos 10% mais ricos (%),25.0,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 LUX,Luxemburgo,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",7.4299,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 LUX,Luxemburgo,stress_hidrico,Água doce retirada face à disponível (%),3.9585,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 LUX,Luxemburgo,exportacoes,Exportações de bens e serviços (% do PIB),190.5221,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -105,6 +105,6 @@ LUX,Luxemburgo,capital_humano,"Capital humano: produtividade que uma criança na
 LUX,Luxemburgo,spi,Qualidade das estatísticas oficiais (pontos em 100),85.8179,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 LUX,Luxemburgo,renovaveis,Energia renovável (% do consumo final),20.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 LUX,Luxemburgo,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",18.0592,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-LUX,Luxemburgo,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),53.08,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+LUX,Luxemburgo,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),53.08,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 LUX,Luxemburgo,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),2.6,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 LUX,Luxemburgo,inflacao_dezembro,Inflação de dezembro a dezembro (%),3.2,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

@@ -3,11 +3,11 @@ herda: v7.3.yaml
 versao: "7.4"
 
 vetos:
-  # Crédito ao setor privado a subir mais de 20 p.p. do PIB em 5 anos. É um alerta: não muda a classe.
+  # Crédito ao setor privado subindo mais de 20 p.p. do PIB em 5 anos. É um alerta: não muda a classe.
   # Calibração 2005–2014 (fora de crises em curso): crise bancária nos 3 anos seguintes em 18% dos casos com o
   # sinal, contra 2,5% sem ele; apanha 55 países-ano que o credit gap não apanha (13% de crises, 3× a taxa base).
   credito_rapido:
-    nome: "Crédito a subir depressa: > 20 p.p. do PIB em 5 anos"
+    nome: "Crédito subindo rápido: > 20 p.p. do PIB em 5 anos"
     categoria: alerta
     indicador: credito_privado
     variacao_5a: true

@@ -1,116 +1,116 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
-CZE,Chéquia,crescimento_pib,Crescimento da economia,2.6,2025,medido,FMI WEO (NGDP_RPCH),
-CZE,Chéquia,pib_pc_ppp,Rendimento médio por pessoa,60487.2877,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
-CZE,Chéquia,fbkf,Investimento,26.4084,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
-CZE,Chéquia,producao_industrial,Crescimento da indústria,1.9159,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
-CZE,Chéquia,emprego_agricultura,Emprego na agricultura,2.7089,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
-CZE,Chéquia,va_manufatura,Peso da indústria transformadora,19.4223,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
-CZE,Chéquia,inflacao_ipc,Inflação,2.5,2025,medido,FMI WEO (PCPIPCH),
-CZE,Chéquia,reer_desvio,Moeda cara ou barata face ao habitual,18.8012,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
-CZE,Chéquia,juros_reais,"Juros, descontada a inflação",1.1165,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
-CZE,Chéquia,credito_privado,Crédito a famílias e empresas,48.0207,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
-CZE,Chéquia,npl,Crédito malparado,1.1074,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
-CZE,Chéquia,credit_gap,Crédito acima do ritmo habitual,-2.7449,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
-CZE,Chéquia,capital_bancario,capital_bancario,5.893,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
-CZE,Chéquia,saldo_fiscal,Saldo do orçamento antes de juros,-1.473,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
-CZE,Chéquia,receita,Receita do Estado,40.9665,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
-CZE,Chéquia,juros_receita,Juros da dívida pública,1.635,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
-CZE,Chéquia,divida_publica,Dívida pública,44.2,2025,medido,FMI WEO (GGXWDG_NGDP),
-CZE,Chéquia,balanca_comercial,Exportações menos importações,5.8508,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
-CZE,Chéquia,conta_corrente,Saldo com o exterior,0.7,2025,medido,FMI WEO (BCA_NGDPD),
-CZE,Chéquia,reservas_meses,Reservas em moeda estrangeira,7.6438,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
-CZE,Chéquia,ied_liquido,Investimento estrangeiro líquido,0.482,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
-CZE,Chéquia,remessas,Dinheiro enviado por emigrantes,1.2596,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
-CZE,Chéquia,dep_energia,Energia importada,39.9684,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
-CZE,Chéquia,desemprego,Desemprego,2.825,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
-CZE,Chéquia,informalidade,Emprego precário (por conta própria ou familiar),13.4986,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-CZE,Chéquia,neet,Jovens sem estudar nem trabalhar,4.89,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
-CZE,Chéquia,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.342,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-CZE,Chéquia,gini,Desigualdade de rendimentos,0.257,2023,medido,Banco Mundial WDI (SI.POV.GINI),
-CZE,Chéquia,pobreza_monetaria,Pobreza extrema,0.0,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
-CZE,Chéquia,mortalidade_infantil,Mortalidade infantil,2.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
-CZE,Chéquia,oop_saude,Saúde paga do próprio bolso,14.0639,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
-CZE,Chéquia,matricula_superior,Acesso ao ensino superior,66.7283,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
-CZE,Chéquia,lays,Anos de escola com aprendizagem efetiva,11.1165,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
-CZE,Chéquia,suicidio,Taxa de suicídio,13.33,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
-CZE,Chéquia,wgi_ge,Eficácia do governo,87.2549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
-CZE,Chéquia,agua,Acesso a água potável,98.7341,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
-CZE,Chéquia,saneamento,Acesso a saneamento,99.0701,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
-CZE,Chéquia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-CZE,Chéquia,movel,Telemóveis,126.6002,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-CZE,Chéquia,internet,Utilizadores de internet,87.6878,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
-CZE,Chéquia,produtividade,Crescimento da produtividade,3.092,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
-CZE,Chéquia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),87.01,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
-CZE,Chéquia,vacinacao,Crianças vacinadas contra o sarampo,89.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
-CZE,Chéquia,medicos,Médicos,4.352,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
-CZE,Chéquia,conclusao_primario,Crianças que acabam o ensino primário,98.7294,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
-CZE,Chéquia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
-CZE,Chéquia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),88.6139,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
-CZE,Chéquia,wgi_pv,Estabilidade política,81.068,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
-CZE,Chéquia,wgi_rq,Qualidade das regras para empresas,87.7451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-CZE,Chéquia,wgi_cc,Controlo da corrupção,77.6699,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
-CZE,Chéquia,estado_direito,Estado de direito,85.4369,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
-CZE,Chéquia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,1.8589,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
-CZE,Chéquia,participacao_feminina,Mulheres no mercado de trabalho,79.1753,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
-CZE,Chéquia,emp,Pressão sobre a moeda,-0.8826,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
-CZE,Chéquia,divida_familias,Dívida das famílias,30.8374,2024,medido,FMI Global Debt Database (HH_LS),
-CZE,Chéquia,protecao_social,Pessoas com alguma proteção social,78.9,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
-CZE,Chéquia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.863,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
-CZE,Chéquia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.18,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-CZE,Chéquia,esperanca_vida,Esperança de vida,79.978,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
-CZE,Chéquia,homicidios,Homicídios,0.7678,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
-CZE,Chéquia,refugiados,Refugiados que fugiram do país,0.0073,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
-CZE,Chéquia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),93.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
-CZE,Chéquia,anos_escolaridade,Anos de escola esperados para uma criança,16.158,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
-CZE,Chéquia,spar,"Preparação para epidemias (OMS, 0 a 100)",76.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-CZE,Chéquia,cpi,Perceção da corrupção (TI; 100 = muito limpo),56.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-CZE,Chéquia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
-CZE,Chéquia,dep_cereais,Cereais importados,20.6483,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
-CZE,Chéquia,democracia,"Democracia (V-Dem, 0 a 100)",79.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
-CZE,Chéquia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",95.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
-CZE,Chéquia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",94.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
-CZE,Chéquia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),23.38,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
-CZE,Chéquia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",93.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
-CZE,Chéquia,regime,regime,3.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
-CZE,Chéquia,tfr,Filhos por mulher,1.36,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
-CZE,Chéquia,dependencia_idosos,População com 65 ou mais anos,21.1801,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
-CZE,Chéquia,saldo_migratorio,Saldo migratório,-1.0305,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-CZE,Chéquia,populacao,População (milhões de habitantes),10.8869,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-CZE,Chéquia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),391.027,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
-CZE,Chéquia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),18.6482,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
-CZE,Chéquia,despesa_saude,Despesa total em saúde (% do PIB),8.5071,2024,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
-CZE,Chéquia,despesa_educacao,Despesa pública em educação (% do PIB),4.3029,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
-CZE,Chéquia,despesa_militar,Despesa militar (% do PIB),1.8356,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
-CZE,Chéquia,investigacao,Investimento em investigação e desenvolvimento (% do PIB),1.8337,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
-CZE,Chéquia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),9.219,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
-CZE,Chéquia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),38.8656,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
-CZE,Chéquia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),33.5,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
-CZE,Chéquia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),7.1297,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
-CZE,Chéquia,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),87.9404,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
-CZE,Chéquia,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),51.2961,2024,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
-CZE,Chéquia,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),3.0705,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
-CZE,Chéquia,massa_monetaria,Massa monetária (M2) (% do PIB),87.0286,2024,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
-CZE,Chéquia,poupanca,Poupança nacional (% do PIB),27.7414,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
-CZE,Chéquia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.395,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-CZE,Chéquia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),22.4045,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
-CZE,Chéquia,bolsa,Valor das empresas cotadas em bolsa (% do PIB),14.1567,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
-CZE,Chéquia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),92.2833,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
-CZE,Chéquia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),14.2066,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-CZE,Chéquia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),21.5,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
-CZE,Chéquia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",12.7488,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
-CZE,Chéquia,stress_hidrico,Água doce retirada face à disponível (%),21.9738,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
-CZE,Chéquia,exportacoes,Exportações de bens e serviços (% do PIB),66.9451,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
-CZE,Chéquia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.6862,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
-CZE,Chéquia,populacao_urbana,População a viver em cidades (%),72.8754,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
-CZE,Chéquia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.514,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
-CZE,Chéquia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4055.251,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
-CZE,Chéquia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1419.048,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
-CZE,Chéquia,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),100544.8,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
-CZE,Chéquia,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",512.2216,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
-CZE,Chéquia,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.7523,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
-CZE,Chéquia,spi,Qualidade das estatísticas oficiais (pontos em 100),87.01,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
-CZE,Chéquia,renovaveis,Energia renovável (% do consumo final),17.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
-CZE,Chéquia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",7.7336,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-CZE,Chéquia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),53.988,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
-CZE,Chéquia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),9.1,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
-CZE,Chéquia,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.0,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
+CZE,Tchéquia,crescimento_pib,Crescimento da economia,2.6,2025,medido,FMI WEO (NGDP_RPCH),
+CZE,Tchéquia,pib_pc_ppp,Renda média por pessoa,60487.2877,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+CZE,Tchéquia,fbkf,Investimento,26.4084,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
+CZE,Tchéquia,producao_industrial,Crescimento da indústria,1.9159,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
+CZE,Tchéquia,emprego_agricultura,Emprego na agricultura,2.7089,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
+CZE,Tchéquia,va_manufatura,Peso da indústria transformadora,19.4223,2025,medido,Banco Mundial WDI (NV.IND.MANF.ZS),
+CZE,Tchéquia,inflacao_ipc,Inflação,2.5,2025,medido,FMI WEO (PCPIPCH),
+CZE,Tchéquia,reer_desvio,Moeda cara ou barata face ao habitual,18.8012,2025,calculado pelo método,Banco Mundial WDI (PX.REX.REER),|REER / média dos 10 anos anteriores − 1|
+CZE,Tchéquia,juros_reais,"Juros, descontada a inflação",1.1165,2025,substituto (indicador parecido),Banco Mundial WDI (FR.INR.RINR),Taxa de empréstimo real (deflator do PIB) em vez da taxa de política
+CZE,Tchéquia,credito_privado,Crédito a famílias e empresas,48.0207,2024,medido,Banco Mundial WDI (FS.AST.PRVT.GD.ZS),
+CZE,Tchéquia,npl,Crédito malparado,1.1074,2025,medido,Banco Mundial WDI (FB.AST.NPER.ZS),
+CZE,Tchéquia,credit_gap,Crédito acima do ritmo habitual,-2.7449,2024,calculado pelo método,Banco Mundial WDI (FS.AST.PRVT.GD.ZS); Banco Mundial WDI (GFDD.DI.12),"crédito privado/PIB − tendência HP unilateral (λ = 1562,5, equivalente anual do BIS); antes de 2001 completado com GFDD"
+CZE,Tchéquia,capital_bancario,capital_bancario,5.893,2025,medido,Banco Mundial WDI (FB.BNK.CAPA.ZS),
+CZE,Tchéquia,saldo_fiscal,Saldo do orçamento antes de juros,-1.473,2025,medido,FMI Fiscal Monitor (GGXONLB_G01_GDP_PT),
+CZE,Tchéquia,receita,Receita do Estado,40.9665,2025,medido,FMI Fiscal Monitor (GGR_G01_GDP_PT),
+CZE,Tchéquia,juros_receita,Juros da dívida pública,1.635,2025,calculado pelo método,FMI (GGXONLB_G01_GDP_PT); FMI (GGXCNL_G01_GDP_PT); FMI (GGR_G01_GDP_PT),(saldo primário − saldo global) / receita
+CZE,Tchéquia,divida_publica,Dívida pública,44.2,2025,medido,FMI WEO (GGXWDG_NGDP),
+CZE,Tchéquia,balanca_comercial,Exportações menos importações,5.8508,2025,medido,Banco Mundial WDI (NE.RSB.GNFS.ZS),
+CZE,Tchéquia,conta_corrente,Saldo com o exterior,0.7,2025,medido,FMI WEO (BCA_NGDPD),
+CZE,Tchéquia,reservas_meses,Reservas em moeda estrangeira,7.6438,2025,medido,Banco Mundial WDI (FI.RES.TOTL.MO),
+CZE,Tchéquia,ied_liquido,Investimento estrangeiro líquido,0.482,2025,medido,Banco Mundial WDI (BN.KLT.DINV.CD); Banco Mundial WDI (NY.GDP.MKTP.CD),IED líquido (BoP) em % do PIB; positivo = entrada líquida
+CZE,Tchéquia,remessas,Dinheiro enviado por emigrantes,1.2596,2025,medido,Banco Mundial WDI (BX.TRF.PWKR.DT.GD.ZS),
+CZE,Tchéquia,dep_energia,Energia importada,39.9684,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
+CZE,Tchéquia,desemprego,Desemprego,2.825,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
+CZE,Tchéquia,informalidade,Emprego precário (por conta própria ou familiar),13.4986,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
+CZE,Tchéquia,neet,Jovens sem estudar nem trabalhar,4.89,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
+CZE,Tchéquia,informalidade_oit,Emprego informal (sem contrato nem proteção social),3.342,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
+CZE,Tchéquia,gini,Desigualdade de renda,0.257,2023,medido,Banco Mundial WDI (SI.POV.GINI),
+CZE,Tchéquia,pobreza_monetaria,Pobreza extrema,0.0,2023,medido,Banco Mundial WDI (SI.POV.DDAY),
+CZE,Tchéquia,mortalidade_infantil,Mortalidade infantil,2.1,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
+CZE,Tchéquia,oop_saude,Saúde paga do próprio bolso,14.0639,2024,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
+CZE,Tchéquia,matricula_superior,Acesso ao ensino superior,66.7283,2023,medido,Banco Mundial WDI (SE.TER.ENRR),
+CZE,Tchéquia,lays,Anos de escola com aprendizagem efetiva,11.1165,2020,medido,Banco Mundial WDI (HD.HCI.LAYS),
+CZE,Tchéquia,suicidio,Taxa de suicídio,13.33,2021,medido,OMS via Banco Mundial (SH.STA.SUIC.P5),
+CZE,Tchéquia,wgi_ge,Eficácia do governo,87.2549,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_GE.EST),
+CZE,Tchéquia,agua,Acesso a água potável,98.7341,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
+CZE,Tchéquia,saneamento,Acesso a saneamento,99.0701,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
+CZE,Tchéquia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
+CZE,Tchéquia,movel,Celulares,126.6002,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+CZE,Tchéquia,internet,Usuários de internet,87.6878,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+CZE,Tchéquia,produtividade,Crescimento da produtividade,3.092,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
+CZE,Tchéquia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),87.01,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
+CZE,Tchéquia,vacinacao,Crianças vacinadas contra o sarampo,89.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
+CZE,Tchéquia,medicos,Médicos,4.352,2022,medido,OMS via Banco Mundial (SH.MED.PHYS.ZS),
+CZE,Tchéquia,conclusao_primario,Crianças que acabam o ensino primário,98.7294,2023,medido,UNESCO via Banco Mundial (SE.PRM.CMPT.ZS),Taxa bruta de conclusão do ensino primário (pode passar de 100%)
+CZE,Tchéquia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,99.0,2024,medido,OMS via Banco Mundial (EG.CFT.ACCS.ZS),"População que cozinha com gás, eletricidade ou outros combustíveis limpos (%)"
+CZE,Tchéquia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),88.6139,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
+CZE,Tchéquia,wgi_pv,Estabilidade política,81.068,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
+CZE,Tchéquia,wgi_rq,Qualidade das regras para empresas,87.7451,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
+CZE,Tchéquia,wgi_cc,Controle da corrupção,77.6699,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+CZE,Tchéquia,estado_direito,Estado de direito,85.4369,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
+CZE,Tchéquia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,1.8589,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
+CZE,Tchéquia,participacao_feminina,Mulheres no mercado de trabalho,79.1753,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
+CZE,Tchéquia,emp,Pressão sobre a moeda,-0.8826,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
+CZE,Tchéquia,divida_familias,Dívida das famílias,30.8374,2024,medido,FMI Global Debt Database (HH_LS),
+CZE,Tchéquia,protecao_social,Pessoas com alguma proteção social,78.9,2023,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
+CZE,Tchéquia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.863,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
+CZE,Tchéquia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),0.18,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
+CZE,Tchéquia,esperanca_vida,Expectativa de vida,79.978,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+CZE,Tchéquia,homicidios,Homicídios,0.7678,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
+CZE,Tchéquia,refugiados,Refugiados que fugiram do país,0.0073,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
+CZE,Tchéquia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),93.75,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
+CZE,Tchéquia,anos_escolaridade,Anos de escola esperados para uma criança,16.158,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
+CZE,Tchéquia,spar,"Preparação para epidemias (OMS, 0 a 100)",76.9231,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
+CZE,Tchéquia,cpi,Percepção da corrupção (TI; 100 = muito limpo),56.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+CZE,Tchéquia,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
+CZE,Tchéquia,dep_cereais,Cereais importados,20.6483,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
+CZE,Tchéquia,democracia,"Democracia (V-Dem, 0 a 100)",79.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
+CZE,Tchéquia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",95.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
+CZE,Tchéquia,expressao,"Liberdade de expressão (V-Dem, 0 a 100)",94.7,2025,medido,V-Dem via Our World in Data (freedom-of-expression-index),"Liberdade de expressão e fontes alternativas de informação (V-Dem, 0–1) × 100"
+CZE,Tchéquia,rsf,Liberdade de imprensa (RSF; 0 = mais livre),23.38,2021,substituto (indicador parecido),RSF via Our World in Data (press-freedom-index-rsf),Pontuação RSF (0 = mais livre) em vez da posição; a série do OWID para em 2021
+CZE,Tchéquia,mulheres_poder,"Poder político das mulheres (V-Dem, 0 a 100)",93.0,2025,medido,V-Dem via Our World in Data (women-political-empowerment-index),"Empoderamento político das mulheres (V-Dem, 0–1) × 100"
+CZE,Tchéquia,regime,regime,3.0,2025,medido,Regimes of the World (V-Dem) via Our World in Data (political-regime),0 autocracia fechada · 1 autocracia eleitoral · 2 democracia eleitoral · 3 democracia liberal
+CZE,Tchéquia,tfr,Filhos por mulher,1.36,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
+CZE,Tchéquia,dependencia_idosos,População com 65 ou mais anos,21.1801,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
+CZE,Tchéquia,saldo_migratorio,Saldo migratório,-1.0305,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
+CZE,Tchéquia,populacao,População (milhões de habitantes),10.8869,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
+CZE,Tchéquia,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),391.027,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+CZE,Tchéquia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),18.6482,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
+CZE,Tchéquia,despesa_saude,Despesa total em saúde (% do PIB),8.5071,2024,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
+CZE,Tchéquia,despesa_educacao,Despesa pública em educação (% do PIB),4.3029,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
+CZE,Tchéquia,despesa_militar,Despesa militar (% do PIB),1.8356,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
+CZE,Tchéquia,investigacao,Investimento em investigação e desenvolvimento (% do PIB),1.8337,2023,contexto (não entra na nota),Banco Mundial WDI (GB.XPD.RSDV.GD.ZS),
+CZE,Tchéquia,desemprego_jovem,Desemprego dos jovens (15–24 anos) (%),9.219,2025,contexto (não entra na nota),Banco Mundial WDI (SL.UEM.1524.ZS),
+CZE,Tchéquia,banda_larga,Internet fixa de banda larga (assinaturas por 100 habitantes),38.8656,2024,contexto (não entra na nota),Banco Mundial WDI (IT.NET.BBND.P2),
+CZE,Tchéquia,mulheres_parlamento,Mulheres no parlamento (% dos lugares),33.5,2025,contexto (não entra na nota),Banco Mundial WDI (SG.GEN.PARL.ZS),
+CZE,Tchéquia,co2_pc,Emissões de CO₂ por pessoa (toneladas por ano),7.1297,2024,contexto (não entra na nota),Banco Mundial WDI (EN.GHG.CO2.PC.CE.AR5),
+CZE,Tchéquia,divida_privada_total,Dívida privada total (empresas e famílias) (% do PIB),87.9404,2024,contexto (não entra na nota),FMI Global Debt Database (PVD_LS),
+CZE,Tchéquia,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),51.2961,2024,contexto (não entra na nota),Banco Mundial WDI (FD.RES.LIQU.AS.ZS),
+CZE,Tchéquia,spread_juros,Diferença entre juros de empréstimos e de depósitos (pontos percentuais),3.0705,2025,contexto (não entra na nota),Banco Mundial WDI (FR.INR.LNDP),
+CZE,Tchéquia,massa_monetaria,Massa monetária (M2) (% do PIB),87.0286,2024,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
+CZE,Tchéquia,poupanca,Poupança nacional (% do PIB),27.7414,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
+CZE,Tchéquia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",0.395,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
+CZE,Tchéquia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),22.4045,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
+CZE,Tchéquia,bolsa,Valor das empresas cotadas em bolsa (% do PIB),14.1567,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
+CZE,Tchéquia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),92.2833,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
+CZE,Tchéquia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),14.2066,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
+CZE,Tchéquia,rendimento_top10,Parte da renda dos 10% mais ricos (%),21.5,2023,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+CZE,Tchéquia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",12.7488,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
+CZE,Tchéquia,stress_hidrico,Água doce retirada face à disponível (%),21.9738,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
+CZE,Tchéquia,exportacoes,Exportações de bens e serviços (% do PIB),66.9451,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
+CZE,Tchéquia,ied_entradas,Investimento estrangeiro que entra (% do PIB),2.6862,2025,contexto (não entra na nota),Banco Mundial WDI (BX.KLT.DINV.WD.GD.ZS),
+CZE,Tchéquia,populacao_urbana,População a viver em cidades (%),72.8754,2025,contexto (não entra na nota),Banco Mundial WDI (SP.URB.TOTL.IN.ZS),
+CZE,Tchéquia,participacao_trabalho,Pessoas dos 15 aos 64 anos que trabalham ou procuram trabalho (%),77.514,2025,contexto (não entra na nota),Banco Mundial WDI (SL.TLF.ACTI.ZS),
+CZE,Tchéquia,salario_medio,Salário médio dos trabalhadores por conta de outrem (dólares PPP por mês),4055.251,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_EMTA_SEX_CUR_NB_A),
+CZE,Tchéquia,salario_minimo,Salário mínimo nacional (dólares PPP por mês),1419.048,2025,contexto (não entra na nota),OIT (ILOSTAT) (EAR_INEE_CUR_NB_A),
+CZE,Tchéquia,pib_por_trabalhador,Produtividade do trabalho (PIB por trabalhador) (dólares de 2021 em paridade de poder de compra),100544.8,2025,contexto (não entra na nota),OIT (ILOSTAT) (GDP_211P_NOC_NB_A),
+CZE,Tchéquia,resultados_testes,"Resultados dos alunos em testes internacionais (harmonizados) (pontos (300 = mínimo, 625 = avançado))",512.2216,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.HLOS),
+CZE,Tchéquia,capital_humano,"Capital humano: produtividade que uma criança nascida hoje vai atingir, face ao máximo (de 0 a 1)",0.7523,2020,contexto (não entra na nota),Banco Mundial (Índice de Capital Humano) (HD.HCI.OVRL),
+CZE,Tchéquia,spi,Qualidade das estatísticas oficiais (pontos em 100),87.01,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
+CZE,Tchéquia,renovaveis,Energia renovável (% do consumo final),17.2,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
+CZE,Tchéquia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",7.7336,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
+CZE,Tchéquia,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),53.988,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+CZE,Tchéquia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),9.1,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
+CZE,Tchéquia,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.0,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

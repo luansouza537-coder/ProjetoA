@@ -16,7 +16,7 @@ Só mudam os pesos dentro das linhas: as áreas e as linhas mantêm o seu peso.
 | Cozinhar com gás ou eletricidade | OMS via BM `EG.CFT.ACCS.ZS` | 236 (2024) | Capacidade do Estado › infraestruturas, 25% | verde 95%, vermelho 50% |
 
 Novos pesos dentro das linhas:
-- **Saúde:** mortalidade infantil 25, gastos de saúde pagos pelas famílias 15, esperança de vida 25, subnutrição 15,
+- **Saúde:** mortalidade infantil 25, gastos de saúde pagos pelas famílias 15, expectativa de vida 25, subnutrição 15,
   vacinação 10, médicos 10.
 - **Educação:** matrícula no superior 30, anos de escolaridade ajustados à aprendizagem 20, anos de escolaridade
   esperados 30, conclusão do primário 20.
@@ -66,4 +66,4 @@ não têm qualidade para entrar na nota:
   - tem quebras de série: Itália passa de 1.913 para 4.397 em 2021.
 
 Ficam como **contexto** nas fichas. O salário mínimo só se mostra quando é de pelo menos 100 dólares PPP por mês
-(`minimo` na secção `outros`). As notas não mudam.
+(`minimo` na seção `outros`). As notas não mudam.

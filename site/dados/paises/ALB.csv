@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 ALB,Albânia,crescimento_pib,Crescimento da economia,3.7,2025,medido,FMI WEO (NGDP_RPCH),
-ALB,Albânia,pib_pc_ppp,Rendimento médio por pessoa,28220.7951,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+ALB,Albânia,pib_pc_ppp,Renda média por pessoa,28220.7951,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 ALB,Albânia,fbkf,Investimento,24.2664,2025,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 ALB,Albânia,producao_industrial,Crescimento da indústria,0.9665,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 ALB,Albânia,emprego_agricultura,Emprego na agricultura,30.7723,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -27,7 +27,7 @@ ALB,Albânia,desemprego,Desemprego,10.926,2025,medido,Banco Mundial WDI (SL.UEM.
 ALB,Albânia,informalidade,Emprego precário (por conta própria ou familiar),46.0319,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 ALB,Albânia,neet,Jovens sem estudar nem trabalhar,21.029,2024,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 ALB,Albânia,informalidade_oit,Emprego informal (sem contrato nem proteção social),46.0319,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-ALB,Albânia,gini,Desigualdade de rendimentos,0.294,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+ALB,Albânia,gini,Desigualdade de renda,0.294,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 ALB,Albânia,pobreza_monetaria,Pobreza extrema,0.3,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
 ALB,Albânia,mortalidade_infantil,Mortalidade infantil,8.3,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 ALB,Albânia,oop_saude,Saúde paga do próprio bolso,48.2746,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -40,8 +40,8 @@ ALB,Albânia,wgi_ge,Eficácia do governo,68.1373,2025,calculado pelo método,Ban
 ALB,Albânia,agua,Acesso a água potável,95.1194,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 ALB,Albânia,saneamento,Acesso a saneamento,99.2997,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 ALB,Albânia,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-ALB,Albânia,movel,Telemóveis,89.1329,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-ALB,Albânia,internet,Utilizadores de internet,85.8639,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+ALB,Albânia,movel,Celulares,89.1329,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+ALB,Albânia,internet,Usuários de internet,85.8639,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 ALB,Albânia,produtividade,Crescimento da produtividade,4.5678,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 ALB,Albânia,pefa,Qualidade das estatísticas oficiais (Banco Mundial),83.6538,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 ALB,Albânia,vacinacao,Crianças vacinadas contra o sarampo,81.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -51,7 +51,7 @@ ALB,Albânia,cozinha_limpa,Casas que cozinham com gás ou eletricidade,89.0,2024
 ALB,Albânia,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),54.9505,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 ALB,Albânia,wgi_pv,Estabilidade política,47.0874,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 ALB,Albânia,wgi_rq,Qualidade das regras para empresas,65.1961,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-ALB,Albânia,wgi_cc,Controlo da corrupção,44.1748,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+ALB,Albânia,wgi_cc,Controle da corrupção,44.1748,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 ALB,Albânia,estado_direito,Estado de direito,51.9417,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 ALB,Albânia,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,3.2577,2024,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 ALB,Albânia,participacao_feminina,Mulheres no mercado de trabalho,83.4074,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -61,14 +61,14 @@ ALB,Albânia,divida_curto_prazo,Dívida externa a pagar num ano,19.044,2024,medi
 ALB,Albânia,protecao_social,Pessoas com alguma proteção social,78.1,2021,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 ALB,Albânia,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.764,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 ALB,Albânia,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.88,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-ALB,Albânia,esperanca_vida,Esperança de vida,79.776,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+ALB,Albânia,esperanca_vida,Expectativa de vida,79.776,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 ALB,Albânia,homicidios,Homicídios,1.3871,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 ALB,Albânia,refugiados,Refugiados que fugiram do país,0.9128,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 ALB,Albânia,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),91.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 ALB,Albânia,anos_escolaridade,Anos de escola esperados para uma criança,17.3002,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 ALB,Albânia,spar,"Preparação para epidemias (OMS, 0 a 100)",86.7692,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-ALB,Albânia,cpi,Perceção da corrupção (TI; 100 = muito limpo),42.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-ALB,Albânia,subnutricao,Pessoas subnutridas,5.6,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+ALB,Albânia,cpi,Percepção da corrupção (TI; 100 = muito limpo),42.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+ALB,Albânia,subnutricao,Pessoas subnutridas,5.6,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 ALB,Albânia,dep_cereais,Cereais importados,49.2145,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 ALB,Albânia,democracia,"Democracia (V-Dem, 0 a 100)",38.2,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 ALB,Albânia,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",69.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -80,7 +80,7 @@ ALB,Albânia,tfr,Filhos por mulher,1.341,2024,projeção,Banco Mundial WDI (SP.D
 ALB,Albânia,dependencia_idosos,População com 65 ou mais anos,17.6221,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 ALB,Albânia,saldo_migratorio,Saldo migratório,-1.0312,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 ALB,Albânia,populacao,População (milhões de habitantes),2.3496,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-ALB,Albânia,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),30.5402,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+ALB,Albânia,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),30.5402,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 ALB,Albânia,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),18.0153,2024,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 ALB,Albânia,despesa_saude,Despesa total em saúde (% do PIB),7.0524,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 ALB,Albânia,despesa_educacao,Despesa pública em educação (% do PIB),3.0915,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -96,11 +96,11 @@ ALB,Albânia,spread_juros,Diferença entre juros de empréstimos e de depósitos
 ALB,Albânia,massa_monetaria,Massa monetária (M2) (% do PIB),70.9046,2024,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 ALB,Albânia,poupanca,Poupança nacional (% do PIB),22.8097,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
 ALB,Albânia,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",1.4426,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-ALB,Albânia,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),1.5549,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+ALB,Albânia,ajuda_externa,Ajuda externa recebida (% da renda nacional),1.5549,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 ALB,Albânia,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),1.5294,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 ALB,Albânia,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),46.0693,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 ALB,Albânia,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),10.2368,2021,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-ALB,Albânia,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),22.8,2020,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+ALB,Albânia,rendimento_top10,Parte da renda dos 10% mais ricos (%),22.8,2020,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 ALB,Albânia,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",15.5141,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 ALB,Albânia,stress_hidrico,Água doce retirada face à disponível (%),4.7897,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 ALB,Albânia,exportacoes,Exportações de bens e serviços (% do PIB),37.0141,2025,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -115,6 +115,6 @@ ALB,Albânia,capital_humano,"Capital humano: produtividade que uma criança nasc
 ALB,Albânia,spi,Qualidade das estatísticas oficiais (pontos em 100),83.6538,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 ALB,Albânia,renovaveis,Energia renovável (% do consumo final),41.9,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 ALB,Albânia,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",19.481,2024,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-ALB,Albânia,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),44.539,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+ALB,Albânia,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),44.539,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 ALB,Albânia,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),31.8,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 ALB,Albânia,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.3,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

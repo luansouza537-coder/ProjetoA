@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 GHA,Gana,crescimento_pib,Crescimento da economia,6.0,2025,medido,FMI WEO (NGDP_RPCH),
-GHA,Gana,pib_pc_ppp,Rendimento médio por pessoa,8610.2797,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+GHA,Gana,pib_pc_ppp,Renda média por pessoa,8610.2797,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 GHA,Gana,fbkf,Investimento,9.7419,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 GHA,Gana,producao_industrial,Crescimento da indústria,2.3046,2025,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 GHA,Gana,emprego_agricultura,Emprego na agricultura,34.5736,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -27,8 +27,8 @@ GHA,Gana,desemprego,Desemprego,2.979,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.
 GHA,Gana,informalidade,Emprego precário (por conta própria ou familiar),59.9597,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
 GHA,Gana,neet,Jovens sem estudar nem trabalhar,18.233,2025,medido,Banco Mundial WDI (SL.UEM.NEET.ZS),
 GHA,Gana,informalidade_oit,Emprego informal (sem contrato nem proteção social),89.952,2025,medido,OIT (ILOSTAT) (EMP_NIFL_SEX_RT_A),Emprego informal em % do emprego total
-GHA,Gana,gini,Desigualdade de rendimentos,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
-GHA,Gana,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+GHA,Gana,gini,Desigualdade de renda,0.385,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
+GHA,Gana,pobreza_monetaria,Pobreza extrema,26.7,2025,triangulado,Imputação prudente: percentil 25 de 9 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2016)
 GHA,Gana,mortalidade_infantil,Mortalidade infantil,27.5,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 GHA,Gana,oop_saude,Saúde paga do próprio bolso,26.6772,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
 GHA,Gana,matricula_superior,Acesso ao ensino superior,21.3308,2024,medido,Banco Mundial WDI (SE.TER.ENRR),
@@ -40,8 +40,8 @@ GHA,Gana,wgi_ge,Eficácia do governo,53.4314,2025,calculado pelo método,Banco M
 GHA,Gana,agua,Acesso a água potável,89.922,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 GHA,Gana,saneamento,Acesso a saneamento,31.5789,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 GHA,Gana,eletricidade,Acesso a eletricidade,91.9,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-GHA,Gana,movel,Telemóveis,113.648,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-GHA,Gana,internet,Utilizadores de internet,72.1757,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+GHA,Gana,movel,Celulares,113.648,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+GHA,Gana,internet,Usuários de internet,72.1757,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 GHA,Gana,produtividade,Crescimento da produtividade,4.515,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 GHA,Gana,pefa,Qualidade das estatísticas oficiais (Banco Mundial),65.7383,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 GHA,Gana,vacinacao,Crianças vacinadas contra o sarampo,90.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -51,7 +51,7 @@ GHA,Gana,cozinha_limpa,Casas que cozinham com gás ou eletricidade,35.0,2024,med
 GHA,Gana,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),60.8911,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 GHA,Gana,wgi_pv,Estabilidade política,46.6019,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 GHA,Gana,wgi_rq,Qualidade das regras para empresas,45.5882,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-GHA,Gana,wgi_cc,Controlo da corrupção,53.3981,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+GHA,Gana,wgi_cc,Controle da corrupção,53.3981,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 GHA,Gana,estado_direito,Estado de direito,53.3981,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 GHA,Gana,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,8.7972,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 GHA,Gana,participacao_feminina,Mulheres no mercado de trabalho,89.3663,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -60,14 +60,14 @@ GHA,Gana,divida_curto_prazo,Dívida externa a pagar num ano,36.8065,2024,medido,
 GHA,Gana,protecao_social,Pessoas com alguma proteção social,25.2,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 GHA,Gana,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.406,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 GHA,Gana,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.62,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-GHA,Gana,esperanca_vida,Esperança de vida,65.695,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+GHA,Gana,esperanca_vida,Expectativa de vida,65.695,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 GHA,Gana,homicidios,Homicídios,1.8311,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 GHA,Gana,refugiados,Refugiados que fugiram do país,0.0457,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 GHA,Gana,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),80.625,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 GHA,Gana,anos_escolaridade,Anos de escola esperados para uma criança,11.7171,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 GHA,Gana,spar,"Preparação para epidemias (OMS, 0 a 100)",51.1538,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-GHA,Gana,cpi,Perceção da corrupção (TI; 100 = muito limpo),42.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-GHA,Gana,subnutricao,Pessoas subnutridas,6.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+GHA,Gana,cpi,Percepção da corrupção (TI; 100 = muito limpo),42.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+GHA,Gana,subnutricao,Pessoas subnutridas,6.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 GHA,Gana,dep_cereais,Cereais importados,31.7383,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 GHA,Gana,democracia,"Democracia (V-Dem, 0 a 100)",60.6,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 GHA,Gana,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",80.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -79,7 +79,7 @@ GHA,Gana,tfr,Filhos por mulher,3.344,2024,projeção,Banco Mundial WDI (SP.DYN.T
 GHA,Gana,dependencia_idosos,População com 65 ou mais anos,3.7877,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 GHA,Gana,saldo_migratorio,Saldo migratório,-0.0487,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 GHA,Gana,populacao,População (milhões de habitantes),35.0643,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-GHA,Gana,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),114.2099,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+GHA,Gana,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),114.2099,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 GHA,Gana,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),12.3931,2023,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 GHA,Gana,despesa_saude,Despesa total em saúde (% do PIB),2.9469,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 GHA,Gana,despesa_educacao,Despesa pública em educação (% do PIB),2.9096,2022,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -93,7 +93,7 @@ GHA,Gana,liquidez_bancos,Reservas líquidas dos bancos (% dos ativos),126.1467,2
 GHA,Gana,massa_monetaria,Massa monetária (M2) (% do PIB),28.9036,2025,contexto (não entra na nota),Banco Mundial WDI (FM.LBL.BMNY.GD.ZS),
 GHA,Gana,poupanca,Poupança nacional (% do PIB),12.3889,2024,contexto (não entra na nota),Banco Mundial WDI (NY.GNS.ICTR.ZS),
 GHA,Gana,rendas_recursos,"Rendas de recursos naturais (petróleo, gás, minérios, florestas) (% do PIB)",13.3475,2021,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.TOTL.RT.ZS),
-GHA,Gana,ajuda_externa,Ajuda externa recebida (% do rendimento nacional),2.0565,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
+GHA,Gana,ajuda_externa,Ajuda externa recebida (% da renda nacional),2.0565,2023,contexto (não entra na nota),Banco Mundial WDI (DT.ODA.ODAT.GN.ZS),
 GHA,Gana,alta_tecnologia,Exportações de alta tecnologia (% das exportações industriais),1.5764,2023,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.TECH.MF.ZS),
 GHA,Gana,bolsa,Valor das empresas cotadas em bolsa (% do PIB),14.3985,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
 GHA,Gana,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),81.243,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
@@ -111,6 +111,6 @@ GHA,Gana,capital_humano,"Capital humano: produtividade que uma criança nascida 
 GHA,Gana,spi,Qualidade das estatísticas oficiais (pontos em 100),65.7383,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 GHA,Gana,renovaveis,Energia renovável (% do consumo final),39.0,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 GHA,Gana,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",22.335,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-GHA,Gana,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),42.497,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+GHA,Gana,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),42.497,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 GHA,Gana,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),43.5,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 GHA,Gana,inflacao_dezembro,Inflação de dezembro a dezembro (%),5.4,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

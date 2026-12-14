@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 TTO,Trindade e Tobago,crescimento_pib,Crescimento da economia,-0.5,2025,medido,FMI WEO (NGDP_RPCH),
-TTO,Trindade e Tobago,pib_pc_ppp,Rendimento médio por pessoa,37121.205,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+TTO,Trindade e Tobago,pib_pc_ppp,Renda média por pessoa,37121.205,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 TTO,Trindade e Tobago,fbkf,Investimento,18.9857,2023,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 TTO,Trindade e Tobago,producao_industrial,Crescimento da indústria,2.0033,2024,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 TTO,Trindade e Tobago,emprego_agricultura,Emprego na agricultura,4.4948,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -36,8 +36,8 @@ TTO,Trindade e Tobago,wgi_ge,Eficácia do governo,59.3137,2025,calculado pelo m�
 TTO,Trindade e Tobago,agua,Acesso a água potável,99.2503,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 TTO,Trindade e Tobago,saneamento,Acesso a saneamento,94.1781,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 TTO,Trindade e Tobago,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-TTO,Trindade e Tobago,movel,Telemóveis,118.7867,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-TTO,Trindade e Tobago,internet,Utilizadores de internet,82.1599,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+TTO,Trindade e Tobago,movel,Celulares,118.7867,2024,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+TTO,Trindade e Tobago,internet,Usuários de internet,82.1599,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 TTO,Trindade e Tobago,produtividade,Crescimento da produtividade,-0.3689,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 TTO,Trindade e Tobago,pefa,Qualidade das estatísticas oficiais (Banco Mundial),59.3842,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 TTO,Trindade e Tobago,vacinacao,Crianças vacinadas contra o sarampo,96.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -47,21 +47,21 @@ TTO,Trindade e Tobago,cozinha_limpa,Casas que cozinham com gás ou eletricidade,
 TTO,Trindade e Tobago,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),67.8218,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 TTO,Trindade e Tobago,wgi_pv,Estabilidade política,61.165,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 TTO,Trindade e Tobago,wgi_rq,Qualidade das regras para empresas,46.0784,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-TTO,Trindade e Tobago,wgi_cc,Controlo da corrupção,42.233,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+TTO,Trindade e Tobago,wgi_cc,Controle da corrupção,42.233,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 TTO,Trindade e Tobago,estado_direito,Estado de direito,41.2621,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 TTO,Trindade e Tobago,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,32.5564,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 TTO,Trindade e Tobago,participacao_feminina,Mulheres no mercado de trabalho,70.1438,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
 TTO,Trindade e Tobago,emp,Pressão sobre a moeda,0.0745,2025,calculado pelo método,Banco Mundial WDI (PA.NUS.FCRF); Banco Mundial WDI (FI.RES.TOTL.CD),"Pressão cambial: %Δ câmbio − w·%Δ reservas, em desvios-padrão face aos 10–20 anos anteriores"
 TTO,Trindade e Tobago,protecao_social,Pessoas com alguma proteção social,57.2,2022,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 TTO,Trindade e Tobago,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.84,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-TTO,Trindade e Tobago,esperanca_vida,Esperança de vida,73.617,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+TTO,Trindade e Tobago,esperanca_vida,Expectativa de vida,73.617,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 TTO,Trindade e Tobago,homicidios,Homicídios,40.4433,2022,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 TTO,Trindade e Tobago,refugiados,Refugiados que fugiram do país,0.0421,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 TTO,Trindade e Tobago,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),75.0,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 TTO,Trindade e Tobago,anos_escolaridade,Anos de escola esperados para uma criança,14.0035,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 TTO,Trindade e Tobago,spar,"Preparação para epidemias (OMS, 0 a 100)",64.0,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-TTO,Trindade e Tobago,cpi,Perceção da corrupção (TI; 100 = muito limpo),41.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-TTO,Trindade e Tobago,subnutricao,Pessoas subnutridas,10.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+TTO,Trindade e Tobago,cpi,Percepção da corrupção (TI; 100 = muito limpo),41.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+TTO,Trindade e Tobago,subnutricao,Pessoas subnutridas,10.4,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 TTO,Trindade e Tobago,dep_cereais,Cereais importados,100.0,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 TTO,Trindade e Tobago,democracia,"Democracia (V-Dem, 0 a 100)",66.8,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 TTO,Trindade e Tobago,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",83.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -72,10 +72,10 @@ TTO,Trindade e Tobago,regime,regime,3.0,2025,medido,Regimes of the World (V-Dem)
 TTO,Trindade e Tobago,tfr,Filhos por mulher,1.536,2024,projeção,Banco Mundial WDI (SP.DYN.TFRT.IN),
 TTO,Trindade e Tobago,dependencia_idosos,População com 65 ou mais anos,12.9255,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 TTO,Trindade e Tobago,saldo_migratorio,Saldo migratório,0.0505,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
-TTO,Trindade e Tobago,gini,Desigualdade de rendimentos,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
-TTO,Trindade e Tobago,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos
+TTO,Trindade e Tobago,gini,Desigualdade de renda,0.497,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
+TTO,Trindade e Tobago,pobreza_monetaria,Pobreza extrema,0.4,2025,triangulado,Imputação prudente: percentil 25 de 4 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos
 TTO,Trindade e Tobago,populacao,População (milhões de habitantes),1.3678,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-TTO,Trindade e Tobago,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),25.9427,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+TTO,Trindade e Tobago,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),25.9427,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 TTO,Trindade e Tobago,carga_fiscal,Impostos cobrados pelo Estado (% do PIB),16.7568,2019,contexto (não entra na nota),Banco Mundial WDI (GC.TAX.TOTL.GD.ZS),
 TTO,Trindade e Tobago,despesa_saude,Despesa total em saúde (% do PIB),7.5257,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 TTO,Trindade e Tobago,despesa_educacao,Despesa pública em educação (% do PIB),3.2336,2023,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
@@ -104,6 +104,6 @@ TTO,Trindade e Tobago,capital_humano,"Capital humano: produtividade que uma cria
 TTO,Trindade e Tobago,spi,Qualidade das estatísticas oficiais (pontos em 100),59.3842,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 TTO,Trindade e Tobago,renovaveis,Energia renovável (% do consumo final),0.5,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 TTO,Trindade e Tobago,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",8.6023,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-TTO,Trindade e Tobago,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),45.202,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+TTO,Trindade e Tobago,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),45.202,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 TTO,Trindade e Tobago,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),27.6,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 TTO,Trindade e Tobago,inflacao_dezembro,Inflação de dezembro a dezembro (%),0.4,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),

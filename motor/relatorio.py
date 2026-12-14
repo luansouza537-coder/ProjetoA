@@ -46,11 +46,11 @@ def gerar_markdown(r: dict, cfg: dict) -> str:
 
     if r["vetos_por_declarar"]:
         p("> ⚠️ **Eventos de veto por declarar:** " + "; ".join(r["vetos_por_declarar"]) + ". "
-          + ("A classificação fica indeterminada até serem declarados no ficheiro de dados (secção `eventos`)."
-             if r["vetos_bloqueantes"] else "Declare-os no ficheiro de dados (secção `eventos`).") + "\n")
+          + ("A classificação fica indeterminada até serem declarados no arquivo de dados (seção `eventos`)."
+             if r["vetos_bloqueantes"] else "Declare-os no arquivo de dados (seção `eventos`).") + "\n")
     p("## Saída obrigatória\n")
     if r["classificacao"] and len(r["classificacao"]) == 2:
-        p("Estado indeterminado — reportam-se os dois resultados (4.9):\n")
+        p("Estado indeterminado — são reportados os dois resultados (4.9):\n")
         p("- Funcional: " + _linha_saida(r, 0))
         p("- Não funcional: " + _linha_saida(r, 1))
     else:
@@ -69,7 +69,7 @@ def gerar_markdown(r: dict, cfg: dict) -> str:
     else:
         for (a, b), c in zip(r["faixa"], r["classificacao"]):
             p(f"- Classe central: {c['final']}; faixa {a} a {b}" + (f" — {c['teto']}" if c["teto"] else ""))
-        p(f"- Limites extremos (todos os dados em falta no pior e no melhor valor possível): mínimo {n(r['score_min'])} "
+        p(f"- Limites extremos (todos os dados faltantes no pior e no melhor valor possível): mínimo {n(r['score_min'])} "
           f"· máximo {n(r['score_max'])} (informativos{'; obrigatórios porque o fit share < 50%' if r['fit_share'] < 50 else ''})\n")
 
     if "monte_carlo" in r:
@@ -143,7 +143,7 @@ def gerar_markdown(r: dict, cfg: dict) -> str:
 
 
 def para_json(r: dict) -> dict:
-    """Versão serializável do resultado (para registo e comparação entre versões)."""
+    """Versão serializável do resultado (para registro e comparação entre versões)."""
     def folha(f):
         return {k: getattr(f, k) for k in ("id", "nome", "bloco", "linha", "estado", "tipo", "valor", "valor_5a",
                                           "score", "score_5a", "ano", "fonte", "url", "motivo", "avisos", "peso_global")}

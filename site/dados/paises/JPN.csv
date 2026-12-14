@@ -1,6 +1,6 @@
 ﻿iso3,pais,indicador,descricao,valor,ano_do_dado,tipo,fonte,nota
 JPN,Japão,crescimento_pib,Crescimento da economia,1.2,2025,medido,FMI WEO (NGDP_RPCH),
-JPN,Japão,pib_pc_ppp,Rendimento médio por pessoa,55421.8798,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
+JPN,Japão,pib_pc_ppp,Renda média por pessoa,55421.8798,2025,medido,Banco Mundial WDI (NY.GDP.PCAP.PP.CD),
 JPN,Japão,fbkf,Investimento,27.8136,2024,medido,Banco Mundial WDI (NE.GDI.FTOT.ZS),
 JPN,Japão,producao_industrial,Crescimento da indústria,-4.5803,2024,substituto (indicador parecido),Banco Mundial WDI (NV.IND.TOTL.KD.ZG),Crescimento do VA da indústria (inclui construção) em vez da produção industrial
 JPN,Japão,emprego_agricultura,Emprego na agricultura,2.8137,2025,medido,Banco Mundial WDI (SL.AGR.EMPL.ZS),
@@ -24,9 +24,9 @@ JPN,Japão,remessas,Dinheiro enviado por emigrantes,0.1066,2025,medido,Banco Mun
 JPN,Japão,dep_energia,Energia importada,87.276,2024,medido,Banco Mundial WDI (EG.IMP.CONS.ZS),
 JPN,Japão,desemprego,Desemprego,2.451,2025,medido,Banco Mundial WDI (SL.UEM.TOTL.ZS),
 JPN,Japão,informalidade,Emprego precário (por conta própria ou familiar),7.4873,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada) em vez da informalidade"
-JPN,Japão,neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e rendimento),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
+JPN,Japão,neet,Jovens sem estudar nem trabalhar,18.386,2025,triangulado,Imputação prudente: percentil 25 de 8 países (mesma região e renda),Sem dado recente: valor estimado a partir de países parecidos (último dado próprio: 2019)
 JPN,Japão,informalidade_oit,Emprego informal (sem contrato nem proteção social),7.4873,2025,substituto (indicador parecido),Banco Mundial WDI (SL.EMP.VULN.ZS),"Emprego vulnerável (OIT, estimativa modelada), por falta da taxa de informalidade"
-JPN,Japão,gini,Desigualdade de rendimentos,0.323,2020,medido,Banco Mundial WDI (SI.POV.GINI),
+JPN,Japão,gini,Desigualdade de renda,0.323,2020,medido,Banco Mundial WDI (SI.POV.GINI),
 JPN,Japão,pobreza_monetaria,Pobreza extrema,1.2,2020,medido,Banco Mundial WDI (SI.POV.DDAY),
 JPN,Japão,mortalidade_infantil,Mortalidade infantil,1.8,2024,medido,Banco Mundial WDI (SP.DYN.IMRT.IN),
 JPN,Japão,oop_saude,Saúde paga do próprio bolso,12.2357,2023,medido,Banco Mundial WDI (SH.XPD.OOPC.CH.ZS),
@@ -37,8 +37,8 @@ JPN,Japão,wgi_ge,Eficácia do governo,99.5098,2025,calculado pelo método,Banco
 JPN,Japão,agua,Acesso a água potável,99.1832,2024,medido,Banco Mundial WDI (SH.H2O.BASW.ZS),
 JPN,Japão,saneamento,Acesso a saneamento,99.9433,2024,medido,Banco Mundial WDI (SH.STA.BASS.ZS),
 JPN,Japão,eletricidade,Acesso a eletricidade,100.0,2024,medido,Banco Mundial WDI (EG.ELC.ACCS.ZS),
-JPN,Japão,movel,Telemóveis,178.4324,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
-JPN,Japão,internet,Utilizadores de internet,85.5415,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
+JPN,Japão,movel,Celulares,178.4324,2023,medido,Banco Mundial WDI (IT.CEL.SETS.P2),
+JPN,Japão,internet,Usuários de internet,85.5415,2024,medido,Banco Mundial WDI (IT.NET.USER.ZS),
 JPN,Japão,produtividade,Crescimento da produtividade,1.1773,2025,calculado pelo método,Banco Mundial WDI (SL.GDP.PCAP.EM.KD),Variação anual do PIB por trabalhador (PPP constante)
 JPN,Japão,pefa,Qualidade das estatísticas oficiais (Banco Mundial),90.9929,2024,substituto (indicador parecido),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),"Qualidade do sistema estatístico (SPI, 0–100) em vez da avaliação PEFA das finanças públicas"
 JPN,Japão,vacinacao,Crianças vacinadas contra o sarampo,95.0,2024,medido,OMS/UNICEF via Banco Mundial (SH.IMM.MEAS),Crianças de 12–23 meses vacinadas contra o sarampo (%)
@@ -47,7 +47,7 @@ JPN,Japão,cozinha_limpa,Casas que cozinham com gás ou eletricidade,100.0,2024,
 JPN,Japão,wgi_va,Voz dos cidadãos e eleições (Banco Mundial),85.1485,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_VA.EST),
 JPN,Japão,wgi_pv,Estabilidade política,91.2621,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_PV.EST),
 JPN,Japão,wgi_rq,Qualidade das regras para empresas,90.6863,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RQ.EST),
-JPN,Japão,wgi_cc,Controlo da corrupção,89.8058,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
+JPN,Japão,wgi_cc,Controle da corrupção,89.8058,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_CC.EST),
 JPN,Japão,estado_direito,Estado de direito,92.233,2025,calculado pelo método,Banco Mundial WGI (GOV_WGI_RL.EST),
 JPN,Japão,combustiveis_exportacoes,Peso do petróleo e gás nas exportações,1.1785,2025,medido,Banco Mundial WDI (TX.VAL.FUEL.ZS.UN),
 JPN,Japão,participacao_feminina,Mulheres no mercado de trabalho,78.2129,2025,medido,Banco Mundial WDI (SL.TLF.CACT.FM.ZS),
@@ -56,14 +56,14 @@ JPN,Japão,divida_familias,Dívida das famílias,65.0712,2024,medido,FMI Global 
 JPN,Japão,protecao_social,Pessoas com alguma proteção social,94.6,2020,substituto (indicador parecido),OIT (ODS 1.3.1) via Our World in Data (share-covered-by-one-social-protection-benefit),População coberta por pelo menos uma prestação social (%) em vez da despesa em % do PIB
 JPN,Japão,idh_d,Desenvolvimento humano ajustado à desigualdade (0 a 1),0.859,2025,medido,PNUD via Our World in Data (inequality-adjusted-human-development-index),
 JPN,Japão,ituc,Respeito pelos direitos laborais (OIT; 0 = pleno),1.11,2024,substituto (indicador parecido),OIT (ODS 8.8.2) via Our World in Data (level-of-national-compliance-with-labor-rights),"Cumprimento dos direitos laborais (OIT, 0 = melhor, 10 = pior) em vez do índice da ITUC"
-JPN,Japão,esperanca_vida,Esperança de vida,84.0363,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
+JPN,Japão,esperanca_vida,Expectativa de vida,84.0363,2024,projeção,Banco Mundial WDI (SP.DYN.LE00.IN),
 JPN,Japão,homicidios,Homicídios,0.2292,2023,medido,Banco Mundial WDI (VC.IHR.PSRC.P5),
 JPN,Japão,refugiados,Refugiados que fugiram do país,0.0,2025,calculado pelo método,ACNUR via Our World in Data (refugee-population-by-country-or-territory-of-origin); Banco Mundial WDI (SP.POP.TOTL),"Refugiados com origem no país, em % da população que ficou"
 JPN,Japão,mulheres_lei,Igualdade de mulheres e homens na lei (Banco Mundial),81.25,2025,medido,"Banco Mundial (Women, Business and the Law) via Our World in Data (women-business-and-the-law-index-score)",Igualdade de direitos de mulheres e homens na lei (0–100)
 JPN,Japão,anos_escolaridade,Anos de escola esperados para uma criança,15.3955,2025,medido,PNUD via Our World in Data (expected-years-of-schooling),
 JPN,Japão,spar,"Preparação para epidemias (OMS, 0 a 100)",98.4615,2024,calculado pelo método,OMS (ODS 3.d.1) via Our World in Data (ihr-core-capacity-index-sdgs),Média das capacidades do Regulamento Sanitário Internacional avaliadas nesse ano (0–100)
-JPN,Japão,cpi,Perceção da corrupção (TI; 100 = muito limpo),71.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
-JPN,Japão,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica «< 2,5%» como 2,5"
+JPN,Japão,cpi,Percepção da corrupção (TI; 100 = muito limpo),71.0,2024,medido,Transparência Internacional via Our World in Data (corruption-perceptions-index),
+JPN,Japão,subnutricao,Pessoas subnutridas,2.5,2024,medido,FAO via Banco Mundial (SN.ITK.DEFC.ZS),"A FAO publica “< 2,5%” como 2,5"
 JPN,Japão,dep_cereais,Cereais importados,69.5732,2024,calculado pelo método,Our World in Data (cereals-imports-vs-exports); Our World in Data (cereals-imports-vs-exports); Our World in Data (cereal-production),"FAO: importações / (produção + importações − exportações) de cereais, em %"
 JPN,Japão,democracia,"Democracia (V-Dem, 0 a 100)",73.4,2025,medido,V-Dem via Our World in Data (liberal-democracy-index),Índice de democracia liberal do V-Dem (0–1) × 100
 JPN,Japão,direitos_fh,"Direitos políticos e liberdades civis (Freedom House, 0 a 100)",96.0,2025,calculado pelo método,Our World in Data (civil-liberties-score-fh); Our World in Data (political-rights-score-fh),Freedom House: liberdades civis (0–60) + direitos políticos (0–40)
@@ -75,7 +75,7 @@ JPN,Japão,tfr,Filhos por mulher,1.15,2024,projeção,Banco Mundial WDI (SP.DYN.
 JPN,Japão,dependencia_idosos,População com 65 ou mais anos,29.9941,2025,projeção,Banco Mundial WDI (SP.POP.65UP.TO.ZS),
 JPN,Japão,saldo_migratorio,Saldo migratório,0.114,2025,projeção,Banco Mundial WDI (SM.POP.NETM); Banco Mundial WDI (SP.POP.TOTL),Migração líquida / população; desde 2024 é projeção da ONU (WPP 2024)
 JPN,Japão,populacao,População (milhões de habitantes),123.3667,2025,contexto (não entra na nota),Banco Mundial WDI (SP.POP.TOTL),
-JPN,Japão,pib_usd,Tamanho da economia (PIB) (mil milhões de dólares),4435.163,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
+JPN,Japão,pib_usd,Tamanho da economia (PIB) (bilhões de dólares),4435.163,2025,contexto (não entra na nota),Banco Mundial WDI (NY.GDP.MKTP.CD),
 JPN,Japão,despesa_saude,Despesa total em saúde (% do PIB),10.7398,2023,contexto (não entra na nota),Banco Mundial WDI (SH.XPD.CHEX.GD.ZS),
 JPN,Japão,despesa_educacao,Despesa pública em educação (% do PIB),3.3366,2021,contexto (não entra na nota),Banco Mundial WDI (SE.XPD.TOTL.GD.ZS),
 JPN,Japão,despesa_militar,Despesa militar (% do PIB),1.4117,2025,contexto (não entra na nota),Banco Mundial WDI (MS.MIL.XPND.GD.ZS),
@@ -93,7 +93,7 @@ JPN,Japão,alta_tecnologia,Exportações de alta tecnologia (% das exportações
 JPN,Japão,bolsa,Valor das empresas cotadas em bolsa (% do PIB),171.5956,2025,contexto (não entra na nota),Banco Mundial WDI (CM.MKT.LCAP.GD.ZS),
 JPN,Japão,conta_bancaria,Adultos com conta bancária ou de dinheiro móvel (%),98.5236,2024,contexto (não entra na nota),Banco Mundial WDI (FX.OWN.TOTL.ZS),
 JPN,Japão,pobreza_aprendizagem,Crianças de 10 anos que não conseguem ler um texto simples (%),3.595,2019,contexto (não entra na nota),Banco Mundial WDI (SE.LPV.PRIM),
-JPN,Japão,rendimento_top10,Parte do rendimento dos 10% mais ricos (%),24.3,2020,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
+JPN,Japão,rendimento_top10,Parte da renda dos 10% mais ricos (%),24.3,2020,contexto (não entra na nota),Banco Mundial WDI (SI.DST.10TH.10),
 JPN,Japão,poluicao_ar,"Poluição do ar (partículas finas PM2,5) (µg/m³ (a OMS recomenda até 5))",11.4519,2023,contexto (não entra na nota),Banco Mundial WDI (EN.ATM.PM25.MC.M3),
 JPN,Japão,stress_hidrico,Água doce retirada face à disponível (%),36.6437,2022,contexto (não entra na nota),Banco Mundial WDI (ER.H2O.FWST.ZS),
 JPN,Japão,exportacoes,Exportações de bens e serviços (% do PIB),21.9799,2024,contexto (não entra na nota),Banco Mundial WDI (NE.EXP.GNFS.ZS),
@@ -108,6 +108,6 @@ JPN,Japão,capital_humano,"Capital humano: produtividade que uma criança nascid
 JPN,Japão,spi,Qualidade das estatísticas oficiais (pontos em 100),90.9929,2024,contexto (não entra na nota),Banco Mundial (Statistical Performance Indicators) (IQ.SPI.OVRL),
 JPN,Japão,renovaveis,Energia renovável (% do consumo final),8.8,2021,contexto (não entra na nota),Banco Mundial WDI (EG.FEC.RNEW.ZS),
 JPN,Japão,materias_primas,"Minérios, metais, alimentos e matérias-primas agrícolas (% das exportações de bens)",5.3778,2025,contexto (não entra na nota),Banco Mundial WDI (TX.VAL.MMTL.ZS.UN); Banco Mundial WDI (TX.VAL.AGRI.ZS.UN); Banco Mundial WDI (TX.VAL.FOOD.ZS.UN),
-JPN,Japão,parte_salarios,Parte do rendimento do país que vai para quem trabalha (% do PIB),54.409,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
+JPN,Japão,parte_salarios,Parte da renda do país que vai para quem trabalha (% do PIB),54.409,2025,contexto (não entra na nota),OIT (ILOSTAT) (LAP_2GDP_NOC_RT_A),
 JPN,Japão,inseguranca_alimentar,População com insegurança alimentar moderada ou grave (%),6.1,2024,contexto (não entra na nota),FAO via Banco Mundial (SN.ITK.MSFI.ZS),
 JPN,Japão,inflacao_dezembro,Inflação de dezembro a dezembro (%),2.5,2025,contexto (não entra na nota),FMI WEO (PCPIEPCH),
